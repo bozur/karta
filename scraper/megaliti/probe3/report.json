@@ -1,0 +1,1243 @@
+{
+  "arcgis_evidentirane": [
+    {
+      "id": 6,
+      "name": "Evidentirane nekropole",
+      "geom": "esriGeometryPoint",
+      "fields": [
+        "MESTO",
+        "LOKALITET",
+        "DATOVANJE",
+        "OBJECTID",
+        "redni_broj"
+      ]
+    }
+  ],
+  "arcgis_madjarska": [
+    {
+      "id": 21,
+      "name": "Madjarska_groblja",
+      "geom": "esriGeometryPoint",
+      "fields": [
+        "OBJECTID",
+        "redni_broj",
+        "MESTO",
+        "LOKALITET",
+        "DATOVANJE"
+      ]
+    }
+  ],
+  "arcgis_nekropole_wfl1": [
+    {
+      "id": 6,
+      "name": "Evidentirane nekropole",
+      "geom": "esriGeometryPoint",
+      "fields": [
+        "MESTO",
+        "LOKALITET",
+        "DATOVANJE",
+        "OBJECTID",
+        "redni_broj"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Sliv reke Ljig",
+      "geom": "esriGeometryPolygon",
+      "fields": [
+        "OBJECTID",
+        "SLIV",
+        "Name",
+        "Shape__Area",
+        "Shape__Length"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Opština",
+      "geom": "esriGeometryPolygon",
+      "fields": [
+        "OBJECTID",
+        "OPŠTINA",
+        "opstina_im",
+        "Shape__Area",
+        "Shape__Length"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Reka Ljig sa glavnim pritokama",
+      "geom": "esriGeometryPolyline",
+      "fields": [
+        "Reka",
+        "Dužina",
+        "OBJECTID",
+        "Naziv",
+        "Shape__Length"
+      ]
+    },
+    {
+      "id": 0,
+      "name": "Naselja sa evidentiranim nekropolama",
+      "geom": "esriGeometryPolygon",
+      "fields": [
+        "OBJECTID",
+        "објек",
+        "кат_о",
+        "кат__",
+        "кат__1",
+        "кат__12",
+        "општи",
+        "рап_ш",
+        "st_area_sh",
+        "st_length_",
+        "Shape__Area",
+        "Shape__Length"
+      ]
+    }
+  ],
+  "nekropola_app_js": {
+    "len": 293811,
+    "apiUrls": [],
+    "relPaths": [
+      "\"/markers/pin.png\"",
+      "\"/markers/m1.png\"",
+      "\"/markers/m2.png\"",
+      "\"/markers/m3.png\"",
+      "\"/markers/m4.png\"",
+      "\"/markers/m5.png\"",
+      "\"/markers/circle.png\"",
+      "\"/markers/circle-highlight.png\"",
+      "\"/markers/pin-highlight.png\""
+    ]
+  },
+  "nekropola_platforma_main": {
+    "len": 807201,
+    "apiUrls": [
+      "https://www.nekropola.ba",
+      "https://angular.io/docs/ts/latest/api/common/index/NgFor-directive.html#!#change-propagation",
+      "https://angular.io/api/forms/"
+    ],
+    "relPaths": [
+      "\"/api/v1/countries\"",
+      "\"/api/v1/users/\"",
+      "\"/api/v1/invitations/accept\"",
+      "\"/api/v1/passwords\"",
+      "\"/api/v1/reset_password\"",
+      "\"/api/v1/invitations\"",
+      "\"/api/v1/researchers?\"",
+      "\"/api/v1/researchers/\"",
+      "\"/api/v1/statistics\"",
+      "\"/api/v1/researchers\"",
+      "\"/api/v1/sources?\"",
+      "\"/api/v1/necropolis/\"",
+      "\"/api/v1/necropolis?\"",
+      "\"/api/v1/sources/\"",
+      "\"/api/v1/gravestones\"",
+      "\"/api/v1/explorations\"",
+      "\"/api/v1/explorations?\"",
+      "\"/api/v1/image_uploads\"",
+      "\"/api/v1/images\"",
+      "\"/api/v1/necropolis\"",
+      "\"/api/v1/explorations/\"",
+      "\"/api/v1/sources\"",
+      "\"/api/v1/searches\"",
+      "\"/api/v1/gravestones/\"",
+      "\"/api/v1/change_requests?per_page=20&page=\"",
+      "\"/api/v1/change_requests/\"",
+      "\"/api/v1/\"",
+      "\"/api/v1/users?per_page=20&page=\"",
+      "\"/api/v1/request_access\""
+    ]
+  },
+  "stecakmap_wp_nekropola_1": {
+    "total": "306",
+    "totalPages": "62",
+    "sampleKeys": [
+      "id",
+      "date",
+      "date_gmt",
+      "guid",
+      "modified",
+      "modified_gmt",
+      "slug",
+      "status",
+      "type",
+      "link",
+      "title",
+      "featured_media",
+      "template",
+      "opcina",
+      "class_list",
+      "acpt",
+      "_links"
+    ],
+    "sampleTitle": "Grčko groblje (Žabljak)",
+    "sampleLink": "https://stecakmap.info/nekropola/grcko-groblje-zabljak/",
+    "sampleAcfOrMeta": {
+      "meta": [
+        {
+          "meta_box": "podaci-o-nekropoli",
+          "meta_fields": [
+            {
+              "name": "naziv_lokaliteta",
+              "type": "Text",
+              "options": [],
+              "value": "Grčko groblje (Žabljak)",
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "drzava",
+              "type": "Text",
+              "options": [
+                {
+                  "label": "Bosna i Hercegovina",
+                  "value": "Bosna i Hercegovina"
+                },
+                {
+                  "label": "Hrvatska",
+                  "value": "Hrvatska"
+                },
+                {
+                  "label": "Crna Gora",
+                  "value": "Crna Gora"
+                },
+                {
+                  "label": "Srbija",
+                  "value": "Srbija"
+                }
+              ],
+              "value": "Crna Gora",
+              "default": "",
+              "required": false,
+              "showInAdmin": true,
+              "advancedOptions": [
+                {
+                  "id": "0e0ee1dc-f108-4a0c-bd56-325841ab1ba1",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "fccb39b3-b8c9-4eb7-9650-be8ce3db2182",
+                  "key": "allow_html",
+                  "value": "0"
+                },
+                {
+                  "id": "f20c8be8-37bb-4cf9-8acf-0634d3010472",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "fccb39b3-b8c9-4eb7-9650-be8ce3db2182",
+                  "key": "allow_block_bindings",
+                  "value": "1"
+                }
+              ]
+            },
+            {
+              "name": "opcina",
+              "type": "Select",
+              "options": [
+                {
+                  "label": "Bihać",
+                  "value": "Bihać"
+                },
+                {
+                  "label": "Bosanska Krupa",
+                  "value": "Bosanska Krupa"
+                },
+                {
+                  "label": "Bosanski Petrovac",
+                  "value": "Bosanski Petrovac"
+                },
+                {
+                  "label": "Bužim",
+                  "value": "Bužim"
+                },
+                {
+                  "label": "Cazin",
+                  "value": "Cazin"
+                },
+                {
+                  "label": "Ključ",
+                  "value": "Ključ"
+                },
+                {
+                  "label": "Sanski Most",
+                  "value": "Sanski Most"
+                },
+                {
+                  "label": "Velika Kladuša",
+                  "value": "Velika Kladuša"
+                },
+                {
+                  "label": "Domaljevac-Šamac",
+                  "value": "Domaljevac-Šamac"
+                },
+                {
+                  "label": "Odžak",
+                  "value": "Odžak"
+                },
+                {
+                  "label": "Orašje",
+                  "value": "Orašje"
+                },
+                {
+                  "label": "Banovići",
+                  "value": "Banovići"
+                },
+                {
+                  "label": "Čelić",
+                  "value": "Čelić"
+                },
+                {
+                  "label": "Doboj Istok",
+                  "value": "Doboj Istok"
+                },
+                {
+                  "label": "Gračanica",
+                  "value": "Gračanica"
+                },
+                {
+                  "label": "Gradačac",
+                  "value": "Gradačac"
+                },
+                {
+                  "label": "Kalesija",
+                  "value": "Kalesija"
+                },
+                {
+                  "label": "Kladanj",
+                  "value": "Kladanj"
+                },
+                {
+                  "label": "Lukavac",
+                  "value": "Lukavac"
+                },
+                {
+                  "label": "Sapna",
+                  "value": "Sapna"
+                },
+                {
+                  "label": "Srebrenik",
+                  "value": "Srebrenik"
+                },
+                {
+                  "label": "Teočak",
+                  "value": "Teočak"
+                },
+                {
+                  "label": "Tuzla",
+                  "value": "Tuzla"
+                },
+                {
+                  "label": "Živinice",
+                  "value": "Živinice"
+                },
+                {
+                  "label": "Breza",
+                  "value": "Breza"
+                },
+                {
+                  "label": "Doboj Jug",
+                  "value": "Doboj Jug"
+                },
+                {
+                  "label": "Kakanj",
+                  "value": "Kakanj"
+                },
+                {
+                  "label": "Maglaj",
+                  "value": "Maglaj"
+                },
+                {
+                  "label": "Olovo",
+                  "value": "Olovo"
+                },
+                {
+                  "label": "Tešanj",
+                  "value": "Tešanj"
+                },
+                {
+                  "label": "Usora",
+                  "value": "Usora"
+                },
+                {
+                  "label": "Vareš",
+                  "value": "Vareš"
+                },
+                {
+                  "label": "Visoko",
+                  "value": "Visoko"
+                },
+                {
+                  "label": "Zavidovići",
+                  "value": "Zavidovići"
+                },
+                {
+                  "label": "Zenica",
+                  "value": "Zenica"
+                },
+                {
+                  "label": "Žepče",
+                  "value": "Žepče"
+                },
+                {
+                  "label": "Goražde",
+                  "value": "Goražde"
+                },
+                {
+                  "label": "Pale (FBiH)",
+                  "value": "Pale (FBiH)"
+                },
+                {
+                  "label": "Foča (FBiH)",
+                  "value": "Foča (FBiH)"
+                },
+                {
+                  "label": "Bugojno",
+                  "value": "Bugojno"
+                },
+                {
+                  "label": "Busovača",
+                  "value": "Busovača"
+                },
+                {
+                  "label": "Dobretići",
+                  "value": "Dobretići"
+                },
+                {
+                  "label": "Donji Vakuf",
+                  "value": "Donji Vakuf"
+                },
+                {
+                  "label": "Fojnica",
+                  "value": "Fojnica"
+                },
+                {
+                  "label": "Gornji Vakuf-Uskoplje",
+                  "value": "Gornji Vakuf-Uskoplje"
+                },
+                {
+                  "label": "Jajce",
+                  "value": "Jajce"
+                },
+                {
+                  "label": "Kiseljak",
+                  "value": "Kiseljak"
+                },
+                {
+                  "label": "Kreševo",
+                  "value": "Kreševo"
+                },
+                {
+                  "label": "Novi Travnik",
+                  "value": "Novi Travnik"
+                },
+                {
+                  "label": "Travnik",
+                  "value": "Travnik"
+                },
+                {
+                  "label": "Vitez",
+                  "value": "Vitez"
+                },
+                {
+                  "label": "Čapljina",
+                  "value": "Čapljina"
+                },
+                {
+                  "label": "Čitluk",
+                  "value": "Čitluk"
+                },
+                {
+                  "label": "Jablanica",
+                  "value": "Jablanica"
+                },
+                {
+                  "label": "Konjic",
+                  "value": "Konjic"
+                },
+                {
+                  "label": "Mostar",
+                  "value": "Mostar"
+                },
+                {
+                  "label": "Neum",
+                  "value": "Neum"
+                },
+                {
+                  "label": "Prozor-Rama",
+                  "value": "Prozor-Rama"
+                },
+                {
+                  "label": "Ravno",
+                  "value": "Ravno"
+                },
+                {
+                  "label": "Stolac",
+                  "value": "Stolac"
+                },
+                {
+                  "label": "Grude",
+                  "value": "Grude"
+                },
+                {
+                  "label": "Ljubuški",
+                  "value": "Ljubuški"
+                },
+                {
+                  "label": "Posušje",
+                  "value": "Posušje"
+                },
+                {
+                  "label": "Široki Brijeg",
+                  "value": "Široki Brijeg"
+                },
+                {
+                  "label": "Centar Sarajevo",
+                  "value": "Centar Sarajevo"
+                },
+                {
+                  "label": "Hadžići",
+                  "value": "Hadžići"
+                },
+                {
+                  "label": "Ilidža",
+                  "value": "Ilidža"
+                },
+                {
+                  "label": "Ilijaš",
+                  "value": "Ilijaš"
+                },
+                {
+                  "label": "Novi Grad Sarajevo",
+                  "value": "Novi Grad Sarajevo"
+                },
+                {
+                  "label": "Novo Sarajevo",
+                  "value": "Novo Sarajevo"
+                },
+                {
+                  "label": "Stari Grad Sarajevo",
+                  "value": "Stari Grad Sarajevo"
+                },
+                {
+                  "label": "Trnovo (FBiH)",
+                  "value": "Trnovo (FBiH)"
+                },
+                {
+                  "label": "Vogošća",
+                  "value": "Vogošća"
+                },
+                {
+                  "label": "Bosansko Grahovo",
+                  "value": "Bosansko Grahovo"
+                },
+                {
+                  "label": "Drvar",
+                  "value": "Drvar"
+                },
+                {
+                  "label": "Glamoč",
+                  "value": "Glamoč"
+                },
+                {
+                  "label": "Kupres (FBiH)",
+                  "value": "Kupres (FBiH)"
+                },
+                {
+                  "label": "Livno",
+                  "value": "Livno"
+                },
+                {
+                  "label": "Tomislavgrad",
+                  "value": "Tomislavgrad"
+                },
+                {
+                  "label": "Banja Luka",
+                  "value": "Banja Luka"
+                },
+                {
+                  "label": "Bijeljina",
+                  "value": "Bijeljina"
+                },
+                {
+                  "label": "Derventa",
+                  "value": "Derventa"
+                },
+                {
+                  "label": "Doboj",
+                  "value": "Doboj"
+                },
+                {
+                  "label": "Gradiška",
+                  "value": "Gradiška"
+                },
+                {
+                  "label": "Istočno Sarajevo",
+                  "value": "Istočno Sarajevo"
+                },
+                {
+                  "label": "Prijedor",
+                  "value": "Prijedor"
+                },
+                {
+                  "label": "Trebinje",
+                  "value": "Trebinje"
+                },
+                {
+                  "label": "Zvornik",
+                  "value": "Zvornik"
+                },
+                {
+                  "label": "Berkovići",
+                  "value": "Berkovići"
+                },
+                {
+                  "label": "Bileća",
+                  "value": "Bileća"
+                },
+                {
+                  "label": "Brod",
+                  "value": "Brod"
+                },
+                {
+                  "label": "Čajniče",
+                  "value": "Čajniče"
+                },
+                {
+                  "label": "Čelinac",
+                  "value": "Čelinac"
+                },
+                {
+                  "label": "Foča (RS)",
+                  "value": "Foča (RS)"
+                },
+                {
+                  "label": "Gacko",
+                  "value": "Gacko"
+                },
+                {
+                  "label": "Han Pijesak",
+                  "value": "Han Pijesak"
+                },
+                {
+                  "label": "Istočni Drvar",
+                  "value": "Istočni Drvar"
+                },
+                {
+                  "label": "Istočni Mostar",
+                  "value": "Istočni Mostar"
+                },
+                {
+                  "label": "Istočni Stari Grad",
+                  "value": "Istočni Stari Grad"
+                },
+                {
+                  "label": "Istočna Ilidža",
+                  "value": "Istočna Ilidža"
+                },
+                {
+                  "label": "Istočno Novo Sarajevo",
+                  "value": "Istočno Novo Sarajevo"
+                },
+                {
+                  "label": "Jezero",
+                  "value": "Jezero"
+                },
+                {
+                  "label": "Kneževo",
+                  "value": "Kneževo"
+                },
+                {
+                  "label": "Kostajnica",
+                  "value": "Kostajnica"
+                },
+                {
+                  "label": "Kotor Varoš",
+                  "value": "Kotor Varoš"
+                },
+                {
+                  "label": "Kozarska Dubica",
+                  "value": "Kozarska Dubica"
+                },
+                {
+                  "label": "Laktaši",
+                  "value": "Laktaši"
+                },
+                {
+                  "label": "Lopare",
+                  "value": "Lopare"
+                },
+                {
+                  "label": "Ljubinje",
+                  "value": "Ljubinje"
+                },
+                {
+                  "label": "Milići",
+                  "value": "Milići"
+                },
+                {
+                  "label": "Modriča",
+                  "value": "Modriča"
+                },
+                {
+                  "label": "Mrkonjić Grad",
+                  "value": "Mrkonjić Grad"
+                },
+                {
+                  "label": "Nevesinje",
+                  "value": "Nevesinje"
+                },
+                {
+                  "label": "Novi Grad",
+                  "value": "Novi Grad"
+                },
+                {
+                  "label": "Novi Goražde",
+                  "value": "Novi Goražde"
+                },
+                {
+                  "label": "Oštra Luka",
+                  "value": "Oštra Luka"
+                },
+                {
+                  "label": "Pale (RS)",
+                  "value": "Pale (RS)"
+                },
+                {
+                  "label": "Pelagićevo",
+                  "value": "Pelagićevo"
+                },
+                {
+                  "label": "Petrovo",
+                  "value": "Petrovo"
+                },
+                {
+                  "label": "Prnjavor",
+                  "value": "Prnjavor"
+                },
+                {
+                  "label": "Ribnik",
+                  "value": "Ribnik"
+                },
+                {
+                  "label": "Rogatica",
+                  "value": "Rogatica"
+                },
+                {
+                  "label": "Rudo",
+                  "value": "Rudo"
+                },
+                {
+                  "label": "Šamac",
+                  "value": "Šamac"
+                },
+                {
+                  "label": "Šekovići",
+                  "value": "Šekovići"
+                },
+                {
+                  "label": "Šipovo",
+                  "value": "Šipovo"
+                },
+                {
+                  "label": "Sokolac",
+                  "value": "Sokolac"
+                },
+                {
+                  "label": "Srbac",
+                  "value": "Srbac"
+                },
+                {
+                  "label": "Stanari",
+                  "value": "Stanari"
+                },
+                {
+                  "label": "Teslić",
+                  "value": "Teslić"
+                },
+                {
+                  "label": "Trnovo (RS)",
+                  "value": "Trnovo (RS)"
+                },
+                {
+                  "label": "Ugljevik",
+                  "value": "Ugljevik"
+                },
+                {
+                  "label": "Vlasenica",
+                  "value": "Vlasenica"
+                },
+                {
+                  "label": "Višegrad",
+                  "value": "Višegrad"
+                },
+                {
+                  "label": "Vukosavlje",
+                  "value": "Vukosavlje"
+                },
+                {
+                  "label": "Brčko",
+                  "value": "Brčko"
+                },
+                {
+                  "label": "Blagaj",
+                  "value": "Blagaj"
+                },
+                {
+                  "label": "Civljane",
+                  "value": "Civljane"
+                },
+                {
+                  "label": "Foča",
+                  "value": "Foča"
+                },
+                {
+                  "label": "Kalinovik",
+                  "value": "Kalinovik"
+                },
+                {
+                  "label": "Kupres",
+                  "value": "Kupres"
+                },
+                {
+                  "label": "Nikšić",
+                  "value": "Nikšić"
+                },
+                {
+                  "label": "Novi Pazar",
+                  "value": "Novi Pazar"
+                },
+                {
+                  "label": "Osmaci",
+                  "value": "Osmaci"
+                },
+                {
+                  "label": "Pale",
+                  "value": "Pale"
+                },
+                {
+                  "label": "Petnjica",
+                  "value": "Petnjica"
+                },
+                {
+                  "label": "Plav",
+                  "value": "Plav"
+                },
+                {
+                  "label": "Plužine",
+                  "value": "Plužine"
+                },
+                {
+                  "label": "Priboj",
+                  "value": "Priboj"
+                },
+                {
+                  "label": "Prijepolje",
+                  "value": "Prijepolje"
+                },
+                {
+                  "label": "Rožaje",
+                  "value": "Rožaje"
+                },
+                {
+                  "label": "Sjenica",
+                  "value": "Sjenica"
+                },
+                {
+                  "label": "Srebrenica",
+                  "value": "Srebrenica"
+                },
+                {
+                  "label": "Stari grad",
+                  "value": "Stari grad"
+                },
+                {
+                  "label": "Trnovo",
+                  "value": "Trnovo"
+                },
+                {
+                  "label": "Žabljak",
+                  "value": "Žabljak"
+                },
+                {
+                  "label": "Žepa",
+                  "value": "Žepa"
+                }
+              ],
+              "value": null,
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": [
+                {
+                  "id": "ca585a69-fee0-481c-80e2-4eb79488f072",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "ee2b2dec-e104-4898-a4ba-4739bcc8d06b",
+                  "key": "headline",
+                  "value": "top"
+                },
+                {
+                  "id": "24dc4b8b-b180-4f55-b6b5-a6715651618d",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "ee2b2dec-e104-4898-a4ba-4739bcc8d06b",
+                  "key": "width",
+                  "value": ""
+                },
+                {
+                  "id": "fb96d244-e6b4-4c97-b3ea-b3d3327f975b",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "ee2b2dec-e104-4898-a4ba-4739bcc8d06b",
+                  "key": "before",
+                  "value": ""
+                },
+                {
+                  "id": "c9953cad-15af-422f-92cc-22c851454f4e",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "ee2b2dec-e104-4898-a4ba-4739bcc8d06b",
+                  "key": "after",
+                  "value": ","
+                },
+                {
+                  "id": "64b25ea2-6895-4fd2-8b29-60d5c6560d26",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "ee2b2dec-e104-4898-a4ba-4739bcc8d06b",
+                  "key": "css",
+                  "value": ""
+                },
+                {
+                  "id": "9c233442-e5ba-448f-b14e-16efe68674e4",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "ee2b2dec-e104-4898-a4ba-4739bcc8d06b",
+                  "key": "vertical_alignment",
+                  "value": "center"
+                }
+              ]
+            },
+            {
+              "name": "gps_koordinate",
+              "type": "Text",
+              "options": [],
+              "value": "43.0947266, 19.149181",
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "broj_stecaka",
+              "type": "Textarea",
+              "options": [],
+              "value": "Preko 30 stećaka.",
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "izvori_literatura",
+              "type": "Textarea",
+              "options": [],
+              "value": null,
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "opis_okoline",
+              "type": "Textarea",
+              "options": [],
+              "value": "Nekropola se nalazi na Jezerskoj visoravni pored Žabljaka. Smeštena je na blagom uzvišenju u neposrednoj blizini Ribljeg jezera sa pogledima na masiv Durmitora (Šljeme). Nije ograđena, niti ima moderne gradnje u neposrednoj blizini koji bi ugrozila organsko jedinstvo stećaka i prirodnog okruženja.",
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "opis_ukrasa",
+              "type": "Textarea",
+              "options": [],
+              "value": "Na jednom stećku je jasno uočljiva slika lovca i jelena. Na jednom manjem stećku je krst, na par ostalih se primećuju ornamenti. Većina stećaka je bez očuvanih vidljivih ukrasa - mahom se radi o kamenim pločama. Jedan stećak dimenziono odskače od drugih ali nema vidljivih natpisa ili ukrasa.",
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "generalno_stanje",
+              "type": "Textarea",
+              "options": [],
+              "value": "Solidno.",
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "natpisi",
+              "type": "Textarea",
+              "options": [],
+              "value": "Nema.",
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "price_u_lokalnoj_zajednici",
+              "type": "Textarea",
+              "options": [],
+              "value": null,
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "ostale_biljeske",
+              "type": "Textarea",
+              "options": [],
+              "value": "Nekropola Grčko groblje uvrštena je na UNESCO-ovu listu svjetske baštine.",
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "autori_izvjestaja",
+              "type": "Textarea",
+              "options": [],
+              "value": "Nebojša Atanacković - nestvarna.blog 14.03.2020.",
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "galerija",
+              "type": "Gallery",
+              "options": [],
+              "value": [
+                "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-01.jpg",
+                "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-02.jpg",
+                "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-03.jpg",
+                "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-04.jpg",
+                "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-05.jpg",
+                "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-06.jpg",
+                "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-07.jpg",
+                "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-08.jpg",
+                "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-09.jpg",
+                "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-10.jpg"
+              ],
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": [
+                {
+                  "id": "18a80af0-a834-4c40-b11d-d30932fd8056",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "63094aa7-a3ba-41af-985d-30f9c9421d84",
+                  "key": "headline",
+                  "value": "top"
+                },
+                {
+                  "id": "becf27d6-e8ea-4a8b-bb52-eef878989ddd",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "63094aa7-a3ba-41af-985d-30f9c9421d84",
+                  "key": "width",
+                  "value": ""
+                },
+                {
+                  "id": "853fe00e-207d-4e22-8165-f899160fd8e7",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "63094aa7-a3ba-41af-985d-30f9c9421d84",
+                  "key": "css",
+                  "value": ""
+                },
+                {
+                  "id": "506f9c43-b3a0-4c85-92af-29e263f74f69",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "63094aa7-a3ba-41af-985d-30f9c9421d84",
+                  "key": "vertical_alignment",
+                  "value": "center"
+                },
+                {
+                  "id": "59d17d2d-2155-4c0e-8b83-5395473fb992",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "63094aa7-a3ba-41af-985d-30f9c9421d84",
+                  "key": "set_thumbnail",
+                  "value": "0"
+                },
+                {
+                  "id": "e9d31291-9dcc-44c0-8811-717c8f3ff1ea",
+                  "boxId": "9194e49f-c741-401b-95d1-5551b1a834e4",
+                  "fieldId": "63094aa7-a3ba-41af-985d-30f9c9421d84",
+                  "key": "render",
+                  "value": "id"
+                }
+              ]
+            },
+            {
+              "name": "lat",
+              "type": "Text",
+              "options": [],
+              "value": "43.0947266",
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            },
+            {
+              "name": "lng",
+              "type": "Text",
+              "options": [],
+              "value": "19.149181",
+              "default": "",
+              "required": false,
+              "showInAdmin": false,
+              "advancedOptions": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "stecci_stone_posts": {
+    "total": "5",
+    "titles": [
+      {
+        "id": 272,
+        "title": "Busovača &amp; Tarasovača, opština Nevesinje, RS, BiH",
+        "link": "https://www.stecci-stone.eu/busovaca-tarasovaca-opstina-nevesinje-rs-bih/"
+      },
+      {
+        "id": 269,
+        "title": "Prijevor, župa Rudine, opština Bileća, RS, BiH",
+        "link": "https://www.stecci-stone.eu/prijevor-zupa-rudine-opstina-bileca-rs-bih/"
+      },
+      {
+        "id": 266,
+        "title": "Baljci, župa Rudine, opština Bileća, RS, BiH",
+        "link": "https://www.stecci-stone.eu/baljci-zupa-rudine-opstina-bileca-rs-bih/"
+      },
+      {
+        "id": 263,
+        "title": "Hatelji, župa Dabar, opština Berkovići, RS, BiH",
+        "link": "https://www.stecci-stone.eu/hatelji-zupa-dabar-opstina-berkovici-rs-bih/"
+      },
+      {
+        "id": 260,
+        "title": "Milavići, župa Dabar, opština Bileća, RS, BiH",
+        "link": "https://www.stecci-stone.eu/milavici-zupa-dabar-opstina-bileca-rs-bih/"
+      }
+    ]
+  },
+  "bm_bg": {
+    "len": 18449,
+    "links": [
+      "http://www.bgjourney.com/",
+      "../index.html",
+      "../History.html",
+      "../Target.html",
+      "../TheSite.html",
+      "../MegalithCulture.html",
+      "../WhatAreTheMegaliths.html",
+      "../BalkanMegaliths.html",
+      "MegInBg_2.html",
+      "../Greece/MegInGr.html",
+      "../Turkey/MegInTur.html",
+      "Menhiri/Petokladenci/Petokladenci.html",
+      "Menhiri/Stezherovo/Stezherovo.html",
+      "Menhiri/Staroselci/Staroselci.html",
+      "Menhiri/Ovcharovo/Ovcharovo.html",
+      "Menhiri/Haskovo/Haskovo.html",
+      "Menhiri/SM-006BG/SM-006BG.html",
+      "Menhiri/Pliska/Pliska1.html",
+      "Menhiri/GM-008BG/GM-008BG.html",
+      "Menhiri/GM-009BG/GM-009BG.html",
+      "Menhiri/CROMLEHS/Dolni_Glavanak/DGl.html",
+      "Menhiri/CROMLEHS/Staro_Jelezare/StaroJelezare.html",
+      "http://www.balkanmegaliths.bgjourney.com/Bulgaria/Menhiri/CROMLEHS/Nos_Emine/L_Tsonev-Cromleh_do_Emine.pdf",
+      "Dolmeni/Beglik_Tash/Beglik_Tash.html",
+      "Dolmeni/Dstr-002BG/Dstr-002BG.html",
+      "Dolmeni/Dstr-003BG/Dstr-003BG.html",
+      "Dolmeni/Dstr-004BG/Dstr-004BG.html",
+      "Dolmeni/Dstr-005BG/Dstr-005BG.html",
+      "Dolmeni/Dstr-006BG/Dstr-006BG.html",
+      "Dolmeni/Dstr-007BG/Dstr-007BG.html",
+      "Dolmeni/Dstr-008BG/Dstr-008BG.html",
+      "Dolmeni/Dstr-009BG/Dstr-009BG.html",
+      "Dolmeni/Dstr-010BG/Dstr-010BG.html",
+      "Dolmeni/Dstr-011BG/Dstr-011BG.html",
+      "Dolmeni/Dstr-012BG/Dstr-012BG.html",
+      "Dolmeni/Dstr-013BG/Dstr-013BG.html",
+      "Dolmeni/Dstr-014BG/Dstr-014BG.html",
+      "Dolmeni/Dstr-015BG/Dstr-015BG.html",
+      "Dolmeni/Dstr-016BG/Dstr-016BG.html",
+      "Dolmeni/Dstr-017BG/Dstr-017BG.html",
+      "Dolmeni/Dstr-018BG/Dstr-018BG.html",
+      "Dolmeni/Dstr-019BG/Dstr-019BG.html",
+      "Dolmeni/Dstr-020BG/Dstr-020BG.html",
+      "Dolmeni/Dstr-021BG/Dstr-021BG.html",
+      "Dolmeni/Dstr-022BG/Dstr-022BG.html",
+      "Dolmeni/Dstr-023BG/Dstr-023BG.html",
+      "Dolmeni/Dstr-024BG/Dstr-024BG.html",
+      "Dolmeni/Dstr-025BG/Dstr-025BG.html",
+      "Dolmeni/Dstr-026BG/Dstr-026BG.html",
+      "Dolmeni/Dstr-027BG/Dstr-027BG.html"
+    ]
+  },
+  "bm_gr": {
+    "len": 7448,
+    "links": [
+      "http://www.bgjourney.com/",
+      "../index.html",
+      "../History.html",
+      "../Target.html",
+      "../TheSite.html",
+      "../MegalithCulture.html",
+      "../WhatAreTheMegaliths.html",
+      "../BalkanMegaliths.html",
+      "../Bulgaria/MegInBg.html",
+      "../Turkey/MegInTur.html",
+      "Menhiri/Naxos1/Naxos1.html",
+      "Dolmeni/Drhod-001GR/Drhod-001GR.html",
+      "Dolmeni/Drhod-002GR/Drhod-002GR.html",
+      "Dolmeni/Drhod-003GR/Drhod-003GR.html",
+      "Dolmeni/Drhod-004GR/Drhod-004GR.html",
+      "Dolmeni/Drhod-005GR/Drhod-005GR.html",
+      "Dolmeni/Drhod-006GR/Drhod-006GR.html",
+      "Dolmeni/Drhod-007GR/Drhod-007GR.html",
+      "Dolmeni/Drhod-008GR/Drhod-008GR.html",
+      "Dolmeni/Drhod-009GR/Drhod-009GR.html",
+      "Dolmeni/Drhod-010GR/Drhod-010GR.html",
+      "Dolmeni/D-011GR/D-011GR.html",
+      "Dolmeni/D-012GR/D-012GR.html",
+      "Dolmeni/D-013GR/D-013GR.html",
+      "Dolmeni/D-014GR/D-014GR.html",
+      "SpecMegObj/CW/CW-001GR/CW-001GR.html",
+      "SpecMegObj/CW/CW-002GR/CW-002GR.html",
+      "SpecMegObj/CW/CW-003GR/CW-003GR.html",
+      "SpecMegObj/SC/SC-001GR/SC-001GR.html",
+      "http://www.digitalisimus.com/"
+    ]
+  },
+  "bm_tr": {
+    "len": 5317,
+    "links": [
+      "http://www.bgjourney.com/",
+      "../index.html",
+      "../History.html",
+      "../Target.html",
+      "../TheSite.html",
+      "../MegalithCulture.html",
+      "../WhatAreTheMegaliths.html",
+      "../BalkanMegaliths.html",
+      "../Bulgaria/MegInBg.html",
+      "../Greece/MegInGr.html",
+      "Menhiri/Odrin/Odrin.html",
+      "Dolmeni/G.Dervent/G.Dervent.html",
+      "http://www.digitalisimus.com/"
+    ]
+  }
+}

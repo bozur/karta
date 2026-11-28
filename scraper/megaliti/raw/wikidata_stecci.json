@@ -1,0 +1,5155 @@
+[
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407124"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.236492 43.654733)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Umoljani"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak and stećak-nišan tombstones, including medieval church remains, in Umoljani, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "споменик културе"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Umoljani"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407129"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.88445 43.83794)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима Борак"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećak necropolis, Bosnia and Herzegovina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Borak"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D0%91%D0%BE%D1%80%D0%B0%D0%BA"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Borak_necropolis"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.841 43.9558)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407156"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.3127 43.8633)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Ravanjska Vrata"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećak necropolis and prehistoric hill fort, in Kupres"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Ravanjska_Vrata"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43955714"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.276215567 43.819248506)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Crkvina kod sela Vrutci"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "sakralni objekat (crkva) i nekropola stećaka"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Arheolo%C5%A1ki_lokalitet_Crkvina_na_Ilid%C5%BEi"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.841 43.9558)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407134"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.196164448 43.313564768)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима Калуфи у Крековима"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Medieval stećak necropolis near Nevesinje, Bosnia and Herzegovina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Kalufi"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D0%9A%D0%B0%D0%BB%D1%83%D1%84%D0%B8_%D1%83_%D0%9A%D1%80%D0%B5%D0%BA%D0%BE%D0%B2%D0%B8%D0%BC%D0%B0"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407124"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.236492 43.654733)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Umoljani"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak and stećak-nišan tombstones, including medieval church remains, in Umoljani, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Umoljani"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43957610"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.4688778 43.8825521)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola u Faletićima"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407124"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.236492 43.654733)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Umoljani"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak and stećak-nišan tombstones, including medieval church remains, in Umoljani, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Kulturni krajolik"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Umoljani"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43951611"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.937698 43.153739)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola na lokalitetu Perića njiva"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.841 43.9558)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29000652"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.924052777 43.092213888)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Srednjovjekovna groblja sa stećcima"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "mjesto svjetske baštine Jugoistočne Europe"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "група"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci_(svjetska_ba%C5%A1tina)"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21127583"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.360686111 43.779061111)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима у Крупцу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D1%83_%D0%9A%D1%80%D1%83%D0%BF%D1%86%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29167822"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.5446 43.668)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Dugo Polje"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_sa_ste%C4%87cima_Dugo_polje"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q13085327"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.675168848 44.050393209)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Maculje"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak tombstones, Novi Travnik"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Maculje"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.841 43.9558)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43955714"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.276215567 43.819248506)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Crkvina kod sela Vrutci"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "sakralni objekat (crkva) i nekropola stećaka"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "културно добро"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Arheolo%C5%A1ki_lokalitet_Crkvina_na_Ilid%C5%BEi"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.842902777 43.957872222)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "гробље"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43955714"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.276215567 43.819248506)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Crkvina kod sela Vrutci"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "sakralni objekat (crkva) i nekropola stećaka"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "археолошко налазиште"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Arheolo%C5%A1ki_lokalitet_Crkvina_na_Ilid%C5%BEi"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.842902777 43.957872222)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "гробље"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43951631"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.937698 43.153739)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola na lokalitetu Pogrebnice"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407129"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.88445 43.83794)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима Борак"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećak necropolis, Bosnia and Herzegovina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Borak"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D0%91%D0%BE%D1%80%D0%B0%D0%BA"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Borak_necropolis"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19951296"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.1978 44.48)"
+    },
+    "itemLabel": {
+      "type": "literal",
+      "value": "Q19951296"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407124"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.236492 43.654733)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Umoljani"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak and stećak-nišan tombstones, including medieval church remains, in Umoljani, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "ruševine crkve"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Umoljani"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43955714"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.276215567 43.819248506)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Crkvina kod sela Vrutci"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "sakralni objekat (crkva) i nekropola stećaka"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "споменик културе"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Arheolo%C5%A1ki_lokalitet_Crkvina_na_Ilid%C5%BEi"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29000652"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.924052777 43.092213888)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Srednjovjekovna groblja sa stećcima"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "mjesto svjetske baštine Jugoistočne Europe"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "група"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci_(svjetska_ba%C5%A1tina)"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.841 43.9558)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "гробље"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407156"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.3127 43.8633)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Ravanjska Vrata"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećak necropolis and prehistoric hill fort, in Kupres"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Ravanjska_Vrata"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29167822"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.5446 43.668)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Dugo Polje"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "гробље"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_sa_ste%C4%87cima_Dugo_polje"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31082615"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.438253443 43.55763214)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима Гвозно"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bosnian stećak necropolis"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_ste%C4%87aka_Gvozno"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D0%93%D0%B2%D0%BE%D0%B7%D0%BD%D0%BE"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31365081"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.6789 44.5964)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Stare Kuće"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_sa_ste%C4%87cima_Donje_Bre%C5%A1ke"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43955714"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.276215567 43.819248506)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Crkvina kod sela Vrutci"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "sakralni objekat (crkva) i nekropola stećaka"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Arheolo%C5%A1ki_lokalitet_Crkvina_na_Ilid%C5%BEi"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.841 43.9558)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "гробље"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21127583"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.360686111 43.779061111)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима у Крупцу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D1%83_%D0%9A%D1%80%D1%83%D0%BF%D1%86%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q13085327"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.675168848 44.050393209)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Maculje"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak tombstones, Novi Travnik"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Maculje"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31082615"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.438253443 43.55763214)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима Гвозно"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bosnian stećak necropolis"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_ste%C4%87aka_Gvozno"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D0%93%D0%B2%D0%BE%D0%B7%D0%BD%D0%BE"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31365254"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.967592071 43.14353884)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Љубљеници"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "nekropola stećaka"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_sa_ste%C4%87cima_u_Ljubljenici"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%89%D1%83%D0%B1%D1%99%D0%B5%D0%BD%D0%B8%D1%86%D0%B8"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19951184"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.585579934 43.676695523)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "nekropola Risovac"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "nekropola stećaka kod Jablanice"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7818741"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.89842938 44.579009593)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци Војводе Момчила"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Medieval stećak tombstones in Bosnia and Herzegovina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D0%92%D0%BE%D1%98%D0%B2%D0%BE%D0%B4%D0%B5_%D0%9C%D0%BE%D0%BC%D1%87%D0%B8%D0%BB%D0%B0"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak%27s_of_Vojvoda_Mom%C4%8Dilo"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q21736568"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.2125 43.508055555)"
+    },
+    "itemLabel": {
+      "type": "literal",
+      "value": "Q21736568"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "mountain in Bosnia and Herzegovina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "планина"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31200464"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.271359115 43.35499328)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola stećaka Morine"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bosnian medieval stećak necroplis"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31082517"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.8449 44.3278)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима Бечани"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Be%C4%8Danima"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D0%91%D0%B5%D1%87%D0%B0%D0%BD%D0%B8"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43951569"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.937698 43.153739)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Glavica i Haremi"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19951184"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.585579934 43.676695523)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "nekropola Risovac"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "nekropola stećaka kod Jablanice"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407124"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.236492 43.654733)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Umoljani"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak and stećak-nišan tombstones, including medieval church remains, in Umoljani, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "cultural heritage ensemble"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Umoljani"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31200464"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.271359115 43.35499328)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola stećaka Morine"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bosnian medieval stećak necroplis"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43951548"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.93334 43.086232)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola na Gorici"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407124"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.236492 43.654733)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Umoljani"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak and stećak-nišan tombstones, including medieval church remains, in Umoljani, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Umoljani"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31200464"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.271359 43.354993)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola stećaka Morine"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bosnian medieval stećak necroplis"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407140"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.129 43.11)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима Поткук"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "nekropola stećaka u Bitunji"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "гробље"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_ste%C4%87aka_Potkuk"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D0%9F%D0%BE%D1%82%D0%BA%D1%83%D0%BA"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q7818741"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.89842938 44.579009593)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци Војводе Момчила"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Medieval stećak tombstones in Bosnia and Herzegovina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "споменик"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D0%92%D0%BE%D1%98%D0%B2%D0%BE%D0%B4%D0%B5_%D0%9C%D0%BE%D0%BC%D1%87%D0%B8%D0%BB%D0%B0"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak%27s_of_Vojvoda_Mom%C4%8Dilo"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407124"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.236492 43.654733)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Umoljani"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak and stećak-nišan tombstones, including medieval church remains, in Umoljani, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Posljednji stećci i prvi nišani"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Umoljani"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31365089"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.402 43.4208)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима Ченгић Бара"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećak necropolis, Kalinovik"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_ste%C4%87aka_%C4%8Cengi%C4%87a_bara"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D0%A7%D0%B5%D0%BD%D0%B3%D0%B8%D1%9B_%D0%91%D0%B0%D1%80%D0%B0"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.842902777 43.957872222)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31200464"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.271359 43.354993)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola stećaka Morine"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Bosnian medieval stećak necroplis"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.842902777 43.957872222)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31365089"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.402 43.4208)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима Ченгић Бара"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećak necropolis, Kalinovik"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_ste%C4%87aka_%C4%8Cengi%C4%87a_bara"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D0%A7%D0%B5%D0%BD%D0%B3%D0%B8%D1%9B_%D0%91%D0%B0%D1%80%D0%B0"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43951654"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.874686699 43.027796407)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Бољуни"
+    },
+    "itemDescription": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола стећак"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_ste%C4%87aka_Boljuni"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%91%D0%BE%D1%99%D1%83%D0%BD%D0%B8"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.842902777 43.957872222)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43951587"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.937698 43.153739)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Radan krst"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407154"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.842902777 43.957872222)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци у Лубурић пољу"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_u_Luburi%C4%87a_Polju"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D1%86%D0%B8_%D1%83_%D0%9B%D1%83%D0%B1%D1%83%D1%80%D0%B8%D1%9B_%D0%BF%D0%BE%D1%99%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q19407134"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.196164448 43.313564768)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола са стећцима Калуфи у Крековима"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Medieval stećak necropolis near Nevesinje, Bosnia and Herzegovina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_Kalufi"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D1%86%D0%B8%D0%BC%D0%B0_%D0%9A%D0%B0%D0%BB%D1%83%D1%84%D0%B8_%D1%83_%D0%9A%D1%80%D0%B5%D0%BA%D0%BE%D0%B2%D0%B8%D0%BC%D0%B0"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43951654"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.874686699 43.027796407)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Бољуни"
+    },
+    "itemDescription": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола стећак"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_ste%C4%87aka_Boljuni"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%91%D0%BE%D1%99%D1%83%D0%BD%D0%B8"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136091997"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.340199434 43.699805913)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Jelašin Bor necropolis with stećci and stećci-nišani"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećci, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65152366"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.5631529 44.5904959)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Monumentalni stećak u Mramoru kod Tuzle"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136087237"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.345106802 44.004218131)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kopošići stećak necropolis"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećak necropolis in Ilijaš"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q140291146"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.77242 42.864628)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Groblje \"Vlaško greblje\" sa stećcima"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "гробље"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q61126420"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.464444444 42.904583333)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола стећака Билећа"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "nekropola stećaka u Bosni i Hercegovini"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D0%B0%D0%BA%D0%B0_%D0%91%D0%B8%D0%BB%D0%B5%D1%9B%D0%B0"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136091997"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.340199434 43.699805913)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Jelašin Bor necropolis with stećci and stećci-nišani"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećci, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Posljednji stećci i prvi nišani"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136091997"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.340199434 43.699805913)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Jelašin Bor necropolis with stećci and stećci-nišani"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećci, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q122228159"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(16.34305556 44.52)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola stećaka u Bosanskom Petrovcu"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola stećaka u blizini Bosanskog Petrovca"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci_u_Bosanskom_Petrovcu"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136087237"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.345106802 44.004218131)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Kopošići stećak necropolis"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećak necropolis in Ilijaš"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q65152379"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.69609 44.64738)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Nekropola sa stećcima u Drijenči, lokalitet Grobljice"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q111325604"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.422309886 42.541793305)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola sveta Barbara"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "arheološki lokalitet i nekropola stećaka"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "црква"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_sveta_Barbara"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136108661"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.422340858 42.541815415)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Stećci necropolis Dubravka"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Necropolis with stećak tombstones in Dubravka, Konavli"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q54958692"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23707 43.57849)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropole stećaka Poljice"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola stećaka, Bosna i Hercegovina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropole_ste%C4%87aka_Poljice"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Dolovi%E2%80%93Poljice_ste%C4%87ak_necropolis"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q111325604"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.422309886 42.541793305)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola sveta Barbara"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "arheološki lokalitet i nekropola stećaka"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "гробље"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_sveta_Barbara"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q54958692"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23707 43.57849)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropole stećaka Poljice"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola stećaka, Bosna i Hercegovina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropole_ste%C4%87aka_Poljice"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Dolovi%E2%80%93Poljice_ste%C4%87ak_necropolis"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136095288"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.343343512 43.668962192)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Stećak necropolis Kapova selišta (Borija) in Ledići"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis of stećak tombstones, Ledići, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136087221"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.559327916 43.673683025)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ponor stećak necropolis"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećak necropolis in Jablanica"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136108661"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.422340858 42.541815415)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Stećci necropolis Dubravka"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Necropolis with stećak tombstones in Dubravka, Konavli"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nadgrobni spomenik"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136206741"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.849219889 42.952913956)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Stećci in village cemetery in Glumina (Neum)"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećci in Glumina village near Neum"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "споменик културе"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q54958692"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23707 43.57849)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropole stećaka Poljice"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola stećaka, Bosna i Hercegovina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "споменик културе"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropole_ste%C4%87aka_Poljice"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Dolovi%E2%80%93Poljice_ste%C4%87ak_necropolis"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q61359187"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.8025 44.1125)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropole stećaka u Han-Pijesku"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropole_ste%C4%87aka_u_Han-Pijesku"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q61126420"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.464444444 42.904583333)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола стећака Билећа"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "nekropola stećaka u Bosni i Hercegovini"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D0%B0%D0%BA%D0%B0_%D0%91%D0%B8%D0%BB%D0%B5%D1%9B%D0%B0"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136095288"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.343343512 43.668962192)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Stećak necropolis Kapova selišta (Borija) in Ledići"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis of stećak tombstones, Ledići, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136087221"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.559327916 43.673683025)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Ponor stećak necropolis"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećak necropolis in Jablanica"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q140306255"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.293509 42.587339)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Crkva sv. Luke s grobljem"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "црква"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q54831981"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.337667932 43.70746349)"
+    },
+    "itemLabel": {
+      "xml:lang": "sh",
+      "type": "literal",
+      "value": "Nekropola Kaursko groblje"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak and stećak-nišan tombstones in Prečani, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q54958692"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23707 43.57849)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropole stećaka Poljice"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola stećaka, Bosna i Hercegovina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "културно добро"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropole_ste%C4%87aka_Poljice"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Dolovi%E2%80%93Poljice_ste%C4%87ak_necropolis"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q61359193"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.43138889 44.57611111)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola stećaka Trzan"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola stećaka u Kotor Varoši"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nadgrobni spomenik"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "sepulcral culture"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "споменик културе"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q122228124"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.748821 43.291755)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropole stećaka u Kruševu"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola stećaka u blizini Mostara"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43958683"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.4354316 43.8971389)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Staro groblje Mrkovići"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "groblje"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "културно добро"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q54831981"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.337667932 43.70746349)"
+    },
+    "itemLabel": {
+      "xml:lang": "sh",
+      "type": "literal",
+      "value": "Nekropola Kaursko groblje"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak and stećak-nišan tombstones in Prečani, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Posljednji stećci i prvi nišani"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q54831981"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.337667932 43.70746349)"
+    },
+    "itemLabel": {
+      "xml:lang": "sh",
+      "type": "literal",
+      "value": "Nekropola Kaursko groblje"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećak and stećak-nišan tombstones in Prečani, Trnovo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136092184"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.345754174 43.677438207)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Stećak necropolis Zlatarić in Ledići"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećci in Ledići"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q140306382"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.282634 42.573833)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Crkva sv. Dimitrija s grobljem stećaka"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "црква"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q136092184"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.345754174 43.677438207)"
+    },
+    "itemLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Stećak necropolis Zlatarić in Ledići"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "necropolis with stećci in Ledići"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q86079580"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.55806 42.955633)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Nekropola stećaka Greblje"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Хрватска"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q139951631"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.708589281 43.36892573)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Nekropola stećaka u Gornjem Pologu"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953737"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.092599 43.522451)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola u selu Ribari"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953582"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.062958 43.517814)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Ograda"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97254266"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.300377777 43.483655555)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola sa stećcima kraj potoka Ričine"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Medieval stećak necropolis"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak_necropolis_Ri%C4%8Dina_(Posu%C5%A1je)"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Србија"
+    },
+    "typeLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nadgrobni spomenik"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Србија"
+    },
+    "typeLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "sepulcral culture"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Србија"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "споменик културе"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q137840558"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.005861111 44.708055555)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола стећака Уларице"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "itemDescription": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола стећака"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D0%B0%D0%BA%D0%B0_%D0%A3%D0%BB%D0%B0%D1%80%D0%B8%D1%86%D0%B5"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43950746"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.799393 43.213417)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Bazilika u Žitomislićima"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "археолошко налазиште"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "arheološki lokalitet (sakralni objekat)"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953178"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.113211 43.51126)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Gromile  u Razićima"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q61359727"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(19.19666667 43.69944444)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Tumulus i nekropola sa stećcima Mramorje, Kaoštice"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953438"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.114111 43.511704)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Crkvina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953390"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.282223 43.518205)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola u Argudu"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108211447"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(19.624124 43.299038)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стредњовековна некропола стећака (Грчко гробље)"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Србија"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Necropolis with stećci near Prijepolje"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108211447"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(19.624124 43.299038)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стредњовековна некропола стећака (Грчко гробље)"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Србија"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "културно добро"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Necropolis with stećci near Prijepolje"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953776"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.063014 43.517896)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola u selu Čičevo"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953692"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.952017 43.758564)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Greblje u selu Tuhobići"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "sepulcral culture"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Црна Гора"
+    },
+    "typeLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nadgrobni spomenik"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953464"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.279906 43.514323)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Jesenice u Argudu"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953283"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.124949 43.493371)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Krupac"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Црна Гора"
+    },
+    "typeLabel": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "sepulcral culture"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q63724"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.23694444 43.655)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Црна Гора"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "споменик културе"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "kameni srednjovjekovni nadgrobni spomenik"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%9B%D0%B0%D0%BA"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953540"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.281924 43.519923)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Kunja u selu Argud"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953752"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.995501 43.72718)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola u selu Zukići"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97254266"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.300377777 43.483655555)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola sa stećcima kraj potoka Ričine"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Medieval stećak necropolis"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak_necropolis_Ri%C4%8Dina_(Posu%C5%A1je)"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953501"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.009684 43.582375)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Kaursko groblje na Borcima"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108211447"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(19.624124 43.299038)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стредњовековна некропола стећака (Грчко гробље)"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Србија"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "Necropolis with stećci near Prijepolje"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q108211457"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(19.519022 43.583979)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола стећака „Црквина“"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Србија"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D0%B0%D0%BA%D0%B0_%E2%80%9E%D0%A6%D1%80%D0%BA%D0%B2%D0%B8%D0%BD%D0%B0%E2%80%9C"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953669"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.945061 43.754489)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Bulatovići"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953520"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.279914 43.514275)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Križevac u Doljanima"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953306"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.135506 43.498139)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Lađanica"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43948161"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.282543 44.276207)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola sa stećcima u Vincu"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "groblje"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953326"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.226932 43.518815)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Ćesmina glava"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953605"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.07233 43.585798)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Ravnice u Dubočanima"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953651"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.095809 43.508692)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Gajine u Glavatičevu"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953346"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.226932 43.518815)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Gradić"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q113729381"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.403043738 43.854659352)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Zgošćanski stećak"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Стећци"
+    },
+    "itemDescription": {
+      "xml:lang": "en",
+      "type": "literal",
+      "value": "stećak in Bosnia and Herzegovina"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Zgo%C5%A1%C4%87a_Ste%C4%87ak"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Zgo%C5%A1%C4%87anski_ste%C4%87ak"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953558"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.025823 43.738419)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Mašeti u Bradini"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q31182688"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(20.060572 44.367037)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Црква, стећак, спомен-чесма, надгробни споменик Василија Павловића и школа у Степању"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Србија"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "црква"
+    },
+    "itemDescription": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "објекат и непокретно културно добро у Колубарском управном округу, Србија"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A6%D1%80%D0%BA%D0%B2%D0%B0,_%D1%81%D1%82%D0%B5%D1%9B%D0%B0%D0%BA,_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD-%D1%87%D0%B5%D1%81%D0%BC%D0%B0,_%D0%BD%D0%B0%D0%B4%D0%B3%D1%80%D0%BE%D0%B1%D0%BD%D0%B8_%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B8%D0%BA_%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D0%B8%D1%98%D0%B0_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B%D0%B0_%D0%B8_%D1%88%D0%BA%D0%BE%D0%BB%D0%B0_%D1%83_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D1%9A%D1%83"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q137840558"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.005861111 44.708055555)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола стећака Уларице"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Некропола стећака"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0_%D1%81%D1%82%D0%B5%D1%9B%D0%B0%D0%BA%D0%B0_%D0%A3%D0%BB%D0%B0%D1%80%D0%B8%D1%86%D0%B5"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q97190777"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.9483 44.4236)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola stećaka u Bulatovcima"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola stećaka u blizini Kalesije"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Nekropola_ste%C4%87aka_u_Bulatovcima"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953713"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.025823 43.738419)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Gornja Bradina"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953369"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(18.07992 43.510003)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola u Gračanima"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29000652"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.924052777 43.092213888)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Srednjovjekovna groblja sa stećcima"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Црна Гора"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "група"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "mjesto svjetske baštine Jugoistočne Europe"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci_(svjetska_ba%C5%A1tina)"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q29000652"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.924052777 43.092213888)"
+    },
+    "itemLabel": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "Srednjovjekovna groblja sa stećcima"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Србија"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "група"
+    },
+    "itemDescription": {
+      "xml:lang": "hr",
+      "type": "literal",
+      "value": "mjesto svjetske baštine Jugoistočne Europe"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Ste%C4%87ci_(svjetska_ba%C5%A1tina)"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43953480"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.974861 43.728834)"
+    },
+    "itemLabel": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "Nekropola Kaursko groblje u Vrbljanima"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    }
+  },
+  {
+    "item": {
+      "type": "uri",
+      "value": "http://www.wikidata.org/entity/Q43951677"
+    },
+    "coord": {
+      "datatype": "http://www.opengis.net/ont/geosparql#wktLiteral",
+      "type": "literal",
+      "value": "Point(17.923197 43.092559)"
+    },
+    "itemLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Радимља"
+    },
+    "countryLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "Босна и Херцеговина"
+    },
+    "typeLabel": {
+      "xml:lang": "sr",
+      "type": "literal",
+      "value": "некропола"
+    },
+    "itemDescription": {
+      "xml:lang": "bs",
+      "type": "literal",
+      "value": "nekropola"
+    },
+    "articleEn": {
+      "type": "uri",
+      "value": "https://en.wikipedia.org/wiki/Ste%C4%87ak_necropolis_Radimlja"
+    },
+    "articleSr": {
+      "type": "uri",
+      "value": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%B8%D0%BC%D1%99%D0%B0_(%D0%BD%D0%B5%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0)"
+    },
+    "articleSh": {
+      "type": "uri",
+      "value": "https://sh.wikipedia.org/wiki/Radimlja"
+    }
+  }
+]

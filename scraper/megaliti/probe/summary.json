@@ -1,0 +1,389 @@
+{
+  "arcgis_layers": {
+    "status": 200,
+    "layers": [
+      {
+        "id": 17,
+        "name": "Karta_2_groblja",
+        "geometryType": "esriGeometryPoint",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "br"
+        ]
+      },
+      {
+        "id": 18,
+        "name": "Karta_3_groblja",
+        "geometryType": "esriGeometryPoint",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "br"
+        ]
+      },
+      {
+        "id": 19,
+        "name": "Karta_4_Groblja",
+        "geometryType": "esriGeometryPoint",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "br"
+        ]
+      },
+      {
+        "id": 12,
+        "name": "naselja_groblja",
+        "geometryType": "esriGeometryPolygon",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "Shape__Area",
+          "Shape__Length"
+        ]
+      },
+      {
+        "id": 15,
+        "name": "Karta_dva_naselja",
+        "geometryType": "esriGeometryPolygon",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "Shape__Area",
+          "Shape__Length"
+        ]
+      },
+      {
+        "id": 14,
+        "name": "Karta_3_naselja",
+        "geometryType": "esriGeometryPolygon",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "Shape__Area",
+          "Shape__Length"
+        ]
+      },
+      {
+        "id": 16,
+        "name": "Karta_4_naselja",
+        "geometryType": "esriGeometryPolygon",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "Shape__Area",
+          "Shape__Length"
+        ]
+      },
+      {
+        "id": 13,
+        "name": "KO_RGZ",
+        "geometryType": "esriGeometryPolygon",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "објек",
+          "кат_о",
+          "кат__",
+          "кат__1",
+          "кат__12",
+          "општи",
+          "рап_ш",
+          "st_area_sh",
+          "st_length_",
+          "Shape__Area",
+          "Shape__Length"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "glavne_pritoke",
+        "geometryType": "esriGeometryPolyline",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "Naziv",
+          "Dužina",
+          "Reka",
+          "povrsina",
+          "Shape__Length"
+        ]
+      },
+      {
+        "id": 6,
+        "name": "Колубара",
+        "geometryType": "esriGeometryPolyline",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "name",
+          "Dužina",
+          "Shape__Length"
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Љиг",
+        "geometryType": "esriGeometryPolyline",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "Reka",
+          "Dužina",
+          "Shape__Length"
+        ]
+      },
+      {
+        "id": 0,
+        "name": "Sliv reke Ljig",
+        "geometryType": "esriGeometryPolygon",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "Id",
+          "Name",
+          "Area",
+          "Shape__Area",
+          "Shape__Length"
+        ]
+      },
+      {
+        "id": 11,
+        "name": "JLS",
+        "geometryType": "esriGeometryPolygon",
+        "copyrightText": "",
+        "maxRecordCount": 2000,
+        "fields": [
+          "OBJECTID",
+          "opstina_ma",
+          "opstina_im",
+          "okrug_sifr",
+          "grad_matic",
+          "tipo",
+          "Shape__Area",
+          "Shape__Length"
+        ]
+      }
+    ]
+  },
+  "arcgis_count": {
+    "status": 200,
+    "data": {
+      "count": 1
+    }
+  },
+  "nekropola_ba": {
+    "status": 200,
+    "finalUrl": "https://www.nekropola.ba/bs",
+    "length": 25214,
+    "interestingUrls": [
+      "/assets/application-e4b9c9b7d50b3e43ee20a65066f3ef869dbc35a0a9786928e2e8a6ef3cf358df.js",
+      "javascript:void(0)",
+      "/bs/sta-su-to-stecci",
+      "/bs/grobovi-ispod-stecaka",
+      "/bs/oblici-stecaka",
+      "/bs/epitafi-na-steccima",
+      "/bs/stecci-u-umjetnosti",
+      "/bs/map",
+      "/bs/prijavi-nekropolu",
+      "https://platforma.nekropola.ba/",
+      "/assets/location-section-map-399745894a08270d49dfcac955fb15baadd82fbc5f4009bd6f6da7cdf436cdc6.svg",
+      "/assets/smooth_scroll-1151170d5d3b29b922c6686aec7447c3ed6d493a84a795d754a7f944205d437b.js"
+    ]
+  },
+  "stecakmap_info": {
+    "status": 200,
+    "finalUrl": "https://stecakmap.info/",
+    "length": 174083,
+    "interestingUrls": [
+      "//fonts.googleapis.com",
+      "https://stecakmap.info/feed/",
+      "https://stecakmap.info/comments/feed/",
+      "https://stecakmap.info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstecakmap.info%2F",
+      "https://stecakmap.info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstecakmap.info%2F&#038;format=xml",
+      "https://stecakmap.info/wp-content/plugins/bricksforge/assets/css/style.css?ver=1792529605",
+      "https://stecakmap.info/wp-content/themes/bricks/assets/css/frontend-layer.min.css?ver=1795113015",
+      "https://stecakmap.info/wp-content/themes/bricks/assets/css/libs/font-awesome-6-brands-layer.min.css?ver=1795113015",
+      "https://stecakmap.info/wp-content/themes/bricks/assets/css/libs/ionicons-layer.min.css?ver=1795113015",
+      "https://stecakmap.info/wp-content/themes/bricks/assets/css/libs/themify-icons-layer.min.css?ver=1795113015",
+      "https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&#038;display=swap&#038;family=Source+Sans+3:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&#038;display=swap",
+      "https://stecakmap.info/wp-content/uploads/core-framework/css/core_framework.css?ver=1786689015",
+      "https://stecakmap.info/wp-json/",
+      "https://stecakmap.info/wp-json/wp/v2/pages/138808",
+      "https://stecakmap.info/xmlrpc.php?rsd",
+      "https://stecakmap.info/",
+      "https://stecakmap.info",
+      "https://stecakmap.info/wp-content/uploads/2025/11/stecakmap-logo.svg",
+      "https://stecakmap.info/karta/",
+      "https://stecakmap.info/dodaj-nekropolu/",
+      "https://stecakmap.info/o-projektu/",
+      "https://stecakmap.info/wp-content/uploads/2025/11/hero-stecak-1024x510.png",
+      "https://stecakmap.info/nekropola/grcko-groblje-zabljak/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-08-1024x683.jpg",
+      "https://stecakmap.info/nekropola/mramorje-gornja-ljubogosta/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/mramorje-gornja-ljubogosta/mramorje-gornja-ljubogosta-14-1024x768.jpg",
+      "https://stecakmap.info/nekropola/boskailov-harem-donje-hodovo/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/boskailov-harem-donje-hodovo/boskailov-harem-donje-hodovo-01-1024x683.jpg",
+      "https://stecakmap.info/nekropola/bogodol/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/bogodol/bogodol-01-1024x683.jpg",
+      "https://stecakmap.info/nekropola/he-salakovac/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/he-salakovac/he-salakovac-01-1024x683.jpg",
+      "https://stecakmap.info/nekropola/vlasko-groblje-lukomir-2/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/vlasko-groblje-lukomir-2/vlasko-groblje-lukomir-2-01.jpg",
+      "https://stecakmap.info/nekropola/kuti-livac/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/kuti-livac/kuti-livac-01-1024x683.jpg",
+      "https://stecakmap.info/nekropola/medojevici/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/medojevici/medojevici-01-1024x768.jpg",
+      "https://stecakmap.info/nekropola/grabenice/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/grabenice/grabenice-01-1024x576.jpg",
+      "https://stecakmap.info/nekropola/kiseljak-gradski-park/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/kiseljak-gradski-park/kiseljak-gradski-park-01-1024x683.jpg",
+      "https://stecakmap.info/nekropola/osnovna-skola-kiseljak/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/osnovna-skola-kiseljak/osnovna-skola-kiseljak-01-1024x683.jpg",
+      "https://stecakmap.info/nekropola/grebnice-govedovici/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/grebnice-govedovici/grebnice-govedovici-01-1024x768.jpg",
+      "https://stecakmap.info/nekropola/delijas/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/delijas/delijas-01-1024x768.jpg",
+      "https://stecakmap.info/nekropola/bozur/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/bozur/bozur-01-1024x682.jpg",
+      "https://stecakmap.info/nekropola/cetoselje-trnovo/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/cetoselje-trnovo/cetoselje-trnovo-01-1024x683.jpg",
+      "https://stecakmap.info/nekropola/gaj-grcko-groblje-baletice/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/gaj-grcko-groblje-baletice/gaj-grcko-groblje-baletice-01-768x1024.jpg",
+      "https://stecakmap.info/page/2/",
+      "https://stecakmap.info/page/3/",
+      "https://stecakmap.info/page/4/",
+      "https://stecakmap.info/page/5/",
+      "https://stecakmap.info/page/6/",
+      "https://stecakmap.info/page/16/"
+    ]
+  },
+  "stecci_stone_eu": {
+    "status": 200,
+    "finalUrl": "https://www.stecci-stone.eu/",
+    "length": 53970,
+    "interestingUrls": [
+      "https://www.stecci-stone.eu/",
+      "https://www.stecci-stone.eu/sl/",
+      "https://www.stecci-stone.eu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stecci-stone.eu%2F&#038;lang=en",
+      "https://www.stecci-stone.eu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stecci-stone.eu%2F&#038;format=xml&#038;lang=en",
+      "https://www.stecci-stone.eu/wp-content/litespeed/css/d48d998714c4038d936888839082b95d.css?ver=79fb6",
+      "https://www.stecci-stone.eu/wp-content/uploads/2025/06/cropped-Artboard-1-32x32.png",
+      "https://www.stecci-stone.eu/wp-content/uploads/2025/06/cropped-Artboard-1-192x192.png",
+      "https://www.stecci-stone.eu/wp-content/uploads/2025/06/cropped-Artboard-1-180x180.png",
+      "https://www.stecci-stone.eu",
+      "data:image/gif;base64,R0lGODdhAQABAPAAAMPDwwAAACwAAAAAAQABAAACAkQBADs=",
+      "https://www.stecci-stone.eu/wp-content/uploads/2024/12/Stone_logo.svg",
+      "https://www.stecci-stone.eu/stecci/",
+      "https://www.stecci-stone.eu/about-project/",
+      "https://www.stecci-stone.eu/wp1/",
+      "https://www.stecci-stone.eu/wp2/",
+      "https://www.stecci-stone.eu/wp3/",
+      "https://www.stecci-stone.eu/wp4/",
+      "https://www.stecci-stone.eu/wp5/",
+      "https://www.stecci-stone.eu/approach/",
+      "https://www.stecci-stone.eu/disciplines-and-methods/",
+      "https://www.stecci-stone.eu/stecci-bibliography/",
+      "https://www.stecci-stone.eu/sites/",
+      "https://www.stecci-stone.eu/core-team/",
+      "https://www.stecci-stone.eu/collaborators/",
+      "https://www.stecci-stone.eu/advisory-board/",
+      "https://www.stecci-stone.eu/laboratories/",
+      "https://www.stecci-stone.eu/departments/",
+      "https://www.stecci-stone.eu/wp-content/uploads/2024/12/LOGO_ERC-FLAG_EU.svg",
+      "https://unpkg.com/gsap@3.12.2/dist/gsap.min.js",
+      "https://unpkg.com/gsap@3.12.2/dist/ScrollTrigger.min.js",
+      "https://www.stecci-stone.eu/wp-content/litespeed/js/7eed59e95843a44e3ee057150878b103.js?ver=79fb6"
+    ]
+  },
+  "balkanmegaliths": {
+    "status": 200,
+    "finalUrl": "https://www.balkanmegaliths.bgjourney.com/",
+    "length": 7193,
+    "interestingUrls": [
+      "Scripts/AC_RunActiveContent.js",
+      "Bulgaria/Dolmeni/Geology/geological_map.html"
+    ]
+  },
+  "balkanmegaliths_bg": {
+    "status": 404,
+    "url": "https://www.balkanmegaliths.bgjourney.com/Bulgaria/Bulgaria.html"
+  },
+  "ran_cimec": {
+    "status": 200,
+    "finalUrl": "https://ran.cimec.ro/",
+    "length": 129908,
+    "interestingUrls": [
+      "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.6.1/font/bootstrap-icons.css",
+      "Functii/FunctiiJava.js",
+      "slimbox/js/mootools.js",
+      "slimbox/js/slimboxRANRO.js",
+      "https://code.jquery.com/jquery-1.12.4.js",
+      "sel.asp?descript=orsova-municipiul-orsova-mehedinti-castrul-roman-dierna-de-la-orsova-cod-sit-ran-110072.03",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=110072.03",
+      "sel.asp?descript=oveselu-maciuca-valcea-situl-arheologic-de-la-oveselu-valea-baesei-cod-sit-ran-171110.01",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=171110.01",
+      "sel.asp?descript=dobrusa-stefanesti-valcea-situl-arheologic-de-la-stefanesti-cod-sit-ran-173775.03",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=173775.03",
+      "sel.asp?descript=orsova-municipiul-orsova-mehedinti-asezarea-de-la-orsova-dealu-bacanu-cod-sit-ran-110072.02",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=110072.02",
+      "sel.asp?descript=binis-doclin-caras-severin-situl-arheologic-de-la-binis-cod-sit-ran-52678.04",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=52678.04",
+      "sel.asp?descript=marga-marga-caras-severin-castrul-roman-de-la-marga-cod-sit-ran-53229.03",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=53229.03",
+      "sel.asp?descript=bucuresti-municipiul-bucuresti-bucuresti-biserica-sfantul-nicolae-din-bucuresti-jitnita-cod-sit-ran-179132.252",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=179132.252",
+      "sel.asp?descript=podu-brosteni-oras-costesti-arges-drumul-de-la-cerbu-padurea-parvu-rosu-cod-sit-ran-13711.01",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=13711.01",
+      "sel.asp?descript=horezu-oras-horezu-valcea-biserica-cu-hramul--duminica-tuturor-sfintilor--de-la-horezu-cod-sit-ran-168050.03",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=168050.03",
+      "sel.asp?descript=rosia-rosia-bihor-asezarea-rupestra-de-la-rosia-pestera-vacii-cod-sit-ran-30853.02",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=30853.02",
+      "sel.asp?descript=varciorog-varciorog-bihor-asezarea-rupestra-de-la-varciorog-pestera-osoi-cod-sit-ran-32107.02",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=32107.02",
+      "sel.asp?descript=varciorog-varciorog-bihor-biserica-de-lemn-sfintii-arhangheli-de-la-varciorog-cod-sit-ran-32107.01",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=32107.01",
+      "sel.asp?descript=magura-pietroasa-bihor-asezarea-rupestra-de-la-magura-pestera-coliboaia-cod-sit-ran-30390.01",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=30390.01",
+      "sel.asp?descript=romanii-de-jos-oras-horezu-valcea-biserica-cu-hramul--sfintii-ingeri--de-la-romanii-de-jos-cod-sit-ran-168087.05",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=168087.05",
+      "sel.asp?descript=creaca-creaca-salaj-turnul-roman-de-la-creaca-varful-cigleanului-cod-sit-ran-140681.03",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=140681.03",
+      "sel.asp?descript=brebi-creaca-salaj-turnul-de-epoca-romana-de-la-brebi-dealul-mare-cod-sit-ran-140707.05",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=140707.05",
+      "sel.asp?descript=brebi-creaca-salaj-turnul-de-epoca-romana-de-la-brebi-la-tau-valerii-cod-sit-ran-140707.06",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=140707.06",
+      "sel.asp?descript=huseni-crasna-salaj-tumulul-de-epoca-necunoscuta-de-la-huseni-tumulul-nr.-4-cod-sit-ran-140645.08",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=140645.08",
+      "sel.asp?descript=huseni-crasna-salaj-tumulul-de-epoca-necunoscuta-de-la-huseni-tumulul-nr.-8-cod-sit-ran-140645.12",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=140645.12",
+      "sel.asp?descript=huseni-crasna-salaj-tumulul-de-epoca-necunoscuta-de-la-huseni-tumulul-nr.-15-cod-sit-ran-140645.19",
+      "https://map.cimec.ro/Mapserver?layer=ran&cod=140645.19",
+      "https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js",
+      "https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js",
+      "https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js",
+      "js/Scroll.js"
+    ]
+  },
+  "megalithic_ro": {
+    "status": 404,
+    "url": "https://www.megalithic.co.uk/countries.php?country=Romania"
+  },
+  "megalithic_hu": {
+    "status": 404,
+    "url": "https://www.megalithic.co.uk/countries.php?country=Hungary"
+  }
+}

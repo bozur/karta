@@ -1,0 +1,496 @@
+{
+  "arcgis_root": [
+    {
+      "name": "BioRiderMap1_WFL1",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/BioRiderMap1_WFL1/FeatureServer"
+    },
+    {
+      "name": "BioRiderMap2_WFL1",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/BioRiderMap2_WFL1/FeatureServer"
+    },
+    {
+      "name": "BioRiderMap3_WFL1",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/BioRiderMap3_WFL1/FeatureServer"
+    },
+    {
+      "name": "BioRiderMap4_WFL1",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/BioRiderMap4_WFL1/FeatureServer"
+    },
+    {
+      "name": "BioRiderMap5_WFL1",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/BioRiderMap5_WFL1/FeatureServer"
+    },
+    {
+      "name": "Evidentirane_nekropole",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/Evidentirane_nekropole/FeatureServer"
+    },
+    {
+      "name": "Izvor_ušće",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/Izvor_ušće/FeatureServer"
+    },
+    {
+      "name": "JLS_river_basin",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/JLS_river_basin/FeatureServer"
+    },
+    {
+      "name": "Lokaliteti_nekropola_WFL1",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/Lokaliteti_nekropola_WFL1/FeatureServer"
+    },
+    {
+      "name": "Madjarska_groblja",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/Madjarska_groblja/FeatureServer"
+    },
+    {
+      "name": "Nekropole_WFL1",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/Nekropole_WFL1/FeatureServer"
+    },
+    {
+      "name": "River_Ljig_Basin_WFL1",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/River_Ljig_Basin_WFL1/FeatureServer"
+    },
+    {
+      "name": "Sliv_Ljiga_vodotoci",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/Sliv_Ljiga_vodotoci/FeatureServer"
+    },
+    {
+      "name": "SubBasins_of_the_Ljig_River",
+      "type": "FeatureServer",
+      "url": "https://services6.arcgis.com/whyzrfIKscDGIbPm/ArcGIS/rest/services/SubBasins_of_the_Ljig_River/FeatureServer"
+    }
+  ],
+  "arcgis_l17": {
+    "count": 11,
+    "sample": [
+      {
+        "type": "Feature",
+        "id": 1,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            20.430000028659,
+            44.1252559996654
+          ]
+        },
+        "properties": {
+          "OBJECTID": 1,
+          "br": "1"
+        }
+      },
+      {
+        "type": "Feature",
+        "id": 2,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            20.2460000301796,
+            44.2175859990144
+          ]
+        },
+        "properties": {
+          "OBJECTID": 2,
+          "br": "20"
+        }
+      }
+    ]
+  },
+  "arcgis_l18": {
+    "count": 10,
+    "sample": [
+      {
+        "type": "Feature",
+        "id": 1,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            20.1840000301532,
+            44.3483359995859
+          ]
+        },
+        "properties": {
+          "OBJECTID": 1,
+          "br": "89"
+        }
+      },
+      {
+        "type": "Feature",
+        "id": 2,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            20.242000029283,
+            44.2477729995658
+          ]
+        },
+        "properties": {
+          "OBJECTID": 2,
+          "br": "36"
+        }
+      }
+    ]
+  },
+  "arcgis_l19": {
+    "count": 73,
+    "sample": [
+      {
+        "type": "Feature",
+        "id": 1,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            20.287000029409,
+            44.2852809991892
+          ]
+        },
+        "properties": {
+          "OBJECTID": 1,
+          "br": "77"
+        }
+      },
+      {
+        "type": "Feature",
+        "id": 2,
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            20.2580000294412,
+            44.3207059997138
+          ]
+        },
+        "properties": {
+          "OBJECTID": 2,
+          "br": "78"
+        }
+      }
+    ]
+  },
+  "nekropola_map": {
+    "status": 200,
+    "len": 53340,
+    "urls": [
+      "https://platforma.nekropola.ba/",
+      "https://maps.googleapis.com/maps/api/js?key=AIzaSyC9xWim5KdpFLV23Hdfp1ERNLC07jOgQMw&amp;callback=initMap"
+    ],
+    "scripts": [
+      "<script src=\"/assets/application-e4b9c9b7d50b3e43ee20a65066f3ef869dbc35a0a9786928e2e8a6ef3cf358df.js\"",
+      "<script src=\"/assets/gmap/markercluster-b07d2942a0e2bc696cb791ea81d2faf48731f5df338ef474455767d255e8016a.js\"",
+      "<script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-149492456-1\""
+    ]
+  },
+  "nekropola_platforma": {
+    "status": 200,
+    "len": 1268,
+    "urls": [
+      "https://fonts.googleapis.com/icon?family=Material+Icons",
+      "https://fonts.googleapis.com/css?family=Roboto:300,400,500"
+    ],
+    "scripts": [
+      "<script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-149492456-1\"",
+      "<script src=\"runtime.9dcafbbbc4cedd124b59.js\"",
+      "<script src=\"polyfills-es5.c1ed0a4922bf43fa72ad.js\"",
+      "<script src=\"polyfills.435dc5b7abd65b257183.js\"",
+      "<script src=\"main.62eae6f5e2f90d0a32da.js\""
+    ]
+  },
+  "stecakmap_karta": {
+    "status": 200,
+    "len": 501469,
+    "urls": [
+      "https://stecakmap.info/feed/",
+      "https://stecakmap.info/comments/feed/",
+      "https://stecakmap.info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstecakmap.info%2Fkarta%2F",
+      "https://stecakmap.info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstecakmap.info%2Fkarta%2F&#038;format=xml",
+      "https://stecakmap.info/wp-content/plugins/bricksforge/assets/css/style.css?ver=1792529605",
+      "https://stecakmap.info/wp-content/themes/bricks/assets/css/frontend-layer.min.css?ver=1795113015",
+      "https://stecakmap.info/wp-content/themes/bricks/assets/css/libs/font-awesome-6-brands-layer.min.css?ver=1795113015",
+      "https://stecakmap.info/wp-content/themes/bricks/assets/css/libs/photoswipe.min.css?ver=1795113015",
+      "https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&#038;display=swap&#038;family=Source+Sans+3:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&#038;display=swap",
+      "https://stecakmap.info/wp-content/uploads/core-framework/css/core_framework.css?ver=1786689015",
+      "https://api.w.org/",
+      "https://stecakmap.info/wp-json/",
+      "https://stecakmap.info/wp-json/wp/v2/pages/140593",
+      "https://stecakmap.info/xmlrpc.php?rsd",
+      "https://stecakmap.info/karta/",
+      "https://stecakmap.info/?p=140593",
+      "https://stecakmap.info",
+      "https://stecakmap.info/wp-content/uploads/2025/11/stecakmap-logo.svg",
+      "https://stecakmap.info/dodaj-nekropolu/",
+      "https://stecakmap.info/o-projektu/",
+      "https://stecakmap.info/wp-content/uploads/2025/11/stecakmap-logo-2.svg",
+      "https://stecakmap.info/wp-content/uploads/2025/12/fondacija-logo.svg",
+      "https://stecakmap.info/wp-content/uploads/2025/12/wbf-logo.svg",
+      "https://stecakmap.info/wp-content/uploads/2025/12/eu.svg",
+      "https://www.facebook.com/stecak.map",
+      "https://www.instagram.com/stecak.map/",
+      "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-08-300x200.jpg",
+      "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-08-1024x683.jpg",
+      "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-08-768x512.jpg",
+      "https://stecakmap.info/wp-content/uploads/nekropole/grcko-groblje-zabljak/grcko-groblje-zabljak-08.jpg"
+    ],
+    "scripts": [
+      "<script id=\"bricks-scripts-js\" src=\"https://stecakmap.info/wp-content/themes/bricks/assets/js/bricks.min.js?ver=1795113017\"",
+      "<script id=\"bricks-photoswipe-js\" defer=\"defer\" src=\"https://stecakmap.info/wp-content/themes/bricks/assets/js/libs/photoswipe.umd.min.js?ver=5.4.4\"",
+      "<script id=\"bricks-photoswipe-lightbox-js\" src=\"https://stecakmap.info/wp-content/themes/bricks/assets/js/libs/photoswipe-lightbox.umd.min.js?ver=5.4.4\"",
+      "<script id=\"bricks-map-js\" src=\"https://stecakmap.info/wp-content/themes/bricks/assets/js/elements/map.min.js?ver=1795113017\"",
+      "<script id=\"bricks-google-maps-js\" src=\"https://maps.googleapis.com/maps/api/js?callback=bricksMap&#038;loading=async&#038;key=AIzaSyBp3HN3ZV30ibIA1kXJiAW7Oto7M_XjZEQ\""
+    ]
+  },
+  "stecakmap_wp_types": [
+    "post",
+    "page",
+    "attachment",
+    "nav_menu_item",
+    "wp_block",
+    "wp_template",
+    "wp_template_part",
+    "wp_global_styles",
+    "wp_navigation",
+    "wp_font_family",
+    "wp_font_face",
+    "nekropola",
+    "jp_act_log_event",
+    "wp_knowledge"
+  ],
+  "stecakmap_wp_root": {
+    "namespaces": [
+      "wp/v2",
+      "oembed/1.0",
+      "acpt/v1",
+      "jetpack/v4",
+      "wpcom/v2",
+      "litespeed/v1",
+      "litespeed/v3",
+      "jetpack/v4/stats-app",
+      "core-framework/v2",
+      "bricks/v1",
+      "bricksforge/v1",
+      "jetpack-boost/v1",
+      "my-jetpack/v1",
+      "jetpack/v4/explat",
+      "code-snippets/v1",
+      "wpcom/v3",
+      "wp-site-health/v1",
+      "wp-block-editor/v1",
+      "wp-abilities/v1"
+    ],
+    "routesCount": 566,
+    "customRoutes": [
+      "/acpt/v1",
+      "/acpt/v1/license/deactivate",
+      "/acpt/v1/schema",
+      "/acpt/v1/(?P<slug>[a-zA-Z0-9-_]+)/filter/query",
+      "/acpt/v1/cpt",
+      "/acpt/v1/cpt/(?P<slug>[a-zA-Z0-9_\\-]+)",
+      "/acpt/v1/option-page",
+      "/acpt/v1/option-page/(?P<slug>[a-zA-Z0-9_\\-]+)",
+      "/acpt/v1/taxonomy",
+      "/acpt/v1/taxonomy/(?P<slug>[a-zA-Z0-9_\\-]+)",
+      "/acpt/v1/taxonomy/assoc/(?P<slug>[a-zA-Z0-9_\\-]+)/(?P<cpt>[a-zA-Z0-9_\\-]+)",
+      "/acpt/v1/meta",
+      "/acpt/v1/meta/(?P<id>[a-zA-Z0-9_\\-]+)",
+      "/jetpack/v4/site/backup/undo-event",
+      "/jetpack/v4/site/backup/preflight",
+      "/jetpack/v4/site/cache/flush",
+      "/wpcom/v2/sharing-likes/(?P<feature>sharing|likes)/switch-to-block",
+      "/jetpack/v4/site/features",
+      "/jetpack/v4/site/products",
+      "/jetpack/v4/site/purchases",
+      "/jetpack/v4/site/benefits",
+      "/jetpack/v4/site/activity",
+      "/jetpack/v4/verify-site/(?P<service>[a-z\\-_]+)",
+      "/jetpack/v4/verify-site/(?P<service>[a-z\\-_]+)/(?<keyring_id>[0-9]+)",
+      "/jetpack/v4/sync/unlock",
+      "/jetpack/v4/sync/locks",
+      "/jetpack/v4/search/local-stats",
+      "/jetpack/v4/stats-app/sites/160474238/stats/(?P<resource>[\\-\\w]+)/(?P<resource_id>[\\d]+)",
+      "/jetpack/v4/stats-app/sites/160474238/stats/(?P<resource>[\\-\\w]+)",
+      "/jetpack/v4/stats-app/sites/160474238/posts/(?P<resource_id>[\\d]+)",
+      "/jetpack/v4/stats-app/sites/160474238/posts/(?P<resource_id>[\\d]+)/likes",
+      "/jetpack/v4/stats-app/sites/160474238/stats",
+      "/jetpack/v4/stats-app/sites/160474238/site-has-never-published-post",
+      "/jetpack/v4/stats-app/sites/160474238/posts",
+      "/jetpack/v4/stats-app/sites/160474238/subscribers/counts",
+      "/jetpack/v4/stats-app/sites/160474238/jetpack-stats/usage",
+      "/jetpack/v4/stats-app/sites/160474238/jetpack-stats/settings",
+      "/jetpack/v4/stats-app/sites/160474238/jetpack-stats/user-feedback",
+      "/jetpack/v4/stats-app/sites/160474238/wordads/earnings",
+      "/jetpack/v4/stats-app/sites/160474238/wordads/stats"
+    ]
+  },
+  "stecakmap_o_projektu": {
+    "status": 200,
+    "len": 49586,
+    "urls": [
+      "https://stecakmap.info/feed/",
+      "https://stecakmap.info/comments/feed/",
+      "https://stecakmap.info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstecakmap.info%2Fo-projektu%2F",
+      "https://stecakmap.info/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstecakmap.info%2Fo-projektu%2F&#038;format=xml",
+      "https://stecakmap.info/wp-content/plugins/bricksforge/assets/css/style.css?ver=1792529605",
+      "https://stecakmap.info/wp-content/themes/bricks/assets/css/frontend-layer.min.css?ver=1795113015",
+      "https://stecakmap.info/wp-content/themes/bricks/assets/css/libs/font-awesome-6-brands-layer.min.css?ver=1795113015",
+      "https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&#038;display=swap&#038;family=Source+Sans+3:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&#038;display=swap",
+      "https://stecakmap.info/wp-content/uploads/core-framework/css/core_framework.css?ver=1786689015",
+      "https://api.w.org/",
+      "https://stecakmap.info/wp-json/",
+      "https://stecakmap.info/wp-json/wp/v2/pages/141023",
+      "https://stecakmap.info/xmlrpc.php?rsd",
+      "https://stecakmap.info/o-projektu/",
+      "https://stecakmap.info/?p=141023",
+      "https://stecakmap.info",
+      "https://stecakmap.info/wp-content/uploads/2025/11/stecakmap-logo.svg",
+      "https://stecakmap.info/karta/",
+      "https://stecakmap.info/dodaj-nekropolu/",
+      "https://stecakmap.info/wp-content/uploads/2025/12/photo_2025-12-12-17.31.02-1024x768.jpeg",
+      "https://stecakmap.info/wp-content/uploads/2025/12/photo_2025-12-12-17.31.02-300x225.jpeg",
+      "https://stecakmap.info/wp-content/uploads/2025/12/photo_2025-12-12-17.31.02-768x576.jpeg",
+      "https://stecakmap.info/wp-content/uploads/2025/12/photo_2025-12-12-17.31.02.jpeg",
+      "https://stecakmap.info/wp-content/uploads/2025/11/stecakmap-logo-2.svg",
+      "https://stecakmap.info/wp-content/uploads/2025/12/fondacija-logo.svg",
+      "https://stecakmap.info/wp-content/uploads/2025/12/wbf-logo.svg",
+      "https://stecakmap.info/wp-content/uploads/2025/12/eu.svg",
+      "https://www.facebook.com/stecak.map",
+      "https://www.instagram.com/stecak.map/",
+      "https://stecakmap.info/wp-admin/admin-ajax.php"
+    ],
+    "scripts": [
+      "<script id=\"bricks-scripts-js\" src=\"https://stecakmap.info/wp-content/themes/bricks/assets/js/bricks.min.js?ver=1795113017\""
+    ]
+  },
+  "stecci_stone_sites": {
+    "status": 200,
+    "len": 63548,
+    "urls": [
+      "https://www.stecci-stone.eu/sites/",
+      "https://www.stecci-stone.eu/wp-content/uploads/2025/06/cropped-Artboard-1.png",
+      "https://www.stecci-stone.eu/#/schema/WebSite",
+      "https://www.stecci-stone.eu/",
+      "https://www.stecci-stone.eu/search/{search_term_string}/",
+      "https://www.stecci-stone.eu/#/schema/Organization",
+      "https://www.stecci-stone.eu/#/schema/BreadcrumbList",
+      "https://www.stecci-stone.eu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stecci-stone.eu%2Fsites%2F&#038;lang=en",
+      "https://www.stecci-stone.eu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.stecci-stone.eu%2Fsites%2F&#038;format=xml&#038;lang=en",
+      "https://www.stecci-stone.eu/wp-content/litespeed/css/bcf518029b9f779df02fc83ec40e6565.css?ver=79fb6",
+      "https://www.stecci-stone.eu/wp-includes/blocks/paragraph/style.min.css",
+      "https://www.stecci-stone.eu/wp-content/uploads/2025/06/cropped-Artboard-1-32x32.png",
+      "https://www.stecci-stone.eu/wp-content/uploads/2025/06/cropped-Artboard-1-192x192.png",
+      "https://www.stecci-stone.eu/wp-content/uploads/2025/06/cropped-Artboard-1-180x180.png",
+      "https://www.stecci-stone.eu/wp-content/uploads/2025/06/cropped-Artboard-1-270x270.png",
+      "https://www.stecci-stone.eu",
+      "https://www.stecci-stone.eu/wp-content/uploads/2024/12/Stone_logo.svg",
+      "https://www.stecci-stone.eu/stecci/",
+      "https://www.stecci-stone.eu/about-project/",
+      "https://www.stecci-stone.eu/wp1/",
+      "https://www.stecci-stone.eu/wp2/",
+      "https://www.stecci-stone.eu/wp3/",
+      "https://www.stecci-stone.eu/wp4/",
+      "https://www.stecci-stone.eu/wp5/",
+      "https://www.stecci-stone.eu/approach/",
+      "https://www.stecci-stone.eu/disciplines-and-methods/",
+      "https://www.stecci-stone.eu/stecci-bibliography/",
+      "https://www.stecci-stone.eu/core-team/",
+      "https://www.stecci-stone.eu/collaborators/",
+      "https://www.stecci-stone.eu/advisory-board/"
+    ],
+    "scripts": [
+      "<script id=\"google_gtagjs-js\" type=\"litespeed/javascript\" data-src=\"https://www.googletagmanager.com/gtag/js?id=GT-NFDFMZVX\"",
+      "<script type=\"litespeed/javascript\" data-src='https://unpkg.com/gsap@3.12.2/dist/gsap.min.js'",
+      "<script type=\"litespeed/javascript\" data-src='https://unpkg.com/gsap@3.12.2/dist/ScrollTrigger.min.js'",
+      "<script data-optimized=\"1\" type=\"litespeed/javascript\" data-src=\"https://www.stecci-stone.eu/wp-content/litespeed/js/3ff3f00fb30cfa75d2cfa43297b86ad4.js?ver=79fb6\""
+    ]
+  },
+  "stecci_stone_wp_types": [
+    "post",
+    "page",
+    "attachment",
+    "nav_menu_item",
+    "wp_block",
+    "wp_template",
+    "wp_template_part",
+    "wp_global_styles",
+    "wp_navigation",
+    "wp_font_family",
+    "wp_font_face"
+  ],
+  "stecci_stone_wp_root": {
+    "namespaces": [
+      "oembed/1.0",
+      "breakdance/v1",
+      "litespeed/v1",
+      "litespeed/v3",
+      "wordfence-login-security/v1",
+      "wordfence/v1",
+      "pll/v1",
+      "google-site-kit/v1",
+      "wp/v2",
+      "wp-site-health/v1",
+      "wp-block-editor/v1",
+      "wp-abilities/v1"
+    ],
+    "routesCount": 228,
+    "customRoutes": [
+      "/google-site-kit/v1",
+      "/google-site-kit/v1/core/site/data/setup-tag",
+      "/google-site-kit/v1/core/site/data/connection",
+      "/google-site-kit/v1/core/user/data/authentication",
+      "/google-site-kit/v1/core/user/data/disconnect",
+      "/google-site-kit/v1/core/user/data/get-token",
+      "/google-site-kit/v1/core/user/data/user-input-settings",
+      "/google-site-kit/v1/core/user/data/audience-settings",
+      "/google-site-kit/v1/core/user/data/conversion-reporting-settings",
+      "/google-site-kit/v1/core/user/data/email-reporting-settings",
+      "/google-site-kit/v1/core/user/data/email-reporting-next-report",
+      "/google-site-kit/v1/core/user/data/initial-setup-settings",
+      "/google-site-kit/v1/core/modules/data/list",
+      "/google-site-kit/v1/core/modules/data/activation",
+      "/google-site-kit/v1/core/modules/data/info",
+      "/google-site-kit/v1/core/modules/data/check-access",
+      "/google-site-kit/v1/modules/(?P<slug>[a-z0-9\\-]+)/data/notifications",
+      "/google-site-kit/v1/modules/(?P<slug>[a-z0-9\\-]+)/data/settings",
+      "/google-site-kit/v1/modules/(?P<slug>[a-z0-9\\-]+)/data/data-available",
+      "/google-site-kit/v1/modules/(?P<slug>[a-z0-9\\-]+)/data/(?P<datapoint>[a-z\\-]+)",
+      "/google-site-kit/v1/core/modules/data/recover-modules",
+      "/google-site-kit/v1/core/modules/data/sharing-settings",
+      "/google-site-kit/v1/core/intents/data/intent",
+      "/google-site-kit/v1/core/intents/data/complete-intent",
+      "/google-site-kit/v1/core/user/data/dismissed-items",
+      "/google-site-kit/v1/core/user/data/dismiss-item",
+      "/google-site-kit/v1/core/user/data/expirable-items",
+      "/google-site-kit/v1/core/user/data/set-expirable-item-timers",
+      "/google-site-kit/v1/core/user/data/permissions",
+      "/google-site-kit/v1/core/user/data/nonces",
+      "/google-site-kit/v1/core/user/data/survey-trigger",
+      "/google-site-kit/v1/core/user/data/survey-event",
+      "/google-site-kit/v1/core/user/data/survey-timeouts",
+      "/google-site-kit/v1/core/user/data/survey",
+      "/google-site-kit/v1/core/user/data/feedback",
+      "/google-site-kit/v1/core/site/data/reset",
+      "/google-site-kit/v1/core/site/data/reset-persistent",
+      "/google-site-kit/v1/core/site/data/developer-plugin",
+      "/google-site-kit/v1/core/user/data/tracking",
+      "/google-site-kit/v1/core/search/data/entity-search"
+    ]
+  },
+  "data_gov_rs": [],
+  "megalithic_countries": {
+    "status": 200,
+    "len": 42396,
+    "urls": [],
+    "scripts": [
+      "<script type=\"text/javascript\" async=\"false\" src=\"//monu.delivery/site/5/d/77cad7-4fae-4c82-a26d-800020c7825c.js\"",
+      "<script src=\"site_autocomplete.js?v=6\"",
+      "<script src=\"/vendor/bootstrap-5.2.3/bootstrap.bundle.min.js\""
+    ]
+  }
+}
