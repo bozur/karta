@@ -13,6 +13,38 @@
         background-color: #f0f0f0 !important;
     }
 
+    .theme-flag-controls {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        flex-shrink: 0;
+        margin-left: 8px;
+    }
+
+    .theme-flag-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 34px;
+        padding: 1px 4px;
+        border-radius: 4px;
+        cursor: pointer;
+        user-select: none;
+        font-size: 0.85rem;
+        line-height: 1.2;
+        letter-spacing: -1px;
+        transition: opacity 0.15s ease, background-color 0.15s ease;
+    }
+
+    .theme-flag-btn:hover {
+        background-color: rgba(0, 0, 0, 0.08);
+    }
+
+    .theme-flag-btn.level-0 {
+        opacity: 0.25;
+        filter: grayscale(1);
+    }
+
     .nt-section-box {
         border: 1px solid #e2e2e2;
         border-radius: 4px;
@@ -276,13 +308,16 @@
         </div>
     </div>
 
-    <!-- Zaključavanje Tema -->
+    <!-- Status i oznake tema (zaključavanje, aktuelnost, važnost) -->
     <div id="urednik_zakljucavanje_tema" class="mt-2" style="display: flex; align-items: center; gap: 10px;">
-        <span><strong>закључавање тема</strong><span class="bi bi-arrows-expand ml-2" data-toggle="collapse"
+        <span><strong>статус и ознаке тема</strong><span class="bi bi-arrows-expand ml-2" data-toggle="collapse"
                 data-target="#urednik_zakljucavanje_tema_podaci"></span></span>
     </div>
     <div id="urednik_zakljucavanje_tema_podaci" class="collapse" data-parent="#urednik_content">
         <div style="margin-top: 10px;">
+            <div style="font-size: 0.78rem; color: #6c757d; margin-bottom: 6px;">
+                Клик за промјену (0–2): 🔥 актуелност &nbsp;|&nbsp; 🙏 важност &nbsp;|&nbsp; 🔒 закључавање
+            </div>
             <div id="theme_lock_alerts" style="color: orange; margin-bottom: 10px;"></div>
             <div id="theme_lock_list" class="list-group list-group-flush" style="font-size: 0.9rem;">
                 <!-- Themes will be populated here -->

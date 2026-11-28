@@ -185,10 +185,10 @@ function loadTemeContent(valueSelected, isRestoring = false) {
 
 // Function to load themes from database into dropdown
 function loadThemesDropdown() {
-    fetch('/api/v2/themes')
+    fetch('/api/v2/themes', { cache: 'no-store' })
         .then(response => response.json())
         .then(data => {
-            const themes = data.themes;
+            const themes = data.themes || [];
             const select = $('#teme_izbor');
 
             // Remove all options except the first one
@@ -200,12 +200,20 @@ function loadThemesDropdown() {
                 const naziv = theme.naziv || theme.NAZIV;
                 const opis = theme.opis || theme.OPIS || "";
                 const zakljucano = theme.zakljucano === 1 || theme.zakljucano === true;
+                const vaznost = Math.max(0, Math.min(2, parseInt(theme.vaznost, 10) || 0));
+                const aktuelnost = Math.max(0, Math.min(2, parseInt(theme.aktuelnost, 10) || 0));
 
                 if (id && naziv) {
-                    const label = zakljucano ? `🔒 ${naziv}` : naziv;
-                    select.append(`<option value="${id}">${label}</option>`);
+                    const prefix = zakljucano ? '🔒 ' : '';
+                    const badges = [];
+                    if (aktuelnost > 0) badges.push('🔥'.repeat(aktuelnost));
+                    if (vaznost > 0) badges.push('🙏'.repeat(vaznost));
+                    const suffix = badges.length ? ' ' + badges.join(' ') : '';
+                    const label = `${prefix}${naziv}${suffix}`;
+
+                    select.append($('<option></option>').val(id).text(label));
                     // Store metadata
-                    window.temeMetadata[id] = { naziv: naziv, opis: opis, zakljucano: zakljucano };
+                    window.temeMetadata[id] = { naziv: naziv, opis: opis, zakljucano: zakljucano, vaznost: vaznost, aktuelnost: aktuelnost };
                 }
             });
 

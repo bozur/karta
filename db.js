@@ -260,6 +260,10 @@ const poolPromise = (async () => {
             END $$;
         `);
         await client.query(`
+            ALTER TABLE teme ADD COLUMN IF NOT EXISTS vaznost SMALLINT NOT NULL DEFAULT 0;
+            ALTER TABLE teme ADD COLUMN IF NOT EXISTS aktuelnost SMALLINT NOT NULL DEFAULT 0;
+        `);
+        await client.query(`
             SELECT setval(pg_get_serial_sequence('teme', 'id'), COALESCE((SELECT MAX(id) FROM teme), 1), true);
             SELECT setval(pg_get_serial_sequence('teme_opcije', 'id'), COALESCE((SELECT MAX(id) FROM teme_opcije), 1), true);
         `);

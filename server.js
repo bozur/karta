@@ -1180,7 +1180,7 @@ app.post('/api/comments/:id/downvote', async (req, res) => {
 app.get('/api/v2/themes', async (req, res) => {
     try {
         const pool = await poolPromise;
-        const result = await pool.request().query('SELECT id, naziv, opis, zakljucano FROM teme ORDER BY id');
+        const result = await pool.request().query('SELECT id, naziv, opis, zakljucano, COALESCE(vaznost, 0) AS vaznost, COALESCE(aktuelnost, 0) AS aktuelnost FROM teme ORDER BY id');
         console.log('Themes fetched:', result.recordset);
         res.json({ themes: result.recordset });
     } catch (err) {
@@ -4574,6 +4574,54 @@ app.post('/api/urednik/teme/toggle-lock', async (req, res) => {
     } catch (err) {
         console.error('Error toggling theme lock:', err);
         res.status(500).json({ error: 'Грешка при измјени статуса закључавања' });
+    }
+});
+
+// POST /api/urednik/teme/update-oznake (Update vaznost / aktuelnost flags 0-2)
+app.post('/api/urednik/teme/update-oznake', async (req, res) => {
+    try {
+        if (!req.session || !req.session.user) {
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
+            return res.status(403).json({ error: 'Немате дозволу' });
+        }
+
+        const { tema_id, vaznost, aktuelnost } = req.body;
+        if (!tema_id) {
+            return res.status(400).json({ error: 'ID теме је обавезан' });
+        }
+
+        const pool = await poolPromise;
+        const existing = await pool.request()
+            .input('tema_id', sql.Int, tema_id)
+            .query('SELECT COALESCE(vaznost, 0) AS vaznost, COALESCE(aktuelnost, 0) AS aktuelnost FROM teme WHERE id = @tema_id');
+
+        if (existing.recordset.length === 0) {
+            return res.status(404).json({ error: 'Тема није пронађена' });
+        }
+
+        const nextVaznost = (vaznost !== undefined && vaznost !== null)
+            ? Math.max(0, Math.min(2, parseInt(vaznost, 10) || 0))
+            : existing.recordset[0].vaznost;
+        const nextAktuelnost = (aktuelnost !== undefined && aktuelnost !== null)
+            ? Math.max(0, Math.min(2, parseInt(aktuelnost, 10) || 0))
+            : existing.recordset[0].aktuelnost;
+
+        await pool.request()
+            .input('tema_id', sql.Int, tema_id)
+            .input('vaznost', sql.Int, nextVaznost)
+            .input('aktuelnost', sql.Int, nextAktuelnost)
+            .query('UPDATE teme SET vaznost = @vaznost, aktuelnost = @aktuelnost WHERE id = @tema_id');
+
+        res.json({
+            success: true,
+            vaznost: nextVaznost,
+            aktuelnost: nextAktuelnost
+        });
+    } catch (err) {
+        console.error('Error updating theme flags:', err);
+        res.status(500).json({ error: 'Грешка при измјени ознака теме' });
     }
 });
 

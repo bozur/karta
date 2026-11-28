@@ -1219,28 +1219,105 @@ function loadThemesForLocking() {
         });
 }
 
+function renderThemeFlagButton(btn, field, level) {
+    const lvl = Math.max(0, Math.min(2, parseInt(level, 10) || 0));
+    const icon = field === 'aktuelnost' ? '🔥' : '🙏';
+    const label = field === 'aktuelnost' ? 'актуелност' : 'важност';
+    btn.attr('data-level', String(lvl));
+    btn.toggleClass('level-0', lvl === 0);
+    btn.text(lvl === 0 ? icon : icon.repeat(lvl));
+    btn.attr('title', `${label}: ${lvl}/2 (клик за промјену)`);
+}
+
 function displayThemesForLocking(themes) {
     const listDiv = $('#theme_lock_list');
     listDiv.empty();
 
     themes.forEach(theme => {
         const isLocked = theme.zakljucano === 1 || theme.zakljucano === true;
+        const aktuelnost = Math.max(0, Math.min(2, parseInt(theme.aktuelnost, 10) || 0));
+        const vaznost = Math.max(0, Math.min(2, parseInt(theme.vaznost, 10) || 0));
         const iconClass = isLocked ? 'bi-lock-fill text-danger' : 'bi-unlock-fill text-success';
         const titleText = isLocked ? 'откључај' : 'закључај';
 
-        const item = $(`
-            <div class="list-group-item d-flex justify-content-between align-items-center theme-lock-row" style="padding: 2px 8px; line-height: 1.2; border: none; background: transparent;">
-                <span style="font-size: 0.85rem;">${theme.naziv}</span>
-                <i class="bi ${iconClass} btn-toggle-lock" data-id="${theme.id}" style="font-size: 0.95rem; line-height: 1; cursor: pointer;" title="${titleText}"></i>
-            </div>
-        `);
+        const item = $('<div class="list-group-item d-flex justify-content-between align-items-center theme-lock-row"></div>')
+            .css({ padding: '3px 8px', lineHeight: '1.2', border: 'none', background: 'transparent' });
 
-        item.find('.btn-toggle-lock').on('click', function () {
+        const nameSpan = $('<span></span>')
+            .css({ fontSize: '0.85rem', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' })
+            .text(theme.naziv);
+
+        const controls = $('<span class="theme-flag-controls"></span>');
+
+        const aktBtn = $('<span class="theme-flag-btn btn-cycle-aktuelnost"></span>').attr('data-id', theme.id);
+        renderThemeFlagButton(aktBtn, 'aktuelnost', aktuelnost);
+
+        const vazBtn = $('<span class="theme-flag-btn btn-cycle-vaznost"></span>').attr('data-id', theme.id);
+        renderThemeFlagButton(vazBtn, 'vaznost', vaznost);
+
+        const lockIcon = $(`<i class="bi ${iconClass} btn-toggle-lock"></i>`)
+            .attr('data-id', theme.id)
+            .attr('title', titleText)
+            .css({ fontSize: '0.95rem', lineHeight: '1', cursor: 'pointer', marginLeft: '2px' });
+
+        aktBtn.on('click', function () {
+            cycleThemeFlag(theme.id, 'aktuelnost', $(this));
+        });
+
+        vazBtn.on('click', function () {
+            cycleThemeFlag(theme.id, 'vaznost', $(this));
+        });
+
+        lockIcon.on('click', function () {
             toggleThemeLock(theme.id, $(this));
         });
 
+        controls.append(aktBtn, vazBtn, lockIcon);
+        item.append(nameSpan, controls);
         listDiv.append(item);
     });
+}
+
+async function cycleThemeFlag(temaId, field, btn) {
+    const alertsDiv = $('#theme_lock_alerts');
+    alertsDiv.hide().text('');
+
+    const currentLevel = parseInt(btn.attr('data-level'), 10) || 0;
+    const nextLevel = (currentLevel + 1) % 3;
+
+    btn.css('pointer-events', 'none').css('opacity', '0.5');
+
+    try {
+        const payload = { tema_id: temaId };
+        payload[field] = nextLevel;
+
+        const response = await fetch('/api/urednik/teme/update-oznake', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+
+        const data = await response.json();
+        if (response.ok && data.success) {
+            renderThemeFlagButton(btn, field, data[field]);
+
+            if (window.temeMetadata && window.temeMetadata[temaId]) {
+                window.temeMetadata[temaId].vaznost = data.vaznost;
+                window.temeMetadata[temaId].aktuelnost = data.aktuelnost;
+            }
+
+            if (typeof loadThemesDropdown === 'function') {
+                loadThemesDropdown();
+            }
+        } else {
+            alertsDiv.text(data.error || 'Грешка при измјени ознаке.').show();
+        }
+    } catch (error) {
+        console.error('Error updating theme flag:', error);
+        alertsDiv.text('Грешка на серверу.').show();
+    } finally {
+        btn.css('pointer-events', 'auto').css('opacity', '');
+    }
 }
 
 async function toggleThemeLock(temaId, icon) {
