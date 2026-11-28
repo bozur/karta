@@ -104,7 +104,8 @@ function loadTemeContent(valueSelected, isRestoring = false) {
             }
         }
         clearInsertRows();
-        $('#teme_dogadjaji_podaci').hide();
+        $('#teme_dogadjaji_podaci').collapse('hide');
+        $('#teme_dogadjaji_results').hide();
         $('#teme_objasnjenje_content').text("тема није изабрана");
 
         // Clear dropdown options
@@ -491,8 +492,6 @@ function searchDogadjajiForTeme(od, doDate) {
                 window.temeState.dogadjajiResults = data.results;
 
                 displayDogadjajiResults(data.results);
-                // Use Bootstrap collapse method instead of show() to avoid breaking toggle
-                $('#teme_dogadjaji_podaci').collapse('show');
             } else {
                 if (typeof window.temeState !== 'undefined') window.temeState.dogadjajiResults = null;
                 $('#teme_dogadjaji_results').hide();
@@ -526,9 +525,9 @@ function displayDogadjajiResults(results) {
 
             resultsBody.append(`
                 <tr style="cursor: pointer;" onclick="viewDogadjajFromTeme(${result.id})">
-                    <td style="padding: 5px; width: 60px;">${result.id}</td>
-                    <td style="padding: 5px;">${result.opis || ''}</td>
-                    <td style="padding: 5px; width: 30px; text-align: center;">${locationIcon}</td>
+                    <td style="padding: 5px 8px 5px 5px; width: 1%; white-space: nowrap; vertical-align: top;">${result.id}</td>
+                    <td style="padding: 5px; vertical-align: top;">${result.opis || ''}</td>
+                    <td style="padding: 5px; width: 1%; white-space: nowrap; text-align: center; vertical-align: top;">${locationIcon}</td>
                 </tr>
             `);
         });
@@ -1516,7 +1515,6 @@ function initTemeSection() {
             // RESTORE DOGADJAJI RESULTS
             if (window.temeState && window.temeState.dogadjajiResults) {
                 displayDogadjajiResults(window.temeState.dogadjajiResults);
-                $('#teme_dogadjaji_podaci').collapse('show');
             }
 
         }, 300);
