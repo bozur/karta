@@ -2,8 +2,8 @@
 
 This document describes all features and behaviors of the "teme" (themes) tab for searching, displaying, and managing map markers by theme categories.
 
-**Last Updated:** 2025-12-31  
-**Files:** `sections/teme.html`, `sections/teme.js`, `database/postgresql_schema.sql`
+**Last Updated:** 2026-11-28  
+**Files:** `sections/teme.html`, `sections/teme.js`, `db.js`, `database/postgresql_schema.sql`
 
 ---
 
@@ -19,8 +19,12 @@ The teme tab allows users to select a theme/category, then search for map marker
 
 | Column | Type | Constraints | Description |
 |--------|------|-------------|-------------|
-| `id` | INT | PRIMARY KEY, IDENTITY(1,1) | Unique theme identifier |
-| `naziv` | NVARCHAR(50) | NOT NULL, UNIQUE | Theme name |
+| `id` | SERIAL / INT | PRIMARY KEY | Unique theme identifier |
+| `naziv` | VARCHAR(100) | NOT NULL, UNIQUE | Theme name |
+| `opis` | TEXT | NULL | Theme explanation shown in "појашњење за изабрану тему" |
+| `zakljucano` | BOOLEAN | NOT NULL, DEFAULT FALSE | Locks new item proposals for this theme |
+| `vaznost` | SMALLINT | NOT NULL, DEFAULT 0 | Manual editorial importance level (`0`–`2`, shown as `🙏` / `🙏🙏`) |
+| `aktuelnost` | SMALLINT | NOT NULL, DEFAULT 0 | Manual editorial hotness/activity level (`0`–`2`, shown as `🔥` / `🔥🔥`) |
 
 **Index:** `idx_naziv` on `naziv`
 
@@ -65,9 +69,13 @@ The teme tab allows users to select a theme/category, then search for map marker
 **Default Option:** "изабери:" (value = "0")
 
 ### Behavior
-1. **Loading:** Fetches themes from `/api/v2/themes` on load.
-2. **Persistence:** Selected theme ID is stored in `window.lastSelectedTeme`.
-3. **Blocking:** If the user attempts to change the theme while there are unsaved rows in the "Novo" section:
+1. **Loading:** Fetches themes from `/api/v2/themes` on load (with `cache: 'no-store'`).
+2. **Option Indicators:** Standard `<option>` labels show:
+    - `🔒` prefix before the theme name when `zakljucano` is true.
+    - `🔥` / `🔥🔥` suffix after the name when `aktuelnost` is `1` / `2`.
+    - `🙏` / `🙏🙏` suffix after the name when `vaznost` is `1` / `2`.
+3. **Persistence:** Selected theme ID is stored in `window.lastSelectedTeme`.
+4. **Blocking:** If the user attempts to change the theme while there are unsaved rows in the "Novo" section:
     - The change is **blocked**.
     - The dropdown visually reverts to the previous selection.
     - An alert appears: "Нова претрага нија могућа док постоје приједлози за унос у дијелу 'ново'".
@@ -170,8 +178,8 @@ A dynamic section that allows users to propose new data points, lines, or polygo
 The Teme tab automatically searches for and displays "Dogadjaji" (Events) that overlap with the selected time span (`od` - `do`).
 
 ### UI
-- **Section:** Collapsible "Догађаји" section below the map/search tools.
-- **Results:** List of events with ID, Description, and Geo-icon (if coordinates exist).
+- **Section:** Collapsible "Догађаји" section below the map/search tools. Results are loaded in the background after a search, and the section **remains collapsed** until the user manually expands it.
+- **Results:** Compact table matching the `Догађаји` tab layout — all cells top-aligned (`vertical-align: top`), minimal width (`width: 1%; white-space: nowrap;`) for the ID and Geo-icon columns, and full remaining width for the description.
 - **Interaction:** Clicking an event opens its detailed view (loading `dogadjaji.js` dynamically if needed).
 
 ---

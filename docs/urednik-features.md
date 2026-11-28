@@ -2,7 +2,7 @@
 
 This document describes all features and behaviors of the "urednik" (editor/admin) tab for managing content approval, user administration, and system maintenance.
 
-**Last Updated:** 2026-11-25  
+**Last Updated:** 2026-11-28  
 **Files:** `sections/urednik.html`, `sections/urednik.js`, `server.js`
 
 ---
@@ -79,13 +79,14 @@ VALUES (@opis, CURRENT_TIMESTAMP, @user_id)
 
 ---
 
-## 4. Zakljucavanje Tema (Theme Locking)
+## 4. Status i Oznake Tema (Theme Locking, Hotness & Importance)
 
 ### Purpose
-Lock/unlock themes to prevent new submissions.
+Manage per-theme editorial flags: lock/unlock themes to prevent new submissions, and manually set `aktuelnost` (0–2) and `vaznost` (0–2) indicators displayed in the Teme dropdown.
 
 ### Display
 
+**Section Heading:** `статус и ознаке тема` (`#urednik_zakljucavanje_tema`)  
 **Container:** `#theme_lock_list`  
 **Loading:** `#theme_lock_loading`  
 **Alerts:** `#theme_lock_alerts`
@@ -93,21 +94,21 @@ Lock/unlock themes to prevent new submissions.
 ### Behavior
 
 **On Section Expand:**
-- Loads all themes from `/api/v2/themes`
-- Displays each theme with lock toggle
+- Loads all themes from `/api/v2/themes` (`cache: 'no-store'`)
+- Displays each theme with three inline controls on the right:
+  - **Актуелност (🔥):** cycles `0 → 1 → 2 → 0` on click (muted `🔥` when 0, `🔥` when 1, `🔥🔥` when 2)
+  - **Важност (🙏):** cycles `0 → 1 → 2 → 0` on click (muted `🙏` when 0, `🙏` when 1, `🙏🙏` when 2)
+  - **Закључавање (🔒 / 🔓):** toggles `zakljucano` on click
+- Immediately syncs `window.temeMetadata` and refreshes `loadThemesDropdown()` if available.
 
-**Theme Row Format:**
-- Theme name
-- Lock icon (🔒 locked / 🔓 unlocked)
-- Click to toggle
-
-**API Endpoint:** `PUT /api/themes/:id/lock`
+**API Endpoints:**
+- `POST /api/urednik/teme/toggle-lock` (`{ tema_id }`)
+- `POST /api/urednik/teme/update-oznake` (`{ tema_id, vaznost, aktuelnost }`, values clamped to `0–2`)
 
 **Database:**
 ```sql
-UPDATE teme
-SET zakljucano = @locked
-WHERE id = @theme_id
+UPDATE teme SET zakljucano = @zakljucano WHERE id = @tema_id;
+UPDATE teme SET vaznost = @vaznost, aktuelnost = @aktuelnost WHERE id = @tema_id;
 ```
 
 ---

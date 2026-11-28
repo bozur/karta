@@ -2,8 +2,8 @@
 
 This document describes all features and behaviors of the "zapisi" (records/documents) tab for file uploads and management.
 
-**Last Updated:** 2025-12-31  
-**Files:** `sections/zapisi.html`, `sections/zapisi.js`, `database/postgresql_schema.sql`
+**Last Updated:** 2026-11-28  
+**Files:** `sections/zapisi.html`, `sections/zapisi.js`, `uslovi.html`, `database/postgresql_schema.sql`
 
 ---
 
@@ -57,6 +57,9 @@ The zapisi tab allows approved users to upload PDF and image files (JPG, PNG) wi
 | Опис | `unos_opis` | Textarea | Yes | Must not be empty |
 | Тагови | `unos_tagovi` | Text | Yes | Must not be empty |
 | Запис | `unos_file` | File | Yes | PDF, JPG, or PNG only |
+
+**Legal / Copyright Reminder:**
+- Displayed directly below `#unos_file` in `sections/zapisi.html`: reminds users to upload only documents they have the right to publish (public domain, open license, or author permission) and links to `uslovi.html` (sections **4.4** uploader liability & editorial review scope, and **4.5** notice-and-takedown procedure).
 
 ### Security Features
 
