@@ -1,0 +1,1848 @@
+[
+  {
+    "qid": "Q30322424",
+    "lat": 41.05575,
+    "lon": 20.172389,
+    "srLabel": null,
+    "localLabel": "Kalaja e Gurit",
+    "enLabel": "Gurit Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Gurit",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q30322422",
+    "lat": 41.164194,
+    "lon": 19.880222,
+    "srLabel": null,
+    "localLabel": "Kalaja e Bodinit",
+    "enLabel": "Bodine Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Bodinit",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q30322462",
+    "lat": 41.035472,
+    "lon": 20.065056,
+    "srLabel": null,
+    "localLabel": "Kalaja në Llixhat e Elbasanit",
+    "enLabel": "Elbasan Spa Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_n%C3%AB_Llixhat_e_Elbasanit",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q7161477",
+    "lat": 40.641298,
+    "lon": 20.959876,
+    "srLabel": null,
+    "localLabel": "Pelioni",
+    "enLabel": "Pelion",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Pelion_(Illyria)",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Pelioni",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q71551691",
+    "lat": 41.113056,
+    "lon": 20.081778,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fort of Elbasan",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q57199986",
+    "lat": 39.7425,
+    "lon": 20.02,
+    "srLabel": null,
+    "localLabel": "Kalaja trekëndore",
+    "enLabel": "Triangular Fortress of Butrint",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Venetian_Triangular_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_trek%C3%ABndore_venedikase",
+    "inceptionYear": null,
+    "types": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42683510",
+    "lat": 40.7725,
+    "lon": 20.375944,
+    "srLabel": null,
+    "localLabel": "Kalaja e Grabovës së Poshtme",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q30322459",
+    "lat": 41.006225,
+    "lon": 20.186836,
+    "srLabel": null,
+    "localLabel": "Kalaja e Valëshit",
+    "enLabel": "Valëshit Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Valeshit",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42683383",
+    "lat": 40.854667,
+    "lon": 20.049611,
+    "srLabel": null,
+    "localLabel": "Fortifikim mesjetar (Gramsh)",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q30322528",
+    "lat": 41.104583,
+    "lon": 20.006361,
+    "srLabel": null,
+    "localLabel": "Kalaja në vendin Shkëmbi i Skënderbeut",
+    "enLabel": "Shkëmbi i Skënderbeu Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_n%C3%AB_vendin_Shk%C3%ABmbi_i_Sk%C3%ABnderbeut_(Sh%C3%ABn_Lliut)",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q30322428",
+    "lat": 41.129972,
+    "lon": 20.125556,
+    "srLabel": null,
+    "localLabel": "Kalaja e Menglit",
+    "enLabel": "Menglit Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Menglit",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q379009",
+    "lat": 42.1235,
+    "lon": 19.6112,
+    "srLabel": "Дриваст",
+    "localLabel": "Kalaja e Drishtit",
+    "enLabel": "Drisht Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%94%D1%80%D0%B8%D0%B2%D0%B0%D1%81%D1%82",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Drisht_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Drishtit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1106373",
+    "lat": 41.32638889,
+    "lon": 19.82194444,
+    "srLabel": null,
+    "localLabel": "Kalaja e Tiranës",
+    "enLabel": "Justinian Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fortress_of_Justinian",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Tiran%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q65309132",
+    "lat": 40.924045933,
+    "lon": 20.230035852,
+    "srLabel": null,
+    "localLabel": "Kalaja e Tërvolit",
+    "enLabel": "Tërvoli Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_T%C3%ABrvolit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q65315700",
+    "lat": 41.254406253,
+    "lon": 19.66154194,
+    "srLabel": null,
+    "localLabel": "Kalaja e Ndroqit",
+    "enLabel": "Ndroqi Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Ndroqit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q279171",
+    "lat": 40.455,
+    "lon": 19.485277777,
+    "srLabel": null,
+    "localLabel": "Kalaja e Sklelës",
+    "enLabel": "Skela Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Vlor%C3%AB_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Skel%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60529",
+    "lat": 41.78361111,
+    "lon": 19.64972222,
+    "srLabel": null,
+    "localLabel": "Kalaja e Lezhës",
+    "enLabel": "Lezhë Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Lezh%C3%AB_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Lezh%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q2741891",
+    "lat": 41.255,
+    "lon": 19.854,
+    "srLabel": null,
+    "localLabel": "Kalaja e Petrelës",
+    "enLabel": "Petrelë Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Petrel%C3%AB_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Petrel%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60491",
+    "lat": 42.0463319,
+    "lon": 19.493,
+    "srLabel": "Розафа",
+    "localLabel": "Kalaja e Shkodrës",
+    "enLabel": "Rozafa Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D0%B0%D1%84%D0%B0",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Rozafa_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Shkodr%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q113827411",
+    "lat": 39.7461168,
+    "lon": 20.0199065,
+    "srLabel": null,
+    "localLabel": "Kalaja venedikase e Akropolit",
+    "enLabel": "Venetian Acropolis Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Venetian_Fortress_of_Butrint",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_venedikase_e_Akropolit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1021796",
+    "lat": 40.06214,
+    "lon": 19.79071,
+    "srLabel": null,
+    "localLabel": "Kalaja e Porto Palermos",
+    "enLabel": "Porto Palermo Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Porto_Palermo_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Porto_Palermos",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3298922",
+    "lat": 40.9084,
+    "lon": 20.6462,
+    "srLabel": null,
+    "localLabel": "Kalaja e Pogradecit",
+    "enLabel": "Pogradec Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Pogradec_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Pogradecit",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q3301768",
+    "lat": 41.0448,
+    "lon": 19.7498,
+    "srLabel": null,
+    "localLabel": "Kalaja e Peqinit",
+    "enLabel": "Peqin Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Peqin_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Peqinit",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q3300443",
+    "lat": 40.325,
+    "lon": 19.507,
+    "srLabel": null,
+    "localLabel": "Kalaja e Gjon Boçarit",
+    "enLabel": "Castle of Gjon Boçari",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castle_of_Gjon_Bo%C3%A7ari",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Gjon_Bo%C3%A7arit",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q131842890",
+    "lat": 40.707777777,
+    "lon": 19.945,
+    "srLabel": null,
+    "localLabel": "Akropoli (Berat)",
+    "enLabel": "Berat Citadel",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q30232101",
+    "lat": 40.694417,
+    "lon": 19.846778,
+    "srLabel": null,
+    "localLabel": "Kalaja e Mbieshoves",
+    "enLabel": "Mbieshoves Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Mbieshoves",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3302728",
+    "lat": 41.431,
+    "lon": 19.672,
+    "srLabel": null,
+    "localLabel": "Kalaja e Prezës",
+    "enLabel": "Prezë Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Prez%C3%AB_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Prez%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42752691",
+    "lat": 40.489744,
+    "lon": 20.354619,
+    "srLabel": null,
+    "localLabel": "Kalaja në majën e Gorës",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3405245",
+    "lat": 39.741666666,
+    "lon": 19.9925,
+    "srLabel": null,
+    "localLabel": "Kalaja e Ali Pashës",
+    "enLabel": "Vivari Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ali_Pasha_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Ali_Pash%C3%ABs_n%C3%AB_Butrint",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42695460",
+    "lat": 42.093919467,
+    "lon": 19.828691526,
+    "srLabel": null,
+    "localLabel": "Kalaja e Dalmacës në Koman",
+    "enLabel": "Dalmacë Castle at Koman",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30216799",
+    "lat": 40.2815209,
+    "lon": 20.61989,
+    "srLabel": null,
+    "localLabel": "Kalaja e Gradishtes",
+    "enLabel": "Gradishtes Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Gradisht%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42757069",
+    "lat": 41.25475,
+    "lon": 19.854417,
+    "srLabel": null,
+    "localLabel": "Kalaja e Petreles",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42757190",
+    "lat": 41.247314,
+    "lon": 19.648283,
+    "srLabel": null,
+    "localLabel": "Kalaja e Varoshit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42699879",
+    "lat": 40.496267,
+    "lon": 20.207136,
+    "srLabel": null,
+    "localLabel": "Kalaja e Çorovodës",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185719",
+    "lat": 40.8199331,
+    "lon": 20.8101719,
+    "srLabel": null,
+    "localLabel": "Kalaja e Podgories",
+    "enLabel": "Podgories Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Podgories",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42680716",
+    "lat": 40.361724,
+    "lon": 20.663811,
+    "srLabel": null,
+    "localLabel": "Kalaja e Gradecit në Bejkovë",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27955022",
+    "lat": 39.9886873,
+    "lon": 20.2798759,
+    "srLabel": null,
+    "localLabel": "Kalaja e Melanit",
+    "enLabel": "Melani Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Melanit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q5209888",
+    "lat": 41.35361111,
+    "lon": 19.92222222,
+    "srLabel": null,
+    "localLabel": "Kalaja e Dajtit",
+    "enLabel": "Dajti Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Dajti_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Dajtit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27239981",
+    "lat": 40.015278,
+    "lon": 19.960278,
+    "srLabel": null,
+    "localLabel": "Kalaja Mesjetare e Kalasës",
+    "enLabel": "Kalasa Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Kalas%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185679",
+    "lat": 40.7368408,
+    "lon": 20.8732981,
+    "srLabel": null,
+    "localLabel": "Kalaja e Zvezdës",
+    "enLabel": "Zvezda Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Zvezd%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42698790",
+    "lat": 42.0699,
+    "lon": 19.653003,
+    "srLabel": null,
+    "localLabel": "Kalaja e Shurdhahut (Sarda)",
+    "enLabel": "Sarda Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42684670",
+    "lat": 41.146481,
+    "lon": 19.440247,
+    "srLabel": null,
+    "localLabel": "Kalaja e Turres",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42688089",
+    "lat": 42.131764,
+    "lon": 20.506439,
+    "srLabel": null,
+    "localLabel": "Kalaja e Gradishta e Bardhocit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q13039667",
+    "lat": 40.608333333,
+    "lon": 19.635,
+    "srLabel": null,
+    "localLabel": "Gurëzeza",
+    "enLabel": "Gurëzezë",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Gur%C3%ABzez%C3%AB",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Gur%C3%ABzeza",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185795",
+    "lat": 40.674395,
+    "lon": 20.850047,
+    "srLabel": null,
+    "localLabel": "Kalaja e Kuçit të zi",
+    "enLabel": "Kuçi i zi Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Ku%C3%A7it_t%C3%AB_Zi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42667544",
+    "lat": 42.269722,
+    "lon": 19.978333,
+    "srLabel": null,
+    "localLabel": "Kështjella e Breglumit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3302691",
+    "lat": 40.5303713,
+    "lon": 20.0699599,
+    "srLabel": null,
+    "localLabel": "Kalaja e Vokopolës",
+    "enLabel": "Vokopolë Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Vokopol%C3%AB_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Vokopol%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42691521",
+    "lat": 41.763317,
+    "lon": 19.772708,
+    "srLabel": null,
+    "localLabel": "Kalaja Antike e Rubikut",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30232169",
+    "lat": 40.5207343,
+    "lon": 20.0567292,
+    "srLabel": null,
+    "localLabel": "Kalaja e Planckes",
+    "enLabel": "Plancke Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Planckes",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42688144",
+    "lat": 41.960239,
+    "lon": 20.38795,
+    "srLabel": null,
+    "localLabel": "Kalaja Hisari në Domaj",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185618",
+    "lat": 40.519759,
+    "lon": 20.689893,
+    "srLabel": null,
+    "localLabel": "Kalaja e Bellovodës",
+    "enLabel": "Bellovodës Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Bellovod%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27955025",
+    "lat": 40.196049,
+    "lon": 20.074217,
+    "srLabel": null,
+    "localLabel": "Kalaja e Shtëpezës",
+    "enLabel": "Shtëpezë Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Sht%C3%ABpez%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42688512",
+    "lat": 41.628475,
+    "lon": 19.727581,
+    "srLabel": null,
+    "localLabel": "Kalaja e Sebastës",
+    "enLabel": "Sebasta Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27239979",
+    "lat": 39.946833,
+    "lon": 20.090722,
+    "srLabel": null,
+    "localLabel": "Kalaja e Delvinës",
+    "enLabel": "Delvinë Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Delvin%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42687414",
+    "lat": 41.47575,
+    "lon": 19.777347,
+    "srLabel": null,
+    "localLabel": "Kalaja e Zgerdheshit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42680753",
+    "lat": 40.199508,
+    "lon": 20.6012,
+    "srLabel": null,
+    "localLabel": "Kalaja e Gradecit në Vrepske",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3304541",
+    "lat": 39.8659,
+    "lon": 20.02567,
+    "srLabel": null,
+    "localLabel": "Kalaja e Lëkurësit",
+    "enLabel": "Lëkurësi Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/L%C3%ABkur%C3%ABsi_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_L%C3%ABkur%C3%ABsit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q41316747",
+    "lat": 41.304444444,
+    "lon": 19.728611111,
+    "srLabel": null,
+    "localLabel": "Kalaja në fshatin Lalm",
+    "enLabel": "Lalm Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_n%C3%AB_fshatin_Lalm",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42690930",
+    "lat": 40.527806,
+    "lon": 19.756061,
+    "srLabel": null,
+    "localLabel": "Kalaja e Klosit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42667432",
+    "lat": 42.467778,
+    "lon": 20.3025,
+    "srLabel": null,
+    "localLabel": "Kalaja e Lekës",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42752635",
+    "lat": 40.648706,
+    "lon": 20.224119,
+    "srLabel": null,
+    "localLabel": "Kalaja e Tomorricës",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42688057",
+    "lat": 42.013675,
+    "lon": 20.408547,
+    "srLabel": null,
+    "localLabel": "Kalaja e Bushatit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30232172",
+    "lat": 40.7047077,
+    "lon": 20.1111236,
+    "srLabel": null,
+    "localLabel": "Kalaja e Tomorrit",
+    "enLabel": "Tomorrit Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Tomorrit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185211",
+    "lat": 40.685464,
+    "lon": 21.000087,
+    "srLabel": null,
+    "localLabel": "Kalaja e Gradishtes",
+    "enLabel": "Gradishta, Shuec",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Gradishta_e_Shuecit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185327",
+    "lat": 41.821111,
+    "lon": 20.289342,
+    "srLabel": null,
+    "localLabel": "Kalaja e Lashkizës",
+    "enLabel": "Lashkizë Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Lashkiz%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42683583",
+    "lat": 40.851,
+    "lon": 20.105917,
+    "srLabel": null,
+    "localLabel": "Kalaja e Irmajt",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42754898",
+    "lat": 40.319533,
+    "lon": 19.934183,
+    "srLabel": null,
+    "localLabel": "Kalaja e Qytezes",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42757153",
+    "lat": 41.374069,
+    "lon": 19.876483,
+    "srLabel": null,
+    "localLabel": "Kalaja e Tujanit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185147",
+    "lat": 40.672333,
+    "lon": 20.999827,
+    "srLabel": null,
+    "localLabel": "Kalaja e Trajanit",
+    "enLabel": "Trajani Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Trajanit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42680884",
+    "lat": 40.376235,
+    "lon": 20.667455,
+    "srLabel": null,
+    "localLabel": "Kalaja në Kodrën e Hollmit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185314",
+    "lat": 41.607019,
+    "lon": 20.470676,
+    "srLabel": null,
+    "localLabel": "Kalaja e Grazhdanit",
+    "enLabel": "Grazhdani Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Grazhdanit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q2969175",
+    "lat": 41.3097,
+    "lon": 19.447,
+    "srLabel": null,
+    "localLabel": "Kalaja e Durrësit",
+    "enLabel": "Durrës Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Durr%C3%ABs_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Durr%C3%ABsit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185774",
+    "lat": 40.8175801,
+    "lon": 20.6955486,
+    "srLabel": null,
+    "localLabel": "Kalaja e Kakaçit",
+    "enLabel": "Kakaçit Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Kaka%C3%A7it",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3302719",
+    "lat": 40.07027778,
+    "lon": 19.85555556,
+    "srLabel": null,
+    "localLabel": "Kalaja e Borshit",
+    "enLabel": "Borsh Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Borsh_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Borshit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27955031",
+    "lat": 39.845555555,
+    "lon": 20.338333333,
+    "srLabel": null,
+    "localLabel": "Kalaja e Selos",
+    "enLabel": "Selo Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Selos",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185125",
+    "lat": 40.636557,
+    "lon": 20.991622,
+    "srLabel": null,
+    "localLabel": "Kalaja e Bilishtit",
+    "enLabel": "Bilishti Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Bilishtit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30232098",
+    "lat": 40.749264897,
+    "lon": 19.787731098,
+    "srLabel": null,
+    "localLabel": "Kalaja e Krotit",
+    "enLabel": "Kroti Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Krotin%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42698713",
+    "lat": 42.124681,
+    "lon": 19.611128,
+    "srLabel": null,
+    "localLabel": "Kalaja e Drishtit",
+    "enLabel": "Castle of Drisht",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6369137",
+    "lat": 40.1246,
+    "lon": 20.0292,
+    "srLabel": null,
+    "localLabel": "Kalaja e Kardhiqit",
+    "enLabel": "Kardhiq Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kardhiq_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Kardhiqit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27955023",
+    "lat": 39.873147,
+    "lon": 20.331623,
+    "srLabel": null,
+    "localLabel": "Kalaja e Pepelit",
+    "enLabel": "Pepel Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Pepelit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q28840618",
+    "lat": 40.298888888,
+    "lon": 20.021388888,
+    "srLabel": null,
+    "localLabel": "Kalaja e Tepelenës",
+    "enLabel": "Tepelenë Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Tepelena_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Tepelen%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42667393",
+    "lat": 42.326389,
+    "lon": 20.083611,
+    "srLabel": null,
+    "localLabel": "Kalaja e Cernicës",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42691477",
+    "lat": 41.962483,
+    "lon": 20.156386,
+    "srLabel": null,
+    "localLabel": "Gradishta e Domgjonit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185138",
+    "lat": 40.671352,
+    "lon": 20.980006,
+    "srLabel": null,
+    "localLabel": "Kalaja e Ventrokut",
+    "enLabel": "Ventroku Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Ventrokut",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42692809",
+    "lat": 41.044562,
+    "lon": 19.7495675,
+    "srLabel": null,
+    "localLabel": "Kalaja e Peqinit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42693169",
+    "lat": 40.949248,
+    "lon": 20.520372,
+    "srLabel": null,
+    "localLabel": "Kalaja e Zemçes",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185729",
+    "lat": 40.7223498,
+    "lon": 20.6902757,
+    "srLabel": null,
+    "localLabel": "Kalaja e Symizës",
+    "enLabel": "Symizës Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Gradishta_e_Symiz%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42680797",
+    "lat": 40.282824,
+    "lon": 20.62019,
+    "srLabel": null,
+    "localLabel": "Kalaja e Gradishtes në Barmash",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3302227",
+    "lat": 40.031,
+    "lon": 20.265,
+    "srLabel": "Либоховска тврђава",
+    "localLabel": "Kalaja e Libohovës",
+    "enLabel": "Libohovë Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B1%D0%BE%D1%85%D0%BE%D0%B2%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Libohov%C3%AB_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Libohov%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6080750",
+    "lat": 41.539406,
+    "lon": 19.595328,
+    "srLabel": null,
+    "localLabel": "Kalaja e Ishmit",
+    "enLabel": "Ishëm Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ish%C3%ABm_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Ishmit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30329843",
+    "lat": 41.113156,
+    "lon": 20.082394,
+    "srLabel": null,
+    "localLabel": "Kulla e orës në Elbasan",
+    "enLabel": "Elbasan Clock Tower",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kulla_e_or%C3%ABs_n%C3%AB_Elbasan",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42753296",
+    "lat": 39.874722,
+    "lon": 20.006389,
+    "srLabel": null,
+    "localLabel": "Kalaja Ne Qytetin e Sarandes",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185684",
+    "lat": 40.643036,
+    "lon": 20.82344,
+    "srLabel": null,
+    "localLabel": "Kalaja e Dishnicës",
+    "enLabel": "Dishnica Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Dishnic%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42699832",
+    "lat": 40.406486,
+    "lon": 20.373628,
+    "srLabel": null,
+    "localLabel": "Fortifikim Antik në Qeshibesh",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42683440",
+    "lat": 40.924444,
+    "lon": 20.226889,
+    "srLabel": null,
+    "localLabel": "Kalaja e Tervolit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3299266",
+    "lat": 40.44402,
+    "lon": 19.5206,
+    "srLabel": null,
+    "localLabel": "Kalaja e Kaninës",
+    "enLabel": "Kanina Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kanin%C3%AB_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Kanin%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42680840",
+    "lat": 40.413013,
+    "lon": 20.569919,
+    "srLabel": null,
+    "localLabel": "Kalaja e Gurit të Nines në Luaras",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q16359254",
+    "lat": 40.659133,
+    "lon": 19.900294,
+    "srLabel": null,
+    "localLabel": "Kalaja e Mbolanit",
+    "enLabel": "Mbolani Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Mbolanit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3338715",
+    "lat": 42.013412,
+    "lon": 19.626404,
+    "srLabel": "Дањ",
+    "localLabel": "Danjë",
+    "enLabel": "Dagnum",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%94%D0%B0%D1%9A",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Dagnum",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Danja",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27955024",
+    "lat": 40.103101,
+    "lon": 20.159856,
+    "srLabel": null,
+    "localLabel": "Kalaja e Shën Triadhës",
+    "enLabel": "Shën Triadha Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Sh%C3%ABn_Triadh%C3%ABs_(Gjirokast%C3%ABr)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42753472",
+    "lat": 39.866111,
+    "lon": 20.025278,
+    "srLabel": null,
+    "localLabel": "Kalaja e Lekursit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42757019",
+    "lat": 41.359778,
+    "lon": 19.915417,
+    "srLabel": null,
+    "localLabel": "Kalaja e Dajtit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185167",
+    "lat": 40.518347,
+    "lon": 20.959512,
+    "srLabel": null,
+    "localLabel": "Kalaja e Menkulasit",
+    "enLabel": "Castle Menkulasi",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Menkulasit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42667507",
+    "lat": 42.390556,
+    "lon": 20.071389,
+    "srLabel": null,
+    "localLabel": "Kalaja në Fshatin Shoshan",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q16359251",
+    "lat": 40.694417,
+    "lon": 19.846778,
+    "srLabel": null,
+    "localLabel": "Kalaja e Mbjeshovës",
+    "enLabel": "Mbjeshova Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Xhaxhajt",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27955027",
+    "lat": 40.163917,
+    "lon": 20.097083,
+    "srLabel": null,
+    "localLabel": "Kala Paleokastër",
+    "enLabel": "Paleokastër Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_n%C3%AB_fshatin_Paleokast%C3%ABr",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3302671",
+    "lat": 41.375324746,
+    "lon": 19.877322671,
+    "srLabel": null,
+    "localLabel": "Kalaja e Tujanit",
+    "enLabel": "Tujani Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Tujani_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Tujanit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q10671617",
+    "lat": 40.4109591,
+    "lon": 19.5966834,
+    "srLabel": null,
+    "localLabel": "Kalaja e Mavrovës (Olympe)",
+    "enLabel": "Mavrove Castle (Olympe)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42754869",
+    "lat": 40.234917,
+    "lon": 19.900217,
+    "srLabel": null,
+    "localLabel": "Kalaja e Nivices",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27239980",
+    "lat": 40.009389,
+    "lon": 20.022611,
+    "srLabel": null,
+    "localLabel": "Kalaja e Skllapuas",
+    "enLabel": "Skllapua Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Skllapuas",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q39262958",
+    "lat": 41.2265,
+    "lon": 19.7435,
+    "srLabel": null,
+    "localLabel": "Kalaja e Dorzës",
+    "enLabel": "Dorëzi Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Dor%C3%ABzi_Fortress",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Dor%C3%ABzit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27955011",
+    "lat": 40.08732,
+    "lon": 20.22255,
+    "srLabel": null,
+    "localLabel": "Kalaja e Jermës",
+    "enLabel": "Jerma Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Jerm%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42693075",
+    "lat": 40.908289,
+    "lon": 20.646173,
+    "srLabel": null,
+    "localLabel": "Kalaja e Pogradecit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185439",
+    "lat": 41.586003,
+    "lon": 19.44845,
+    "srLabel": null,
+    "localLabel": "Kalaja e Currilave",
+    "enLabel": "Castle of Currila",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Currilave",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42695647",
+    "lat": 42.046322,
+    "lon": 19.493903,
+    "srLabel": null,
+    "localLabel": "Kalaja e Shkodrës",
+    "enLabel": "Shkodra Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42699290",
+    "lat": 42.017003,
+    "lon": 19.594292,
+    "srLabel": null,
+    "localLabel": "Qyteza e Ganjollës",
+    "enLabel": "Town of Ganjollë",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42757223",
+    "lat": 41.304417,
+    "lon": 19.728722,
+    "srLabel": null,
+    "localLabel": "Kalaja Ne Fshatin Lalm",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30185308",
+    "lat": 41.845083,
+    "lon": 20.447119,
+    "srLabel": null,
+    "localLabel": "Kalaja e Dodes",
+    "enLabel": "Ceren",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Dod%C3%ABs",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q13040521",
+    "lat": 40.4962954,
+    "lon": 20.2070436,
+    "srLabel": null,
+    "localLabel": "Kalaja e Skraparit",
+    "enLabel": "Skrapari Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Skrapar_Castle",
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Skraparit",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42693125",
+    "lat": 40.845786,
+    "lon": 20.760894,
+    "srLabel": null,
+    "localLabel": "Kalaja e Bllaces",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q30232096",
+    "lat": 40.701269,
+    "lon": 19.943447,
+    "srLabel": null,
+    "localLabel": "Kalaja e Goricës",
+    "enLabel": "Gorica Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Gorices",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42695529",
+    "lat": 42.1152374,
+    "lon": 20.1216206,
+    "srLabel": null,
+    "localLabel": "Kështjella e Fletit",
+    "enLabel": "Fleti Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27955020",
+    "lat": 40.068156,
+    "lon": 20.2923082,
+    "srLabel": null,
+    "localLabel": "Kalaja e Labovës së Kryqit",
+    "enLabel": "Labova e Kryqit Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sq.wikipedia.org/wiki/Kalaja_e_Labov%C3%ABs_s%C3%AB_Vog%C3%ABl",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  }
+]

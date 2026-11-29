@@ -1,0 +1,5881 @@
+[
+  {
+    "type": "node",
+    "id": 301261709,
+    "lat": 44.6341122,
+    "lon": 8.7084765,
+    "tags": {
+      "access": "private",
+      "castle_type": "manor",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello Spinola di Lerma",
+      "source": "https://www.spinola.it/repertori/castello-spinola-di-lerma-xv-secolo/",
+      "wikidata": "Q69301443"
+    }
+  },
+  {
+    "type": "node",
+    "id": 690768251,
+    "lat": 44.740257,
+    "lon": 9.0939974,
+    "tags": {
+      "addr:city": "Cantalupo Ligure",
+      "description": "E' necessario prenotarsi per la visita; il castello ospita la collezione di arte contemporanea di Clemen Parrocchetti, pittrice e artista, discendente degli Adorno, che qui ha vissuto e lavorato a lungo.",
+      "description:en": "Reservation required. The castle hosts the collection of contemporary art of Clemen Parrocchetti, painter and artist, descendent of the Adorno family, who lived and worked here for a long time.",
+      "email": "info@castellodiborgoadorno.it",
+      "historic": "castle",
+      "name": "Castello di Borgo Adorno",
+      "opening_hours": "May 01-Sep 30 Sa [2,4] 10:00-18:00",
+      "phone": "+39 338 2162246",
+      "website": "https://www.archivioclemenparrocchetti.com/la-storia.asp",
+      "wikidata": "Q110951816"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1237301981,
+    "lat": 44.7145623,
+    "lon": 9.1441779,
+    "tags": {
+      "access": "yes",
+      "historic": "ruins",
+      "name": "Rovine del Castello di Brusamonica",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1373016671,
+    "lat": 44.7500526,
+    "lon": 7.2971641,
+    "tags": {
+      "historic": "castle",
+      "name": "Palazzo Malingri"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1387857119,
+    "lat": 44.5883556,
+    "lon": 7.0651908,
+    "tags": {
+      "historic": "castle",
+      "name": "Ruderi del Castello (XIV sec)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1389297475,
+    "lat": 44.3253603,
+    "lon": 7.682131,
+    "tags": {
+      "alt_name": "Castello della Chiusa",
+      "historic": "ruins",
+      "name": "Castello di Mirabello",
+      "ruins": "castle",
+      "wikidata": "Q113997163",
+      "wikipedia": "it:Castello Mirabello"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1392854812,
+    "lat": 44.6617466,
+    "lon": 8.2952825,
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1413160965,
+    "lat": 44.3431956,
+    "lon": 7.4390777,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello dei Bolleris",
+      "ruins": "yes",
+      "wikidata": "Q113366754"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1422844530,
+    "lat": 44.6217841,
+    "lon": 7.438329,
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1424373550,
+    "lat": 44.5981248,
+    "lon": 7.4066418,
+    "tags": {
+      "historic": "castle",
+      "name": "Torre di Brondello"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1552323765,
+    "lat": 44.7614968,
+    "lon": 8.9591789,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Castello di Sorli",
+      "ruins": "castle",
+      "wikidata": "Q65446106",
+      "wikipedia": "it:Castello di Sorli"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1675115453,
+    "lat": 44.7919333,
+    "lon": 7.0452106,
+    "tags": {
+      "historic": "ruins",
+      "name": "Forte Mirabuc",
+      "old_name": "Forte Mirabocco",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1734436673,
+    "lat": 44.7577508,
+    "lon": 8.7875322,
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2065592344,
+    "lat": 44.4467618,
+    "lon": 8.9377329,
+    "tags": {
+      "historic": "castle",
+      "name": "Forte Puin"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2071880922,
+    "lat": 44.6318606,
+    "lon": 7.7342466,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello della Salza",
+      "wikidata": "Q113366667"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2303714091,
+    "lat": 44.6617395,
+    "lon": 8.5862154,
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2395648766,
+    "lat": 44.3917673,
+    "lon": 7.5511552,
+    "tags": {
+      "access": "private",
+      "addr:city": "Cuneo",
+      "addr:housenumber": "3",
+      "addr:postcode": "12100",
+      "addr:street": "Via Cacciatori delle Alpi",
+      "building:condition": "poor",
+      "castle_type": "palace",
+      "description": "L’edificio storico è stato aggiudicato a un privato e verrà restaurato.",
+      "historic": "castle",
+      "name": "Palazzo Della Chiesa - Chiodo",
+      "source": "https://www.comune.cuneo.it/fileadmin/comune_cuneo/content/amm_organiz/legale_demografico/patrimonio/aste/2024/04_manif_int_PalazzoChiodo/Avviso_di_Trattativa_privata_01-24_rev1.pdf",
+      "start_date": "1503"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2861371309,
+    "lat": 44.4577291,
+    "lon": 8.9915758,
+    "tags": {
+      "historic": "castle",
+      "name": "Castelluzzo",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3068692334,
+    "lat": 44.2476889,
+    "lon": 7.5355324,
+    "tags": {
+      "historic": "castle",
+      "name": "La Turusela",
+      "wikidata": "Q96581186"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3734469560,
+    "lat": 44.7273434,
+    "lon": 8.7689279,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Tassarolo",
+      "wikidata": "Q66058127"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3993210556,
+    "lat": 44.6848745,
+    "lon": 8.150114,
+    "tags": {
+      "addr:city": "Mango",
+      "addr:housenumber": "19",
+      "addr:postcode": "12056",
+      "addr:street": "Piazza Venti Settembre",
+      "castle_type": "defensive",
+      "contact:facebook": "https://www.facebook.com/enotecaregionalecollinemoscato",
+      "description": "All’interno del castello di Mango è ospitata l’Enoteca Regionale Colline del Moscato per la tutela e promozione dei vini prodotti con uva Moscato.",
+      "email": "enotecamango@gmail.com",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Mango",
+      "note": "Il sito web non è indicativo, ma contiene i contatti.",
+      "phone": "+39 0141 89291"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4003259736,
+    "lat": 44.7634476,
+    "lon": 7.5364862,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Moretta",
+      "wikidata": "Q70357499"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4257491634,
+    "lat": 44.3263376,
+    "lon": 7.5451931,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Alto",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4481962106,
+    "lat": 44.6426625,
+    "lon": 8.4796724,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Ovrano"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4486062890,
+    "lat": 44.6632885,
+    "lon": 8.5028486,
+    "tags": {
+      "addr:city": "Visone",
+      "addr:postcode": "15010",
+      "addr:street": "Piazza Castello",
+      "description": "Borgo medioevale fortificato (XI sec.) del quale restano una porta, resti del fossato, ruderi del Castello Malaspina (XIV sec) con una torre",
+      "historic": "castle",
+      "name": "Castello Malaspina (sec. XIV) (ruderi con torre)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4492565476,
+    "lat": 44.6664203,
+    "lon": 8.5516299,
+    "tags": {
+      "addr:city": "Morsasco",
+      "addr:housenumber": "11",
+      "addr:street": "Via Castello",
+      "contact:facebook": "https://www.facebook.com/castellodimorsasco/",
+      "description": "Castello medioevale, già dei Malaspina. Proprietà privata.",
+      "email": "castellodimorsasco@gmail.com",
+      "historic": "castle",
+      "name": "Castello Pallavicino di Morsasco",
+      "old_name": "Castello dei Malaspina",
+      "phone": "+39 334 3769833",
+      "website": "https://www.castellodimorsasco.it",
+      "wikidata": "Q73002380"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4492569833,
+    "lat": 44.6661361,
+    "lon": 8.5517372,
+    "tags": {
+      "historic": "castle",
+      "name": "Borgo del Castello di Morsasco"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4492604479,
+    "lat": 44.6987994,
+    "lon": 8.5223879,
+    "tags": {
+      "addr:city": "Strevi",
+      "addr:housenumber": "8",
+      "addr:postcode": "15019",
+      "addr:street": "Piazza Giacomo Matteotti",
+      "historic": "castle",
+      "name": "Castello di Strevi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4492619755,
+    "lat": 44.6933765,
+    "lon": 8.5591133,
+    "tags": {
+      "access": "yes",
+      "addr:city": "Orsara Bormida",
+      "addr:housenumber": "11",
+      "addr:postcode": "15010",
+      "addr:street": "Via Al Castello",
+      "email": "info@orsara.com",
+      "historic": "castle",
+      "name": "Castello di Orsara Bormida",
+      "phone": "+39 0143 367016",
+      "website": "http://www.orsara.com/sito/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4492622626,
+    "lat": 44.7440079,
+    "lon": 8.5449412,
+    "tags": {
+      "addr:city": "Castelnuovo Bormida",
+      "addr:housenumber": "1",
+      "addr:street": "Via Castello",
+      "description": "Castello cinto da mura, con ponte levatoio. Fondazione anno 1023 d. C. Proprietà privata, ora in abbandono.",
+      "historic": "castle",
+      "name": "Castello di Castelnuovo Bormida",
+      "wikidata": "Q113376849"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4492624105,
+    "lat": 44.7494542,
+    "lon": 8.5183605,
+    "tags": {
+      "addr:city": "Cassine",
+      "addr:housenumber": "1",
+      "addr:postcode": "15016",
+      "addr:street": "Via dei Conti Zoppi",
+      "historic": "castle",
+      "name": "Palazzo Zoppi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4492628245,
+    "lat": 44.7325592,
+    "lon": 8.4690079,
+    "tags": {
+      "addr:city": "Ricaldone",
+      "addr:housenumber": "2",
+      "addr:postcode": "15010",
+      "addr:street": "Via Roma",
+      "description": "Palazzo signorile costruito dalla famiglia Gandolfi nel 1700 d. C. (famiglia ora estinta). Proprietà privata",
+      "historic": "castle",
+      "name": "Palazzo Gandolfi - Alliaga"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4791309523,
+    "lat": 43.9139229,
+    "lon": 8.0668283,
+    "tags": {
+      "historic": "castle",
+      "name": "Torre Saracena"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5355449176,
+    "lat": 44.3413738,
+    "lon": 7.9836502,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Torre medioevale Scagnello"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5365811531,
+    "lat": 44.4221738,
+    "lon": 7.7098176,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Morozzo"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5365980745,
+    "lat": 44.4233232,
+    "lon": 7.760352,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Rocca de' Baldi",
+      "wikidata": "Q55390716"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5646320251,
+    "lat": 44.5562259,
+    "lon": 9.1194141,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Fieschi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5791842675,
+    "lat": 44.7370752,
+    "lon": 7.9625355,
+    "tags": {
+      "addr:city": "Corneliano d'Alba",
+      "addr:postcode": "12040",
+      "addr:street": "Via Lemonte",
+      "castle_type": "tower",
+      "contact:mobile": "+39 338 965 4524",
+      "description": "Torre visitabile dopo i lavori di ristrutturazione.",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Torre decagonale",
+      "tourism": "attraction",
+      "website": "https://www.torredicorneliano.it/it/home/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6050667638,
+    "lat": 44.6819343,
+    "lon": 7.5680407,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Famiglia Da Ponte"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6373419248,
+    "lat": 44.6135616,
+    "lon": 9.0160015,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello della Pietra",
+      "name:lij": "Castello da Pria",
+      "source": "Regione Liguria",
+      "tourism": "attraction",
+      "wikidata": "Q1048842",
+      "wikipedia": "it:Castello della Pietra"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6466726440,
+    "lat": 44.7667305,
+    "lon": 8.068214,
+    "tags": {
+      "addr:city": "Magliano Alfieri",
+      "addr:housenumber": "4",
+      "addr:street": "Via Alfieri",
+      "email": "info@amicicastelloalfieri.org",
+      "historic": "castle",
+      "name": "Castello Alfieri",
+      "opening_hours": "Apr-Oct: Sa-Su 10:30-18:30; easter +1 day,Apr 25,May 01,Aug 15 10:30-18:30",
+      "phone": "+39 0173 66117",
+      "website": "https://www.amicicastelloalfieri.org/",
+      "wikidata": "Q55377098"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7823468714,
+    "lat": 44.4215037,
+    "lon": 8.2991348,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castellazzo",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8164270199,
+    "lat": 44.4459283,
+    "lon": 8.3959609,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Giusvalla",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8176223219,
+    "lat": 44.6140124,
+    "lon": 7.9356886,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello della Volta",
+      "wikidata": "Q113366463"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8467949420,
+    "lat": 44.6386108,
+    "lon": 8.2294947,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Vesime"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8580587517,
+    "lat": 44.5077815,
+    "lon": 7.9196959,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello vista fiume Tanaro"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8658468963,
+    "lat": 44.5436965,
+    "lon": 7.5383421,
+    "tags": {
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo dei Conti Falletti"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8658468964,
+    "lat": 44.5432949,
+    "lon": 7.5364675,
+    "tags": {
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo \"Il Vaticano\" dei Conti Falletti"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8950883003,
+    "lat": 44.5482821,
+    "lon": 9.2359101,
+    "tags": {
+      "historic": "castle",
+      "name": "Rudere"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9009801858,
+    "lat": 44.5659783,
+    "lon": 7.5786828,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello (ruderi)",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9061178440,
+    "lat": 44.6497185,
+    "lon": 8.3993873,
+    "tags": {
+      "access": "permissive",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "loc_name": "tinassa",
+      "name": "Castel Moncrescente",
+      "ruins": "castle",
+      "source_type_GPS": "yes",
+      "website": "http://www.prolocoarzello.com/tinassa"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9244497096,
+    "lat": 44.3656393,
+    "lon": 8.2838429,
+    "tags": {
+      "access": "private",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castello di Quassolo",
+      "website": "https://www.castellodiquassolo.com/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9256352553,
+    "lat": 44.5888544,
+    "lon": 9.3051193,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Castelluzzo di Pietranera",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9862020543,
+    "lat": 43.9723588,
+    "lon": 7.9431192,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello del Maro",
+      "ruins": "castle",
+      "wikidata": "Q55109037"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10154015175,
+    "lat": 44.6383479,
+    "lon": 9.0487306,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Piansuola",
+      "ruins": "no",
+      "wikidata": "Q113376873"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10694502837,
+    "lat": 44.1822644,
+    "lon": 8.2732766,
+    "tags": {
+      "access": "unknown",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello dei Folchi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11047926634,
+    "lat": 43.8185121,
+    "lon": 7.7749558,
+    "tags": {
+      "access": "permit",
+      "addr:city": "Sanremo",
+      "addr:country": "IT",
+      "addr:district": "IM",
+      "addr:housenumber": "7",
+      "addr:postcode": "18038",
+      "addr:street": "Piazza Oratorio dei Dolori",
+      "addr:suburb": "La Pigna",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo Gentile Spinola",
+      "source": "local knowledge;survey",
+      "start_date": "1702"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11185215769,
+    "lat": 44.7469194,
+    "lon": 7.4787309,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Cardè",
+      "wikidata": "Q113366472"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12480017722,
+    "lat": 44.4014959,
+    "lon": 7.6865042,
+    "tags": {
+      "addr:city": "Margarita",
+      "addr:housenumber": "36",
+      "addr:postcode": "12040",
+      "addr:street": "Via Gino Bertone",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Castello dei Conti Solaro della Margarita",
+      "website": "https://www.castellodellamargarita.com/",
+      "wikidata": "Q142306617"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12512407180,
+    "lat": 43.8674448,
+    "lon": 7.9302165,
+    "tags": {
+      "historic": "castle",
+      "name": "Ruderi Castello",
+      "wikidata": "Q113171956"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13165822847,
+    "lat": 44.7257062,
+    "lon": 8.4504801,
+    "tags": {
+      "historic": "castle",
+      "ruins": "yes",
+      "wikidata": "Q113376014"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13184965299,
+    "lat": 44.6150444,
+    "lon": 9.4819601,
+    "tags": {
+      "access": "private",
+      "castle_type": "manor",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello Malaspina"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13432215715,
+    "lat": 44.3614614,
+    "lon": 7.6485956,
+    "tags": {
+      "alt_name": "Castello di Rudinì",
+      "historic": "castle",
+      "name": "Castello di Beinette",
+      "wikidata": "Q131741935"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13909465908,
+    "lat": 44.7638967,
+    "lon": 8.8635723,
+    "tags": {
+      "historic": "ruins",
+      "ruins": "castle",
+      "wikidata": "Q113376345",
+      "wikipedia": "it:Castello di Cassano Spinola"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14092916624,
+    "lat": 44.56581,
+    "lon": 7.208882,
+    "tags": {
+      "alt_name": "Batteria del Culet",
+      "historic": "fort",
+      "name": "Batteria del Collet"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14092916625,
+    "lat": 44.5842857,
+    "lon": 7.198467,
+    "tags": {
+      "historic": "fort",
+      "name": "Batteria di Becetto"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14124457927,
+    "lat": 43.8183867,
+    "lon": 7.7749098,
+    "tags": {
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo Pretorio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 13860276,
+    "center": {
+      "lat": 44.4128008,
+      "lon": 8.9771102
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte di Santa Tecla",
+      "wikidata": "Q3748630",
+      "wikipedia": "it:Forte Santa Tecla"
+    }
+  },
+  {
+    "type": "way",
+    "id": 13860282,
+    "center": {
+      "lat": 44.446686,
+      "lon": 8.9377457
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Forte Puin",
+      "wikidata": "Q3748601",
+      "wikipedia": "it:Forte Puin"
+    }
+  },
+  {
+    "type": "way",
+    "id": 13860289,
+    "center": {
+      "lat": 44.4612235,
+      "lon": 8.9395935
+    },
+    "tags": {
+      "building": "yes",
+      "ele": "672",
+      "historic": "fort",
+      "name": "Forte Diamante",
+      "wikidata": "Q3748547",
+      "wikipedia": "it:Forte Diamante"
+    }
+  },
+  {
+    "type": "way",
+    "id": 13860294,
+    "center": {
+      "lat": 44.4568345,
+      "lon": 8.9328321
+    },
+    "tags": {
+      "building": "yes",
+      "building:colour": "grey",
+      "height": "10",
+      "historic": "fort",
+      "name": "Forte Fratello Minore",
+      "ruins": "yes",
+      "wikidata": "Q3748557",
+      "wikipedia": "it:Forte Fratello Minore"
+    }
+  },
+  {
+    "type": "way",
+    "id": 15460418,
+    "center": {
+      "lat": 44.4378901,
+      "lon": 8.9207852
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Forte Begato",
+      "wikidata": "Q3748517",
+      "wikipedia": "it:Forte Begato"
+    }
+  },
+  {
+    "type": "way",
+    "id": 19783033,
+    "center": {
+      "lat": 44.4213356,
+      "lon": 8.991712
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte Richelieu",
+      "wikidata": "Q3748603",
+      "wikipedia": "it:Forte Richelieu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 19783152,
+    "center": {
+      "lat": 44.434309,
+      "lon": 8.9980457
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte Monteratti",
+      "wikidata": "Q3748584",
+      "wikipedia": "it:Forte Monteratti"
+    }
+  },
+  {
+    "type": "way",
+    "id": 19783169,
+    "center": {
+      "lat": 44.4289691,
+      "lon": 8.9717571
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "loc_name": "La Torretta",
+      "name": "Torre Quezzi",
+      "wikidata": "Q3995250",
+      "wikipedia": "it:Torre Quezzi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 23652516,
+    "center": {
+      "lat": 44.4177291,
+      "lon": 8.9433996
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Torre San Bernardino",
+      "wikidata": "Q3995259",
+      "wikipedia": "it:Torre San Bernardino"
+    }
+  },
+  {
+    "type": "way",
+    "id": 25143792,
+    "center": {
+      "lat": 44.4101973,
+      "lon": 8.9736399
+    },
+    "tags": {
+      "alt_name": "Centro Congressi Castello Simon Boccanegra",
+      "building": "yes",
+      "historic": "castle",
+      "layer": "1",
+      "name": "Castello Simon Boccanegra",
+      "ref": "54",
+      "wheelchair": "yes",
+      "wikidata": "Q107643367"
+    }
+  },
+  {
+    "type": "way",
+    "id": 25621217,
+    "center": {
+      "lat": 44.1503613,
+      "lon": 8.2845426
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Pietra"
+    }
+  },
+  {
+    "type": "way",
+    "id": 27563715,
+    "center": {
+      "lat": 44.37169,
+      "lon": 9.0924657
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Cirla"
+    }
+  },
+  {
+    "type": "way",
+    "id": 27661098,
+    "center": {
+      "lat": 44.4802187,
+      "lon": 8.7089022
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte Geremia",
+      "website": "https://www.101giteinliguria.it/forte-geremia-a-due-passi-da-genova/",
+      "wikidata": "Q3748561",
+      "wikimedia_commons": "Category:Forte Geremia",
+      "wikipedia": "it:Forte Geremia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 27823142,
+    "center": {
+      "lat": 44.2947609,
+      "lon": 8.33663
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte Baraccone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 28244674,
+    "center": {
+      "lat": 44.4067783,
+      "lon": 8.9320226
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo Agostino e Benedetto Viale",
+      "source": "Regione Liguria",
+      "wikidata": "Q3889511",
+      "wikipedia": "it:Palazzo Agostino e Benedetto Viale"
+    }
+  },
+  {
+    "type": "way",
+    "id": 32700021,
+    "center": {
+      "lat": 44.4265966,
+      "lon": 8.9636878
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte Quezzi",
+      "wikidata": "Q3748602",
+      "wikipedia": "it:Forte Quezzi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 38480258,
+    "center": {
+      "lat": 43.9930235,
+      "lon": 7.7660298
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello",
+      "wikidata": "Q17624172",
+      "wikipedia": "it:Castello di Triora"
+    }
+  },
+  {
+    "type": "way",
+    "id": 41467498,
+    "center": {
+      "lat": 44.4064087,
+      "lon": 8.9307358
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo Agostino e Giacomo Salvago",
+      "source": "Regione Liguria",
+      "url": "http://www.irolli.it/genova_unesco/palazzo/piazza_san_bernardo_26.html",
+      "wikidata": "Q3889512",
+      "wikipedia": "it:Palazzo Agostino e Giacomo Salvago"
+    }
+  },
+  {
+    "type": "way",
+    "id": 43871433,
+    "center": {
+      "lat": 44.4101334,
+      "lon": 8.8959114
+    },
+    "tags": {
+      "alt_name": "Palazzo della Fortezza",
+      "building": "government",
+      "castle_type": "manor",
+      "historic": "castle",
+      "loc_name": "La Fortezza",
+      "name": "Villa Grimaldi",
+      "wikidata": "Q15845579",
+      "wikipedia": "it:Villa Grimaldi (La Fortezza)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 44832478,
+    "center": {
+      "lat": 44.4078485,
+      "lon": 8.8985841
+    },
+    "tags": {
+      "building": "yes",
+      "building:levels": "4",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Pallavicino",
+      "ref:cercamemoria": "vs28",
+      "roof:shape": "pyramidal",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 52006952,
+    "center": {
+      "lat": 44.4373013,
+      "lon": 8.9888132
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "tower",
+      "historic": "castle",
+      "name": "Torre Serralunga"
+    }
+  },
+  {
+    "type": "way",
+    "id": 54168632,
+    "center": {
+      "lat": 44.415553,
+      "lon": 8.9468916
+    },
+    "tags": {
+      "architect": "Gino Coppedè",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Mackenzie",
+      "source": "Regione Liguria",
+      "start_date": "1893",
+      "wikidata": "Q3662330",
+      "wikimedia_commons": "Category:Castello Mackenzie (Genoa)",
+      "wikipedia": "it:Castello Mackenzie"
+    }
+  },
+  {
+    "type": "way",
+    "id": 58480178,
+    "center": {
+      "lat": 44.6740305,
+      "lon": 8.4726108
+    },
+    "tags": {
+      "addr:city": "Acqui Terme",
+      "addr:housenumber": "2",
+      "addr:street": "Via Ottavio Morelli",
+      "alt_name": "Castello Di Acqui Terme",
+      "historic": "castle",
+      "name": "Castello dei Paleologi",
+      "wikidata": "Q55370149"
+    }
+  },
+  {
+    "type": "way",
+    "id": 63804461,
+    "center": {
+      "lat": 44.6913526,
+      "lon": 8.8043758
+    },
+    "tags": {
+      "addr:housenumber": "14",
+      "addr:street": "Via al Forte",
+      "barrier": "wall",
+      "castle_type": "fortress",
+      "description": "I giorni di apertura sono variabili, consultare il PDF in “Visita il Forte di Gavi” ( www.polomusealepiemonte.beniculturali.it/index.php/musei-e-luoghi-della-cultura/forte-di-gavi/visita-il-forte-di-gavi/)",
+      "email": "pm-pie.gavi@beniculturali.it",
+      "historic": "castle",
+      "name": "Forte di Gavi",
+      "opening_hours": "Oct-Mar: Mo-Su 08:30-16:30; Apr-Sep: Mo-Sa 08:30-16:30; Su 09:30-17:30; Mo, Tu off",
+      "phone": "+39 0143 643554",
+      "wall": "castle_wall",
+      "website": "http://www.associazionefortedigavi.it/",
+      "wikidata": "Q3748679",
+      "wikipedia": "it:Forte di Gavi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 64524073,
+    "center": {
+      "lat": 44.4762683,
+      "lon": 8.4786697
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castello Bellavista"
+    }
+  },
+  {
+    "type": "way",
+    "id": 75574786,
+    "center": {
+      "lat": 44.078775,
+      "lon": 7.873148
+    },
+    "tags": {
+      "ele": "920",
+      "historic": "fort",
+      "name": "Forte Bellarasco",
+      "wikidata": "Q113174104"
+    }
+  },
+  {
+    "type": "way",
+    "id": 75574790,
+    "center": {
+      "lat": 44.0839118,
+      "lon": 7.8735091
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Forte Centrale",
+      "wikidata": "Q113172748"
+    }
+  },
+  {
+    "type": "way",
+    "id": 77517522,
+    "center": {
+      "lat": 44.4289326,
+      "lon": 8.9335986
+    },
+    "tags": {
+      "access": "permissive",
+      "historic": "castle",
+      "name": "Forte Castellaccio",
+      "wikidata": "Q7119441",
+      "wikimedia_commons": "Category:Forte Castellaccio",
+      "wikipedia": "it:Forte Castellaccio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 78197988,
+    "center": {
+      "lat": 44.4241428,
+      "lon": 8.8964811
+    },
+    "tags": {
+      "building": "yes",
+      "building:levels": "2",
+      "historic": "castle",
+      "name": "Forte Crocetta",
+      "wikidata": "Q3748544",
+      "wikipedia": "it:Forte Crocetta"
+    }
+  },
+  {
+    "type": "way",
+    "id": 78197990,
+    "center": {
+      "lat": 44.4243036,
+      "lon": 8.9001664
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte Tenaglia",
+      "source": "PCN 2006",
+      "wikidata": "Q3748648",
+      "wikipedia": "it:Forte Tenaglia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 79594695,
+    "center": {
+      "lat": 44.6107281,
+      "lon": 8.0002968
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "email": "info@castellodiserralunga.it",
+      "fee": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Serralunga d'Alba",
+      "opening_hours": "Mar 16-Apr 30,May 01-Oct 31: Sa,Su 10:30-13:30,14:30-18:30; May 01-Oct 31: Mo,Th,Fr 14:30-18:30; Nov 01-10: Mo,Th,Fr 14:30-17:30; Nov 01-10,Nov 11-30: Sa,Su 10:30-13:30,14:30-17:30; Dec 01,Dec 07-08,Dec 28-29: 10:30-13:30,14:30-17:30",
+      "phone": "+39 0173 613358",
+      "ruins": "no",
+      "tourism": "museum",
+      "website": "https://www.castellodiserralunga.it/",
+      "wikidata": "Q55189251",
+      "wikipedia": "it:Castello di Serralunga d'Alba"
+    }
+  },
+  {
+    "type": "way",
+    "id": 80179343,
+    "center": {
+      "lat": 44.4279955,
+      "lon": 8.2412611
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello del Carretto"
+    }
+  },
+  {
+    "type": "way",
+    "id": 80282074,
+    "center": {
+      "lat": 44.6111788,
+      "lon": 7.9440503
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Falletti",
+      "wikidata": "Q109623879"
+    }
+  },
+  {
+    "type": "way",
+    "id": 83800858,
+    "center": {
+      "lat": 44.6365494,
+      "lon": 8.5856385
+    },
+    "tags": {
+      "email": "castellodicremolino@msn.com",
+      "historic": "castle",
+      "name": "Castello di Cremolino",
+      "name:uk": "Кремоліно",
+      "phone": "+39 0143 879970",
+      "wikidata": "Q71827224",
+      "wikipedia": "it:Castello di Cremolino"
+    }
+  },
+  {
+    "type": "way",
+    "id": 84380536,
+    "center": {
+      "lat": 44.318916,
+      "lon": 8.3390431
+    },
+    "tags": {
+      "building": "fort",
+      "historic": "fort",
+      "name": "Forte di Monte Burot",
+      "ruins": "yes",
+      "start_date": "1885..1890",
+      "wikidata": "Q3748685"
+    }
+  },
+  {
+    "type": "way",
+    "id": 86328056,
+    "center": {
+      "lat": 44.3870546,
+      "lon": 8.0324769
+    },
+    "tags": {
+      "building": "yes",
+      "description": "Sull’altura che sovrasta la città, il casato aleramico fondò il Castrum Cevae, dando di fatto il via al Marchesato di Ceva. L’antico castello fu distrutto nel XV secolo per volere dei Savoia e vennero riattati due palazzi, detti Castello Rosso e Castello",
+      "historic": "castle",
+      "name": "Castello"
+    }
+  },
+  {
+    "type": "way",
+    "id": 93136904,
+    "center": {
+      "lat": 44.7815042,
+      "lon": 7.933701
+    },
+    "tags": {
+      "access": "permissive",
+      "castle_type": "defensive",
+      "contact:facebook": "https://www.facebook.com/castellomonteuroero/",
+      "email": "info@castellomonteuroero.it",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Monteu Roero",
+      "phone": "+39 0141 739528",
+      "website": "https://www.castellomonteuroero.it",
+      "wikidata": "Q113366675"
+    }
+  },
+  {
+    "type": "way",
+    "id": 97760699,
+    "center": {
+      "lat": 44.2887767,
+      "lon": 8.2932074
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello del Caroggio",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 98374703,
+    "center": {
+      "lat": 44.4368012,
+      "lon": 8.8940367
+    },
+    "tags": {
+      "building": "yes",
+      "building:levels": "3",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Durazzo Pallavicini",
+      "roof:shape": "hipped",
+      "wikidata": "Q108764804"
+    }
+  },
+  {
+    "type": "way",
+    "id": 101329277,
+    "center": {
+      "lat": 44.0974151,
+      "lon": 7.8325724
+    },
+    "tags": {
+      "ele": "1434",
+      "historic": "fort",
+      "name": "Forte Montescio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 104731253,
+    "center": {
+      "lat": 44.313532,
+      "lon": 7.1778251
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Forte Neghino"
+    }
+  },
+  {
+    "type": "way",
+    "id": 106485405,
+    "center": {
+      "lat": 44.0672764,
+      "lon": 7.8618717
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Castello di Pornassio",
+      "wikidata": "Q113172741"
+    }
+  },
+  {
+    "type": "way",
+    "id": 114730175,
+    "center": {
+      "lat": 44.4034513,
+      "lon": 8.9692333
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte San Martino",
+      "wikidata": "Q16556920",
+      "wikipedia": "it:Forte San Martino"
+    }
+  },
+  {
+    "type": "way",
+    "id": 120597926,
+    "center": {
+      "lat": 44.3187521,
+      "lon": 9.3262411
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "man_made": "tower",
+      "name": "Castello di Chiavari",
+      "wikidata": "Q3662567",
+      "wikipedia": "it:Castello di Chiavari"
+    }
+  },
+  {
+    "type": "way",
+    "id": 125727254,
+    "center": {
+      "lat": 44.3373879,
+      "lon": 9.3375558
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello"
+    }
+  },
+  {
+    "type": "way",
+    "id": 128923024,
+    "center": {
+      "lat": 44.3808996,
+      "lon": 8.1360471
+    },
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Palazzo Cordero di Montezemolo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 134196998,
+    "center": {
+      "lat": 44.4092658,
+      "lon": 8.8994959
+    },
+    "tags": {
+      "building": "yes",
+      "building:levels": "4",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Negrone Moro",
+      "ref:cercamemoria": "vs3",
+      "roof:shape": "pyramidal",
+      "wikidata": "Q15845586",
+      "wikipedia": "it:Villa Negrone Moro"
+    }
+  },
+  {
+    "type": "way",
+    "id": 134877014,
+    "center": {
+      "lat": 44.6233788,
+      "lon": 7.5552654
+    },
+    "tags": {
+      "castle_type": "manor",
+      "email": "info@castellidilagnasco.it",
+      "historic": "castle",
+      "historic:civilization": "western_roman",
+      "name": "Castelli Tapparelli D'Azeglio",
+      "phone": "+39 345 5015789",
+      "website": "https://castellidilagnasco.it/",
+      "wikipedia": "it:Lagnasco#Castello_Tapparelli_d'Azeglio_-_Castelli_di_Lagnasco"
+    }
+  },
+  {
+    "type": "way",
+    "id": 136404354,
+    "center": {
+      "lat": 44.406269,
+      "lon": 8.9299792
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo di Marcantonio Sauli",
+      "source": "Regione Liguria",
+      "wikidata": "Q3890414",
+      "wikipedia": "it:Palazzo di Marcantonio Sauli"
+    }
+  },
+  {
+    "type": "way",
+    "id": 140178172,
+    "center": {
+      "lat": 44.4106131,
+      "lon": 8.8945976
+    },
+    "tags": {
+      "building": "villa",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Lercari Sauli 'La Semplicità'",
+      "ref:cercamemoria": "vs13",
+      "wikidata": "Q16621453",
+      "wikipedia": "it:Villa Lercari Sauli"
+    }
+  },
+  {
+    "type": "way",
+    "id": 142317573,
+    "center": {
+      "lat": 44.6531628,
+      "lon": 7.9948815
+    },
+    "tags": {
+      "addr:housenumber": "5",
+      "addr:street": "Via Castello",
+      "building": "yes",
+      "contact:email": "info@castellogrinzane.com",
+      "contact:fax": "+39 0173 231343",
+      "contact:phone": "+39 0173 262159",
+      "contact:website": "http://www.castellogrinzane.com",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Grinzane Cavour",
+      "wikidata": "Q3662629",
+      "wikipedia": "it:Castello di Grinzane Cavour"
+    }
+  },
+  {
+    "type": "way",
+    "id": 144469474,
+    "center": {
+      "lat": 44.6206924,
+      "lon": 8.1324002
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Borgomale"
+    }
+  },
+  {
+    "type": "way",
+    "id": 146536548,
+    "center": {
+      "lat": 44.3361583,
+      "lon": 8.3444076
+    },
+    "tags": {
+      "area": "yes",
+      "ele": "424",
+      "historic": "ruins",
+      "name": "Castello di Altare",
+      "ruins": "castle",
+      "start_date": "C11..C12",
+      "wikidata": "Q3662463"
+    }
+  },
+  {
+    "type": "way",
+    "id": 150080147,
+    "center": {
+      "lat": 44.2089318,
+      "lon": 8.415437
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Monte Ursino",
+      "tourism": "attraction",
+      "wikidata": "Q3662728",
+      "wikipedia": "it:Castello di Monte Ursino"
+    }
+  },
+  {
+    "type": "way",
+    "id": 152049444,
+    "center": {
+      "lat": 44.3520614,
+      "lon": 9.3162307
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Torre di San Rufino"
+    }
+  },
+  {
+    "type": "way",
+    "id": 154339459,
+    "center": {
+      "lat": 44.3933182,
+      "lon": 8.9596522
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "castle",
+      "name": "Forte San Giuliano",
+      "wikidata": "Q3748609",
+      "wikipedia": "it:Forte San Giuliano"
+    }
+  },
+  {
+    "type": "way",
+    "id": 154384153,
+    "center": {
+      "lat": 44.418423,
+      "lon": 8.8909063
+    },
+    "tags": {
+      "building": "yes",
+      "building:levels": "2",
+      "historic": "castle",
+      "name": "Forte Belvedere",
+      "ruins": "yes",
+      "wikidata": "Q3748518",
+      "wikipedia": "it:Forte Belvedere (Genova)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 154545927,
+    "center": {
+      "lat": 44.4182627,
+      "lon": 8.9245869
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "image": "http://www.castellodalbertiseventi.it/foto_album/photogallery.htm",
+      "name": "Castello D'Albertis",
+      "url": "https://www.museidigenova.it/it/castello-dalbertis-museo-delle-culture-del-mondo",
+      "wheelchair": "yes",
+      "wikidata": "Q3662403",
+      "wikipedia": "it:Castello d'Albertis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 156513295,
+    "center": {
+      "lat": 44.1710327,
+      "lon": 8.3501865
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Fortezza di Castelfranco",
+      "wikidata": "Q3662214",
+      "wikipedia": "it:Castelfranco (Finale Ligure)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 160965698,
+    "center": {
+      "lat": 44.5296233,
+      "lon": 7.4681135
+    },
+    "tags": {
+      "access": "permissive",
+      "addr:city": "Busca",
+      "addr:housenumber": "17",
+      "addr:postcode": "12022",
+      "addr:street": "Strada Romantica",
+      "building": "yes",
+      "castle_type": "manor",
+      "contact:email": "castellodelroccolo@libero.it",
+      "contact:facebook": "https://www.facebook.com/castellodelroccolo/",
+      "contact:instagram": "https://www.instagram.com/castellodelroccolo/",
+      "contact:mobile": "+39 333 9875841",
+      "contact:website": "http://www.castellodelroccolo.it/it/",
+      "fee": "yes",
+      "historic": "castle",
+      "historic:civilization": "modern",
+      "name": "Castello del Roccolo",
+      "ref:vatin": "IT03658750041",
+      "tourism": "attraction",
+      "wikidata": "Q52205645"
+    }
+  },
+  {
+    "type": "way",
+    "id": 162215977,
+    "center": {
+      "lat": 44.4059558,
+      "lon": 8.929442
+    },
+    "tags": {
+      "addr:housename": "Palazzo Embriaci",
+      "addr:housenumber": "5",
+      "addr:postcode": "16123",
+      "addr:street": "Piazza Embriaci",
+      "alt_name": "Palazzo Brignole Sale",
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo Embriaci",
+      "note": "Wikipedia lo nomina come Palazzo Giulio Sale",
+      "source": "Regione Liguria",
+      "wikidata": "Q3890229",
+      "wikipedia": "it:Palazzo Giulio Sale"
+    }
+  },
+  {
+    "type": "way",
+    "id": 168057405,
+    "center": {
+      "lat": 44.2775148,
+      "lon": 7.9130392
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Cordero di Pamparato",
+      "wikidata": "Q67010539"
+    }
+  },
+  {
+    "type": "way",
+    "id": 172019906,
+    "center": {
+      "lat": 44.6267305,
+      "lon": 8.7360356
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Castello di Casaleggio",
+      "phone": "+39 0143 877134",
+      "wikidata": "Q70332648",
+      "wikimedia_commons": "Category:Castello di Casaleggio Boiro"
+    }
+  },
+  {
+    "type": "way",
+    "id": 172282769,
+    "center": {
+      "lat": 43.8618,
+      "lon": 7.8496219
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "La Fortezza",
+      "ruins": "church",
+      "wikidata": "Q110583599",
+      "wikimedia_commons": "Category:Castle of Taggia",
+      "wikipedia": "it:Castello di Taggia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 181575433,
+    "center": {
+      "lat": 44.4346375,
+      "lon": 8.4665614
+    },
+    "tags": {
+      "access": "no",
+      "building": "forte_militare",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Forte Lodrino inferiore",
+      "ruins": "yes",
+      "wikidata": "Q3748680",
+      "wikipedia": "it:Forte di Lodrino Inferiore"
+    }
+  },
+  {
+    "type": "way",
+    "id": 181575434,
+    "center": {
+      "lat": 44.4424051,
+      "lon": 8.4595992
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Forte Lodrino superiore",
+      "ruins": "yes",
+      "wikidata": "Q3748682",
+      "wikipedia": "it:Forte di Lodrino Superiore"
+    }
+  },
+  {
+    "type": "way",
+    "id": 184661282,
+    "center": {
+      "lat": 44.7679267,
+      "lon": 9.3829967
+    },
+    "tags": {
+      "addr:city": "Bobbio",
+      "addr:housenumber": "3",
+      "addr:postcode": "29022",
+      "addr:street": "Strada del Torrino",
+      "castle_type": "defensive",
+      "email": "pm-ero@beniculturali.it",
+      "fee": "yes",
+      "historic": "castle",
+      "name": "Castello Malaspina Dal Verme",
+      "opening_hours": "Jun 01-Sep 30: Tu-Sa 10:15-16:15; Su,PH 10:00-13:00,15:00-18:00; Mo off; Oct 01-May 31: Mo-Sa 09:00-15:00; Su off; Jan 01 off; Dec 25 off",
+      "phone": "+39 0523 936500",
+      "source": "Regione Emilia Romagna",
+      "website": "http://www.polomusealeemiliaromagna.beniculturali.it/musei/castello-malaspina-di-bobbio",
+      "wikidata": "Q3662333",
+      "wikipedia": "it:Castello Malaspiniano (Bobbio)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 186406857,
+    "center": {
+      "lat": 44.230135,
+      "lon": 8.4149179
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Spotorno",
+      "ruins": "yes",
+      "wikidata": "Q3662909",
+      "wikipedia": "it:Castello di Spotorno"
+    }
+  },
+  {
+    "type": "way",
+    "id": 189247923,
+    "center": {
+      "lat": 44.2267547,
+      "lon": 8.1934277
+    },
+    "tags": {
+      "access": "private",
+      "building": "yes",
+      "historic": "fort",
+      "name": "Forte Tortagna",
+      "wikidata": "Q3748652",
+      "wikipedia": "it:Forte Tortagna"
+    }
+  },
+  {
+    "type": "way",
+    "id": 191925463,
+    "center": {
+      "lat": 44.6705692,
+      "lon": 8.6470149
+    },
+    "tags": {
+      "access": "permissive",
+      "addr:city": "Rocca Grimalda",
+      "addr:housenumber": "2",
+      "addr:postcode": "15078",
+      "addr:street": "Piazza Borgatta",
+      "building": "castle",
+      "castle_type": "defensive",
+      "contact:facebook": "https://www.facebook.com/Castello-di-Rocca-Grimalda-212803582080724/",
+      "email": "info@castelloroccagrimalda.it",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello Malaspina-Grimaldi",
+      "phone": "+39 0143 873128",
+      "website": "https://www.castelloroccagrimalda.it/",
+      "wikidata": "Q55385780"
+    }
+  },
+  {
+    "type": "way",
+    "id": 196701422,
+    "center": {
+      "lat": 44.0860735,
+      "lon": 7.8675796
+    },
+    "tags": {
+      "access": "no",
+      "building": "yes",
+      "historic": "fort",
+      "name": "Forte Pozzanghi",
+      "wikidata": "Q114064626"
+    }
+  },
+  {
+    "type": "way",
+    "id": 200438108,
+    "center": {
+      "lat": 44.3020795,
+      "lon": 9.214032
+    },
+    "tags": {
+      "building": "house",
+      "historic": "castle",
+      "name": "Castello Brown",
+      "name:zh": "Castello Brown城堡",
+      "source": "Regione Liguria",
+      "website": "https://www.castellobrown.com/index.php",
+      "wikidata": "Q3662311",
+      "wikipedia": "it:Castello Brown"
+    }
+  },
+  {
+    "type": "way",
+    "id": 200589176,
+    "center": {
+      "lat": 43.8510602,
+      "lon": 7.6254187
+    },
+    "tags": {
+      "alt_name": "Castello dei Doria",
+      "building": "castel",
+      "historic": "castle",
+      "name": "Castello di Dolceacqua",
+      "source": "Regione Liguria",
+      "tourism": "attraction",
+      "wikidata": "Q2969137",
+      "wikimedia_commons": "Category:Castello (Dolceacqua)",
+      "wikipedia": "it:Castello di Dolceacqua"
+    }
+  },
+  {
+    "type": "way",
+    "id": 200589281,
+    "center": {
+      "lat": 43.850274,
+      "lon": 7.6244059
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo Doria",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 201021210,
+    "center": {
+      "lat": 43.8259824,
+      "lon": 7.6943495
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo dei Monaci",
+      "source": "Regione Liguria",
+      "wikidata": "Q48814193",
+      "wikimedia_commons": "Category:Palazzo dei Monaci, Seborga"
+    }
+  },
+  {
+    "type": "way",
+    "id": 201031529,
+    "center": {
+      "lat": 44.3281882,
+      "lon": 9.3198857
+    },
+    "tags": {
+      "building": "house",
+      "historic": "castle",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 201032167,
+    "center": {
+      "lat": 44.3281573,
+      "lon": 9.3200823
+    },
+    "tags": {
+      "building": "house",
+      "historic": "castle",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 201032456,
+    "center": {
+      "lat": 44.3281923,
+      "lon": 9.320133
+    },
+    "tags": {
+      "building": "house",
+      "historic": "castle",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 201032575,
+    "center": {
+      "lat": 44.3282138,
+      "lon": 9.3200449
+    },
+    "tags": {
+      "building": "house",
+      "historic": "castle",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 201820795,
+    "center": {
+      "lat": 44.0225707,
+      "lon": 7.8738858
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "castle",
+      "contact:phone": "+39 0183 34015",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello dei Marchesi di Clavesana",
+      "opening_hours": "Su[-1] 14:00-18:00",
+      "source": "Regione Liguria",
+      "wikidata": "Q55182712"
+    }
+  },
+  {
+    "type": "way",
+    "id": 202165998,
+    "center": {
+      "lat": 44.1241866,
+      "lon": 8.1740214
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello dei Del Carretto",
+      "source": "Regione Liguria",
+      "wikidata": "Q113163603"
+    }
+  },
+  {
+    "type": "way",
+    "id": 202166018,
+    "center": {
+      "lat": 44.1037601,
+      "lon": 8.2381962
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Borelli"
+    }
+  },
+  {
+    "type": "way",
+    "id": 202331393,
+    "center": {
+      "lat": 44.1872008,
+      "lon": 8.2707659
+    },
+    "tags": {
+      "access": "private",
+      "building": "house",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo ex scuole elementari",
+      "source": "Regione Liguria;local knowledge"
+    }
+  },
+  {
+    "type": "way",
+    "id": 202432872,
+    "center": {
+      "lat": 44.3558753,
+      "lon": 8.3481664
+    },
+    "tags": {
+      "building": "house",
+      "historic": "castle",
+      "name": "Palazzo Cappa",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 202433694,
+    "center": {
+      "lat": 44.3328887,
+      "lon": 8.3534366
+    },
+    "tags": {
+      "building": "fort",
+      "historic": "fort",
+      "name": "Forte Tagliata di Altare",
+      "ruins": "yes",
+      "source": "Regione Liguria",
+      "start_date": "1885..1890",
+      "wikidata": "Q3748646"
+    }
+  },
+  {
+    "type": "way",
+    "id": 202433853,
+    "center": {
+      "lat": 44.3325777,
+      "lon": 8.3506715
+    },
+    "tags": {
+      "building": "fort",
+      "historic": "fort",
+      "name": "Forte Tagliata di Altare",
+      "ruins": "yes",
+      "source": "Regione Liguria",
+      "start_date": "1885..1890",
+      "wikidata": "Q3748646"
+    }
+  },
+  {
+    "type": "way",
+    "id": 202483872,
+    "center": {
+      "lat": 44.1809753,
+      "lon": 8.3201069
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castel Gavone",
+      "ruins": "yes",
+      "source": "Regione Liguria",
+      "wikidata": "Q2967888",
+      "wikipedia": "it:Castel Gavone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 202904353,
+    "center": {
+      "lat": 44.3210167,
+      "lon": 8.465572
+    },
+    "tags": {
+      "alt_name": "Palazzo Imperiale",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Migliardi",
+      "source": "Regione Liguria",
+      "wikidata": "Q3890294",
+      "wikipedia": "it:Palazzo Imperiale"
+    }
+  },
+  {
+    "type": "way",
+    "id": 203199308,
+    "center": {
+      "lat": 44.3736228,
+      "lon": 8.6241132
+    },
+    "tags": {
+      "building": "house",
+      "historic": "castle",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 203201343,
+    "center": {
+      "lat": 44.3385353,
+      "lon": 8.508032
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Torre Calcinara",
+      "source": "Regione Liguria",
+      "wikidata": "Q113163667"
+    }
+  },
+  {
+    "type": "way",
+    "id": 203204253,
+    "center": {
+      "lat": 44.336218,
+      "lon": 8.538487
+    },
+    "tags": {
+      "building": "house",
+      "historic": "castle",
+      "name": "Casa Fortezza di Roglio",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 203204705,
+    "center": {
+      "lat": 44.3500585,
+      "lon": 8.5661312
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Castello Capelli",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 203604211,
+    "center": {
+      "lat": 44.4064876,
+      "lon": 8.6802333
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Torre dei Saraceni",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204216990,
+    "center": {
+      "lat": 44.551353,
+      "lon": 8.9351411
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Gavarone",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204218038,
+    "center": {
+      "lat": 44.4937499,
+      "lon": 8.913341
+    },
+    "tags": {
+      "access": "private",
+      "building": "house",
+      "historic": "castle",
+      "historic:civilization": "modern",
+      "name": "Castello di San Cipriano",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204218384,
+    "center": {
+      "lat": 44.5426594,
+      "lon": 8.9329484
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Ramenzoni",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204218760,
+    "center": {
+      "lat": 44.5421016,
+      "lon": 8.9340947
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Nena",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204230480,
+    "center": {
+      "lat": 44.5431188,
+      "lon": 8.9343487
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Ida",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204231080,
+    "center": {
+      "lat": 44.5442419,
+      "lon": 8.9359074
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Orsi",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204285459,
+    "center": {
+      "lat": 44.5874289,
+      "lon": 8.9376644
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Palazzo Spinola",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204288100,
+    "center": {
+      "lat": 44.567944,
+      "lon": 8.9921135
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello dei Fieschi",
+      "phone": "+39 010 9360103",
+      "source": "Comune di Savignone",
+      "wikidata": "Q3662887",
+      "wikipedia": "it:Castello di Savignone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204693781,
+    "center": {
+      "lat": 44.3504205,
+      "lon": 9.1511696
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Castello della Dragonara",
+      "tourism": "attraction",
+      "wikidata": "Q3662434",
+      "wikipedia": "it:Castello della Dragonara"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204694244,
+    "center": {
+      "lat": 44.3355498,
+      "lon": 9.2254833
+    },
+    "tags": {
+      "building": "house",
+      "historic": "castle",
+      "name": "Castello di Punta Pagana",
+      "source": "Regione Liguria",
+      "wikidata": "Q3662821",
+      "wikipedia": "it:Castello di Punta Pagana"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204696088,
+    "center": {
+      "lat": 44.3504186,
+      "lon": 9.1511611
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "layer": "1"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204701819,
+    "center": {
+      "lat": 44.3324302,
+      "lon": 9.2139396
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "name": "Castello di Santa Margherita Ligure",
+      "source": "Regione Liguria",
+      "start_date": "1550",
+      "wikidata": "Q3662879",
+      "wikipedia": "it:Castello di Santa Margherita Ligure"
+    }
+  },
+  {
+    "type": "way",
+    "id": 204742593,
+    "center": {
+      "lat": 44.3478706,
+      "lon": 9.2341175
+    },
+    "tags": {
+      "alt_name": "Castello Sul Mare",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Rapallo",
+      "source": "Regione Liguria",
+      "wikidata": "Q2970340",
+      "wikipedia": "it:Castello di Rapallo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 206871056,
+    "center": {
+      "lat": 44.7476484,
+      "lon": 7.2993188
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Bagnolo",
+      "website": "https://www.castellodibagnolo.it/",
+      "wikidata": "Q113366461"
+    }
+  },
+  {
+    "type": "way",
+    "id": 207606339,
+    "center": {
+      "lat": 44.783799,
+      "lon": 7.3745376
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Casa-Forte degli Acaja Racconigi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 212650231,
+    "center": {
+      "lat": 44.7302133,
+      "lon": 7.5755496
+    },
+    "tags": {
+      "addr:housenumber": "4",
+      "addr:postcode": "12030",
+      "addr:street": "Via Vitale",
+      "amenity": "events_venue",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello dei Solaro",
+      "website": "https://www.castellodeisolaro.it/",
+      "wikidata": "Q3662415",
+      "wikipedia": "it:Castello dei Solaro"
+    }
+  },
+  {
+    "type": "way",
+    "id": 218941660,
+    "center": {
+      "lat": 44.2301034,
+      "lon": 7.9249285
+    },
+    "tags": {
+      "alt_name": "Castello Reale di Casotto",
+      "castle_type": "stately",
+      "heritage": "1",
+      "heritage:operator": "whc",
+      "historic": "castle",
+      "name": "Reggia di Valcasotto",
+      "source": "bing",
+      "website": "https://kalata.it/esperienza/castello-di-casotto/",
+      "wikidata": "Q19863",
+      "wikipedia": "it:Reggia di Valcasotto"
+    }
+  },
+  {
+    "type": "way",
+    "id": 221468656,
+    "center": {
+      "lat": 44.2222923,
+      "lon": 8.1837786
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte Merizzo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 221468659,
+    "center": {
+      "lat": 44.2419958,
+      "lon": 8.201728
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Forte Settepani"
+    }
+  },
+  {
+    "type": "way",
+    "id": 221570968,
+    "center": {
+      "lat": 44.7987296,
+      "lon": 7.4537512
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "name": "Casaforte di Marchierù",
+      "wikidata": "Q3662674",
+      "wikipedia": "it:Castello di Marchierù"
+    }
+  },
+  {
+    "type": "way",
+    "id": 222078874,
+    "center": {
+      "lat": 44.3967267,
+      "lon": 8.2745818
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Cairo Montenotte",
+      "ruins": "yes",
+      "wikidata": "Q3662521",
+      "wikipedia": "it:Castello di Cairo Montenotte"
+    }
+  },
+  {
+    "type": "way",
+    "id": 225258198,
+    "center": {
+      "lat": 43.966071,
+      "lon": 8.1451986
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Paraxo - Castello di Andora",
+      "source": "Regione Liguria",
+      "wikidata": "Q3662468",
+      "wikipedia": "it:Castello di Andora"
+    }
+  },
+  {
+    "type": "way",
+    "id": 225421201,
+    "center": {
+      "lat": 43.9093972,
+      "lon": 8.0821332
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo Ardoino",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 225421538,
+    "center": {
+      "lat": 43.907197,
+      "lon": 8.0801586
+    },
+    "tags": {
+      "building": "yes",
+      "building:material": "plaster",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo del Parco",
+      "wikidata": "Q54872766"
+    }
+  },
+  {
+    "type": "way",
+    "id": 225423951,
+    "center": {
+      "lat": 43.9099239,
+      "lon": 8.0813423
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo Maglione",
+      "source": "Regione Liguria",
+      "wikidata": "Q124029126"
+    }
+  },
+  {
+    "type": "way",
+    "id": 225495284,
+    "center": {
+      "lat": 43.867841,
+      "lon": 7.9322009
+    },
+    "tags": {
+      "amenity": "place_of_worship",
+      "building": "church",
+      "castle_type": "defensive",
+      "denomination": "catholic",
+      "historic": "castle",
+      "name": "Chiesa-fortezza di San Pietro",
+      "religion": "christian",
+      "source": "Regione Liguria",
+      "wikidata": "Q3667801",
+      "wikipedia": "it:Chiesa-fortezza di San Pietro"
+    }
+  },
+  {
+    "type": "way",
+    "id": 226569003,
+    "center": {
+      "lat": 44.2406916,
+      "lon": 9.4866471
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castello di Monleone",
+      "source": "Regione Liguria",
+      "wikidata": "Q3748731",
+      "wikimedia_commons": "Category:Fortezza di Monleone (Moneglia)",
+      "wikipedia": "it:Fortezza di Monleone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 226614337,
+    "center": {
+      "lat": 44.2762896,
+      "lon": 9.3949147
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Corradino",
+      "source": "Regione Liguria",
+      "wikimedia_commons": "File:Sestri Levante - villa Corradino.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 226614805,
+    "center": {
+      "lat": 44.2735728,
+      "lon": 9.3987732
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Villa Sertorio",
+      "source": "Regione Liguria",
+      "wikimedia_commons": "Category:Villa Sertorio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 227706069,
+    "center": {
+      "lat": 44.6581218,
+      "lon": 7.3892535
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte del Bramafam",
+      "wikidata": "Q113366973"
+    }
+  },
+  {
+    "type": "way",
+    "id": 233802928,
+    "center": {
+      "lat": 44.5478209,
+      "lon": 9.4516505
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "name": "Castello Malaspina Fieschi-Doria",
+      "wikidata": "Q3662882",
+      "wikipedia": "it:Castello di Santo Stefano d'Aveto"
+    }
+  },
+  {
+    "type": "way",
+    "id": 234419930,
+    "center": {
+      "lat": 43.9012106,
+      "lon": 7.7262769
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240327219,
+    "center": {
+      "lat": 44.6816813,
+      "lon": 7.895661
+    },
+    "tags": {
+      "access": "private",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Pollenzo",
+      "ref:whc": "823bis-012",
+      "wikidata": "Q19854"
+    }
+  },
+  {
+    "type": "way",
+    "id": 244913531,
+    "center": {
+      "lat": 44.3060517,
+      "lon": 7.1732391
+    },
+    "tags": {
+      "addr:city": "Vinadio",
+      "addr:postcode": "12010",
+      "addr:street": "Piazza Vittorio Veneto",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 246161585,
+    "center": {
+      "lat": 44.6699012,
+      "lon": 8.7293302
+    },
+    "tags": {
+      "email": ": doriadimontaldeo@hotmail.it",
+      "historic": "castle",
+      "name": "Castello di Montaldeo",
+      "phone": "+39 0144 849113",
+      "wikidata": "Q55391491"
+    }
+  },
+  {
+    "type": "way",
+    "id": 255266223,
+    "center": {
+      "lat": 44.3102772,
+      "lon": 8.1586177
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Murialdo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 257826790,
+    "center": {
+      "lat": 44.3138022,
+      "lon": 8.4607804
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Forte della Madonna degli Angeli",
+      "wikidata": "Q3748668",
+      "wikipedia": "it:Forte della Madonna degli Angeli"
+    }
+  },
+  {
+    "type": "way",
+    "id": 263689468,
+    "center": {
+      "lat": 44.5922958,
+      "lon": 8.4201664
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Torre di Cartosio",
+      "tourism": "attraction",
+      "wikidata": "Q113376357"
+    }
+  },
+  {
+    "type": "way",
+    "id": 268621762,
+    "center": {
+      "lat": 44.6391837,
+      "lon": 8.6695126
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "name": "Castello di Tagliolo",
+      "tourism": "attraction",
+      "wikidata": "Q67013822"
+    }
+  },
+  {
+    "type": "way",
+    "id": 268669655,
+    "center": {
+      "lat": 44.2939312,
+      "lon": 8.4410719
+    },
+    "tags": {
+      "access": "no",
+      "building": "yes",
+      "historic": "fort",
+      "name": "Forte di Madonna del Monte",
+      "start_date": "1881",
+      "tourism": "attraction",
+      "wikidata": "Q3748684",
+      "wikipedia": "it:Forte di Madonna del Monte"
+    }
+  },
+  {
+    "type": "way",
+    "id": 275799249,
+    "center": {
+      "lat": 44.7617008,
+      "lon": 8.7841066
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo del Governatore",
+      "start_date": "C18"
+    }
+  },
+  {
+    "type": "way",
+    "id": 276082350,
+    "center": {
+      "lat": 44.3624161,
+      "lon": 8.2085227
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello dei Del Carretto"
+    }
+  },
+  {
+    "type": "way",
+    "id": 288153547,
+    "center": {
+      "lat": 44.0613385,
+      "lon": 7.712358
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Batterie du Mt Saccarel",
+      "name:it": "Batteria di Monte Saccarello"
+    }
+  },
+  {
+    "type": "way",
+    "id": 290662292,
+    "center": {
+      "lat": 44.130734,
+      "lon": 7.4670906
+    },
+    "tags": {
+      "description": "Ricovero in caverna",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 291585355,
+    "center": {
+      "lat": 44.6278083,
+      "lon": 8.3679572
+    },
+    "tags": {
+      "building": "house",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 291714288,
+    "center": {
+      "lat": 44.313983,
+      "lon": 7.3824739
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Opera 5"
+    }
+  },
+  {
+    "type": "way",
+    "id": 293419203,
+    "center": {
+      "lat": 44.2611432,
+      "lon": 8.4501327
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte San Giacomo",
+      "ruins": "yes",
+      "source": "Regione Liguria",
+      "wikidata": "Q3748607",
+      "wikipedia": "it:Forte San Giacomo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 294801918,
+    "center": {
+      "lat": 44.2353126,
+      "lon": 8.1132747
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Calizzano",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 295329855,
+    "center": {
+      "lat": 44.6476152,
+      "lon": 8.3245762
+    },
+    "tags": {
+      "access": "permissive",
+      "addr:city": "Monastero Bormida",
+      "addr:housenumber": "1",
+      "addr:postcode": "14058",
+      "addr:street": "Piazza Castello",
+      "castle_type": "defensive",
+      "email": "info@comunemonastero.at.it",
+      "historic": "castle",
+      "historic:civilization": "modern",
+      "name": "Castello di Monastero Bormida",
+      "phone": "+39 0144 88012",
+      "website": "https://www.castelliaperti.it/it/strutture/lista/item/castello-di-monastero-bormida.html",
+      "wikidata": "Q29884491",
+      "wikimedia_commons": "Category:Castello (Monastero Bormida)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 296612990,
+    "center": {
+      "lat": 44.1417266,
+      "lon": 7.2834502
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "military": "barracks"
+    }
+  },
+  {
+    "type": "way",
+    "id": 301069786,
+    "center": {
+      "lat": 44.3467023,
+      "lon": 8.4019558
+    },
+    "tags": {
+      "building": "house",
+      "historic": "castle",
+      "layer": "1",
+      "name": "Castel Sant'Agata",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 302223409,
+    "center": {
+      "lat": 44.6423429,
+      "lon": 7.4869031
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "castle",
+      "name": "La Castiglia",
+      "tourism": "attraction",
+      "wikidata": "Q19365785",
+      "wikipedia": "it:La Castiglia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 305520553,
+    "center": {
+      "lat": 44.4323572,
+      "lon": 8.4778019
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Forte Moglie",
+      "wikidata": "Q3748581",
+      "wikipedia": "it:Forte Moglie"
+    }
+  },
+  {
+    "type": "way",
+    "id": 305520554,
+    "center": {
+      "lat": 44.426714,
+      "lon": 8.4714705
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Forte Scarato",
+      "website": "https://www.tripadvisor.it/Attraction_Review-g2360427-d12914324-Reviews-Forte_Scarato-Pontinvrea_Province_of_Savona_Liguria.html",
+      "wikidata": "Q3748633",
+      "wikipedia": "it:Forte Scarato"
+    }
+  },
+  {
+    "type": "way",
+    "id": 305520555,
+    "center": {
+      "lat": 44.4287557,
+      "lon": 8.473047
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Forte Tagliata del Giovo",
+      "wikidata": "Q3748642",
+      "wikimedia_commons": "Category:Forte Tagliata del Giovo (Pontinvrea)",
+      "wikipedia": "it:Forte Tagliata del Giovo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 305526328,
+    "center": {
+      "lat": 44.4247965,
+      "lon": 8.4632048
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Forte Bruciato",
+      "ruins": "yes",
+      "wikidata": "Q3748525",
+      "wikipedia": "it:Forte Bruciato"
+    }
+  },
+  {
+    "type": "way",
+    "id": 309141027,
+    "center": {
+      "lat": 44.5440752,
+      "lon": 7.835712
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello dei conti Costa"
+    }
+  },
+  {
+    "type": "way",
+    "id": 312367026,
+    "center": {
+      "lat": 44.6133055,
+      "lon": 9.1821371
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Torre Malaspina",
+      "ruins": "yes",
+      "wikidata": "Q113376356",
+      "wikimedia_commons": "Category:Torre Malaspina",
+      "wikipedia": "it:Castello Malaspina Fieschi Doria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 312774020,
+    "center": {
+      "lat": 44.537338,
+      "lon": 8.7003882
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Campo Ligure",
+      "wikidata": "Q1048820",
+      "wikipedia": "it:Castello di Campo Ligure"
+    }
+  },
+  {
+    "type": "way",
+    "id": 312803219,
+    "center": {
+      "lat": 44.478391,
+      "lon": 7.285128
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello dei Berardi",
+      "wikidata": "Q113366473"
+    }
+  },
+  {
+    "type": "way",
+    "id": 315687541,
+    "center": {
+      "lat": 44.3411888,
+      "lon": 8.507962
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Castellaro di Albisola Superiore",
+      "ruins": "yes",
+      "wikidata": "Q3662254",
+      "wikipedia": "it:Castellaro di Albisola Superiore"
+    }
+  },
+  {
+    "type": "way",
+    "id": 318396345,
+    "center": {
+      "lat": 44.435719,
+      "lon": 7.3778909
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Montemale",
+      "website": "https://castellodimontemale.it/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 321827254,
+    "center": {
+      "lat": 44.7503488,
+      "lon": 9.2835172
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Casaforte Malaspina"
+    }
+  },
+  {
+    "type": "way",
+    "id": 323327777,
+    "center": {
+      "lat": 44.4821295,
+      "lon": 7.4103815
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello della Morra del Villar"
+    }
+  },
+  {
+    "type": "way",
+    "id": 333165571,
+    "center": {
+      "lat": 44.2519066,
+      "lon": 8.4381154
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forte S. Elena",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 334861001,
+    "center": {
+      "lat": 43.8794228,
+      "lon": 7.6407084
+    },
+    "tags": {
+      "building": "castel",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Castello dei Doria",
+      "wikidata": "Q55165172",
+      "wikimedia_commons": "Category:Castle of Isolabona"
+    }
+  },
+  {
+    "type": "way",
+    "id": 338400703,
+    "center": {
+      "lat": 44.4504949,
+      "lon": 7.4623969
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Palazzasso di Caraglio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 338481639,
+    "center": {
+      "lat": 44.7401429,
+      "lon": 8.2272542
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Calosso"
+    }
+  },
+  {
+    "type": "way",
+    "id": 338703851,
+    "center": {
+      "lat": 44.1298163,
+      "lon": 8.1168602
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "wikidata": "Q112624781"
+    }
+  },
+  {
+    "type": "way",
+    "id": 339228485,
+    "center": {
+      "lat": 44.111149,
+      "lon": 8.1186864
+    },
+    "tags": {
+      "alt_name": "Castello del Carretto",
+      "building": "castle",
+      "castle_type": "Castello",
+      "historic": "castle",
+      "name": "Castello di Zuccarello",
+      "wikidata": "Q113163624"
+    }
+  },
+  {
+    "type": "way",
+    "id": 343993395,
+    "center": {
+      "lat": 44.3624363,
+      "lon": 8.2083135
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 343994223,
+    "center": {
+      "lat": 44.3624593,
+      "lon": 8.2083847
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 343994485,
+    "center": {
+      "lat": 44.3623429,
+      "lon": 8.2083736
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 344384553,
+    "center": {
+      "lat": 44.0890476,
+      "lon": 8.1290413
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Conscente",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 344385642,
+    "center": {
+      "lat": 44.0887664,
+      "lon": 8.1321792
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 344389543,
+    "center": {
+      "lat": 44.1101635,
+      "lon": 8.1594361
+    },
+    "tags": {
+      "access": "permissive",
+      "building": "yes",
+      "historic": "fort",
+      "name": "Forte Poggio Grande"
+    }
+  },
+  {
+    "type": "way",
+    "id": 344418183,
+    "center": {
+      "lat": 44.3110365,
+      "lon": 8.1198916
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castello di Bonetti"
+    }
+  },
+  {
+    "type": "way",
+    "id": 344901415,
+    "center": {
+      "lat": 44.3590954,
+      "lon": 8.1733944
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "name": "Castello di Roccavignale",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 345658892,
+    "center": {
+      "lat": 43.982214,
+      "lon": 7.8939055
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "source": "Regione Liguria",
+      "wikidata": "Q113171315"
+    }
+  },
+  {
+    "type": "way",
+    "id": 345664400,
+    "center": {
+      "lat": 44.0849054,
+      "lon": 7.8850361
+    },
+    "tags": {
+      "ele": "1212",
+      "historic": "fort",
+      "name": "Forte Richermo",
+      "ruins": "yes",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 350228217,
+    "center": {
+      "lat": 44.0307223,
+      "lon": 8.0598541
+    },
+    "tags": {
+      "access": "private",
+      "building": "house",
+      "denomination": "catholic",
+      "description": "Private home",
+      "historic": "castle",
+      "name": "Castello di Bestagno",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 353554693,
+    "center": {
+      "lat": 44.3902874,
+      "lon": 8.9768154
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Casareto",
+      "source": "Regione Liguria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 353721575,
+    "center": {
+      "lat": 44.4343937,
+      "lon": 8.8924601
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "name": "Castello Foltzer",
+      "source": "Regione Liguria",
+      "start_date": "Sec XVIII"
+    }
+  },
+  {
+    "type": "way",
+    "id": 354207538,
+    "center": {
+      "lat": 44.392822,
+      "lon": 8.9727659
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Stramesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 358038430,
+    "center": {
+      "lat": 44.5180591,
+      "lon": 7.8922467
+    },
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 365170032,
+    "center": {
+      "lat": 44.6521966,
+      "lon": 9.0040188
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello degli Spinola di Montessoro",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikidata": "Q3662744",
+      "wikipedia": "it:Castello di Montessoro"
+    }
+  },
+  {
+    "type": "way",
+    "id": 373090434,
+    "center": {
+      "lat": 44.3566251,
+      "lon": 8.128533
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Torre",
+      "wikidata": "Q113366434"
+    }
+  },
+  {
+    "type": "way",
+    "id": 375026467,
+    "center": {
+      "lat": 44.588497,
+      "lon": 7.6633606
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Genola"
+    }
+  },
+  {
+    "type": "way",
+    "id": 375756593,
+    "center": {
+      "lat": 44.1074679,
+      "lon": 8.0037623
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello dei Conti Cepollini",
+      "wikidata": "Q55391553"
+    }
+  },
+  {
+    "type": "way",
+    "id": 375797028,
+    "center": {
+      "lat": 44.1940802,
+      "lon": 8.0318582
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Torre dell'Impiccato",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 376004143,
+    "center": {
+      "lat": 44.3037798,
+      "lon": 8.0420857
+    },
+    "tags": {
+      "building": "yes",
+      "description": "resti della torre e mura",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 376005127,
+    "center": {
+      "lat": 44.3413607,
+      "lon": 7.9836197
+    },
+    "tags": {
+      "addr:city": "Scagnello",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Torre di Scagnello"
+    }
+  },
+  {
+    "type": "way",
+    "id": 376677315,
+    "center": {
+      "lat": 44.3415282,
+      "lon": 8.0561213
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Aleramo di Nucetto",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 376779498,
+    "center": {
+      "lat": 44.4017113,
+      "lon": 7.9641681
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello dei Marchesi del Carretto",
+      "wikimedia_commons": "File:Lesegno-Castello.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 376779664,
+    "center": {
+      "lat": 44.3681997,
+      "lon": 7.9699289
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Mombasiglio",
+      "wikidata": "Q120401225",
+      "wikipedia": "it:Castello di Mombasiglio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 376853248,
+    "center": {
+      "lat": 44.4162592,
+      "lon": 7.9202609
+    },
+    "tags": {
+      "access": "permissive",
+      "addr:city": "Niella Tanaro",
+      "addr:housenumber": "2",
+      "addr:postcode": "12060",
+      "addr:street": "Via Venti Settembre",
+      "building": "yes",
+      "castle_type": "defensive",
+      "contact:facebook": "https://www.facebook.com/castelloniellatanaro/",
+      "description": "resti della torre e mura",
+      "email": "info@castelloniellatanaro.com",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Niella Tanaro",
+      "phone": "+39 335 7634057",
+      "website": "https://www.castelloniellatanaro.com",
+      "wikidata": "Q77437768"
+    }
+  },
+  {
+    "type": "way",
+    "id": 376875207,
+    "center": {
+      "lat": 44.3263797,
+      "lon": 7.9385064
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Torre"
+    }
+  },
+  {
+    "type": "way",
+    "id": 382137621,
+    "center": {
+      "lat": 44.7261055,
+      "lon": 8.0802887
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Palazzo dei Galleani",
+      "wikidata": "Q125590558"
+    }
+  },
+  {
+    "type": "way",
+    "id": 382161696,
+    "center": {
+      "lat": 44.6848938,
+      "lon": 8.1500772
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello"
+    }
+  },
+  {
+    "type": "way",
+    "id": 382162938,
+    "center": {
+      "lat": 44.7054084,
+      "lon": 8.2335457
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "man_made": "tower",
+      "name": "Torre Medievale",
+      "name:en": "Medieval Tower",
+      "ruins": "yes",
+      "start_date": "C12",
+      "tower:type": "defensive",
+      "wikidata": "Q113366963",
+      "wikimedia_commons": "Category:Torre medievale (Santo Stefano Belbo)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 382776594,
+    "center": {
+      "lat": 44.6786734,
+      "lon": 7.97581
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Roddi",
+      "wikidata": "Q69359879",
+      "wikipedia": "it:Castello di Roddi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 382969407,
+    "center": {
+      "lat": 44.663718,
+      "lon": 7.7281501
+    },
+    "tags": {
+      "alt_name": "Villa Grosso di Grana",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Marene"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383214670,
+    "center": {
+      "lat": 44.7399259,
+      "lon": 7.6635728
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383217119,
+    "center": {
+      "lat": 44.7393986,
+      "lon": 7.6627235
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Palazzo Balbo Ferrero"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383221709,
+    "center": {
+      "lat": 44.686274,
+      "lon": 7.6206974
+    },
+    "tags": {
+      "access": "permissive",
+      "addr:city": "Monasterolo di Savigliano",
+      "addr:housenumber": "6",
+      "addr:postcode": "12030",
+      "addr:street": "Piazza Castello",
+      "building": "yes",
+      "castle_type": "defensive",
+      "description": "E' sede del Municipio.",
+      "email": "info@comune.monasterolodisavigliano.cn.it",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Monasterolo di Savigliano",
+      "phone": "+39 0172 373026",
+      "website": "https://www.castelliaperti.it/it/strutture/lista/item/castello-di-monasterolo-di-savigliano.html",
+      "wikidata": "Q113366671"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383338164,
+    "center": {
+      "lat": 44.770951,
+      "lon": 7.7856035
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello dei Seyssel d'Aix",
+      "wikidata": "Q18785404",
+      "wikipedia": "it:Castello dei Seyssel d'Aix"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383338165,
+    "center": {
+      "lat": 44.7524483,
+      "lon": 7.8071176
+    },
+    "tags": {
+      "access": "permissive",
+      "addr:city": "Sanfrè",
+      "addr:housenumber": "18",
+      "addr:postcode": "12040",
+      "addr:street": "Via delle Chiese",
+      "building": "yes",
+      "castle_type": "defensive",
+      "email": "sobrero.f@tiscali.it",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Sanfrè",
+      "phone": "+39 0172 58129",
+      "website": "https://www.castelliaperti.it/it/strutture/lista/item/castello-di-sanfre.html",
+      "wikidata": "Q113366839"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383363176,
+    "center": {
+      "lat": 44.6961955,
+      "lon": 7.9308808
+    },
+    "tags": {
+      "building": "castle",
+      "historic": "castle",
+      "name": "Castello di Santa Vittoria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383370635,
+    "center": {
+      "lat": 44.7193831,
+      "lon": 7.8852997
+    },
+    "tags": {
+      "access": "private",
+      "addr:city": "Pocapaglia",
+      "addr:postcode": "12060",
+      "addr:street": "Via Cavour",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castello di Pocapaglia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383381679,
+    "center": {
+      "lat": 44.742248,
+      "lon": 7.90641
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello dei Mirafiori di Sommariva Perno"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383381816,
+    "center": {
+      "lat": 44.7598993,
+      "lon": 7.9154513
+    },
+    "tags": {
+      "addr:city": "Baldissero d'Alba",
+      "addr:housenumber": "1",
+      "addr:postcode": "12040",
+      "addr:street": "Via Venticinque Aprile",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Colonna di Baldissero d'Alba"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383393472,
+    "center": {
+      "lat": 44.7391366,
+      "lon": 8.033315
+    },
+    "tags": {
+      "addr:city": "Guarene",
+      "addr:housenumber": "2",
+      "addr:postcode": "12050",
+      "addr:street": "Via Alessandro Roero",
+      "building": "yes",
+      "description": "Il Castello fa parte dell’itinerario del Barocco in Piemonte. La dimora storica situata al primo piano è una delle più interessanti di tutto il Piemonte. Il Castello è un luogo unico ed esclusivo.",
+      "historic": "castle",
+      "name": "Castello di Guarene"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383526800,
+    "center": {
+      "lat": 44.7999475,
+      "lon": 7.8188602
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383547004,
+    "center": {
+      "lat": 44.7668189,
+      "lon": 8.0684083
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383686033,
+    "center": {
+      "lat": 44.7681326,
+      "lon": 7.9272158
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383699998,
+    "center": {
+      "lat": 44.7959667,
+      "lon": 7.9930806
+    },
+    "tags": {
+      "addr:city": "Canale",
+      "addr:housenumber": "1",
+      "addr:postcode": "12043",
+      "addr:street": "Piazza Castello",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello dei Malabaila"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383879970,
+    "center": {
+      "lat": 44.6497641,
+      "lon": 7.8618196
+    },
+    "tags": {
+      "access": "private",
+      "building": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello Visconteo di Cherasco",
+      "start_date": "01-01-1348",
+      "wikidata": "Q104880061"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383914133,
+    "center": {
+      "lat": 44.6254495,
+      "lon": 7.5989634
+    },
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383914393,
+    "center": {
+      "lat": 44.6099258,
+      "lon": 7.6187498
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castello di Solere",
+      "wikidata": "Q113366841"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384602669,
+    "center": {
+      "lat": 44.7986756,
+      "lon": 7.6347838
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castello di Carpenetta",
+      "wikidata": "Q113366474"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384616785,
+    "center": {
+      "lat": 44.7666205,
+      "lon": 7.6212095
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Bonavalle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384616789,
+    "center": {
+      "lat": 44.7666272,
+      "lon": 7.6212097
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Bonavalle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384617737,
+    "center": {
+      "lat": 44.7066551,
+      "lon": 7.6039592
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "Castello di Ruffia",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384620876,
+    "center": {
+      "lat": 44.7528279,
+      "lon": 7.6019361
+    },
+    "tags": {
+      "access": "private",
+      "building": "yes",
+      "castle_type": "castrum",
+      "description": "Castello templare per anni e attualmente adibito a casa parrocchiale",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello dei Templari"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384782342,
+    "center": {
+      "lat": 44.6432753,
+      "lon": 7.4881402
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Antico Palazzo Comunale"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384918272,
+    "center": {
+      "lat": 44.4774678,
+      "lon": 7.8792416
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Carrù",
+      "wikidata": "Q77437124"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384935627,
+    "center": {
+      "lat": 44.4949858,
+      "lon": 7.5454282
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384949992,
+    "center": {
+      "lat": 44.5635811,
+      "lon": 7.4829371
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Il Castellotto"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384950237,
+    "center": {
+      "lat": 44.5698617,
+      "lon": 7.4561934
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Piasco"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384950297,
+    "center": {
+      "lat": 44.5642078,
+      "lon": 7.4811964
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Reynaudi",
+      "wikidata": "Q113366487"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384982490,
+    "center": {
+      "lat": 44.3629393,
+      "lon": 8.2265562
+    },
+    "tags": {
+      "ele": "697",
+      "historic": "castle",
+      "name": "Castello di Cosseria",
+      "ruins": "yes",
+      "wikidata": "Q3662588"
+    }
+  },
+  {
+    "type": "way",
+    "id": 385715831,
+    "center": {
+      "lat": 44.5619134,
+      "lon": 7.3191529
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Palazzo degli Orselli"
+    }
+  },
+  {
+    "type": "way",
+    "id": 386249818,
+    "center": {
+      "lat": 44.6035313,
+      "lon": 7.4696864
+    },
+    "tags": {
+      "addr:city": "Verzuolo",
+      "addr:housenumber": "120",
+      "addr:street": "Via al Castello",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Verzuolo",
+      "wikidata": "Q42417471",
+      "wikipedia": "en:Verzuolo Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 420249019,
+    "center": {
+      "lat": 44.1773729,
+      "lon": 8.3250096
+    },
+    "tags": {
+      "building": "yes",
+      "email": "pm-lig@beniculturali.it",
+      "historic": "castle",
+      "name": "Forte San Giovanni",
+      "opening_hours": "Fr-Su 11:00-17:00; Mo-Th off",
+      "phone": "+39 010 2710232",
+      "wikidata": "Q2967991",
+      "wikipedia": "it:Castel San Giovanni (Finale Ligure)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 428211188,
+    "center": {
+      "lat": 44.182274,
+      "lon": 8.2732605
+    },
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello dei Folchi",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 437076149,
+    "center": {
+      "lat": 43.9266048,
+      "lon": 8.1275118
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "tower",
+      "historic": "fort",
+      "historic_1": "ruins",
+      "name": "Torre dei Saraceni",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 439651232,
+    "center": {
+      "lat": 44.598815,
+      "lon": 8.3333198
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 465874232,
+    "center": {
+      "lat": 44.5873538,
+      "lon": 8.935051
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Borgo Fornari",
+      "tourism": "attraction",
+      "wikidata": "Q3662500",
+      "wikipedia": "it:Castello di Borgo Fornari"
+    }
+  },
+  {
+    "type": "way",
+    "id": 466485254,
+    "center": {
+      "lat": 44.7224122,
+      "lon": 8.2867336
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Palazzo Gancia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 471779634,
+    "center": {
+      "lat": 44.5450889,
+      "lon": 7.5379855
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Antico Castello",
+      "ruins": "yes",
+      "wikidata": "Q113366957"
+    }
+  },
+  {
+    "type": "way",
+    "id": 473848592,
+    "center": {
+      "lat": 44.5634983,
+      "lon": 7.481699
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Rosso",
+      "tourism": "hotel",
+      "wikidata": "Q111413168"
+    }
+  },
+  {
+    "type": "way",
+    "id": 477520785,
+    "center": {
+      "lat": 44.3227892,
+      "lon": 8.01579
+    },
+    "tags": {
+      "building": "yes",
+      "description": "resti della torre e mura",
+      "historic": "castle",
+      "name": "Torre Medioevale di Battifollo",
+      "wikidata": "Q113366464"
+    }
+  },
+  {
+    "type": "way",
+    "id": 484953055,
+    "center": {
+      "lat": 44.600077,
+      "lon": 8.0215393
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Sinio",
+      "wikidata": "Q113366842"
+    }
+  },
+  {
+    "type": "way",
+    "id": 495137909,
+    "center": {
+      "lat": 43.9802335,
+      "lon": 8.1591331
+    },
+    "tags": {
+      "building": "ruins",
+      "historic": "castle",
+      "image": "https://photos.app.goo.gl/G3JgPHcA4EiM8rocA",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 519916523,
+    "center": {
+      "lat": 44.7331369,
+      "lon": 8.7347659
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Francavilla Bisio",
+      "wikidata": "Q113376862"
+    }
+  },
+  {
+    "type": "way",
+    "id": 529456270,
+    "center": {
+      "lat": 44.6256146,
+      "lon": 8.3944467
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "man_made": "tower",
+      "name": "Torre"
+    }
+  },
+  {
+    "type": "way",
+    "id": 533594862,
+    "center": {
+      "lat": 44.0836277,
+      "lon": 8.1197806
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Forte di Rocca Liverna"
+    }
+  },
+  {
+    "type": "way",
+    "id": 534053035,
+    "center": {
+      "lat": 44.033433,
+      "lon": 8.1049605
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Garlenda"
+    }
+  },
+  {
+    "type": "way",
+    "id": 577973983,
+    "center": {
+      "lat": 44.3852947,
+      "lon": 8.0329945
+    },
+    "tags": {
+      "alt_name": "Torre Guelfa",
+      "building": "yes",
+      "description": "Unico esempio di torre-porta medioevale, conservata integralmente, che costituiva uno degli accessi alla città. La torre, a merlatura ghibellina, era parte integrante di un ponte di 12 arcate sul fiume Tanaro, distrutto dall’inondazione del 1331.",
+      "historic": "castle",
+      "man_made": "tower",
+      "name": "Torre di Porta Tanaro",
+      "tower:type": "defensive",
+      "wikimedia_commons": "File:Ceva-TorreDiPortaTanaro.jpg",
+      "wikipedia": "it:Ceva#Architetture militari"
+    }
+  },
+  {
+    "type": "way",
+    "id": 583586989,
+    "center": {
+      "lat": 44.3135803,
+      "lon": 9.2126168
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Torre Sarracena",
+      "wikidata": "Q113171909"
+    }
+  },
+  {
+    "type": "way",
+    "id": 587572419,
+    "center": {
+      "lat": 44.7291284,
+      "lon": 8.1450842
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Coazzolo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 609180819,
+    "center": {
+      "lat": 44.7752414,
+      "lon": 8.0310757
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Castellinaldo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 632641337,
+    "center": {
+      "lat": 44.6386009,
+      "lon": 8.7557204
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Mornese",
+      "wikidata": "Q65966488"
+    }
+  },
+  {
+    "type": "way",
+    "id": 670208644,
+    "center": {
+      "lat": 44.5922539,
+      "lon": 8.2720215
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 678874863,
+    "center": {
+      "lat": 44.1157934,
+      "lon": 8.0290281
+    },
+    "tags": {
+      "access": "no",
+      "building": "yes",
+      "castle_type": "Castello",
+      "historic": "castle",
+      "name": "Castello"
+    }
+  },
+  {
+    "type": "way",
+    "id": 685481016,
+    "center": {
+      "lat": 43.801677,
+      "lon": 7.5772297
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "castle",
+      "name": "Castel D'Appio",
+      "name:lij": "Caster d'Apiu",
+      "ruins": "yes",
+      "start_date": "1140",
+      "wall": "castle_wall",
+      "wikidata": "Q3662158",
+      "wikipedia": "it:Castel d'Appio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 707863020,
+    "center": {
+      "lat": 44.3075056,
+      "lon": 7.980918
+    },
+    "tags": {
+      "building": "ruins",
+      "description": "resti delle mura",
+      "historic": "castle",
+      "name": "Antiche Mura"
+    }
+  },
+  {
+    "type": "way",
+    "id": 709612411,
+    "center": {
+      "lat": 44.2945611,
+      "lon": 7.9812269
+    },
+    "tags": {
+      "description": "resti della torre e mura",
+      "historic": "castle",
+      "name": "Torre Medioevale di Viola Castello"
+    }
+  },
+  {
+    "type": "way",
+    "id": 710512240,
+    "center": {
+      "lat": 44.1503721,
+      "lon": 7.9108566
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "castle",
+      "historic": "castle",
+      "name": "Castello di Ormea",
+      "ruins": "yes",
+      "wikidata": "Q106205538"
+    }
+  },
+  {
+    "type": "way",
+    "id": 717502207,
+    "center": {
+      "lat": 44.3204866,
+      "lon": 7.8665408
+    },
+    "tags": {
+      "building": "yes",
+      "description": "resti delle mura",
+      "historic": "castle",
+      "name": "Ruderi Castello"
+    }
+  },
+  {
+    "type": "way",
+    "id": 717771059,
+    "center": {
+      "lat": 43.86725,
+      "lon": 7.6690639
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "layer": "1",
+      "name": "Castello Maraldi",
+      "start_date": "C16"
+    }
+  },
+  {
+    "type": "way",
+    "id": 721874143,
+    "center": {
+      "lat": 44.7897455,
+      "lon": 8.439508
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 746426881,
+    "center": {
+      "lat": 44.390371,
+      "lon": 7.829045
+    },
+    "tags": {
+      "access": "yes",
+      "building": "yes",
+      "castle_type": "defensive",
+      "email": "turistico@comune.mondovi.cn.it",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Torre Civica del Belvedere",
+      "opening_hours": "Apr,May,Jun,Oct: Sa, Su, PH 15:00-18:00; Jul,Aug,Sep: Sa, Su, PH 16:00-19:00",
+      "phone": "+39 0174 40389",
+      "website": "https://www.comune.mondovi.cn.it/vivere-la-citta/turismo/conoscere-mondovi/piazza/belvedere-torre-parco-del-tempo/",
+      "wikidata": "Q113014564",
+      "wikimedia_commons": "Category:Torre civica (Mondovì)",
+      "wikipedia": "it:Torre civica del Belvedere"
+    }
+  },
+  {
+    "type": "way",
+    "id": 766724061,
+    "center": {
+      "lat": 44.6391053,
+      "lon": 8.5540036
+    },
+    "tags": {
+      "addr:city": "Prasco",
+      "addr:housenumber": "1",
+      "addr:street": "Via Gallesio",
+      "building": "yes",
+      "description": "Castello cinto da mura, con particolare ghiacciaia \"a uovo\".. Proprietà privata della famiglia di origine, i conti Gallesio-Piuma",
+      "historic": "castle",
+      "name": "Castello Gallesio-Piuma di Prasco"
+    }
+  },
+  {
+    "type": "way",
+    "id": 779335556,
+    "center": {
+      "lat": 44.634164,
+      "lon": 8.708393
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 779335557,
+    "center": {
+      "lat": 44.6341588,
+      "lon": 8.7086819
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 779335558,
+    "center": {
+      "lat": 44.6342793,
+      "lon": 8.7084441
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 781357979,
+    "center": {
+      "lat": 44.1944176,
+      "lon": 8.0325179
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 781357980,
+    "center": {
+      "lat": 44.1945932,
+      "lon": 8.0321311
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 781509714,
+    "center": {
+      "lat": 43.8803885,
+      "lon": 7.6599212
+    },
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello della Lucertola",
+      "source": "Regione Liguria",
+      "tourism": "attraction",
+      "wikidata": "Q2971284",
+      "wikimedia_commons": "Category:Castello della Lucertola",
+      "wikipedia": "it:Castello della Lucertola"
+    }
+  },
+  {
+    "type": "way",
+    "id": 810031268,
+    "center": {
+      "lat": 44.7939404,
+      "lon": 8.7815489
+    },
+    "tags": {
+      "access": "permissive",
+      "building": "castle",
+      "building:colour": "orange",
+      "building:material": "brick",
+      "building:use": "public",
+      "castle_type": "defensive",
+      "email": "info@comune.pozzoloformigaro.al.it",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Pozzolo Formigaro",
+      "panoramax": "53220b2a-d8a2-46ab-bc06-7bac9bdf7cd6",
+      "phone": "+39 0143 417054",
+      "website": "http://www.pozzoloformigaro.gov.it/index.php?option=com_content&view=article&id=24&Itemid=43",
+      "wikidata": "Q55370395",
+      "wikimedia_commons": "Category:Castello (Pozzolo Formigaro)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 812552722,
+    "center": {
+      "lat": 44.0942857,
+      "lon": 8.1217412
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 812552723,
+    "center": {
+      "lat": 44.0838083,
+      "lon": 8.1165366
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 822077920,
+    "center": {
+      "lat": 44.6808974,
+      "lon": 8.676978
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Il Castello Adorno"
+    }
+  },
+  {
+    "type": "way",
+    "id": 833090766,
+    "center": {
+      "lat": 44.5851844,
+      "lon": 7.9686327
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Castello di Monforte - Palazzo Scarampi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 835288749,
+    "center": {
+      "lat": 44.1577495,
+      "lon": 7.9638032
+    },
+    "tags": {
+      "access": "yes",
+      "alt_name": "Torre di Barchi",
+      "building": "yes",
+      "historic": "fort",
+      "name": "Torre dei Saraceni",
+      "name:lij": "Tûre d'Bolchi",
+      "wikidata": "Q89915260",
+      "wikipedia": "it:Torre di Barchi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 865093045,
+    "center": {
+      "lat": 44.027193,
+      "lon": 8.1102206
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Ruderi del Castello dei Lengueglia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 865340947,
+    "center": {
+      "lat": 44.0790667,
+      "lon": 8.1070994
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello medievale dei Del Carretto",
+      "start_date": "XIII century"
+    }
+  },
+  {
+    "type": "way",
+    "id": 883460778,
+    "center": {
+      "lat": 44.4279444,
+      "lon": 8.9014239
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "ruins",
+      "name": "Torre delle bombe",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 886966483,
+    "center": {
+      "lat": 44.6439702,
+      "lon": 8.4260212
+    },
+    "tags": {
+      "addr:city": "Melazzo",
+      "addr:housenumber": "35",
+      "addr:street": "Via Amedeo d'Aosta",
+      "description": "Castello già dei Conti di Acquesana. Epoca Medievale (XI sec.) Nel 1004 vi nacque S. Guido (futuro vescovo di Acqui) e dal 1330 al 1333 vi soggiornò il re inglese Edward II Plantageneto (in fuga dalla moglie Isabella di Francia, che lo voleva uccidere).",
+      "historic": "castle",
+      "name": "Castello Gandolfi",
+      "phone": "+39 0144 41101"
+    }
+  },
+  {
+    "type": "way",
+    "id": 929226413,
+    "center": {
+      "lat": 44.7885588,
+      "lon": 8.2857681
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval"
+    }
+  },
+  {
+    "type": "way",
+    "id": 942943982,
+    "center": {
+      "lat": 44.0225407,
+      "lon": 7.87106
+    },
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 951763726,
+    "center": {
+      "lat": 43.8986042,
+      "lon": 8.0786447
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Forte Sant'Elmo",
+      "ruins": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 955048739,
+    "center": {
+      "lat": 44.2477148,
+      "lon": 7.5355582
+    },
+    "tags": {
+      "building": "yes",
+      "description": "resti delle mura",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 984044129,
+    "center": {
+      "lat": 44.2697538,
+      "lon": 9.3905778
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Matilde",
+      "wikimedia_commons": "File:Sestri Levante - villa Matilde.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 988057976,
+    "center": {
+      "lat": 44.3264487,
+      "lon": 7.9381501
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Palacium"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1012114200,
+    "center": {
+      "lat": 43.8147526,
+      "lon": 7.6619038
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Gabbiani"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1051877683,
+    "center": {
+      "lat": 44.3181381,
+      "lon": 7.7528508
+    },
+    "tags": {
+      "building": "yes",
+      "description": "resti delle mura",
+      "historic": "castle",
+      "name": "Ruderi Castello"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1054249293,
+    "center": {
+      "lat": 44.1833544,
+      "lon": 7.8725194
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1054249294,
+    "center": {
+      "lat": 44.1827997,
+      "lon": 7.846469
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "fort",
+      "name": "Ridotta Francese",
+      "name:it": "Ridotta Francese"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1056872238,
+    "center": {
+      "lat": 43.9408555,
+      "lon": 7.9440436
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Pietralata",
+      "tourism": "attraction",
+      "wikidata": "Q113177162"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1076848146,
+    "center": {
+      "lat": 44.1418278,
+      "lon": 7.2835172
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "layer": "-1",
+      "location": "underground"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1091269908,
+    "center": {
+      "lat": 44.4132476,
+      "lon": 8.8885566
+    },
+    "tags": {
+      "building": "yes",
+      "building:levels": "3.5",
+      "castle_type": "manor",
+      "historic": "castle",
+      "historic:civilization": "modern",
+      "name": "Villa Centurione Carpaneto",
+      "roof:shape": "hipped",
+      "wikidata": "Q55440858"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1201801211,
+    "center": {
+      "lat": 44.6444848,
+      "lon": 8.959804
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castello Spinola-Mignacco",
+      "wikidata": "Q3662379",
+      "wikipedia": "it:Castello Spinola-Mignacco"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1201801212,
+    "center": {
+      "lat": 44.6447485,
+      "lon": 8.9580878
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Castello Spinola",
+      "wikidata": "Q3662637"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1221387078,
+    "center": {
+      "lat": 44.2978086,
+      "lon": 7.4305733
+    },
+    "tags": {
+      "historic": "fort",
+      "loc_name": "Castlas",
+      "man_made": "tower",
+      "name": "Il Castellazzo",
+      "ruins": "yes",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1228287579,
+    "center": {
+      "lat": 44.5429954,
+      "lon": 8.9350064
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Anna"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1228348170,
+    "center": {
+      "lat": 44.5539544,
+      "lon": 8.9446165
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Linda"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1228348171,
+    "center": {
+      "lat": 44.5502395,
+      "lon": 8.9347573
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Marengo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1228348172,
+    "center": {
+      "lat": 44.5478247,
+      "lon": 8.9330107
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Tilde"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1228348173,
+    "center": {
+      "lat": 44.5434957,
+      "lon": 8.9356712
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Carpaneto"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1228349221,
+    "center": {
+      "lat": 44.5840755,
+      "lon": 8.9374326
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Bolla Pittaluga"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1228349222,
+    "center": {
+      "lat": 44.5923585,
+      "lon": 8.9368849
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Villa Pittaluga"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1279760499,
+    "center": {
+      "lat": 44.610474,
+      "lon": 8.0003415
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "tourism": "museum"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1289639727,
+    "center": {
+      "lat": 44.7507732,
+      "lon": 8.4331935
+    },
+    "tags": {
+      "addr:city": "Castelletto Molina",
+      "addr:housenumber": "1",
+      "addr:postcode": "14040",
+      "addr:street": "Piazza Quattro Novembre",
+      "building": "yes",
+      "description": "Fondato nel XV sec. Parzialmente pubblico. Parte pubblica: Palazzo con Salone e Cappella gentilizia. Parte privata: Casa rustica e giardino.",
+      "historic": "castle",
+      "name": "Castello Conti Veggi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1385333241,
+    "center": {
+      "lat": 44.7605742,
+      "lon": 8.4779006
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Maranzana",
+      "tower:type": "defensive",
+      "wikidata": "Q113374984"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1412506964,
+    "center": {
+      "lat": 44.2951687,
+      "lon": 7.1719117
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Batteria in Barbetta"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1442750920,
+    "center": {
+      "lat": 44.6025508,
+      "lon": 8.5097057
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1498072335,
+    "center": {
+      "lat": 43.9271105,
+      "lon": 8.1150638
+    },
+    "tags": {
+      "historic": "castle",
+      "wikidata": "Q3662562"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 1541465,
+    "center": {
+      "lat": 44.678184,
+      "lon": 8.605782
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Carpeneto",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2703171,
+    "center": {
+      "lat": 43.8147257,
+      "lon": 7.7780248
+    },
+    "tags": {
+      "building": "yes",
+      "description": "Forte Santa Tecla riapre al pubblico, dopo la sosta dovuta ai lavori di restauro, con la mostra “Dal Velocipede alla Bicicletta da Corsa”.",
+      "email": "pm-lig@beniculturali.it",
+      "historic": "fort",
+      "name": "Forte di Santa Tecla",
+      "phone": "+39 010 2710278",
+      "source": "Regione Liguria",
+      "start_date": "2022-05-01",
+      "type": "multipolygon",
+      "website": "https://www.musei.liguria.beniculturali.it/musei?mid=5072&nome=forte-santa-tecla",
+      "wikidata": "Q18288315",
+      "wikipedia": "it:Forte Santa Tecla (Sanremo)"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2714710,
+    "center": {
+      "lat": 44.1325556,
+      "lon": 8.2562146
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello Doria",
+      "source": "Regione Liguria",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2717670,
+    "center": {
+      "lat": 44.3331068,
+      "lon": 8.3517143
+    },
+    "tags": {
+      "building": "fort",
+      "historic": "fort",
+      "name": "Forte Cascinotto",
+      "ruins": "yes",
+      "type": "multipolygon",
+      "website": "https://www.loquis.com/it/loquis/454200/Forte+Cascinotto",
+      "wikidata": "Q3748530"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2717673,
+    "center": {
+      "lat": 44.3316092,
+      "lon": 8.3522414
+    },
+    "tags": {
+      "alt_name": "Forte Teggia",
+      "building": "fort",
+      "historic": "fort",
+      "name": "Forte Tecci",
+      "ruins": "yes",
+      "start_date": "1885..1890",
+      "type": "multipolygon",
+      "wikidata": "Q3748645"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2928249,
+    "center": {
+      "lat": 44.232336,
+      "lon": 8.1929769
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Sbarramento del Melogno",
+      "type": "site"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3419202,
+    "center": {
+      "lat": 44.4916974,
+      "lon": 8.1440249
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Prunetto",
+      "ruins": "no",
+      "type": "multipolygon",
+      "wikidata": "Q20375",
+      "wikipedia": "it:Prunetto"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5466161,
+    "center": {
+      "lat": 44.4152653,
+      "lon": 8.168082
+    },
+    "tags": {
+      "access": "permissive",
+      "addr:city": "Saliceto",
+      "addr:postcode": "12079",
+      "addr:street": "Via Vittorio Emanuele II",
+      "building": "yes",
+      "castle_type": "defensive",
+      "email": "castrumsaliceti@gmail.com",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello Marchesi del Carretto",
+      "phone": "+39 342 3570641",
+      "type": "multipolygon",
+      "website": "https://www.castelliaperti.it/it/strutture/lista/item/castello-di-saliceto.html",
+      "wikidata": "Q55391563"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5472490,
+    "center": {
+      "lat": 44.6818882,
+      "lon": 7.8940104
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "level": "3",
+      "name": "Agenzia di Pollenzo",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5481601,
+    "center": {
+      "lat": 44.3045362,
+      "lon": 8.4839459
+    },
+    "tags": {
+      "architect": "Giovanni Maria Olgiati",
+      "building": "castle",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "layer": "1",
+      "name": "Fortezza del Priamar",
+      "name:en": "Priamar Fortress",
+      "name:pl": "Forteca Priamar",
+      "start_date": "1544",
+      "type": "multipolygon",
+      "wikidata": "Q777001",
+      "wikipedia": "it:Fortezza del Priamar"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5685701,
+    "center": {
+      "lat": 44.7256985,
+      "lon": 8.1139979
+    },
+    "tags": {
+      "addr:city": "Neive",
+      "addr:housenumber": "1",
+      "addr:postcode": "12052",
+      "addr:street": "Via Castelborgo",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Neive",
+      "type": "multipolygon",
+      "website": "https://www.castellodineive.it/",
+      "wikidata": "Q72681657"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5707699,
+    "center": {
+      "lat": 44.769287,
+      "lon": 7.6757687
+    },
+    "tags": {
+      "addr:city": "Racconigi",
+      "addr:postcode": "12035",
+      "addr:street": "Piazza Carlo Alberto",
+      "building": "historic",
+      "castle_type": "stately",
+      "email": "pm-pie.racconigi@beniculturali.it",
+      "heritage": "1",
+      "heritage:operator": "whc",
+      "historic": "castle",
+      "name": "Castello Reale di Racconigi",
+      "opening_hours": "Tu-Su 09:00-18:00",
+      "phone": "+39 0172 84005",
+      "ref:whc": "823bis-010",
+      "type": "multipolygon",
+      "website": "https://polomusealepiemonte.beniculturali.it/index.php/musei-e-luoghi-della-cultura/castello-di-racconigi/",
+      "wikidata": "Q19851",
+      "wikipedia": "it:Castello Reale di Racconigi"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5721110,
+    "center": {
+      "lat": 44.7666205,
+      "lon": 7.6212095
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Bonavalle",
+      "type": "multipolygon",
+      "wikidata": "Q113366677"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5721692,
+    "center": {
+      "lat": 44.6143901,
+      "lon": 7.4827558
+    },
+    "tags": {
+      "access": "permissive",
+      "addr:city": "Manta",
+      "addr:housenumber": "5",
+      "addr:postcode": "12030",
+      "addr:street": "Via De Rege Thesauro",
+      "building": "yes",
+      "castle_type": "defensive",
+      "contact:email": "faimanta@fondoambiente.it",
+      "contact:facebook": "https://www.facebook.com/castellodellamanta/",
+      "contact:phone": "+39 0175 87822",
+      "contact:website": "https://www.fondoambiente.it/luoghi/castello-della-manta",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello della Manta",
+      "opening_hours": "Feb 25-Mar 31: We-Su 10:00-18:00; Sep 01-Dec 18: We-Su 10:00-18:00; Jun 01-Aug 31: We-Su 11:00-19:00",
+      "operator:wikidata": "Q838266",
+      "type": "multipolygon",
+      "wikidata": "Q630563",
+      "wikipedia": "it:Castello della Manta"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5926746,
+    "center": {
+      "lat": 44.7194154,
+      "lon": 7.9417213
+    },
+    "tags": {
+      "access": "private",
+      "addr:city": "Monticello d'Alba",
+      "addr:housenumber": "2",
+      "addr:postcode": "12066",
+      "addr:street": "Piazza San Ponzio",
+      "building": "yes",
+      "castle_type": "defensive",
+      "contact:facebook": "https://www.facebook.com/CastelloRoero",
+      "contact:mobile": "+39 347 443 7144",
+      "email": "info@roerodimonticello.it",
+      "fee": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello dei Roero",
+      "type": "multipolygon",
+      "website": "https://www.roerodimonticello.it/",
+      "wikidata": "Q110945147"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 7093471,
+    "center": {
+      "lat": 44.6003332,
+      "lon": 7.4801116
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palazzo Drago",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 8196450,
+    "center": {
+      "lat": 44.6912502,
+      "lon": 8.8042939
+    },
+    "tags": {
+      "addr:housenumber": "14",
+      "addr:street": "Via al Forte",
+      "building": "yes",
+      "castle_type": "fortress",
+      "description": "I giorni di apertura sono variabili, consultare il PDF in “Visita il Forte di Gavi” ( www.polomusealepiemonte.beniculturali.it/index.php/musei-e-luoghi-della-cultura/forte-di-gavi/visita-il-forte-di-gavi/)",
+      "email": "pm-pie.gavi@beniculturali.it",
+      "historic": "castle",
+      "name": "Forte di Gavi",
+      "opening_hours": "Oct-Mar: Mo-Su 08:30-16:30; Apr-Sep: Mo-Sa 08:30-16:30; Su 09:30-17:30; Mo, Tu off",
+      "phone": "+39 0143 643554",
+      "type": "multipolygon",
+      "website": "http://www.associazionefortedigavi.it/",
+      "wikidata": "Q3748679"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 8418528,
+    "center": {
+      "lat": 44.7890778,
+      "lon": 8.1789863
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Costigliole d'Asti",
+      "type": "multipolygon",
+      "wikidata": "Q3662586",
+      "wikipedia": "it:Castello di Costigliole d'Asti"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 15044907,
+    "center": {
+      "lat": 44.7630136,
+      "lon": 8.2776813
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Moasca",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 16767952,
+    "center": {
+      "lat": 44.440627,
+      "lon": 8.9302726
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Forte Sperone",
+      "type": "multipolygon",
+      "wikidata": "Q661321",
+      "wikipedia": "it:Forte Sperone"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 19448140,
+    "center": {
+      "lat": 44.3063365,
+      "lon": 7.1732391
+    },
+    "tags": {
+      "building": "yes",
+      "contact:facebook": "https://www.facebook.com/fortedivinadio/",
+      "email": "info@fortedivinadio.com",
+      "historic": "fort",
+      "name": "Forte di Vinadio",
+      "opening_hours": "Mo-Sa 14:30-19:00; Su 10:00-19:00",
+      "phone": "+39 0171 959151",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "website": "http://www.fortedivinadio.it/index.html",
+      "wikidata": "Q3078280",
+      "wikipedia": "it:Forte di Vinadio"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 21299656,
+    "center": {
+      "lat": 44.5496117,
+      "lon": 7.7224347
+    },
+    "tags": {
+      "addr:city": "Fossano",
+      "addr:postcode": "12045",
+      "addr:street": "Piazza Castello",
+      "building": "yes",
+      "castle_type": "defensive",
+      "charge": "5 EUR",
+      "contact:facebook": "https://www.facebook.com/visitfossano/",
+      "description": "Solo visite guidate, dal mercoledì alla domenica, ore 11.00 e 15.00.",
+      "email": "iatfossano@cuneoholiday.com",
+      "fee": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello Principi degli Acaja",
+      "opening_hours": "We-Su 11:00, 15:00",
+      "phone": "+39 0172 60160",
+      "type": "multipolygon",
+      "website": "https://www.visitfossano.it/portfolio/castello-fossano/",
+      "wikidata": "Q3662414",
+      "wikipedia": "it:Castello dei Principi d'Acaja"
+    }
+  }
+]

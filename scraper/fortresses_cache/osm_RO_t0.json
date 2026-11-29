@@ -1,0 +1,1200 @@
+[
+  {
+    "type": "node",
+    "id": 2420646960,
+    "lat": 45.6274908,
+    "lon": 24.2607923,
+    "tags": {
+      "historic": "castle",
+      "name": "Castelul Turnu Roșu",
+      "name:hu": "Vöröstorony-vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2634652302,
+    "lat": 45.8887428,
+    "lon": 22.897455,
+    "tags": {
+      "SIRUTA:code": "86696",
+      "addr:city": "Deva",
+      "addr:street": "Dealul Cetății",
+      "alt_name": "Cetatea Deva",
+      "castle_type": "fortress",
+      "codul_entității_muzeale": "6942502.0",
+      "description:en": "It was attested in documents in 1269, and played an important role in the military and political life of mediaeval Transylvania. Its fortifications which stretch down to the base of the hill have been remade, reinforced and amplified over the centuries.",
+      "description:ro": "Atestata documentar in 1269, cetatea a jucat un rol important in viata militara si politica a Transilvaniei medievale. Fortificatiile cetatii se intind pana la baza dealului, refacute, intarite si amplificate mereu de-a lungul secolelor.",
+      "fee": "no",
+      "heritage": "2",
+      "heritage:operator": "lmi",
+      "historic": "castle",
+      "museum_type": "Site Museum",
+      "name": "Cetatea Devei",
+      "name:en": "Deva Fortress",
+      "name:ru": "Замок Дева",
+      "note": "See also http://www.hunedoara.djc.ro/ObiectiveDetalii.aspx?ID=426",
+      "opening_hours": "08:00-20:00",
+      "phone": "+40 31 417 85 22",
+      "ref:RO:lmi": "HD-II-a-A-03216",
+      "source": "INP",
+      "source:link": "http://date.gov.ro/dataset/ghidul-muzeelor-din-romania",
+      "tourism": "museum",
+      "tourism_survey": "07.12.2011 14:18:43",
+      "website": "https://cetateadeva.ro/",
+      "wikidata": "Q956332",
+      "wikipedia": "en:Fortress of Deva"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2989556483,
+    "lat": 45.4781404,
+    "lon": 22.8743675,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Colț",
+      "name:en": "Colț Citadel",
+      "name:hu": "Kolcvár",
+      "ruins": "yes",
+      "source": "claudiu vieru",
+      "tourism": "attraction",
+      "wikidata": "Q371145",
+      "wikipedia": "ro:Cetatea Colț"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3202498662,
+    "lat": 43.7189646,
+    "lon": 24.8615918,
+    "tags": {
+      "access": "yes",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Medievală Turnu",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3353498810,
+    "lat": 44.7567791,
+    "lon": 22.6271405,
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Cetatea Grădețului",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4871891963,
+    "lat": 45.765076,
+    "lon": 24.8179865,
+    "tags": {
+      "alt_name": "Castelul Brâncoveanu din Sâmbăta de Sus",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Conacul Brâncoveanu",
+      "ref:RO:lmi": "BV-II-a-A-11815",
+      "website": "https://curti-brancovenesti.patrimoniu.ro/date-istorice/palatul-de-la-sambata-de-sus",
+      "wikidata": "Q21819333",
+      "wikipedia": "ro:Castelul Brâncoveanu din Sâmbăta de Sus"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5293964692,
+    "lat": 45.9150546,
+    "lon": 22.7713232,
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Josika"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8332289820,
+    "lat": 45.7486177,
+    "lon": 23.8857158,
+    "tags": {
+      "access": "yes",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Sibielului (Cetatea Salgo)",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8356172023,
+    "lat": 45.6530784,
+    "lon": 24.271977,
+    "tags": {
+      "description": "Construită la 1370, cetatea este situată la sudul localității, pe un deal ce domină trecerea spre defileul Oltului. A făcut parte din sistemul de apărare a sud-estului Transilvaniei.",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Tălmaciu",
+      "ruins": "castle",
+      "wikipedia": "ro:Tălmaciu#Cetatea Tălmaciu"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8640942073,
+    "lat": 44.6354426,
+    "lon": 21.9751649,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Cetatea Drencova"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8738441104,
+    "lat": 45.0793273,
+    "lon": 24.2877291,
+    "tags": {
+      "access": "yes",
+      "description": "Buridava was a fortified Dacian settlement dating from 2nd century BC.",
+      "historic": "ruins",
+      "historic:civilization": "iron-age",
+      "name": "Buridava",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10058549823,
+    "lat": 45.8092898,
+    "lon": 24.8155702,
+    "tags": {
+      "historic": "castle",
+      "name": "Castelul Brukenthal"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10132413438,
+    "lat": 45.0299478,
+    "lon": 24.9386507,
+    "tags": {
+      "historic": "fort",
+      "name": "Curtea lui Mareș Băjescu"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11064499238,
+    "lat": 43.8855378,
+    "lon": 24.6194219,
+    "tags": {
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Curtea Boiereasca Potlogeni"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11380928070,
+    "lat": 45.934444,
+    "lon": 21.235833,
+    "tags": {
+      "alt_name": "Cornești-Iarcuri Fortification",
+      "archaeological_site": "fortification",
+      "fortification_type": "earthworks",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "historic:period": "bronze-age",
+      "name": "Eneolithic fortification of Cornești-Iarcuri",
+      "wikidata": "Q12728517",
+      "wikipedia": "en:Eneolithic fortification of Cornești-Iarcuri"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12288764965,
+    "lat": 45.7503764,
+    "lon": 22.8882635,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Cetatea Husarilor",
+      "name:ca": "Fortalesa dels hússars",
+      "name:en": "Hussar Fortress",
+      "name:es": "Fortaleza de los húsares"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12900473703,
+    "lat": 45.9683442,
+    "lon": 20.7720286,
+    "tags": {
+      "historic": "castle",
+      "name:hu": "egykori Lipthay-kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14178507633,
+    "lat": 45.3815639,
+    "lon": 23.272502,
+    "tags": {
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14178507634,
+    "lat": 45.3869242,
+    "lon": 23.2658979,
+    "tags": {
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 30795433,
+    "center": {
+      "lat": 45.7029693,
+      "lon": 24.1121276
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "castle",
+      "name": "Biserica fortificata Cisnădioara",
+      "wikimedia_commons": "File:Biserica fortificata Cisnădioara.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 74301876,
+    "center": {
+      "lat": 45.8451684,
+      "lon": 24.9739341
+    },
+    "tags": {
+      "addr:city": "Făgăraș",
+      "alt_name": "Muzeul Cetății",
+      "barrier": "city_wall",
+      "historic": "castle",
+      "name": "Cetatea Făgărașului",
+      "name:en": "Făgăraș Citadel",
+      "tourism": "attraction",
+      "website": "http://muzeufagaras.ro/cetatea_fagarasului.html",
+      "wikidata": "Q1002426",
+      "wikipedia": "en:Făgăraș Citadel"
+    }
+  },
+  {
+    "type": "way",
+    "id": 87337570,
+    "center": {
+      "lat": 45.8860077,
+      "lon": 22.8984039
+    },
+    "tags": {
+      "alt_name": "Castelul Bethlen",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Magna Curia",
+      "wikipedia": "ro:Magna Curia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 98881144,
+    "center": {
+      "lat": 45.7131892,
+      "lon": 24.1513978
+    },
+    "tags": {
+      "addr:city": "Cisnădie",
+      "amenity": "place_of_worship",
+      "building": "yes",
+      "denomination": "protestant",
+      "historic": "castle",
+      "name": "Biserica Evanghelică",
+      "religion": "christian",
+      "wikidata": "Q18539023"
+    }
+  },
+  {
+    "type": "way",
+    "id": 99772597,
+    "center": {
+      "lat": 45.9131546,
+      "lon": 21.1496991
+    },
+    "tags": {
+      "addr:city": "Carani",
+      "building": "yes",
+      "heritage": "2",
+      "heritage:operator": "lmi",
+      "historic": "castle",
+      "name": "Castelul Mercy din Carani",
+      "name:hu": "Mercy-kastély",
+      "note": "Numele îi vine de la contele Claudius Florimund Mercy, numit guvernator al Banatului dupa Pacea de la Passarowitz, când Imperiul Otoman cedează Imperiului Habsburgic teritoriile cucerite. Contele Mercy, și-a construit la Carani o reședință secundară.",
+      "ref:RO:lmi": "TM-II-m-A-06192",
+      "start_date": "1733..1734",
+      "wikidata": "Q12723629",
+      "wikipedia": "ro:Castelul Mercy din Carani"
+    }
+  },
+  {
+    "type": "way",
+    "id": 218925844,
+    "center": {
+      "lat": 45.8938656,
+      "lon": 23.190388
+    },
+    "tags": {
+      "alt_name:en": "Castra of Cigmău",
+      "alt_name:ro": "Castrul roman de la Cigmău",
+      "castle_type": "castrum",
+      "end_date": "~0300",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name": "Castra Germisara",
+      "name:ro": "Castrul roman Germisara",
+      "ruins": "yes",
+      "start_date": "~0110",
+      "tourism": "attraction",
+      "wikidata": "Q612921",
+      "wikipedia": "ro:Castrul roman Germisara",
+      "wikipedia:de": "Kastell Cigmău",
+      "wikipedia:en": "Germisara (castra)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 228915438,
+    "center": {
+      "lat": 43.7642805,
+      "lon": 24.4595227
+    },
+    "tags": {
+      "access": "yes",
+      "building": "yes",
+      "castle_type": "castrum",
+      "end_date": "~0700",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "name": "Castrul Sucidava",
+      "name:en": "Castra Sucidava",
+      "name:ro": "Castrul roman Sucidava",
+      "ruins": "yes",
+      "start_date": "0101",
+      "tourism": "attraction",
+      "wikidata": "Q1309649",
+      "wikipedia": "ro:Sucidava",
+      "wikipedia:de": "Sucidava",
+      "wikipedia:en": "Sucidava",
+      "wikipedia:ru": "Суцидава"
+    }
+  },
+  {
+    "type": "way",
+    "id": 253307150,
+    "center": {
+      "lat": 44.3010527,
+      "lon": 23.8100433
+    },
+    "tags": {
+      "amenity": "cafe",
+      "building": "yes",
+      "castle_type": "tower",
+      "historic": "castle",
+      "name": "Castelul Fermecat"
+    }
+  },
+  {
+    "type": "way",
+    "id": 256169771,
+    "center": {
+      "lat": 45.3539036,
+      "lon": 24.635215
+    },
+    "tags": {
+      "SIRUTA:code": "14058",
+      "addr:city": "Arefu",
+      "addr:postcode": "117042",
+      "alt_name": "Cetatea Poienari",
+      "alt_name:en": "Poienari Castle",
+      "barrier": "city_wall",
+      "castle_type": "fortress",
+      "charge": "30 RON",
+      "fee": "yes",
+      "heritage": "2",
+      "heritage:operator": "lmi",
+      "historic": "castle",
+      "image": "https://photos.app.goo.gl/rWzLKiPXFnuAhVNUA",
+      "museum_type": "Site Museum",
+      "name": "Cetatea Poenari",
+      "name:ca": "Castell de Poenari",
+      "name:en": "Poenari Castle",
+      "name:hu": "Poenari-vár",
+      "opening_hours": "Mo-Su 09:00-18:00",
+      "payment:cash": "yes",
+      "payment:debit_cards": "yes",
+      "phone": "0248/721.446",
+      "ref:RO:lmi": "AG-II-a-A-13507",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "url": "https://youtu.be/AHJ0ugAKtTw?si=RKFSwmZujwhe7naG",
+      "wheelchair": "no",
+      "wikidata": "Q1013551",
+      "wikipedia": "en:Poenari Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 259338535,
+    "center": {
+      "lat": 45.9119833,
+      "lon": 22.8154953
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0450",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name:de": "Kastell Vețel",
+      "name:en": "Castra Micia",
+      "name:ro": "Castrul roman Micia",
+      "ruins": "yes",
+      "start_date": "~0106",
+      "tourism": "attraction",
+      "wikidata": "Q1309590",
+      "wikipedia": "ro:Castrul roman Micia",
+      "wikipedia:de": "Kastell Vețel",
+      "wikipedia:en": "Micia (castra)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 266554383,
+    "center": {
+      "lat": 45.6203484,
+      "lon": 23.3080251
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "building": "yes",
+      "castle_type": "defensive",
+      "end_date": "110",
+      "historic": "castle",
+      "historic:civilization": "dacian",
+      "layer": "1",
+      "material": "wood",
+      "start_date": "~100 BC",
+      "wikidata": "Q739802"
+    }
+  },
+  {
+    "type": "way",
+    "id": 279414143,
+    "center": {
+      "lat": 45.2734892,
+      "lon": 21.5997701
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0300",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name:en": "Castra Centum Putei",
+      "name:ro": "Castrul roman Centum Putei",
+      "start_date": "~0106",
+      "tourism": "attraction",
+      "wikidata": "Q5063064",
+      "wikipedia": "en:Centum Putei (castra)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 279449759,
+    "center": {
+      "lat": 45.4220414,
+      "lon": 22.0854564
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0300",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name:de": "Kastell Cornuțel",
+      "name:ro": "Castrul roman Caput Bubali",
+      "start_date": "~0106",
+      "tourism": "attraction",
+      "wikidata": "Q5037143",
+      "wikipedia": "de:Kastell Cornuțel",
+      "wikipedia:en": "Caput Bubali (castra)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 279454530,
+    "center": {
+      "lat": 45.5046237,
+      "lon": 21.8585894
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0300",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name:de": "Kastell Fârliung",
+      "name:ro": "Castrul roman Aizis",
+      "start_date": "~0106",
+      "tourism": "attraction",
+      "wikidata": "Q4699436",
+      "wikipedia": "en:Aizis (castra)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 279457391,
+    "center": {
+      "lat": 45.4281182,
+      "lon": 21.6233006
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0300",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name:de": "Kastell Berzobia",
+      "name:ro": "Castrul roman Berzobia",
+      "start_date": "~0106",
+      "tourism": "attraction",
+      "wikidata": "Q3638972",
+      "wikipedia": "en:Bersobis (castra)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 279462003,
+    "center": {
+      "lat": 45.0792383,
+      "lon": 21.5517573
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0300",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name:en": "Castra Arcidava",
+      "name:ro": "Castrul roman Arcidava",
+      "start_date": "~0106",
+      "tourism": "attraction",
+      "wikidata": "Q15187366",
+      "wikipedia": "en:Arcidava (castra)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 282754066,
+    "center": {
+      "lat": 45.997851,
+      "lon": 22.0883858
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0400",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name": "Castrul roman de la Bulci",
+      "name:en": "Castra of Bulci",
+      "name:ro": "Castrul roman de la Bulci",
+      "start_date": "~0110",
+      "tourism": "attraction",
+      "wikidata": "Q205567",
+      "wikipedia": "ro:Castrul roman de la Bulci",
+      "wikipedia:de": "Kastell Bulci",
+      "wikipedia:en": "Castra of Bulci"
+    }
+  },
+  {
+    "type": "way",
+    "id": 289450183,
+    "center": {
+      "lat": 45.8890368,
+      "lon": 23.6604294
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "castle_type": "citadel",
+      "charge": "15 RON/întreg, 10 RON/redus (elevi, studenți, pensionari)",
+      "fee": "yes",
+      "heritage": "2",
+      "heritage:operator": "lmi",
+      "historic": "castle",
+      "material": "stone",
+      "name": "Cetatea din Câlnic",
+      "name:en": "Câlnic Citadel",
+      "name:ro": "Cetatea din Câlnic",
+      "opening_hours": "Tu-Su 10:00-13:00,14:00-18:00",
+      "phone": "+40 745 828 872, +40 787 598 400",
+      "ref:RO:lmi": "AB-II-a-A-00196",
+      "wikidata": "Q16744235",
+      "wikipedia": "ro:Cetatea din Câlnic"
+    }
+  },
+  {
+    "type": "way",
+    "id": 369958061,
+    "center": {
+      "lat": 45.4515062,
+      "lon": 23.3132918
+    },
+    "tags": {
+      "area": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Cetatea dacică Bănița",
+      "note": "Cetatea dacică Bănița este una dintre cele șase fortificații dacice din Munții Orăștiei și este parte din patrimoniul cultural mondial UNESCO.",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 369972497,
+    "center": {
+      "lat": 45.9969828,
+      "lon": 23.4788487
+    },
+    "tags": {
+      "addr:city": "Vințu de Jos",
+      "alt_name": "Ruinele Castelului Martinuzzi",
+      "area": "yes",
+      "heritage": "2",
+      "heritage:operator": "lmi",
+      "historic": "castle",
+      "name": "Ruina Castelului Martinuzzi",
+      "note": "Castelul Martinuzzi, cândva unul dintre cele mai frumoase castele în stil renascentist din țară, a fost ridicat la începutul sec. al XV-lea, după planurile arhitectului italian Domenico da Bologna, care a schițat și planurile pentru Cetatea Oradiei.",
+      "ref:RO:lmi": "AB-II-m-B-00394",
+      "ruins": "yes",
+      "start_date": "1550",
+      "wikidata": "Q21711428",
+      "wikipedia": "ro:Castelul Martinuzzi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 369972500,
+    "center": {
+      "lat": 45.3875887,
+      "lon": 21.1382359
+    },
+    "tags": {
+      "addr:city": "Banloc",
+      "building": "yes",
+      "heritage": "2",
+      "heritage:operator": "lmi",
+      "historic": "castle",
+      "name": "Castelul Banloc",
+      "name:en": "Banloc Castle",
+      "name:hu": "bánlaki Karátsonyi-kastély",
+      "note": "Ar fi fost (1552-1716) sediul pașei de la Timișoara. A fost reclădit în 1793 de contele Lázár Karátsonyi. După Primul Război Mondial ocupația sârbă aduce primele devastări. Este vândut reginei Elisabeta a Greciei, sora regelui Carol, care îl renovează.",
+      "ref:RO:lmi": "TM-II-a-A-06177",
+      "start_date": "1793",
+      "wikidata": "Q12723608",
+      "wikipedia": "ro:Castelul Banloc"
+    }
+  },
+  {
+    "type": "way",
+    "id": 384017543,
+    "center": {
+      "lat": 45.9196175,
+      "lon": 24.158936
+    },
+    "tags": {
+      "alt_name": "Stolzenburg",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Cetatea din Slimnic",
+      "name:en": "Slimnic fortress",
+      "note": "Denkmal Identifizierungsnummer SB-II-m-A-12552",
+      "ruins": "castle",
+      "tourism": "attraction",
+      "wikidata": "Q18538880",
+      "wikipedia": "ro:Cetatea din Slimnic"
+    }
+  },
+  {
+    "type": "way",
+    "id": 442093480,
+    "center": {
+      "lat": 45.7958184,
+      "lon": 24.1569582
+    },
+    "tags": {
+      "building": "yes",
+      "fortification_type": "wall",
+      "historic": "citywalls",
+      "name": "Bastionul Haller",
+      "name:en": "Haller Bastion"
+    }
+  },
+  {
+    "type": "way",
+    "id": 451373183,
+    "center": {
+      "lat": 45.9347255,
+      "lon": 22.6509353
+    },
+    "tags": {
+      "building": "yes",
+      "height": "10",
+      "historic": "castle",
+      "name": "Castelul Bornemisza",
+      "name:en": "Bornemisza Castle",
+      "roof:height": "3",
+      "roof:material": "roof_tiles",
+      "roof:shape": "hipped"
+    }
+  },
+  {
+    "type": "way",
+    "id": 478283544,
+    "center": {
+      "lat": 44.5479032,
+      "lon": 22.7818301
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "area": "yes",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "historic:civilization": "ancient_roman",
+      "name": "Castrul Hinova",
+      "ruins": "yes",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 525408088,
+    "center": {
+      "lat": 45.6875905,
+      "lon": 23.2099137
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name:de": "Kastell Costeşti",
+      "name:en": "Castra of Costeşti",
+      "name:ro": "Castrul roman de la Costești",
+      "ruins": "yes",
+      "wikidata": "Q5050725",
+      "wikipedia": "ro:Castrul roman de la Costeşti",
+      "wikipedia:en": "Castra of Costești"
+    }
+  },
+  {
+    "type": "way",
+    "id": 525669469,
+    "center": {
+      "lat": 45.6677371,
+      "lon": 23.1628597
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "castle",
+      "name": "Cetatea Dacică Costești-Blidaru",
+      "ruins": "yes",
+      "website": "https://whc.unesco.org/en/list/906",
+      "wikidata": "Q5175125",
+      "wikipedia:en": "Costești-Blidaru Dacian fortress",
+      "wikipedia:ro": "Cetatea dacică Costești-Blidaru"
+    }
+  },
+  {
+    "type": "way",
+    "id": 688871052,
+    "center": {
+      "lat": 45.4998231,
+      "lon": 20.8704881
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Conacul Mocioni din Foeni",
+      "start_date": "1750",
+      "wikidata": "Q43137764",
+      "wikipedia": "ro:Conacul familiei Mocioni"
+    }
+  },
+  {
+    "type": "way",
+    "id": 745399147,
+    "center": {
+      "lat": 45.6283222,
+      "lon": 22.1181478
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Cetatea Jdioara",
+      "name:hu": "Zsidóvár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 839329493,
+    "center": {
+      "lat": 44.1728503,
+      "lon": 22.9807831
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palatul Gheorghe Pleșa",
+      "start_date": "1892"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1080558209,
+    "center": {
+      "lat": 45.650027,
+      "lon": 21.8562934
+    },
+    "tags": {
+      "abandoned": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "conacul din Herendești",
+      "name:hu": "Piacsek-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1092388206,
+    "center": {
+      "lat": 45.9348338,
+      "lon": 22.65231
+    },
+    "tags": {
+      "building": "yes",
+      "height": "10",
+      "historic": "castle",
+      "name": "Castelul Apafi",
+      "name:en": "Apafi Castle",
+      "roof:height": "3",
+      "roof:material": "roof_tiles",
+      "roof:shape": "hipped"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1098546281,
+    "center": {
+      "lat": 45.8087967,
+      "lon": 24.8153464
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Brukenthal"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1098546282,
+    "center": {
+      "lat": 45.8087466,
+      "lon": 24.8155716
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1098546283,
+    "center": {
+      "lat": 45.808851,
+      "lon": 24.8151085
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1327914056,
+    "center": {
+      "lat": 45.7491873,
+      "lon": 22.888204
+    },
+    "tags": {
+      "SIRUTA:code": "86829",
+      "addr:city": "Hunedoara",
+      "addr:housenumber": "1-3",
+      "addr:postcode": "331141",
+      "addr:street": "Strada Castelului",
+      "alt_name:ca": "Castell de Corvinilor",
+      "alt_name:de": "Schloss Eisenmarkt",
+      "alt_name:en": "Hunedoara Castle",
+      "alt_name:es": "Castillo de Corvin",
+      "castle_type": "defensive",
+      "codul_entității_muzeale": "7042500.0",
+      "description:ro": "Muzeul infiintat in anul 1974 ca filiala a muzeului judetean Deva, iar din 1990 devine unitate separata. Muzeul a fost condus in aceasta perioada de catre: Prof. Cornel Rusu, Dr. Ioachim Lazar, Prof. Tiberiu Maris, Prof. Elena Butnariu si Prof. Nicolae C",
+      "email": "contact@castelulcorvinilor.ro",
+      "fax": "0254/711.423",
+      "fee": "yes",
+      "heritage": "2",
+      "heritage:operator": "lmi",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castelul Corvinilor",
+      "name:ca": "Castell de Hunyad",
+      "name:de": "Burg Eisenmarkt",
+      "name:en": "Corvin Castle",
+      "name:es": "Castillo de Hunyad",
+      "name:hu": "Vajdahunyadi vár",
+      "name:it": "Castello dei Corvino",
+      "name:pt": "Castelo de Corvin",
+      "name:uk": "Замок Корвінів",
+      "opening_hours": "Mo 12:00-20:00; Tu-Su 09:00-20:00",
+      "phone": "+40 786048718",
+      "ref:RO:lmi": "HD-II-m-A-03344",
+      "source": "INP",
+      "source:link": "http://date.gov.ro/dataset/ghidul-muzeelor-din-romania",
+      "tourism": "attraction",
+      "tourism_survey": "27.08.2013 12:01:39",
+      "website": "https://www.castelulcorvinilor.ro/",
+      "wheelchair": "no",
+      "wikidata": "Q126576",
+      "wikipedia": "ro:Castelul_Corvinilor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1557883869,
+    "center": {
+      "lat": 45.357092,
+      "lon": 23.223372
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palatul  Cultural Lupeni"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1569544974,
+    "center": {
+      "lat": 45.6275396,
+      "lon": 24.2607187
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1571185949,
+    "center": {
+      "lat": 45.8940551,
+      "lon": 24.0341965
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "limes",
+      "historic": "fort",
+      "name": "Castrul roman de la Ocna Sibiului",
+      "name:en": "Castra of Ocna Sibiului",
+      "ruins": "yes",
+      "wikidata": "Q5050740",
+      "wikipedia": "en:Castra of Ocna Sibiului"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1582807195,
+    "center": {
+      "lat": 45.6337794,
+      "lon": 24.2689398
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "limes",
+      "historic": "archaeological_site",
+      "historic:civilization": "roman",
+      "name": "Castrul roman Caput Stenarum",
+      "ruins": "yes",
+      "wikipedia": "en:Caput Stenarum (castra)"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 58417,
+    "center": {
+      "lat": 45.7530382,
+      "lon": 21.2270798
+    },
+    "tags": {
+      "alt_name": "Castelul Hunyadi",
+      "building": "yes",
+      "building:material": "brick",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Huniade",
+      "name:de": "Schloss Hunyadi",
+      "name:en": "Hunyadi Castle",
+      "name:hu": "Hunyadi kastély",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q2067482",
+      "wikipedia": "en:Huniade Castle"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3579703,
+    "center": {
+      "lat": 45.6214633,
+      "lon": 23.3081425
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "end_date": "110",
+      "historic": "castle",
+      "historic:civilization": "dacian",
+      "material": "stone",
+      "start_date": "~100 BC",
+      "type": "multipolygon",
+      "wikidata": "Q739802"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 6529304,
+    "center": {
+      "lat": 45.7969242,
+      "lon": 24.1492782
+    },
+    "tags": {
+      "addr:city": "Sibiu",
+      "addr:housenumber": "2",
+      "addr:postcode": "550179",
+      "addr:street": "Strada Mitropoliei",
+      "building": "yes",
+      "historic": "castle",
+      "is_in:city": "Sibiu",
+      "is_in:country": "România",
+      "is_in:country_code": "RO",
+      "is_in:state": "Sibiu",
+      "is_in:state_code": "SB",
+      "name": "Casa Altemberger - Muzeul de Istorie",
+      "type": "multipolygon",
+      "website": "http://www.brukenthalmuseum.ro/istorie/"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 6565010,
+    "center": {
+      "lat": 45.7963836,
+      "lon": 24.150383
+    },
+    "tags": {
+      "addr:city": "Sibiu",
+      "addr:housenumber": "4",
+      "addr:postcode": "550163",
+      "addr:street": "Piața Mare",
+      "building": "yes",
+      "historic": "castle",
+      "level": "3",
+      "name": "Palatul Brukenthal",
+      "name:de": "Palais Brukenthal",
+      "name:fr": "Palais Brukenthal",
+      "name:ro": "Palatul Brukenthal",
+      "type": "multipolygon",
+      "website": "http://www.brukenthalmuseum.ro/",
+      "wikidata": "Q18545112",
+      "wikipedia": "ro:Palatul Brukenthal din Sibiu"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 14937373,
+    "center": {
+      "lat": 45.8908342,
+      "lon": 20.6286373
+    },
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Conacul San Marco",
+      "name:hu": "San Marco-kúria",
+      "type": "multipolygon",
+      "wikidata": "Q43138633"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 18272065,
+    "center": {
+      "lat": 44.5458967,
+      "lon": 22.7709051
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "historic:civilization": "ancient_roman",
+      "name": "Castrul Hinova",
+      "name:en": "Castra of Hinova",
+      "name:ro": "Castrul Hinova",
+      "name:sr": "Каструм Хинова",
+      "name:sr-Latn": "Kastrum Hinova",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q5050734",
+      "wikipedia": "en:Castra of Hinova"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 19141226,
+    "center": {
+      "lat": 45.8890658,
+      "lon": 22.8964438
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "type": "multipolygon"
+    }
+  }
+]

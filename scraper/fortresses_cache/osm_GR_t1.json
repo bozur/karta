@@ -1,0 +1,5523 @@
+[
+  {
+    "type": "node",
+    "id": 263262911,
+    "lat": 36.2641223,
+    "lon": 27.8088945,
+    "tags": {
+      "alt_name": "Krithinia Castle",
+      "description": "Castle, built 1472 to defend against Ottoma fleets.",
+      "historic": "castle",
+      "int_name": "Castle of Kritinia",
+      "name": "Κάστρο Κρητηνίας",
+      "name:el": "Κάστρο Κρητηνίας",
+      "name:en": "Castle of Kritinia",
+      "name:ru": "Замок Критиниа",
+      "start_date": "1472",
+      "tourism": "attraction",
+      "wheelchair": "no",
+      "wikidata": "Q6438577",
+      "wikipedia": "en:Kritinia"
+    }
+  },
+  {
+    "type": "node",
+    "id": 288935862,
+    "lat": 36.4574995,
+    "lon": 27.3432648,
+    "tags": {
+      "alt_name": "Ακρόπολη",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/megalohortil9.jpg",
+      "name": "Κάστρο Μεγάλου Χωριού",
+      "name:el": "Κάστρο Μεγάλου Χωριού",
+      "name:en": "Castle of Megalo Chorio",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=tilos",
+      "wikidata": "Q56450485"
+    }
+  },
+  {
+    "type": "node",
+    "id": 290177875,
+    "lat": 36.4069831,
+    "lon": 27.3679793,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/lampros9.jpg",
+      "name": "Κάστρο του Λάμπρου",
+      "name:el": "Κάστρο του Λάμπρου",
+      "name:en": "Castle of Lambros",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=lambro",
+      "wikidata": "Q108664813"
+    }
+  },
+  {
+    "type": "node",
+    "id": 291336451,
+    "lat": 36.4025209,
+    "lon": 27.3910249,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "image": "https://www.kastra.eu/pics/agriosykia14.jpg",
+      "name": "Κάστρο Αγριοσυκιάς",
+      "name:el": "Κάστρο Αγριοσυκιάς",
+      "name:en": "Agriosykia Castle",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=agriosykia",
+      "start_date": "15th century",
+      "wikidata": "Q56450605"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1354236354,
+    "lat": 36.073394,
+    "lon": 27.9328479,
+    "tags": {
+      "alt_name": "Asklepio Castle",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/asklip2.JPG",
+      "name": "Κάστρο Ασκληπιειού",
+      "name:de": "Festung von Asklipeio",
+      "name:el": "Κάστρο Ασκληπιειού",
+      "name:en": "Castle Of Asklipeiou;Βίγλα Πρασονησίου",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=asklipio",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1478155768,
+    "lat": 35.4185447,
+    "lon": 24.691205,
+    "tags": {
+      "alt_name": "Ρουμελί Καστέλι",
+      "historic": "castle",
+      "int_name": "Castle of Milopotamos",
+      "name": "Καστέλι Μυλοποτάμου",
+      "ruins": "yes",
+      "source": "Bing Sat"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1617712468,
+    "lat": 37.5920682,
+    "lon": 26.1730087,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/koskina_kalatzis.jpg",
+      "name": "Κάστρο Κοσκινά;Κάστρο Λεπιδών",
+      "name:el": "Κάστρο Κοσκινά;Κάστρο Λεπιδών",
+      "name:en": "Kastro Koskina;Castle of Lepides",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=koskinas",
+      "wikidata": "Q16214282",
+      "wikipedia": "el:Κάστρο του Κοσκινά"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1785415066,
+    "lat": 35.1204768,
+    "lon": 24.8115205,
+    "tags": {
+      "building": "ruins",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/lagolio-grameni.jpg",
+      "int_name": "Magarikari Koules",
+      "name": "Κουλές Γραμμένης",
+      "name:el": "Κουλές Γραμμένης",
+      "name:en": "Koules of Grammeni",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=grameni",
+      "start_date": "1867",
+      "tourism": "attraction",
+      "url": "http://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/grammeni-koules",
+      "wikidata": "Q106510342"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1802469579,
+    "lat": 36.170578,
+    "lon": 28.0982016,
+    "tags": {
+      "alt_name": "Feraclos",
+      "description": "Built by the Knights of St John in the early 1300’s, and was the last stronghold in Rhodes to succumb to the Ottoman Empire in 1523.",
+      "historic": "castle",
+      "name": "Φεράκλος",
+      "name:el": "Φεράκλος",
+      "name:en": "Feraklos Castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1814137332,
+    "lat": 37.0669894,
+    "lon": 25.460208,
+    "tags": {
+      "alt_name": "Κάστρο Τραγαίων;Κάστρο Κουτσοχεράδου",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "int_name": "Apano Kastro",
+      "name": "Απάνω Κάστρο",
+      "name:en": "Apano Kastro",
+      "ruins": "yes",
+      "start_date": "C13",
+      "wikidata": "Q108664877"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1814226237,
+    "lat": 37.0117422,
+    "lon": 25.4525955,
+    "tags": {
+      "alt_name": "Apaliros Castle or Castle of Sanudo",
+      "historic": "ruins",
+      "int_name": "Apalirou Castle",
+      "name": "Κάστρο Απαλύρου",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1888578930,
+    "lat": 38.1458429,
+    "lon": 24.2617647,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "ancient_greek",
+      "image": "https://www.kastra.eu/pics/armena6.jpg",
+      "name": "Ακρόπολη των Στύρων",
+      "name:el": "Ακρόπολη των Στύρων",
+      "name:en": "Acropolis of Styra - Kastro Armeno",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=armenon",
+      "wikidata": "Q18419527",
+      "wikipedia": "el:Κάστρο των Αρμένων"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3657606681,
+    "lat": 36.3581982,
+    "lon": 25.3971877,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Κάστρο Ακρωτηρίου",
+      "name:el": "Κάστρο Ακρωτηρίου",
+      "name:en": "Akrotiri Castle",
+      "name:ko": "아크로티리 성",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikidata": "Q56275871"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3756439635,
+    "lat": 36.4327113,
+    "lon": 25.4198347,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/skaros_q.jpg",
+      "name": "Κάστρο Σκάρου",
+      "name:el": "Κάστρο Σκάρου",
+      "name:en": "Castle of Skaros",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=skaros",
+      "wikidata": "Q108865323"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4210723811,
+    "lat": 35.3040315,
+    "lon": 24.1969724,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "int_name": "Rogdio",
+      "name": "Ρογδιό Κουλές",
+      "name:el": "Ρογδιό Κουλές",
+      "name:en": "Roydio Koules",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4210766489,
+    "lat": 35.2073274,
+    "lon": 24.128801,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "ruins": "yes",
+      "website": "http://www.dalidakis.com/articles/turkish-forts-of-sfakia/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4210766561,
+    "lat": 35.2101622,
+    "lon": 24.1023946,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "ruins": "yes",
+      "website": "http://www.dalidakis.com/articles/the-monuments-of-the-district-of-sfakia/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4219209856,
+    "lat": 35.4895409,
+    "lon": 24.1528718,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/souda14.jpg",
+      "name": "Φρούριο Σούδας",
+      "name:el": "Φρούριο Σούδας",
+      "name:en": "Souda Fortress",
+      "name:zh": "要塞",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=souda",
+      "start_date": "1573",
+      "website": "https://www.cretanbeaches.com/en/islands-and-islets-around-crete/souda-islet",
+      "wikidata": "Q109383353"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4219244932,
+    "lat": 35.4507901,
+    "lon": 24.1802713,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/apokorona1.jpg",
+      "name": "Κάστρο Αποκόρωνα",
+      "name:el": "Κάστρο Αποκόρωνα",
+      "name:en": "Castle of Apokoronas",
+      "name:it": "Castel di Apicorn",
+      "note": "Today an undefined mass of rubble is remaining. Only a part of the gunpowder armory survives, which is used as a private house.",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=apokorona",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/apokoronas-fort-kalives",
+      "wikidata": "Q109686839"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4219273194,
+    "lat": 35.3440466,
+    "lon": 24.1873162,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/alidakis2.jpg",
+      "name": "Πύργος Ιμπραήμ Αλιδάκη",
+      "name:el": "Πύργος Ιμπραήμ Αλιδάκη",
+      "name:en": "Alidakis chateau",
+      "name:fr": "Alidakis Chateau",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=alidakis",
+      "website": "https://www.cretanbeaches.com/index.php/en/history-of-crete/forts-and-castles-on-crete/towers-and-chateaus/alidakis-chateau-at-embrosneros"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4241912132,
+    "lat": 35.198654,
+    "lon": 24.1025084,
+    "tags": {
+      "castle_type": "fortress",
+      "description": "On the site where the chapel is built today, there was a Venetian fortress, ruins of which still exist today dispersed around the church.",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "ruins": "yes",
+      "website": "https://www.cretanbeaches.com/en/sea-tourism/west-crete-beaches/perivolakia-timios-stavros-beaches"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4406748010,
+    "lat": 37.6665284,
+    "lon": 26.3090888,
+    "tags": {
+      "historic": "castle",
+      "name:en": "Perdiki Castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4407681197,
+    "lat": 36.7919205,
+    "lon": 24.5746117,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/kimolos25.jpg",
+      "name": "Κάστρο της Κιμώλου",
+      "name:el": "Κάστρο της Κιμώλου",
+      "name:en": "Castle of Kimolos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kimolos",
+      "wikidata": "Q108553259"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4475487480,
+    "lat": 37.0459099,
+    "lon": 25.259248,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "int_name": "Venetian tower ruins",
+      "name": "Ερείπια Ενετικού πύργου",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4584631438,
+    "lat": 37.4063251,
+    "lon": 24.3968516,
+    "tags": {
+      "historic": "castle",
+      "int_name": "Bryokastro",
+      "name": "Βρυόκαστρο",
+      "source": "http://extras.ha.uth.gr/kythnos/index.php?page=sites-town"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4585607860,
+    "lat": 37.4634949,
+    "lon": 24.4097512,
+    "tags": {
+      "historic": "castle",
+      "int_name": "Orias",
+      "name": "Ωριας",
+      "name:el": "Ωριας",
+      "name:en": "Orias",
+      "place": "locality"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4851991946,
+    "lat": 37.8408836,
+    "lon": 24.9435309,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/andos03.jpg",
+      "name": "Κάτω Κάστρο Άνδρου",
+      "name:el": "Κάτω Κάστρο Άνδρου",
+      "name:en": "Lower Castle of Andros",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=andros",
+      "wikidata": "Q109379070"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4982667450,
+    "lat": 36.3509492,
+    "lon": 25.7668008,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5206864880,
+    "lat": 35.0631456,
+    "lon": 24.909745,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/castelnuovo1.jpg",
+      "name": "Καινούργιο Καστέλλι;Πύργος Αμπέλας",
+      "name:el": "Πύργος Αμπέλας",
+      "name:en": "Castel Nuovo",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=nuovo",
+      "start_date": "1206",
+      "wikidata": "Q109744632"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5216667221,
+    "lat": 36.3488658,
+    "lon": 28.1454341,
+    "tags": {
+      "historic": "castle",
+      "name:en": "Old SAM site",
+      "name:ru": "Старая позиция ПВО"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5292221340,
+    "lat": 35.3653841,
+    "lon": 25.0205265,
+    "tags": {
+      "historic": "castle",
+      "name": "Το μέγαρο των Μοδινών",
+      "name:el": "Το μέγαρο των Μοδινών",
+      "name:en": "Tower of Modinos",
+      "source": "Bing Sat"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5384587377,
+    "lat": 38.4867076,
+    "lon": 24.147091,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/potiri3.jpg",
+      "name": "Κάστρο Ποτίρι",
+      "name:el": "Κάστρο Ποτίρι",
+      "name:en": "Potiri Castle",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=potiri",
+      "wikidata": "Q117461780"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5384666664,
+    "lat": 38.3816084,
+    "lon": 24.0720272,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/rizokastro_q.jpg",
+      "name": "Ριζόκαστρο",
+      "name:el": "Ριζόκαστρο",
+      "name:en": "Rizokastro",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=rizokastro",
+      "start_date": "1207",
+      "wikidata": "Q108612648"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5527577663,
+    "lat": 36.1481715,
+    "lon": 29.5768353,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "name": "Παλαιόκαστρο Καστελλόριζου",
+      "name:el": "Παλαιόκαστρο Καστελλόριζου",
+      "name:en": "Palaiokastro of Kastellorizo",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=palaiokastro"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5766323754,
+    "lat": 36.6060013,
+    "lon": 27.1301861,
+    "tags": {
+      "historic": "castle",
+      "name": "Παλαιόκαστρο"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5964302785,
+    "lat": 36.4454776,
+    "lon": 28.2241559,
+    "tags": {
+      "addr:city": "Rhodes",
+      "addr:street": "Ippoton",
+      "historic": "castle",
+      "name": "Παλάτι του Μεγάλου Μαγίστρου των Ιπποτών της Ρόδου",
+      "name:de": "Palast des Großmeisters der Ritter von Rhodos",
+      "name:el": "Παλάτι του Μεγάλου Μαγίστρου των Ιπποτών της Ρόδου",
+      "name:en": "Palace of the Grand Master of the Knights of Rhodes",
+      "toilets:wheelchair": "yes",
+      "wheelchair": "limited",
+      "wheelchair:description": "https://en.wikipedia.org/wiki/Palace_of_the_Grand_Master_of_the_Knights_of_Rhodes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6766494057,
+    "lat": 35.5182221,
+    "lon": 24.0142123,
+    "tags": {
+      "building": "ruins",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/gramvous-q2.jpg",
+      "name": "Σαν Σαλβατόρε",
+      "name:el": "Σαν Σαλβατόρε",
+      "name:en": "San Salvatore"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7153367872,
+    "lat": 35.3303925,
+    "lon": 25.6952463,
+    "tags": {
+      "castle_type": "tower",
+      "description": "Ενετική βίγλα-παρατηρητήριο σε ύψωμα που επόπτευε τη βόρεια ακτή της Κρήτης.",
+      "height": "2",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/skinias0.jpg",
+      "man_made": "tower",
+      "name": "Βίγλα Γιαλού Κεφάλι",
+      "name:el": "Βίγλα Γιαλού Κεφάλι",
+      "name:en": "Vigla at Yialou Kefali",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=skinias",
+      "tower:construction": "stone",
+      "tower:type": "watchtower",
+      "wikidata": "Q108664866"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7284118848,
+    "lat": 35.1419557,
+    "lon": 24.7417992,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/vathiakos.jpg",
+      "name": "Κουλές Βαθιακού",
+      "name:el": "Κουλές Βαθιακού",
+      "name:en": "Koules of Vathiako",
+      "source": "https://www.kastra.eu/castleen.php?kastro=vathiako",
+      "start_date": "1867",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/vathiakos-koules"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7509775067,
+    "lat": 36.4410469,
+    "lon": 27.3660953,
+    "tags": {
+      "building": "ruins",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "image": "https://www.kastra.eu/pics/mesaria3.jpg",
+      "name": "Κάστρο Μεσσαριάς / Κάστρο Μισαριάς",
+      "name:el": "Κάστρο Μεσσαριάς / Κάστρο Μισαριάς",
+      "name:en": "Missaria Castle",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=mesaria",
+      "start_date": "1366",
+      "wikidata": "Q56450488"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7556758870,
+    "lat": 37.6416471,
+    "lon": 26.2455767,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/Palaiok-ktirio2.jpg",
+      "name": "Παλαιόκαστρο Ικαρίας",
+      "name:el": "Παλαιόκαστρο Ικαρίας",
+      "name:en": "Palaiokastro of Icaria",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=mileopo"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8134153701,
+    "lat": 35.2943485,
+    "lon": 24.4031195,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/syggelos2.jpg",
+      "name": "Πύργος Συγγέλου",
+      "name:el": "Πύργος Συγγέλου",
+      "name:en": "Tower of Syggelos",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=syggelo",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/towers-and-chateaus/syngelos-tower-at-kaloniktis",
+      "wikidata": "Q108612680"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8915664413,
+    "lat": 38.1605328,
+    "lon": 24.0056744,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "media",
+      "name": "Πύργος Κτήματος Μπενάκη",
+      "name:el": "Πύργος Κτήματος Μπενάκη",
+      "name:en": "Tower of the Benakis Estate",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=benaki",
+      "wikidata": "Q108664764"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9083613272,
+    "lat": 37.1056255,
+    "lon": 25.3771232,
+    "tags": {
+      "access": "yes",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "int_name": "Venetian Castle of Naxos",
+      "name": "Ενετικό κάστρο Νάξου"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9947640969,
+    "lat": 35.5490246,
+    "lon": 27.1665653,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/volades0.jpg",
+      "name": "Κάστρο Απερίου",
+      "name:el": "Κάστρο Απερίου",
+      "name:en": "Castle of Aperio",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=volada",
+      "wikidata": "Q108553330"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9947640970,
+    "lat": 35.596758,
+    "lon": 27.0570784,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/sokastro2.jpg",
+      "name": "Σώκαστρο",
+      "name:el": "Σώκαστρο",
+      "name:en": "Sokastro",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=sokastro"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9949989035,
+    "lat": 35.8794797,
+    "lon": 27.7593003,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/kefalonia45.jpg",
+      "name": "Βίγλα Πρασονησίου",
+      "name:el": "Βίγλα Πρασονησίου",
+      "name:en": "Watchtower at Prasonisi",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kefalonia"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950006692,
+    "lat": 35.914955,
+    "lon": 27.8420133,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/jermata2.JPG",
+      "name": "Βίγλα στην Άκρα Γερματά",
+      "name:el": "Βίγλα στην Άκρα Γερματά",
+      "name:en": "Watchtower at Cape Jermata",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=prasonisi",
+      "wikidata": "Q108664436"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950006693,
+    "lat": 35.929301,
+    "lon": 27.8604128,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/plimmyri3.JPG",
+      "name": "Βίγλα Πλημμυρίου",
+      "name:el": "Βίγλα Πλημμυρίου",
+      "name:en": "Watchtower of Plimmyri",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=plimmyri",
+      "wikidata": "Q108731139"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950013108,
+    "lat": 36.0552483,
+    "lon": 28.0858204,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/gina1.jpg",
+      "name": "Βίγλα στο ακρωτήριο Γκίνα",
+      "name:el": "Βίγλα στο ακρωτήριο Γκίνα",
+      "name:en": "Watchtower on Cape Ginas",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=gina"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950032151,
+    "lat": 35.97844,
+    "lon": 27.885937,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/tha5.jpg",
+      "name": "Πύργος Αγίου Γεωργίου του Θα",
+      "name:el": "Πύργος Αγίου Γεωργίου του Θα",
+      "name:en": "Tower of Agios Georgios of Tha",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=tha",
+      "start_date": "1477"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950041091,
+    "lat": 36.1244176,
+    "lon": 27.72597,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/monolith13.jpg",
+      "name": "Κάστρο Μονολίθου",
+      "name:el": "Κάστρο Μονολίθου",
+      "name:en": "Monolithos Castle",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=monolith",
+      "start_date": "1476",
+      "wikidata": "Q1004160",
+      "wikipedia": "el:Μονόλιθος Ρόδου"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950054238,
+    "lat": 36.0605758,
+    "lon": 27.8376667,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/erimokastro2.JPG",
+      "name": "Ερημόκαστρο",
+      "name:el": "Ερημόκαστρο",
+      "name:en": "Erimokastro",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=erimokastro"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950054239,
+    "lat": 36.0661434,
+    "lon": 27.7908528,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/apolakia2.jpg",
+      "name": "Κάστρο Απολακκιάς",
+      "name:el": "Κάστρο Απολακκιάς",
+      "name:en": "Castle of Apolakkia",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=apolakia",
+      "wikidata": "Q108751968"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950062286,
+    "lat": 36.1041788,
+    "lon": 27.7370011,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/fournoi2.jpg",
+      "name": "Βίγλα στο Ακρωτήριο Φούρνοι",
+      "name:el": "Βίγλα στο Ακρωτήριο Φούρνοι",
+      "name:en": "Watchtower at Cape Fournoi",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=fournoi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950062287,
+    "lat": 36.1220988,
+    "lon": 27.7091981,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/kasaro3.JPG",
+      "name": "Βίγλα Κάσαρου",
+      "name:el": "Βίγλα Κάσαρου",
+      "name:en": "Watchtower at Cape Kasaro",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kasaro"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950072974,
+    "lat": 36.1563013,
+    "lon": 27.7803412,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/sianna14.jpg",
+      "name": "Κάστρο Σιάννων",
+      "name:el": "Κάστρο Σιάννων",
+      "name:en": "Castle of Sianna",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=sianna",
+      "wikidata": "Q56450459"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950074507,
+    "lat": 36.1918065,
+    "lon": 27.7694811,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/kymisal_q.jpg",
+      "name": "Πύργος Κυμισάλας",
+      "name:el": "Πύργος Κυμισάλας",
+      "name:en": "Kymisala tower",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kymisala",
+      "start_date": "1476"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950074508,
+    "lat": 36.2091974,
+    "lon": 27.7812258,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/kritikou.jpg",
+      "name": "Πύργος Κρητικού",
+      "name:el": "Πύργος Κρητικού",
+      "name:en": "Watchtower Kritikou",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kritikou",
+      "start_date": "1480"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950077749,
+    "lat": 36.2252565,
+    "lon": 27.8021156,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/amartou17.JPG",
+      "name": "Πύργος Αμάρτου",
+      "name:el": "Πύργος Αμάρτου",
+      "name:en": "Tower of Amartos",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=amartou",
+      "wikidata": "Q56450506"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950082951,
+    "lat": 36.2195606,
+    "lon": 27.9196466,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/kastrelia1.JPG",
+      "name": "Καστρέλια Ρόδου",
+      "name:el": "Καστρέλια Ρόδου",
+      "name:en": "Watchtower at Rhodos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kastreliarodo"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950087020,
+    "lat": 36.2068268,
+    "lon": 27.8649851,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/attavyros4.jpg",
+      "name": "Καστρομονάστηρο Ατταβύρου",
+      "name:el": "Καστρομονάστηρο Ατταβύρου",
+      "name:en": "Fortified monastery on Mt. Atávyros",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=atavyros"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950102528,
+    "lat": 36.2517953,
+    "lon": 27.8324644,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/kritonia-losse2.JPG",
+      "name": "Κάστρο Κρητηνίας-2",
+      "name:el": "Κάστρο Κρητηνίας-2",
+      "name:en": "Castle of Kritinia-2",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kritinia2",
+      "wikidata": "Q116150830"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950129189,
+    "lat": 36.1997029,
+    "lon": 28.145406,
+    "tags": {
+      "castle_type": "fortified_church",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/arxagelo7.jpg",
+      "name": "Πύργος νησίδας Αρχαγγέλου",
+      "name:el": "Πύργος νησίδας Αρχαγγέλου",
+      "name:en": "Watchtower at Nisida tou Archangelou",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=arcagelislet"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950129190,
+    "lat": 36.2114214,
+    "lon": 28.118876,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/arxagel-losse4.JPG",
+      "name": "Κάστρο Αρχαγγέλου",
+      "name:el": "Κάστρο Αρχαγγέλου",
+      "name:en": "Castle of Archangelos",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=archaggelo",
+      "start_date": "1457",
+      "wikidata": "Q56450433"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950129191,
+    "lat": 36.2811562,
+    "lon": 28.0098999,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/dimylia9.jpg",
+      "name": "Πύργος Διμυλιάς",
+      "name:el": "Πύργος Διμυλιάς",
+      "name:en": "Tower of Dimilia",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=dimilia"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950132739,
+    "lat": 36.2545638,
+    "lon": 27.8833006,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/kitala5.JPG",
+      "name": "Κάστρο Έμπωνα",
+      "name:el": "Κάστρο Έμπωνα",
+      "name:en": "Watchtower Embonas",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=ebonas"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950132740,
+    "lat": 36.2595748,
+    "lon": 27.9667195,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/apollona3.jpg",
+      "name": "Κάστρο Απολλώνων",
+      "name:el": "Κάστρο Απολλώνων",
+      "name:en": "Castle of Apollona",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=apollon",
+      "wikidata": "Q108817013"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950132741,
+    "lat": 36.2590354,
+    "lon": 27.9893726,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/erimokastro-street.jpg",
+      "name": "Ερημόκαστρο Απολλώνων",
+      "name:el": "Ερημόκαστρο Απολλώνων",
+      "name:en": "Erimokastro of Apollona",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=erimokapollon"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950134697,
+    "lat": 36.4011521,
+    "lon": 28.093672,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/vilanova1.jpg",
+      "name": "Κάστρο Βιλανόβα",
+      "name:el": "Κάστρο Βιλανόβα",
+      "name:en": "Castle of Villanova",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=vilanova",
+      "wikidata": "Q108612728"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950134698,
+    "lat": 36.4101944,
+    "lon": 28.1169732,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/kremasti7.jpg",
+      "name": "Κάστρο Κρεμαστής",
+      "name:el": "Κάστρο Κρεμαστής",
+      "name:en": "Castle of Kremasti",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kremasti",
+      "wikidata": "Q110883198"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950134699,
+    "lat": 36.3982554,
+    "lon": 28.1464341,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/filerimos-gen.jpg",
+      "name": "Κάστρο Φιλερήμου",
+      "name:el": "Κάστρο Φιλερήμου",
+      "name:en": "Castle of Filerimos",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=filerimos",
+      "wikidata": "Q84150898"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950134700,
+    "lat": 36.3871483,
+    "lon": 28.2114027,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/koskinou1.jpg",
+      "name": "Κάστρο Κοσκινούς",
+      "name:el": "Κάστρο Κοσκινούς",
+      "name:en": "Castle of Koskinou",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=koskinou",
+      "wikidata": "Q108612523"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950146336,
+    "lat": 36.2894441,
+    "lon": 27.9437638,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/salakos4.JPG",
+      "name": "Κάστρο Σαλάκου",
+      "name:el": "Κάστρο Σαλάκου",
+      "name:en": "Castle of Salakos",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=salakos",
+      "wikidata": "Q108751441"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950147810,
+    "lat": 36.3182291,
+    "lon": 27.9355748,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/myrtonas2.JPG",
+      "name": "Πυργόσπιτο Αγίας Άννας",
+      "name:el": "Πυργόσπιτο Αγίας Άννας",
+      "name:en": "Towerhouse of Agia Anna",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=aganna",
+      "wikidata": "Q108612367"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9950192841,
+    "lat": 36.442868,
+    "lon": 28.2268622,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/rhodes-west.jpg",
+      "name": "Μεσαιωνική Πόλη της Ρόδου",
+      "name:el": "Μεσαιωνική Πόλη της Ρόδου",
+      "name:en": "Medieval Town of Rhodes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=rodoscity",
+      "wikidata": "Q876685",
+      "wikipedia": "el:Μεσαιωνική πόλη της Ρόδου"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951507239,
+    "lat": 36.5241245,
+    "lon": 27.8611692,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/seskli3.JPG",
+      "name": "Κάστρο",
+      "name:el": "Καστράκι στο Σεσκλί",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=seskli",
+      "wikidata": "Q113653922"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951527569,
+    "lat": 36.5761354,
+    "lon": 27.8418128,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/kokkinokastro9.JPG",
+      "int_name": "Kokkinokastro",
+      "name": "Κοκκινόκαστρο",
+      "name:el": "Κοκκινόκαστρο",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kokkinokastro"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951535208,
+    "lat": 36.5921877,
+    "lon": 27.8411288,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "ancient_greek",
+      "image": "https://www.kastra.eu/pics/tsagria4.JPG",
+      "int_name": "Tsagria",
+      "name": "Τσαγκριάς",
+      "name:el": "Τσαγκριάς",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=tsagria",
+      "wikidata": "Q108612706"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951535209,
+    "lat": 36.5975297,
+    "lon": 27.8036893,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/lappantoniou3.jpg",
+      "name": "Κάστρο Λαππατονίου",
+      "name:el": "Κάστρο Λαππατονίου",
+      "name:en": "Lappatonio",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=lappantonio",
+      "wikidata": "Q108612541"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951544581,
+    "lat": 36.6038462,
+    "lon": 27.1762217,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "image": "https://www.kastra.eu/pics/empor-nisyr15.jpg",
+      "name": "Κάστρο Εμπορειού Νισύρου",
+      "name:el": "Κάστρο Εμπορειού Νισύρου",
+      "name:en": "Castle of Emporeios",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=emporeios",
+      "wikidata": "Q108664811"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951560526,
+    "lat": 36.4044616,
+    "lon": 27.4021714,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/faneromen-tilos1.JPG",
+      "name": "Κάστρο Φανερωμένης",
+      "name:el": "Κάστρο Φανερωμένης",
+      "name:en": "Castle of Faneromeni",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=faneromentilo",
+      "wikidata": "Q116150527"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951560528,
+    "lat": 36.4236517,
+    "lon": 27.3706983,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "image": "https://www.kastra.eu/pics/tilos-mikro5.jpg",
+      "name": "Κάστρο Μικρού Χωριού Τήλου",
+      "name:el": "Κάστρο Μικρού Χωριού Τήλου",
+      "name:en": "Castle of Mikro Chorio of Telos",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=mikrotelos"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951560529,
+    "lat": 36.4396958,
+    "lon": 27.3330204,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/tilos-paleok2.JPG",
+      "name": "Παλιόκαστρο Τήλου",
+      "name:el": "Παλιόκαστρο Τήλου",
+      "name:en": "Kokkinokastro of Symi",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=tilospaliokstr"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951560530,
+    "lat": 36.4479878,
+    "lon": 27.3053559,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/pantelos3.jpg",
+      "name": "Πύργος Μονής Αγ. Παντελεήμονα Τήλου",
+      "name:el": "Πύργος Μονής Αγ. Παντελεήμονα Τήλου",
+      "name:en": "Tower of St. Panteleimon-Telos",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=pantelos"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951583505,
+    "lat": 36.5442865,
+    "lon": 26.3555184,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/astypalaia06.jpg",
+      "name": "Κάστρο Αστυπάλαιας",
+      "name:el": "Κάστρο Αστυπάλαιας",
+      "name:en": "Castle of Astypalaia",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=astypalaia",
+      "wikidata": "Q38284794",
+      "wikipedia": "el:Κάστρο Αστυπάλαιας"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951583506,
+    "lat": 36.5548642,
+    "lon": 26.2784173,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/agioann-astypal0.jpg",
+      "name": "Κάστρο Αγίου Ιωάννη",
+      "name:el": "Κάστρο Αγίου Ιωάννη",
+      "name:en": "Castle of Agios Ioannis",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=agioanastyp",
+      "wikidata": "Q108612374"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951594277,
+    "lat": 36.6108762,
+    "lon": 27.1304587,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "image": "https://www.kastra.eu/pics/niayroa0.jpg",
+      "name": "Κοκκινόκαστρο Σύμης",
+      "name:el": "Κοκκινόκαστρο Σύμης",
+      "name:en": "Mandraki Castle",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=mandraki",
+      "start_date": "1315",
+      "wikidata": "Q108752007"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951597834,
+    "lat": 36.5746264,
+    "lon": 27.1769064,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "image": "https://www.kastra.eu/pics/nikia.JPG",
+      "name": "Κάστρο στα Νικιά",
+      "name:el": "Κάστρο στα Νικιά",
+      "name:en": "Castle of Nikia",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=nikia",
+      "wikidata": "Q108750930"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951597837,
+    "lat": 36.5741614,
+    "lon": 27.1557604,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "ancient_greek",
+      "image": "https://www.kastra.eu/pics/argonisyros02.JPG",
+      "name": "Κάστρο Άργους Νισύρου",
+      "name:el": "Κάστρο Άργους Νισύρου",
+      "name:en": "Kokkinokastro of Symi",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=argonisyro"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9951597838,
+    "lat": 36.5853677,
+    "lon": 27.18125,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "image": "https://www.kastra.eu/pics/parletia9.jpg",
+      "name": "Κάστρο Παρλέτια",
+      "name:el": "Κάστρο Παρλέτια",
+      "name:en": "Parletia castle",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=nikeia",
+      "wikidata": "Q108612589"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9952476189,
+    "lat": 36.7112937,
+    "lon": 26.9663016,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "image": "https://www.kastra.eu/pics/kastelikefalou_q.jpg",
+      "name": "Καστέλλι Κεφάλου",
+      "name:de": "Kastelli von Kefalos",
+      "name:el": "Καστέλλι Κεφάλου",
+      "name:en": "Kastelli of Kefalos",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kastelikefalo"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958719093,
+    "lat": 35.2122892,
+    "lon": 24.0870545,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/mikro-loutro.jpg",
+      "name": "Μικρός Κουλές Λουτρού",
+      "name:el": "Μικρός Κουλές Λουτρού",
+      "name:en": "Mikros Koules of Loutros",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=mikrokoules",
+      "start_date": "1868"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958719094,
+    "lat": 35.2001885,
+    "lon": 24.1370924,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/sfakia-air1.jpg",
+      "name": "Φρούριο Σφακίων",
+      "name:el": "Φρούριο Σφακίων",
+      "name:en": "Sfakia Fortress",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=sfakia",
+      "start_date": "1584"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958731132,
+    "lat": 35.1977638,
+    "lon": 24.0774702,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/loutro3.jpg",
+      "name": "Κουλές Λουτρού",
+      "name:el": "Κουλές Λουτρού",
+      "name:en": "Koules of Loutros",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=loutro",
+      "start_date": "1868"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958798511,
+    "lat": 35.5143383,
+    "lon": 24.0459422,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/xalepa2.jpg",
+      "name": "Πύργος Χαλέπας",
+      "name:el": "Πύργος Χαλέπας",
+      "name:en": "Tower of Chalepa",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=xalepa",
+      "wikidata": "Q108612743"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958800179,
+    "lat": 35.5148155,
+    "lon": 24.0165606,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/chania-air34.jpg",
+      "name": "Ενετικά Τείχη Χανίων",
+      "name:el": "Ενετικά Τείχη Χανίων",
+      "name:en": "Bastion of Lando",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=xania",
+      "start_date": "1538",
+      "wikidata": "Q38381438"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958800180,
+    "lat": 35.5180074,
+    "lon": 24.0187511,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/kydonia02.jpg",
+      "name": "Βυζαντινό Τείχος Χανίων",
+      "name:el": "Βυζαντινό Τείχος Χανίων",
+      "name:en": "Byzantine Wall of Chania",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kydonia"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958809956,
+    "lat": 35.5100131,
+    "lon": 24.1269801,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/vigla-aroni.jpg",
+      "name": "Βίγλα στο Αρώνι",
+      "name:el": "Βίγλα στο Αρώνι",
+      "name:en": "Vigla of Aroni",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=aroni",
+      "wikidata": "Q108612406"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958809959,
+    "lat": 35.4658271,
+    "lon": 24.0672773,
+    "tags": {
+      "access": "yes",
+      "castle_type": "tower",
+      "heritage": "2",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/gramvous-q2.jpg",
+      "name": "Πύργος Μαλάξας",
+      "name:el": "Πύργος Μαλάξας",
+      "name:en": "Tower of Malaxa",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=malaxa",
+      "start_date": "1584",
+      "wikidata": "Q108733208"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958827029,
+    "lat": 35.4061625,
+    "lon": 24.106143,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/kyriakosel13.jpg",
+      "name": "Φρούριο Αγ. Νικολάου στα Κυριακοσέλλια",
+      "name:el": "Φρούριο Αγ. Νικολάου στα Κυριακοσέλλια",
+      "name:en": "Agios Nikolaos fort in Kyriakosellia",
+      "name:it": "Rocca di San Nicolo",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kyriakosel",
+      "wikidata": "Q110886387"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958827030,
+    "lat": 35.4167191,
+    "lon": 24.1418466,
+    "tags": {
+      "castle_type": "fortress",
+      "heritage": "2",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/nioxorio03.jpg",
+      "name": "Κουλές στο Νιο Χωριό",
+      "name:el": "Κουλές στο Νιο Χωριό",
+      "name:en": "Koules of Nio Chorio",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=niochorio",
+      "start_date": "1867",
+      "wikidata": "Q108612591"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958864261,
+    "lat": 35.2917762,
+    "lon": 24.1927388,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/askyfou11.jpg",
+      "name": "Κουλές Ασκύφου",
+      "name:el": "Φρούριο Ασκύφου",
+      "name:en": "Koules of Askyfou",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=askyfo",
+      "start_date": "1867"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958874314,
+    "lat": 35.1904121,
+    "lon": 24.4056031,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/plskia24.jpg",
+      "name": "Κούλες Πλακιά",
+      "name:el": "Κουλές Πλακιά",
+      "name:en": "Plakias Koules",
+      "ruined": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=plakia",
+      "start_date": "1866"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958893586,
+    "lat": 35.3514409,
+    "lon": 24.3995772,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/gerani2.jpg",
+      "name": "Πύργος Γερανίου",
+      "name:el": "Πύργος Γερανίου",
+      "name:en": "Tower of Gerani",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=gerani",
+      "wikidata": "Q116150512"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958893587,
+    "lat": 35.3079405,
+    "lon": 24.3933313,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/kalonyxti.jpg",
+      "name": "Κουλές Καλονύχτη",
+      "name:el": "Κουλές Καλονύχτη",
+      "name:en": "Koules of Kalonyktis",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kalonykti",
+      "start_date": "1867"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958893907,
+    "lat": 35.2898118,
+    "lon": 24.4323545,
+    "tags": {
+      "access": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/monopari-twr.jpg",
+      "name": "Φρούριο Μονοπάρι",
+      "name:el": "Φρούριο Μονοπάρι",
+      "name:en": "Bonriparo (Monopari)",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=monopari",
+      "wikidata": "Q892856",
+      "wikimedia_commons": "Category:Castle Bonriparo"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958912659,
+    "lat": 35.4189016,
+    "lon": 24.6900918,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/mylopotamo3.jpg",
+      "name": "Φρούριο Γραμβούσας",
+      "name:el": "Φρούριο Γραμβούσας",
+      "name:en": "Kasteli Mylopotamou",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kastelimylop"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958927026,
+    "lat": 35.2844334,
+    "lon": 24.5658242,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/potamoi16.jpg",
+      "name": "Κουλές Ποταμών",
+      "name:el": "Κουλές Ποταμών",
+      "name:en": "Koules of Potamoi",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=potamoi",
+      "start_date": "1866"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958927027,
+    "lat": 35.2421636,
+    "lon": 24.6319854,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/meron34.jpg",
+      "name": "Κουλές Μέρωνα",
+      "name:el": "Κουλές Μέρωνα",
+      "name:en": "Koules of Meronas",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=meron",
+      "start_date": "1866"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958927028,
+    "lat": 35.3282709,
+    "lon": 24.6764356,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/eleftherna1.jpg",
+      "name": "Πύργος Αρχαίας Ελεύθερνας",
+      "name:el": "Πύργος Αρχαίας Ελεύθερνας",
+      "name:en": "Tower of Ancient Eleftherna",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=eleftherna"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958927419,
+    "lat": 35.3489064,
+    "lon": 24.5297532,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/giannoudi2.jpg",
+      "name": "Πύργος Γιαννουδίου",
+      "name:el": "Πύργος Γιαννουδίου",
+      "name:en": "Tower of Giannoudi",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=gianoudi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958927430,
+    "lat": 35.3469445,
+    "lon": 24.550148,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/maroulas-q.jpg",
+      "name": "Πύργος Μαρουλά Ι",
+      "name:el": "Πύργος Μαρουλά Ι",
+      "name:en": "Tower of Maroulas I",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=maroula1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958927436,
+    "lat": 35.3469503,
+    "lon": 24.5516184,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/maroulas2-q.jpg",
+      "name": "Πύργος Μαρουλά ΙΙ",
+      "name:el": "Πύργος Μαρουλά ΙΙ",
+      "name:en": "Tower of Maroulas II",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=maroula2"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958944259,
+    "lat": 35.2023593,
+    "lon": 26.2759207,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/palaikastro-sitia91.jpg",
+      "name": "Παλαίκαστρο Σητείας",
+      "name:el": "Παλαίκαστρο Σητείας",
+      "name:en": "Palaikastro of Sitia",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=palaikastro"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958944260,
+    "lat": 35.2111426,
+    "lon": 26.1075676,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/kazarma1.jpg",
+      "name": "Καζάρμα Σητείας",
+      "name:el": "Καζάρμα Σητείας",
+      "name:en": "Casarma Castle",
+      "name:it": "Casa di Arma",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=casarma"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958944261,
+    "lat": 35.2125605,
+    "lon": 26.0143913,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/gramvous-q2.jpg",
+      "name": "Φρούριο Λιόπετρο",
+      "name:el": "Φρούριο Λιόπετρο",
+      "name:en": "Liopetro Fortress",
+      "name:it": "Fortress of Leone di Petra",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=gramvousa"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958947990,
+    "lat": 35.0510862,
+    "lon": 24.8101159,
+    "tags": {
+      "castle_type": "fortified_church",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/falandra.jpg",
+      "name": "Ναός Αγίου Γεωργίου Φαλάνδρας",
+      "name:el": "Ναός Αγίου Γεωργίου Φαλάνδρας",
+      "name:en": "Church Of St. George of Falandra",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=falandra"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958947991,
+    "lat": 34.9736334,
+    "lon": 24.7997403,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/xopatera1.jpg",
+      "name": "Πύργος Ξωπατέρα",
+      "name:el": "Πύργος Ξωπατέρα",
+      "name:en": "Xopateras Tower",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=xopatera",
+      "start_date": "1568"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958994199,
+    "lat": 35.0854542,
+    "lon": 26.1060414,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/voila8.jpg",
+      "name": "Πύργος Βόιλας",
+      "name:el": "Πύργος Βόιλας",
+      "name:en": "Tower of Vóila",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=voila",
+      "start_date": "1740"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958994200,
+    "lat": 35.1183836,
+    "lon": 26.0368181,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/monteforte3.JPG",
+      "name": "Φρούριο Μόντε Φόρτε",
+      "name:el": "Φρούριο Μόντε Φόρτε",
+      "name:en": "Monte Forte Fortress",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=monteforte"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958994201,
+    "lat": 35.1773095,
+    "lon": 25.9477295,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/kornaro3.jpg",
+      "name": "Πύργος Κορνάρου",
+      "name:el": "Πύργος Κορνάρου",
+      "name:en": "Kornaros Tower",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kornaro"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958994202,
+    "lat": 35.0728281,
+    "lon": 25.9715103,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/gras-far.jpg",
+      "name": "Κάστελος Αγίου Στεφάνου",
+      "name:el": "Κάστελος Αγίου Στεφάνου",
+      "name:en": "Castle of Agios Stefanos",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=agstefano",
+      "wikidata": "Q108750943"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9958994203,
+    "lat": 35.0063858,
+    "lon": 25.7330737,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/ierapetra7.jpg",
+      "name": "Βυζαντινά τείχη Ιεράπετρας",
+      "name:el": "Βυζαντινά τείχη Ιεράπετρας",
+      "name:en": "Byzantine walls of Ierapetra",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=ierapetra2"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9959020560,
+    "lat": 35.0619376,
+    "lon": 25.8013134,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/episkopi-koul1.jpg",
+      "name": "Κουλές Επισκοπής",
+      "name:el": "Κουλές Επισκοπής",
+      "name:en": "Koules of Episkopi",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=episkop",
+      "start_date": "1868"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9959020561,
+    "lat": 35.0813107,
+    "lon": 25.8034267,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/koules-vassiliki2.jpg",
+      "name": "Κουλές Βασιλικής",
+      "name:el": "Κουλές Βασιλικής",
+      "name:en": "Koules of Vasiliki",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=vasilik",
+      "start_date": "1868"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960774955,
+    "lat": 35.0564174,
+    "lon": 25.6502273,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/mesokastel-middle.jpg",
+      "name": "Μεσοκάστελα",
+      "name:el": "Μεσοκάστελα",
+      "name:en": "Mesokastela",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=mesokastela"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960774956,
+    "lat": 35.1584248,
+    "lon": 25.6501527,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/ambelas0.jpg",
+      "name": "Πύργος Αμπέλας",
+      "name:el": "Πύργος Αμπέλας",
+      "name:en": "Tower of Ambela",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=ambela",
+      "wikidata": "Q108664783"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960783187,
+    "lat": 35.2432127,
+    "lon": 25.7072584,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/oxa24.jpg",
+      "name": "Οχύρωση Οξάς",
+      "name:el": "Οχύρωση Οξάς",
+      "name:en": "Fortification of Oxa",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=oxa",
+      "wikidata": "Q108865320"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960783189,
+    "lat": 35.3388538,
+    "lon": 25.7701435,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/vigla-aforesmenou3.JPG",
+      "name": "Βίγλα Αφορεσμένου",
+      "name:el": "Βίγλα Αφορεσμένου",
+      "name:en": "Vigla of Aforesmenos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=aforesmeno",
+      "wikidata": "Q108751426"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960791285,
+    "lat": 35.0460035,
+    "lon": 25.2610277,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/belvedere11.jpg",
+      "name": "Κάστρο Μπελβεντέρε",
+      "name:el": "Κάστρο Μπελβεντέρε",
+      "name:en": "Belvedere castle",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=belvedere"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960791286,
+    "lat": 35.0107293,
+    "lon": 25.1178539,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/xarakas6.jpg",
+      "name": "Φρούριο Χαράκι",
+      "name:el": "Φρούριο Χαράκι",
+      "name:en": "Charaki fortress",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/pics/belvedere11.jpg"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960798877,
+    "lat": 35.0117678,
+    "lon": 25.4077835,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/kerato7.jpg",
+      "name": "Κέρατον",
+      "name:el": "Κέρατον",
+      "name:en": "Keraton",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kerato",
+      "wikidata": "Q108731562"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960798878,
+    "lat": 35.2077626,
+    "lon": 25.3685181,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/lyttos-tower3.jpg",
+      "name": "Ακρόπολη Λύκτου",
+      "name:el": "Ακρόπολη Λύκτου",
+      "name:en": "Acropolis of Lyktos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=lyttos"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960803179,
+    "lat": 35.1223529,
+    "lon": 25.2342935,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/vitsilia1.jpg",
+      "name": "Κάστρο Βιτσιλιάς",
+      "name:el": "Κάστρο Βιτσιλιάς",
+      "name:en": "Castle of Vitsilia",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=vitsilia",
+      "wikidata": "Q108612730"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960803180,
+    "lat": 35.1678083,
+    "lon": 25.1888805,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/tholoi02.jpg",
+      "name": "Φρούριο Θόλων",
+      "name:el": "Φρούριο Θόλων",
+      "name:en": "Fortress of Tholoi",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=tholoi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960807198,
+    "lat": 35.1640226,
+    "lon": 25.0363105,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/melissa-build.jpg",
+      "name": "Φρούριο Μέλισσα",
+      "name:el": "Φρούριο Μέλισσα",
+      "name:en": "Melissa fortress",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=melisa",
+      "wikidata": "Q108612567"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960807349,
+    "lat": 35.1934851,
+    "lon": 25.2106282,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/meleses-morthYard.jpg",
+      "name": "Κάστελος Μελεσών",
+      "name:el": "Κάστελος Μελεσών",
+      "name:en": "Castle of Meleses",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=meleses",
+      "wikidata": "Q108612565"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960816219,
+    "lat": 35.2140148,
+    "lon": 25.1761952,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/katalagari23.jpg",
+      "name": "Κάστελος Καταλαγαρίου",
+      "name:el": "Κάστελος Καταλαγαρίου",
+      "name:en": "Kastelos of Katalagari",
+      "name:it": "Castello del Corner",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=katalagari"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960826019,
+    "lat": 35.2687395,
+    "lon": 25.2393605,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/stamnio.jpg",
+      "name": "Πύργος στους Σταμνούς Πεδιάδας",
+      "name:el": "Πύργος στους Σταμνούς Πεδιάδας",
+      "name:en": "Tower of Stamnoi",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=stamnoi",
+      "wikidata": "Q108865379"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960826020,
+    "lat": 35.3000823,
+    "lon": 25.1483897,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/inadiye1.jpg",
+      "name": "Φρούριο Ιναντιγιέ",
+      "name:el": "Φρούριο Ιναντιγιέ",
+      "name:en": "Inadiye fortress",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=inadiye",
+      "start_date": "1650",
+      "wikidata": "Q108612479"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960826021,
+    "lat": 35.2672713,
+    "lon": 25.1406107,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/stergianos3.jpg",
+      "name": "Πύργος Στεργιανού",
+      "name:el": "Πύργος Στεργιανού",
+      "name:en": "Tower of Ambela",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=stergiano",
+      "wikidata": "Q108664784"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960855827,
+    "lat": 35.1069566,
+    "lon": 24.980893,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/anomoulia6.jpg",
+      "name": "Κουλές Άνω Μουλίων",
+      "name:el": "Κουλές Άνω Μουλίων",
+      "name:en": "Koules of Ano Moulia",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=moulia",
+      "start_date": "1867"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960855874,
+    "lat": 35.094941,
+    "lon": 25.0435198,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/kavalou.jpg",
+      "name": "Πύργος Καβάλου",
+      "name:el": "Πύργος Καβάλου",
+      "name:en": "Kavalos Tower",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=kavalou"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960855875,
+    "lat": 35.0838127,
+    "lon": 25.1008511,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/monofacio7.jpg",
+      "name": "Φρούριο Μπονιφάτσιο",
+      "name:el": "Φρούριο Μπονιφάτσιο",
+      "name:en": "Bonifacio fortress",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=bonifacio",
+      "start_date": "1206"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960855876,
+    "lat": 35.0656298,
+    "lon": 24.9447184,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/gortyna3.jpg",
+      "name": "Ακρόπολη Γόρτυνας",
+      "name:el": "Ακρόπολη Γόρτυνας",
+      "name:en": "Acropolis of Gortyna",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=gortyna"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960885738,
+    "lat": 35.3942514,
+    "lon": 24.9638263,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/fodele-kokino20.jpg",
+      "name": "Κόκκινος Πύργος Φόδελε",
+      "name:el": "Κόκκινος Πύργος Φόδελε",
+      "name:en": "Kokinos Pyrgos of Fodele",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=fodelekok",
+      "start_date": "1867",
+      "wikidata": "Q108612450"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960885739,
+    "lat": 35.3951847,
+    "lon": 24.9563518,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/fodele-koprokefala2.JPG",
+      "name": "Κουλές Κοπροκεφάλα Φόδελε",
+      "name:el": "Κουλές Κοπροκεφάλα Φόδελε",
+      "name:en": "Koules Fodele at Koprokefala",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=fodelekopr",
+      "start_date": "1867"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960885740,
+    "lat": 35.4002099,
+    "lon": 24.9443393,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/fodele5.jpg",
+      "name": "Κούλες Φόδελε",
+      "name:el": "Κούλες Φόδελε",
+      "name:en": "Fodele Fortress",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=fodele"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960941439,
+    "lat": 36.8514188,
+    "lon": 27.2203264,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/tsakali9.JPG",
+      "name": "Πύργος Τσακάλη",
+      "name:el": "Πύργος Τσακάλη",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=tsakal",
+      "wikidata": "Q108664876"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9960941440,
+    "lat": 36.8630326,
+    "lon": 27.324288,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "image": "https://www.kastra.eu/pics/drakissa0.jpg",
+      "name": "Πύργος Δράκισσας",
+      "name:el": "Πύργος Δράκισσας",
+      "name:en": "Tower of Drakissa",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=drakisa"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963075894,
+    "lat": 37.6727034,
+    "lon": 26.8731844,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "https://www.kastra.eu/pics/sarakinis5.jpg",
+      "name": "Πύργος Σαρακίνη",
+      "name:el": "Πύργος Σαρακίνη",
+      "name:en": "Tower of Sarakinis",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=sarakini",
+      "start_date": "1577",
+      "wikidata": "Q28975998",
+      "wikipedia": "el:Πύργος Σαρακίνη"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963075897,
+    "lat": 37.7604293,
+    "lon": 26.8682583,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/louloud1.jpg",
+      "name": "Κάστρο Λουλούδας",
+      "name:el": "Κάστρο Λουλούδας",
+      "name:en": "Castle of Loulouda",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=loulouda",
+      "wikidata": "Q108612549"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963075898,
+    "lat": 37.7575405,
+    "lon": 26.8494598,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/lazarou.jpg",
+      "name": "Κάστρο Λαζάρου",
+      "name:el": "Κάστρο Λαζάρου",
+      "name:en": "Castle of Lazarou",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=lazaro",
+      "wikidata": "Q108750920"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963075899,
+    "lat": 38.1576882,
+    "lon": 25.9996637,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/vroulida.jpg",
+      "name": "Βίγλα Βρουλίδια",
+      "name:el": "Βίγλα Βρουλίδια",
+      "name:en": "Vigla of Vroulidia",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=vroulidia"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963075900,
+    "lat": 38.1700237,
+    "lon": 25.9772826,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/vigla-nikitas.jpg",
+      "name": "Βίγλα Αϊ-Νικήτα",
+      "name:el": "Βίγλα Αϊ-Νικήτα",
+      "name:en": "Vigla of Agios Nikitas",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=nikita"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963075901,
+    "lat": 38.1857529,
+    "lon": 25.9595991,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/vigla-xrysolio.jpg",
+      "name": "Βίγλα Χρυσωλιού",
+      "name:el": "Βίγλα Χρυσωλιού",
+      "name:en": "Vigla of Chrysolio",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=xrysolio"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963088231,
+    "lat": 36.9547738,
+    "lon": 26.9699862,
+    "tags": {
+      "castle_type": "castle",
+      "description": "Knights Hospitaller castle, abandoned in the late 15th century in favour of Chora castle",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "image": "https://www.kastra.eu/pics/xrysocher.jpg",
+      "name": "Κάστρο της Χρυσοχεριάς",
+      "name:el": "Κάστρο της Χρυσοχεριάς",
+      "name:en": "Chrysocheria Castle",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=xrysocher",
+      "wikidata": "Q15633758",
+      "wikipedia": "el:Κάστρο Χρυσοχεριάς"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963088232,
+    "lat": 36.9678009,
+    "lon": 26.9610068,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/kalymnos01.jpg",
+      "name": "Κάστρο Χώρας Καλύμνου",
+      "name:el": "Κάστρο Χώρας Καλύμνου",
+      "name:en": "Castle of Chora of Kalymnos",
+      "source": "https://www.kastra.eu/castleen.php?kastro=kalymnos",
+      "wikidata": "Q15633755",
+      "wikipedia": "el:Μεγάλο κάστρο της Χώρας Καλύμνου"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963088233,
+    "lat": 36.960933,
+    "lon": 27.0175502,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "ancient_greek",
+      "image": "https://www.kastra.eu/pics/kastraki-kal8.JPG",
+      "name": "Καστράκι Καλύμνου",
+      "name:el": "Καστράκι Καλύμνου",
+      "name:en": "Kastraki of Kalymnos",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kastrakikal"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963088234,
+    "lat": 36.9933441,
+    "lon": 27.0251724,
+    "tags": {
+      "amenity": "place_of_worship",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/psilikyra4.JPG",
+      "name": "Μοναστήρι Παναγιάς Κυρά Ψηλής",
+      "name:el": "Μοναστήρι Παναγιάς Κυρά Ψηλής",
+      "name:en": "Monastery of Panagia Kyra Psili",
+      "source": "https://www.kastra.eu/castleen.php?kastro=kyrapsili",
+      "wikidata": "Q108612540"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963088235,
+    "lat": 37.0296513,
+    "lon": 26.968815,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/psilikyra4.JPG",
+      "name": "Κάστρο Γαλατιανής",
+      "name:el": "Κάστρο Γαλατιανής",
+      "name:en": "Castle of Galatiani",
+      "source": "https://www.kastra.eu/castleen.php?kastro=kyrapsili",
+      "wikidata": "Q108612460"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963088237,
+    "lat": 37.0168821,
+    "lon": 26.9389523,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/castel2kalymn.jpg",
+      "name": "Κάστρο Καστελιού",
+      "name:el": "Κάστρο Καστελιού",
+      "name:en": "Castle of Casteli",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=casteli",
+      "wikidata": "Q108664466",
+      "wikipedia": "el:Καστέλλι Καλύμνου"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963088238,
+    "lat": 37.0115715,
+    "lon": 26.9125528,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/telendo01.JPG",
+      "name": "Κάστρο Τελένδου",
+      "name:el": "Κάστρο Τελένδου",
+      "name:en": "Castle of Telendos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=telendos",
+      "wikidata": "Q108664808"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963095079,
+    "lat": 37.6270617,
+    "lon": 26.2668577,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/kapsalino6.jpg",
+      "name": "Καψαλινό Κάστρο",
+      "name:el": "Καψαλινό Κάστρο",
+      "name:en": "Kapsalino Kastro",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kapsalino"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963099361,
+    "lat": 37.3089267,
+    "lon": 26.5477966,
+    "tags": {
+      "amenity": "monastery",
+      "castle_type": "castle",
+      "denomination": "greek_orthodox",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/patmos1.jpg",
+      "name": "Ι.Μ. Αγίου Ιωάννη του Θεολόγου",
+      "name:en": "Monastery of Patmos",
+      "religion": "christian",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=patmos",
+      "start_date": "1088",
+      "wikipedia": "el:Ι.Μ. Αγίου Ιωάννου του Θεολόγου"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963105084,
+    "lat": 37.1137607,
+    "lon": 26.866395,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/lepid11.jpg",
+      "name": "Κάστρο Λεπιδών",
+      "name:el": "Κάστρο Λεπιδών",
+      "name:en": "Castle of Lepides",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=lepide",
+      "wikidata": "Q56450502"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963105085,
+    "lat": 37.1563115,
+    "lon": 26.8595832,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/leros-q.jpg",
+      "name": "Κάστρο Λέρου",
+      "name:el": "Κάστρο Λέρου",
+      "name:en": "Castle of Leros",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=leros"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963105086,
+    "lat": 37.1603061,
+    "lon": 26.8546748,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/agmarina-leros2.jpg",
+      "name": "Μπούρτσι Αγίας Μαρίνας",
+      "name:el": "Μπούρτσι Αγίας Μαρίνας",
+      "name:en": "Bourtsi of Agia Marina",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=burtzleros"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963111316,
+    "lat": 38.2602313,
+    "lon": 25.9226918,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/mesta34.jpg",
+      "name": "Μεστά",
+      "name:el": "Μεστά",
+      "name:en": "Mesta",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=mesta"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963122042,
+    "lat": 37.7870817,
+    "lon": 26.6684515,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/samos-genoveziko.jpg",
+      "name": "Γενοβέζικο Κάστρο",
+      "name:el": "Γενοβέζικο Κάστρο",
+      "name:en": "Genoan Castle",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=karlovasi",
+      "wikidata": "Q108664526"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963140742,
+    "lat": 38.198784,
+    "lon": 25.9431744,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/verkou-vigla.jpg",
+      "name": "Κάστρο Λεπιδών",
+      "name:el": "Κάστρο Λεπιδών",
+      "name:en": "Castle of Lepides",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=verkou"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963140743,
+    "lat": 38.1998587,
+    "lon": 25.9272603,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/vigla-nepagos.jpg",
+      "name": "Βίγλα στη θέση Νέπαγος",
+      "name:el": "Βίγλα στη θέση Νέπαγος",
+      "name:en": "Vigla at Nepagos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=nepagos",
+      "wikidata": "Q108612586"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963140744,
+    "lat": 38.2229126,
+    "lon": 25.8964678,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/avlonia1.jpg",
+      "name": "Βίγλα Αυλωνιάς",
+      "name:el": "Βίγλα Αυλωνιάς",
+      "name:en": "Vigla of Avlonia",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=avlonia"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963140745,
+    "lat": 38.2441275,
+    "lon": 25.8675361,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/petasos2.jpg",
+      "name": "Βίγλα Πετάσου",
+      "name:el": "Βίγλα Πετάσου",
+      "name:en": "Vigla of Petasos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=petasos"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963140746,
+    "lat": 38.2730881,
+    "lon": 25.87741,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/merkounda3.jpg",
+      "name": "Βίγλα Μερικούντας",
+      "name:el": "Βίγλα Μερικούντας",
+      "name:en": "Vigla of Merikounda",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=merikounda"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963140747,
+    "lat": 38.2871296,
+    "lon": 25.9040073,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/prionia2.jpg",
+      "name": "Βίγλα στον Πριόνα",
+      "name:el": "Βίγλα στον Πριόνα",
+      "name:en": "Vigla at Prionas",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=prionas"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963140748,
+    "lat": 38.2929129,
+    "lon": 25.9192325,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/mesta1.jpg",
+      "name": "Βίγλα Λιβάδι",
+      "name:el": "Βίγλα Λιβάδι",
+      "name:en": "Vigla of Livadi",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=livadi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963140749,
+    "lat": 38.2975572,
+    "lon": 25.9424711,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/vigladidym5.jpg",
+      "name": "Βίγλα Διδύμων",
+      "name:el": "Βίγλα Διδύμων",
+      "name:en": "Vigla of Didymes",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=didymes",
+      "wikidata": "Q108612430"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963157217,
+    "lat": 38.2468188,
+    "lon": 25.9421856,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/olymboi.jpg",
+      "name": "Πύργος Ολύμπων",
+      "name:el": "Πύργος Ολύμπων",
+      "name:en": "Tower of Olymboi",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=olymboi",
+      "wikidata": "Q108612597"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963157218,
+    "lat": 38.22715,
+    "lon": 25.9989435,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/pyrgi-air4.jpg",
+      "name": "Πύργος στο Πυργί",
+      "name:el": "Πύργος στο Πυργί",
+      "name:en": "Tower of Pyrgi",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=pyrgi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963160757,
+    "lat": 38.1787924,
+    "lon": 26.0105196,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/dotia.jpg",
+      "name": "Πύργος στα Δότια",
+      "name:el": "Πύργος στα Δότια",
+      "name:en": "Dotia Tower",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=dotia"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963160758,
+    "lat": 38.1659927,
+    "lon": 26.0197692,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/kefalia.jpg",
+      "name": "Βίγλα στα Κεφάλια",
+      "name:el": "Βίγλα στα Κεφάλια",
+      "name:en": "Castle of Lepides",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kefalia"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963160759,
+    "lat": 38.1894072,
+    "lon": 26.0313086,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "nedi",
+      "image": "https://www.kastra.eu/pics/vigla_emporios1.jpg",
+      "name": "Βίγλα Εμποριού",
+      "name:el": "Βίγλα Εμποριού",
+      "name:en": "Vigla of Emporio",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=emporiovgl"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963160760,
+    "lat": 38.1933436,
+    "lon": 26.0348049,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/vigla_bourkia.jpg",
+      "name": "Βίγλα Μπρουκιάς",
+      "name:el": "Βίγλα Μπρουκιάς",
+      "name:en": "Vigla of Broukia",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=broukia",
+      "wikidata": "Q108665218"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963160761,
+    "lat": 38.204612,
+    "lon": 26.0465354,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/komi-q.jpg",
+      "name": "Βίγλα Κώμης",
+      "name:el": "Βίγλα Κώμης",
+      "name:en": "Vigla of Komi",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=komi",
+      "wikidata": "Q108751431"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963163292,
+    "lat": 38.2931603,
+    "lon": 26.1293983,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/gadara0.jpg",
+      "name": "Βίγλα Γαδαρά",
+      "name:el": "Βίγλα Γαδαρά",
+      "name:en": "Vigla of Gadaras",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=gadara",
+      "wikidata": "Q108664858"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963163293,
+    "lat": 38.327118,
+    "lon": 26.157233,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/ageleni.jpg",
+      "name": "Βίγλα Αγίας Ελένης",
+      "name:el": "Βίγλα Αγίας Ελένης",
+      "name:en": "Vigla of Agia Eleni",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=ageleni"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963165801,
+    "lat": 38.2285292,
+    "lon": 26.1098316,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/nenita-profitis1.JPG",
+      "name": "Βίγλα στα Νένητα",
+      "name:el": "Βίγλα στα Νένητα",
+      "name:en": "Vigla of Nenita",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=nenita"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963165802,
+    "lat": 38.2575659,
+    "lon": 26.0231752,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/apolixnoi25.jpg",
+      "int_name": "Castle of Apolichnoi",
+      "name": "Κάστρο Απολίχνων",
+      "name:el": "Κάστρο Απολίχνων",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=apolichn",
+      "wikidata": "Q25164049"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963165803,
+    "lat": 38.2686763,
+    "lon": 26.0611243,
+    "tags": {
+      "amenity": "monastery",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/sikelia1.jpg",
+      "name": "Πύργος Σικελιάς",
+      "name:el": "Πύργος Σικελιάς",
+      "name:en": "Tower of Sikelia",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=sikelia"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963165804,
+    "lat": 38.254984,
+    "lon": 26.0871557,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/katarakt7.jpg",
+      "name": "Κάστρο Παλιού Καταρράκτη",
+      "name:el": "Κάστρο Παλιού Καταρράκτη",
+      "name:en": "Castle of Palios Katarraktis",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kataraktis",
+      "start_date": "1484",
+      "wikidata": "Q108612501"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963193494,
+    "lat": 38.3188376,
+    "lon": 26.0630395,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/sykousis0.jpg",
+      "name": "Πύργος Αγίου Γεωργίου Συκούση",
+      "name:el": "Πύργος Αγίου Γεωργίου Συκούση",
+      "name:en": "Tower of Agios Georgios Sykousis",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=sykousi",
+      "wikidata": "Q108612681"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963193495,
+    "lat": 38.3297089,
+    "lon": 26.0692442,
+    "tags": {
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/zyfias1.jpg",
+      "name": "Πυργάρι Ζυφιά",
+      "name:el": "Πυργάρι Ζυφιά",
+      "name:en": "Pyrgari of Zyfias",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=zyfias"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963239558,
+    "lat": 38.3480736,
+    "lon": 26.0793928,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/dafnonas.jpg",
+      "name": "Κάστρο Δαφνώνα",
+      "name:el": "Κάστρο Δαφνώνα",
+      "name:en": "Castle of Dafnonas",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=dafnonas",
+      "wikidata": "Q108751423"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963239559,
+    "lat": 38.3744978,
+    "lon": 26.0548926,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/nea-moni2.jpg",
+      "name": "Πύργος Νέας Μονής Χίου",
+      "name:el": "Πύργος Νέας Μονής Χίου",
+      "name:en": "Tower of Nea Moni",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=neamoni"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963239560,
+    "lat": 38.4034739,
+    "lon": 26.0200512,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/anavatos3.jpg",
+      "name": "Ανάβατος",
+      "name:el": "Ανάβατος",
+      "name:en": "Anavatos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=anavatos"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963239561,
+    "lat": 38.3629539,
+    "lon": 25.9882888,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/trahili11.jpg",
+      "name": "Βίγλα Τραχήλι",
+      "name:el": "Βίγλα Τραχήλι",
+      "name:en": "Vigla of Trachili",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=traxili"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963239562,
+    "lat": 38.3874344,
+    "lon": 25.9841191,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/vigla-elinda22.jpg",
+      "name": "Βίγλα Ελίντα",
+      "name:el": "Βίγλα Ελίντα",
+      "name:en": "Vigla of Elinda",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=elinda"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963239563,
+    "lat": 38.4044087,
+    "lon": 25.9621625,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/pachi1.jpg",
+      "name": "Βίγλα του Παχή",
+      "name:el": "Βίγλα του Παχή",
+      "name:en": "Vigla of Pachi",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=pachy",
+      "wikidata": "Q110041933"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963239564,
+    "lat": 38.4491788,
+    "lon": 25.9459677,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/prastia2.JPG",
+      "name": "Βίγλα στην Πραστιά",
+      "name:el": "Βίγλα στην Πραστιά",
+      "name:en": "Vigla of Prastia",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=prastia",
+      "wikidata": "Q108750953"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963239565,
+    "lat": 38.4731974,
+    "lon": 25.9218183,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/damala.jpg",
+      "name": "Πύργος Δαμαλά",
+      "name:el": "Πύργος Δαμαλά",
+      "name:en": "Tower of Damalas",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=damalas"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963239566,
+    "lat": 38.4781644,
+    "lon": 25.8899418,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/markela.jpg",
+      "name": "Βίγλα Αγίας Μαρκέλλας",
+      "name:el": "Βίγλα Αγίας Μαρκέλλας",
+      "name:en": "Vigla of Agia Marcella",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=markela"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963239567,
+    "lat": 38.4773934,
+    "lon": 25.9441329,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/aggeorgchiosq.jpg",
+      "int_name": "Tower of Agios Georgios of Vasilika",
+      "name": "Πύργος Αγίου Γεωργίου Βασιλικών",
+      "name:el": "Πύργος Αγίου Γεωργίου Βασιλικών",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=ageorgvasilik",
+      "wikidata": "Q108762834"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963239568,
+    "lat": 38.4858182,
+    "lon": 25.9264331,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/volissos.jpg",
+      "name": "Κάστρο Βολισσού",
+      "name:el": "Κάστρο Βολισσού",
+      "name:en": "Castle of Volissos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=voliso",
+      "wikidata": "Q25164083"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963300192,
+    "lat": 38.4914714,
+    "lon": 26.1437205,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/lagada3.jpg",
+      "name": "Βίγλα Λαγκάδας",
+      "name:el": "Βίγλα Λαγκάδας",
+      "name:en": "Vigla of Lagada",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=lagada",
+      "wikidata": "Q108750913"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963300193,
+    "lat": 38.4853273,
+    "lon": 26.0888437,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/koila.jpg",
+      "name": "Πύργος στα Κοίλα",
+      "name:el": "Πύργος στα Κοίλα",
+      "name:en": "Tower of Koila",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=koila",
+      "wikidata": "Q108612512"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9963300194,
+    "lat": 38.4881169,
+    "lon": 26.0575456,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/pityous4.jpg",
+      "name": "Πύργος του Πιτυούς",
+      "name:el": "Πύργος του Πιτυούς",
+      "name:en": "Tower of Pityous",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=pityous"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979177454,
+    "lat": 37.9444021,
+    "lon": 24.6864692,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/ostodosia_q.jpg",
+      "name": "Πύργος της Οστοδωσιάς",
+      "name:el": "Πύργος της Οστοδωσιάς",
+      "name:en": "Tower of Ostodosia",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=ostodosia"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979177461,
+    "lat": 37.7992509,
+    "lon": 24.9487778,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/kochylou53.jpg",
+      "name": "Κάστρο Φανερωμένης",
+      "name:el": "Κάστρο Φανερωμένης",
+      "name:en": "Castle of Faneromeni",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=faneromen",
+      "start_date": "1207"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979192574,
+    "lat": 37.630473,
+    "lon": 24.3568624,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/episkopi3.jpg",
+      "name": "Μονή Παναγίας Επισκοπής",
+      "name:el": "Μονή Παναγίας Επισκοπής",
+      "name:en": "Monastery of Episkopi",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=faneromen"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979192575,
+    "lat": 37.6165819,
+    "lon": 24.3033314,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "ancient_greek",
+      "image": "https://www.kastra.eu/pics/agia_marina4.jpg",
+      "name": "Πύργος Αγίας Μαρίνας",
+      "name:el": "Πύργος Αγίας Μαρίνας",
+      "name:en": "Agia Marina Tower",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=agmarina"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979197406,
+    "lat": 36.9755134,
+    "lon": 24.744761,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/sifno-air.jpg",
+      "name": "Κάστρο Σίφνου",
+      "name:el": "Κάστρο Σίφνου",
+      "name:en": "Kastro of Sifnos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=sifno"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979197407,
+    "lat": 36.6757375,
+    "lon": 25.1459232,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/alopronoia2.jpg",
+      "name": "Πύργος Αλοπρόνοιας",
+      "name:el": "Πύργος Αλοπρόνοιας",
+      "name:en": "Tower of Alopronoia",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=alopronoia",
+      "wikidata": "Q116150797"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979197408,
+    "lat": 36.6984001,
+    "lon": 25.1241156,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/zoodohos1.jpg",
+      "name": "Μοναστήρι Χρυσοπηγής",
+      "name:el": "Μοναστήρι Χρυσοπηγής",
+      "name:en": "Chrysopigi Monastery",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=chrysopigi",
+      "start_date": "1690"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979197409,
+    "lat": 36.7462417,
+    "lon": 25.3446817,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/ios4.jpg",
+      "name": "Παλαιόκαστρο Ίου",
+      "name:el": "Παλαιόκαστρο Ίου",
+      "name:en": "Paleokastro of Ios",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=ios",
+      "start_date": "1397",
+      "wikidata": "Q48816248",
+      "wikipedia": "el:Παλαιόκαστρο της Ίου"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979201321,
+    "lat": 37.4631699,
+    "lon": 24.4102843,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/kythnos01.jpg",
+      "name": "Κάστρο Κύθνου",
+      "name:el": "Κάστρο Κύθνου",
+      "name:en": "Castle of Kythnos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kythnos",
+      "wikidata": "Q65273148",
+      "wikipedia": "el:Κάστρο της Ωριάς Κύθνου"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979201322,
+    "lat": 37.1923794,
+    "lon": 24.4999343,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/taxiarxserf7.jpg",
+      "name": "Μονή Ταξιαρχών",
+      "name:el": "Μονή Ταξιαρχών",
+      "name:en": "Monastery of Taxiarches",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=taxiarch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979201323,
+    "lat": 37.1545562,
+    "lon": 24.5071658,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/serifos_q.jpg",
+      "name": "Κάστρο Φανερωμένης",
+      "name:el": "Κάστρο Φανερωμένης",
+      "name:en": "Castle of Serifos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=serifos",
+      "start_date": "1434",
+      "wikidata": "Q38284948"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979217870,
+    "lat": 36.460189,
+    "lon": 25.3732396,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/oia3.jpg",
+      "name": "Καστέλι Οίας",
+      "name:el": "Καστέλι Οίας",
+      "name:en": "Citadel of Oia",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=oia",
+      "start_date": "1480",
+      "wikidata": "Q113653921",
+      "wikipedia": "fi:Oían linna"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979217871,
+    "lat": 36.3834395,
+    "lon": 25.4510497,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/kalisti1.jpg",
+      "name": "Καστέλι Πύργου Καλλίστης",
+      "name:el": "Καστέλι Πύργου Καλλίστης",
+      "name:en": "Kasteli of Pyrgos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kallisti",
+      "start_date": "1580",
+      "wikidata": "Q107405412"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979233293,
+    "lat": 38.0357475,
+    "lon": 24.3976422,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/xartzani.jpg",
+      "name": "Χαρτζάνι",
+      "name:el": "Χαρτζάνι",
+      "name:en": "Chartzani",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=xatrzani"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979233294,
+    "lat": 38.1429864,
+    "lon": 24.360691,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/silosa2.jpg",
+      "name": "Κάστρο Ακταίου",
+      "name:el": "Κάστρο Ακταίου",
+      "name:en": "Castle of Aktaion",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=aktaio",
+      "wikidata": "Q108612385"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979233295,
+    "lat": 38.1608757,
+    "lon": 24.3918019,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "image": "https://www.kastra.eu/pics/filagra-giannitsi.jpg",
+      "name": "Κάστρο Φυλάγρας",
+      "name:el": "Κάστρο Φυλάγρας",
+      "name:en": "Fylagra Castle",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=fylagra",
+      "wikidata": "Q108664880"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979234692,
+    "lat": 38.2393444,
+    "lon": 24.2455729,
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "ancient_greek",
+      "image": "https://www.kastra.eu/pics/tsakeoi0.jpg",
+      "name": "Καστρί Τσακαίων",
+      "name:el": "Καστρί Τσακαίων",
+      "name:en": "Kastri of Tsakeoi",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=tsakeoi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9979234693,
+    "lat": 38.3550266,
+    "lon": 24.1442993,
+    "tags": {
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/dystos8.jpg",
+      "name": "Πύργος Ακρόπολης Δύστου",
+      "name:el": "Πύργος Ακρόπολης Δύστου",
+      "name:en": "Tower of Dystos Acropolis",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=dystos"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11035385049,
+    "lat": 37.3843008,
+    "lon": 26.7406919,
+    "tags": {
+      "historic": "fort",
+      "name": "Κάστρο Αυγουστήνης"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12510426300,
+    "lat": 35.2936905,
+    "lon": 24.1925993,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "name": "Κουλές Ασκύφου",
+      "name:el": "Κουλές Ασκύφου",
+      "name:en": "Koules of Askyfou"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13185643501,
+    "lat": 36.3588836,
+    "lon": 25.4460574,
+    "tags": {
+      "historic": "castle",
+      "name": "Venetian Castle of Emporio"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13243417558,
+    "lat": 36.9716052,
+    "lon": 24.6875718,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "tower",
+      "historic": "archaeological_site",
+      "name": "Makri Louri (Kaminaros) tower (Siphnos)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13336946597,
+    "lat": 36.234573,
+    "lon": 27.5238611,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "byzantine",
+      "name": "Κεφαλές",
+      "name:el": "Κεφαλές",
+      "name:en": "Kefales",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 24258942,
+    "center": {
+      "lat": 35.2979817,
+      "lon": 25.1628283
+    },
+    "tags": {
+      "barrier": "fence",
+      "castle_type": "palace",
+      "contact:phone": "+30 2810 231940",
+      "fee": "yes",
+      "fence_type": "metal",
+      "heritage": "1",
+      "heritage:operator": "whc",
+      "historic": "castle",
+      "historic:civilization": "minoan",
+      "image": "http://upload.wikimedia.org/wikipedia/commons/0/09/Knossos_Rekonstruktion.jpg",
+      "name": "Ανάκτορο της Κνωσού",
+      "name:de": "Palast von Knossos",
+      "name:el": "Ανάκτορο της Κνωσού",
+      "name:en": "Knossos Palace",
+      "name:fr": "Palais de Cnossos",
+      "name:it": "Palazzo di Cnosso",
+      "name:pl": "Pałac w Knossos",
+      "name:ru": "Кносский дворец",
+      "name:sl": "Knossos",
+      "name:sv": "Knossos",
+      "name:uk": "Кносскій палац",
+      "name:zh": "克诺索斯王宫",
+      "opening_hours": "Mo-Su 08:00-20:00",
+      "ref:whc": "1733-001",
+      "ruins": "castle",
+      "tourism": "attraction",
+      "whc:criteria": "(ii)(iii)(iv)(vi)",
+      "whc:inscription_date": "2025",
+      "wheelchair": "no",
+      "wikidata": "Q173527",
+      "wikipedia": "en:Knossos"
+    }
+  },
+  {
+    "type": "way",
+    "id": 24629519,
+    "center": {
+      "lat": 36.0911694,
+      "lon": 28.0885137
+    },
+    "tags": {
+      "alt_name": "Κάστρο Λίνδου",
+      "alt_name:en": "Lindos Castle",
+      "archaeological_site": "fortification",
+      "barrier": "wall",
+      "castle_type": "defensive",
+      "charge": "20 EUR",
+      "fee": "yes",
+      "fortification_type": "citadel",
+      "historic": "archaeological_site",
+      "historic:civilization": "ancient_greek;knights_hospitaller",
+      "image": "https://www.kastra.eu/pics/lindos_q.jpg",
+      "int_name": "Akropoli Lindou",
+      "name": "Ακρόπολη Λίνδου",
+      "name:de": "Akropolis von Lindos",
+      "name:el": "Ακρόπολη Λίνδου",
+      "name:en": "Lindos Acropolis",
+      "name:ro": "Castelul din Lindos",
+      "name:ru": "Акрополь",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=lindos",
+      "tourism": "attraction",
+      "wall": "castle_wall",
+      "wheelchair": "no",
+      "wikidata": "Q421068",
+      "wikipedia": "el:Ακρόπολη της Λίνδου"
+    }
+  },
+  {
+    "type": "way",
+    "id": 27467952,
+    "center": {
+      "lat": 36.8391222,
+      "lon": 27.1863865
+    },
+    "tags": {
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/pyliSW.jpg",
+      "name": "Κάστρο Παλαιού Πυλίου",
+      "name:el": "Κάστρο Παλαιού Πυλίου",
+      "name:en": "Palio Pyli Castle",
+      "name:it": "Palaio Pili Castello",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=pyli",
+      "tourism": "attraction",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 35586035,
+    "center": {
+      "lat": 35.0037843,
+      "lon": 25.7375057
+    },
+    "tags": {
+      "building": "fortress",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/ierapetra1.jpg",
+      "int_name": "Fortress of Kales",
+      "name": "Κάστρο Καλές",
+      "name:de": "Kales Festung",
+      "name:el": "Κάστρο Καλές",
+      "name:en": "Fortress of Kales",
+      "name:pl": "Twierdza Kales",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=ierapetra",
+      "wikidata": "Q56450749"
+    }
+  },
+  {
+    "type": "way",
+    "id": 36780992,
+    "center": {
+      "lat": 37.0405253,
+      "lon": 25.0792048
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Κάστρο Αντιπάρου",
+      "name:el": "Κάστρο Αντιπάρου",
+      "name:en": "Castle of Antiparos",
+      "name:it": "Castello di Antiparo",
+      "ruins": "yes",
+      "wikidata": "Q107405317",
+      "wikipedia": "en:Castle of Antiparos"
+    }
+  },
+  {
+    "type": "way",
+    "id": 38689023,
+    "center": {
+      "lat": 36.8028374,
+      "lon": 27.1287939
+    },
+    "tags": {
+      "barrier": "wall",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/antimach-q.jpg",
+      "name": "Κάστρο Αντιμάχειας",
+      "name:de": "Kastell Antimachia",
+      "name:el": "Κάστρο Αντιμάχειας",
+      "name:en": "Antimacheia Castle",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kastelikefalo",
+      "start_date": "1322",
+      "wikidata": "Q1408844",
+      "wikipedia": "el:Αντιμάχεια"
+    }
+  },
+  {
+    "type": "way",
+    "id": 85620681,
+    "center": {
+      "lat": 38.0348282,
+      "lon": 24.4313912
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello Rosso - Κοκκινόκαστρο",
+      "name:el": "Κοκκινόκαστρο",
+      "name:en": "Castello Rosso - Kokkinókastro",
+      "tourism": "attraction",
+      "wikidata": "Q38283843",
+      "wikipedia": "el:Κοκκινόκαστρο Καρύστου"
+    }
+  },
+  {
+    "type": "way",
+    "id": 94919839,
+    "center": {
+      "lat": 35.2111376,
+      "lon": 26.1075159
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Καζάρμα",
+      "name:de": "Kazarma Festung",
+      "name:el": "Καζάρμα",
+      "name:en": "Kazarma fortress",
+      "tourism": "attraction",
+      "wikidata": "Q6380918"
+    }
+  },
+  {
+    "type": "way",
+    "id": 104212744,
+    "center": {
+      "lat": 36.4403325,
+      "lon": 28.2236842
+    },
+    "tags": {
+      "building": "fort",
+      "historic": "fort",
+      "int_name": "Panagias (Virgin Mary) Tower",
+      "name": "Πύργος Παναγιάς",
+      "name:de": "Panagias-Turm",
+      "name:el": "Πύργος Παναγιάς",
+      "name:en": "Panagias (Virgin Mary) Tower"
+    }
+  },
+  {
+    "type": "way",
+    "id": 122219267,
+    "center": {
+      "lat": 35.1977969,
+      "lon": 24.0774876
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "name": "Κάστρο Λουτρού",
+      "ruins": "yes",
+      "start_date": "1868",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/koules-of-loutro"
+    }
+  },
+  {
+    "type": "way",
+    "id": 122219269,
+    "center": {
+      "lat": 35.1970721,
+      "lon": 24.0808836
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Καστέλλα",
+      "name:el": "Καστέλλα",
+      "name:en": "Kastella",
+      "ruins": "yes",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/kastella-fort-at-loutro"
+    }
+  },
+  {
+    "type": "way",
+    "id": 123539787,
+    "center": {
+      "lat": 36.124534,
+      "lon": 27.7260263
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "int_name": "Castle of Monolithos",
+      "name": "Κάστρο Μονολίθου",
+      "name:de": "Festung von Monolithos",
+      "name:el": "Κάστρο Μονολίθου",
+      "name:en": "Castle of Monolithos",
+      "name:fi": "Monolithoksen linna",
+      "name:ru": "Крепость Монолитос",
+      "note": "Venetian Castle built in 1480 by the Knights of Saint John at the street from Monolithos to the beach. Fantastic view.",
+      "related:wikipedia": "en:Monolithos, Greece",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikidata": "Q56450446",
+      "wikimedia_commons": "Category:Kastro Monolithou"
+    }
+  },
+  {
+    "type": "way",
+    "id": 125102426,
+    "center": {
+      "lat": 36.5441228,
+      "lon": 26.355281
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Κάστρο Αστυπάλαιας",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 141624650,
+    "center": {
+      "lat": 35.2001936,
+      "lon": 24.1371025
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "File:Chora Sfakion castle.jpg",
+      "name": "Φρούριο Σφακίων",
+      "name:el": "Φρούριο Σφακίων",
+      "name:en": "Sfakia Fortress",
+      "ruins": "yes",
+      "start_date": "1526",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/sfakia-fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 156945085,
+    "center": {
+      "lat": 36.4397101,
+      "lon": 28.2280643
+    },
+    "tags": {
+      "alt_name": "Red Gate",
+      "barrier": "city_wall",
+      "building": "castle",
+      "historic": "fort",
+      "int_name": "Bastion St. John",
+      "name": "Προμαχώνας Αγ. Ιωάννη"
+    }
+  },
+  {
+    "type": "way",
+    "id": 168975567,
+    "center": {
+      "lat": 36.2115025,
+      "lon": 28.1188627
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "castle",
+      "name": "Ακρόπολη",
+      "name:el": "Ακρόπολη",
+      "name:en": "Akropolis",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 169075242,
+    "center": {
+      "lat": 36.1699338,
+      "lon": 28.0989674
+    },
+    "tags": {
+      "alt_name": "Feraclos",
+      "barrier": "wall",
+      "description": "Built by the Knights of St John in the early 1300’s, and was the last stronghold in Rhodes to succumb to the Ottoman Empire in 1523.",
+      "historic": "castle",
+      "name": "Φερακλός",
+      "name:de": "Feraklos",
+      "name:el": "Φερακλός",
+      "name:en": "Feraklos",
+      "name:ru": "Фераклос",
+      "note": "should probably be broken up into existing fragments",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikidata": "Q27061866",
+      "wikipedia": "el:Κάστρο Φεράκλου"
+    }
+  },
+  {
+    "type": "way",
+    "id": 172757571,
+    "center": {
+      "lat": 36.264158,
+      "lon": 27.8089747
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes",
+      "start_date": "1472"
+    }
+  },
+  {
+    "type": "way",
+    "id": 199251210,
+    "center": {
+      "lat": 36.8499132,
+      "lon": 25.4713899
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "description": "Remains of Hellenistic Period castle.",
+      "historic": "castle",
+      "name": "Καστρο Λιβαδιου",
+      "name:el": "Καστρο Λιβαδιου",
+      "name:en": "Livadi Castle",
+      "wikidata": "Q108553317"
+    }
+  },
+  {
+    "type": "way",
+    "id": 199330126,
+    "center": {
+      "lat": 36.8325016,
+      "lon": 25.8978092
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 206904639,
+    "center": {
+      "lat": 36.4419679,
+      "lon": 28.2223909
+    },
+    "tags": {
+      "alt_name:es": "Torre y Terraplén de España",
+      "historic": "fort",
+      "int_name": "Tower of Spain",
+      "name": "Πύργος Ισπανίας",
+      "name:de": "Spanischer Turm",
+      "name:el": "Πύργος Ισπανίας",
+      "name:en": "Tower of Spain",
+      "name:es": "Torre de España",
+      "name:fr": "Tour d'Espagne"
+    }
+  },
+  {
+    "type": "way",
+    "id": 207075734,
+    "center": {
+      "lat": 36.4466016,
+      "lon": 28.2282107
+    },
+    "tags": {
+      "historic": "fort",
+      "int_name": "Bastion of St. Paul",
+      "name": "Προμαχώνας Αγ. Παύλου",
+      "name:de": "St. Paul Bastion",
+      "name:el": "Προμαχώνας Αγ. Παύλου",
+      "name:en": "Bastion of St. Paul"
+    }
+  },
+  {
+    "type": "way",
+    "id": 217421389,
+    "center": {
+      "lat": 35.4656067,
+      "lon": 24.1474437
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "charge": "2 EUR",
+      "fee": "yes",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "File:Festung Firkas von Aptera aus.jpg",
+      "name": "Φρούριο Απτέρων",
+      "name:de": "Fort Aptera",
+      "name:el": "Φρούριο Απτέρων",
+      "name:en": "Aptera Fortress",
+      "roof:shape": "flat",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=aptera",
+      "start_date": "1868",
+      "tourism": "attraction",
+      "website": "https://www.cretanbeaches.com/index.php/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/aptera-koules",
+      "wikidata": "Q108545029",
+      "wikipedia": "fi:Ápteran linna"
+    }
+  },
+  {
+    "type": "way",
+    "id": 227130713,
+    "center": {
+      "lat": 35.2031244,
+      "lon": 25.1054807
+    },
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/foka12.JPG",
+      "name": "Φρούριο Τεμένους",
+      "name:el": "Φρούριο Τεμένους",
+      "name:en": "Fortress of Temenos",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=focas",
+      "start_date": "961",
+      "wikidata": "Q38285066"
+    }
+  },
+  {
+    "type": "way",
+    "id": 228363436,
+    "center": {
+      "lat": 38.257779,
+      "lon": 26.0230885
+    },
+    "tags": {
+      "barrier": "wall",
+      "description": "Castle built in 1400s",
+      "historic": "castle",
+      "name": "Κάστρο Απολίχνων",
+      "name:de": "Kastro Apolichna",
+      "name:el": "Κάστρο Απολίχνων",
+      "name:en": "Apolichnon Castle",
+      "source": "Bing"
+    }
+  },
+  {
+    "type": "way",
+    "id": 235732844,
+    "center": {
+      "lat": 35.0781759,
+      "lon": 26.0739837
+    },
+    "tags": {
+      "building": "yes",
+      "changing_table": "no",
+      "historic": "castle",
+      "name:en": "Venetian Villa Deimezzo",
+      "opening_hours": "Mo, We-Su 08:30-15:00",
+      "toilets": "yes",
+      "toilets:access": "customers",
+      "tourism": "museum"
+    }
+  },
+  {
+    "type": "way",
+    "id": 238254421,
+    "center": {
+      "lat": 36.0854481,
+      "lon": 28.0106395
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "castle of Lardos",
+      "ruins": "yes",
+      "website": "https://www.kastra.eu/castleen.php?kastro=lardo",
+      "wikidata": "Q56450435"
+    }
+  },
+  {
+    "type": "way",
+    "id": 239699196,
+    "center": {
+      "lat": 35.3327066,
+      "lon": 24.6749128
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Ακρόπολη",
+      "name:de": "Akropolis",
+      "name:el": "Ακρόπολη",
+      "name:en": "Akropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 243025186,
+    "center": {
+      "lat": 35.2123648,
+      "lon": 24.0869674
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "File:Anopoli-Agía Ekateríni-04.jpg",
+      "int_name": "Koules",
+      "name": "Κουλές",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/koules-of-st-cathreen-loutro"
+    }
+  },
+  {
+    "type": "way",
+    "id": 266510462,
+    "center": {
+      "lat": 36.4411663,
+      "lon": 28.2319485
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "int_name": "Bastion Del Carretto",
+      "name": "Προμαχώνας Ντελ Καρέτο"
+    }
+  },
+  {
+    "type": "way",
+    "id": 269212380,
+    "center": {
+      "lat": 38.012754,
+      "lon": 24.4218208
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/karystos2_1.jpg",
+      "name": "Μπούρτζι Καρύστου",
+      "name:el": "Μπούρτζι Καρύστου",
+      "name:en": "Bourtzi of Karystos",
+      "source": "bing;https://www.kastra.eu/castlegr.php?kastro=karystobrtzi",
+      "start_date": "1350",
+      "wikidata": "Q105780402"
+    }
+  },
+  {
+    "type": "way",
+    "id": 287434955,
+    "center": {
+      "lat": 36.4440087,
+      "lon": 28.2219438
+    },
+    "tags": {
+      "building": "fort",
+      "historic": "fort",
+      "name": "Προμαχώνας Αγ. Γεωργίου",
+      "name:de": "St. Georgs-Bastion",
+      "name:el": "Προμαχώνας Αγ. Γεωργίου",
+      "name:en": "St. Georgios Bastion",
+      "name:es": "Bastión de San Jorge",
+      "name:fr": "Bastion de Saint-Georges",
+      "name:it": "Bastione di San Giorgio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 299907185,
+    "center": {
+      "lat": 37.1257042,
+      "lon": 25.2374867
+    },
+    "tags": {
+      "barrier": "wall",
+      "castle_type": "castrum",
+      "historic": "castle",
+      "natural": "coastline",
+      "ruins": "yes",
+      "source": "Bing",
+      "start_date": "C5"
+    }
+  },
+  {
+    "type": "way",
+    "id": 309222763,
+    "center": {
+      "lat": 35.2104062,
+      "lon": 24.1010721
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "File:Kambia Koules.jpg",
+      "name": "Kambia Koules",
+      "ruins": "yes",
+      "website": "http://www.dalidakis.com/articles/the-monuments-of-the-district-of-sfakia/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 310079206,
+    "center": {
+      "lat": 35.2242268,
+      "lon": 24.0719037
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "File:Anopoli Koules.jpg",
+      "int_name": "Anopoli Koules",
+      "name": "Κουλές Ανώπολης",
+      "ruins": "yes",
+      "website": "https://www.cretanbeaches.com/Fortresses/Turkish-Towers-Koules/anopolis-koules-sfakia/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 343142305,
+    "center": {
+      "lat": 36.4601641,
+      "lon": 25.3730143
+    },
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Londsa castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 355802684,
+    "center": {
+      "lat": 37.1561626,
+      "lon": 26.859387
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Κάστρο Παντελίου",
+      "name:el": "Κάστρο Παντελίου",
+      "name:en": "Pantelio Castle",
+      "wikidata": "Q38281656",
+      "wikimedia_commons": "Category:Leros Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 359629414,
+    "center": {
+      "lat": 36.33495,
+      "lon": 27.92151
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "citadel",
+      "historic": "archaeological_site",
+      "int_name": "Acropolis of Kamiros",
+      "name": "Ακρόπολη Καμείρου",
+      "name:el": "Ακρόπολη Καμείρου",
+      "name:en": "Acropolis of Kamiros"
+    }
+  },
+  {
+    "type": "way",
+    "id": 402889515,
+    "center": {
+      "lat": 38.48583,
+      "lon": 25.9263549
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Κάστρο Βολισσού",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 411309295,
+    "center": {
+      "lat": 35.2936992,
+      "lon": 24.1926113
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "int_name": "Fortress",
+      "ruins": "yes",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/askyfou-koules-fort",
+      "wikimedia_commons": "File:Askiphu Les deux collines - Baud-bovy Daniel Boissonnas Frédéric - 1919.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 411309298,
+    "center": {
+      "lat": 35.2917496,
+      "lon": 24.1927557
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "File:AskifouFortress2(js).jpg",
+      "int_name": "Fortress",
+      "ruins": "yes",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/askyfou-koules-fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 419705569,
+    "center": {
+      "lat": 35.2324666,
+      "lon": 24.0328587
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "File:Agios Ioannis Koules E.jpg",
+      "int_name": "Koules",
+      "name": "Ανατολικό Κουλές",
+      "name:el": "Ανατολικό Κουλές",
+      "name:en": "Eastern Agios Ioannis fort",
+      "ruins": "yes",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/koules-of-agios-ioannis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 419708529,
+    "center": {
+      "lat": 35.2312845,
+      "lon": 24.0279504
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "image": "File:Agios Ioannis Koules W.jpg",
+      "int_name": "Koules",
+      "name": "Δυτικό Κουλές",
+      "name:el": "Δυτικό Κουλές",
+      "name:en": "Western Agios Ioannis fort",
+      "ruins": "yes",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/koules-of-agios-ioannis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 422026933,
+    "center": {
+      "lat": 35.2795503,
+      "lon": 24.1730042
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "fixme": "to be verified",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "ruins": "yes",
+      "website": "http://www.dalidakis.com/articles/turkish-forts-of-sfakia/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 422026935,
+    "center": {
+      "lat": 35.2605048,
+      "lon": 24.1726094
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "name": "Koules Imbros",
+      "ruins": "yes",
+      "website": "http://www.dalidakis.com/articles/turkish-forts-of-sfakia/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 422204951,
+    "center": {
+      "lat": 35.4167166,
+      "lon": 24.1418641
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "ruins": "yes",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/nio-chorio-koules"
+    }
+  },
+  {
+    "type": "way",
+    "id": 432099901,
+    "center": {
+      "lat": 36.3834832,
+      "lon": 25.4509266
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Pyrgos Venetian Castle",
+      "start_date": "13th century",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 512641542,
+    "center": {
+      "lat": 36.6127607,
+      "lon": 27.8369907
+    },
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/symi.jpg",
+      "name": "Κάστρο Σύμης",
+      "name:el": "Κάστρο Σύμης",
+      "name:en": "Castle of Symi",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=symi",
+      "tourism": "attraction",
+      "wikidata": "Q56450476"
+    }
+  },
+  {
+    "type": "way",
+    "id": 516603778,
+    "center": {
+      "lat": 37.1257485,
+      "lon": 25.2374222
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "name:el": "Καστέλι Νάουσας",
+      "name:en": "Fort of Naousa",
+      "wikidata": "Q107405309"
+    }
+  },
+  {
+    "type": "way",
+    "id": 524176013,
+    "center": {
+      "lat": 35.1185277,
+      "lon": 26.036765
+    },
+    "tags": {
+      "addr:city": "Sitia",
+      "addr:postcode": "72300",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Φρούριο Μόντε Φόρτε",
+      "name:de": "Castel Monte Forte",
+      "name:el": "Φρούριο Μόντε Φόρτε",
+      "name:en": "Castel Monte Forte"
+    }
+  },
+  {
+    "type": "way",
+    "id": 539272425,
+    "center": {
+      "lat": 37.0847455,
+      "lon": 25.1475965
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Φράγκικο Κάστρο",
+      "name:de": "Fränkische Burg",
+      "name:el": "Φράγκικο Κάστρο",
+      "name:en": "Frankish Castle",
+      "ruins": "yes",
+      "start_date": "1260"
+    }
+  },
+  {
+    "type": "way",
+    "id": 541399567,
+    "center": {
+      "lat": 37.1057943,
+      "lon": 25.3769478
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "int_name": "Tower of Sanoudos",
+      "name": "Πύργος του Σανούδου",
+      "ruins": "yes",
+      "start_date": "1207"
+    }
+  },
+  {
+    "type": "way",
+    "id": 551055711,
+    "center": {
+      "lat": 35.2207273,
+      "lon": 24.4667358
+    },
+    "tags": {
+      "building": "fort",
+      "castle_type": "fortress",
+      "heritage": "2",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "name": "Κουλές Κοξαρέ",
+      "name:de": "Koules Koxare",
+      "name:el": "Κουλές Κοξαρέ",
+      "name:en": "Koules Koxare",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=koxare",
+      "start_date": "1867",
+      "wikidata": "Q38282193",
+      "wikimedia_commons": "File:Castle-Koxare2.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 553225346,
+    "center": {
+      "lat": 35.1904124,
+      "lon": 24.4055764
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "name": "Κουλές Πλακιά",
+      "name:de": "Koules Plakias",
+      "name:el": "Κουλές Πλακιά",
+      "name:en": "Koules Plakias",
+      "ruins": "yes",
+      "ruins:building": "yes",
+      "start_date": "1866",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/turkish-forts-koules/plakias-koules"
+    }
+  },
+  {
+    "type": "way",
+    "id": 558376281,
+    "center": {
+      "lat": 38.388312,
+      "lon": 24.1101591
+    },
+    "tags": {
+      "access": "permissive",
+      "building": "yes",
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/koutroumoula26.jpg",
+      "name": "Ενετικός Πύργος Κουτουμουλά",
+      "name:el": "Ενετικός Πύργος Κουτουμουλά",
+      "name:en": "Venetian Tower at Koutoumoulas",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kutumula",
+      "wikidata": "Q108612535"
+    }
+  },
+  {
+    "type": "way",
+    "id": 558380633,
+    "center": {
+      "lat": 38.3897305,
+      "lon": 24.051594
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "name": "Ενετικός Πύργος",
+      "name:el": "Ενετικός Πύργος",
+      "name:en": "Venetian Tower"
+    }
+  },
+  {
+    "type": "way",
+    "id": 558380634,
+    "center": {
+      "lat": 38.3815328,
+      "lon": 24.0721485
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Ριζόκαστρο"
+    }
+  },
+  {
+    "type": "way",
+    "id": 558380635,
+    "center": {
+      "lat": 38.0357616,
+      "lon": 24.3976458
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Χαρτζάνι",
+      "wikidata": "Q108612746"
+    }
+  },
+  {
+    "type": "way",
+    "id": 695041736,
+    "center": {
+      "lat": 35.3655673,
+      "lon": 25.0394824
+    },
+    "tags": {
+      "building": "yes",
+      "description": "Το φρούριο του Παλαιόκαστρου αποτελείται από τρία ανισόπεδα επίπεδα.. Η είσοδος γίνεται από την κεντρική πύλη που βρίσκεται νότια και είναι η μοναδική πύλη σε κάστρο της Κρήτης που είναι σκαλισμένη κατά το ήμισυ πάνω στον βράχο.",
+      "historic": "castle",
+      "name": "Φρούριο Παλιόκαστρο",
+      "name:el": "Φρούριο Παλιόκαστρο",
+      "name:en": "Castle of Palaiokastro",
+      "name:ru": "Крепость Палиокастро",
+      "ruins": "yes",
+      "source": "Bing Sat",
+      "wikidata": "Q106510402",
+      "wikipedia": "el:Παλαιόκαστρο Ηρακλείου#Φρούριο Παλαιοκάστρου"
+    }
+  },
+  {
+    "type": "way",
+    "id": 709580311,
+    "center": {
+      "lat": 37.6886723,
+      "lon": 26.939756
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "historic:civilization": "modern",
+      "image": "https://www.kastra.eu/pics/lykourgos.jpg",
+      "name": "Πύργος Λυκούργου",
+      "name:el": "Πύργος Λυκούργου",
+      "name:en": "Lykourgos Tower",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castleen.php?kastro=lykourgo",
+      "start_date": "1824"
+    }
+  },
+  {
+    "type": "way",
+    "id": 709752774,
+    "center": {
+      "lat": 37.6884946,
+      "lon": 26.9403606
+    },
+    "tags": {
+      "area": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "image": "https://www.kastra.eu/pics/pyth-samos3.jpg",
+      "name": "Κάστρο Πυθαγορείου",
+      "name:el": "Κάστρο Πυθαγορείου",
+      "name:en": "Castle of Pythagorio",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=pythagorio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 724415633,
+    "center": {
+      "lat": 35.5200041,
+      "lon": 24.0192323
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Agios Nikolaos Bástya",
+      "name:el": "Προμαχώνας Αγίου Νικολάου του Μώλου"
+    }
+  },
+  {
+    "type": "way",
+    "id": 823534932,
+    "center": {
+      "lat": 35.0619701,
+      "lon": 25.8013372
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 875863903,
+    "center": {
+      "lat": 36.1515874,
+      "lon": 29.5937075
+    },
+    "tags": {
+      "alt_name": "Κονάκι Καστελλόριζου",
+      "building": "yes",
+      "castle_type": "towerhouse",
+      "historic": "castle",
+      "image": "https://www.kastra.eu/pics/konaki3.jpg",
+      "museum": "history",
+      "name": "Αρχαιολογικό Μουσείο Καστελλόριζου",
+      "name:el": "Αρχαιολογικό Μουσείο Καστελλόριζου",
+      "name:en": "Kastellorizo Archaeological Museum",
+      "name:es": "Museo Arqueológico de Castelórizo",
+      "name:it": "Museo Archeologico di Castelrosso",
+      "tourism": "museum",
+      "wikidata": "Q47491399",
+      "wikipedia": "es:Museo Arqueológico de Kastelórizo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 875863904,
+    "center": {
+      "lat": 36.1506771,
+      "lon": 29.59511
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/kastelorizo-subm.jpg",
+      "name": "Κάστρο Καστελλόριζου",
+      "name:el": "Κάστρο Καστελλόριζου",
+      "name:en": "Kastellorizo Castle",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=kastelorizo",
+      "start_date": "1451",
+      "wikidata": "Q108664930"
+    }
+  },
+  {
+    "type": "way",
+    "id": 954930002,
+    "center": {
+      "lat": 36.9889256,
+      "lon": 24.6712165
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "man_made": "tower",
+      "material": "stone",
+      "name": "Tower",
+      "name:hu": "Torony",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "tower:construction": "freestanding",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "way",
+    "id": 954937138,
+    "center": {
+      "lat": 36.9896468,
+      "lon": 24.6684587
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "man_made": "tower",
+      "material": "stone",
+      "name": "Tower",
+      "name:hu": "Torony",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "tower:construction": "freestanding",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "way",
+    "id": 968119319,
+    "center": {
+      "lat": 36.7445669,
+      "lon": 26.9623932
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Κάστρο Κεφάλου",
+      "name:de": "Burgruine Kefalos",
+      "name:el": "Κάστρο Κεφάλου",
+      "name:en": "Castle of Kefalos",
+      "ruins": "castle",
+      "wikidata": "Q56450500"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1068132669,
+    "center": {
+      "lat": 36.745692,
+      "lon": 24.4226447
+    },
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Ενετικό Κάστρο της Μήλου",
+      "name:el": "Ενετικό Κάστρο της Μήλου",
+      "name:en": "Venetian Castle of Milos",
+      "ruins": "yes",
+      "start_date": "C13",
+      "wikidata": "Q38284842"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1069616183,
+    "center": {
+      "lat": 35.518676,
+      "lon": 24.0154795
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "https://www.kastra.eu/pics/firka-air4.jpg",
+      "name": "Φρούριο Φιρκά",
+      "name:el": "Φρούριο Φιρκά",
+      "name:en": "Gramvousa Fortress",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=firka",
+      "start_date": "1620",
+      "wikidata": "Q38279797"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1111003990,
+    "center": {
+      "lat": 36.9662622,
+      "lon": 25.5359361
+    },
+    "tags": {
+      "building": "ruins",
+      "castle": "yes",
+      "historic": "castle",
+      "int_name": "Yrokastro Medieval castle",
+      "name": "Υρόκαστρο Μεσαιωνικό κάστρο"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1147857323,
+    "center": {
+      "lat": 37.0398577,
+      "lon": 25.4498858
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Πύργος Μπαζαίου",
+      "name:el": "Πύργος Μπαζαίου",
+      "name:en": "Bazeos Tower",
+      "start_date": "~C17",
+      "wikidata": "Q102400800",
+      "wikipedia": "el:Πύργος Μπαζαίου"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1240500390,
+    "center": {
+      "lat": 35.2978212,
+      "lon": 25.7381933
+    },
+    "tags": {
+      "access": "yes",
+      "castle_type": "fortress",
+      "charge": "20 EUR",
+      "check_date": "2026-08-25",
+      "fee": "yes",
+      "heritage": "1",
+      "heritage:addr": "whc",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "name": "Φρούριο Σπιναλόγκας",
+      "name:de": "Festung Spinalonga",
+      "name:el": "Φρούριο Σπιναλόγκας",
+      "name:en": "Spinalonga fort",
+      "name:ru": "Остров крепость Спиналонга",
+      "name:uk": "Фортеця Спіналонга",
+      "opening_hours": "Apr-Oct 08:30-18:00; May 01 off; Aug 15,Oct 28 08:00-18:00; Jan 01,Mar 25,Dec 25,Dec 26 off; Nov-Mar \"by appointment\"",
+      "ref:whc": "5866",
+      "ruins": "yes",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=ambela",
+      "whc:criteria": "i,ii,iv,vi",
+      "whc:inscription_date": "16. Januar 2014",
+      "wikidata": "Q64737877",
+      "wikimedia_commons": "Category:Spinalonga fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1413211643,
+    "center": {
+      "lat": 36.2747924,
+      "lon": 27.7100294
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Κάστρο Αλιμιάς",
+      "name:en": "Alimia Castle"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 4597649,
+    "center": {
+      "lat": 36.7461894,
+      "lon": 25.3446383
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "historic:civilization": "venetian",
+      "name": "Παλαιόκαστρο",
+      "name:el": "Παλαιόκαστρο",
+      "name:en": "Palaiokastro",
+      "type": "multipolygon",
+      "wikidata": "Q48816248"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5186189,
+    "center": {
+      "lat": 36.8962971,
+      "lon": 27.290157
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Κάστρο της Νερατζιάς",
+      "name:el": "Κάστρο της Νερατζιάς",
+      "name:en": "Fortress of Neratzia",
+      "name:it": "Castello di Neratzia",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wheelchair": "no",
+      "wikidata": "Q1977923",
+      "wikipedia": "el:Κάστρο της Νεραντζιάς Κω"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5241882,
+    "center": {
+      "lat": 35.3721637,
+      "lon": 24.4708816
+    },
+    "tags": {
+      "access": "yes",
+      "castle_type": "fortress",
+      "fee": "yes",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "int_name": "Fortezza",
+      "name": "Φρούριο Φορτέτζα",
+      "name:el": "Φρούριο Φορτέτζα",
+      "name:en": "Fortezza Fortress",
+      "name:fr": "Citadelle Fortezza",
+      "operator": "Εφορεία Αρχαιοτήτων Ρεθύμνου",
+      "start_date": "1573",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wheelchair": "yes",
+      "wikidata": "Q611427",
+      "wikipedia": "el:Φορτέτζα Ρεθύμνου"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5251038,
+    "center": {
+      "lat": 35.344575,
+      "lon": 25.1369302
+    },
+    "tags": {
+      "alt_name": "Castello a Mare",
+      "castle_type": "fortress",
+      "description:de": "mittelalterliche Festung am Hafen von Heraklion, benannt nach dem venezianischen Gründer Koules",
+      "description:en": "Venetian castle built on Byzantine site. (Source: Wikipedia.en)",
+      "historic": "castle",
+      "name": "Φρούριο Κούλες",
+      "name:de": "Festung Koules",
+      "name:el": "Φρούριο Κούλες",
+      "name:en": "Koules",
+      "name:fr": "Forteresse de Koules",
+      "name:ru": "Крепость Кулес",
+      "start_date": "~1523",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q603920",
+      "wikimedia_commons": "Category:Koules Fortress",
+      "wikipedia": "en:Koules Fortress"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 9150242,
+    "center": {
+      "lat": 35.1820505,
+      "lon": 24.2341474
+    },
+    "tags": {
+      "access": "yes",
+      "building": "yes",
+      "castle_type": "fortress",
+      "fee": "no",
+      "historic": "castle",
+      "historic:civilization": "venetian",
+      "image": "File:Frangokastello NE view 2016.jpg",
+      "name": "Φραγκοκάστελλο",
+      "name:el": "Φραγκοκάστελλο",
+      "name:en": "Fragokastello",
+      "source": "https://www.kastra.eu/castlegr.php?kastro=fragocastelo",
+      "start_date": "1371",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "website": "https://www.cretanbeaches.com/en/history-of-crete/forts-and-castles-on-crete/fragokastelo-fortress",
+      "wikidata": "Q609669",
+      "wikipedia": "el:Φραγκοκάστελλο"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 11065407,
+    "center": {
+      "lat": 36.7315807,
+      "lon": 25.283082
+    },
+    "tags": {
+      "access": "customers",
+      "archaeological_site": "fortification",
+      "boundary": "protected_area",
+      "charge": "4 EUR",
+      "fee": "yes",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "historic:civilization": "cycladic",
+      "name": "Προϊστορικός οικισμός Σκάρκου",
+      "name:el": "Προϊστορικός οικισμός Σκάρκου",
+      "name:en": "Pre-historic settlement of Skarkos",
+      "name:fr": "Vilage de l'âge du bronze de Skárkos",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "website": "https://www.thebestinheritage.com/presentations/2009/xxi-ephorate-of-prehistoric-and-clasical-antiquites-of-the-hellenic-ministry-of-culture-and-tourism,30.html",
+      "wikidata": "Q1495996",
+      "wikipedia": "el:Σκάρκος"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 16826064,
+    "center": {
+      "lat": 36.9678005,
+      "lon": 26.9608485
+    },
+    "tags": {
+      "alt_name": "Great Castle",
+      "description": "Byzantine castle completed in 1495 and occupied until 1812. Need to climb 230 steps to get there.",
+      "historic": "castle",
+      "name": "Chora Castle",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 20444469,
+    "center": {
+      "lat": 36.4511741,
+      "lon": 28.2279729
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Φρούριο Αγίου Νικολάου",
+      "name:el": "Φρούριο Αγίου Νικολάου",
+      "name:en": "Fort of St. Nicholaos",
+      "name:es": "Castillo de San Nicolás",
+      "name:fr": "Fort de Saint-Nicolas",
+      "name:ru": "Сильная из Сан -Николас",
+      "type": "multipolygon",
+      "wikidata": "Q12885884",
+      "wikimedia_commons": "File:Rhodos_Agios_Nikolaos_Fortress_R01.jpg",
+      "wikipedia": "el:Φρούριο Αγίου Νικολάου"
+    }
+  }
+]

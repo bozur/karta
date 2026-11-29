@@ -1,0 +1,272 @@
+[
+  {
+    "qid": "Q5260605",
+    "lat": 42.438999,
+    "lon": 19.259127,
+    "srLabel": "Рибница",
+    "localLabel": null,
+    "enLabel": "Depedogen",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B8%D0%B1%D0%BD%D0%B8%D1%86%D0%B0_(%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0)",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ribnica_(fortress)",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q48817239",
+    "lat": 42.5635,
+    "lon": 18.63831,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fort Kom",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fort_Kom",
+    "localWikiUrl": null,
+    "inceptionYear": 1882,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q12907852",
+    "lat": 42.424886,
+    "lon": 18.771043,
+    "srLabel": "Котор (тврђава)",
+    "localLabel": null,
+    "enLabel": "Fortifications of Kotor",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D1%82%D0%BE%D1%80_(%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D1%83_%D0%A6%D1%80%D0%BD%D0%BE%D1%98_%D0%93%D0%BE%D1%80%D0%B8)",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fortifications_of_Kotor",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q20949377",
+    "lat": 42.395888,
+    "lon": 18.764136,
+    "srLabel": "Тврђава Горажда",
+    "localLabel": null,
+    "enLabel": "Fort Gorazda",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%93%D0%BE%D1%80%D0%B0%D0%B6%D0%B4%D0%B0",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fort_Gorazda",
+    "localWikiUrl": null,
+    "inceptionYear": 1884,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q12759645",
+    "lat": 42.094325702,
+    "lon": 19.134634023,
+    "srLabel": "Стари Град Бар",
+    "localLabel": null,
+    "enLabel": "Tivar Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B8_%D0%B3%D1%80%D0%B0%D0%B4_%D0%91%D0%B0%D1%80",
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q16089357",
+    "lat": 43.344,
+    "lon": 18.852,
+    "srLabel": "Соко Град",
+    "localLabel": null,
+    "enLabel": "Sokol Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BA%D0%BE_%D0%B3%D1%80%D0%B0%D0%B4_(%D0%9F%D0%B8%D0%B2%D0%B0)",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Sokol_Fortress_(Piva)",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q116286855",
+    "lat": 42.2770333,
+    "lon": 18.8382006,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Budva - Citadel",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q1561821",
+    "lat": 42.150416666,
+    "lon": 19.031388888,
+    "srLabel": "Хај-Нехај",
+    "localLabel": null,
+    "enLabel": "Haj-Nehaj",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A5%D0%B0%D1%98-%D0%9D%D0%B5%D1%85%D0%B0%D1%98",
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q126366591",
+    "lat": 42.205555555,
+    "lon": 18.936944444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Lastva Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q15232844",
+    "lat": 41.923834,
+    "lon": 19.201355,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Kalaja",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ulcinj_Castle",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126911584",
+    "lat": 42.093611111,
+    "lon": 19.136111111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q27925333",
+    "lat": 42.724166666,
+    "lon": 18.970830555,
+    "srLabel": "Пандурица",
+    "localLabel": null,
+    "enLabel": "Pandurica",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B0%D0%BD%D0%B4%D1%83%D1%80%D0%B8%D1%86%D0%B0",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Pandurica",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126366592",
+    "lat": 42.483888888,
+    "lon": 18.734444444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126915781",
+    "lat": 42.395,
+    "lon": 18.557777777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Mamula Fort",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q141881151",
+    "lat": 42.391555555,
+    "lon": 18.570583333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fort Arza",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fort_Arza",
+    "localWikiUrl": null,
+    "inceptionYear": 1900,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q19828108",
+    "lat": 42.421053,
+    "lon": 18.749236,
+    "srLabel": "Тврђава Врмац",
+    "localLabel": null,
+    "enLabel": "Vrmac Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%92%D1%80%D0%BC%D0%B0%D1%86",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fort_Vrmac",
+    "localWikiUrl": null,
+    "inceptionYear": 1860,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q7198043",
+    "lat": 43.163,
+    "lon": 19.234,
+    "srLabel": "Пирлитор",
+    "localLabel": null,
+    "enLabel": "Pirlitor",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B8%D1%80%D0%BB%D0%B8%D1%82%D0%BE%D1%80",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Pirlitor",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q44844830",
+    "lat": 42.56666667,
+    "lon": 18.63333333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fort Stražnik",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fort_Stra%C5%BEnik",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  }
+]

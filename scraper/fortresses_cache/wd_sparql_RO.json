@@ -1,0 +1,6767 @@
+[
+  {
+    "qid": "Q21852509",
+    "lat": 45.588788,
+    "lon": 24.259553,
+    "srLabel": null,
+    "localLabel": "Turnul Spart din Boița",
+    "enLabel": "Broken Tower in Boița, Sibiu",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Turnul_Spart_din_Boi%C8%9Ba",
+    "inceptionYear": null,
+    "types": [
+      "defensive tower"
+    ]
+  },
+  {
+    "qid": "Q852875",
+    "lat": 46.11394,
+    "lon": 25.96699,
+    "srLabel": null,
+    "localLabel": "Cetatea Bálványos",
+    "enLabel": "Bálványos Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/B%C3%A1lv%C3%A1nyos_Castle",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_B%C3%A1lv%C3%A1nyos",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42792272",
+    "lat": 45.70055,
+    "lon": 25.86278,
+    "srLabel": null,
+    "localLabel": "Fortificație dacică",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42872574",
+    "lat": 44.67305,
+    "lon": 21.68056,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42872598",
+    "lat": 44.67305,
+    "lon": 21.68056,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43044275",
+    "lat": 46.58333,
+    "lon": 25.01667,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43044294",
+    "lat": 46.58333,
+    "lon": 25.01667,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43044317",
+    "lat": 46.58333,
+    "lon": 25.01667,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43044338",
+    "lat": 46.58333,
+    "lon": 25.01667,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42886991",
+    "lat": 46.10209,
+    "lon": 25.8485,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43136618",
+    "lat": 45.41722,
+    "lon": 21.27722,
+    "srLabel": null,
+    "localLabel": "Fortificație medievală",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42898165",
+    "lat": 44.7,
+    "lon": 23.63333,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42930126",
+    "lat": 46.33865,
+    "lon": 25.80151,
+    "srLabel": null,
+    "localLabel": "Fortificație de lemn (palisadă)",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42791596",
+    "lat": 46.01917,
+    "lon": 24.88556,
+    "srLabel": null,
+    "localLabel": "Fortificație dacică",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42883569",
+    "lat": 43.80278,
+    "lon": 28.40667,
+    "srLabel": null,
+    "localLabel": "Fortificația de la „Dealul Albești”",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Fortifica%C8%9Bia_de_la_Dealul_Albe%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42887166",
+    "lat": 45.8442,
+    "lon": 26.01692,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42872783",
+    "lat": 45.14722,
+    "lon": 21.64972,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42791747",
+    "lat": 45.995,
+    "lon": 25.26917,
+    "srLabel": null,
+    "localLabel": "Fortificație medievală",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42792090",
+    "lat": 45.72222,
+    "lon": 25.66861,
+    "srLabel": null,
+    "localLabel": "Fortificație medievală timpurie",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42791714",
+    "lat": 46.01,
+    "lon": 25.42667,
+    "srLabel": null,
+    "localLabel": "Fortificație hallstattiană",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42791722",
+    "lat": 46.01,
+    "lon": 25.42667,
+    "srLabel": null,
+    "localLabel": "Fortificație dacică",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42747471",
+    "lat": 45.23333,
+    "lon": 25.21667,
+    "srLabel": null,
+    "localLabel": "Fortificația medievală de la Cetățeni - monticolul „Cetățuia”",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42747507",
+    "lat": 45.23333,
+    "lon": 25.21667,
+    "srLabel": null,
+    "localLabel": "Fortificația dacică de la Cetățeni cu locuință turn pe monticolul „Cetățuia”",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q2388225",
+    "lat": 47.21429,
+    "lon": 26.3433,
+    "srLabel": null,
+    "localLabel": "Cetatea Neamț",
+    "enLabel": "Bihor",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Neam%C8%9B_Citadel",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Neam%C8%9B",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42921426",
+    "lat": 45.680189,
+    "lon": 23.154285,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42791960",
+    "lat": 45.93328,
+    "lon": 25.24226,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42789448",
+    "lat": 47.65228,
+    "lon": 26.61475,
+    "srLabel": null,
+    "localLabel": "Fortificația de la Corni, punct „La Cetățuie”",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42920449",
+    "lat": 45.66448,
+    "lon": 23.27363,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42934869",
+    "lat": 46.25707,
+    "lon": 25.46639,
+    "srLabel": null,
+    "localLabel": "Fortificația cu val de pământ Merești - Várhegy",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42883262",
+    "lat": 43.98361,
+    "lon": 28.20194,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42791637",
+    "lat": 45.70972,
+    "lon": 25.40306,
+    "srLabel": null,
+    "localLabel": "Fortificația medievală",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42882534",
+    "lat": 44.18268,
+    "lon": 27.55221,
+    "srLabel": null,
+    "localLabel": "Fortificație medievală",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42874431",
+    "lat": 44.90583,
+    "lon": 22.36278,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q12728517",
+    "lat": 45.934444444,
+    "lon": 21.235833333,
+    "srLabel": null,
+    "localLabel": "Fortificația cu valuri de pământ de la Cornești (Jadani)",
+    "enLabel": "Eneolithic fortification of Cornești-Iarcuri",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Corne%C8%99ti-Iarcuri",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Fortifica%C8%9Bia_cu_valuri_de_p%C4%83m%C3%A2nt_de_la_Corne%C8%99ti_(Jadani)",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42789617",
+    "lat": 48.00661,
+    "lon": 27.10889,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42881897",
+    "lat": 44.20483,
+    "lon": 28.42268,
+    "srLabel": null,
+    "localLabel": "Fortificație din sistemul marelui val de pământ",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q18547582",
+    "lat": 46.57122,
+    "lon": 23.785212,
+    "srLabel": null,
+    "localLabel": "Ruinele fortificației medievale din Turda-Veche",
+    "enLabel": "Fortification of Turda",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Ruinele_fortifica%C8%9Biei_medievale_din_Turda-Veche",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42791728",
+    "lat": 45.59056,
+    "lon": 25.46944,
+    "srLabel": null,
+    "localLabel": "Fortificație medievală",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42791736",
+    "lat": 45.59056,
+    "lon": 25.46944,
+    "srLabel": null,
+    "localLabel": "Fortificație dacică",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42898336",
+    "lat": 44.95,
+    "lon": 23.13333,
+    "srLabel": null,
+    "localLabel": "Fortificația dacică de la Șomănești",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42883151",
+    "lat": 44.24972,
+    "lon": 28.02435,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42920157",
+    "lat": 45.67586,
+    "lon": 23.15495,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42933160",
+    "lat": 46.25799,
+    "lon": 25.08231,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42754609",
+    "lat": 46.10583,
+    "lon": 21.65195,
+    "srLabel": null,
+    "localLabel": "Fortificație de pământ",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43045355",
+    "lat": 46.55,
+    "lon": 24.96667,
+    "srLabel": null,
+    "localLabel": "Fortificația de pământ de la Chibed",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q71551815",
+    "lat": 46.077477,
+    "lon": 20.628317,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Sînnicolaul Mare",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42920203",
+    "lat": 45.68495,
+    "lon": 23.16024,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42791578",
+    "lat": 46.01917,
+    "lon": 25.47056,
+    "srLabel": null,
+    "localLabel": "Fortificație hallstattiană",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42883621",
+    "lat": 44.25311,
+    "lon": 28.34234,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43045869",
+    "lat": 46.58333,
+    "lon": 24.89611,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42920246",
+    "lat": 45.66767,
+    "lon": 23.16278,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43118079",
+    "lat": 47.18056,
+    "lon": 23.22361,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42901439",
+    "lat": 45.41058,
+    "lon": 28.00523,
+    "srLabel": null,
+    "localLabel": "Fortificație de pământ",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42791671",
+    "lat": 45.85667,
+    "lon": 25.44861,
+    "srLabel": null,
+    "localLabel": "Fortificație dacică",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43129755",
+    "lat": 44.9,
+    "lon": 28.78333,
+    "srLabel": null,
+    "localLabel": "Fortificație romană",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43109151",
+    "lat": 46.05,
+    "lon": 24.11667,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42934004",
+    "lat": 46.2747,
+    "lon": 25.1605,
+    "srLabel": null,
+    "localLabel": "Fortificația de la Porumbenii Mari - Vár",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42872665",
+    "lat": 44.66806,
+    "lon": 21.86861,
+    "srLabel": null,
+    "localLabel": "Fortificație de pământ",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42754770",
+    "lat": 46.00972,
+    "lon": 22.22833,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43044713",
+    "lat": 46.7,
+    "lon": 24.95833,
+    "srLabel": null,
+    "localLabel": "Fortificație medievală timpurie de la Eremitu",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q43133119",
+    "lat": 44.88528,
+    "lon": 28.81851,
+    "srLabel": null,
+    "localLabel": "Fortificație",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42747445",
+    "lat": 45.25945,
+    "lon": 25.03695,
+    "srLabel": null,
+    "localLabel": "Fortificație de pământ",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q126915870",
+    "lat": 46.761138888,
+    "lon": 23.558944444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824024",
+    "lat": 47.105027777,
+    "lon": 24.069138888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824270",
+    "lat": 46.333361111,
+    "lon": 24.649694444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824285",
+    "lat": 45.386638888,
+    "lon": 21.744583333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126823943",
+    "lat": 45.943308333,
+    "lon": 26.247830555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824241",
+    "lat": 46.608583333,
+    "lon": 23.426972222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126709647",
+    "lat": 45.210472222,
+    "lon": 21.890472222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126911582",
+    "lat": 46.563972222,
+    "lon": 23.678,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126911580",
+    "lat": 46.563972222,
+    "lon": 23.678,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824208",
+    "lat": 47.237833333,
+    "lon": 22.044027777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q43056795",
+    "lat": 46.443077,
+    "lon": 24.060754,
+    "srLabel": null,
+    "localLabel": "Castelul Banffy",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126823977",
+    "lat": 46.020638888,
+    "lon": 23.44975,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42858587",
+    "lat": 46.858373,
+    "lon": 24.089772,
+    "srLabel": null,
+    "localLabel": "Castelul Beldi",
+    "enLabel": "Béldy castle in Geaca, Cluj",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824329",
+    "lat": 44.911555555,
+    "lon": 22.370861111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126721664",
+    "lat": 45.757777777,
+    "lon": 23.253888888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42887923",
+    "lat": 45.837493,
+    "lon": 25.585247,
+    "srLabel": null,
+    "localLabel": "Castelul Nemes",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824323",
+    "lat": 46.047333333,
+    "lon": 26.137777777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126709127",
+    "lat": 46.110638888,
+    "lon": 25.382388888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q85332346",
+    "lat": 45.84166667,
+    "lon": 26.02194444,
+    "srLabel": null,
+    "localLabel": "Secuiul regretă",
+    "enLabel": "Székelybánja",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824255",
+    "lat": 45.848611111,
+    "lon": 23.766555555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126829078",
+    "lat": 45.784833333,
+    "lon": 24.028444444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824042",
+    "lat": 45.826083333,
+    "lon": 23.699305555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126715735",
+    "lat": 46.089277777,
+    "lon": 25.836777777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126485067",
+    "lat": 45.803305555,
+    "lon": 23.837361111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824266",
+    "lat": 46.731527777,
+    "lon": 23.503972222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126372016",
+    "lat": 46.108611111,
+    "lon": 21.723138888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824299",
+    "lat": 45.871416666,
+    "lon": 23.574833333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824046",
+    "lat": 46.066486111,
+    "lon": 26.247977777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824312",
+    "lat": 46.42825,
+    "lon": 21.840944444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824212",
+    "lat": 47.166888888,
+    "lon": 23.910055555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126721818",
+    "lat": 46.054222222,
+    "lon": 26.032666666,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126823973",
+    "lat": 47.097972222,
+    "lon": 22.689888888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126915867",
+    "lat": 46.093222222,
+    "lon": 21.696611111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824010",
+    "lat": 45.955666666,
+    "lon": 24.173333333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126915874",
+    "lat": 46.775166666,
+    "lon": 23.58125,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126823960",
+    "lat": 45.920611111,
+    "lon": 23.554361111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126722650",
+    "lat": 45.995805555,
+    "lon": 25.849555555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824190",
+    "lat": 45.865277777,
+    "lon": 25.129111111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126917327",
+    "lat": 45.859805555,
+    "lon": 23.722527777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42859843",
+    "lat": 46.499965,
+    "lon": 23.661749,
+    "srLabel": null,
+    "localLabel": "Castelul Josika",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126915864",
+    "lat": 45.512861111,
+    "lon": 22.956333333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824231",
+    "lat": 45.860361111,
+    "lon": 23.035138888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126709132",
+    "lat": 47.033083333,
+    "lon": 25.940861111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126910124",
+    "lat": 46.217722222,
+    "lon": 24.789944444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126823927",
+    "lat": 45.992111111,
+    "lon": 25.99275,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q43124301",
+    "lat": 47.86206,
+    "lon": 23.125146,
+    "srLabel": null,
+    "localLabel": "Castelul Vecsey, azi tabărășcolară",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824226",
+    "lat": 45.889,
+    "lon": 23.794277777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824305",
+    "lat": 46.408583333,
+    "lon": 22.251305555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126736847",
+    "lat": 46.085805555,
+    "lon": 26.403280555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126823948",
+    "lat": 46.275166666,
+    "lon": 21.742,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126727694",
+    "lat": 46.555333333,
+    "lon": 26.109444444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126485098",
+    "lat": 45.947694444,
+    "lon": 25.053916666,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824195",
+    "lat": 46.266694444,
+    "lon": 21.657027777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126823931",
+    "lat": 45.898388888,
+    "lon": 25.538083333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126685870",
+    "lat": 46.01075,
+    "lon": 22.1015,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824177",
+    "lat": 45.822780555,
+    "lon": 25.754077777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824237",
+    "lat": 46.127555555,
+    "lon": 23.533638888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126828883",
+    "lat": 45.514972222,
+    "lon": 21.122388888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824275",
+    "lat": 46.113722222,
+    "lon": 25.847888888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126915871",
+    "lat": 47.231194444,
+    "lon": 22.799,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126721691",
+    "lat": 46.082055555,
+    "lon": 23.446138888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824183",
+    "lat": 45.936305555,
+    "lon": 25.569638888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q43051266",
+    "lat": 46.643485,
+    "lon": 24.634479,
+    "srLabel": null,
+    "localLabel": "Castelul Teleky",
+    "enLabel": "Teleki castle in Dumbrăvioara",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126911537",
+    "lat": 45.985472222,
+    "lon": 25.305611111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126916359",
+    "lat": 47.036333333,
+    "lon": 23.908583333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126709128",
+    "lat": 46.109694444,
+    "lon": 25.386277777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824317",
+    "lat": 47.168611111,
+    "lon": 24.481472222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q43124500",
+    "lat": 47.932202,
+    "lon": 23.084533,
+    "srLabel": null,
+    "localLabel": "Castelul Perényi, azi școală generală",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126911547",
+    "lat": 44.966166666,
+    "lon": 21.697888888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824289",
+    "lat": 44.611888888,
+    "lon": 22.686611111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126722748",
+    "lat": 46.088916666,
+    "lon": 21.882416666,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126902276",
+    "lat": 44.622777777,
+    "lon": 22.656333333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126823938",
+    "lat": 46.023238888,
+    "lon": 26.220708333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126715294",
+    "lat": 46.13825,
+    "lon": 21.103666666,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126823951",
+    "lat": 46.971361111,
+    "lon": 22.513666666,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824054",
+    "lat": 45.90075,
+    "lon": 25.775055555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126616450",
+    "lat": 47.214277777,
+    "lon": 26.343305555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824038",
+    "lat": 47.691777777,
+    "lon": 23.520194444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824250",
+    "lat": 46.396777777,
+    "lon": 25.706722222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824280",
+    "lat": 46.081472222,
+    "lon": 25.146638888,
+    "srLabel": null,
+    "localLabel": "Biserica fortificată din Fișer",
+    "enLabel": "Fișer fortified church",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824246",
+    "lat": 46.961722222,
+    "lon": 24.26525,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824018",
+    "lat": 44.669694444,
+    "lon": 21.687472222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824029",
+    "lat": 45.928805555,
+    "lon": 25.098888888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q43052033",
+    "lat": 46.605759,
+    "lon": 24.437294,
+    "srLabel": null,
+    "localLabel": "Castelul Bethlen",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824003",
+    "lat": 47.251166666,
+    "lon": 23.967166666,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126823982",
+    "lat": 45.664333333,
+    "lon": 24.267972222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824261",
+    "lat": 45.497,
+    "lon": 24.302388888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q43028662",
+    "lat": 47.56485,
+    "lon": 23.369077,
+    "srLabel": null,
+    "localLabel": "Castelul Geza Teleki",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q43045722",
+    "lat": 46.7744,
+    "lon": 24.8654,
+    "srLabel": null,
+    "localLabel": "Situl arheologic de la Gurghiu",
+    "enLabel": "Görgény vára",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q43092783",
+    "lat": 45.414087,
+    "lon": 25.542955,
+    "srLabel": null,
+    "localLabel": "Castelul Cantacuzino",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126911836",
+    "lat": 46.106222222,
+    "lon": 21.651027777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126911385",
+    "lat": 46.791305555,
+    "lon": 22.291666666,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Thelegdy Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824220",
+    "lat": 46.616888888,
+    "lon": 22.296888888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824203",
+    "lat": 44.635333333,
+    "lon": 21.9755,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q43057275",
+    "lat": 46.576839,
+    "lon": 24.601875,
+    "srLabel": null,
+    "localLabel": "Castelul Mariaffi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126721501",
+    "lat": 46.880277777,
+    "lon": 22.877833333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126823997",
+    "lat": 46.007527777,
+    "lon": 23.128888888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126915865",
+    "lat": 46.450305555,
+    "lon": 25.653777777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126709134",
+    "lat": 46.366638888,
+    "lon": 24.668805555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126717496",
+    "lat": 46.585,
+    "lon": 25.186916666,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q20430810",
+    "lat": 45.479067,
+    "lon": 22.950137,
+    "srLabel": null,
+    "localLabel": "Cetatea Mălăiești",
+    "enLabel": "Mălăiești Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_M%C4%83l%C4%83ie%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q998942",
+    "lat": 46.77538,
+    "lon": 23.58343,
+    "srLabel": null,
+    "localLabel": "Cetățuia (Cluj-Napoca)",
+    "enLabel": "Citadel of Cluj-Napoca",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cet%C4%83%C8%9Buia_(Cluj-Napoca)",
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q18540239",
+    "lat": 44.33315,
+    "lon": 26.10683,
+    "srLabel": null,
+    "localLabel": "Fortul 13 Jilava",
+    "enLabel": "Fort 13 Jilava",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Fortul_13_Jilava",
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q15192043",
+    "lat": 45.276667,
+    "lon": 24.311944,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Arutela",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Arutela",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q1245978",
+    "lat": 46.5845,
+    "lon": 25.184,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castle Rapsone",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": 1200,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q3656045",
+    "lat": 45.590555555,
+    "lon": 25.468888888,
+    "srLabel": "Рашновска тврђава",
+    "localLabel": "Cetatea Râșnov",
+    "enLabel": "Râșnov Citadel",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D1%88%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/R%C3%A2%C8%99nov_Fortress",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_R%C3%A2%C8%99nov",
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q1002426",
+    "lat": 45.845245,
+    "lon": 24.97386,
+    "srLabel": null,
+    "localLabel": "Cetatea Făgărașului",
+    "enLabel": "Făgăraș Citadel",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/F%C4%83g%C4%83ra%C8%99_Citadel",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_F%C4%83g%C4%83ra%C8%99ului",
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q130856704",
+    "lat": 44.496048,
+    "lon": 25.986367,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fort 1 Chitila",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": 1899,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q12723860",
+    "lat": 46.309825897,
+    "lon": 23.717338561,
+    "srLabel": null,
+    "localLabel": "Cetatea Aiudului",
+    "enLabel": "Citadel Aiud",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Aiudului",
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q126709879",
+    "lat": 47.110527777,
+    "lon": 22.384777777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q775864",
+    "lat": 47.788032,
+    "lon": 23.133495,
+    "srLabel": null,
+    "localLabel": "Castelul Lónyai",
+    "enLabel": "Ruins of Lónyai castle in Medieșu Aurit, Satu Mare",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_L%C3%B3nyai",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12723634",
+    "lat": 46.937344,
+    "lon": 23.744075,
+    "srLabel": null,
+    "localLabel": "Castelul Teleki din Luna de Jos",
+    "enLabel": "Teleki castle in Luna de Jos, Cluj",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Teleki_din_Luna_de_Jos",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q852867",
+    "lat": 47.105083333,
+    "lon": 24.069416666,
+    "srLabel": null,
+    "localLabel": "Cetatea Unguraș",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Ungura%C8%99",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12723876",
+    "lat": 46.42475,
+    "lon": 23.544555555,
+    "srLabel": null,
+    "localLabel": "Cetatea Trascăului",
+    "enLabel": "Trascău Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Trasc%C4%83ului",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q126823966",
+    "lat": 45.653,
+    "lon": 24.271583333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1315356",
+    "lat": 47.110556,
+    "lon": 22.384444,
+    "srLabel": null,
+    "localLabel": "Ruinele cetății Șinteu",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Ruinele_cet%C4%83%C8%9Bii_%C8%98inteu",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12723872",
+    "lat": 46.75396,
+    "lon": 23.48569,
+    "srLabel": null,
+    "localLabel": "Cetatea Fetei",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Fetei",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q541105",
+    "lat": 46.60815,
+    "lon": 23.43419,
+    "srLabel": null,
+    "localLabel": "Cetatea Liteni",
+    "enLabel": "Liteni Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Liteni",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1126814",
+    "lat": 47.4759289,
+    "lon": 23.5764764,
+    "srLabel": null,
+    "localLabel": "Cetatea Chioarului",
+    "enLabel": "Chioar Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Chioarului",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12723620",
+    "lat": 47.159138,
+    "lon": 23.413231,
+    "srLabel": null,
+    "localLabel": "Castelul Haller din Gârbou",
+    "enLabel": "Haller mansion in Gârbou, Sălaj",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Haller_din_G%C3%A2rbou",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42786253",
+    "lat": 47.19393,
+    "lon": 24.096085,
+    "srLabel": null,
+    "localLabel": "Castelul Torma, azi imobil cu activități meșteșugărești",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q8083865",
+    "lat": 47.2307,
+    "lon": 22.7991,
+    "srLabel": null,
+    "localLabel": "Castelul Báthory din Șimleu Silvaniei",
+    "enLabel": "Șimleu Silvaniei Fort",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/B%C3%A1thory_Castle",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_B%C3%A1thory_din_%C8%98imleu_Silvaniei",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42780111",
+    "lat": 47.00382,
+    "lon": 21.976695,
+    "srLabel": null,
+    "localLabel": "Castel-Fosta mănăstire Premonstratensă",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1589177",
+    "lat": 46.021456,
+    "lon": 24.791707,
+    "srLabel": null,
+    "localLabel": "Biserica din Movile",
+    "enLabel": "Lutheran church in Movile, Sibiu",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Biserica_fortificat%C4%83_din_Movile",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q794171",
+    "lat": 46.14324,
+    "lon": 24.692542,
+    "srLabel": null,
+    "localLabel": "Castelul Bethlen din Criș",
+    "enLabel": "Bethlen Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Bethlen_din_Cri%C8%99",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q61082776",
+    "lat": 46.086641,
+    "lon": 24.107906,
+    "srLabel": null,
+    "localLabel": "Castelul Brukenthal din Micăsasa",
+    "enLabel": "Brukenthal castle in Micăsasa",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Brukenthal_din_Mic%C4%83sasa",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q614686",
+    "lat": 46.35611111,
+    "lon": 25.80277778,
+    "srLabel": null,
+    "localLabel": "Castelul Mikó din Miercurea Ciuc",
+    "enLabel": "Mikó Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Mik%C3%B3_Castle",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Mik%C3%B3_din_Miercurea_Ciuc",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12723859",
+    "lat": 45.820244,
+    "lon": 25.606003,
+    "srLabel": null,
+    "localLabel": "Cetatea Feldioarei",
+    "enLabel": "Feldioara Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Feldioarei",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18538728",
+    "lat": 46.638209,
+    "lon": 23.56384,
+    "srLabel": null,
+    "localLabel": "Castelul Veres din Pruniș, Cluj",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Veres_din_Pruni%C8%99,_Cluj",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q20430153",
+    "lat": 47.085412,
+    "lon": 24.354056,
+    "srLabel": null,
+    "localLabel": "Castelul Bethlen din Arcalia",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Bethlen_din_Arcalia",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18538721",
+    "lat": 46.129881,
+    "lon": 23.537366,
+    "srLabel": null,
+    "localLabel": "Castelul Eszterhazy",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Eszterhazy",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18215283",
+    "lat": 46.6433483,
+    "lon": 24.6349312,
+    "srLabel": null,
+    "localLabel": "Castelul Teleky din Dumbrăvioara",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Teleki_din_Dumbr%C4%83vioara",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12723616",
+    "lat": 46.94528,
+    "lon": 23.13278,
+    "srLabel": null,
+    "localLabel": "Castelul Csáky din Almașu",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Cs%C3%A1ky_din_Alma%C8%99u",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q987825",
+    "lat": 46.87012,
+    "lon": 23.23728,
+    "srLabel": null,
+    "localLabel": "Castelul Bocskai din Aghireșu",
+    "enLabel": "Bocskai castle in Aghireșu, Cluj",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Bocskai_din_Aghire%C8%99u",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12723629",
+    "lat": 45.913205,
+    "lon": 21.149904,
+    "srLabel": null,
+    "localLabel": "Castelul Mercy din Carani",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Mercy_din_Carani",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42805551",
+    "lat": 45.845311,
+    "lon": 24.973727,
+    "srLabel": null,
+    "localLabel": "Castelul cu turnurile de colț - incinta interioară",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42746815",
+    "lat": 46.394305,
+    "lon": 23.860759,
+    "srLabel": null,
+    "localLabel": "Castelul Teleky",
+    "enLabel": "Teleki Castle in Uioara de Sus, Alba",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q956332",
+    "lat": 45.88861111,
+    "lon": 22.89722222,
+    "srLabel": "Девански замак",
+    "localLabel": "Cetatea Deva",
+    "enLabel": "Fortress of Deva",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%94%D0%B5%D0%B2%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B7%D0%B0%D0%BC%D0%B0%D0%BA",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fortress_of_Deva",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Deva",
+    "inceptionYear": 1242,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42522521",
+    "lat": 46.1744,
+    "lon": 23.756903,
+    "srLabel": null,
+    "localLabel": "Castelul Wesselenyi din Obreja",
+    "enLabel": "Wesselényi Castle in Obreja",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Wessel%C3%A9nyi_din_Obreja",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21848678",
+    "lat": 46.357128055,
+    "lon": 24.112302777,
+    "srLabel": null,
+    "localLabel": "Castelul Pekri din Ozd",
+    "enLabel": "Pekri Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Pekri_din_Ozd",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12723861",
+    "lat": 46.88608,
+    "lon": 22.88439,
+    "srLabel": null,
+    "localLabel": "Cetatea Bologa",
+    "enLabel": "Bologa Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Bologa",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12723630",
+    "lat": 45.590984,
+    "lon": 22.937263,
+    "srLabel": null,
+    "localLabel": "Castelul Nalatzi-Fay din Nălațvad",
+    "enLabel": "Nalatzi-Fay mansion in Nălațvad, Hunedoara",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Nalatzi-Fay_din_N%C4%83la%C8%9Bvad",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q25460808",
+    "lat": 46.393284,
+    "lon": 23.869812,
+    "srLabel": null,
+    "localLabel": "Castelul Teleky din Uioara de Sus",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Teleki_din_Uioara_de_Sus",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12723622",
+    "lat": 47.287950538,
+    "lon": 23.239397491,
+    "srLabel": null,
+    "localLabel": "Castelul Béldy din Jibou",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_B%C3%A9ldy_din_Jibou",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42786257",
+    "lat": 47.150472,
+    "lon": 24.290738,
+    "srLabel": null,
+    "localLabel": "Castelul Bethlen, azi depozit",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12723638",
+    "lat": 45.56194444,
+    "lon": 22.92805556,
+    "srLabel": null,
+    "localLabel": "Castelul contelui Nopcsa din Săcel",
+    "enLabel": "Nopcsa–Pallavicini Mansion in Săcel, Hunedoara",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_contelui_Nopcsa_din_S%C4%83cel",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q20430181",
+    "lat": 46.023611,
+    "lon": 25.408352,
+    "srLabel": null,
+    "localLabel": "Castelul Sükösd-Bethlen",
+    "enLabel": "Sükösd-Bethlen Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_S%C3%BCk%C3%B6sd-Bethlen",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q20275883",
+    "lat": 46.861214,
+    "lon": 24.767158,
+    "srLabel": null,
+    "localLabel": "Castelul Kemény din Brâncovenești",
+    "enLabel": "Kemény Castle in Brâncovenești, Mureș",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kem%C3%A9ny_Castle_(Br%C3%A2ncovene%C8%99ti)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Kem%C3%A9ny_din_Br%C3%A2ncovene%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42744493",
+    "lat": 46.30972,
+    "lon": 23.71722,
+    "srLabel": null,
+    "localLabel": "Castelul Bethlen",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42772887",
+    "lat": 44.413827,
+    "lon": 26.095694,
+    "srLabel": null,
+    "localLabel": "Turnul de apă „Cetatea lui Țepeș Vodă”",
+    "enLabel": "Țepeș Castle, Bucharest",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Turnul_de_ap%C4%83_%E2%80%9ECetatea_lui_%C8%9Aepe%C8%99_Vod%C4%83%E2%80%9D",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6430845",
+    "lat": 47.06666667,
+    "lon": 26.91666667,
+    "srLabel": null,
+    "localLabel": "Castelul Sturdza de la Miclăușeni",
+    "enLabel": "Sturdza Palace",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Sturdza_Palace",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Sturdza_de_la_Micl%C4%83u%C8%99eni",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q16521855",
+    "lat": 45.8925095,
+    "lon": 26.1991102,
+    "srLabel": null,
+    "localLabel": "Castelul Mikes, azi locuință",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Mikes_din_Z%C4%83bala",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q101520536",
+    "lat": 46.772588,
+    "lon": 24.8592,
+    "srLabel": null,
+    "localLabel": "Castelul Rákóczi-Bornemissza",
+    "enLabel": "Bornemissza castle in Gurghiu",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_R%C3%A1k%C3%B3czi-Bornemisza",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126576",
+    "lat": 45.7491,
+    "lon": 22.8883,
+    "srLabel": "Замак Хуњади",
+    "localLabel": "Castelul Corvinilor",
+    "enLabel": "Corvin Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%97%D0%B0%D0%BC%D0%B0%D0%BA_%D0%A5%D1%83%D1%9A%D0%B0%D0%B4%D0%B8",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Corvin_Castle",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Corvinilor",
+    "inceptionYear": 1440,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q20430167",
+    "lat": 46.447289,
+    "lon": 24.322612,
+    "srLabel": null,
+    "localLabel": "Castelul Haller din Ogra",
+    "enLabel": "Haller Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Haller_din_Ogra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q44013106",
+    "lat": 44.4800777,
+    "lon": 22.1431174,
+    "srLabel": "Три куле",
+    "localLabel": "Cetatea Tricule",
+    "enLabel": "Tricule Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A2%D1%80%D0%B8_%D0%BA%D1%83%D0%BB%D0%B5",
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Tricule",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12723614",
+    "lat": 46.32412,
+    "lon": 21.687493,
+    "srLabel": null,
+    "localLabel": "Castelul Dietrich-Sukowsky din Pâncota",
+    "enLabel": "Schulkovschy Palace",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Dietrich-Sukowsky_din_P%C3%A2ncota",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42793355",
+    "lat": 45.983833333,
+    "lon": 25.264111111,
+    "srLabel": null,
+    "localLabel": "Ansamblul bisericii evanghelice fortificate",
+    "enLabel": "Fortified church in Ungra",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Biserica_fortificat%C4%83_din_Ungra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18538723",
+    "lat": 45.924929,
+    "lon": 22.856345,
+    "srLabel": null,
+    "localLabel": "Castelul Gyulay Ferencz",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Gyulay_Ferencz",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q26257210",
+    "lat": 46.378912,
+    "lon": 23.807885,
+    "srLabel": null,
+    "localLabel": "Castelul Mikes din Cisteiu de Mureș",
+    "enLabel": "Mikes Castle, Cisteiu de Mureș",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Mikes_din_Cisteiu_de_Mure%C8%99",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42783753",
+    "lat": 46.979213,
+    "lon": 24.588763,
+    "srLabel": null,
+    "localLabel": "Castelul Teleki",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42779977",
+    "lat": 47.346125,
+    "lon": 22.34118,
+    "srLabel": null,
+    "localLabel": "Castelul Csaky, azi Primărie",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42784370",
+    "lat": 47.295858,
+    "lon": 22.836343,
+    "srLabel": null,
+    "localLabel": "Castelul Hye, azi Preventoriu TBC",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42804511",
+    "lat": 45.6721,
+    "lon": 25.8045,
+    "srLabel": null,
+    "localLabel": "Castelul Beldy Ladislau, azi primărie",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42779886",
+    "lat": 46.705881,
+    "lon": 21.685701,
+    "srLabel": null,
+    "localLabel": "Castelul Tisa",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q61082768",
+    "lat": 45.978266,
+    "lon": 24.279524,
+    "srLabel": null,
+    "localLabel": "Castelul familiei Bolyai din Buia",
+    "enLabel": "Bolyai family castle in Buia, Sibiu",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_familiei_Bolyai_din_Buia",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42756772",
+    "lat": 46.155,
+    "lon": 21.3223,
+    "srLabel": null,
+    "localLabel": "Castelul Nopcea, azi Grupul Școlar Forestier Arad",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42745939",
+    "lat": 46.1744,
+    "lon": 23.7569,
+    "srLabel": null,
+    "localLabel": "Castelul Weselleny",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42780164",
+    "lat": 47.073503,
+    "lon": 22.191873,
+    "srLabel": null,
+    "localLabel": "Castelul Thelegdy, azi școală cu educație incluzivă",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1032971",
+    "lat": 46.45,
+    "lon": 24.35,
+    "srLabel": null,
+    "localLabel": "Castelul Haller din Sânpaul",
+    "enLabel": "Haller Mansion",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Haller_din_S%C3%A2npaul",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42818076",
+    "lat": 45.983112,
+    "lon": 25.307001,
+    "srLabel": null,
+    "localLabel": "Castelul Guthman - Valenta",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Guthman_-_Valenta_din_Hoghiz",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q20439848",
+    "lat": 45.674894,
+    "lon": 25.80403,
+    "srLabel": null,
+    "localLabel": "Castelul Beldy Pál din Budila",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_B%C3%A9ldi_P%C3%A1l_din_Budila",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1013551",
+    "lat": 45.353861111,
+    "lon": 24.635222222,
+    "srLabel": "Тврђава Поенари",
+    "localLabel": "Cetatea Poenari",
+    "enLabel": "Poenari Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%9F%D0%BE%D0%B5%D0%BD%D0%B0%D1%80%D0%B8",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Poenari_Castle",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Poenari",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q28080366",
+    "lat": 46.37869,
+    "lon": 24.483642,
+    "srLabel": null,
+    "localLabel": "Castelul Bethlen din Bahnea",
+    "enLabel": "Bethlen Mansion in Bahnea, Mureș",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Bethlen_din_Bahnea",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q25460130",
+    "lat": 45.62833,
+    "lon": 22.11806,
+    "srLabel": null,
+    "localLabel": "Cetatea Jdioarei",
+    "enLabel": "Jdioarei Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Jdioarei",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1119167",
+    "lat": 46.450373,
+    "lon": 24.24617,
+    "srLabel": null,
+    "localLabel": "Castelul Kornis-Rakoczy-Bethlen din Iernut",
+    "enLabel": "Bethlen Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Kornis-R%C3%A1k%C3%B3czi-Bethlen_din_Iernut",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18538719",
+    "lat": 45.873463,
+    "lon": 23.126125,
+    "srLabel": null,
+    "localLabel": "Castelul contelui Veress",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_contelui_Veress",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q16521390",
+    "lat": 46.010432,
+    "lon": 25.582228,
+    "srLabel": null,
+    "localLabel": "Castelul Kálnoky",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21854752",
+    "lat": 47.035283,
+    "lon": 23.396603,
+    "srLabel": null,
+    "localLabel": "Castelul Bethlen din Dragu",
+    "enLabel": "Bethlen mansion in Dragu, Sălaj",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Bethlen_din_Dragu",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12723639",
+    "lat": 46.607683,
+    "lon": 24.133232,
+    "srLabel": null,
+    "localLabel": "Castelul din Zau de Câmpie",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Ugron_din_Zau_de_C%C3%A2mpie",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18538726",
+    "lat": 46.67,
+    "lon": 24.65,
+    "srLabel": null,
+    "localLabel": "Castelul Teleki din Gornești",
+    "enLabel": "Teleki Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Teleki_din_Gorne%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q25461947",
+    "lat": 46.467135,
+    "lon": 24.159299,
+    "srLabel": null,
+    "localLabel": "Castelul Degenfeld din Cuci",
+    "enLabel": "Degentfeld castle in Cuci, Mureș",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Degenfeld_din_Cuci",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q390275",
+    "lat": 45.515,
+    "lon": 25.3671,
+    "srLabel": "Бран",
+    "localLabel": "Castelul Bran",
+    "enLabel": "Bran Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%97%D0%B0%D0%BC%D0%B0%D0%BA_%D0%91%D1%80%D0%B0%D0%BD",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bran_Castle",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Bran",
+    "inceptionYear": 1289,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18541884",
+    "lat": 46.673139,
+    "lon": 23.457827,
+    "srLabel": null,
+    "localLabel": "Castelul Mikes din Săvădisla",
+    "enLabel": "Mikes castle in Săvădisla, Cluj",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Mikes_din_S%C4%83v%C4%83disla",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q2967846",
+    "lat": 46.4317,
+    "lon": 25.36,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Château Both",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12723635",
+    "lat": 45.973837,
+    "lon": 22.224741,
+    "srLabel": null,
+    "localLabel": "Castelul Teleki din Căpâlnaș",
+    "enLabel": "Mocioni-Teleki castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Teleki_din_C%C4%83p%C3%A2lna%C8%99",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12723610",
+    "lat": 47.104792,
+    "lon": 23.108773,
+    "srLabel": null,
+    "localLabel": "Castelul Bay din Treznea",
+    "enLabel": "Bay mansion in Treznea, Sălaj",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Bay_din_Treznea",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q843132",
+    "lat": 46.91,
+    "lon": 23.81,
+    "srLabel": null,
+    "localLabel": "Castelul Bánffy de la Bonțida",
+    "enLabel": "Bonțida Bánffy Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bon%C8%9Bida_B%C3%A1nffy_Castle",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_B%C3%A1nffy_de_la_Bon%C8%9Bida",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42779620",
+    "lat": 47.300639,
+    "lon": 22.533924,
+    "srLabel": null,
+    "localLabel": "Castelul Degenfeld-Schomburg",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18572815",
+    "lat": 46.103895,
+    "lon": 25.58661,
+    "srLabel": null,
+    "localLabel": "Castelul Daniel din Tălișoara",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Daniel_din_T%C4%83li%C8%99oara",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18537441",
+    "lat": 46.243917,
+    "lon": 24.063159,
+    "srLabel": null,
+    "localLabel": "Ansamblul castelului Bethlen din Sânmiclăuș",
+    "enLabel": "Bethlen castle in Sânmiclăuș, Alba",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castelul_Bethlen_din_S%C3%A2nmicl%C4%83u%C8%99",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42817981",
+    "lat": 45.98581,
+    "lon": 25.305874,
+    "srLabel": null,
+    "localLabel": "Castelul Kalnoky, azi locuință",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q5050723",
+    "lat": 44.0575,
+    "lon": 23.43916667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Cioroiu Nou",
+    "enLabel": "Castra of Cioroiu Nou",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Cioroiu_Nou",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Cioroiu_Nou",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5057059",
+    "lat": 45.8,
+    "lon": 24.18333333,
+    "srLabel": null,
+    "localLabel": "Castrul roman Cedonia",
+    "enLabel": "Castra Cedonia",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Cedonia_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Cedonia",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q774266",
+    "lat": 46.0679,
+    "lon": 23.5727,
+    "srLabel": null,
+    "localLabel": "Castrul roman Apulum",
+    "enLabel": "Castrum Apulum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Apulum_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Apulum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1309617",
+    "lat": 46.07222222,
+    "lon": 20.62944444,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Sânnicolau Mare",
+    "enLabel": "Castra Morisena",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Morisena_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_S%C3%A2nnicolau_Mare",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050736",
+    "lat": 46.12916667,
+    "lon": 23.49527778,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Ighiu",
+    "enLabel": "Castra of Ighiu",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Ighiu",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Ighiu",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q2792131",
+    "lat": 44.16666667,
+    "lon": 24.91666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Gresia",
+    "enLabel": "Castra of Gresia",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Gresia_Roman_fort",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Gresia",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050757",
+    "lat": 45.4192,
+    "lon": 24.3908,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Titești",
+    "enLabel": "Castra of Titești",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Tite%C8%99ti",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Tite%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612921",
+    "lat": 45.897054,
+    "lon": 23.164363,
+    "srLabel": null,
+    "localLabel": "Castrul roman Germisara",
+    "enLabel": "Castra Germisara",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Germisara_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Germisara",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q499858",
+    "lat": 45.63577,
+    "lon": 24.26601,
+    "srLabel": null,
+    "localLabel": "Castrul roman Caput Stenarum",
+    "enLabel": "Castra Caput Stenarum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Caput_Stenarum_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Boi%C8%9Ba_(Caput_Stenarum)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050724",
+    "lat": 45.4325,
+    "lon": 22.09194444,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Cornuțel",
+    "enLabel": "Castra of Cornuțel",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Cornu%C8%9Bel",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Cornu%C8%9Bel",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050722",
+    "lat": 45.691233333,
+    "lon": 23.0624,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Chitid",
+    "enLabel": "Castra of Chitid",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Chitid",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Chitid",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050744",
+    "lat": 44.948316,
+    "lon": 26.047672,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Ploiești",
+    "enLabel": "Castra of Ploiești",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Ploie%C8%99ti",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Ploie%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q499523",
+    "lat": 47.1539,
+    "lon": 23.216,
+    "srLabel": null,
+    "localLabel": "Castrul roman Largiana",
+    "enLabel": "Castra Largiana",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Largiana_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Largiana",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q613069",
+    "lat": 46.986085,
+    "lon": 23.251666,
+    "srLabel": null,
+    "localLabel": "Castrul roman Optatiana",
+    "enLabel": "Castra Optatiana",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Optatiana_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Optatiana",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050749",
+    "lat": 45.08333333,
+    "lon": 26,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Sfârleanca",
+    "enLabel": "Castra of Sfârleanca",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Sf%C3%A2rleanca",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Sf%C3%A2rleanca",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723866",
+    "lat": 47.051578,
+    "lon": 21.942852,
+    "srLabel": null,
+    "localLabel": "Cetatea Oradea",
+    "enLabel": "Oradea Citadel",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Oradea",
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q18538743",
+    "lat": 44.1,
+    "lon": 24.98333,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Roșiorii de Vede",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Ro%C8%99iorii_de_Vede_(1)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612811",
+    "lat": 46.626722222,
+    "lon": 24.876347222,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Călugăreni",
+    "enLabel": "Castra of Călugăreni",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_C%C4%83lug%C4%83reni",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_C%C4%83lug%C4%83reni",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050833",
+    "lat": 45.2567,
+    "lon": 26.0731,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Drajna de Sus",
+    "enLabel": "Castra of Drajna de Sus",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Drajna_de_Sus",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Drajna_de_Sus",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q18538737",
+    "lat": 45.5456306,
+    "lon": 23.3184,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Jigorul Mare",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Jigorul_Mare",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050742",
+    "lat": 43.7,
+    "lon": 25.61666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Pietroșani",
+    "enLabel": "Castra of Pietroșani",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Pietro%C8%99ani",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Pietro%C8%99ani",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612802",
+    "lat": 47.0966,
+    "lon": 24.5936,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Orheiu Bistriței",
+    "enLabel": "Castra of Orheiu Bistriței",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Triphulum",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Orheiu_Bistri%C8%9Bei",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050734",
+    "lat": 44.53333333,
+    "lon": 22.76666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Hinova",
+    "enLabel": "Castra of Hinova",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Hinova",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Hinova",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5063064",
+    "lat": 45.27333333,
+    "lon": 21.59916667,
+    "srLabel": null,
+    "localLabel": "Castrul roman Centum Putei",
+    "enLabel": "Castrum Centum Putei",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Centum_Putei_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Centum_Putei",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q205567",
+    "lat": 46.011608,
+    "lon": 22.120492,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Bulci",
+    "enLabel": "Castra of Bulci",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Bulci",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Bulci",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050761",
+    "lat": 45.4925,
+    "lon": 21.8561,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Zăvoi",
+    "enLabel": "Castra of Zăvoi",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Acmonia_fort",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Z%C4%83voi",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q499806",
+    "lat": 47.048292,
+    "lon": 23.044678,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Buciumi",
+    "enLabel": "Castra of Buciumi",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Docidava_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Buciumi",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q499828",
+    "lat": 44.9229,
+    "lon": 22.3522,
+    "srLabel": null,
+    "localLabel": "Castrul roman Praetorium",
+    "enLabel": "Castrum Praetorium (of Mehadia)",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Praetorium_(castra_of_Mehadia)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Praetorium_(Mehadia)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723870",
+    "lat": 46.038126,
+    "lon": 25.212561,
+    "srLabel": null,
+    "localLabel": "Cetatea Rupea",
+    "enLabel": "Rupea Citadel",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Rupea_Fortress",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Rupea",
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q1309715",
+    "lat": 46.1375,
+    "lon": 20.58666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman Morisena",
+    "enLabel": "Castra of Cenad",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Morisena",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050751",
+    "lat": 44.081789,
+    "lon": 24.528968,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Slăveni",
+    "enLabel": "Castra of Slăveni",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Sl%C4%83veni",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Sl%C4%83veni",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612828",
+    "lat": 45.79841,
+    "lon": 24.69016,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Feldioara",
+    "enLabel": "Castra of Feldioara",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Feldioara",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Feldioara",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612820",
+    "lat": 45.844173,
+    "lon": 25.900222,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Reci",
+    "enLabel": "Castra of Reci",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Reci",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Reci",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q2671791",
+    "lat": 45.5158,
+    "lon": 22.7881,
+    "srLabel": null,
+    "localLabel": "Ulpia Traiana Sarmizegetusa",
+    "enLabel": "Ulpia Traiana Sarmizegetusa",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ulpia_Traiana_Sarmizegetusa",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Ulpia_Traiana_Sarmizegetusa",
+    "inceptionYear": 1,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q499850",
+    "lat": 47.1862,
+    "lon": 23.8374,
+    "srLabel": null,
+    "localLabel": "Castrul roman Samum",
+    "enLabel": "Castrum Samum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Samum_(castrum)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Samum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050760",
+    "lat": 46.31666667,
+    "lon": 24.28333333,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Târnăveni",
+    "enLabel": "Castra of Târnăveni",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_T%C3%A2rn%C4%83veni",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_T%C3%A2rn%C4%83veni",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1641424",
+    "lat": 44.16667,
+    "lon": 24.4,
+    "srLabel": null,
+    "localLabel": "Romula",
+    "enLabel": "Romula",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Romula",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Romula",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050725",
+    "lat": 45.68774,
+    "lon": 23.21006,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Costești",
+    "enLabel": "Castra of Costești",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Coste%C8%99ti",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Coste%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050741",
+    "lat": 45.08333333,
+    "lon": 26.55,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Pietroasele",
+    "enLabel": "Castra of Pietroasele",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Pietroasele_fort",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Pietroasele",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050740",
+    "lat": 45.86666667,
+    "lon": 24.01666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Ocna Sibiului",
+    "enLabel": "Castra of Ocna Sibiului",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Ocna_Sibiului",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Ocna_Sibiului",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050727",
+    "lat": 46.51027778,
+    "lon": 24.48888889,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Cristești",
+    "enLabel": "Castra of Cristești",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Criste%C8%99ti",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Criste%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q18538736",
+    "lat": 43.73333,
+    "lon": 24.75,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Islaz",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Islaz_(1,_2,_3)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q499835",
+    "lat": 45.977956,
+    "lon": 25.278792,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Hoghiz",
+    "enLabel": "Castra of Hoghiz",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Hoghiz",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Hoghiz",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q2791771",
+    "lat": 43.75,
+    "lon": 24.91666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Ciuperceni",
+    "enLabel": "Castra of Poiana",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Poiana",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Ciuperceni",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612849",
+    "lat": 45.033901,
+    "lon": 24.304256,
+    "srLabel": null,
+    "localLabel": "Castrul roman Buridava",
+    "enLabel": "Castra Buridava",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Buridava_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Buridava",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050729",
+    "lat": 43.82638889,
+    "lon": 22.9475,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Desa",
+    "enLabel": "Castra of Desa",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Desa",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Desa",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050735",
+    "lat": 45.74888889,
+    "lon": 22.88833333,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Hunedoara",
+    "enLabel": "Castra of Hunedoara",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Hunedoara",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Hunedoara",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050720",
+    "lat": 43.94138889,
+    "lon": 24.96861111,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Băneasa",
+    "enLabel": "Castra of Băneasa",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_B%C4%83neasa",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_B%C4%83neasa",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q18538746",
+    "lat": 44.76667,
+    "lon": 24.71667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Săpata de Jos",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_S%C4%83pata_de_Jos_(1)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612835",
+    "lat": 45.97094,
+    "lon": 25.84962,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Olteni",
+    "enLabel": "Castra of Olteni",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Olteni",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Olteni",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q613565",
+    "lat": 45.618707,
+    "lon": 25.44158,
+    "srLabel": null,
+    "localLabel": "Castrul roman Cumidava",
+    "enLabel": "Castra Cumidava",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Cumidava_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Cumidava",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723882",
+    "lat": 46.54722222,
+    "lon": 24.56666667,
+    "srLabel": null,
+    "localLabel": "Cetatea medievală din Târgu Mureș",
+    "enLabel": "Citadel of Târgu Mureș",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_medieval%C4%83_din_T%C3%A2rgu_Mure%C8%99",
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q5050759",
+    "lat": 44.88333333,
+    "lon": 25.91666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Târgșoru Vechi",
+    "enLabel": "Castra of Târgșoru Vechi",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_T%C3%A2rg%C8%99oru_Vechi",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_T%C3%A2rg%C8%99oru_Vechi",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050755",
+    "lat": 46.2461,
+    "lon": 24.1753,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Cetatea de Baltă - Sântămărie",
+    "enLabel": "Castra of Sântămărie",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_S%C3%A2nt%C4%83m%C4%83rie",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Cetatea_de_Balt%C4%83_-_S%C3%A2nt%C4%83m%C4%83rie",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q18538729",
+    "lat": 45.16635382,
+    "lon": 23.36511858,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Bumbești-Jiu",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Bumbe%C8%99ti-Jiu_(1)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050738",
+    "lat": 47.16666667,
+    "lon": 23.18333333,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Jac",
+    "enLabel": "Castra of Jac",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Jac",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Jac",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050756",
+    "lat": 47.06666667,
+    "lon": 22.2,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Tileagd",
+    "enLabel": "Castra of Tileagd",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Tileagd",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Tileagd",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050733",
+    "lat": 44.6,
+    "lon": 24.75,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Fâlfani",
+    "enLabel": "Castra of Fâlfani",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_F%C3%A2lfani",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_F%C3%A2lfani",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q499854",
+    "lat": 47.242396,
+    "lon": 23.335183,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Tihău",
+    "enLabel": "Castra of Tihău",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Tih%C4%83u",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Tih%C4%83u",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050743",
+    "lat": 44.931,
+    "lon": 23.1287,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Pinoasa",
+    "enLabel": "Castra of Pinoasa",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Pinoasa",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Pinoasa",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q263910",
+    "lat": 44.7382,
+    "lon": 22.4076,
+    "srLabel": null,
+    "localLabel": "Castrul roman Dierna",
+    "enLabel": "Castra Dierna",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Dierna_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Dierna",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050758",
+    "lat": 45.4049,
+    "lon": 27.9896,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Tirighina-Bărboși",
+    "enLabel": "Castra of Tirighina-Bărboși",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Tirighina-B%C4%83rbo%C8%99i",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Tirighina-Barbo%C8%99i",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5308156",
+    "lat": 44.625,
+    "lon": 22.66805556,
+    "srLabel": null,
+    "localLabel": "Castrul roman Drobeta",
+    "enLabel": "Castra Drobeta",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Drobeta_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Drobeta",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q613338",
+    "lat": 46.757343,
+    "lon": 23.380517,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Gilău",
+    "enLabel": "Castra of Gilău",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ulpianum_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Gil%C4%83u",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1309608",
+    "lat": 46.14681944,
+    "lon": 21.31509722,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Arad",
+    "enLabel": "Castra of Aradul Nou",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Aradul_Nou",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Arad",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612970",
+    "lat": 47.18331,
+    "lon": 24.57559,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Livezile",
+    "enLabel": "Castra of Livezile",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Livezile",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Livezile",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050721",
+    "lat": 44.33333333,
+    "lon": 28.03333333,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Cernavodă",
+    "enLabel": "Castra of Cernavodă",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Cernavod%C4%83",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Cernavod%C4%83",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q582427",
+    "lat": 47.02321,
+    "lon": 23.89439,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Gherla",
+    "enLabel": "Castra of Gherla",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Gherla",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Gherla",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1309590",
+    "lat": 45.91459444,
+    "lon": 22.81490556,
+    "srLabel": null,
+    "localLabel": "Castrul roman Micia",
+    "enLabel": "Castra Micia",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Micia",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Micia",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050762",
+    "lat": 45.75,
+    "lon": 25.16666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Șinca Veche",
+    "enLabel": "Castra of Șinca Veche",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_%C8%98inca_Veche",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_%C8%98inca_Veche",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050728",
+    "lat": 44.31027778,
+    "lon": 24.72722222,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Crâmpoia",
+    "enLabel": "Castra of Crâmpoia",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Cr%C3%A2mpoia",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Cr%C3%A2mpoia",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050750",
+    "lat": 46.21666667,
+    "lon": 23.63333333,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Stremț",
+    "enLabel": "Castra of Stremț",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Strem%C8%9B",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Strem%C8%9B",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612961",
+    "lat": 45.84252,
+    "lon": 24.86661,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Cincșor",
+    "enLabel": "Castra of Cincșor",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Cinc%C8%99or",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Cinc%C8%99or",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612782",
+    "lat": 46.4322,
+    "lon": 25.121,
+    "srLabel": null,
+    "localLabel": "Castrul roman Praetoria Augusta",
+    "enLabel": "Castra Praetoria Augusta",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Praetoria_Augusta_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Praetoria_Augusta",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q18538732",
+    "lat": 45.1551694,
+    "lon": 23.3725917,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Bumbești-Jiu",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Bumbe%C8%99ti-Jiu_(3)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050732",
+    "lat": 45.53333333,
+    "lon": 23.11666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Federi",
+    "enLabel": "Castra of Federi",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Federi",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Federi",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050731",
+    "lat": 45.51166667,
+    "lon": 21.77777778,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Duleu",
+    "enLabel": "Castra of Duleu - Odăi",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Duleu_-_Od%C4%83i",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Duleu",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q499798",
+    "lat": 46.885694,
+    "lon": 22.884611,
+    "srLabel": null,
+    "localLabel": "Castrul roman Resculum",
+    "enLabel": "Castrum Resculum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Resculum_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Resculum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612858",
+    "lat": 46.5627,
+    "lon": 25.01481,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Sărățeni",
+    "enLabel": "Castra of Sărățeni",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_S%C4%83r%C4%83%C8%9Beni",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_S%C4%83r%C4%83%C8%9Beni",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050730",
+    "lat": 45.46666667,
+    "lon": 25.3,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Drumul Carului",
+    "enLabel": "Castra of Drumul Carului",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Drumul_Carului",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Drumul_Carului",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612877",
+    "lat": 45.84386,
+    "lon": 26.016985,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Boroșneu Mare",
+    "enLabel": "Castra of Boroșneu Mare",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Boro%C8%99neu_Mare",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Boro%C8%99neu_Mare",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050739",
+    "lat": 46.08333333,
+    "lon": 21.68333333,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Lipova",
+    "enLabel": "Castra of Lipova",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Lipova",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Lipova",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q499529",
+    "lat": 47.155386111,
+    "lon": 23.214544444,
+    "srLabel": null,
+    "localLabel": "Castrul roman Certinae",
+    "enLabel": "Castra Certinae",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Certiae_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Certinae",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q2368758",
+    "lat": 46.7667,
+    "lon": 23.5833,
+    "srLabel": null,
+    "localLabel": "Castra Napoca",
+    "enLabel": "Castra Napoca",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Napoca_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Napoca",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050746",
+    "lat": 43.81916667,
+    "lon": 23.54805556,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Plosca",
+    "enLabel": "Castra of Plosca",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Plosca",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Plosca",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q499841",
+    "lat": 45.16861,
+    "lon": 22.30683,
+    "srLabel": null,
+    "localLabel": "Castrul roman Ad Pannonios",
+    "enLabel": "Castrum Ad Pannonios",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ad_Pannonios_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Ad_Pannonios",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q18538742",
+    "lat": 44.76667,
+    "lon": 21.56667,
+    "srLabel": "Каструм у Пожежени",
+    "localLabel": "Castrul roman de la Pojejena",
+    "enLabel": null,
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%82%D1%80%D1%83%D0%BC_%D1%83_%D0%9F%D0%BE%D0%B6%D0%B5%D0%B6%D0%B5%D0%BD%D0%B8",
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Pojejena",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050754",
+    "lat": 46.46194444,
+    "lon": 24.34833333,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Sânpaul",
+    "enLabel": "Castra of Sânpaul (of Mureș)",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_S%C3%A2npaul_(Mure%C8%99)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_S%C3%A2npaul_(Mure%C8%99)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q18538741",
+    "lat": 46.95,
+    "lon": 22.75,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Negreni",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Negreni",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q499818",
+    "lat": 47.21596,
+    "lon": 24.10499,
+    "srLabel": null,
+    "localLabel": "Castrul roman Arcobadara",
+    "enLabel": "Castra Arcobara",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Arcobara_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Arcobadara",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1003161",
+    "lat": 45.6606,
+    "lon": 25.5754,
+    "srLabel": null,
+    "localLabel": "Cetatea de pe dealul Șprenghi",
+    "enLabel": "Castra of Brașov",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Bra%C8%99ov",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_de_pe_dealul_%C8%98prenghi",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q404655",
+    "lat": 45.4663,
+    "lon": 22.1895,
+    "srLabel": null,
+    "localLabel": "Tibiscum",
+    "enLabel": "Castrum Tibiscum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Tibiscum",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Tibiscum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612792",
+    "lat": 46.305727,
+    "lon": 25.296303,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Odorheiu Secuiesc",
+    "enLabel": "Castra of Odorheiu Secuiesc",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Odorheiu_Secuiesc",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Odorheiu_Secuiesc",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050737",
+    "lat": 44.58333333,
+    "lon": 24.6,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Izbășești",
+    "enLabel": "Castra of Izbășești",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Izb%C4%83%C8%99e%C8%99ti",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Izb%C4%83%C8%99e%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612993",
+    "lat": 46.050994,
+    "lon": 26.312836,
+    "srLabel": null,
+    "localLabel": "Castrul roman Angustia",
+    "enLabel": "Castra Angustia",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Angustia_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Angustia",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q613009",
+    "lat": 46.86184,
+    "lon": 24.76859,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Brâncovenești",
+    "enLabel": "Castra of Brâncovenești",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Br%C3%A2ncovene%C8%99ti",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Br%C3%A2ncovene%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q612867",
+    "lat": 44.514101,
+    "lon": 23.571889,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Răcarii de Jos",
+    "enLabel": "Castra of Răcarii de Jos",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_R%C4%83carii_de_Jos",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_R%C4%83carii_de_Jos",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050752",
+    "lat": 46.19638889,
+    "lon": 25.38166667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Sânpaul",
+    "enLabel": "Castra of Sânpaul (of Harghita)",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_S%C3%A2npaul_(Harghita)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_S%C3%A2npaul_(Harghita)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42844616",
+    "lat": 46.60305,
+    "lon": 23.70722,
+    "srLabel": null,
+    "localLabel": "Castrul de trupe auxiliare Cășei",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q7237566",
+    "lat": 45.395833333,
+    "lon": 24.31,
+    "srLabel": null,
+    "localLabel": "Castrul roman Praetorium",
+    "enLabel": "Castrum Praetorium (of Copăceni)",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Praetorium_I_(Cop%C4%83ceni)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Cop%C4%83ceni",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q4796287",
+    "lat": 45.2388,
+    "lon": 28.1277,
+    "srLabel": null,
+    "localLabel": "Castrul roman Arrubium",
+    "enLabel": "Castrum Arrubium",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Arrubium",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Arrubium",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q3462596",
+    "lat": 45.632662,
+    "lon": 23.158786,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Târsa",
+    "enLabel": "Castra of Târsa",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_T%C3%A2rsa",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_T%C3%A2rsa",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q4838604",
+    "lat": 45.48333333,
+    "lon": 20.86666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman Bacaucis",
+    "enLabel": "Castrum Bacaucis",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bacaucis_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Bacaucis",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q18538730",
+    "lat": 45.1825,
+    "lon": 23.3722,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Bumbești-Jiu",
+    "enLabel": "Castra of Bumbești-Jiu – Vârtop",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Bumbe%C8%99ti-Jiu_%E2%80%93_V%C3%A2rtop",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Situl_arheologic_din_epoca_roman%C4%83_de_la_Bumbe%C8%99ti_Jiu_-_%22V%C3%A2rtop%22",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723661",
+    "lat": 43.9,
+    "lon": 24.96666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Putineiu",
+    "enLabel": "Castra of Putineiu",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Putineiu",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42747685",
+    "lat": 45.3075,
+    "lon": 25.08194,
+    "srLabel": null,
+    "localLabel": "Castru de pământ",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q3437538",
+    "lat": 45.0249,
+    "lon": 29.1977,
+    "srLabel": "Халмирис",
+    "localLabel": "Halmyris",
+    "enLabel": "Halmyris",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A5%D0%B0%D0%BB%D0%BC%D0%B8%D1%80%D0%B8%D1%81",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Halmyris",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Halmyris",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q2860898",
+    "lat": 44.75861111,
+    "lon": 28.93972222,
+    "srLabel": null,
+    "localLabel": "Argamum",
+    "enLabel": "Castrum Argamum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Argamum_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Cetatea_Argamum_-_Orgame",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723675",
+    "lat": 45.3,
+    "lon": 25.06667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Voinești",
+    "enLabel": "Castra of Voinești",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Voine%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050726",
+    "lat": 45.5811,
+    "lon": 22.7883,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castra of Densuș",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Densu%C8%99",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5037143",
+    "lat": 45.38333333,
+    "lon": 22.06666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman Caput Bubali",
+    "enLabel": "Castrum Caput Bubali",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Caput_Bubali_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Caput_Bubali",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42842588",
+    "lat": 46.75681,
+    "lon": 23.38195,
+    "srLabel": null,
+    "localLabel": "Castrul de trupe auxiliare de la Gilău",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q43117945",
+    "lat": 47.179922222,
+    "lon": 23.156811111,
+    "srLabel": null,
+    "localLabel": "Castrul roman Porolissum",
+    "enLabel": "Porolissum castra",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050719",
+    "lat": 46.21,
+    "lon": 25.34,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castellum of Bădeni",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castellum_of_B%C4%83deni",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5446191",
+    "lat": 45.64,
+    "lon": 23.24,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fețele Albe castra",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fe%C8%9Bele_Albe_castra",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q105773422",
+    "lat": 46.238889,
+    "lon": 24.751111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050711",
+    "lat": 44.78333333,
+    "lon": 24.83333333,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Albota",
+    "enLabel": "Castra of Albota",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Albota",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Albota",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q43044658",
+    "lat": 46.65,
+    "lon": 24.85,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Călugăreni",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5046883",
+    "lat": 44.6814,
+    "lon": 27.9523,
+    "srLabel": null,
+    "localLabel": "Castrul roman Carsium",
+    "enLabel": "Castrum Carsium",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Carsium_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Carsium",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q7227965",
+    "lat": 45.51666667,
+    "lon": 22.45,
+    "srLabel": null,
+    "localLabel": "Castrul roman Pons Augusti",
+    "enLabel": "Castrum Pons Augusti",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Pons_Augusti_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Pons_Augusti",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q15178106",
+    "lat": 44.883947,
+    "lon": 28.835164,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Ad Stoma (castra)",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ad_Stoma",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q16873934",
+    "lat": 45.5117,
+    "lon": 21.7778,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castra of Duleu - Cornet cetate",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Duleu_-_Cornet_cetate",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42883727",
+    "lat": 44.71824,
+    "lon": 28.11676,
+    "srLabel": null,
+    "localLabel": "Cetatea Cius",
+    "enLabel": "Cius Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q4699436",
+    "lat": 45.4925,
+    "lon": 21.85607778,
+    "srLabel": null,
+    "localLabel": "Castrul roman Aizis",
+    "enLabel": "Castra Aizis",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Aizis_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Aizis",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q131225559",
+    "lat": 45.091667,
+    "lon": 26.013056,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q3373059",
+    "lat": 45.26666667,
+    "lon": 28.48333333,
+    "srLabel": null,
+    "localLabel": "Castrul roman Noviodunum",
+    "enLabel": "Castrum Noviodunum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Noviodunum_ad_Istrum",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Noviodunum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050707",
+    "lat": 45.20911944,
+    "lon": 24.37711111,
+    "srLabel": null,
+    "localLabel": "Castra Traiana",
+    "enLabel": "Castra Traiana",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_Traiana",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castra_Traiana",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723662",
+    "lat": 46.413055555,
+    "lon": 23.860833333,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Războieni-Cetate",
+    "enLabel": "Castra of Războieni-Cetate",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_R%C4%83zboieni-Cetate",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_R%C4%83zboieni-Cetate",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42747621",
+    "lat": 44.72028,
+    "lon": 24.7675,
+    "srLabel": null,
+    "localLabel": "Castru de pământ",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42898008",
+    "lat": 45.16667,
+    "lon": 23.38333,
+    "srLabel": null,
+    "localLabel": "Castru de pământ",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42897989",
+    "lat": 45.16667,
+    "lon": 23.38333,
+    "srLabel": null,
+    "localLabel": "Castru de piatră",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q81797633",
+    "lat": 45.231944444,
+    "lon": 24.360555555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050747",
+    "lat": 45.2814,
+    "lon": 24.4424,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castra of Rădăcinești",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_R%C4%83d%C4%83cine%C8%99ti",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050745",
+    "lat": 45.18,
+    "lon": 23.37,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castra of Porceni",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Porceni",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050716",
+    "lat": 45.18322,
+    "lon": 23.384921,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castra of Bumbești-Jiu – Gară",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Bumbe%C8%99ti-Jiu_%E2%80%93_Gar%C4%83",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723666",
+    "lat": 43.93333333,
+    "lon": 24.9,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Salcia",
+    "enLabel": "Castra of Salcia",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Salcia",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723659",
+    "lat": 44.95,
+    "lon": 24.86667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Purcăreni",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Purc%C4%83reni",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42882679",
+    "lat": 44.24639,
+    "lon": 28.5775,
+    "srLabel": null,
+    "localLabel": "Castru Ovidiu",
+    "enLabel": "Castrum Ovidiu",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42747531",
+    "lat": 44.95778,
+    "lon": 24.89361,
+    "srLabel": null,
+    "localLabel": "Castru",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42780784",
+    "lat": 47.20972,
+    "lon": 24.14167,
+    "srLabel": null,
+    "localLabel": "Castru",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q7607477",
+    "lat": 46.2394,
+    "lon": 24.7522,
+    "srLabel": null,
+    "localLabel": "Castrul roman Stenarum",
+    "enLabel": "Castrum Stenarum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Stenarum_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Stenarum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723658",
+    "lat": 43.7,
+    "lon": 24.75,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Islaz (2)",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Islaz_(2)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723651",
+    "lat": 46.15,
+    "lon": 24.35,
+    "srLabel": null,
+    "localLabel": "Castrul roman Media",
+    "enLabel": "Castra Media",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Media_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Media",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42882703",
+    "lat": 44.54763,
+    "lon": 28.34157,
+    "srLabel": null,
+    "localLabel": "Castru de pământ",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q4749025",
+    "lat": 44.83,
+    "lon": 22.91,
+    "srLabel": null,
+    "localLabel": "Castrul roman Ad Mutriam",
+    "enLabel": "Amutria",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Amutria",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Amutria",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723649",
+    "lat": 44.37805556,
+    "lon": 24.26472222,
+    "srLabel": null,
+    "localLabel": "Castrul roman Acidava",
+    "enLabel": "Castra Acidava",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Acidava_(castra)",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q18288969",
+    "lat": 44.493972222,
+    "lon": 28.090333333,
+    "srLabel": null,
+    "localLabel": "Capidava",
+    "enLabel": "Capidava",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Capidava",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Capidava",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723650",
+    "lat": 45.220833,
+    "lon": 25.0125,
+    "srLabel": null,
+    "localLabel": "Castrul roman Jidava",
+    "enLabel": "Castra Jidava",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Jidava_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Jidava",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723674",
+    "lat": 44.48333333,
+    "lon": 24.76666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Urlueni (1)",
+    "enLabel": "Castra of Urluieni - 1",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Urlueni_(1)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42791703",
+    "lat": 45.98446,
+    "lon": 25.285,
+    "srLabel": null,
+    "localLabel": "Castru roman",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q7879240",
+    "lat": 44.5476,
+    "lon": 28.3417,
+    "srLabel": null,
+    "localLabel": "Castrul roman Ulmetum",
+    "enLabel": "Castrum Ulmetum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ulmetum_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Ulmetum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q7396794",
+    "lat": 44.24028,
+    "lon": 27.84917,
+    "srLabel": null,
+    "localLabel": "Castrul roman Sacidava",
+    "enLabel": "Sacidava",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Sacidava_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Sacidava",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q43043257",
+    "lat": 46.86666,
+    "lon": 24.76667,
+    "srLabel": null,
+    "localLabel": "Castru",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42920890",
+    "lat": 45.53332,
+    "lon": 23.51665,
+    "srLabel": null,
+    "localLabel": "Castrul roman de pământ 1",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42872538",
+    "lat": 45.46583,
+    "lon": 22.18972,
+    "srLabel": null,
+    "localLabel": "Castru de piatră",
+    "enLabel": "Castrum Tibiscum",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q3638972",
+    "lat": 45.43305556,
+    "lon": 21.615,
+    "srLabel": null,
+    "localLabel": "Castrul roman Bersobis",
+    "enLabel": "Castrum Bersobis",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bersobis",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Bersobis",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q7293080",
+    "lat": 45.5,
+    "lon": 21.5,
+    "srLabel": null,
+    "localLabel": "Ranisstorum",
+    "enLabel": "Ranisstorum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ranisstorum",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Ranisstorum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42747598",
+    "lat": 44.72028,
+    "lon": 24.7675,
+    "srLabel": null,
+    "localLabel": "Castru",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q85112915",
+    "lat": 45.400833333,
+    "lon": 24.3105,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Praetorium II",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Praetorium_II_(Racovi%C8%9Ba)",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42791681",
+    "lat": 45.82028,
+    "lon": 25.60583,
+    "srLabel": null,
+    "localLabel": "Castrul roman",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42842561",
+    "lat": 47.02333,
+    "lon": 23.89111,
+    "srLabel": null,
+    "localLabel": "Castrul roman",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q7234612",
+    "lat": 46.5705,
+    "lon": 23.7724,
+    "srLabel": null,
+    "localLabel": "Castrul roman Potaissa",
+    "enLabel": "Castra Potaissa",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Potaissa_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Potaissa",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5278587",
+    "lat": 45.379,
+    "lon": 28.1388,
+    "srLabel": null,
+    "localLabel": "Castrul roman Dinogetia",
+    "enLabel": "Castra Dinogetia",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Dinogetia_(castra)",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723660",
+    "lat": 44.66667,
+    "lon": 22.7,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Puținei",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Pu%C8%9Binei",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42920779",
+    "lat": 45.9152,
+    "lon": 22.81642,
+    "srLabel": null,
+    "localLabel": "Castru",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050712",
+    "lat": 44.67111111,
+    "lon": 24.43805556,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Albești",
+    "enLabel": "Castra of Albești",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Albe%C8%99ti",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Albe%C8%99ti",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q15966906",
+    "lat": 47.179388888,
+    "lon": 23.157472222,
+    "srLabel": null,
+    "localLabel": "Castrul roman Porolissum",
+    "enLabel": "Castrum Porolissum",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q15187366",
+    "lat": 45.08361111,
+    "lon": 21.54388889,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castra Arcidava",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_Arcidava",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42921971",
+    "lat": 45.54894,
+    "lon": 23.23749,
+    "srLabel": null,
+    "localLabel": "Castru roman",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q7380395",
+    "lat": 46.03701389,
+    "lon": 25.21241944,
+    "srLabel": null,
+    "localLabel": "Castrul roman Rupes",
+    "enLabel": "Castrum Rupes",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Rupes_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Rupes",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42841496",
+    "lat": 46.88673,
+    "lon": 22.88296,
+    "srLabel": null,
+    "localLabel": "Castrul de trupe auxiliare Bologa",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050717",
+    "lat": 45.73333333,
+    "lon": 23.16666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Bucium",
+    "enLabel": "Castra of Bucium",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Bucium",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Bucium",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q7161301",
+    "lat": 44.3,
+    "lon": 23.76666667,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castra Pelendava",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Pelendava_(castra)",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723647",
+    "lat": 45.98333,
+    "lon": 27.23333,
+    "srLabel": null,
+    "localLabel": "Castrul roman Piroboridava",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Piroboridava",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q83291139",
+    "lat": 45.370833333,
+    "lon": 24.400833333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42872516",
+    "lat": 45.44556,
+    "lon": 21.62611,
+    "srLabel": null,
+    "localLabel": "Castru",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42872831",
+    "lat": 45.08722,
+    "lon": 21.54806,
+    "srLabel": null,
+    "localLabel": "Castru de pământ",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42822752",
+    "lat": 45.09472,
+    "lon": 26.58028,
+    "srLabel": null,
+    "localLabel": "Castru roman",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42931724",
+    "lat": 46.42661,
+    "lon": 25.12441,
+    "srLabel": null,
+    "localLabel": "Castru",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050710",
+    "lat": 44.11666667,
+    "lon": 24,
+    "srLabel": null,
+    "localLabel": "Castrul roman Castranova",
+    "enLabel": "Castra Nova",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_Nova,_Dacia",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Castranova",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050714",
+    "lat": 47.16027778,
+    "lon": 23.22416667,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Brusturi",
+    "enLabel": "Castra of Brusturi",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Brusturi",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Brusturi",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q4736256",
+    "lat": 44.19055556,
+    "lon": 27.69527778,
+    "srLabel": null,
+    "localLabel": "Castrul roman Altenum",
+    "enLabel": "Castrum Altenum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Altenum_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Altenum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q7380906",
+    "lat": 44.65,
+    "lon": 24.25,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castra Rusidava",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Rusidava_(castra)",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42898017",
+    "lat": 45.16667,
+    "lon": 23.36667,
+    "srLabel": null,
+    "localLabel": "Castru de pământ",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42872755",
+    "lat": 44.77333,
+    "lon": 21.57,
+    "srLabel": null,
+    "localLabel": "Castru",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5050713",
+    "lat": 44.18416667,
+    "lon": 28.42777778,
+    "srLabel": null,
+    "localLabel": "Castrul roman de la Basarabi-Murfatlar",
+    "enLabel": "Castra of Basarabi-Murfatlar",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_of_Basarabi-Murfatlar",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_Basarabi-Murfatlar",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42747656",
+    "lat": 44.48555,
+    "lon": 24.76139,
+    "srLabel": null,
+    "localLabel": "Castrul Mare",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42747665",
+    "lat": 44.48555,
+    "lon": 24.76139,
+    "srLabel": null,
+    "localLabel": "Castrul Mic",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q3093473",
+    "lat": 45.276803,
+    "lon": 24.312266,
+    "srLabel": null,
+    "localLabel": "Castrul roman Arutela",
+    "enLabel": "Castra Arutela",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Arutela_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Arutela",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q43140297",
+    "lat": 43.94139,
+    "lon": 24.96861,
+    "srLabel": null,
+    "localLabel": "Castrul mare",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q43140312",
+    "lat": 43.94139,
+    "lon": 24.96861,
+    "srLabel": null,
+    "localLabel": "Castrul mic",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42872809",
+    "lat": 45.08611,
+    "lon": 21.54861,
+    "srLabel": null,
+    "localLabel": "Castru",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q12723648",
+    "lat": 45.5028615,
+    "lon": 24.3065325,
+    "srLabel": null,
+    "localLabel": "Castrul roman Pons Vetus",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_de_la_C%C3%A2ineni",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q5124784",
+    "lat": 44.091944444,
+    "lon": 27.944166666,
+    "srLabel": null,
+    "localLabel": "Cetatea Tropaeum Traiani",
+    "enLabel": "Civitas Tropaensium",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Civitas_Tropaensium",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q7227964",
+    "lat": 44.86666667,
+    "lon": 24.21666667,
+    "srLabel": null,
+    "localLabel": "Castrul roman Pons Aluti",
+    "enLabel": "Castrum Pons Aluti",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Pons_Aluti_(castra)",
+    "localWikiUrl": "https://ro.wikipedia.org/wiki/Castrul_roman_Pons_Aluti",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q42747434",
+    "lat": 45.25945,
+    "lon": 25.03695,
+    "srLabel": null,
+    "localLabel": "Castrul de pământ Jidava",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q21556415",
+    "lat": 44.5,
+    "lon": 24.5,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Baika",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  }
+]

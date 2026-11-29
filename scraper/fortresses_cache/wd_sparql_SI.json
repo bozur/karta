@@ -1,0 +1,4052 @@
+[
+  {
+    "qid": "Q18562770",
+    "lat": 45.614936215,
+    "lon": 13.889101458,
+    "srLabel": null,
+    "localLabel": "Tabor nad Botačem",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Tabor_nad_Bota%C4%8Dem",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q60360758",
+    "lat": 45.46119796,
+    "lon": 13.862630534,
+    "srLabel": null,
+    "localLabel": "Utrdba V Gradu",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q1098970",
+    "lat": 45.86361111,
+    "lon": 14.11166667,
+    "srLabel": null,
+    "localLabel": "Claustra Alpium Iuliarum",
+    "enLabel": "Claustra Alpium Iuliarum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Claustra_Alpium_Iuliarum",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Claustra_Alpium_Iuliarum",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q71551795",
+    "lat": 45.969536,
+    "lon": 14.302877,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Roman fortified settlement at Dolge njive",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q60353674",
+    "lat": 46.422453241,
+    "lon": 15.017951157,
+    "srLabel": null,
+    "localLabel": "Grad Žamberk",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%BDamberk",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60349509",
+    "lat": 46.330169351,
+    "lon": 15.884323693,
+    "srLabel": null,
+    "localLabel": "Grad Lehnik",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Lehnik",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1012020",
+    "lat": 45.977934463,
+    "lon": 15.075371324,
+    "srLabel": null,
+    "localLabel": "Grad Škrljevo",
+    "enLabel": "Škrljevo Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/%C5%A0krljevo_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0krljevo",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530074",
+    "lat": 46.320593761,
+    "lon": 14.950513004,
+    "srLabel": null,
+    "localLabel": "Grad Vrbovec",
+    "enLabel": "Vrbovec Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Vrbovec",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60346295",
+    "lat": 46.519444724,
+    "lon": 16.132493879,
+    "srLabel": null,
+    "localLabel": "Grad Branek",
+    "enLabel": "Branek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Branek",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q2075156",
+    "lat": 46.048712065,
+    "lon": 14.508634679,
+    "srLabel": "Љубљански град",
+    "localLabel": "Ljubljanski grad",
+    "enLabel": "Ljubljana Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%89%D1%83%D0%B1%D1%99%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B3%D1%80%D0%B0%D0%B4",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ljubljana_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Ljubljanski_grad",
+    "inceptionYear": 900,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530015",
+    "lat": 46.269444444,
+    "lon": 15.600277777,
+    "srLabel": null,
+    "localLabel": "Grad Kostrivnica",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kostrivnica",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q17486307",
+    "lat": 45.862831884,
+    "lon": 15.153187612,
+    "srLabel": null,
+    "localLabel": "Grad Hmeljnik",
+    "enLabel": "Hmeljnik Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Hmeljnik",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1010808",
+    "lat": 46.374623009,
+    "lon": 16.004201067,
+    "srLabel": null,
+    "localLabel": "Grad Borl",
+    "enLabel": "Borl Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Borl_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Borl",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q15803223",
+    "lat": 45.531148619,
+    "lon": 15.312713761,
+    "srLabel": null,
+    "localLabel": "Grad Pobrežje",
+    "enLabel": "Pobrežje Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Pobre%C5%BEje",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530076",
+    "lat": 45.73820278,
+    "lon": 14.7264,
+    "srLabel": null,
+    "localLabel": "Grad Ribnica",
+    "enLabel": "Ribnica Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Ribnica",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q15796415",
+    "lat": 46.335377677,
+    "lon": 15.14160703,
+    "srLabel": null,
+    "localLabel": "Grad Švarcenštajn",
+    "enLabel": "Švarcenštajn Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0varcen%C5%A1tajn",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18341111",
+    "lat": 46.064405555,
+    "lon": 15.151472222,
+    "srLabel": null,
+    "localLabel": "Grad Žebnik",
+    "enLabel": "Žebnik Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%BDebnik",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18529997",
+    "lat": 45.795065081,
+    "lon": 15.171687783,
+    "srLabel": null,
+    "localLabel": "Grad Grm",
+    "enLabel": "Grm Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Grm",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18396720",
+    "lat": 46.799648935,
+    "lon": 16.095866739,
+    "srLabel": null,
+    "localLabel": "Grad Grad",
+    "enLabel": "Grad Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_(grad)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18723421",
+    "lat": 46.159271858,
+    "lon": 15.592597941,
+    "srLabel": null,
+    "localLabel": "Grad Podčetrtek",
+    "enLabel": "Podčetrtek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Pod%C4%8Detrtek",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q2969499",
+    "lat": 45.508226134,
+    "lon": 14.910327458,
+    "srLabel": null,
+    "localLabel": "Grad Kostel",
+    "enLabel": "Kostel Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kostel_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kostel",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q26218282",
+    "lat": 46.280277777,
+    "lon": 15.0775,
+    "srLabel": null,
+    "localLabel": "Grad Komenda",
+    "enLabel": "Komenda Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Komenda_(Polzela)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18718837",
+    "lat": 45.459606779,
+    "lon": 15.255898617,
+    "srLabel": null,
+    "localLabel": "Grad Vinica, Črnomelj",
+    "enLabel": "Vinica Castle (Črnomelj)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Vinica,_%C4%8Crnomelj",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q20523091",
+    "lat": 46.566889161,
+    "lon": 16.452761313,
+    "srLabel": null,
+    "localLabel": "Lendavski grad",
+    "enLabel": "Lendava Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Lendavski_grad",
+    "inceptionYear": 1272,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q104533462",
+    "lat": 46.548972222,
+    "lon": 14.960833333,
+    "srLabel": null,
+    "localLabel": "Grad Guštanj",
+    "enLabel": "Grad Guštanj",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Gu%C5%A1tanj",
+    "inceptionYear": 1300,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60356479",
+    "lat": 46.272500606,
+    "lon": 14.461917201,
+    "srLabel": null,
+    "localLabel": "Grad Kamen",
+    "enLabel": "Frauenstein Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kamen_(Adergas)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18914808",
+    "lat": 45.823851961,
+    "lon": 13.844713311,
+    "srLabel": null,
+    "localLabel": "Grad Štanjel",
+    "enLabel": "Štanjel Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0tanjel",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q86003742",
+    "lat": 46.508055555,
+    "lon": 15.066944444,
+    "srLabel": null,
+    "localLabel": "Grad Slovenj Gradec",
+    "enLabel": "Slovenj Gradec Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Slovenj_Gradec",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1752873",
+    "lat": 45.876998267,
+    "lon": 14.607284036,
+    "srLabel": null,
+    "localLabel": "grad Turjak",
+    "enLabel": "Turjak Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Turjak_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Turjak",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q2046710",
+    "lat": 46.023596509,
+    "lon": 14.85824223,
+    "srLabel": null,
+    "localLabel": "grad Bogenšperk",
+    "enLabel": "Bogenšperk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bogen%C5%A1perk_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Bogen%C5%A1perk",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60361415",
+    "lat": 45.996795645,
+    "lon": 13.523944417,
+    "srLabel": null,
+    "localLabel": "Grad Dobrovo",
+    "enLabel": "Dobrovo Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Dobrovo",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60346626",
+    "lat": 46.406732216,
+    "lon": 16.153097649,
+    "srLabel": null,
+    "localLabel": "Grad Ormož",
+    "enLabel": "Ormož Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Ormo%C5%BE",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q16028771",
+    "lat": 45.830169014,
+    "lon": 14.929098974,
+    "srLabel": null,
+    "localLabel": "Grad Žužemberk",
+    "enLabel": "Žužemberk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/%C5%BDu%C5%BEemberk_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%BDu%C5%BEemberk",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18396726",
+    "lat": 46.44858819,
+    "lon": 15.093234204,
+    "srLabel": null,
+    "localLabel": "Grad Vodriž",
+    "enLabel": "Vodriž Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Vodri%C5%BE",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q103842958",
+    "lat": 46.413444444,
+    "lon": 15.451611111,
+    "srLabel": null,
+    "localLabel": "Grad Kebelj",
+    "enLabel": "Kebelj Upper Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kebelj",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18396725",
+    "lat": 46.171123134,
+    "lon": 14.300214006,
+    "srLabel": null,
+    "localLabel": "Grad Stara Loka",
+    "enLabel": "Stara Loka Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Stara_Loka",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18562633",
+    "lat": 46.16529536,
+    "lon": 14.303484476,
+    "srLabel": null,
+    "localLabel": "Loški grad",
+    "enLabel": "Loka Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Lo%C5%A1ki_grad",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126910187",
+    "lat": 45.824038888,
+    "lon": 13.844752777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Štanjel City Walls",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60351723",
+    "lat": 45.905237483,
+    "lon": 15.5935345,
+    "srLabel": null,
+    "localLabel": "Vzhodno mestno obzidje",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60361977",
+    "lat": 45.5473974,
+    "lon": 13.735631734,
+    "srLabel": null,
+    "localLabel": "Mestno obzidje na Vojkovem nabrežju in Gramscijevem trgu",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60353851",
+    "lat": 45.803497732,
+    "lon": 15.165444796,
+    "srLabel": null,
+    "localLabel": "Šance",
+    "enLabel": "City walls of Novo mesto",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60350324",
+    "lat": 46.392766181,
+    "lon": 15.572248476,
+    "srLabel": null,
+    "localLabel": "Mestno obzidje",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60362135",
+    "lat": 45.549216594,
+    "lon": 13.732419453,
+    "srLabel": null,
+    "localLabel": "Mestno obzidje v ulici Izolska vrata",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60361998",
+    "lat": 45.544883798,
+    "lon": 13.729931614,
+    "srLabel": null,
+    "localLabel": "Mestno obzidje na Prešernovem trgu",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60362153",
+    "lat": 45.545947641,
+    "lon": 13.727159484,
+    "srLabel": null,
+    "localLabel": "Mestno obzidje v Pristaniški ulici",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60351718",
+    "lat": 45.9030145,
+    "lon": 15.59346158,
+    "srLabel": null,
+    "localLabel": "Mestno obzidje na Ulici stare pravde",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60351717",
+    "lat": 45.903753661,
+    "lon": 15.591579006,
+    "srLabel": null,
+    "localLabel": "Zahodno mestno obzidje s podzemnimi prostori",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60362408",
+    "lat": 45.529310114,
+    "lon": 13.57006335,
+    "srLabel": null,
+    "localLabel": "Obzidje v Ulici IX. korpusa, Piran",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60357709",
+    "lat": 46.34095524,
+    "lon": 14.174676001,
+    "srLabel": null,
+    "localLabel": "Mestno obzidje Radovljice",
+    "enLabel": "City walls of Radovljica",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q12794275",
+    "lat": 46.239681925,
+    "lon": 14.355397928,
+    "srLabel": null,
+    "localLabel": "Kranjsko mestno obzidje",
+    "enLabel": "City wall of Kranj",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Kranjsko_mestno_obzidje",
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q60355098",
+    "lat": 46.225485499,
+    "lon": 14.611189019,
+    "srLabel": null,
+    "localLabel": "Mestno obzidje",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q28969759",
+    "lat": 45.888218509,
+    "lon": 13.903750847,
+    "srLabel": null,
+    "localLabel": "Arheološko najdišče Castra",
+    "enLabel": "Castra ad Fluvium Frigidum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_ad_Fluvium_Frigidum",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Rimska_utrdba_Castra",
+    "inceptionYear": 270,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q138610015",
+    "lat": 46.069724292,
+    "lon": 15.270838293,
+    "srLabel": null,
+    "localLabel": "Gradec, Razbor",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q138610126",
+    "lat": 46.084638794,
+    "lon": 15.36539594,
+    "srLabel": null,
+    "localLabel": "Gradec, Prapretno",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q131747514",
+    "lat": 46.337938888,
+    "lon": 13.615044444,
+    "srLabel": null,
+    "localLabel": "Za Otoki Srednja utrdba 4",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": 1939,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q131744350",
+    "lat": 46.016072222,
+    "lon": 13.632961111,
+    "srLabel": null,
+    "localLabel": "Kaverne iz prve svetovne vojne v Vodicah",
+    "enLabel": "World War I caverns in Vodice",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q18564153",
+    "lat": 46.420745803,
+    "lon": 13.58801522,
+    "srLabel": null,
+    "localLabel": "Trdnjava Predel",
+    "enLabel": "Fort Predel",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fort_Predil",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Trdnjava_Predel",
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q20522233",
+    "lat": 46.523590195,
+    "lon": 15.619801061,
+    "srLabel": null,
+    "localLabel": "Poštela",
+    "enLabel": "Poštela",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Po%C5%A1tela",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q131747511",
+    "lat": 46.336564,
+    "lon": 13.622624,
+    "srLabel": null,
+    "localLabel": "Za Otoki Srednja utrdba 2",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q131747518",
+    "lat": 46.340125,
+    "lon": 13.615294,
+    "srLabel": null,
+    "localLabel": "Za Otoki Srednja utrdba 5",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": 1939,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q131747543",
+    "lat": 46.337947,
+    "lon": 13.595596,
+    "srLabel": null,
+    "localLabel": "Za Otoki Topniška utrdba 8",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q99346778",
+    "lat": 45.939663888,
+    "lon": 14.237927777,
+    "srLabel": null,
+    "localLabel": "obcestna utrdba Rupnikove linije pod Strmico",
+    "enLabel": "Strmica Fort",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q131747533",
+    "lat": 45.819422,
+    "lon": 13.596932,
+    "srLabel": null,
+    "localLabel": "Quota 219 Špik",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q12790257",
+    "lat": 45.89583889,
+    "lon": 14.88852222,
+    "srLabel": null,
+    "localLabel": "Grad Trebnje",
+    "enLabel": "Trebnje Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Trebnje",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6344594",
+    "lat": 46.376785257,
+    "lon": 14.201256469,
+    "srLabel": null,
+    "localLabel": "Grad Kacenštajn",
+    "enLabel": "Kacenštajn Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kacen%C5%A1tajn_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kacen%C5%A1tajn",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3402549",
+    "lat": 46.263963527,
+    "lon": 14.478605636,
+    "srLabel": null,
+    "localLabel": "Grad Strmol",
+    "enLabel": "Strmol Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Strmol_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Strmol",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3408986",
+    "lat": 46.141820647,
+    "lon": 14.553253724,
+    "srLabel": null,
+    "localLabel": "Grad Jablje",
+    "enLabel": "Jablje Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Jablje_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Jable",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790252",
+    "lat": 45.605384604,
+    "lon": 14.18506957,
+    "srLabel": null,
+    "localLabel": "Grad Prem",
+    "enLabel": "Prem Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Prem",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3408981",
+    "lat": 46.04811111,
+    "lon": 14.44461944,
+    "srLabel": null,
+    "localLabel": "Grad Bokalce",
+    "enLabel": "Bokalce Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bokalce_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Bokalce",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530034",
+    "lat": 45.995145103,
+    "lon": 15.256195653,
+    "srLabel": null,
+    "localLabel": "Grad Rekštanj",
+    "enLabel": "Rekštanj Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Rek%C5%A1tanj",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q15716153",
+    "lat": 46.000626507,
+    "lon": 14.018588051,
+    "srLabel": null,
+    "localLabel": "grad Gewerkenegg",
+    "enLabel": "Gewerkenegg Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Gewerkenegg_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Gewerkenegg",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126915899",
+    "lat": 45.606175,
+    "lon": 14.228813888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Luknja Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126484896",
+    "lat": 46.004525,
+    "lon": 13.554891666,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126916053",
+    "lat": 46.392680555,
+    "lon": 15.569502777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q7209368",
+    "lat": 46.06647222,
+    "lon": 14.312075,
+    "srLabel": null,
+    "localLabel": "stari grad Polhov Gradec",
+    "enLabel": "Old Polhov Gradec Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Polhov_Gradec_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Stari_grad_Polhov_Gradec",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126910653",
+    "lat": 45.889155555,
+    "lon": 13.905486111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126916644",
+    "lat": 45.520855555,
+    "lon": 13.871763888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Kubed Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3408947",
+    "lat": 46.560933333,
+    "lon": 15.648855555,
+    "srLabel": null,
+    "localLabel": "Grad Maribor",
+    "enLabel": "Maribor Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Maribor",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q7257119",
+    "lat": 46.421361655,
+    "lon": 15.867695148,
+    "srLabel": null,
+    "localLabel": "Grad Ptuj",
+    "enLabel": "Ptuj Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ptuj_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Ptuj",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6534649",
+    "lat": 45.829260025,
+    "lon": 13.935367073,
+    "srLabel": null,
+    "localLabel": "Grad Lože",
+    "enLabel": "Leutemberg Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Leitenburg_Castle",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530042",
+    "lat": 45.518822222,
+    "lon": 15.159366666,
+    "srLabel": null,
+    "localLabel": "Grad Turn pri Črnomlju",
+    "enLabel": "Turn Mansion",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Turn_pri_%C4%8Crnomlju",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60351223",
+    "lat": 45.988080519,
+    "lon": 15.46780336,
+    "srLabel": null,
+    "localLabel": "Grad Turn v Brestanici",
+    "enLabel": "Turn Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790260",
+    "lat": 46.12680266,
+    "lon": 14.721569347,
+    "srLabel": null,
+    "localLabel": "Grad Tuštanj",
+    "enLabel": "Tuštanj Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Tu%C5%A1tanj",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790229",
+    "lat": 46.382258333,
+    "lon": 14.217088888,
+    "srLabel": null,
+    "localLabel": "Grad Kamen",
+    "enLabel": "Kamen Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kamen",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790228",
+    "lat": 46.56552778,
+    "lon": 15.786768783,
+    "srLabel": null,
+    "localLabel": "Grad Hrastovec",
+    "enLabel": "Hrastovec Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Hrastovec",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530073",
+    "lat": 45.96275,
+    "lon": 15.08763333,
+    "srLabel": null,
+    "localLabel": "Grad Rakovnik, Šentrupert",
+    "enLabel": "Rakovnik Castle, Šentrupert",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Rakovnik,_%C5%A0entrupert",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60361221",
+    "lat": 45.96162454,
+    "lon": 13.685896787,
+    "srLabel": null,
+    "localLabel": "Grad Kromberk",
+    "enLabel": "Kromberk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60358930",
+    "lat": 45.748891036,
+    "lon": 14.151579374,
+    "srLabel": null,
+    "localLabel": "Grad Orehek",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790259",
+    "lat": 46.379588283,
+    "lon": 15.118767222,
+    "srLabel": null,
+    "localLabel": "Grad Turn pri Velenju",
+    "enLabel": "Turn Castle, Velenje",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Turn_pri_Velenju",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3397509",
+    "lat": 45.851010788,
+    "lon": 13.791832746,
+    "srLabel": null,
+    "localLabel": "Grad Rihemberk",
+    "enLabel": "Branik Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Branik_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Rihemberk",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530072",
+    "lat": 45.928553241,
+    "lon": 15.385785245,
+    "srLabel": null,
+    "localLabel": "grad Raka",
+    "enLabel": "Raka Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Raka_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Raka",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126909927",
+    "lat": 46.225027777,
+    "lon": 14.609752777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60358765",
+    "lat": 45.566915023,
+    "lon": 14.252533388,
+    "srLabel": null,
+    "localLabel": "Arheološko območje Gradina",
+    "enLabel": "Bistrica Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60346811",
+    "lat": 46.385346485,
+    "lon": 15.997016335,
+    "srLabel": null,
+    "localLabel": "Grad Muretinci",
+    "enLabel": "Muretinci Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60353290",
+    "lat": 46.54708214,
+    "lon": 14.966648035,
+    "srLabel": null,
+    "localLabel": "Grad Grinfels",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q4993951",
+    "lat": 45.9584,
+    "lon": 14.51974167,
+    "srLabel": null,
+    "localLabel": "Grad Ig",
+    "enLabel": "Ig Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ig_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Ig",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q7296803",
+    "lat": 46.54196667,
+    "lon": 14.95752222,
+    "srLabel": null,
+    "localLabel": "Grad Ravne",
+    "enLabel": "Ravne Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ravne_Castle",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530066",
+    "lat": 46.505000149,
+    "lon": 15.623280866,
+    "srLabel": null,
+    "localLabel": "Grad Hompoš",
+    "enLabel": "Hompoš Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Hompo%C5%A1",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3397542",
+    "lat": 45.682676944,
+    "lon": 14.469166134,
+    "srLabel": "Замак Снежник",
+    "localLabel": "Grad Snežnik",
+    "enLabel": "Snežnik Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%97%D0%B0%D0%BC%D0%B0%D0%BA_%D0%A1%D0%BD%D0%B5%D0%B6%D0%BD%D0%B8%D0%BA",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Sne%C5%BEnik_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Sne%C5%BEnik",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3408965",
+    "lat": 46.188112353,
+    "lon": 14.327342843,
+    "srLabel": null,
+    "localLabel": "Ajmanov grad",
+    "enLabel": "Ajman Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ajman_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Ajmanov_grad",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790218",
+    "lat": 46.705117434,
+    "lon": 15.786720323,
+    "srLabel": null,
+    "localLabel": "Grad Cmurek",
+    "enLabel": "Cmurek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Cmurek_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Cmurek",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790221",
+    "lat": 46.544545795,
+    "lon": 15.448510638,
+    "srLabel": null,
+    "localLabel": "Grad Fala (spodnji grad)",
+    "enLabel": "Fala Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Fala",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q19838729",
+    "lat": 46.418863,
+    "lon": 16.111603,
+    "srLabel": null,
+    "localLabel": "Grad Velika Nedelja",
+    "enLabel": "Velika Nedelja Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790253",
+    "lat": 45.989220358,
+    "lon": 15.466308646,
+    "srLabel": null,
+    "localLabel": "Grad Rajhenburg",
+    "enLabel": "Reichenburg Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Rajhenburg",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3402599",
+    "lat": 46.305489623,
+    "lon": 14.433000872,
+    "srLabel": null,
+    "localLabel": "Grad Turn",
+    "enLabel": "Turn Castle near Preddvor",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Turn_Castle,_Preddvor",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Turn_pri_Preddvoru",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530050",
+    "lat": 45.796111,
+    "lon": 15.111944,
+    "srLabel": null,
+    "localLabel": "Grad Zalog",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Zalog_(Breitenau)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790244",
+    "lat": 46.662208063,
+    "lon": 16.160135005,
+    "srLabel": null,
+    "localLabel": "Grad Murska Sobota",
+    "enLabel": "Murska Sobota Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Murska_Sobota",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790249",
+    "lat": 46.027074572,
+    "lon": 15.589301118,
+    "srLabel": null,
+    "localLabel": "Grad Podsreda",
+    "enLabel": "Podsreda Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Podsreda_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Podsreda",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60354197",
+    "lat": 45.570965307,
+    "lon": 15.192698926,
+    "srLabel": null,
+    "localLabel": "Črnomaljski grad",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q9386678",
+    "lat": 46.56077411,
+    "lon": 15.648647731,
+    "srLabel": null,
+    "localLabel": "Mariborski grad",
+    "enLabel": "Maribor Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Maribor_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Mariborski_grad",
+    "inceptionYear": 1483,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790242",
+    "lat": 45.958081092,
+    "lon": 15.053527126,
+    "srLabel": null,
+    "localLabel": "grad Mirna",
+    "enLabel": "Mirna Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Mirna",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12803452",
+    "lat": 46.167,
+    "lon": 14.563,
+    "srLabel": null,
+    "localLabel": "Arheološko območje Gobavica",
+    "enLabel": "Mengeš Old Town",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Arheolo%C5%A1ko_obmo%C4%8Dje_Gobavica",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60348608",
+    "lat": 46.452243469,
+    "lon": 15.67910928,
+    "srLabel": null,
+    "localLabel": "Grad Rače",
+    "enLabel": "Rače Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530020",
+    "lat": 46.157083333,
+    "lon": 15.237463888,
+    "srLabel": null,
+    "localLabel": "Grad Laško",
+    "enLabel": "Laško Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_La%C5%A1ko",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q4280677",
+    "lat": 45.85838735,
+    "lon": 15.675607221,
+    "srLabel": "Дворац Мокрице",
+    "localLabel": "Grad Mokrice",
+    "enLabel": "Mokrice Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D1%80%D0%B0%D1%86_%D0%9C%D0%BE%D0%BA%D1%80%D0%B8%D1%86%D0%B5",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Mokrice_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Mokrice",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60352722",
+    "lat": 46.331652468,
+    "lon": 15.317855231,
+    "srLabel": null,
+    "localLabel": "Graščina Frankolovo",
+    "enLabel": "Frankolovo Mansion",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790231",
+    "lat": 46.334529818,
+    "lon": 15.410680749,
+    "srLabel": null,
+    "localLabel": "Grad Konjice",
+    "enLabel": "Konjice Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Konjice",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60358779",
+    "lat": 45.910698078,
+    "lon": 14.206107462,
+    "srLabel": null,
+    "localLabel": "Grad Logatec",
+    "enLabel": "Logatec Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12803455",
+    "lat": 45.844306238,
+    "lon": 15.207911492,
+    "srLabel": null,
+    "localLabel": "Stari grad, Novo mesto",
+    "enLabel": "Old Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Stari_grad,_Novo_mesto",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790246",
+    "lat": 46.611380674,
+    "lon": 15.936925358,
+    "srLabel": null,
+    "localLabel": "Grad Negova",
+    "enLabel": "Negova Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Negova",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60360093",
+    "lat": 45.831600839,
+    "lon": 13.902918892,
+    "srLabel": null,
+    "localLabel": "Protiturški tabor",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3402579",
+    "lat": 45.901624831,
+    "lon": 15.592321673,
+    "srLabel": null,
+    "localLabel": "grad Brežice",
+    "enLabel": "Brežice Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bre%C5%BEice_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Bre%C5%BEice",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60350207",
+    "lat": 46.445017919,
+    "lon": 15.58405644,
+    "srLabel": null,
+    "localLabel": "Grad Gromperk",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530053",
+    "lat": 46.376281755,
+    "lon": 15.042259462,
+    "srLabel": null,
+    "localLabel": "Grad Šoštanj",
+    "enLabel": "Šoštanj Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0o%C5%A1tanj",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6966469",
+    "lat": 45.951893726,
+    "lon": 15.470893658,
+    "srLabel": null,
+    "localLabel": "Šrajbarski turn",
+    "enLabel": "Šrajbarski Turn Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Leskovec_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/%C5%A0rajbarski_turn",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60352365",
+    "lat": 46.389900848,
+    "lon": 15.004218763,
+    "srLabel": null,
+    "localLabel": "Grad Kacenštajn",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3402470",
+    "lat": 46.238386798,
+    "lon": 14.354405151,
+    "srLabel": null,
+    "localLabel": "Grad Kieselstein",
+    "enLabel": "Kieselstein Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kieselstein_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Khislstein",
+    "inceptionYear": 1256,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530040",
+    "lat": 45.842194013,
+    "lon": 15.247785974,
+    "srLabel": null,
+    "localLabel": "Grad Struga",
+    "enLabel": "Struga Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Struga",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126916414",
+    "lat": 45.795752777,
+    "lon": 14.362077777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6824179",
+    "lat": 45.651493044,
+    "lon": 15.317607625,
+    "srLabel": null,
+    "localLabel": "grad Metlika",
+    "enLabel": "Metlika Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Metlika_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Metlika",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q5590918",
+    "lat": 45.816090351,
+    "lon": 15.296973349,
+    "srLabel": null,
+    "localLabel": "Gracarjev turn",
+    "enLabel": "Gracar Turn",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Gracar_Turn",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Gracarjev_turn",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126825053",
+    "lat": 46.025611111,
+    "lon": 14.856675,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3355366",
+    "lat": 46.219722222,
+    "lon": 15.271666666,
+    "srLabel": null,
+    "localLabel": "Celjski grad",
+    "enLabel": "Celje Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Celje_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Celjski_grad",
+    "inceptionYear": 1322,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126824819",
+    "lat": 46.306047222,
+    "lon": 14.2775,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6593195",
+    "lat": 46.356756761,
+    "lon": 15.109975663,
+    "srLabel": "Замак Велење",
+    "localLabel": "Grad Velenje",
+    "enLabel": "Velenje Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%97%D0%B0%D0%BC%D0%B0%D0%BA_%D0%92%D0%B5%D0%BB%D0%B5%D1%9A%D0%B5",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Velenje_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Velenje",
+    "inceptionYear": 1270,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60360357",
+    "lat": 45.763506945,
+    "lon": 14.015181669,
+    "srLabel": null,
+    "localLabel": "Ruševine gradu Stari grad",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530048",
+    "lat": 46.601561733,
+    "lon": 15.170737248,
+    "srLabel": null,
+    "localLabel": "Grad Vuzenica",
+    "enLabel": "Vuzenica Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Vuzenica",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60346529",
+    "lat": 46.418942118,
+    "lon": 16.111435651,
+    "srLabel": null,
+    "localLabel": "Grad",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530046",
+    "lat": 46.291888888,
+    "lon": 15.326583333,
+    "srLabel": null,
+    "localLabel": "Grad Vojnik",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Vojnik",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530051",
+    "lat": 46.096080555,
+    "lon": 15.165838888,
+    "srLabel": null,
+    "localLabel": "Grad Širje",
+    "enLabel": "Širje Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0irje",
+    "inceptionYear": 1400,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q7841988",
+    "lat": 45.88162765,
+    "lon": 13.989816808,
+    "srLabel": null,
+    "localLabel": "Grad Trilek",
+    "enLabel": "Trilek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Trilek_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Trilek",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3662872",
+    "lat": 45.58950587,
+    "lon": 13.860742096,
+    "srLabel": null,
+    "localLabel": "Grad Socerb",
+    "enLabel": "Socerb Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Socerb_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Socerb",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3402569",
+    "lat": 46.134101065,
+    "lon": 14.634392361,
+    "srLabel": null,
+    "localLabel": "Grad Krumperk",
+    "enLabel": "Krumperk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Krumperk_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Krumperk",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530063",
+    "lat": 46.045009266,
+    "lon": 15.693777053,
+    "srLabel": null,
+    "localLabel": "Grad Bizeljsko",
+    "enLabel": "Bizeljsko Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bizeljsko_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Bizeljsko",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126915898",
+    "lat": 45.572477777,
+    "lon": 13.862647222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790219",
+    "lat": 46.592851893,
+    "lon": 15.01793839,
+    "srLabel": null,
+    "localLabel": "Grad Dravograd",
+    "enLabel": "Dravograd Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Dravograd",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60752610",
+    "lat": 45.9043,
+    "lon": 15.0061,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Trebnje Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Trebnje_Castle",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60356531",
+    "lat": 46.310161014,
+    "lon": 14.432764727,
+    "srLabel": null,
+    "localLabel": "Novi grad",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790248",
+    "lat": 46.006222949,
+    "lon": 15.63707465,
+    "srLabel": null,
+    "localLabel": "Grad Pišece",
+    "enLabel": "Pišece Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Pi%C5%A1ece_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Pi%C5%A1ece",
+    "inceptionYear": 1329,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530022",
+    "lat": 46.322572902,
+    "lon": 15.246532924,
+    "srLabel": null,
+    "localLabel": "Grad Lemberg",
+    "enLabel": "Lemberg Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Lemberg_(L%C3%B6wenberg)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6125400",
+    "lat": 46.62784444,
+    "lon": 15.73489722,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Jakobski Dol Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790264",
+    "lat": 46.486522868,
+    "lon": 15.796037024,
+    "srLabel": null,
+    "localLabel": "Grad Vurberk",
+    "enLabel": "Vurberk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Vurberk",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790245",
+    "lat": 46.367362584,
+    "lon": 14.310026152,
+    "srLabel": null,
+    "localLabel": "Grad Neuhaus",
+    "enLabel": "Neuhaus Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Neuhaus",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q9154149",
+    "lat": 46.050577371,
+    "lon": 14.563750491,
+    "srLabel": "Замак Фужине",
+    "localLabel": "Grad Fužine",
+    "enLabel": "Fužine Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%97%D0%B0%D0%BC%D0%B0%D0%BA_%D0%A4%D1%83%D0%B6%D0%B8%D0%BD%D0%B5_(%D0%89%D1%83%D0%B1%D1%99%D0%B0%D0%BD%D0%B0)",
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Fu%C5%BEine",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60350082",
+    "lat": 46.193703894,
+    "lon": 15.433933389,
+    "srLabel": null,
+    "localLabel": "Arheološko najdišče Gradišče",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q60358028",
+    "lat": 46.247203722,
+    "lon": 14.330022228,
+    "srLabel": null,
+    "localLabel": "Grad Wartenberg",
+    "enLabel": "Wartenberg castle ruins",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3402432",
+    "lat": 46.007865789,
+    "lon": 15.313993399,
+    "srLabel": null,
+    "localLabel": "Grad Sevnica",
+    "enLabel": "Sevnica Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Sevnica_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Sevnica",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126915900",
+    "lat": 46.417711111,
+    "lon": 15.87285,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12790223",
+    "lat": 46.68301,
+    "lon": 15.98257,
+    "srLabel": null,
+    "localLabel": "Grad Gornja Radgona",
+    "enLabel": "Gornja Radgona Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Gornja_Radgona_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Gornja_Radgona",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126825060",
+    "lat": 45.904344444,
+    "lon": 15.006272222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126916420",
+    "lat": 46.163833333,
+    "lon": 14.303425,
+    "srLabel": null,
+    "localLabel": "Stolp na Kranclju",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530058",
+    "lat": 45.89583889,
+    "lon": 14.88852222,
+    "srLabel": null,
+    "localLabel": "Grad Šumberk",
+    "enLabel": "Šumberk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0umberk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q6440683",
+    "lat": 45.97234444,
+    "lon": 15.48166111,
+    "srLabel": null,
+    "localLabel": "Grad Krško",
+    "enLabel": "Krško Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kr%C5%A1ko_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kr%C5%A1ko",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q24260283",
+    "lat": 45.50461944,
+    "lon": 14.334979458,
+    "srLabel": null,
+    "localLabel": "Grad Gotnik",
+    "enLabel": "Gotnik Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Gotnik",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790254",
+    "lat": 46.201601954,
+    "lon": 15.402703894,
+    "srLabel": null,
+    "localLabel": "Grad Rifnik",
+    "enLabel": "Rifnik Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Rifnik",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q103933952",
+    "lat": 46.343611111,
+    "lon": 15.831361111,
+    "srLabel": null,
+    "localLabel": "Grad Pabštajn",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Pab%C5%A1tajn",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q20522567",
+    "lat": 46.100648013,
+    "lon": 15.523001149,
+    "srLabel": null,
+    "localLabel": "Grad Hartenštajn",
+    "enLabel": "Hartenštajn Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Harten%C5%A1tajn",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q24261479",
+    "lat": 46.352613741,
+    "lon": 15.325208987,
+    "srLabel": null,
+    "localLabel": "Grad Lindek",
+    "enLabel": "Lindek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Lindek",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q103844480",
+    "lat": 45.859313026,
+    "lon": 15.46116734,
+    "srLabel": null,
+    "localLabel": "Grad Kostanjevica (Stari Grad v Podbočju)",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kostanjevica_(Stari_Grad_v_Podbo%C4%8Dju)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q24755106",
+    "lat": 46.391546262,
+    "lon": 15.369278227,
+    "srLabel": null,
+    "localLabel": "Grad Lušperk",
+    "enLabel": "Lušperk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Lu%C5%A1perk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q66882409",
+    "lat": 46.19766,
+    "lon": 14.64959,
+    "srLabel": null,
+    "localLabel": "Grad Kolovec",
+    "enLabel": "Kolovec Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kolovec",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790233",
+    "lat": 45.907011442,
+    "lon": 15.232831887,
+    "srLabel": null,
+    "localLabel": "Grad Klevevž",
+    "enLabel": "Klevevž Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Klevev%C5%BE",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790222",
+    "lat": 46.4219342,
+    "lon": 15.083272356,
+    "srLabel": null,
+    "localLabel": "Grad Forhtenek",
+    "enLabel": "Forhtenek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Forhtenek",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18530025",
+    "lat": 46.334808017,
+    "lon": 15.033917418,
+    "srLabel": null,
+    "localLabel": "Grad Pakenštajn",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Paken%C5%A1tajn",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q20523587",
+    "lat": 45.872275,
+    "lon": 15.195686111,
+    "srLabel": null,
+    "localLabel": "Grad Štravberk",
+    "enLabel": "Štravberk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0travberk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790216",
+    "lat": 45.934816666,
+    "lon": 14.678291666,
+    "srLabel": null,
+    "localLabel": "Grad Boštanj (Weissenstein)",
+    "enLabel": "Boštanj Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Bo%C5%A1tanj_(Weissenstein)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18984410",
+    "lat": 45.794693172,
+    "lon": 15.32523193,
+    "srLabel": null,
+    "localLabel": "Grad Prežek",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Stari_Pre%C5%BEek",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q60360167",
+    "lat": 45.880451397,
+    "lon": 13.862958811,
+    "srLabel": null,
+    "localLabel": "Grad Vipavski Križ",
+    "enLabel": "Vipavski Križ Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18529995",
+    "lat": 45.9211,
+    "lon": 15.152491666,
+    "srLabel": null,
+    "localLabel": "Grad Gorenji Mokronog",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Gorenji_Mokronog",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18915174",
+    "lat": 46.257951727,
+    "lon": 15.550234064,
+    "srLabel": null,
+    "localLabel": "Grad Lemberg",
+    "enLabel": "Lemberg pri Šmarju Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Lemberg_(Lengenburg)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q21481851",
+    "lat": 46.109833622,
+    "lon": 14.849900475,
+    "srLabel": null,
+    "localLabel": "Grad Lebek",
+    "enLabel": "Lebek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Lebek",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q6546946",
+    "lat": 46.02333889,
+    "lon": 14.85785556,
+    "srLabel": null,
+    "localLabel": "Grad Lihtenberk",
+    "enLabel": "Lihtenberk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Lihtenberk_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Lihtenberk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q20523596",
+    "lat": 45.864974861,
+    "lon": 15.236325861,
+    "srLabel": null,
+    "localLabel": "Grad Štrlek",
+    "enLabel": "Štrlek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0trlek",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790238",
+    "lat": 45.817419013,
+    "lon": 15.096775496,
+    "srLabel": null,
+    "localLabel": "Grad Luknja",
+    "enLabel": "Luknja Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Luknja",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790265",
+    "lat": 46.296081059,
+    "lon": 15.526649337,
+    "srLabel": null,
+    "localLabel": "Grad Zbelovo",
+    "enLabel": "Zbelovo Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Zbelovo",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q3403231",
+    "lat": 46.327327777,
+    "lon": 14.169936111,
+    "srLabel": null,
+    "localLabel": "Lipniški grad",
+    "enLabel": "Lipnica Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Lipnica_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Lipni%C5%A1ki_grad",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q7814455",
+    "lat": 46.18971669,
+    "lon": 13.725734889,
+    "srLabel": null,
+    "localLabel": "Grad Tolmin",
+    "enLabel": "Tolmin Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Tolmin_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Tolmin",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18984402",
+    "lat": 45.861419444,
+    "lon": 15.2004,
+    "srLabel": null,
+    "localLabel": "Ajdov grad",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Ajdov_grad",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q60350434",
+    "lat": 46.563666629,
+    "lon": 15.530680789,
+    "srLabel": null,
+    "localLabel": "Grad Viltuš",
+    "enLabel": "Viltuš Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18747995",
+    "lat": 46.065964048,
+    "lon": 15.09843728,
+    "srLabel": null,
+    "localLabel": "Grad Svibno",
+    "enLabel": "Svibno Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Svibno",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q19833569",
+    "lat": 45.926213888,
+    "lon": 15.204144444,
+    "srLabel": null,
+    "localLabel": "Stolp Čretež",
+    "enLabel": "Čretež Tower",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Zgornji_%C4%8Crete%C5%BE",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q6435327",
+    "lat": 45.893175,
+    "lon": 14.92754444,
+    "srLabel": null,
+    "localLabel": "Grad Kozjak",
+    "enLabel": "Kozjak Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kozjak_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kozjak",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12803453",
+    "lat": 46.224073453,
+    "lon": 14.618353899,
+    "srLabel": null,
+    "localLabel": "Stari grad, Kamnik",
+    "enLabel": "Kamnik Upper Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Stari_grad,_Kamnik",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790258",
+    "lat": 45.995185228,
+    "lon": 15.155318191,
+    "srLabel": null,
+    "localLabel": "Grad Stražberk",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Stra%C5%BEberk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18811730",
+    "lat": 46.044113888,
+    "lon": 15.486661111,
+    "srLabel": null,
+    "localLabel": "Grad Reštanj",
+    "enLabel": "Reštanj Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Re%C5%A1tanj",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18857100",
+    "lat": 45.941969444,
+    "lon": 15.145447222,
+    "srLabel": null,
+    "localLabel": "Grad Mokronog",
+    "enLabel": "Mokronog Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Mokronog",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790267",
+    "lat": 45.647766905,
+    "lon": 14.208448346,
+    "srLabel": null,
+    "localLabel": "Grad Šilentabor",
+    "enLabel": "Šilentabor Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0ilentabor",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18752520",
+    "lat": 45.740524089,
+    "lon": 15.038415045,
+    "srLabel": null,
+    "localLabel": "Grad Rožek (Roseckh)",
+    "enLabel": "Rožek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Ro%C5%BEek_(Roseckh)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12789579",
+    "lat": 46.161889371,
+    "lon": 14.96799847,
+    "srLabel": null,
+    "localLabel": "Grad Gamberk",
+    "enLabel": "Gamberk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Gamberk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18984407",
+    "lat": 46.059627653,
+    "lon": 14.633758968,
+    "srLabel": null,
+    "localLabel": "Grad Ostri vrh",
+    "enLabel": "Osterberg Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Ostri_vrh",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790266",
+    "lat": 45.749830555,
+    "lon": 14.716258333,
+    "srLabel": null,
+    "localLabel": "Grad na Bregu",
+    "enLabel": "Pungart Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_na_Bregu",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18745031",
+    "lat": 45.870508333,
+    "lon": 15.638358333,
+    "srLabel": null,
+    "localLabel": "Grad Gračeno",
+    "enLabel": "Gračeno Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Gra%C4%8Deno",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q5160501",
+    "lat": 46.148523103,
+    "lon": 14.922342517,
+    "srLabel": null,
+    "localLabel": "Medijski grad",
+    "enLabel": "Medija Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Medija_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Medijski_grad",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q20520748",
+    "lat": 46.027916666,
+    "lon": 15.213055555,
+    "srLabel": null,
+    "localLabel": "Grad Erkenštajn",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Erken%C5%A1tajn",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18530035",
+    "lat": 46.152222222,
+    "lon": 14.7325,
+    "srLabel": null,
+    "localLabel": "Grad Rožek",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Ro%C5%BEek_(Rudolfseck)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18819071",
+    "lat": 46.021075,
+    "lon": 14.96296667,
+    "srLabel": null,
+    "localLabel": "Grad Podpeč",
+    "enLabel": "Podpeč Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Podpe%C4%8D",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q3402496",
+    "lat": 46.11789167,
+    "lon": 14.683175,
+    "srLabel": null,
+    "localLabel": "Grad Koprivnik",
+    "enLabel": "Koprivnik Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Koprivnik_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Koprivnik",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q20520984",
+    "lat": 46.097277088,
+    "lon": 15.524443682,
+    "srLabel": null,
+    "localLabel": "Grad Pilštanj",
+    "enLabel": "Grad Pilštanj",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Pil%C5%A1tanj",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790255",
+    "lat": 46.230752755,
+    "lon": 15.70087065,
+    "srLabel": null,
+    "localLabel": "Grad Rogatec",
+    "enLabel": "Rogatec Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Rogatec",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q22350694",
+    "lat": 46.10544444,
+    "lon": 14.79251389,
+    "srLabel": null,
+    "localLabel": "Grad Vernek",
+    "enLabel": "Vernek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Vernek",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790271",
+    "lat": 46.36160548,
+    "lon": 15.127125909,
+    "srLabel": null,
+    "localLabel": "Grad Šalek",
+    "enLabel": "Šalek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0alek",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q21091452",
+    "lat": 45.927283333,
+    "lon": 15.203988888,
+    "srLabel": null,
+    "localLabel": "Grad Spodnji Čretež",
+    "enLabel": "Lower Čretež Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Spodnji_%C4%8Crete%C5%BE",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12795580",
+    "lat": 45.822623033,
+    "lon": 14.247184881,
+    "srLabel": null,
+    "localLabel": "Mali grad, Planina",
+    "enLabel": "Mali grad, Planina",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Mali_grad,_Planina",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q7105043",
+    "lat": 45.78271111,
+    "lon": 14.670475,
+    "srLabel": null,
+    "localLabel": "Ortneški grad",
+    "enLabel": "Ortnek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ortnek_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Ortne%C5%A1ki_grad",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q3402426",
+    "lat": 45.64153611,
+    "lon": 14.24569444,
+    "srLabel": null,
+    "localLabel": "Grad Kalec",
+    "enLabel": "Kalec Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kalec_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kalec",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q60359047",
+    "lat": 45.525429655,
+    "lon": 14.152224517,
+    "srLabel": null,
+    "localLabel": "Novi grad",
+    "enLabel": "New Castle Podgrad",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18530023",
+    "lat": 46.5547114,
+    "lon": 15.575862033,
+    "srLabel": null,
+    "localLabel": "Grad Limbuš",
+    "enLabel": "Limbuš Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Limbu%C5%A1",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790270",
+    "lat": 45.885,
+    "lon": 14.68363889,
+    "srLabel": null,
+    "localLabel": "Grad Čušperk",
+    "enLabel": "Čušperk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C4%8Cu%C5%A1perk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q16912688",
+    "lat": 46.105697884,
+    "lon": 15.403253022,
+    "srLabel": null,
+    "localLabel": "Grad Planina",
+    "enLabel": "Planina Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Planina",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790243",
+    "lat": 46.613121125,
+    "lon": 15.149827103,
+    "srLabel": null,
+    "localLabel": "Grad Muta",
+    "enLabel": "Muta Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Muta",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q104707175",
+    "lat": 46.617906823,
+    "lon": 15.220878239,
+    "srLabel": null,
+    "localLabel": "Grad Mahrenberg",
+    "enLabel": "Marenberg Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Radlje",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790262",
+    "lat": 45.610352766,
+    "lon": 13.889979416,
+    "srLabel": null,
+    "localLabel": "Grad Vikumberg",
+    "enLabel": "Burg Wikumberg",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Vikumberg",
+    "inceptionYear": 1249,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790268",
+    "lat": 45.660576302,
+    "lon": 14.006874482,
+    "srLabel": null,
+    "localLabel": "Grad Školj",
+    "enLabel": "Školj Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0kolj",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18530060",
+    "lat": 45.629198542,
+    "lon": 14.020837865,
+    "srLabel": null,
+    "localLabel": "Grad Švarcenek",
+    "enLabel": "Švarcenek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0varcenek",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q3402453",
+    "lat": 45.91419167,
+    "lon": 14.77904722,
+    "srLabel": null,
+    "localLabel": "Grad Kravjek",
+    "enLabel": "Kravjek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kravjek_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kravjek",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q60349738",
+    "lat": 46.300023086,
+    "lon": 15.614951576,
+    "srLabel": null,
+    "localLabel": "Grad Studenice",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q20522977",
+    "lat": 45.917136111,
+    "lon": 15.065288888,
+    "srLabel": null,
+    "localLabel": "Grad Lanšprež (stari grad)",
+    "enLabel": "Lanšprež Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Lan%C5%A1pre%C5%BE_(stari_grad)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790240",
+    "lat": 46.215333333,
+    "lon": 14.887472222,
+    "srLabel": null,
+    "localLabel": "Grad Motnik",
+    "enLabel": "Motnik Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Motnik",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18530057",
+    "lat": 45.749027777,
+    "lon": 14.446611111,
+    "srLabel": null,
+    "localLabel": "Grad Šteberk",
+    "enLabel": "Šteberk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/%C5%A0teberk_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0teberk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790256",
+    "lat": 46.165368823,
+    "lon": 14.442131765,
+    "srLabel": null,
+    "localLabel": "Grad Smlednik",
+    "enLabel": "Smlednik Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Smlednik",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q126366905",
+    "lat": 45.877936111,
+    "lon": 14.604894444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q60352799",
+    "lat": 46.335699899,
+    "lon": 14.911046902,
+    "srLabel": null,
+    "localLabel": "Grad Rudenek",
+    "enLabel": "Rudenek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18984406",
+    "lat": 45.518327245,
+    "lon": 15.199771412,
+    "srLabel": null,
+    "localLabel": "Dvorec Pusti Gradec",
+    "enLabel": "Pusti gradec Mansion",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Dvorec_Pusti_Gradec",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q60352551",
+    "lat": 46.379261688,
+    "lon": 15.293212542,
+    "srLabel": null,
+    "localLabel": "Grad Vitanje",
+    "enLabel": "Vitanje Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q15732927",
+    "lat": 46.160177777,
+    "lon": 15.486913888,
+    "srLabel": null,
+    "localLabel": "Grad Žusem",
+    "enLabel": "Žusem Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%BDusem",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q6694720",
+    "lat": 45.72444444,
+    "lon": 14.47194444,
+    "srLabel": null,
+    "localLabel": "Grad Lož",
+    "enLabel": "Lož Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Lo%C5%BE_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Lo%C5%BE",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18530064",
+    "lat": 46.169238772,
+    "lon": 14.683553455,
+    "srLabel": null,
+    "localLabel": "Grad Brdo pri Lukovici",
+    "enLabel": "Brdo Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Brdo_pri_Lukovici",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q6738526",
+    "lat": 46.35108889,
+    "lon": 15.73554444,
+    "srLabel": null,
+    "localLabel": "Grad Majšperk",
+    "enLabel": "Majšperk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Maj%C5%A1perk_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Maj%C5%A1perk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q126710377",
+    "lat": 46.382025,
+    "lon": 14.213372222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Hudičev Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q7933439",
+    "lat": 45.850274352,
+    "lon": 13.963985102,
+    "srLabel": null,
+    "localLabel": "Grad Vipava",
+    "enLabel": "Vipava Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Vipava_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Vipava",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790217",
+    "lat": 46.337380219,
+    "lon": 15.20955582,
+    "srLabel": null,
+    "localLabel": "Grad Dobrna",
+    "enLabel": "Dobrna Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Dobrna",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q103848509",
+    "lat": 46.162715,
+    "lon": 14.785477,
+    "srLabel": null,
+    "localLabel": "Grad Limberk",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Limberk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790220",
+    "lat": 45.611662293,
+    "lon": 14.860345523,
+    "srLabel": null,
+    "localLabel": "Grad Fridrihštajn",
+    "enLabel": "Fridrihštajn Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Fridrih%C5%A1tajn",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18530055",
+    "lat": 45.881158333,
+    "lon": 15.152852777,
+    "srLabel": null,
+    "localLabel": "Grad Štatenberk",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0tatenberk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q16856689",
+    "lat": 45.631641666,
+    "lon": 15.225708333,
+    "srLabel": null,
+    "localLabel": "grad Krupa",
+    "enLabel": "Krupa Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Krupa",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q12790261",
+    "lat": 46.423775517,
+    "lon": 15.179957288,
+    "srLabel": null,
+    "localLabel": "Grad Valdek, Gornji Dolič",
+    "enLabel": "Valdek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Valdek",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q60354765",
+    "lat": 45.951374987,
+    "lon": 14.743932239,
+    "srLabel": null,
+    "localLabel": "Grad Višnja Gora",
+    "enLabel": "Višnja Gora Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Vi%C5%A1nja_Gora",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18916543",
+    "lat": 45.986280555,
+    "lon": 14.966391666,
+    "srLabel": null,
+    "localLabel": "Grad Šentjurjeva gora",
+    "enLabel": "Šentjurjeva gora Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0entjurjeva_gora",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q126902254",
+    "lat": 46.410230555,
+    "lon": 14.147313888,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18530028",
+    "lat": 46.068288273,
+    "lon": 15.18104431,
+    "srLabel": null,
+    "localLabel": "Grad Radeče",
+    "enLabel": "Radeče Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Rade%C4%8De",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18530061",
+    "lat": 46.226302919,
+    "lon": 15.107334593,
+    "srLabel": null,
+    "localLabel": "Grad Žaženberk",
+    "enLabel": "Žaženberg Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%BDa%C5%BEenberk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q126530635",
+    "lat": 46.381336111,
+    "lon": 14.217219444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18718850",
+    "lat": 46.081103548,
+    "lon": 15.530470163,
+    "srLabel": null,
+    "localLabel": "Grad Kozje",
+    "enLabel": "Kozje Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kozje",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q7081669",
+    "lat": 46.207684998,
+    "lon": 14.983377591,
+    "srLabel": null,
+    "localLabel": "Grad Ojstrica",
+    "enLabel": "Ojstrica Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ojstrica_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Ojstrica",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18530026",
+    "lat": 45.503627777,
+    "lon": 15.055388888,
+    "srLabel": null,
+    "localLabel": "Grad Poljane",
+    "enLabel": "Poljane Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Poljane",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18530018",
+    "lat": 46.056980601,
+    "lon": 15.693664518,
+    "srLabel": null,
+    "localLabel": "Grad Kunšperk",
+    "enLabel": "Kunšperk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Kun%C5%A1perk",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q20524202",
+    "lat": 46.359614834,
+    "lon": 15.130612873,
+    "srLabel": null,
+    "localLabel": "Grad Ekenštajn",
+    "enLabel": "Ekenštajn Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Eken%C5%A1tajn",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q20522963",
+    "lat": 45.926873803,
+    "lon": 15.052179498,
+    "srLabel": null,
+    "localLabel": "Grad Lanšprež (novi grad)",
+    "enLabel": "Lanšprež Castle (new)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Lan%C5%A1pre%C5%BE_(novi_grad)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q29015600",
+    "lat": 46.361944444,
+    "lon": 14.288611111,
+    "srLabel": null,
+    "localLabel": "Grad Gutenberg",
+    "enLabel": "Gutenberk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Gutenberg",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18718842",
+    "lat": 46.019381875,
+    "lon": 15.268532044,
+    "srLabel": null,
+    "localLabel": "Grad Boštanj (Sawenstein)",
+    "enLabel": "Boštanj Castle (Sawenstein)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Bo%C5%A1tanj_(Sawenstein)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q6649459",
+    "lat": 46.224531921,
+    "lon": 14.611666673,
+    "srLabel": null,
+    "localLabel": "Mali grad, Kamnik",
+    "enLabel": "Little Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Little_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Mali_grad,_Kamnik",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q60352218",
+    "lat": 46.230935124,
+    "lon": 15.083064221,
+    "srLabel": null,
+    "localLabel": "Grad Libenštajn",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Liben%C5%A1tajn",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q60353002",
+    "lat": 46.593471807,
+    "lon": 15.043133946,
+    "srLabel": null,
+    "localLabel": "Grad Pukštajn",
+    "enLabel": "Puchenstein Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Puk%C5%A1tajn",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1013067",
+    "lat": 45.738234745,
+    "lon": 15.203791534,
+    "srLabel": null,
+    "localLabel": "Grad Mehovo",
+    "enLabel": "Mehovo Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Mehovo",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q694090",
+    "lat": 46.276380167,
+    "lon": 15.005251391,
+    "srLabel": null,
+    "localLabel": "Grad Žovnek",
+    "enLabel": "Žovnek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/%C5%BDovnek_Castle",
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%BDovnek",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1010739",
+    "lat": 45.78064575,
+    "lon": 15.011343103,
+    "srLabel": null,
+    "localLabel": "Grad Stara Soteska",
+    "enLabel": "Old Soteska Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Stara_Soteska",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q60349621",
+    "lat": 46.290633812,
+    "lon": 15.684296362,
+    "srLabel": null,
+    "localLabel": "Grad Štatenberg",
+    "enLabel": "Štatenberg Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_%C5%A0tatenberg",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q52831505",
+    "lat": 46.3765838,
+    "lon": 15.293046894,
+    "srLabel": null,
+    "localLabel": "Grad Vitanje",
+    "enLabel": "Vitanje Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Vitanje_(stari_grad)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q60354407",
+    "lat": 46.258460795,
+    "lon": 14.974783075,
+    "srLabel": null,
+    "localLabel": "Grad Stopnik",
+    "enLabel": "Stopnik Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Stopnik",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q43736354",
+    "lat": 46.13961111,
+    "lon": 15.09494444,
+    "srLabel": null,
+    "localLabel": "Grad Freudeneck",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://sl.wikipedia.org/wiki/Grad_Freudeneck",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  }
+]
