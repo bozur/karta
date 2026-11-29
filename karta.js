@@ -806,6 +806,7 @@ $(document).ready(function () {
     window.onEachFeature = function (feature, layer) {
         // Use global window.tabela if available to ensure sync with teme.js, otherwise fallback to local closure
         var currentTabela = (typeof window.tabela !== 'undefined' && window.tabela !== null) ? window.tabela : tabela;
+        var popupHtml = null;
 
         // does this feature have a property named popupContent?
         if (feature.properties && feature.properties.v) {
@@ -817,7 +818,67 @@ $(document).ready(function () {
                 popupLabel = window.themeOptionsCache[currentTabela][1][feature.properties.v] || feature.properties.v;
             }
 
-            layer.bindPopup('<a href="#" class="detalji" pointinfo="' + feature.properties.id + '"><i class="bi bi-book"></i></a> ' + popupLabel);
+            popupHtml = '<a href="#" class="detalji" pointinfo="' + feature.properties.id + '"><i class="bi bi-book"></i></a> ' + popupLabel;
+            layer.bindPopup(popupHtml);
+        }
+
+        // Auto-show a centroid pin icon when a Polygon/MultiPolygon is too small on screen (< 36px),
+        // and automatically hide it as soon as the user zooms in enough to see the polygon clearly.
+        var geomType = feature && feature.geometry && feature.geometry.type;
+        if ((geomType === 'Polygon' || geomType === 'MultiPolygon') &&
+            String(currentTabela) !== '6' &&
+            feature.properties && feature.properties.r !== undefined && feature.properties.r !== null &&
+            typeof window.createIcon === 'function' &&
+            typeof layer.getBounds === 'function') {
+
+            var helperMarker = null;
+            var SMALL_POLY_PX = 36;
+
+            var updateSmallPolygonMarker = function () {
+                if (!karta || !karta.hasLayer(layer)) {
+                    if (helperMarker && karta && karta.hasLayer(helperMarker)) {
+                        karta.removeLayer(helperMarker);
+                    }
+                    return;
+                }
+                var bounds = layer.getBounds();
+                if (!bounds || !bounds.isValid()) return;
+                var nw = karta.latLngToContainerPoint(bounds.getNorthWest());
+                var se = karta.latLngToContainerPoint(bounds.getSouthEast());
+                var maxDimPx = Math.max(Math.abs(se.x - nw.x), Math.abs(se.y - nw.y));
+
+                if (maxDimPx < SMALL_POLY_PX) {
+                    if (!helperMarker) {
+                        helperMarker = L.marker(bounds.getCenter(), {
+                            icon: window.createIcon(feature.properties.r, currentTabela)
+                        });
+                        if (popupHtml) {
+                            helperMarker.bindPopup(popupHtml);
+                        }
+                    }
+                    if (!karta.hasLayer(helperMarker)) {
+                        helperMarker.addTo(karta);
+                    }
+                } else {
+                    if (helperMarker && karta.hasLayer(helperMarker)) {
+                        karta.removeLayer(helperMarker);
+                    }
+                }
+            };
+
+            layer.on('add', function () {
+                // Defer slightly so Leaflet finishes fitting bounds on initial load
+                setTimeout(updateSmallPolygonMarker, 50);
+                karta.on('zoomend', updateSmallPolygonMarker);
+            });
+
+            layer.on('remove', function () {
+                karta.off('zoomend', updateSmallPolygonMarker);
+                if (helperMarker && karta && karta.hasLayer(helperMarker)) {
+                    karta.removeLayer(helperMarker);
+                }
+                helperMarker = null;
+            });
         }
     }
 
