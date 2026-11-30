@@ -107,8 +107,15 @@ $(document).ready(function () {
     // Check authentication immediately
     $.get('api/check-auth')
         .done(function (data) {
+            window.currentUserIsOwner = Boolean(data.is_owner);
+            window.currentUserEditorTemaIds = Array.isArray(data.editor_tema_ids)
+                ? data.editor_tema_ids.map(Number)
+                : [];
             if (data.is_admin) {
                 $('#urednik_tab_icon').show();
+            }
+            if (typeof window.applyUrednikRoleVisibility === 'function') {
+                window.applyUrednikRoleVisibility();
             }
             if (data.user) {
                 window.currentUserId = data.user.id;

@@ -307,6 +307,161 @@ app.use(session({
 
 
 
+// ============================================
+// Role & Per-Theme Permission System (Cached)
+// ============================================
+const USER_PERMS_CACHE_TTL_MS = 120 * 1000; // 2 minutes safety TTL; invalidated immediately on admin update
+const userPermissionsCache = new Map();
+let permissionSchemaReadyPromise = null;
+
+function isOwnerValue(val) {
+    return val === 1 || val === '1' || val === true || val === 'vlasnik';
+}
+
+function ensurePermissionSchema(pool) {
+    if (!permissionSchemaReadyPromise) {
+        permissionSchemaReadyPromise = (async () => {
+            await pool.request().query(`
+                CREATE TABLE IF NOT EXISTS korisnik_tema_prava (
+                    korisnik_id INTEGER NOT NULL,
+                    tema_id INTEGER NOT NULL,
+                    nivo VARCHAR(20) NOT NULL CHECK (nivo IN ('direktan_unos', 'urednik')),
+                    PRIMARY KEY (korisnik_id, tema_id)
+                )
+            `);
+            await pool.request().query(`
+                CREATE INDEX IF NOT EXISTS idx_ktp_korisnik ON korisnik_tema_prava (korisnik_id)
+            `);
+            await pool.request().query(`
+                ALTER TABLE dogadjaji ADD COLUMN IF NOT EXISTS odobrio INTEGER
+            `);
+            await pool.request().query(`
+                ALTER TABLE dogadjaji ADD COLUMN IF NOT EXISTS odobrio_vrijeme TIMESTAMP WITH TIME ZONE
+            `);
+            await pool.request().query(`
+                ALTER TABLE zapisi ADD COLUMN IF NOT EXISTS odobrio INTEGER
+            `);
+            await pool.request().query(`
+                ALTER TABLE zapisi ADD COLUMN IF NOT EXISTS odobrio_vrijeme TIMESTAMP WITH TIME ZONE
+            `);
+        })().catch(err => {
+            permissionSchemaReadyPromise = null;
+            throw err;
+        });
+    }
+    return permissionSchemaReadyPromise;
+}
+
+function invalidateUserPermissions(userId) {
+    if (userId !== undefined && userId !== null) {
+        userPermissionsCache.delete(Number(userId));
+    }
+}
+
+async function getUserPermissions(userId, existingPool) {
+    const uid = Number(userId);
+    if (!Number.isInteger(uid) || uid <= 0) {
+        return null;
+    }
+
+    const now = Date.now();
+    const cached = userPermissionsCache.get(uid);
+    if (cached && cached.expiresAt > now) {
+        return cached.perms;
+    }
+
+    const pool = existingPool || await poolPromise;
+    await ensurePermissionSchema(pool);
+
+    const [userRes, pravaRes] = await Promise.all([
+        pool.request()
+            .input('id', sql.Int, uid)
+            .query('SELECT urednik, moze_ucitati, blokiran, zabranjen FROM korisnik WHERE id = @id'),
+        pool.request()
+            .input('id', sql.Int, uid)
+            .query('SELECT tema_id, nivo FROM korisnik_tema_prava WHERE korisnik_id = @id')
+    ]);
+
+    if (userRes.recordset.length === 0) {
+        return null;
+    }
+
+    const row = userRes.recordset[0];
+    const isBlocked = row.blokiran === 1 || row.blokiran === true || row.zabranjen === 1 || row.zabranjen === true;
+    const isOwner = !isBlocked && isOwnerValue(row.urednik);
+    const globalAutoApprove = !isBlocked && (row.moze_ucitati === 1 || row.moze_ucitati === true);
+
+    const editorTemaSet = new Set();
+    const autoApproveTemaSet = new Set();
+
+    if (!isBlocked) {
+        for (const p of (pravaRes.recordset || [])) {
+            const tid = Number(p.tema_id);
+            if (!Number.isInteger(tid)) continue;
+            if (p.nivo === 'urednik') {
+                editorTemaSet.add(tid);
+                autoApproveTemaSet.add(tid);
+            } else if (p.nivo === 'direktan_unos') {
+                autoApproveTemaSet.add(tid);
+            }
+        }
+    }
+
+    const editorTemaIds = Array.from(editorTemaSet);
+    const autoApproveTemaIds = Array.from(autoApproveTemaSet);
+
+    const perms = {
+        userId: uid,
+        isBlocked,
+        isOwner,
+        globalAutoApprove,
+        editorTemaIds,
+        autoApproveTemaIds,
+        canAccessUrednikTab: !isBlocked && (isOwner || editorTemaIds.length > 0),
+        canModerateTema: (temaId) => !isBlocked && (isOwner || editorTemaSet.has(Number(temaId))),
+        canAutoApproveTema: (temaId) => !isBlocked && (isOwner || globalAutoApprove || autoApproveTemaSet.has(Number(temaId))),
+        canAutoApproveDogadjaj: !isBlocked && (isOwner || globalAutoApprove || autoApproveTemaSet.size > 0),
+        canAutoApproveZapis: !isBlocked && (isOwner || globalAutoApprove)
+    };
+
+    userPermissionsCache.set(uid, { perms, expiresAt: now + USER_PERMS_CACHE_TTL_MS });
+    return perms;
+}
+
+async function requireOwner(req, res) {
+    if (!req.session || !req.session.user) {
+        res.status(401).json({ error: 'Морате бити пријављени' });
+        return null;
+    }
+    const perms = await getUserPermissions(req.session.user.id);
+    if (!perms || perms.isBlocked) {
+        res.status(403).json({ error: 'Ваш налог је блокиран' });
+        return null;
+    }
+    if (!perms.isOwner) {
+        res.status(403).json({ error: 'Немате дозволу' });
+        return null;
+    }
+    return perms;
+}
+
+async function requireUrednikAccess(req, res) {
+    if (!req.session || !req.session.user) {
+        res.status(401).json({ error: 'Морате бити пријављени' });
+        return null;
+    }
+    const perms = await getUserPermissions(req.session.user.id);
+    if (!perms || perms.isBlocked) {
+        res.status(403).json({ error: 'Ваш налог је блокиран' });
+        return null;
+    }
+    if (!perms.canAccessUrednikTab) {
+        res.status(403).json({ error: 'Немате дозволу' });
+        return null;
+    }
+    return perms;
+}
+
 // API Routes
 
 // Email helper function using Resend API
@@ -1101,7 +1256,11 @@ app.post('/api/comments', async (req, res) => {
         profile_picture_url = req.session.user.slika_url || 'https://viima-app.s3.amazonaws.com/media/public/defaults/user-icon.png';
     }
 
-    const created_by_admin = (req.session.user.admin || req.session.user.urednik) ? true : false;
+    const commentPerms = await getUserPermissions(req.session.user.id);
+    if (!commentPerms || commentPerms.isBlocked) {
+        return res.status(403).json({ error: 'Ваш налог је блокиран' });
+    }
+    const created_by_admin = commentPerms.isOwner;
 
     // Validate target
     if (!table || !id) {
@@ -1217,8 +1376,13 @@ app.delete('/api/comments/:id', async (req, res) => {
 
         if (check.recordset.length === 0) return res.status(404).json({ error: "Comment not found" });
 
+        const commentPerms = await getUserPermissions(req.session.user.id, pool);
+        if (!commentPerms || commentPerms.isBlocked) {
+            return res.status(403).json({ error: 'Ваш налог је блокиран' });
+        }
+
         const isOwner = check.recordset[0].creator === req.session.user.id;
-        const isAdmin = req.session.user.admin || req.session.user.urednik;
+        const isAdmin = commentPerms.isOwner;
 
         if (!isOwner && !isAdmin) {
             return res.status(403).json({ error: "Not authorized" });
@@ -1563,12 +1727,13 @@ app.post('/api/teme/insert', async (req, res) => {
             return res.status(403).json({ error: 'Тема је тренутно закључана!' });
         }
 
-        // Fetch user permission
-        const userCheck = await pool.request()
-            .input('userId', sql.Int, userId)
-            .query('SELECT moze_ucitati FROM korisnik WHERE id = @userId');
+        // Fetch cached user permissions (includes blocked check and per-theme/global auto-approve)
+        const perms = await getUserPermissions(userId, pool);
+        if (!perms || perms.isBlocked) {
+            return res.status(403).json({ error: 'Ваш налог је блокиран' });
+        }
 
-        const mozeUcitati = userCheck.recordset[0]?.moze_ucitati === 1 || userCheck.recordset[0]?.moze_ucitati === true;
+        const mozeUcitati = perms.canAutoApproveTema(temaId);
         const stanje = mozeUcitati ? '1' : '0';
         const message = mozeUcitati ? 'подаци су учитани' : 'подаци чекају на одобрење';
 
@@ -1645,15 +1810,16 @@ app.post('/api/teme/insert', async (req, res) => {
             // stanje defaults to '0'
 
             request.input('stanje', sql.NVarChar, stanje);
+            request.input('odobrio', sql.Int, mozeUcitati ? userId : null);
             request.input('tacke', sql.NVarChar, JSON.stringify(coords));
             request.input('tacke0', sql.NVarChar, type === 'POINT' ? 'Point' : (type === 'LINESTRING' ? 'LineString' : 'Polygon'));
 
             // Note: We use query with specific parameter for WKT injection
             const query = `
                 INSERT INTO ${tableName} 
-                (vrsta, podvrsta, razred, prostorno, tp, vrijeme0, vrijeme1, tv, opis, izvor, dodao, dodao_vrijeme, zapis, stanje, tacke, tacke0)
+                (vrsta, podvrsta, razred, prostorno, tp, vrijeme0, vrijeme1, tv, opis, izvor, dodao, dodao_vrijeme, odobrio, odobrio_vrijeme, zapis, stanje, tacke, tacke0)
                 VALUES 
-                (@vrsta, @podvrsta, @razred, ST_GeomFromText('${wkt}', 4326), @tp, @vrijeme0, @vrijeme1, @tv, @opis, @izvor, @dodao, GETUTCDATE(), @zapis, @stanje, @tacke, @tacke0)
+                (@vrsta, @podvrsta, @razred, ST_GeomFromText('${wkt}', 4326), @tp, @vrijeme0, @vrijeme1, @tv, @opis, @izvor, @dodao, GETUTCDATE(), @odobrio, ${mozeUcitati ? 'GETUTCDATE()' : 'NULL'}, @zapis, @stanje, @tacke, @tacke0)
             `;
             await request.query(query);
         }
@@ -1675,9 +1841,8 @@ app.post('/api/teme/insert', async (req, res) => {
 // PUT /api/urednik/stavke/:tabela/:id (Update theme record)
 app.put('/api/urednik/stavke/:tabela/:id', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != "1")) {
-            return res.status(401).json({ error: 'Нисте овлашћени' });
-        }
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
 
         const { tabela, id } = req.params;
         const { vrsta, podvrsta, razred, prostorno, vremenski, vrijeme0, vrijeme1, opis, izvor, zapis } = req.body;
@@ -1685,6 +1850,10 @@ app.put('/api/urednik/stavke/:tabela/:id', async (req, res) => {
 
         if (!/^\d+$/.test(tabela) || !/^\d+$/.test(id)) {
             return res.status(400).json({ error: "Invalid parameters" });
+        }
+
+        if (!perms.canModerateTema(tabela)) {
+            return res.status(403).json({ error: 'Немате дозволу за ову тему' });
         }
 
         const tableName = `Table_${tabela}`;
@@ -1732,14 +1901,17 @@ app.put('/api/urednik/stavke/:tabela/:id', async (req, res) => {
 // DELETE /api/urednik/stavke/:tabela/:id (Delete theme record)
 app.delete('/api/urednik/stavke/:tabela/:id', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != "1")) {
-            return res.status(401).json({ error: 'Нисте овлашћени' });
-        }
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
 
         const { tabela, id } = req.params;
 
         if (!/^\d+$/.test(tabela) || !/^\d+$/.test(id)) {
             return res.status(400).json({ error: "Invalid parameters" });
+        }
+
+        if (!perms.canModerateTema(tabela)) {
+            return res.status(403).json({ error: 'Немате дозволу за ову тему' });
         }
 
         const tableName = `Table_${tabela}`;
@@ -1758,9 +1930,8 @@ app.delete('/api/urednik/stavke/:tabela/:id', async (req, res) => {
 // GET /api/urednik/all-zapisi (List all zapisi for dropdowns)
 app.get('/api/urednik/all-zapisi', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != "1")) {
-            return res.status(401).json({ error: 'Нисте овлашћени' });
-        }
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
         const pool = await poolPromise;
         const result = await pool.request().query('SELECT id, naziv, tema_id FROM zapisi ORDER BY naziv');
         res.set('Cache-Control', 'no-store');
@@ -1795,13 +1966,15 @@ app.post('/api/zapisi/upload', uploadLimiter, handleZapisUpload, async (req, res
             if (req.file) fs.unlinkSync(req.file.path);
             return res.status(401).json({ error: 'Морате бити пријављени' });
         }
-        // 2. User approval check
+        // 2. User approval check (cached)
         const pool = await poolPromise;
-        const userCheck = await pool.request()
-            .input('id', sql.Int, req.session.user.id)
-            .query('SELECT moze_ucitati FROM korisnik WHERE id = @id');
+        const perms = await getUserPermissions(req.session.user.id, pool);
+        if (!perms || perms.isBlocked) {
+            if (req.file) fs.unlinkSync(req.file.path);
+            return res.status(403).json({ error: 'Ваш налог је блокиран' });
+        }
 
-        const mozeUcitati = userCheck.recordset[0]?.moze_ucitati === 1 || userCheck.recordset[0]?.moze_ucitati === true;
+        const mozeUcitati = perms.canAutoApproveZapis;
         const stanje = mozeUcitati ? '1' : '0';
         const message = mozeUcitati ? 'подаци су учитани' : 'подаци чекају на одобрење';
         // 3. File presence check
@@ -1867,9 +2040,10 @@ app.post('/api/zapisi/upload', uploadLimiter, handleZapisUpload, async (req, res
             .input('file_type', sql.NVarChar, path.extname(req.file.originalname).substring(1))
             .input('file_size', sql.Int, req.file.size)
             .input('stanje', sql.NVarChar, stanje)
+            .input('odobrio', sql.Int, mozeUcitati ? korisnik_id : null)
             .query(`
-                INSERT INTO zapisi (naziv, opis, tema_id, korisnik_id, tagovi, file_path, file_type, file_size, stanje, created_at)
-                VALUES (@naziv, @opis, @tema_id, @korisnik_id, @tagovi, @file_path, @file_type, @file_size, @stanje, CURRENT_TIMESTAMP)
+                INSERT INTO zapisi (naziv, opis, tema_id, korisnik_id, tagovi, file_path, file_type, file_size, stanje, odobrio, odobrio_vrijeme, created_at)
+                VALUES (@naziv, @opis, @tema_id, @korisnik_id, @tagovi, @file_path, @file_type, @file_size, @stanje, @odobrio, ${mozeUcitati ? 'CURRENT_TIMESTAMP' : 'NULL'}, CURRENT_TIMESTAMP)
                 RETURNING id
             `);
 
@@ -1975,9 +2149,10 @@ app.get('/api/zapisi/:id', async (req, res) => {
         }
         const record = result.recordset[0];
 
-        // Check visibility: only editors can see/download unapproved records
-        const isUrednik = req.session.user && (req.session.user.urednik == 1 || req.session.user.urednik == '1');
-        if (record.stanje !== '1' && !isUrednik) {
+        // Check visibility: only owner can see/download unapproved records
+        const perms = req.session.user ? await getUserPermissions(req.session.user.id, pool) : null;
+        const isOwner = !!(perms && perms.isOwner);
+        if (record.stanje !== '1' && !isOwner) {
             return res.status(403).json({ error: 'Запис још није одобрен' });
         }
 
@@ -2010,18 +2185,14 @@ app.post('/api/dogadjaji/insert', async (req, res) => {
         console.log('User ID:', korisnik_id);
         console.log('Request body:', JSON.stringify(req.body, null, 2));
 
-        // 1.5 Check if user has permission to insert (moze_ucitati = 1)
+        // 1.5 Check cached user permissions (owner, global auto-approve, or any per-theme auto-approve/editor)
         const pool = await poolPromise;
-        const permissionCheck = await pool.request()
-            .input('korisnik_id', sql.Int, korisnik_id)
-            .query('SELECT moze_ucitati FROM korisnik WHERE id = @korisnik_id');
+        const perms = await getUserPermissions(korisnik_id, pool);
+        if (!perms || perms.isBlocked) {
+            return res.status(403).json({ error: 'Ваш налог је блокиран' });
+        }
 
-        console.log('Permission check result:', permissionCheck.recordset[0]);
-        const rawMozeUcitati = permissionCheck.recordset[0]?.moze_ucitati;
-        console.log('moze_ucitati value:', rawMozeUcitati, 'type:', typeof rawMozeUcitati);
-
-        // Handle both bit (true/false) and int (1/0) types
-        const mozeUcitati = rawMozeUcitati === 1 || rawMozeUcitati === true;
+        const mozeUcitati = perms.canAutoApproveDogadjaj;
         const stanje = mozeUcitati ? '1' : '0';
         const message = mozeUcitati ? 'подаци су учитани' : 'подаци чекају на одобрење';
 
@@ -2080,11 +2251,12 @@ app.post('/api/dogadjaji/insert', async (req, res) => {
         request.input('zapis', sql.Int, parsedZapis);
         request.input('koordinate', sql.NVarChar, koordinate || null);
         request.input('stanje', sql.NVarChar, stanje);
+        request.input('odobrio', sql.Int, mozeUcitati ? korisnik_id : null);
 
         console.log('Executing SQL insert...');
         await request.query(`
-            INSERT INTO dogadjaji(opis, pocetak, kraj, izvor, korisnik_id, zapis, koordinate, stanje, unos)
-            VALUES(@opis, @pocetak, @kraj, @izvor, @korisnik_id, @zapis, @koordinate, @stanje, GETUTCDATE())
+            INSERT INTO dogadjaji(opis, pocetak, kraj, izvor, korisnik_id, zapis, koordinate, stanje, odobrio, odobrio_vrijeme, unos)
+            VALUES(@opis, @pocetak, @kraj, @izvor, @korisnik_id, @zapis, @koordinate, @stanje, @odobrio, ${mozeUcitati ? 'GETUTCDATE()' : 'NULL'}, GETUTCDATE())
                     `);
         // Update user counter for dogadjaji
         await pool.request()
@@ -2207,17 +2379,27 @@ app.post('/api/dogadjaji/search', async (req, res) => {
 // Authentication Routes
 
 // POST /api/login
-// POST /api/login
+// GET /api/check-auth
 app.get('/api/check-auth', async (req, res) => {
     console.log(`Checking auth for session: ${req.sessionID}`);
     if (req.session.user) {
         console.log(`User found in session: ${req.session.user.id}`);
+        let perms = null;
         try {
-            // Fetch latest profile picture URL and intro video status needed for global UI
+            // Fetch latest profile picture URL, intro video status, and cached permissions
             const pool = await poolPromise;
-            const result = await pool.request()
-                .input('id', sql.Int, req.session.user.id)
-                .query('SELECT slika_url, COALESCE(vidio_uvod, FALSE) AS vidio_uvod FROM korisnik WHERE id = @id');
+            const [result, loadedPerms] = await Promise.all([
+                pool.request()
+                    .input('id', sql.Int, req.session.user.id)
+                    .query('SELECT slika_url, COALESCE(vidio_uvod, FALSE) AS vidio_uvod FROM korisnik WHERE id = @id'),
+                getUserPermissions(req.session.user.id, pool)
+            ]);
+            perms = loadedPerms;
+
+            if (perms && perms.isBlocked) {
+                req.session.destroy(() => {});
+                return res.status(403).json({ error: 'Ваш налог је блокиран' });
+            }
 
             if (result.recordset.length > 0) {
                 req.session.user.slika_url = result.recordset[0].slika_url;
@@ -2227,10 +2409,16 @@ app.get('/api/check-auth', async (req, res) => {
             console.error('Error fetching latest user details in check-auth:', err);
         }
 
+        const isOwner = perms ? perms.isOwner : isOwnerValue(req.session.user.urednik);
+        const editorTemaIds = perms ? perms.editorTemaIds : [];
+        const canAccessUrednik = perms ? perms.canAccessUrednikTab : isOwner;
+
         console.log(`✓ Auth check successful for user: ${req.session.user.id}`);
         res.json({
             user: req.session.user,
-            is_admin: req.session.user.urednik == 1 || req.session.user.urednik == "1"
+            is_admin: canAccessUrednik,
+            is_owner: isOwner,
+            editor_tema_ids: editorTemaIds
         });
     } else {
         console.log('⚠ Auth check: No user session found');
@@ -3051,15 +3239,8 @@ app.post('/api/logout', (req, res) => {
 // GET /api/urednik/zapisi/pending - Fetch pending zapisi (stanje='0')
 app.get('/api/urednik/zapisi/pending', async (req, res) => {
     try {
-        // 1. Authentication check
-        if (!req.session.user) {
-            return res.status(401).json({ error: 'Морате бити пријављени' });
-        }
-
-        // 2. Admin check
-        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const pool = await poolPromise;
         const result = await pool.request().query(`
@@ -3093,24 +3274,18 @@ app.get('/api/urednik/zapisi/pending', async (req, res) => {
 // POST /api/urednik/zapisi/process - Approve and/or delete zapisi
 app.post('/api/urednik/zapisi/process', async (req, res) => {
     try {
-        // 1. Authentication check
-        if (!req.session.user) {
-            return res.status(401).json({ error: 'Морате бити пријављени' });
-        }
-
-        // 2. Admin check
-        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const perms = await requireOwner(req, res);
+        if (!perms) return;
 
         const { approve, delete: deleteIds } = req.body;
         const pool = await poolPromise;
         let approvedCount = 0;
         let deletedCount = 0;
 
-        // 3. Approve records (set stanje='1')
+        // 3. Approve records (set stanje='1', odobrio, odobrio_vrijeme)
         if (approve && approve.length > 0) {
             const approveRequest = pool.request();
+            approveRequest.input('odobrio', sql.Int, req.session.user.id);
             const placeholders = approve.map((_, i) => `@id${i}`).join(',');
             approve.forEach((id, i) => {
                 approveRequest.input(`id${i}`, sql.Int, id);
@@ -3118,7 +3293,7 @@ app.post('/api/urednik/zapisi/process', async (req, res) => {
 
             const approveResult = await approveRequest.query(`
                 UPDATE zapisi 
-                SET stanje = '1' 
+                SET stanje = '1', odobrio = @odobrio, odobrio_vrijeme = CURRENT_TIMESTAMP 
                 WHERE id IN (${placeholders}) AND stanje = '0'
             `);
             approvedCount = approveResult.rowsAffected[0];
@@ -3180,15 +3355,8 @@ app.post('/api/urednik/zapisi/process', async (req, res) => {
 // GET /api/urednik/dogadjaji/pending - Fetch pending dogadjaji (stanje='0')
 app.get('/api/urednik/dogadjaji/pending', async (req, res) => {
     try {
-        // 1. Authentication check
-        if (!req.session.user) {
-            return res.status(401).json({ error: 'Морате бити пријављени' });
-        }
-
-        // 2. Admin check
-        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const pool = await poolPromise;
         const result = await pool.request().query(`
@@ -3222,24 +3390,18 @@ app.get('/api/urednik/dogadjaji/pending', async (req, res) => {
 // POST /api/urednik/dogadjaji/process - Approve and/or delete dogadjaji
 app.post('/api/urednik/dogadjaji/process', async (req, res) => {
     try {
-        // 1. Authentication check
-        if (!req.session.user) {
-            return res.status(401).json({ error: 'Морате бити пријављени' });
-        }
-
-        // 2. Admin check
-        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const perms = await requireOwner(req, res);
+        if (!perms) return;
 
         const { approve, delete: deleteIds } = req.body;
         const pool = await poolPromise;
         let approvedCount = 0;
         let deletedCount = 0;
 
-        // 3. Approve records (set stanje='1')
+        // 3. Approve records (set stanje='1', odobrio, odobrio_vrijeme)
         if (approve && approve.length > 0) {
             const approveRequest = pool.request();
+            approveRequest.input('odobrio', sql.Int, req.session.user.id);
             const placeholders = approve.map((_, i) => `@id${i}`).join(',');
             approve.forEach((id, i) => {
                 approveRequest.input(`id${i}`, sql.Int, id);
@@ -3247,7 +3409,7 @@ app.post('/api/urednik/dogadjaji/process', async (req, res) => {
 
             const approveResult = await approveRequest.query(`
                 UPDATE dogadjaji 
-                SET stanje = '1' 
+                SET stanje = '1', odobrio = @odobrio, odobrio_vrijeme = CURRENT_TIMESTAMP 
                 WHERE id IN (${placeholders}) AND stanje = '0'
             `);
             approvedCount = approveResult.rowsAffected[0];
@@ -3286,9 +3448,8 @@ app.post('/api/urednik/dogadjaji/process', async (req, res) => {
 // POST /api/urednik/zapisi/search - Search all zapisi (approved and pending)
 app.post('/api/urednik/zapisi/search', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { id, naziv, tema_id, korisnik, opis, tagovi, stanje } = req.body;
         const pool = await poolPromise;
@@ -3349,9 +3510,8 @@ app.post('/api/urednik/zapisi/search', async (req, res) => {
 // GET /api/urednik/zapisi/:id - Get single zapis details
 app.get('/api/urednik/zapisi/:id', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { id } = req.params;
         if (!/^\d+$/.test(id)) {
@@ -3385,9 +3545,8 @@ app.get('/api/urednik/zapisi/:id', async (req, res) => {
 // PUT /api/urednik/zapisi/:id - Edit zapis metadata
 app.put('/api/urednik/zapisi/:id', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { id } = req.params;
         if (!/^\d+$/.test(id)) {
@@ -3457,9 +3616,8 @@ app.put('/api/urednik/zapisi/:id', async (req, res) => {
 // DELETE /api/urednik/zapisi/:id - Delete zapis and its file
 app.delete('/api/urednik/zapisi/:id', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { id } = req.params;
         if (!/^\d+$/.test(id)) {
@@ -3512,9 +3670,8 @@ app.delete('/api/urednik/zapisi/:id', async (req, res) => {
 // POST /api/urednik/dogadjaji/search - Search all dogadjaji (approved and pending)
 app.post('/api/urednik/dogadjaji/search', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { id, opis, pocetak, kraj, izvor, korisnik, prostorno, vremenski, stanje } = req.body;
         const pool = await poolPromise;
@@ -3610,9 +3767,8 @@ app.post('/api/urednik/dogadjaji/search', async (req, res) => {
 // GET /api/urednik/dogadjaji/:id - Get single dogadjaj details
 app.get('/api/urednik/dogadjaji/:id', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { id } = req.params;
         if (!/^\d+$/.test(id)) {
@@ -3646,9 +3802,8 @@ app.get('/api/urednik/dogadjaji/:id', async (req, res) => {
 // PUT /api/urednik/dogadjaji/:id - Edit dogadjaj
 app.put('/api/urednik/dogadjaji/:id', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { id } = req.params;
         if (!/^\d+$/.test(id)) {
@@ -3722,9 +3877,8 @@ app.put('/api/urednik/dogadjaji/:id', async (req, res) => {
 // DELETE /api/urednik/dogadjaji/:id - Delete dogadjaj
 app.delete('/api/urednik/dogadjaji/:id', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { id } = req.params;
         if (!/^\d+$/.test(id)) {
@@ -3765,13 +3919,15 @@ app.delete('/api/urednik/dogadjaji/:id', async (req, res) => {
 // GET /api/v2/urednik/stavke/pending-summary - List themes with pending counts
 app.get('/api/v2/urednik/stavke/pending-summary', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
 
         const pool = await poolPromise;
         const themesResult = await pool.request().query('SELECT id, naziv FROM teme');
-        const themes = themesResult.recordset;
+        const allThemes = themesResult.recordset || [];
+        const themes = perms.isOwner
+            ? allThemes
+            : allThemes.filter(t => perms.canModerateTema(t.id));
         const summary = [];
 
         for (const theme of themes) {
@@ -3804,13 +3960,16 @@ app.get('/api/v2/urednik/stavke/pending-summary', async (req, res) => {
 // GET /api/v2/urednik/stavke/pending/:tema_id - Detailed pending items for a theme
 app.get('/api/v2/urednik/stavke/pending/:tema_id', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
 
         const { tema_id } = req.params;
         if (!/^\d+$/.test(tema_id)) {
             return res.status(400).json({ error: 'Неисправан ID теме' });
+        }
+
+        if (!perms.canModerateTema(tema_id)) {
+            return res.status(403).json({ error: 'Немате дозволу за ову тему' });
         }
 
         const tableName = `Table_${tema_id}`;
@@ -3889,13 +4048,16 @@ app.get('/api/v2/urednik/stavke/pending/:tema_id', async (req, res) => {
 // POST /api/v2/urednik/stavke/process - Bulk approve/delete stavke
 app.post('/api/v2/urednik/stavke/process', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
 
         const { tema_id, approve, delete: deleteIds } = req.body;
         if (!/^\d+$/.test(tema_id)) {
             return res.status(400).json({ error: 'Неисправан ID теме' });
+        }
+
+        if (!perms.canModerateTema(tema_id)) {
+            return res.status(403).json({ error: 'Немате дозволу за ову тему' });
         }
 
         const tableName = `Table_${tema_id}`;
@@ -3905,9 +4067,10 @@ app.post('/api/v2/urednik/stavke/process', async (req, res) => {
 
         if (approve && approve.length > 0) {
             const request = pool.request();
+            request.input('odobrio', sql.Int, req.session.user.id);
             const placeholders = approve.map((_, i) => `@id${i}`).join(',');
             approve.forEach((id, i) => request.input(`id${i}`, sql.Int, id));
-            const result = await request.query(`UPDATE ${tableName} SET stanje = '1' WHERE ID IN (${placeholders}) AND stanje = '0'`);
+            const result = await request.query(`UPDATE ${tableName} SET stanje = '1', odobrio = @odobrio, odobrio_vrijeme = GETUTCDATE() WHERE ID IN (${placeholders}) AND stanje = '0'`);
             approvedCount = result.rowsAffected[0];
         }
 
@@ -3935,12 +4098,8 @@ app.post('/api/v2/urednik/stavke/process', async (req, res) => {
 app.post('/api/novosti', async (req, res) => {
     try {
         // 1. Authentication & editor check
-        if (!req.session.user) {
-            return res.status(401).json({ error: 'Морате бити пријављени' });
-        }
-        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
-            return res.status(403).json({ error: 'Забрањен приступ. Потребне су уредничке привилегије.' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { opis, vaznost, posalji_epostom } = req.body;
         const korisnik_id = req.session.user.id;
@@ -4025,12 +4184,8 @@ app.post('/api/novosti', async (req, res) => {
 // PUT /api/novosti/:id/vaznost (Update importance of an existing news item)
 app.put('/api/novosti/:id/vaznost', async (req, res) => {
     try {
-        if (!req.session.user) {
-            return res.status(401).json({ error: 'Морате бити пријављени' });
-        }
-        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
-            return res.status(403).json({ error: 'Забрањен приступ. Потребне су уредничке привилегије.' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const id = parseInt(req.params.id, 10);
         const parsedVaznost = parseInt(req.body.vaznost, 10);
@@ -4065,12 +4220,8 @@ app.put('/api/novosti/:id/vaznost', async (req, res) => {
 // PUT /api/novosti/:id (Edit opis, vrijeme, vaznost of an existing news item)
 app.put('/api/novosti/:id', async (req, res) => {
     try {
-        if (!req.session.user) {
-            return res.status(401).json({ error: 'Морате бити пријављени' });
-        }
-        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
-            return res.status(403).json({ error: 'Забрањен приступ. Потребне су уредничке привилегије.' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const id = parseInt(req.params.id, 10);
         if (!Number.isInteger(id) || id <= 0) {
@@ -4137,12 +4288,8 @@ app.put('/api/novosti/:id', async (req, res) => {
 // DELETE /api/novosti/:id (Delete an existing news item)
 app.delete('/api/novosti/:id', async (req, res) => {
     try {
-        if (!req.session.user) {
-            return res.status(401).json({ error: 'Морате бити пријављени' });
-        }
-        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
-            return res.status(403).json({ error: 'Забрањен приступ. Потребне су уредничке привилегије.' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const id = parseInt(req.params.id, 10);
         if (!Number.isInteger(id) || id <= 0) {
@@ -4251,9 +4398,8 @@ app.get('/api/opste/stats', async (req, res) => {
 // GET /api/urednik/users/search - Search users by username or email
 app.get('/api/urednik/users/search', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const perms = await requireOwner(req, res);
+        if (!perms) return;
 
         const { q } = req.query;
         if (!q || q.length < 2) {
@@ -4261,39 +4407,66 @@ app.get('/api/urednik/users/search', async (req, res) => {
         }
 
         const pool = await poolPromise;
+        await ensurePermissionSchema(pool);
         const result = await pool.request()
             .input('search', sql.NVarChar, `%${q}%`)
-            .query('SELECT id, korisnik, eposta FROM korisnik WHERE korisnik LIKE @search OR eposta LIKE @search');
+            .query(`
+                SELECT k.id, k.korisnik, k.eposta, k.urednik, k.moze_ucitati, k.blokiran,
+                       (SELECT COUNT(*) FROM korisnik_tema_prava p WHERE p.korisnik_id = k.id AND p.nivo = 'urednik') AS urednik_tema_cnt,
+                       (SELECT COUNT(*) FROM korisnik_tema_prava p WHERE p.korisnik_id = k.id AND p.nivo = 'direktan_unos') AS direktan_tema_cnt
+                FROM korisnik k
+                WHERE k.korisnik LIKE @search OR k.eposta LIKE @search
+                ORDER BY k.id
+            `);
 
         res.set('Cache-Control', 'no-store');
-        res.json({ success: true, results: result.recordset });
+        res.json({
+            success: true,
+            results: (result.recordset || []).map(r => ({
+                id: r.id,
+                korisnik: r.korisnik,
+                eposta: r.eposta,
+                is_owner: isOwnerValue(r.urednik),
+                moze_ucitati: r.moze_ucitati === 1 || r.moze_ucitati === true,
+                blokiran: r.blokiran === 1 || r.blokiran === true,
+                urednik_tema_cnt: parseInt(r.urednik_tema_cnt, 10) || 0,
+                direktan_tema_cnt: parseInt(r.direktan_tema_cnt, 10) || 0
+            }))
+        });
     } catch (err) {
         console.error('Error searching users:', err);
         res.status(500).json({ error: 'Грешка при претрази корисника' });
     }
 });
 
-// GET /api/urednik/users/:id - Get detailed user info and stats
+// GET /api/urednik/users/:id - Get detailed user info, stats, and per-theme permissions
 app.get('/api/urednik/users/:id', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const perms = await requireOwner(req, res);
+        if (!perms) return;
 
         const { id } = req.params;
         const pool = await poolPromise;
+        await ensurePermissionSchema(pool);
 
-        // 1. Fetch user data including new administration fields and comment count
-        const userResult = await pool.request()
-            .input('id', sql.Int, id)
-            .query(`
-                SELECT k.id, k.ime, k.prezime, k.korisnik, k.eposta, k.slika_url, k.pristup0, k.pristup1,
-                       k.brojac_pristupa, k.brojac_stavki, k.brojac_zapisa, k.brojac_dogadjaja,
-                       (SELECT COUNT(*) FROM comments c WHERE c.creator = k.id) AS brojac_misljenja,
-                       k.moze_ucitati, k.urednik, k.blokiran, k.napomena
-                FROM korisnik k
-                WHERE k.id = @id
-            `);
+        // Fetch user data, per-theme permissions, and list of all themes in parallel
+        const [userResult, pravaResult, temeResult] = await Promise.all([
+            pool.request()
+                .input('id', sql.Int, id)
+                .query(`
+                    SELECT k.id, k.ime, k.prezime, k.korisnik, k.eposta, k.slika_url, k.pristup0, k.pristup1,
+                           k.brojac_pristupa, k.brojac_stavki, k.brojac_zapisa, k.brojac_dogadjaja,
+                           (SELECT COUNT(*) FROM comments c WHERE c.creator = k.id) AS brojac_misljenja,
+                           k.moze_ucitati, k.urednik, k.blokiran, k.napomena
+                    FROM korisnik k
+                    WHERE k.id = @id
+                `),
+            pool.request()
+                .input('id', sql.Int, id)
+                .query('SELECT tema_id, nivo FROM korisnik_tema_prava WHERE korisnik_id = @id'),
+            pool.request()
+                .query('SELECT id, naziv FROM teme ORDER BY id')
+        ]);
 
         if (userResult.recordset.length === 0) {
             return res.status(404).json({ error: 'Корисник није пронађен' });
@@ -4301,41 +4474,92 @@ app.get('/api/urednik/users/:id', async (req, res) => {
 
         const user = userResult.recordset[0];
         user.brojac_misljenja = parseInt(user.brojac_misljenja, 10) || 0;
-        res.json({ success: true, user });
+        user.is_owner = isOwnerValue(user.urednik);
+        user.tema_prava = (pravaResult.recordset || []).map(r => ({
+            tema_id: Number(r.tema_id),
+            nivo: r.nivo
+        }));
+
+        res.set('Cache-Control', 'no-store');
+        res.json({
+            success: true,
+            user,
+            teme: (temeResult.recordset || []).map(t => ({ id: Number(t.id), naziv: t.naziv }))
+        });
     } catch (err) {
         console.error('Error fetching user details:', err);
         res.status(500).json({ error: 'Грешка при добављању података о кориснику' });
     }
 });
 
-// POST /api/urednik/users/update - Update user status and permissions
+// POST /api/urednik/users/update - Update user status and per-theme permissions (Owner only)
 app.post('/api/urednik/users/update', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const perms = await requireOwner(req, res);
+        if (!perms) return;
 
-        const { id, urednik, moze_ucitati, blokiran, napomena } = req.body;
+        const { id, moze_ucitati, blokiran, napomena, tema_prava } = req.body;
+        const targetId = parseInt(id, 10);
 
-        if (!id) {
+        if (!Number.isInteger(targetId) || targetId <= 0) {
             return res.status(400).json({ error: 'Недостаје ID корисника' });
         }
 
         const pool = await poolPromise;
+        await ensurePermissionSchema(pool);
+
+        // Protect owner account from being blocked
+        const targetCheck = await pool.request()
+            .input('id', sql.Int, targetId)
+            .query('SELECT urednik FROM korisnik WHERE id = @id');
+
+        if (targetCheck.recordset.length === 0) {
+            return res.status(404).json({ error: 'Корисник није пронађен' });
+        }
+
+        const targetIsOwner = isOwnerValue(targetCheck.recordset[0].urednik);
+        if (targetIsOwner && blokiran) {
+            return res.status(400).json({ error: 'Главни уредник (власник) не може бити блокиран' });
+        }
+
         await pool.request()
-            .input('id', sql.Int, id)
-            .input('urednik', sql.Bit, urednik ? 1 : 0)
+            .input('id', sql.Int, targetId)
             .input('moze_ucitati', sql.Bit, moze_ucitati ? 1 : 0)
-            .input('blokiran', sql.Bit, blokiran ? 1 : 0)
+            .input('blokiran', sql.Bit, targetIsOwner ? 0 : (blokiran ? 1 : 0))
             .input('napomena', sql.NVarChar, napomena || null)
             .query(`
                 UPDATE korisnik 
-                SET urednik = @urednik, 
-                    moze_ucitati = @moze_ucitati, 
+                SET moze_ucitati = @moze_ucitati, 
                     blokiran = @blokiran, 
                     napomena = @napomena 
                 WHERE id = @id
             `);
+
+        // Update per-theme permissions if provided (replace cleanly)
+        if (Array.isArray(tema_prava)) {
+            await pool.request()
+                .input('korisnik_id', sql.Int, targetId)
+                .query('DELETE FROM korisnik_tema_prava WHERE korisnik_id = @korisnik_id');
+
+            for (const entry of tema_prava) {
+                const tid = parseInt(entry && entry.tema_id, 10);
+                const nivo = entry && entry.nivo;
+                if (Number.isInteger(tid) && tid > 0 && (nivo === 'direktan_unos' || nivo === 'urednik')) {
+                    await pool.request()
+                        .input('korisnik_id', sql.Int, targetId)
+                        .input('tema_id', sql.Int, tid)
+                        .input('nivo', sql.NVarChar, nivo)
+                        .query(`
+                            INSERT INTO korisnik_tema_prava (korisnik_id, tema_id, nivo)
+                            VALUES (@korisnik_id, @tema_id, @nivo)
+                            ON CONFLICT (korisnik_id, tema_id) DO UPDATE SET nivo = EXCLUDED.nivo
+                        `);
+                }
+            }
+        }
+
+        // Immediately invalidate cached permissions so changes take effect right away
+        invalidateUserPermissions(targetId);
 
         res.json({ success: true, message: 'Подаци успјешно ажурирани' });
     } catch (err) {
@@ -4419,11 +4643,30 @@ function formatBackupFilenameTimestamp(date = new Date()) {
 // GET /api/urednik/summary-counts - Pending approval counts, reported opinions count, and backup status
 app.get('/api/urednik/summary-counts', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
 
         const pool = await poolPromise;
+
+        // Fast scoped path for Theme Editors (only count pending stavke in their assigned themes)
+        if (!perms.isOwner) {
+            let pendingStavki = 0;
+            for (const tid of perms.editorTemaIds) {
+                try {
+                    const r = await pool.request().query(`SELECT COUNT(*) AS pending_cnt FROM Table_${tid} WHERE stanje = '0'`);
+                    pendingStavki += parseInt(r.recordset[0]?.pending_cnt, 10) || 0;
+                } catch (e) {
+                    // Table might not exist yet
+                }
+            }
+            res.set('Cache-Control', 'no-store');
+            return res.json({
+                success: true,
+                isOwner: false,
+                pendingStavki
+            });
+        }
+
         await Promise.all([
             ensureBekapLogTable(pool),
             ensureCommentsModerationColumn(pool)
@@ -4521,6 +4764,7 @@ app.get('/api/urednik/summary-counts', async (req, res) => {
         res.set('Cache-Control', 'no-store');
         res.json({
             success: true,
+            isOwner: true,
             pendingStavki,
             pendingDogadjaja,
             pendingZapisa,
@@ -4551,9 +4795,8 @@ app.get('/api/urednik/summary-counts', async (req, res) => {
 // GET /api/urednik/backup/database - Stream compressed JSON backup (.json.gz) of all public tables
 app.get('/api/urednik/backup/database', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const poolObj = await poolPromise;
         await ensureBekapLogTable(poolObj);
@@ -4627,9 +4870,8 @@ app.get('/api/urednik/backup/database', async (req, res) => {
 // GET /api/urednik/backup/files - Stream ZIP backup of uploads/ (delta by default, or ?mode=full)
 app.get('/api/urednik/backup/files', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const mode = req.query.mode === 'full' ? 'full' : 'delta';
         const poolObj = await poolPromise;
@@ -4712,9 +4954,8 @@ app.get('/api/urednik/backup/files', async (req, res) => {
 // POST /api/urednik/backup/mark - Record a completed backup timestamp manually
 app.post('/api/urednik/backup/mark', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const tip = req.body && req.body.tip === 'fajlovi' ? 'fajlovi' : 'baza';
         const napomena = req.body && req.body.napomena ? String(req.body.napomena).trim().slice(0, 255) : null;
@@ -4750,15 +4991,8 @@ app.post('/api/urednik/backup/mark', async (req, res) => {
 // POST /api/urednik/sync-counters - Manually trigger counter synchronization
 app.post('/api/urednik/sync-counters', async (req, res) => {
     try {
-        // 1. Authentication check
-        if (!req.session.user) {
-            return res.status(401).json({ error: 'Морате бити пријављени' });
-        }
-
-        // 2. Admin check
-        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const pool = await poolPromise;
 
@@ -4830,15 +5064,8 @@ app.post('/api/urednik/sync-counters', async (req, res) => {
 // POST /api/urednik/teme/toggle-lock - Toggle theme lock status
 app.post('/api/urednik/teme/toggle-lock', async (req, res) => {
     try {
-        // 1. Authentication check
-        if (!req.session.user) {
-            return res.status(401).json({ error: 'Морате бити пријављени' });
-        }
-
-        // 2. Admin check
-        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { tema_id } = req.body;
 
@@ -4880,12 +5107,8 @@ app.post('/api/urednik/teme/toggle-lock', async (req, res) => {
 // POST /api/urednik/teme/update-oznake (Update vaznost / aktuelnost flags 0-2)
 app.post('/api/urednik/teme/update-oznake', async (req, res) => {
     try {
-        if (!req.session || !req.session.user) {
-            return res.status(401).json({ error: 'Морате бити пријављени' });
-        }
-        if (req.session.user.urednik != 1 && req.session.user.urednik != '1') {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { tema_id, vaznost, aktuelnost } = req.body;
         if (!tema_id) {
@@ -4943,7 +5166,7 @@ const themeIconUpload = multer({
 });
 
 function isUrednikUser(req) {
-    return !!(req.session && req.session.user && (req.session.user.urednik == 1 || req.session.user.urednik == '1'));
+    return !!(req.session && req.session.user && isOwnerValue(req.session.user.urednik));
 }
 
 function resolveThemeIconInfo(temaId, redosled) {
@@ -5617,9 +5840,8 @@ app.post('/api/urednik/teme/:id/ikona/:redosled', (req, res, next) => {
 // GET /api/urednik/comments/reported - Fetch comments with unreviewed downvotes
 app.get('/api/urednik/comments/reported', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const pool = await poolPromise;
         await ensureCommentsModerationColumn(pool);
@@ -5661,9 +5883,8 @@ app.get('/api/urednik/comments/reported', async (req, res) => {
 // POST /api/urednik/comments/:id/dismiss - Mark reported comment as reviewed at its current downvote count
 app.post('/api/urednik/comments/:id/dismiss', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { id } = req.params;
         if (!/^\d+$/.test(id)) {
@@ -5801,9 +6022,8 @@ app.get('/api/podrska/uplate', async (req, res) => {
 // POST /api/urednik/uplate - Save monthly technical costs and 12 months of donations (admin only)
 app.post('/api/urednik/uplate', async (req, res) => {
     try {
-        if (!req.session.user || (req.session.user.urednik != 1 && req.session.user.urednik != '1')) {
-            return res.status(403).json({ error: 'Немате дозволу' });
-        }
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
 
         const { mesecniTroskovi, troskoviOdrzavanja, meseci } = req.body;
         const troskoviInt = parseInt(mesecniTroskovi, 10);

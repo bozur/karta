@@ -1,12 +1,31 @@
 // Urednik (Editor) section functionality
 
+function applyUrednikRoleVisibility() {
+    const isOwner = Boolean(window.currentUserIsOwner);
+    const ownerEls = document.querySelectorAll('.urednik-owner-only');
+    ownerEls.forEach(el => {
+        el.style.display = isOwner ? '' : 'none';
+    });
+    const infoEl = document.getElementById('urednik_tematski_info');
+    if (infoEl) {
+        infoEl.style.display = isOwner ? 'none' : 'block';
+    }
+    if (typeof filterUrednikStavkeThemeDropdown === 'function') {
+        filterUrednikStavkeThemeDropdown();
+    }
+}
+window.applyUrednikRoleVisibility = applyUrednikRoleVisibility;
+
 function initUrednikSection() {
     console.log('Urednik section initialized');
-    initReportedComments();
-    initNovaTema();
-    initThemeLocking();
-    initUplateAdmin();
-    initUrednikBackup();
+    applyUrednikRoleVisibility();
+    if (window.currentUserIsOwner) {
+        initReportedComments();
+        initNovaTema();
+        initThemeLocking();
+        initUplateAdmin();
+        initUrednikBackup();
+    }
     loadUrednikSummaryCounts();
 
     // Novosti insertion & importance management logic
@@ -2630,15 +2649,18 @@ window.initUrednikSection = initUrednikSection;
 
 // Initialize approval systems when urednik section loads
 $(document).ready(function () {
-    initZapisiApproval();
-    initDogadjajiApproval();
+    applyUrednikRoleVisibility();
     initStavkeApproval();
-    initCounterSync();
-    initUserManagement();
     initUrednikStavkeSearch();
-    initUrednikDogadjajiSearch();
-    initUrednikZapisiSearch();
-    initUrednikBackup();
+    if (window.currentUserIsOwner) {
+        initZapisiApproval();
+        initDogadjajiApproval();
+        initCounterSync();
+        initUserManagement();
+        initUrednikDogadjajiSearch();
+        initUrednikZapisiSearch();
+        initUrednikBackup();
+    }
     loadUrednikSummaryCounts();
 });
 
@@ -2711,10 +2733,27 @@ function renderUserResults(results) {
         tbody.append('<tr><td colspan="3" style="text-align: center; padding: 10px;">Корисник није пронађен</td></tr>');
     } else {
         results.forEach(user => {
+            const badges = [];
+            if (user.is_owner) {
+                badges.push('<span class="badge" style="background:#fff3cd;color:#856404;border:1px solid #ffeeba;font-size:0.68rem;">власник</span>');
+            }
+            if (user.blokiran) {
+                badges.push('<span class="badge badge-danger" style="font-size:0.68rem;">блокиран</span>');
+            } else {
+                if (user.urednik_tema_cnt > 0) {
+                    badges.push(`<span class="badge" style="background:#d4edda;color:#155724;border:1px solid #c3e6cb;font-size:0.68rem;">уредник (${user.urednik_tema_cnt})</span>`);
+                }
+                if (user.moze_ucitati) {
+                    badges.push('<span class="badge" style="background:#d1ecf1;color:#0c5460;border:1px solid #bee5eb;font-size:0.68rem;">директан (све)</span>');
+                } else if (user.direktan_tema_cnt > 0) {
+                    badges.push(`<span class="badge" style="background:#e2e3e5;color:#383d41;font-size:0.68rem;">директан (${user.direktan_tema_cnt})</span>`);
+                }
+            }
+            const badgesHtml = badges.length > 0 ? `<div style="margin-top:2px;display:flex;flex-wrap:wrap;gap:3px;">${badges.join('')}</div>` : '';
             const row = $(`
                 <tr style="border-bottom: 1px solid #eee; cursor: pointer;">
                     <td style="padding: 5px;">${user.id}</td>
-                    <td style="padding: 5px;">${user.korisnik}</td>
+                    <td style="padding: 5px;">${user.korisnik}${badgesHtml}</td>
                     <td style="padding: 5px;">${user.eposta}</td>
                 </tr>
             `);
@@ -2726,6 +2765,52 @@ function renderUserResults(results) {
     resultsDiv.show();
 }
 
+function renderUserTemaPravaMatrix(teme, temaPrava, isOwner) {
+    const listDiv = $('#u_detail_tema_prava_list');
+    listDiv.empty();
+
+    if (isOwner) {
+        $('#u_detail_tema_prava_section').hide();
+        return;
+    }
+
+    $('#u_detail_tema_prava_section').show();
+
+    const pravaMap = {};
+    (temaPrava || []).forEach(p => {
+        pravaMap[Number(p.tema_id)] = p.nivo;
+    });
+
+    if (!teme || teme.length === 0) {
+        listDiv.html('<div class="text-muted" style="padding: 4px;">Нема доступних тема.</div>');
+        return;
+    }
+
+    teme.forEach(t => {
+        const currentNivo = pravaMap[Number(t.id)] || '';
+        const row = $(`
+            <div class="d-flex align-items-center justify-content-between" style="padding: 3px 2px; border-bottom: 1px solid #f2f2f2; gap: 8px;">
+                <span style="flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${t.naziv}">${t.naziv}</span>
+                <select class="form-control form-control-sm u-tema-pravo-select" data-tema-id="${t.id}"
+                    style="width: 130px; font-size: 0.78rem; padding: 1px 4px; height: 26px;">
+                    <option value="">обичан</option>
+                    <option value="direktan_unos">директан унос</option>
+                    <option value="urednik">уредник теме</option>
+                </select>
+            </div>
+        `);
+        row.find('select').val(currentNivo);
+        listDiv.append(row);
+    });
+
+    // Bind bulk-set helper links
+    $('.u-tema-bulk-set').off('click').on('click', function (e) {
+        e.preventDefault();
+        const targetNivo = $(this).data('nivo');
+        $('#u_detail_tema_prava_list .u-tema-pravo-select').val(targetNivo);
+    });
+}
+
 async function showUserDetails(userId) {
     const loadingDiv = $('#user_management_loading');
     const resultsDiv = $('#user_search_results');
@@ -2735,12 +2820,13 @@ async function showUserDetails(userId) {
     resultsDiv.hide();
 
     try {
-        const response = await fetch(`/api/urednik/users/${userId}`);
+        const response = await fetch(`/api/urednik/users/${userId}`, { cache: 'no-store' });
         const data = await response.json();
         loadingDiv.hide();
 
         if (data.success) {
             const u = data.user;
+            const isOwner = Boolean(u.is_owner);
 
             // Populate basic info
             $('#u_detail_name').text(`${u.ime || ''} ${u.prezime || ''}`.trim() || 'Без имена');
@@ -2758,10 +2844,13 @@ async function showUserDetails(userId) {
             $('#u_detail_misljenja').text(u.brojac_misljenja || 0);
 
             // Populate editable fields
-            $('#u_detail_urednik').prop('checked', u.urednik == 1 || u.urednik == true);
+            $('#u_detail_owner_badge').toggle(isOwner);
             $('#u_detail_moze_ucitati').prop('checked', u.moze_ucitati == 1 || u.moze_ucitati == true);
-            $('#u_detail_blokiran').prop('checked', u.blokiran == 1 || u.blokiran == true);
+            $('#u_detail_blokiran').prop('checked', u.blokiran == 1 || u.blokiran == true).prop('disabled', isOwner);
             $('#u_detail_napomena').val(u.napomena || '');
+
+            // Render per-theme permissions matrix
+            renderUserTemaPravaMatrix(data.teme || [], u.tema_prava || [], isOwner);
 
             // Store ID on the update button
             $('#btn_update_user').data('userid', u.id);
@@ -2780,11 +2869,19 @@ async function showUserDetails(userId) {
 
 async function updateUserStatus() {
     const userId = $('#btn_update_user').data('userid');
-    const urednik = $('#u_detail_urednik').is(':checked');
     const moze_ucitati = $('#u_detail_moze_ucitati').is(':checked');
     const blokiran = $('#u_detail_blokiran').is(':checked');
     const napomena = $('#u_detail_napomena').val().trim();
     const alerts = $('#user_update_alerts');
+
+    const tema_prava = [];
+    $('#u_detail_tema_prava_list .u-tema-pravo-select').each(function () {
+        const nivo = $(this).val();
+        const tema_id = parseInt($(this).data('tema-id'), 10);
+        if (tema_id && (nivo === 'direktan_unos' || nivo === 'urednik')) {
+            tema_prava.push({ tema_id, nivo });
+        }
+    });
 
     alerts.css('color', 'orange').text('Чувам...');
 
@@ -2792,7 +2889,7 @@ async function updateUserStatus() {
         const response = await fetch('/api/urednik/users/update', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ id: userId, urednik, moze_ucitati, blokiran, napomena })
+            body: JSON.stringify({ id: userId, moze_ucitati, blokiran, napomena, tema_prava })
         });
 
         const data = await response.json();
@@ -2812,22 +2909,41 @@ async function updateUserStatus() {
 // Stavke Search and Edit functionality
 // ============================================
 
+let urednikAllThemesCache = [];
+
+function filterUrednikStavkeThemeDropdown() {
+    const select = $('#stavka_tabela');
+    if (!select.length || urednikAllThemesCache.length === 0) return;
+
+    const isOwner = Boolean(window.currentUserIsOwner);
+    const allowedIds = Array.isArray(window.currentUserEditorTemaIds)
+        ? window.currentUserEditorTemaIds.map(Number)
+        : [];
+
+    const prevVal = select.val();
+    select.find('option:not(:first)').remove();
+    urednikAllThemesCache.forEach(theme => {
+        const id = Number(theme.id || theme.ID);
+        if (!isOwner && !allowedIds.includes(id)) return;
+        const naziv = theme.naziv || theme.NAZIV;
+        const zakljucano = theme.zakljucano === 1 || theme.zakljucano === true;
+        const label = zakljucano ? `🔒 ${naziv}` : naziv;
+        select.append(`<option value="${id}">${label}</option>`);
+    });
+    if (prevVal && select.find(`option[value="${prevVal}"]`).length) {
+        select.val(prevVal);
+    }
+}
+
 function initUrednikStavkeSearch() {
     console.log('Initializing urednik stavke search...');
 
-    // Load themes into dropdown
+    // Load themes into dropdown (filtered by assigned themes for theme editors)
     fetch('/api/v2/themes')
         .then(response => response.json())
         .then(data => {
-            const select = $('#stavka_tabela');
-            select.find('option:not(:first)').remove();
-            data.themes.forEach(theme => {
-                const id = theme.id || theme.ID;
-                const naziv = theme.naziv || theme.NAZIV;
-                const zakljucano = theme.zakljucano === 1 || theme.zakljucano === true;
-                const label = zakljucano ? `🔒 ${naziv}` : naziv;
-                select.append(`<option value="${id}">${label}</option>`);
-            });
+            urednikAllThemesCache = data.themes || [];
+            filterUrednikStavkeThemeDropdown();
         });
 
     // Load all zapisi for dropdown
@@ -4018,8 +4134,13 @@ async function loadUrednikSummaryCounts() {
         const data = await res.json();
         if (!data.success) return;
 
-        updateUrednikBadge('#badge_reported_misljenja', data.reportedMisljenja || 0);
         updateUrednikBadge('#badge_pending_stavki', data.pendingStavki || 0);
+
+        if (!data.isOwner) {
+            return;
+        }
+
+        updateUrednikBadge('#badge_reported_misljenja', data.reportedMisljenja || 0);
         updateUrednikBadge('#badge_pending_dogadjaja', data.pendingDogadjaja || 0);
         updateUrednikBadge('#badge_pending_zapisa', data.pendingZapisa || 0);
 

@@ -2,8 +2,8 @@
 
 This document describes all features and behaviors of the "urednik" (editor/admin) tab for managing content approval, user administration, and system maintenance.
 
-**Last Updated:** 2026-11-28  
-**Files:** `sections/urednik.html`, `sections/urednik.js`, `server.js`
+**Last Updated:** 2026-11-30  
+**Files:** `sections/urednik.html`, `sections/urednik.js`, `server.js`, `database/add_tema_prava_and_audit.sql`
 
 ---
 
@@ -22,14 +22,17 @@ The urednik tab is an administrative interface accessible only to users with edi
 
 ---
 
-## 1. Access Control
+## 1. Access Control & Role Hierarchy
 
-### Authorization
-
-**Check:** `urednik` column in `korisnik` table  
-**Values:** NULL (no access) or role identifier (e.g., "admin", "moderator")  
-**Frontend:** Tab icon only visible if user has `urednik` privilege  
-**Backend:** All API endpoints validate editor status
+### Roles & Per-Theme Permissions
+- **Главни уредник / Власник (Owner):** `korisnik.urednik` (`1` / `'1'` / `'vlasnik'`). Full access to all sections of the Urednik tab, including user management, theme creation/locking, news, backups, counters, donations, and moderating all content. Cannot be promoted or blocked via the UI.
+- **Тематски уредник (Theme Editor):** Users with one or more rows in `korisnik_tema_prava` where `nivo = 'urednik'`. They see the Urednik tab, but **only** `претрага ставки` and `одобравање ставки`, strictly scoped to their assigned themes (both UI and backend API). Their own submissions in assigned themes and in `dogadjaji` are auto-approved.
+- **Директан унос (Auto-Approve / Trusted Contributor):**
+  - **Per-theme:** `korisnik_tema_prava.nivo = 'direktan_unos'` — items in those themes and events (`dogadjaji`) are immediately published (`stanje = '1'`) with `odobrio = dodao` (self-approved) and `odobrio_vrijeme = CURRENT_TIMESTAMP`.
+  - **Global:** `korisnik.moze_ucitati = true` — auto-approves submissions across all themes, `dogadjaji`, and `zapisi`.
+- **БЛОКИРАН (`korisnik.blokiran = true`):** Immediately revokes access across all protected and insert endpoints.
+- **Performance & Caching:** Permissions are cached in-memory in `server.js` (`userPermissionsCache`, 2-minute TTL) and invalidated immediately on `POST /api/urednik/users/update`, keeping public map reads untouched and avoiding extra DB load.
+- **Approval Audit Trail:** `odobrio` and `odobrio_vrijeme` are recorded in `table_1..table_N`, `dogadjaji`, and `zapisi` on both manual approval and self-approval (`odobrio = dodao / korisnik_id`), stored in the DB without changing public map popups.
 
 ---
 
@@ -181,12 +184,16 @@ Search and manage user accounts.
 - Записа (`u_detail_zapisa`) - Records count (`brojac_zapisa`)
 - Мишљења (`u_detail_misljenja`) - Opinions/comments count (`brojac_misljenja`, counted live from `comments WHERE creator = k.id`)
 
-#### Edit Fields
+#### Edit Fields (Owner Only)
 
-**Checkboxes:**
-- `u_detail_urednik` - Editor privileges
-- `u_detail_moze_ucitati` - Upload permission (auto-approve)
-- `u_detail_blokiran` - **BLOCKED** status (red)
+**Checkboxes & Badges:**
+- `#u_detail_owner_badge` - Shown if the user is Owner (`Главни уредник`)
+- `u_detail_moze_ucitati` - Global auto-approve (`Директан унос за све` — all themes, events, and records)
+- `u_detail_blokiran` - **BLOCKED** status (red, disabled for Owner)
+
+**Per-Theme Permissions Matrix (`#u_detail_tema_prava_list`):**
+- Lists every theme with a 3-state selector: `обичан` (requires approval), `директан унос` (auto-approve), `уредник теме` (auto-approve + approve/edit/delete items in that theme).
+- Includes bulk-set links (`Све: обичан | директан | уредник`).
 
 **Textarea:**
 - `u_detail_napomena` - Admin notes
@@ -195,9 +202,9 @@ Search and manage user accounts.
 
 ### API Endpoints
 
-**Search:** `GET /api/urednik/users/search?query=username`  
-**Get Details:** `GET /api/urednik/users/:id`  
-**Update:** `PUT /api/urednik/users/:id`
+**Search:** `GET /api/urednik/users/search?q=username` (returns role counts/badges)  
+**Get Details:** `GET /api/urednik/users/:id` (returns user stats, `tema_prava`, and all `teme`)  
+**Update:** `POST /api/urednik/users/update` (updates `moze_ucitati`, `blokiran`, `napomena`, `tema_prava`, and invalidates cache)
 
 ---
 
