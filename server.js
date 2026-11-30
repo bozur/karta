@@ -46,6 +46,37 @@ const apiLimiter = rateLimit({
     legacyHeaders: false,
 });
 
+// Dedicated short-window Rate Limiter for map search
+const searchLimiter = rateLimit({
+    windowMs: 60 * 1000, // 1 minute
+    max: 20, // 20 searches per minute per IP
+    message: { error: 'Превише претрага у кратком времену. Сачекајте минут.' },
+    standardHeaders: true,
+    legacyHeaders: false,
+});
+
+// Search safety limits & lightweight in-memory caches
+const SEARCH_MAX_RESULTS = 5000;
+const SEARCH_CACHE_TTL_MS = 60 * 1000; // 60 seconds
+const SEARCH_CACHE_MAX_ENTRIES = 50;
+const THEME_COUNT_CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
+const searchResultsCache = new Map();
+const themeCountCache = new Map();
+const activeSearchesByIp = new Set();
+
+async function getThemeApprovedCount(poolInstance, temaId) {
+    const key = String(temaId);
+    const cached = themeCountCache.get(key);
+    if (cached && cached.expiresAt > Date.now()) {
+        return cached.count;
+    }
+
+    const countResult = await poolInstance.request().query(`SELECT COUNT(*) AS cnt FROM Table_${key} WHERE stanje = '1'`);
+    const count = parseInt(countResult.recordset[0]?.cnt, 10) || 0;
+    themeCountCache.set(key, { count, expiresAt: Date.now() + THEME_COUNT_CACHE_TTL_MS });
+    return count;
+}
+
 // Bot Protection Helper (Honeypot + CAPTCHA)
 async function validateBotProtection(req) {
     // 1. Honeypot Check (Hidden field should be empty)
@@ -246,7 +277,7 @@ app.set('trust proxy', 1); // Trust Render's proxy for secure cookies
 const port = process.env.PORT || 3000;
 
 // Apply General API Limiter to specific generic routes to prevent scraping
-app.use('/api/search', apiLimiter);
+app.use('/api/search', searchLimiter, apiLimiter);
 app.use('/api/zapisi/search', apiLimiter);
 app.use('/api/dogadjaji/search', apiLimiter);
 app.use('/api/misljenja/search', apiLimiter);
@@ -706,9 +737,48 @@ app.post('/api/search', async (req, res) => {
     }
 
     const tableName = `Table_${tabela}`;
+    const hasRazred = razred !== undefined && razred !== null && String(razred).trim() !== '';
+    const hasVrsta = vrsta !== undefined && vrsta !== null && String(vrsta).trim() !== '';
 
+    const cacheKey = JSON.stringify({
+        tabela: String(tabela),
+        id: req.body.id ? String(req.body.id) : '',
+        vrsta: hasVrsta ? String(vrsta).trim() : '',
+        podvrsta: podvrsta !== undefined && podvrsta !== null ? String(podvrsta).trim() : '',
+        razred: hasRazred ? String(razred).trim() : '',
+        prostorno: prostorno || '',
+        vremenski: vremenski || '',
+        izvor: izvor || '',
+        opis: opis || '',
+        od: od || '',
+        doDate: doDate || ''
+    });
+
+    // Serve identical recent search from short-TTL in-memory cache
+    const cachedEntry = searchResultsCache.get(cacheKey);
+    if (cachedEntry && cachedEntry.expiresAt > Date.now()) {
+        return res.json(cachedEntry.payload);
+    }
+
+    const clientIp = req.ip || req.connection?.remoteAddress || 'unknown';
+    if (activeSearchesByIp.has(clientIp)) {
+        return res.status(429).json({ error: 'Претходна претрага је још у току. Сачекајте тренутак.' });
+    }
+
+    activeSearchesByIp.add(clientIp);
     try {
         const pool = await poolPromise;
+
+        // For large themes (> 5000 approved items), require razred or vrsta unless searching by specific id
+        if (!req.body.id && !hasRazred && !hasVrsta) {
+            const approvedCount = await getThemeApprovedCount(pool, tabela);
+            if (approvedCount > SEARCH_MAX_RESULTS) {
+                return res.status(400).json({
+                    error: 'Ова тема има много ставки, укључите разред или врсту ради приказа.'
+                });
+            }
+        }
+
         const request = pool.request();
 
         let query = `SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke FROM ${tableName}`;
@@ -719,7 +789,7 @@ app.post('/api/search', async (req, res) => {
             request.input('id', sql.Int, req.body.id);
         }
 
-        if (vrsta !== undefined && vrsta !== null && String(vrsta).trim() !== '') {
+        if (hasVrsta) {
             conditions.push("TRIM(vrsta) = @vrsta");
             request.input('vrsta', sql.NVarChar, String(vrsta).trim());
         }
@@ -727,7 +797,7 @@ app.post('/api/search', async (req, res) => {
             conditions.push("TRIM(podvrsta) = @podvrsta");
             request.input('podvrsta', sql.NVarChar, String(podvrsta).trim());
         }
-        if (razred !== undefined && razred !== null && String(razred).trim() !== '') {
+        if (hasRazred) {
             conditions.push("TRIM(razred) = @razred");
             request.input('razred', sql.NVarChar, String(razred).trim());
         }
@@ -769,11 +839,16 @@ app.post('/api/search', async (req, res) => {
             query += " WHERE " + conditions.join(" AND ");
         }
 
+        query += ` LIMIT ${SEARCH_MAX_RESULTS + 1}`;
+
         const result = await request.query(query);
+        const truncated = result.recordset.length > SEARCH_MAX_RESULTS;
+        const rows = truncated ? result.recordset.slice(0, SEARCH_MAX_RESULTS) : result.recordset;
 
         const geojson = {
             type: "FeatureCollection",
-            features: result.recordset.map(row => ({
+            truncated: truncated,
+            features: rows.map(row => ({
                 type: "Feature",
                 geometry: {
                     type: row.tacke0,
@@ -790,11 +865,23 @@ app.post('/api/search', async (req, res) => {
             }))
         };
 
+        // Store in short-TTL LRU-like cache
+        if (searchResultsCache.size >= SEARCH_CACHE_MAX_ENTRIES) {
+            const oldestKey = searchResultsCache.keys().next().value;
+            if (oldestKey !== undefined) searchResultsCache.delete(oldestKey);
+        }
+        searchResultsCache.set(cacheKey, {
+            expiresAt: Date.now() + SEARCH_CACHE_TTL_MS,
+            payload: geojson
+        });
+
         res.json(geojson);
 
     } catch (err) {
         console.error(err);
         res.status(500).send(err.message);
+    } finally {
+        activeSearchesByIp.delete(clientIp);
     }
 });
 
@@ -1228,8 +1315,16 @@ app.get('/api/v2/theme-options/:tema_id', async (req, res) => {
             }
         });
 
+        let requiresCriteria = false;
+        try {
+            const approvedCount = await getThemeApprovedCount(pool, tema_id);
+            requiresCriteria = approvedCount > SEARCH_MAX_RESULTS;
+        } catch (countErr) {
+            console.warn(`Could not count rows for Table_${tema_id}:`, countErr.message);
+        }
+
         console.log(`Theme options fetched for tema_id ${tema_id}:`, options);
-        res.json({ options });
+        res.json({ options, requiresCriteria });
 
     } catch (err) {
         console.error('Error fetching theme options:', err);

@@ -22,6 +22,26 @@ if (typeof window.themeOptionsCache === 'undefined') {
     window.themeOptionsCache = {};
 }
 
+// Global map of themes that require extra search criteria (> 5000 approved items)
+if (typeof window.themeRequiresCriteria === 'undefined') {
+    window.themeRequiresCriteria = {};
+}
+
+if (typeof window.temeSearchInFlight === 'undefined') {
+    window.temeSearchInFlight = false;
+}
+
+function updateTemeResultsCount(data) {
+    const countEl = $('#teme_results_count');
+    if (!data || !Array.isArray(data.features)) {
+        countEl.hide().text('');
+        return;
+    }
+    const count = data.features.length;
+    const suffix = data.truncated ? '+' : '';
+    countEl.text(`приказано: ${count}${suffix}`).show();
+}
+
 if (typeof window.playbackState === 'undefined') {
     window.playbackState = {
         intervalId: null,
@@ -107,6 +127,8 @@ function loadTemeContent(valueSelected, isRestoring = false) {
         $('#teme_dogadjaji_podaci').collapse('hide');
         $('#teme_dogadjaji_results').hide();
         $('#teme_objasnjenje_content').text("тема није изабрана");
+        $('#teme_alert_area').hide().text('');
+        updateTemeResultsCount(null);
 
         // Clear dropdown options
 
@@ -176,6 +198,9 @@ function loadTemeContent(valueSelected, isRestoring = false) {
                     options.vrsta,    // index 1
                     options.podvrsta  // index 2
                 ];
+
+                // Track whether this theme requires razred or vrsta before searching
+                window.themeRequiresCriteria[valueSelected] = Boolean(data.requiresCriteria);
             })
             .catch(error => {
                 console.error('Error loading theme options from API:', error);
@@ -237,6 +262,10 @@ function loadThemesDropdown() {
 function handleTemeSearch(e) {
     if (e) e.preventDefault();
 
+    if (window.temeSearchInFlight) {
+        return;
+    }
+
     // Validate that a theme is selected
     if (!window.lastSelectedTeme || window.lastSelectedTeme === "0") {
         $('#teme_alert_area').text('Тема није изабрана').show();
@@ -269,6 +298,13 @@ function handleTemeSearch(e) {
         do: $('#do').val()
     };
 
+    const hasRazred = searchData.razred !== undefined && searchData.razred !== null && String(searchData.razred).trim() !== '';
+    const hasVrsta = searchData.vrsta !== undefined && searchData.vrsta !== null && String(searchData.vrsta).trim() !== '';
+    if (window.themeRequiresCriteria && window.themeRequiresCriteria[window.lastSelectedTeme] && !hasRazred && !hasVrsta) {
+        $('#teme_alert_area').text('Ова тема има много ставки, укључите разред или врсту ради приказа.').show();
+        return;
+    }
+
     if (searchData.od && searchData.do) {
         if (new Date(searchData.do) < new Date(searchData.od)) {
             $('#do').css('border-color', 'red');
@@ -282,6 +318,11 @@ function handleTemeSearch(e) {
         od: $('#od').val(),
         do: $('#do').val()
     };
+
+    window.temeSearchInFlight = true;
+    const submitBtn = $('#form_trazi_btn');
+    submitBtn.prop('disabled', true);
+    updateTemeResultsCount(null);
 
     const spinner = $('#form_trazi_cekanje');
     spinner.css('visibility', 'visible');
@@ -362,6 +403,8 @@ function handleTemeSearch(e) {
         dataType: 'json',
         data: searchData,
         success: function (data) {
+            window.temeSearchInFlight = false;
+            submitBtn.prop('disabled', false);
             spinner.css('visibility', 'hidden');
 
             // Save state
@@ -369,6 +412,11 @@ function handleTemeSearch(e) {
             window.temeState.searchData = searchData;
             window.temeState.searchResults = data;
             window.temeState.timeSpan = window.temeSearchTimeSpan;
+
+            updateTemeResultsCount(data);
+            if (data && data.truncated) {
+                $('#teme_alert_area').text('Приказано је првих 5000 ставки. Сузите критеријуме за потпуни приказ.').show();
+            }
 
 
             // Remove submitted objects layer from previous sessions (redundant but kept for safety)
@@ -448,7 +496,10 @@ function handleTemeSearch(e) {
             }
         },
         error: function (xhr) {
+            window.temeSearchInFlight = false;
+            submitBtn.prop('disabled', false);
             spinner.css('visibility', 'hidden');
+            updateTemeResultsCount(null);
             let errorMsg = 'Грешка при претрази';
             if (xhr.responseJSON && xhr.responseJSON.error) {
                 errorMsg = xhr.responseJSON.error;
@@ -1496,6 +1547,7 @@ function initTemeSection() {
                 }
 
                 $('#teme_alat_container').show();
+                updateTemeResultsCount(window.temeState.searchResults);
             }
 
             // RESTORE THEME EXPLANATION (Persistence Fix)

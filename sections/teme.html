@@ -74,6 +74,7 @@
                     <input type="checkbox" class="custom-control-input" id="gr_cluster_checkbox">
                     <label class="custom-control-label" for="gr_cluster_checkbox" style="font-size: 0.9rem;">скупи</label>
                 </div>
+                <span id="teme_results_count" class="ml-auto text-muted" style="font-size: 0.85rem; display: none; white-space: nowrap;"></span>
             </div>
             <div id="teme_trazi_podaci" class="collapse show">
                 <form id="form_trazi">
@@ -142,7 +143,7 @@
                         <div class="col">
                             <div id="teme_alert_area" style="color: orange; display: none;"></div>
                         </div>
-                        <button type="submit" class="btn btn-white border border-dark">тражи</button>
+                        <button type="submit" id="form_trazi_btn" class="btn btn-white border border-dark">тражи</button>
                         <div class="spinner-border text-secondary spinner-border-sm m-2" id="form_trazi_cekanje" role="status"
                             style="visibility: hidden;">
                             <span class="sr-only">Loading...</span>
