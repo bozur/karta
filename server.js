@@ -719,17 +719,17 @@ app.post('/api/search', async (req, res) => {
             request.input('id', sql.Int, req.body.id);
         }
 
-        if (vrsta) {
-            conditions.push("vrsta LIKE @vrsta");
-            request.input('vrsta', sql.NVarChar, `%${vrsta}%`);
+        if (vrsta !== undefined && vrsta !== null && String(vrsta).trim() !== '') {
+            conditions.push("TRIM(vrsta) = @vrsta");
+            request.input('vrsta', sql.NVarChar, String(vrsta).trim());
         }
-        if (podvrsta) {
-            conditions.push("podvrsta LIKE @podvrsta");
-            request.input('podvrsta', sql.NVarChar, `%${podvrsta}%`);
+        if (podvrsta !== undefined && podvrsta !== null && String(podvrsta).trim() !== '') {
+            conditions.push("TRIM(podvrsta) = @podvrsta");
+            request.input('podvrsta', sql.NVarChar, String(podvrsta).trim());
         }
-        if (razred) {
-            conditions.push("razred LIKE @razred");
-            request.input('razred', sql.NVarChar, `%${razred}%`);
+        if (razred !== undefined && razred !== null && String(razred).trim() !== '') {
+            conditions.push("TRIM(razred) = @razred");
+            request.input('razred', sql.NVarChar, String(razred).trim());
         }
         if (prostorno) {
             conditions.push("tp LIKE @prostorno");

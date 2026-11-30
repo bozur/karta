@@ -1,0 +1,8475 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.59252,
+          38.362506
+        ]
+      },
+      "properties": {
+        "opis": "Βαράσοβα (Varasova)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%AC%CF%83%CE%BF%CE%B2%CE%B1",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.962561,
+          35.465409
+        ]
+      },
+      "properties": {
+        "opis": "Βαρύπετρο (Varipetro)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CF%8D%CF%80%CE%B5%CF%84%CF%81%CE%BF",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.682488,
+          35.474715
+        ]
+      },
+      "properties": {
+        "opis": "Βαρδιανά (Vardhiana)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.wikidata.org/wiki/Q21772702",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.20875,
+          37.861045
+        ]
+      },
+      "properties": {
+        "opis": "Βαρθολομιό (Vartholomio)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B8%CE%BF%CE%BB%CE%BF%CE%BC%CE%B9%CF%8C",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.649236,
+          35.391306
+        ]
+      },
+      "properties": {
+        "opis": "Βαρουχιανά (Barouchiana)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/305079049",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.709395,
+          36.861055
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχιώτης (Vlachiotis)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%B9%CF%8E%CF%84%CE%B7%CF%82_%CE%9B%CE%B1%CE%BA%CF%89%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.701304,
+          37.339402
+        ]
+      },
+      "properties": {
+        "opis": "Βλασσάδα (Vlassada)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%83%CF%83%CE%AC%CE%B4%CE%B1_%CE%9C%CE%B5%CF%83%CF%83%CE%B7%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.139724,
+          36.52431
+        ]
+      },
+      "properties": {
+        "opis": "Βαρκό (Varko)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%BA%CF%8C_%CE%9B%CE%B1%CE%BA%CF%89%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.249466,
+          37.721627
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχέρνα (Vlacherna)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%AD%CF%81%CE%BD%CE%B1_%CE%91%CF%81%CE%BA%CE%B1%CE%B4%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.802436,
+          37.833327
+        ]
+      },
+      "properties": {
+        "opis": "Βάρη (Vari)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%AC%CF%81%CE%B7_%CE%91%CF%84%CF%84%CE%B9%CE%BA%CE%AE%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.923496,
+          38.223644
+        ]
+      },
+      "properties": {
+        "opis": "Βαρνάβας (Varnavas)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%BD%CE%AC%CE%B2%CE%B1%CF%82_%CE%91%CF%84%CF%84%CE%B9%CE%BA%CE%AE%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.659813,
+          37.990508
+        ]
+      },
+      "properties": {
+        "opis": "Агија Варвара",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D0%B3%D0%B8%D1%98%D0%B0_%D0%92%D0%B0%D1%80%D0%B2%D0%B0%D1%80%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.98172,
+          36.661351
+        ]
+      },
+      "properties": {
+        "opis": "Τέρια (Teria)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A4%CE%AD%CF%81%CE%B9%CE%B1_%CE%9B%CE%B1%CE%BA%CF%89%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.789367,
+          38.129999
+        ]
+      },
+      "properties": {
+        "opis": "Βαρυμπόμπη (Varympompi)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CF%85%CE%BC%CF%80%CF%8C%CE%BC%CF%80%CE%B7_%CE%91%CF%84%CF%84%CE%B9%CE%BA%CE%AE%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.529154,
+          37.270725
+        ]
+      },
+      "properties": {
+        "opis": "Βαρβίτσα (Varvitsa)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B2%CE%AF%CF%84%CF%83%CE%B1_%CE%9B%CE%B1%CE%BA%CF%89%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.81198,
+          37.483889
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσης (Agios Vlasis)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B7%CF%82_%CE%91%CE%BB%CE%B9%CF%86%CE%B5%CE%AF%CF%81%CE%B1%CF%82_%CE%97%CE%BB%CE%B5%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.707655,
+          38.442364
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχομάνδρα (Vlahomandra)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%BF%CE%BC%CE%AC%CE%BD%CE%B4%CF%81%CE%B1_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.363637,
+          38.031
+        ]
+      },
+      "properties": {
+        "opis": "Βάρδα (Varda)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%AC%CF%81%CE%B4%CE%B1",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.582159,
+          38.38512
+        ]
+      },
+      "properties": {
+        "opis": "Βαρύ (Vary)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CF%8D_%CE%9A%CE%B5%CF%86%CE%B1%CE%BB%CE%BF%CE%BD%CE%B9%CE%AC%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.010151,
+          37.528259
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχορράπτης (Vlachorraptis)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%BF%CF%81%CF%81%CE%AC%CF%80%CF%84%CE%B7%CF%82_%CE%91%CF%81%CE%BA%CE%B1%CE%B4%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.347732,
+          37.28216
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%91%CF%81%CE%BA%CE%B1%CE%B4%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.376942,
+          37.368313
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχοκερασιά (Vlachokerasia)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%BF%CE%BA%CE%B5%CF%81%CE%B1%CF%83%CE%B9%CE%AC_%CE%91%CF%81%CE%BA%CE%B1%CE%B4%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.714837,
+          36.866029
+        ]
+      },
+      "properties": {
+        "opis": "Βαράκες (Varakes)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%AC%CE%BA%CE%B5%CF%82_%CE%9C%CE%B5%CF%83%CF%83%CE%B7%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.827483,
+          36.854767
+        ]
+      },
+      "properties": {
+        "opis": "Βλασαίικα (Vlaseika)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%83%CE%B1%CE%AF%CE%B9%CE%BA%CE%B1_%CE%9C%CE%B5%CF%83%CF%83%CE%B7%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.789737,
+          37.031888
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχόπουλο (Vlachopoulo)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CF%8C%CF%80%CE%BF%CF%85%CE%BB%CE%BF_%CE%9C%CE%B5%CF%83%CF%83%CE%B7%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.809288,
+          37.047376
+        ]
+      },
+      "properties": {
+        "opis": "Βλάσης (Vlassis)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%AC%CF%83%CE%B7%CF%82_%CE%9C%CE%B5%CF%83%CF%83%CE%B7%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.636928,
+          37.22948
+        ]
+      },
+      "properties": {
+        "opis": "Τερψιθέα (Terpsithea)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A4%CE%B5%CF%81%CF%88%CE%B9%CE%B8%CE%AD%CE%B1_%CE%9C%CE%B5%CF%83%CF%83%CE%B7%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.603208,
+          37.797597
+        ]
+      },
+      "properties": {
+        "opis": "Βαρβαρίνα (Varvarina, Ileia)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B2%CE%B1%CF%81%CE%AF%CE%BD%CE%B1_%CE%97%CE%BB%CE%B5%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.499447,
+          37.672325
+        ]
+      },
+      "properties": {
+        "opis": "Βαρβάσαινα (Varvasaina)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%83%CE%B1%CE%B9%CE%BD%CE%B1_%CE%97%CE%BB%CE%B5%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.35222,
+          37.06776
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχοχώρι (Vlachochori)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%BF%CF%87%CF%8E%CF%81%CE%B9_%CE%9B%CE%B1%CE%BA%CF%89%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.630592,
+          37.931884
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara Patron)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%A4%CF%81%CE%B9%CF%84%CE%B1%CE%AF%CE%B1%CF%82_%CE%91%CF%87%CE%B1%CE%90%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.13595,
+          37.907942
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσιος (Agios Vlasios, Achaia)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%91%CF%87%CE%B1%CE%90%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.107005,
+          37.942784
+        ]
+      },
+      "properties": {
+        "opis": "Σιγούνι (Sigouni)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A3%CE%B9%CE%B3%CE%BF%CF%8D%CE%BD%CE%B9_%CE%91%CF%87%CE%B1%CE%90%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.909329,
+          37.999071
+        ]
+      },
+      "properties": {
+        "opis": "Άνω Βλασία (Ano Vlasia)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%BD%CF%89_%CE%92%CE%BB%CE%B1%CF%83%CE%AF%CE%B1_%CE%91%CF%87%CE%B1%CE%90%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.274455,
+          38.007208
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%91%CE%B9%CE%B3%CE%B9%CE%B1%CE%BB%CE%B5%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.912799,
+          38.007943
+        ]
+      },
+      "properties": {
+        "opis": "Κάτω Βλασία (Kato Vlasia)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%9A%CE%AC%CF%84%CF%89_%CE%92%CE%BB%CE%B1%CF%83%CE%AF%CE%B1_%CE%91%CF%87%CE%B1%CE%90%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.173024,
+          38.201253
+        ]
+      },
+      "properties": {
+        "opis": "Τερψιθέα (Terpsithea)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A4%CE%B5%CF%81%CF%88%CE%B9%CE%B8%CE%AD%CE%B1_%CE%91%CF%87%CE%B1%CE%90%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.153874,
+          37.421207
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχοπουλέικα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%BF%CF%80%CE%BF%CF%85%CE%BB%CE%AD%CE%B9%CE%BA%CE%B1_%CE%91%CF%81%CE%B3%CE%BF%CE%BB%CE%AF%CE%B4%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.565061,
+          38.028279
+        ]
+      },
+      "properties": {
+        "opis": "Σιγερίτσα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/1766481059",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.074669,
+          37.793125
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσσης (Agios Vlassis)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CF%83%CE%B7%CF%82_%CE%9A%CE%BF%CF%81%CE%B9%CE%BD%CE%B8%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.030764,
+          37.837121
+        ]
+      },
+      "properties": {
+        "opis": "Βλασαίικα (Vlasaiika)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%83%CE%B1%CE%AF%CE%B9%CE%BA%CE%B1_%CE%9A%CE%BF%CF%81%CE%B9%CE%BD%CE%B8%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.702516,
+          37.897675
+        ]
+      },
+      "properties": {
+        "opis": "Βαρβάρα (Varvara)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1769654190",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.458199,
+          37.424688
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχαίικα (Vlacheika)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%B1%CE%AF%CE%B9%CE%BA%CE%B1_%CE%A4%CF%81%CE%BF%CE%B9%CE%B6%CE%AE%CE%BD%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.50737,
+          37.698041
+        ]
+      },
+      "properties": {
+        "opis": "Βλάχηδες (Vlachides)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%AC%CF%87%CE%B7%CE%B4%CE%B5%CF%82_%CE%91%CE%AF%CE%B3%CE%B9%CE%BD%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.809018,
+          38.268267
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%A9%CF%81%CF%89%CF%80%CE%BF%CF%8D",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.825606,
+          35.512289
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχερωνίτισσα (Vlacheronitissa)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/1878028969",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.803808,
+          37.822489
+        ]
+      },
+      "properties": {
+        "opis": "Βάρκιζα (Varkiza)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%AC%CF%81%CE%BA%CE%B9%CE%B6%CE%B1_%CE%91%CF%84%CF%84%CE%B9%CE%BA%CE%AE%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.747717,
+          37.988577
+        ]
+      },
+      "properties": {
+        "opis": "Τέρμα Ιπποκράτους",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/2850450206",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.395578,
+          36.589247
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara, Laconia)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%9B%CE%B1%CE%BA%CF%89%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.842971,
+          37.814962
+        ]
+      },
+      "properties": {
+        "opis": "Βάρκιζα Αλυκού",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/6269811799",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.615353,
+          37.208527
+        ]
+      },
+      "properties": {
+        "opis": "Βαρβάτου Αλώνι",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/7625096815",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.10846,
+          37.96968
+        ]
+      },
+      "properties": {
+        "opis": "Βαργέρι",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8701132115",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.79962,
+          37.83701
+        ]
+      },
+      "properties": {
+        "opis": "Βάρη",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8715154116",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.37368,
+          38.43172
+        ]
+      },
+      "properties": {
+        "opis": "Σεγκούνα",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/8735871386",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.456064,
+          36.687056
+        ]
+      },
+      "properties": {
+        "opis": "Βενέτα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9434284322",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.149671,
+          37.617491
+        ]
+      },
+      "properties": {
+        "opis": "Βαρκό",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9556607554",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.75473,
+          38.334283
+        ]
+      },
+      "properties": {
+        "opis": "Βαρικό (Variko)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9944133629",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.135885,
+          37.594988
+        ]
+      },
+      "properties": {
+        "opis": "Βλάχικα (Vlahika)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/10909466050",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.715189,
+          37.421234
+        ]
+      },
+      "properties": {
+        "opis": "Βάρβογλη (Varvogli)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%AC%CF%81%CE%B2%CE%BF%CE%B3%CE%BB%CE%B7_%CE%91%CF%81%CE%BA%CE%B1%CE%B4%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.602182,
+          38.255845
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχάτα (Vlacháta)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/11256391419",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.591229,
+          38.291285
+        ]
+      },
+      "properties": {
+        "opis": "Βάρδεζα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/11408000388",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.624256,
+          38.123305
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχάτα (Vlahata)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%AC%CF%84%CE%B1_%CE%9A%CE%B5%CF%86%CE%B1%CE%BB%CE%BB%CE%BF%CE%BD%CE%B9%CE%AC%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.749583,
+          35.252662
+        ]
+      },
+      "properties": {
+        "opis": "Βαρδιές (Vardhies)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.wikidata.org/wiki/Q24888316",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.516785,
+          38.110379
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχαίικα (Vlacheika)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%B1%CE%AF%CE%B9%CE%BA%CE%B1_%CE%91%CF%87%CE%B1%CE%90%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.53355,
+          34.991851
+        ]
+      },
+      "properties": {
+        "opis": "Τέρτσα (Tertsa)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A4%CE%AD%CF%81%CF%84%CF%83%CE%B1_%CE%97%CF%81%CE%B1%CE%BA%CE%BB%CE%B5%CE%AF%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.945101,
+          37.391614
+        ]
+      },
+      "properties": {
+        "opis": "Όρμος Βάρης (Ormos Varis)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/416862128",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.998196,
+          35.133087
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%97%CF%81%CE%B1%CE%BA%CE%BB%CE%B5%CE%AF%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.132447,
+          35.255054
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσιος (Agios Vlasios)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%97%CF%81%CE%B1%CE%BA%CE%BB%CE%B5%CE%AF%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.200298,
+          37.542172
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%A4%CE%AE%CE%BD%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.503878,
+          35.298786
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%9B%CE%B1%CF%83%CE%B9%CE%B8%CE%AF%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.315292,
+          38.154549
+        ]
+      },
+      "properties": {
+        "opis": "Βαρελλαίοι (Varelei)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B5%CE%BB%CE%BB%CE%B1%CE%AF%CE%BF%CE%B9_%CE%95%CF%8D%CE%B2%CE%BF%CE%B9%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.201011,
+          37.574813
+        ]
+      },
+      "properties": {
+        "opis": "Βαρδαράδες (Vardarades)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B4%CE%B1%CF%81%CE%AC%CE%B4%CE%B5%CF%82_%CE%99%CE%BA%CE%B1%CF%81%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.986344,
+          37.738953
+        ]
+      },
+      "properties": {
+        "opis": "Βαρελλά (Varella)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%AD%CE%BB%CE%BB%CE%B1_%CE%A3%CE%AC%CE%BC%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.964172,
+          37.407298
+        ]
+      },
+      "properties": {
+        "opis": "Αζόλιμνος Βάρης (Azolimnos Varis)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1846917010",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.946711,
+          37.398349
+        ]
+      },
+      "properties": {
+        "opis": "Βάρη (Vari)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%AC%CF%81%CE%B7_%CE%A3%CF%8D%CF%81%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.760553,
+          37.962462
+        ]
+      },
+      "properties": {
+        "opis": "Πάνω Βαρίδι (Ζουράτι) (Varidi)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1847223111",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.747892,
+          38.250374
+        ]
+      },
+      "properties": {
+        "opis": "Сигиртмачли",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1rtma%C3%A7l%C4%B1%2C_Sar%C4%B1g%C3%B6l",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.956918,
+          37.910262
+        ]
+      },
+      "properties": {
+        "opis": "Терзилер",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://tr.wikipedia.org/wiki/Terziler%2C_Efeler",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.965578,
+          37.921871
+        ]
+      },
+      "properties": {
+        "opis": "Сигма",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://tr.wikipedia.org/wiki/S%C4%B1%C4%9Fma%2C_Sarayk%C3%B6y",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.910985,
+          37.380969
+        ]
+      },
+      "properties": {
+        "opis": "Μέγας Γιαλός (Megas Gialos Varis)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%9C%CE%AD%CE%B3%CE%B1%CF%82_%CE%93%CE%B9%CE%B1%CE%BB%CF%8C%CF%82_%CE%A3%CF%8D%CF%81%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.762976,
+          37.954584
+        ]
+      },
+      "properties": {
+        "opis": "Κάτω Βαρίδι",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2752217175",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.331146,
+          37.446472
+        ]
+      },
+      "properties": {
+        "opis": "Άνω Μύλοι (Upper Windmills)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3696610088",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.935042,
+          37.452326
+        ]
+      },
+      "properties": {
+        "opis": "Πάνω Τέρμα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/4398787653",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9385,
+          36.764064
+        ]
+      },
+      "properties": {
+        "opis": "Camicivarı",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/4882238188",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.857054,
+          36.526379
+        ]
+      },
+      "properties": {
+        "opis": "Πάνο Βάρδια",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5016465646",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.151829,
+          38.413511
+        ]
+      },
+      "properties": {
+        "opis": "Kosova",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/7019009651",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.126915,
+          38.461548
+        ]
+      },
+      "properties": {
+        "opis": "Tersane",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/7019309928",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.275252,
+          36.7505
+        ]
+      },
+      "properties": {
+        "opis": "Βαρδούμη",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/7031477792",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.554759,
+          35.171809
+        ]
+      },
+      "properties": {
+        "opis": "Βαρσαμη (Barsami)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/7143085525",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.086827,
+          35.353032
+        ]
+      },
+      "properties": {
+        "opis": "Κορυφή Βαρσάμου (Korifi Varsamou)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.wikidata.org/wiki/Q24888336",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.574476,
+          35.089015
+        ]
+      },
+      "properties": {
+        "opis": "Τεργιά",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/7658875055",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.656292,
+          35.148411
+        ]
+      },
+      "properties": {
+        "opis": "Βαρσαμιώτισσα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8281697747",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.76691,
+          35.027638
+        ]
+      },
+      "properties": {
+        "opis": "Σιγηλιμίδι",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/8281697883",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.662312,
+          35.211141
+        ]
+      },
+      "properties": {
+        "opis": "Βλάχηδες (Vlachides)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%AC%CF%87%CE%B7%CE%B4%CE%B5%CF%82_%CE%9B%CE%B1%CF%83%CE%B9%CE%B8%CE%AF%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.769091,
+          36.835902
+        ]
+      },
+      "properties": {
+        "opis": "Terzialiler",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://tr.wikipedia.org/wiki/Terzialiler%2C_Ortaca",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.01203,
+          38.19558
+        ]
+      },
+      "properties": {
+        "opis": "Μάλι Σέλκι (Terokoryfi)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/8722956763",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.062429,
+          35.512897
+        ]
+      },
+      "properties": {
+        "opis": "Κορυφή Λόφου Βάρδιας (Vardia Peak)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/11367532052",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.308151,
+          36.53963
+        ]
+      },
+      "properties": {
+        "opis": "Vardia",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/12183668733",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.074585,
+          36.368213
+        ]
+      },
+      "properties": {
+        "opis": "Βαρδάρι",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/12980111587",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.57815,
+          36.129532
+        ]
+      },
+      "properties": {
+        "opis": "Τερές του Μελανουριού",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/14144191477",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.062721,
+          35.512879
+        ]
+      },
+      "properties": {
+        "opis": "Βάρδια",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/14196235951",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.822581,
+          37.109324
+        ]
+      },
+      "properties": {
+        "opis": "Βάρδια (Vardia)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/14279852476",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.745848,
+          39.381054
+        ]
+      },
+      "properties": {
+        "opis": "Βελεστίνο (Velestino)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B5%CE%BB%CE%B5%CF%83%CF%84%CE%AF%CE%BD%CE%BF",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.65834,
+          40.56873
+        ]
+      },
+      "properties": {
+        "opis": "Варвара (Грчка)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B2%D0%B0%D1%80%D0%B0_(%D0%93%D1%80%D1%87%D0%BA%D0%B0)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.370535,
+          41.505937
+        ]
+      },
+      "properties": {
+        "opis": "Лозеница",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B5%D0%BD%D0%B8%D1%86%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.229376,
+          41.740078
+        ]
+      },
+      "properties": {
+        "opis": "Влахи",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%85%D0%B8",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.244077,
+          40.496262
+        ]
+      },
+      "properties": {
+        "opis": "Света Варвара (Грчка)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%B0_%D0%92%D0%B0%D1%80%D0%B2%D0%B0%D1%80%D0%B0_(%D0%98%D0%BC%D0%B0%D1%82%D0%B8%D1%98%D0%B0)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.314642,
+          39.200442
+        ]
+      },
+      "properties": {
+        "opis": "Βαρδαλή (Vardali)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B4%CE%B1%CE%BB%CE%AE_%CE%A6%CE%B8%CE%B9%CF%8E%CF%84%CE%B9%CE%B4%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.248889,
+          39.149878
+        ]
+      },
+      "properties": {
+        "opis": "Βελεσιώτες (Velesiotes)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B5%CE%BB%CE%B5%CF%83%CE%B9%CF%8E%CF%84%CE%B5%CF%82_%CE%A6%CE%B8%CE%B9%CF%8E%CF%84%CE%B9%CE%B4%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.35141,
+          39.619085
+        ]
+      },
+      "properties": {
+        "opis": "Τερψιθέα (Terpsithea)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A4%CE%B5%CF%81%CF%88%CE%B9%CE%B8%CE%AD%CE%B1_%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.113759,
+          40.685021
+        ]
+      },
+      "properties": {
+        "opis": "Τρικλάριο (Triklario (Varba))",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A4%CF%81%CE%B9%CE%BA%CE%BB%CE%AC%CF%81%CE%B9%CE%BF_%CE%8C%CF%81%CE%BF%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.256365,
+          40.844148
+        ]
+      },
+      "properties": {
+        "opis": "Κίρκο (Βαρνούντας) (Kirko (Varnoundas))",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/287223712",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.237112,
+          40.846741
+        ]
+      },
+      "properties": {
+        "opis": "Βαρνούντας",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/287224403",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.502438,
+          40.5398
+        ]
+      },
+      "properties": {
+        "opis": "Мокрени",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://en.wikipedia.org/wiki/List_of_former_toponyms_in_Florina_Prefecture",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.52749,
+          40.761006
+        ]
+      },
+      "properties": {
+        "opis": "Вртолом",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D1%80%D1%82%D0%BE%D0%BB%D0%BE%D0%BC",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.953923,
+          41.038529
+        ]
+      },
+      "properties": {
+        "opis": "Терпилос",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BF%D0%B8%D0%BB%D0%BE%D1%81",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.394045,
+          41.021875
+        ]
+      },
+      "properties": {
+        "opis": "Доње Караџово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D0%BE%D1%9A%D0%B5_%D0%9A%D0%B0%D1%80%D0%B0%D1%9F%D0%BE%D0%B2%D0%BE",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.481764,
+          40.917847
+        ]
+      },
+      "properties": {
+        "opis": "Чирипишча",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BF%D0%BD%D0%B8",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.087459,
+          39.742072
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχογιάννι (Vlachogianni)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%BF%CE%B3%CE%B9%CE%AC%CE%BD%CE%BD%CE%B9_%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.77057,
+          41.718869
+        ]
+      },
+      "properties": {
+        "opis": "Велес",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B5%D1%81",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.230165,
+          39.602615
+        ]
+      },
+      "properties": {
+        "opis": "Βαρικό (Variko)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.wikidata.org/wiki/Q24924376",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.269802,
+          39.378455
+        ]
+      },
+      "properties": {
+        "opis": "Τερπνά (Terpna)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A4%CE%B5%CF%81%CF%80%CE%BD%CE%AC_%CE%86%CF%81%CF%84%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.584588,
+          38.59539
+        ]
+      },
+      "properties": {
+        "opis": "Βαρειά (Varia)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B5%CE%B9%CE%AC_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.595326,
+          38.505498
+        ]
+      },
+      "properties": {
+        "opis": "Βαρκά (Varka)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%BA%CE%AC_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.512135,
+          38.811669
+        ]
+      },
+      "properties": {
+        "opis": "Άνω Άγιος Βλάσιος (Ano Agios Vlasios)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%BD%CF%89_%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.505116,
+          38.814983
+        ]
+      },
+      "properties": {
+        "opis": "Κάτω Άγιος Βλάσιος (Kato Agios Vlasios)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%9A%CE%AC%CF%84%CF%89_%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.019597,
+          39.783149
+        ]
+      },
+      "properties": {
+        "opis": "Βαρέλα (Varela)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/356498527",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.852435,
+          39.95085
+        ]
+      },
+      "properties": {
+        "opis": "Βλάσι (Vlasi)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/356500132",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.589003,
+          39.400686
+        ]
+      },
+      "properties": {
+        "opis": "Βαρέλι (Vareli)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/356508365",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.592094,
+          39.550778
+        ]
+      },
+      "properties": {
+        "opis": "Λωζανά (Lozana)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%9B%CF%89%CE%B6%CE%B1%CE%BD%CE%AC_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.798424,
+          38.500135
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσιος (Agios Vlasios)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%92%CE%BF%CE%B9%CF%89%CF%84%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.942073,
+          38.649914
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσιος (Agios Vlasios)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%A6%CE%B8%CE%B9%CF%8E%CF%84%CE%B9%CE%B4%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.665327,
+          38.743386
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχιά (Vlachia)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%B9%CE%AC_%CE%95%CF%8D%CE%B2%CE%BF%CE%B9%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.048872,
+          38.899529
+        ]
+      },
+      "properties": {
+        "opis": "Βαρβάρα (Varvara)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%95%CF%85%CE%B2%CE%BF%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.814198,
+          41.118378
+        ]
+      },
+      "properties": {
+        "opis": "Горна Влашка Мала",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/390454775",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.394607,
+          39.930236
+        ]
+      },
+      "properties": {
+        "opis": "Τεριάχι (Teriachi)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A4%CE%B5%CF%81%CE%B9%CE%AC%CF%87%CE%B9_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.240669,
+          41.237432
+        ]
+      },
+      "properties": {
+        "opis": "Вардино",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/431264641",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.641939,
+          41.240576
+        ]
+      },
+      "properties": {
+        "opis": "Велешта",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/496169348",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.525116,
+          41.637422
+        ]
+      },
+      "properties": {
+        "opis": "Веливар",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://en.wikipedia.org/wiki/Velivar",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.812231,
+          40.694537
+        ]
+      },
+      "properties": {
+        "opis": "Terovë",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/712337551",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.566961,
+          40.734468
+        ]
+      },
+      "properties": {
+        "opis": "Lozhan i Ri",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/712337694",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.55219,
+          40.715715
+        ]
+      },
+      "properties": {
+        "opis": "Lozhan",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "http://lazarus.elte.hu/hun/digkonyv/topo/200e/38-41.jpg",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.905505,
+          40.375764
+        ]
+      },
+      "properties": {
+        "opis": "Iliras",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/713605015",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.643605,
+          40.246923
+        ]
+      },
+      "properties": {
+        "opis": "Tërbaç",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/713605289",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.382718,
+          41.427355
+        ]
+      },
+      "properties": {
+        "opis": "Tërnovë e Vogël",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://sq.wikipedia.org/wiki/T%C3%ABrnov%C3%AB_e_Vog%C3%ABl",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.374512,
+          40.293026
+        ]
+      },
+      "properties": {
+        "opis": "Kosovë",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/728417782",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.122495,
+          40.212
+        ]
+      },
+      "properties": {
+        "opis": "Tërbuq",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/728417830",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.612738,
+          41.370183
+        ]
+      },
+      "properties": {
+        "opis": "Vlashaj",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/728417891",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.244072,
+          40.318827
+        ]
+      },
+      "properties": {
+        "opis": "Varibop",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/728418164",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.141151,
+          40.480999
+        ]
+      },
+      "properties": {
+        "opis": "Vëndreshë Mal",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/728418703",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.577345,
+          40.597823
+        ]
+      },
+      "properties": {
+        "opis": "Varibop",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sq.wikipedia.org/wiki/Varibop%C3%AB",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.930287,
+          40.632425
+        ]
+      },
+      "properties": {
+        "opis": "Veleshnjë",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "http://lazarus.elte.hu/hun/digkonyv/topo/200e/38-41.jpg",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.883118,
+          41.193651
+        ]
+      },
+      "properties": {
+        "opis": "Lugë-Shalqizë",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://en.wikipedia.org/wiki/Lug%C3%AB-Shalqiz%C3%AB",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.615741,
+          41.039955
+        ]
+      },
+      "properties": {
+        "opis": "Tërbuf",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/728420145",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.186125,
+          40.482003
+        ]
+      },
+      "properties": {
+        "opis": "Veleshnjë",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "http://lazarus.elte.hu/hun/digkonyv/topo/200e/38-41.jpg",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.188772,
+          40.717599
+        ]
+      },
+      "properties": {
+        "opis": "Terrovë",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/728420440",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.229987,
+          40.905579
+        ]
+      },
+      "properties": {
+        "opis": "Tërvol",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/728420994",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.879693,
+          40.86095
+        ]
+      },
+      "properties": {
+        "opis": "Demollarë (Vlashuk)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/728421204",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.963476,
+          40.579296
+        ]
+      },
+      "properties": {
+        "opis": "Lugas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/728421692",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.479248,
+          41.48865
+        ]
+      },
+      "properties": {
+        "opis": "Tërbaç",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://sq.wikipedia.org/wiki/T%C3%ABrba%C3%A7i_(Bulqiz%C3%AB)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.35799,
+          41.44148
+        ]
+      },
+      "properties": {
+        "opis": "Tërnove e Madhe",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://sq.wikipedia.org/wiki/T%C3%ABrnov%C3%AB_e_Madhe",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.080698,
+          40.542137
+        ]
+      },
+      "properties": {
+        "opis": "Vëndreshë e Madhe",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/728422184",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.16514,
+          40.423772
+        ]
+      },
+      "properties": {
+        "opis": "Pavar",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/728422990",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.946175,
+          41.158878
+        ]
+      },
+      "properties": {
+        "opis": "Tërbaç",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/728423296",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.150055,
+          40.503065
+        ]
+      },
+      "properties": {
+        "opis": "Vendreshe",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/728425632",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.405594,
+          41.531638
+        ]
+      },
+      "properties": {
+        "opis": "Vlashaj",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://sq.wikipedia.org/wiki/Vlashaj_(Bulqiz%C3%AB)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.655963,
+          41.245124
+        ]
+      },
+      "properties": {
+        "opis": "Varosh",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://en.wikipedia.org/wiki/Varosh",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.134218,
+          40.511798
+        ]
+      },
+      "properties": {
+        "opis": "Vëndreshë e Vogël",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/728427223",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.237719,
+          39.961919
+        ]
+      },
+      "properties": {
+        "opis": "Lugar",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/728427592",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.171512,
+          41.255726
+        ]
+      },
+      "properties": {
+        "opis": "Lugaxhi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/728427600",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.027173,
+          40.555664
+        ]
+      },
+      "properties": {
+        "opis": "Tërpan",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "http://lazarus.elte.hu/hun/digkonyv/topo/200e/38-41.jpg",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.217634,
+          39.986041
+        ]
+      },
+      "properties": {
+        "opis": "Terihat",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://en.wikipedia.org/wiki/Terihat",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.208952,
+          40.484723
+        ]
+      },
+      "properties": {
+        "opis": "Slatinja",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "http://lazarus.elte.hu/hun/digkonyv/topo/200e/38-41.jpg",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.648821,
+          41.540197
+        ]
+      },
+      "properties": {
+        "opis": "Sukth-Vendas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/728428292",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.171358,
+          40.481813
+        ]
+      },
+      "properties": {
+        "opis": "Slatinjë",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "http://lazarus.elte.hu/hun/digkonyv/topo/200e/38-41.jpg",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.287341,
+          38.86838
+        ]
+      },
+      "properties": {
+        "opis": "Βαρετάδα (Varetada)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B5%CF%84%CE%AC%CE%B4%CE%B1_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.961523,
+          38.704307
+        ]
+      },
+      "properties": {
+        "opis": "Βάρνακας (Varnakas)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%AC%CF%81%CE%BD%CE%B1%CE%BA%CE%B1%CF%82_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.746136,
+          38.836165
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara Palairou, Aitoloakarnania)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%A0%CE%B1%CE%BB%CE%B1%CE%AF%CF%81%CE%BF%CF%85_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.973302,
+          38.563336
+        ]
+      },
+      "properties": {
+        "opis": "Τερψιθέα (Terpsithea)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A4%CE%B5%CF%81%CF%88%CE%B9%CE%B8%CE%AD%CE%B1_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.532255,
+          38.671394
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%A0%CE%B1%CE%BD%CE%B1%CE%B9%CF%84%CF%89%CE%BB%CE%B9%CE%BA%CE%BF%CF%8D_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.473761,
+          39.120682
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσιος (Agios Vlasios)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%95%CF%85%CF%81%CF%85%CF%84%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.642143,
+          38.851455
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βλαχέρνα (Agia Vlacherna)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%BB%CE%B1%CF%87%CE%AD%CF%81%CE%BD%CE%B1_%CE%95%CF%85%CF%81%CF%85%CF%84%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.606746,
+          39.056904
+        ]
+      },
+      "properties": {
+        "opis": "Βαρβαριάδα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1252788875",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.423681,
+          38.642096
+        ]
+      },
+      "properties": {
+        "opis": "Βάργιανη (Bargiani)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%AC%CF%81%CE%B3%CE%B9%CE%B1%CE%BD%CE%B7_%CE%A6%CF%89%CE%BA%CE%AF%CE%B4%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.807397,
+          38.766164
+        ]
+      },
+      "properties": {
+        "opis": "Βαρκό (Varko)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%BA%CF%8C_%CE%A0%CE%BF%CE%B3%CF%89%CE%BD%CE%AF%CE%B1%CF%82_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.379877,
+          38.931628
+        ]
+      },
+      "properties": {
+        "opis": "Βαρκό Κυπριό",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1531052869",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.407691,
+          38.732641
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%A0%CE%B1%CF%81%CE%B1%CE%BA%CE%B1%CE%BC%CF%80%CF%85%CE%BB%CE%AF%CF%89%CE%BD_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.470189,
+          38.701626
+        ]
+      },
+      "properties": {
+        "opis": "Βαρκούλια (Varkoulia)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%BA%CE%BF%CF%8D%CE%BB%CE%B9%CE%B1_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.509672,
+          38.62312
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%A0%CE%B1%CF%81%CE%B1%CE%B2%CF%8C%CE%BB%CE%B1%CF%82_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.922392,
+          38.857192
+        ]
+      },
+      "properties": {
+        "opis": "Βλάχικος (Vlachikos)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%AC%CF%87%CE%B9%CE%BA%CE%BF%CF%82_%CE%A6%CE%B8%CE%B9%CF%8E%CF%84%CE%B9%CE%B4%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.41397,
+          38.809525
+        ]
+      },
+      "properties": {
+        "opis": "Άνω Βαρδάτες (Ano Vardates)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%BD%CF%89_%CE%92%CE%B1%CF%81%CE%B4%CE%AC%CF%84%CE%B5%CF%82_%CE%A6%CE%B8%CE%B9%CF%8E%CF%84%CE%B9%CE%B4%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.264673,
+          38.888429
+        ]
+      },
+      "properties": {
+        "opis": "Βαρκά (Varka)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%BA%CE%AC_%CE%A6%CE%B8%CE%B9%CF%8E%CF%84%CE%B9%CE%B4%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.386955,
+          38.976582
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσιος (Agios Vlasios)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%99%CE%BD%CE%AC%CF%87%CE%BF%CF%85_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.667349,
+          40.123886
+        ]
+      },
+      "properties": {
+        "opis": "Варис (Грчка)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B8%D1%81_(%D0%93%D1%80%D1%87%D0%BA%D0%B0)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.17044,
+          39.196747
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχοπουλάτικα (Vlachopoulatika)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%BF%CF%80%CE%BF%CF%85%CE%BB%CE%AC%CF%84%CE%B9%CE%BA%CE%B1_%CE%A0%CE%B1%CE%BE%CF%8E%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.848517,
+          39.584591
+        ]
+      },
+      "properties": {
+        "opis": "Βαρυπατάδες (Varypatades)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CF%85%CF%80%CE%B1%CF%84%CE%AC%CE%B4%CE%B5%CF%82_%CE%9A%CE%AD%CF%81%CE%BA%CF%85%CF%81%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.863513,
+          39.613776
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσιος (Agios Vlasios)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%9A%CE%AD%CF%81%CE%BA%CF%85%CF%81%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.690441,
+          39.736086
+        ]
+      },
+      "properties": {
+        "opis": "Τερμενάδες (Termenades)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/1773904468",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.389629,
+          39.373273
+        ]
+      },
+      "properties": {
+        "opis": "Βαρκά (Varka)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%BA%CE%AC_%CE%9A%CE%B1%CF%81%CE%B4%CE%AF%CF%84%CF%83%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.580521,
+          39.289434
+        ]
+      },
+      "properties": {
+        "opis": "Βλάσι (Vlasi)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%AC%CF%83%CE%B9_%CE%9A%CE%B1%CF%81%CE%B4%CE%AF%CF%84%CF%83%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.175056,
+          39.252799
+        ]
+      },
+      "properties": {
+        "opis": "Βαρκά (Varka)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%BA%CE%AC_%CE%86%CF%81%CF%84%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.282542,
+          39.556269
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσιος (Agios Vlasios)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%98%CE%B5%CF%83%CF%80%CF%81%CF%89%CF%84%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.483023,
+          39.69179
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%98%CE%B5%CF%83%CF%80%CF%81%CF%89%CF%84%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.733502,
+          40.150383
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%9A%CF%8C%CE%BD%CE%B9%CF%84%CF%83%CE%B1%CF%82_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.636743,
+          39.823439
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχάτανο (Vlachatano)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%AC%CF%84%CE%B1%CE%BD%CE%BF_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.730655,
+          39.450805
+        ]
+      },
+      "properties": {
+        "opis": "Βάρδας (Vardas)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%AC%CF%81%CE%B4%CE%B1%CF%82_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.812411,
+          39.46529
+        ]
+      },
+      "properties": {
+        "opis": "Βαργιάδες (Vargiades)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B3%CE%B9%CE%AC%CE%B4%CE%B5%CF%82_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.894288,
+          39.419587
+        ]
+      },
+      "properties": {
+        "opis": "Βαρλαάμ (Varlaam)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%BB%CE%B1%CE%AC%CE%BC_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.873922,
+          39.411629
+        ]
+      },
+      "properties": {
+        "opis": "Τέροβο (Terovo)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A4%CE%AD%CF%81%CE%BF%CE%B2%CE%BF_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.847062,
+          39.417
+        ]
+      },
+      "properties": {
+        "opis": "Χάνι Τερόβου (Chani Terovou)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A7%CE%AC%CE%BD%CE%B9_%CE%A4%CE%B5%CF%81%CF%8C%CE%B2%CE%BF%CF%85_%CE%99%CF%89%CE%B1%CE%BD%CE%BD%CE%AF%CE%BD%CF%89%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.507451,
+          39.519808
+        ]
+      },
+      "properties": {
+        "opis": "Βλάχα (Vlacha)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%AC%CF%87%CE%B1_%CE%A4%CF%81%CE%B9%CE%BA%CE%AC%CE%BB%CF%89%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.65909,
+          39.774872
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχάβα (Vlachava)",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%AC%CE%B2%CE%B1_%CE%A4%CF%81%CE%B9%CE%BA%CE%AC%CE%BB%CF%89%CE%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.982408,
+          39.543381
+        ]
+      },
+      "properties": {
+        "opis": "Βενέτο (Veneto)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%AD%CE%BD%CE%B5%CF%84%CE%BF_%CE%9C%CE%B1%CE%B3%CE%BD%CE%B7%CF%83%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.075071,
+          39.769637
+        ]
+      },
+      "properties": {
+        "opis": "Βάρκος (Varkos)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%AC%CF%81%CE%BA%CE%BF%CF%82_%CE%9B%CE%AC%CF%81%CE%B9%CF%83%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.558767,
+          40.184199
+        ]
+      },
+      "properties": {
+        "opis": "Каливија Варику",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B8%D0%B2%D0%B8%D1%98%D0%B0_%D0%92%D0%B0%D1%80%D0%B8%D0%BA%D1%83",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.753202,
+          40.603467
+        ]
+      },
+      "properties": {
+        "opis": "Каливија Варварас",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B8%D0%B2%D0%B8%D1%98%D0%B0_%D0%92%D0%B0%D1%80%D0%B2%D0%B0%D1%80%D0%B0%D1%81",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.480052,
+          39.118081
+        ]
+      },
+      "properties": {
+        "opis": "Βαρκά (Varka)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%BA%CE%AC_%CE%95%CF%85%CF%81%CF%85%CF%84%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.584175,
+          41.539743
+        ]
+      },
+      "properties": {
+        "opis": "Долно Косоврасти",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/1895927271",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.960294,
+          41.707363
+        ]
+      },
+      "properties": {
+        "opis": "Србиново",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/node/1938903357",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.674853,
+          41.226118
+        ]
+      },
+      "properties": {
+        "opis": "Ложани",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/1952751241",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.828204,
+          41.083209
+        ]
+      },
+      "properties": {
+        "opis": "Велестово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/1952751339",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.18652,
+          41.581909
+        ]
+      },
+      "properties": {
+        "opis": "Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/1969842929",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.003082,
+          41.330776
+        ]
+      },
+      "properties": {
+        "opis": "Лозен",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/1969931428",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.528669,
+          41.499575
+        ]
+      },
+      "properties": {
+        "opis": "Варварица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2026383062",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.404137,
+          41.208408
+        ]
+      },
+      "properties": {
+        "opis": "Лознани",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/2034614558",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.56082,
+          40.972281
+        ]
+      },
+      "properties": {
+        "opis": "Велесело",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/2034798745",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.86606,
+          41.348634
+        ]
+      },
+      "properties": {
+        "opis": "Слатино",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/2038064776",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.850263,
+          41.3362
+        ]
+      },
+      "properties": {
+        "opis": "Слатински Чифлик",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/2038064910",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.524901,
+          41.47708
+        ]
+      },
+      "properties": {
+        "opis": "Власићи",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/2039895903",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.950254,
+          41.485504
+        ]
+      },
+      "properties": {
+        "opis": "Србјани",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/node/2040111580",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.031651,
+          41.588325
+        ]
+      },
+      "properties": {
+        "opis": "Србица",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/node/2041682252",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.251082,
+          41.366501
+        ]
+      },
+      "properties": {
+        "opis": "Влашко Маало",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/2328376298",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.999166,
+          39.172965
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχέρνα (Vlacherna)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%BB%CE%B1%CF%87%CE%AD%CF%81%CE%BD%CE%B1_%CE%86%CF%81%CF%84%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.029372,
+          40.6198
+        ]
+      },
+      "properties": {
+        "opis": "Βάρκες",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2791048555",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.269208,
+          40.844829
+        ]
+      },
+      "properties": {
+        "opis": "Ποτίστρες (Βαρνούντας) (Potistres (Varnoundas))",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2791603233",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.773364,
+          40.36105
+        ]
+      },
+      "properties": {
+        "opis": "Maja Varibobit",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2806079154",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.343452,
+          40.938338
+        ]
+      },
+      "properties": {
+        "opis": "Βάρνιτσα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3136692894",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.758959,
+          41.347513
+        ]
+      },
+      "properties": {
+        "opis": "Kosova (Mëzez)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/4596562639",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.832044,
+          41.252587
+        ]
+      },
+      "properties": {
+        "opis": "Kodra Varoshit",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/4596685382",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.853322,
+          41.242157
+        ]
+      },
+      "properties": {
+        "opis": "Kodra Lugjet",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/4686800741",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.871916,
+          41.212132
+        ]
+      },
+      "properties": {
+        "opis": "Hoxhaj (Luge Shalqiza)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/4688642400",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.869792,
+          41.205691
+        ]
+      },
+      "properties": {
+        "opis": "Shalqiza (Luge Shalqiza)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/4688642401",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.893245,
+          41.184903
+        ]
+      },
+      "properties": {
+        "opis": "Çakrejt (Luge Shalqiza)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/4688642402",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.907736,
+          41.198414
+        ]
+      },
+      "properties": {
+        "opis": "Luge e Siperme",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/4688642403",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.90397,
+          40.039202
+        ]
+      },
+      "properties": {
+        "opis": "Maja Lugjeve",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5172468511",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.528769,
+          40.271172
+        ]
+      },
+      "properties": {
+        "opis": "Maja Tërbaçet",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/5174260360",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.711338,
+          40.235721
+        ]
+      },
+      "properties": {
+        "opis": "Hor (Tërbaç)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/5174261840",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.659357,
+          40.238106
+        ]
+      },
+      "properties": {
+        "opis": "Lekaj (Tërbaç)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/5174261844",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.681366,
+          40.243614
+        ]
+      },
+      "properties": {
+        "opis": "Bramysh (Tërbaç)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/5174261845",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.673873,
+          40.246083
+        ]
+      },
+      "properties": {
+        "opis": "Grykë (Tërbaç)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/5174261846",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.663947,
+          40.251085
+        ]
+      },
+      "properties": {
+        "opis": "Likudhe (Tërbaç)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/5174261847",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.632344,
+          40.250958
+        ]
+      },
+      "properties": {
+        "opis": "Pirg (Tërbaç)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/5174261849",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.588867,
+          40.608357
+        ]
+      },
+      "properties": {
+        "opis": "Maja Varibopit",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5186165451",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.683474,
+          40.291824
+        ]
+      },
+      "properties": {
+        "opis": "Maja Lugjeve",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5186239610",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.839615,
+          40.306887
+        ]
+      },
+      "properties": {
+        "opis": "Kodra Varrit",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5186239679",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.693091,
+          40.257144
+        ]
+      },
+      "properties": {
+        "opis": "Sinovakaj (Tërbaç)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/5186239826",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.486346,
+          40.573139
+        ]
+      },
+      "properties": {
+        "opis": "Maja Varreve",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5188038595",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.925381,
+          40.944474
+        ]
+      },
+      "properties": {
+        "opis": "Kodra Varri i Pepës",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5193872305",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.894841,
+          40.938485
+        ]
+      },
+      "properties": {
+        "opis": "Maja Varrezave",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5193872431",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2233,
+          39.655926
+        ]
+      },
+      "properties": {
+        "opis": "Mali i Vlashit",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/5222885689",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.107571,
+          39.946895
+        ]
+      },
+      "properties": {
+        "opis": "Maja Varroshit",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5224592613",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.961654,
+          40.053174
+        ]
+      },
+      "properties": {
+        "opis": "Maja Lugjit",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5227710029",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.076812,
+          40.009366
+        ]
+      },
+      "properties": {
+        "opis": "Palojnor (Vartaj)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5227710233",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0511,
+          40.232757
+        ]
+      },
+      "properties": {
+        "opis": "Maja Terzorit",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/5240728216",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.006211,
+          40.096868
+        ]
+      },
+      "properties": {
+        "opis": "Maja Veles",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/5240731823",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.270183,
+          40.323171
+        ]
+      },
+      "properties": {
+        "opis": "Kodra Varrit",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5244323218",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.535379,
+          40.071973
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχοβούνι (Vlahovouni)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/5244325213",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.156191,
+          40.492315
+        ]
+      },
+      "properties": {
+        "opis": "Bakias (Vendresha e Madhe)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/5251668040",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.140037,
+          40.491109
+        ]
+      },
+      "properties": {
+        "opis": "Dushatjar (Vendresha e Madhe)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/5251668042",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.140729,
+          40.440105
+        ]
+      },
+      "properties": {
+        "opis": "Veleshnjarët (Vinokash Fushë)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/5251968125",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.870062,
+          40.408023
+        ]
+      },
+      "properties": {
+        "opis": "Maja Varrit Bardhë",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5253798563",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.634213,
+          40.616347
+        ]
+      },
+      "properties": {
+        "opis": "Maja Varvan",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5271955916",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.712168,
+          40.484364
+        ]
+      },
+      "properties": {
+        "opis": "Maja Vardhës",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5271956817",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.720043,
+          40.43127
+        ]
+      },
+      "properties": {
+        "opis": "Kodra Varrevet",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5304856026",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.456302,
+          40.810099
+        ]
+      },
+      "properties": {
+        "opis": "Maja Varri i Plakës",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5308219787",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.92513,
+          40.638635
+        ]
+      },
+      "properties": {
+        "opis": "Merkaj (Veleshnjë)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "http://lazarus.elte.hu/hun/digkonyv/topo/200e/38-41.jpg",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.938963,
+          40.633871
+        ]
+      },
+      "properties": {
+        "opis": "Losekaj (Veleshnjë)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "http://lazarus.elte.hu/hun/digkonyv/topo/200e/38-41.jpg",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.944113,
+          40.627766
+        ]
+      },
+      "properties": {
+        "opis": "Kaçelaj (Veleshnjë)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "http://lazarus.elte.hu/hun/digkonyv/topo/200e/38-41.jpg",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.932047,
+          40.621746
+        ]
+      },
+      "properties": {
+        "opis": "Luftinjë (Veleshnjë)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "http://lazarus.elte.hu/hun/digkonyv/topo/200e/38-41.jpg",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.543845,
+          41.248168
+        ]
+      },
+      "properties": {
+        "opis": "Βλάχικα καλύβια",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/5434581431",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.933957,
+          41.315148
+        ]
+      },
+      "properties": {
+        "opis": "Lugjas (Priskë e Madhe)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5554285234",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.052182,
+          39.795009
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχούλι (Vlachouli)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/6027073255",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9019,
+          40.854908
+        ]
+      },
+      "properties": {
+        "opis": "Vlashuk",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/6043550305",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.173222,
+          41.134891
+        ]
+      },
+      "properties": {
+        "opis": "Βλάχικα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/6720624540",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.574968,
+          41.547463
+        ]
+      },
+      "properties": {
+        "opis": "Горно Косоврасти",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/6736691241",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.005787,
+          38.806892
+        ]
+      },
+      "properties": {
+        "opis": "Βαρικά",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/6797436103",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.955717,
+          41.510784
+        ]
+      },
+      "properties": {
+        "opis": "Ложионица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/7729019367",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.65295,
+          41.368894
+        ]
+      },
+      "properties": {
+        "opis": "Плетвар",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B5%D1%82%D0%B2%D0%B0%D1%80",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.99307,
+          38.62245
+        ]
+      },
+      "properties": {
+        "opis": "Βλαχοβούνι",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/8749065286",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.55689,
+          38.73934
+        ]
+      },
+      "properties": {
+        "opis": "Βαρέλι",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8779369827",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.322322,
+          40.06226
+        ]
+      },
+      "properties": {
+        "opis": "Τερψιθέα (Terpsithea)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/8934838875",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.338251,
+          40.966566
+        ]
+      },
+      "properties": {
+        "opis": "Терзијев Врв",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/8945053104",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.311883,
+          40.148561
+        ]
+      },
+      "properties": {
+        "opis": "Βαρλαμάς (Varlamas)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8959960315",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.831559,
+          40.969887
+        ]
+      },
+      "properties": {
+        "opis": "Лако Сигној (Вакафски Гној)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/9147493556",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.943467,
+          38.932124
+        ]
+      },
+      "properties": {
+        "opis": "Βαρκό Παλιαμπέλων (Varko)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%BA%CF%8C_%CE%A0%CE%B1%CE%BB%CE%B9%CE%B1%CE%BC%CF%80%CE%AD%CE%BB%CF%89%CE%BD_%CE%91%CE%B9%CF%84%CF%89%CE%BB%CE%BF%CE%B1%CE%BA%CE%B1%CF%81%CE%BD%CE%B1%CE%BD%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.609494,
+          41.134209
+        ]
+      },
+      "properties": {
+        "opis": "Βλάχαινα (Vlachena)",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/9690460689",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.067109,
+          39.341574
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσιος (Agios Vlassios)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%9C%CE%B1%CE%B3%CE%BD%CE%B7%CF%83%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.821007,
+          40.479141
+        ]
+      },
+      "properties": {
+        "opis": "Βαρικα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/10632490398",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.894981,
+          40.14335
+        ]
+      },
+      "properties": {
+        "opis": "Βαρδανάρια (Vardanaria)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/11356024753",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.244011,
+          40.62654
+        ]
+      },
+      "properties": {
+        "opis": "Βλάχικα καλύβια",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/11693407865",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.868125,
+          41.273061
+        ]
+      },
+      "properties": {
+        "opis": "Варелова Тумба",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/12249088545",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.78313,
+          41.738384
+        ]
+      },
+      "properties": {
+        "opis": "Влашка могила",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/12926749982",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.894185,
+          41.553789
+        ]
+      },
+      "properties": {
+        "opis": "Вараде",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/12928107150",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.112371,
+          41.541953
+        ]
+      },
+      "properties": {
+        "opis": "Вардар Чифлик",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B4%D0%B0%D1%80_%D0%A7%D0%B8%D1%84%D0%BB%D0%B8%D0%BA",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.389077,
+          40.422277
+        ]
+      },
+      "properties": {
+        "opis": "Λοζίκι",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/13418048183",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.96342,
+          41.500968
+        ]
+      },
+      "properties": {
+        "opis": "Влаша глава",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/13484845963",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.723001,
+          41.628902
+        ]
+      },
+      "properties": {
+        "opis": "Вардището",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/14260536946",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              20.850758,
+              41.350246
+            ],
+            [
+              20.850636,
+              41.35265
+            ],
+            [
+              20.84491,
+              41.357123
+            ],
+            [
+              20.843445,
+              41.356397
+            ],
+            [
+              20.843311,
+              41.354877
+            ],
+            [
+              20.845966,
+              41.351871
+            ],
+            [
+              20.848389,
+              41.351357
+            ],
+            [
+              20.850148,
+              41.349696
+            ],
+            [
+              20.850758,
+              41.350246
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Слатинско Езеро",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/way/56219905",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.85209,
+          39.211518
+        ]
+      },
+      "properties": {
+        "opis": "Σίγρι (Sigri)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%A3%CE%AF%CE%B3%CF%81%CE%B9",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.80629,
+          41.57615
+        ]
+      },
+      "properties": {
+        "opis": "Влахово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/273814274",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.891441,
+          41.479436
+        ]
+      },
+      "properties": {
+        "opis": "Върба",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273814766",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.354915,
+          41.41839
+        ]
+      },
+      "properties": {
+        "opis": "мах. Прогрес",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273816904",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.399819,
+          41.295394
+        ]
+      },
+      "properties": {
+        "opis": "Лозенградци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://en.wikipedia.org/wiki/Lozengradtsi",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.159222,
+          41.471035
+        ]
+      },
+      "properties": {
+        "opis": "Върлино",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273872857",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.021434,
+          41.465737
+        ]
+      },
+      "properties": {
+        "opis": "Върли дол",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273873579",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.97409,
+          41.5595
+        ]
+      },
+      "properties": {
+        "opis": "Върбина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273874578",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.321133,
+          41.352668
+        ]
+      },
+      "properties": {
+        "opis": "мах.Върли дол",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273874729",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.27012,
+          41.57477
+        ]
+      },
+      "properties": {
+        "opis": "Велешани",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/273875843",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.37963,
+          41.542687
+        ]
+      },
+      "properties": {
+        "opis": "Върхари",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273876676",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.56386,
+          41.69768
+        ]
+      },
+      "properties": {
+        "opis": "Върбово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273879635",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.596216,
+          40.814601
+        ]
+      },
+      "properties": {
+        "opis": "Сигили",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://tr.wikipedia.org/wiki/Si%C4%9Filli%2C_Ke%C5%9Fan",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.367235,
+          41.405451
+        ]
+      },
+      "properties": {
+        "opis": "Върбен",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D1%8A%D1%80%D0%B1%D0%B5%D0%BD_(%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%9A%D1%8A%D1%80%D0%B4%D0%B6%D0%B0%D0%BB%D0%B8)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.555521,
+          40.057877
+        ]
+      },
+      "properties": {
+        "opis": "Терзилер",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://tr.wikipedia.org/wiki/Terziler%2C_%C3%87anakkale",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.261273,
+          39.929702
+        ]
+      },
+      "properties": {
+        "opis": "Βάρος (Varos)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%AC%CF%81%CE%BF%CF%82_%CE%9B%CE%AE%CE%BC%CE%BD%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.047819,
+          38.570797
+        ]
+      },
+      "properties": {
+        "opis": "Άγιος Βλάσιος (Agios Vlasios)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%86%CE%B3%CE%B9%CE%BF%CF%82_%CE%92%CE%BB%CE%AC%CF%83%CE%B9%CE%BF%CF%82_%CE%95%CF%85%CE%B2%CE%BF%CE%AF%CE%B1%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.370352,
+          41.159259
+        ]
+      },
+      "properties": {
+        "opis": "Терпситеа",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://en.wikipedia.org/wiki/List_of_former_toponyms_in_Drama_Prefecture",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.399896,
+          38.9644
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα (Agia Varvara)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%91%CE%B3%CE%AF%CE%B1_%CE%92%CE%B1%CF%81%CE%B2%CE%AC%CF%81%CE%B1_%CE%9B%CE%AD%CF%83%CE%B2%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.575522,
+          39.080162
+        ]
+      },
+      "properties": {
+        "opis": "Βαρειά (Vareia)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B1%CF%81%CE%B5%CE%B9%CE%AC_%CE%9B%CE%AD%CF%83%CE%B2%CE%BF%CF%85",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.277343,
+          41.577197
+        ]
+      },
+      "properties": {
+        "opis": "Велешани, мах. Кокиче",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/2097276369",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.713477,
+          40.670483
+        ]
+      },
+      "properties": {
+        "opis": "Αγιά Βαρβάρα (Agia Varvara)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2160393343",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.614751,
+          40.627724
+        ]
+      },
+      "properties": {
+        "opis": "Βαράδια (Varadia)",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2165680930",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.641187,
+          41.406261
+        ]
+      },
+      "properties": {
+        "opis": "Сигирџили",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1rc%C4%B1l%C4%B1%2C_Uzunk%C3%B6pr%C3%BC",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.273903,
+          41.720869
+        ]
+      },
+      "properties": {
+        "opis": "Върбенци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2830388315",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.545759,
+          41.746808
+        ]
+      },
+      "properties": {
+        "opis": "Авариз",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://tr.wikipedia.org/wiki/Avar%C4%B1z%2C_Edirne",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.59121,
+          41.343921
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3706417728",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.792889,
+          41.572768
+        ]
+      },
+      "properties": {
+        "opis": "кв. Горно Влахово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/4563868700",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.101616,
+          41.349567
+        ]
+      },
+      "properties": {
+        "opis": "Βήρσαν (Virsan (Varshen))",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D1%8A%D1%80%D1%88%D0%B5%D0%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.658604,
+          41.385562
+        ]
+      },
+      "properties": {
+        "opis": "Βαρβάρα",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/13275791091",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.04585,
+          41.412428
+        ]
+      },
+      "properties": {
+        "opis": "Κρεμαστά (Kremasta (Lozna))",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://en.wikipedia.org/wiki/List_of_former_toponyms_in_Drama_Prefecture",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.757883,
+            38.439852
+          ],
+          [
+            21.756561,
+            38.431486
+          ],
+          [
+            21.761242,
+            38.428382
+          ],
+          [
+            21.761726,
+            38.425403
+          ],
+          [
+            21.763838,
+            38.423393
+          ],
+          [
+            21.763093,
+            38.421807
+          ],
+          [
+            21.768077,
+            38.414364
+          ],
+          [
+            21.773516,
+            38.412729
+          ],
+          [
+            21.777794,
+            38.409606
+          ],
+          [
+            21.782003,
+            38.403196
+          ],
+          [
+            21.787416,
+            38.402155
+          ],
+          [
+            21.78991,
+            38.398053
+          ],
+          [
+            21.796095,
+            38.392673
+          ],
+          [
+            21.801098,
+            38.389929
+          ],
+          [
+            21.808238,
+            38.391857
+          ],
+          [
+            21.819492,
+            38.381057
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Βαριά",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/30409067",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.712735,
+            41.781522
+          ],
+          [
+            21.727666,
+            41.770337
+          ],
+          [
+            21.738762,
+            41.768963
+          ],
+          [
+            21.73741,
+            41.762679
+          ],
+          [
+            21.742222,
+            41.753538
+          ],
+          [
+            21.766904,
+            41.738192
+          ],
+          [
+            21.773148,
+            41.73025
+          ],
+          [
+            21.772193,
+            41.722137
+          ],
+          [
+            21.787337,
+            41.71988
+          ],
+          [
+            21.784498,
+            41.707048
+          ],
+          [
+            21.792601,
+            41.702293
+          ],
+          [
+            21.79275,
+            41.688922
+          ],
+          [
+            21.818204,
+            41.690458
+          ],
+          [
+            21.832151,
+            41.681258
+          ],
+          [
+            21.829013,
+            41.670997
+          ],
+          [
+            21.83272,
+            41.665118
+          ],
+          [
+            21.845748,
+            41.658411
+          ],
+          [
+            21.859183,
+            41.656782
+          ],
+          [
+            21.864316,
+            41.662871
+          ],
+          [
+            21.88049,
+            41.658215
+          ],
+          [
+            21.873608,
+            41.639878
+          ],
+          [
+            21.88549,
+            41.628423
+          ],
+          [
+            21.907892,
+            41.625306
+          ],
+          [
+            21.915305,
+            41.615587
+          ],
+          [
+            21.921989,
+            41.613553
+          ],
+          [
+            21.919978,
+            41.592739
+          ],
+          [
+            21.931865,
+            41.592211
+          ],
+          [
+            21.93746,
+            41.582949
+          ],
+          [
+            21.950426,
+            41.586488
+          ],
+          [
+            21.968991,
+            41.572873
+          ],
+          [
+            21.969684,
+            41.567386
+          ],
+          [
+            21.964969,
+            41.563051
+          ],
+          [
+            21.969601,
+            41.555873
+          ],
+          [
+            21.98038,
+            41.555279
+          ],
+          [
+            22.007219,
+            41.565404
+          ],
+          [
+            22.035997,
+            41.555878
+          ],
+          [
+            22.042474,
+            41.54737
+          ],
+          [
+            22.061188,
+            41.539767
+          ],
+          [
+            22.072775,
+            41.546007
+          ],
+          [
+            22.101327,
+            41.536936
+          ],
+          [
+            22.123911,
+            41.542036
+          ],
+          [
+            22.136094,
+            41.540176
+          ],
+          [
+            22.137687,
+            41.53445
+          ],
+          [
+            22.128509,
+            41.525829
+          ],
+          [
+            22.104905,
+            41.512767
+          ],
+          [
+            22.103545,
+            41.501933
+          ],
+          [
+            22.109218,
+            41.496043
+          ],
+          [
+            22.13265,
+            41.503009
+          ],
+          [
+            22.13177,
+            41.495508
+          ],
+          [
+            22.141614,
+            41.479185
+          ],
+          [
+            22.155969,
+            41.470017
+          ],
+          [
+            22.159494,
+            41.462701
+          ],
+          [
+            22.177947,
+            41.453667
+          ],
+          [
+            22.200515,
+            41.452312
+          ],
+          [
+            22.184653,
+            41.434571
+          ],
+          [
+            22.187689,
+            41.43005
+          ],
+          [
+            22.20684,
+            41.419761
+          ],
+          [
+            22.22038,
+            41.425783
+          ],
+          [
+            22.229488,
+            41.423969
+          ],
+          [
+            22.237396,
+            41.418055
+          ],
+          [
+            22.250732,
+            41.415714
+          ],
+          [
+            22.25564,
+            41.403946
+          ],
+          [
+            22.277264,
+            41.410428
+          ],
+          [
+            22.300841,
+            41.40333
+          ],
+          [
+            22.319898,
+            41.391574
+          ],
+          [
+            22.352674,
+            41.390658
+          ],
+          [
+            22.364237,
+            41.383027
+          ],
+          [
+            22.374231,
+            41.388151
+          ],
+          [
+            22.376211,
+            41.379521
+          ],
+          [
+            22.396861,
+            41.375828
+          ],
+          [
+            22.417195,
+            41.363226
+          ],
+          [
+            22.424874,
+            41.350804
+          ],
+          [
+            22.445322,
+            41.335307
+          ],
+          [
+            22.4501,
+            41.325546
+          ],
+          [
+            22.469519,
+            41.327463
+          ],
+          [
+            22.470517,
+            41.320188
+          ],
+          [
+            22.47785,
+            41.321227
+          ],
+          [
+            22.4816,
+            41.31547
+          ],
+          [
+            22.478939,
+            41.310054
+          ],
+          [
+            22.484121,
+            41.304248
+          ],
+          [
+            22.475308,
+            41.296478
+          ],
+          [
+            22.487544,
+            41.265606
+          ],
+          [
+            22.483842,
+            41.252924
+          ],
+          [
+            22.498374,
+            41.240331
+          ],
+          [
+            22.503653,
+            41.22766
+          ],
+          [
+            22.500858,
+            41.21999
+          ],
+          [
+            22.513325,
+            41.216382
+          ],
+          [
+            22.519087,
+            41.204138
+          ],
+          [
+            22.529628,
+            41.197777
+          ],
+          [
+            22.534847,
+            41.187423
+          ],
+          [
+            22.52649,
+            41.179058
+          ],
+          [
+            22.530824,
+            41.172993
+          ],
+          [
+            22.518829,
+            41.155668
+          ],
+          [
+            22.536306,
+            41.130148
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Вардар",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/17938756",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            20.973534,
+            39.857776
+          ],
+          [
+            20.974032,
+            39.854322
+          ],
+          [
+            20.970368,
+            39.853439
+          ],
+          [
+            20.968512,
+            39.850762
+          ],
+          [
+            20.96995,
+            39.845704
+          ],
+          [
+            20.968383,
+            39.840992
+          ],
+          [
+            20.972686,
+            39.834773
+          ],
+          [
+            20.975348,
+            39.835253
+          ],
+          [
+            20.978796,
+            39.831437
+          ],
+          [
+            20.977567,
+            39.830004
+          ],
+          [
+            20.977697,
+            39.824675
+          ],
+          [
+            20.974199,
+            39.821538
+          ],
+          [
+            20.974923,
+            39.819754
+          ],
+          [
+            20.973405,
+            39.816993
+          ],
+          [
+            20.976278,
+            39.814127
+          ],
+          [
+            20.974982,
+            39.809695
+          ],
+          [
+            20.972407,
+            39.808444
+          ],
+          [
+            20.973008,
+            39.805511
+          ],
+          [
+            20.97127,
+            39.804429
+          ],
+          [
+            20.973519,
+            39.803168
+          ],
+          [
+            20.97107,
+            39.802714
+          ],
+          [
+            20.971673,
+            39.801499
+          ],
+          [
+            20.970085,
+            39.800923
+          ],
+          [
+            20.971126,
+            39.799379
+          ],
+          [
+            20.96787,
+            39.797799
+          ],
+          [
+            20.968662,
+            39.79543
+          ],
+          [
+            20.965875,
+            39.791587
+          ],
+          [
+            20.966914,
+            39.78797
+          ],
+          [
+            20.963319,
+            39.785843
+          ],
+          [
+            20.961013,
+            39.78614
+          ],
+          [
+            20.960305,
+            39.78501
+          ],
+          [
+            20.961602,
+            39.784484
+          ],
+          [
+            20.958426,
+            39.782697
+          ],
+          [
+            20.958754,
+            39.780976
+          ],
+          [
+            20.952396,
+            39.778258
+          ],
+          [
+            20.952174,
+            39.775509
+          ],
+          [
+            20.954899,
+            39.772938
+          ],
+          [
+            20.953479,
+            39.770774
+          ],
+          [
+            20.956527,
+            39.77124
+          ],
+          [
+            20.955439,
+            39.769547
+          ],
+          [
+            20.962406,
+            39.76853
+          ],
+          [
+            20.960522,
+            39.7663
+          ],
+          [
+            20.964937,
+            39.764991
+          ],
+          [
+            20.963563,
+            39.762973
+          ],
+          [
+            20.964672,
+            39.761265
+          ],
+          [
+            20.967531,
+            39.762192
+          ],
+          [
+            20.968122,
+            39.761035
+          ],
+          [
+            20.966003,
+            39.760266
+          ],
+          [
+            20.965165,
+            39.758185
+          ],
+          [
+            20.967702,
+            39.750807
+          ],
+          [
+            20.963501,
+            39.747187
+          ],
+          [
+            20.965218,
+            39.746497
+          ],
+          [
+            20.968384,
+            39.748242
+          ],
+          [
+            20.969231,
+            39.746278
+          ],
+          [
+            20.965685,
+            39.744631
+          ],
+          [
+            20.965062,
+            39.742878
+          ],
+          [
+            20.968672,
+            39.741499
+          ],
+          [
+            20.969623,
+            39.738221
+          ],
+          [
+            20.972694,
+            39.737806
+          ],
+          [
+            20.970273,
+            39.734882
+          ],
+          [
+            20.97127,
+            39.731983
+          ],
+          [
+            20.968149,
+            39.729799
+          ],
+          [
+            20.970086,
+            39.727891
+          ],
+          [
+            20.967222,
+            39.727994
+          ],
+          [
+            20.96712,
+            39.725857
+          ],
+          [
+            20.964683,
+            39.725308
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Βάρδας (Vardas)",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/27105733",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            19.864615,
+            41.444108
+          ],
+          [
+            19.859962,
+            41.431089
+          ],
+          [
+            19.856047,
+            41.427127
+          ],
+          [
+            19.847933,
+            41.424851
+          ],
+          [
+            19.843622,
+            41.421467
+          ],
+          [
+            19.840487,
+            41.420829
+          ],
+          [
+            19.840585,
+            41.417454
+          ],
+          [
+            19.836478,
+            41.413934
+          ],
+          [
+            19.830216,
+            41.403903
+          ],
+          [
+            19.825939,
+            41.401315
+          ],
+          [
+            19.824792,
+            41.396991
+          ],
+          [
+            19.826527,
+            41.393412
+          ],
+          [
+            19.821725,
+            41.391508
+          ],
+          [
+            19.817596,
+            41.387233
+          ],
+          [
+            19.814504,
+            41.386632
+          ],
+          [
+            19.812324,
+            41.383273
+          ],
+          [
+            19.809822,
+            41.382558
+          ],
+          [
+            19.802341,
+            41.385444
+          ],
+          [
+            19.782661,
+            41.388477
+          ],
+          [
+            19.768106,
+            41.399839
+          ],
+          [
+            19.757549,
+            41.399725
+          ],
+          [
+            19.753531,
+            41.404657
+          ],
+          [
+            19.749303,
+            41.40706
+          ],
+          [
+            19.749935,
+            41.408437
+          ],
+          [
+            19.74444,
+            41.414636
+          ],
+          [
+            19.735827,
+            41.41413
+          ],
+          [
+            19.730369,
+            41.41513
+          ],
+          [
+            19.727036,
+            41.422168
+          ],
+          [
+            19.724653,
+            41.423592
+          ],
+          [
+            19.728267,
+            41.423967
+          ],
+          [
+            19.728386,
+            41.425352
+          ],
+          [
+            19.724596,
+            41.426547
+          ],
+          [
+            19.727065,
+            41.427166
+          ],
+          [
+            19.726739,
+            41.431735
+          ],
+          [
+            19.727743,
+            41.433221
+          ],
+          [
+            19.718267,
+            41.434322
+          ],
+          [
+            19.716508,
+            41.432925
+          ],
+          [
+            19.716594,
+            41.433903
+          ],
+          [
+            19.709624,
+            41.435107
+          ],
+          [
+            19.709126,
+            41.436625
+          ],
+          [
+            19.704876,
+            41.438179
+          ],
+          [
+            19.704857,
+            41.440027
+          ],
+          [
+            19.701756,
+            41.442826
+          ],
+          [
+            19.702266,
+            41.444275
+          ],
+          [
+            19.700078,
+            41.444367
+          ],
+          [
+            19.69943,
+            41.446833
+          ],
+          [
+            19.696839,
+            41.447204
+          ],
+          [
+            19.696977,
+            41.451474
+          ],
+          [
+            19.695075,
+            41.453045
+          ],
+          [
+            19.695733,
+            41.455358
+          ],
+          [
+            19.694489,
+            41.456433
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Lumi i Tërkuzës",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "10",
+        "izvor": "https://en.wikipedia.org/wiki/Ish%C3%ABm_(river)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            23.26118,
+            41.735455
+          ],
+          [
+            23.247,
+            41.738229
+          ],
+          [
+            23.241291,
+            41.73816
+          ],
+          [
+            23.236372,
+            41.736495
+          ],
+          [
+            23.227803,
+            41.737429
+          ],
+          [
+            23.22449,
+            41.739516
+          ],
+          [
+            23.222532,
+            41.738517
+          ],
+          [
+            23.211979,
+            41.743393
+          ],
+          [
+            23.209633,
+            41.742469
+          ],
+          [
+            23.208468,
+            41.74367
+          ],
+          [
+            23.20834,
+            41.742432
+          ],
+          [
+            23.206823,
+            41.743955
+          ],
+          [
+            23.206462,
+            41.741346
+          ],
+          [
+            23.20294,
+            41.741438
+          ],
+          [
+            23.203022,
+            41.739616
+          ],
+          [
+            23.200055,
+            41.73954
+          ],
+          [
+            23.196039,
+            41.736444
+          ],
+          [
+            23.192929,
+            41.736069
+          ],
+          [
+            23.189893,
+            41.732869
+          ],
+          [
+            23.18037,
+            41.731845
+          ],
+          [
+            23.176051,
+            41.728297
+          ],
+          [
+            23.171475,
+            41.728231
+          ],
+          [
+            23.168338,
+            41.725853
+          ],
+          [
+            23.156202,
+            41.728299
+          ],
+          [
+            23.155184,
+            41.730318
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Влахина",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/185589908",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.213626,
+            41.579283
+          ],
+          [
+            21.205577,
+            41.58136
+          ],
+          [
+            21.193296,
+            41.580749
+          ],
+          [
+            21.185606,
+            41.582679
+          ],
+          [
+            21.183079,
+            41.585509
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Слатинска Река",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/way/186306891",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.240082,
+            39.985434
+          ],
+          [
+            21.24368,
+            39.989217
+          ],
+          [
+            21.244289,
+            39.992599
+          ],
+          [
+            21.24925,
+            39.990343
+          ],
+          [
+            21.24962,
+            39.991652
+          ],
+          [
+            21.24806,
+            39.992449
+          ],
+          [
+            21.24945,
+            39.994465
+          ],
+          [
+            21.256093,
+            39.992879
+          ],
+          [
+            21.256472,
+            39.989851
+          ],
+          [
+            21.257904,
+            39.988813
+          ],
+          [
+            21.261512,
+            39.990546
+          ],
+          [
+            21.26039,
+            39.993572
+          ],
+          [
+            21.264227,
+            39.997019
+          ],
+          [
+            21.267551,
+            39.993037
+          ],
+          [
+            21.269543,
+            39.993901
+          ],
+          [
+            21.270277,
+            39.99612
+          ],
+          [
+            21.278536,
+            39.998716
+          ],
+          [
+            21.28668,
+            39.995946
+          ],
+          [
+            21.291438,
+            39.997569
+          ],
+          [
+            21.297158,
+            39.994675
+          ],
+          [
+            21.297087,
+            39.992741
+          ],
+          [
+            21.299927,
+            39.988467
+          ],
+          [
+            21.299395,
+            39.985091
+          ],
+          [
+            21.301745,
+            39.981625
+          ],
+          [
+            21.303356,
+            39.98134
+          ],
+          [
+            21.30321,
+            39.978756
+          ],
+          [
+            21.307425,
+            39.977652
+          ],
+          [
+            21.307707,
+            39.974828
+          ],
+          [
+            21.312659,
+            39.973379
+          ],
+          [
+            21.310945,
+            39.970351
+          ],
+          [
+            21.317145,
+            39.971734
+          ],
+          [
+            21.320589,
+            39.973962
+          ],
+          [
+            21.322698,
+            39.973475
+          ],
+          [
+            21.323583,
+            39.971424
+          ],
+          [
+            21.325167,
+            39.971525
+          ],
+          [
+            21.329489,
+            39.975382
+          ],
+          [
+            21.332602,
+            39.974704
+          ],
+          [
+            21.339351,
+            39.976422
+          ],
+          [
+            21.339977,
+            39.980437
+          ],
+          [
+            21.341876,
+            39.979824
+          ],
+          [
+            21.349758,
+            39.981703
+          ],
+          [
+            21.349834,
+            39.982587
+          ],
+          [
+            21.34686,
+            39.982612
+          ],
+          [
+            21.345454,
+            39.983925
+          ],
+          [
+            21.347712,
+            39.985284
+          ],
+          [
+            21.350394,
+            39.98483
+          ],
+          [
+            21.353518,
+            39.982266
+          ],
+          [
+            21.360562,
+            39.985536
+          ],
+          [
+            21.361609,
+            39.984424
+          ],
+          [
+            21.361392,
+            39.981205
+          ],
+          [
+            21.366183,
+            39.979647
+          ],
+          [
+            21.37107,
+            39.979749
+          ],
+          [
+            21.375372,
+            39.984965
+          ],
+          [
+            21.383716,
+            39.988105
+          ],
+          [
+            21.381967,
+            39.997313
+          ],
+          [
+            21.39027,
+            40.012231
+          ],
+          [
+            21.404354,
+            40.017698
+          ],
+          [
+            21.408993,
+            40.02301
+          ],
+          [
+            21.413152,
+            40.02547
+          ],
+          [
+            21.416953,
+            40.032615
+          ],
+          [
+            21.417154,
+            40.037573
+          ],
+          [
+            21.420222,
+            40.039586
+          ],
+          [
+            21.427752,
+            40.041924
+          ],
+          [
+            21.437009,
+            40.042086
+          ],
+          [
+            21.448749,
+            40.047709
+          ],
+          [
+            21.459716,
+            40.045434
+          ],
+          [
+            21.466077,
+            40.047103
+          ],
+          [
+            21.4726,
+            40.045971
+          ],
+          [
+            21.475583,
+            40.04969
+          ],
+          [
+            21.479926,
+            40.051335
+          ],
+          [
+            21.487195,
+            40.048713
+          ],
+          [
+            21.488258,
+            40.050072
+          ],
+          [
+            21.494529,
+            40.05102
+          ],
+          [
+            21.50236,
+            40.048183
+          ],
+          [
+            21.503699,
+            40.051008
+          ],
+          [
+            21.508559,
+            40.049016
+          ],
+          [
+            21.512582,
+            40.051441
+          ],
+          [
+            21.514631,
+            40.047962
+          ],
+          [
+            21.517804,
+            40.050826
+          ],
+          [
+            21.522317,
+            40.05126
+          ],
+          [
+            21.528201,
+            40.054359
+          ],
+          [
+            21.53104,
+            40.053629
+          ],
+          [
+            21.53315,
+            40.050115
+          ],
+          [
+            21.545584,
+            40.049939
+          ],
+          [
+            21.55004,
+            40.052168
+          ],
+          [
+            21.555446,
+            40.051725
+          ],
+          [
+            21.557372,
+            40.050363
+          ],
+          [
+            21.560049,
+            40.053256
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Βενέτικος (Venetikos)",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "2",
+        "izvor": "https://el.wikipedia.org/wiki/%CE%92%CE%B5%CE%BD%CE%AD%CF%84%CE%B9%CE%BA%CE%BF%CF%82",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            19.966059,
+            41.432849
+          ],
+          [
+            19.958279,
+            41.432226
+          ],
+          [
+            19.955022,
+            41.434265
+          ],
+          [
+            19.949224,
+            41.434226
+          ],
+          [
+            19.943538,
+            41.432381
+          ],
+          [
+            19.933645,
+            41.431705
+          ],
+          [
+            19.93087,
+            41.42872
+          ],
+          [
+            19.925034,
+            41.428816
+          ],
+          [
+            19.924212,
+            41.435928
+          ],
+          [
+            19.914823,
+            41.44016
+          ],
+          [
+            19.913313,
+            41.444771
+          ],
+          [
+            19.907565,
+            41.446707
+          ],
+          [
+            19.901196,
+            41.446681
+          ],
+          [
+            19.895065,
+            41.444074
+          ],
+          [
+            19.888202,
+            41.443045
+          ],
+          [
+            19.879738,
+            41.442771
+          ],
+          [
+            19.87281,
+            41.445596
+          ],
+          [
+            19.866542,
+            41.444757
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Tërkuzë",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "10",
+        "izvor": "https://en.wikipedia.org/wiki/Ish%C3%ABm_(river)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.748149,
+            40.659765
+          ],
+          [
+            22.749942,
+            40.657644
+          ],
+          [
+            22.755225,
+            40.656004
+          ],
+          [
+            22.758306,
+            40.653271
+          ],
+          [
+            22.762969,
+            40.653227
+          ],
+          [
+            22.766716,
+            40.65153
+          ],
+          [
+            22.769216,
+            40.646408
+          ],
+          [
+            22.781684,
+            40.642936
+          ],
+          [
+            22.7913,
+            40.642829
+          ],
+          [
+            22.7952,
+            40.640632
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Παλιά κοίτη Αξιού (Μικρός Βαρδάρης)",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/776103877",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    }
+  ]
+}

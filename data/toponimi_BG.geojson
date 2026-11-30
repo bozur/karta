@@ -1,0 +1,5137 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.325685,
+          42.673454
+        ]
+      },
+      "properties": {
+        "opis": "ж.к. Лозенец",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/253528701",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.80629,
+          41.57615
+        ]
+      },
+      "properties": {
+        "opis": "Влахово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/273814274",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.891441,
+          41.479436
+        ]
+      },
+      "properties": {
+        "opis": "Върба",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273814766",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.370535,
+          41.505937
+        ]
+      },
+      "properties": {
+        "opis": "Лозеница",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B5%D0%BD%D0%B8%D1%86%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.342864,
+          42.050906
+        ]
+      },
+      "properties": {
+        "opis": "Върбица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273815091",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.05556,
+          42.16074
+        ]
+      },
+      "properties": {
+        "opis": "Слатино",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/273815428",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.841905,
+          42.593269
+        ]
+      },
+      "properties": {
+        "opis": "Слатино",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/273816284",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.354915,
+          41.41839
+        ]
+      },
+      "properties": {
+        "opis": "мах. Прогрес",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273816904",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.987133,
+          42.329774
+        ]
+      },
+      "properties": {
+        "opis": "Долно Вършило",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273817140",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.399819,
+          41.295394
+        ]
+      },
+      "properties": {
+        "opis": "Лозенградци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://en.wikipedia.org/wiki/Lozengradtsi",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.965953,
+          42.420825
+        ]
+      },
+      "properties": {
+        "opis": "Върбен",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273817484",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.159222,
+          41.471035
+        ]
+      },
+      "properties": {
+        "opis": "Върлино",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273872857",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.229376,
+          41.740078
+        ]
+      },
+      "properties": {
+        "opis": "Влахи",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%85%D0%B8",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.021434,
+          41.465737
+        ]
+      },
+      "properties": {
+        "opis": "Върли дол",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273873579",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.97409,
+          41.5595
+        ]
+      },
+      "properties": {
+        "opis": "Върбина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273874578",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.321133,
+          41.352668
+        ]
+      },
+      "properties": {
+        "opis": "мах.Върли дол",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273874729",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.75341,
+          41.96028
+        ]
+      },
+      "properties": {
+        "opis": "Чевръкова махала",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D1%8A%D1%80%D1%85%D0%B0%D1%80%D0%B8_(%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B5%D0%B2%D0%B3%D1%80%D0%B0%D0%B4)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.27012,
+          41.57477
+        ]
+      },
+      "properties": {
+        "opis": "Велешани",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/273875843",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.37963,
+          41.542687
+        ]
+      },
+      "properties": {
+        "opis": "Върхари",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273876676",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.99089,
+          42.24649
+        ]
+      },
+      "properties": {
+        "opis": "Мали Върбовник",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273876854",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.487204,
+          42.601884
+        ]
+      },
+      "properties": {
+        "opis": "Лозен",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/273878605",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.005064,
+          42.329658
+        ]
+      },
+      "properties": {
+        "opis": "Горно Вършило",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273879172",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.58086,
+          42.67959
+        ]
+      },
+      "properties": {
+        "opis": "Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/273879305",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.43187,
+          42.41386
+        ]
+      },
+      "properties": {
+        "opis": "Лозен",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/273879437",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.56386,
+          41.69768
+        ]
+      },
+      "properties": {
+        "opis": "Върбово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273879635",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1245,
+          42.1622
+        ]
+      },
+      "properties": {
+        "opis": "Варвара",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273880544",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.65387,
+          42.29352
+        ]
+      },
+      "properties": {
+        "opis": "Лозно",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%BD%D0%BE",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.17878,
+          42.18537
+        ]
+      },
+      "properties": {
+        "opis": "Лозен",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/273881492",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.354949,
+          41.851543
+        ]
+      },
+      "properties": {
+        "opis": "Теранци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/450606845",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.720633,
+          42.389295
+        ]
+      },
+      "properties": {
+        "opis": "Лозарска могила",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/1120021776",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.251757,
+          42.345737
+        ]
+      },
+      "properties": {
+        "opis": "Лозарско кале",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/1127917888",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.522019,
+          41.932631
+        ]
+      },
+      "properties": {
+        "opis": "Кадиева варница",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1160939386",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.367235,
+          41.405451
+        ]
+      },
+      "properties": {
+        "opis": "Върбен",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D1%8A%D1%80%D0%B1%D0%B5%D0%BD_(%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%9A%D1%8A%D1%80%D0%B4%D0%B6%D0%B0%D0%BB%D0%B8)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.373501,
+          42.695314
+        ]
+      },
+      "properties": {
+        "opis": "Власина Стојковићева",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%81%D0%B8%D0%BD%D0%B0_%D0%A1%D1%82%D0%BE%D1%98%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B%D0%B5%D0%B2%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.607112,
+          42.682178
+        ]
+      },
+      "properties": {
+        "opis": "мах. Варна падина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1708512215",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.433184,
+          42.153474
+        ]
+      },
+      "properties": {
+        "opis": "Влашка Бачевина",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/1875321528",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.003082,
+          41.330776
+        ]
+      },
+      "properties": {
+        "opis": "Лозен",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/1969931428",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.326974,
+          42.18738
+        ]
+      },
+      "properties": {
+        "opis": "кв. Вароша",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2006411717",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.735938,
+          41.961851
+        ]
+      },
+      "properties": {
+        "opis": "Косово Дабје",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/2021569129",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.360997,
+          42.215559
+        ]
+      },
+      "properties": {
+        "opis": "Варовиште",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2024783774",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.528669,
+          41.499575
+        ]
+      },
+      "properties": {
+        "opis": "Варварица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2026383062",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.277343,
+          41.577197
+        ]
+      },
+      "properties": {
+        "opis": "Велешани, мах. Кокиче",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/2097276369",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.617716,
+          42.621714
+        ]
+      },
+      "properties": {
+        "opis": "мах. Горна Терзийска",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/2393630867",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.617274,
+          42.597968
+        ]
+      },
+      "properties": {
+        "opis": "мах. Терзийска",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/2393630871",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.017292,
+          42.598643
+        ]
+      },
+      "properties": {
+        "opis": "кв. Варош",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2810935234",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.273903,
+          41.720869
+        ]
+      },
+      "properties": {
+        "opis": "Върбенци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2830388315",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.260738,
+          41.826208
+        ]
+      },
+      "properties": {
+        "opis": "Вардището",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3062564051",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.322843,
+          41.854844
+        ]
+      },
+      "properties": {
+        "opis": "Сегмен тепе",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/3065963820",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.225675,
+          42.233084
+        ]
+      },
+      "properties": {
+        "opis": "Лозята",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/3071654278",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.20239,
+          42.241636
+        ]
+      },
+      "properties": {
+        "opis": "Лозята",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/3071654279",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.235598,
+          42.227056
+        ]
+      },
+      "properties": {
+        "opis": "Под лозята",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/3071654284",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.59121,
+          41.343921
+        ]
+      },
+      "properties": {
+        "opis": "Αγία Βαρβάρα",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3706417728",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.836481,
+          42.213212
+        ]
+      },
+      "properties": {
+        "opis": "мах. Влашка",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/3915219274",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.100536,
+          42.01549
+        ]
+      },
+      "properties": {
+        "opis": "кв.Вароша",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BE%D1%88%D0%B0_(%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB_%D0%BD%D0%B0_%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D0%B5%D0%B2%D0%B3%D1%80%D0%B0%D0%B4)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.792889,
+          41.572768
+        ]
+      },
+      "properties": {
+        "opis": "кв. Горно Влахово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/4563868700",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.054399,
+          42.614029
+        ]
+      },
+      "properties": {
+        "opis": "Варенишка могила",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/4679588773",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.612804,
+          42.746894
+        ]
+      },
+      "properties": {
+        "opis": "м. Лозята",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/4725876357",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.724412,
+          41.766803
+        ]
+      },
+      "properties": {
+        "opis": "Вардарец",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/4881685349",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.543845,
+          41.248168
+        ]
+      },
+      "properties": {
+        "opis": "Βλάχικα καλύβια",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/5434581431",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.412167,
+          42.604322
+        ]
+      },
+      "properties": {
+        "opis": "в.з. Лозето",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/6993512096",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.236371,
+          42.050091
+        ]
+      },
+      "properties": {
+        "opis": "Старите лозя",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/7135823431",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.249642,
+          42.042709
+        ]
+      },
+      "properties": {
+        "opis": "Старите лозя",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/7183873996",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.458783,
+          42.63095
+        ]
+      },
+      "properties": {
+        "opis": "Влашки рид",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/7819444717",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.195025,
+          42.064699
+        ]
+      },
+      "properties": {
+        "opis": "Влаховска мах.",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/8498299733",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.976807,
+          42.252727
+        ]
+      },
+      "properties": {
+        "opis": "Голем Върбовник",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9526665852",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.638593,
+          42.503449
+        ]
+      },
+      "properties": {
+        "opis": "махала Горни Варни дол",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9529226760",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.646776,
+          42.628021
+        ]
+      },
+      "properties": {
+        "opis": "махала Слатински рид",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/9532542185",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.830417,
+          42.596293
+        ]
+      },
+      "properties": {
+        "opis": "махала Мала Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/9558740287",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.833146,
+          42.524428
+        ]
+      },
+      "properties": {
+        "opis": "Влашкина махала",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/9562710404",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.379828,
+          41.764729
+        ]
+      },
+      "properties": {
+        "opis": "Влахинска чука",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/9799412880",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.44516,
+          42.615099
+        ]
+      },
+      "properties": {
+        "opis": "ж.к. Лозен парк",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/10135031147",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.357129,
+          42.687766
+        ]
+      },
+      "properties": {
+        "opis": "Слатински редут",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/10976721927",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.311345,
+          42.667827
+        ]
+      },
+      "properties": {
+        "opis": "Лозенски редут",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/10979103531",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.198934,
+          41.957514
+        ]
+      },
+      "properties": {
+        "opis": "Влашка могила",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/11001812799",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.388353,
+          42.677112
+        ]
+      },
+      "properties": {
+        "opis": "СПЗ Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/11462685198",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.748797,
+          41.99054
+        ]
+      },
+      "properties": {
+        "opis": "Терзиева махала",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/12027905868",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.329185,
+          42.680973
+        ]
+      },
+      "properties": {
+        "opis": "Долен Лозенец",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/12473811598",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.78313,
+          41.738384
+        ]
+      },
+      "properties": {
+        "opis": "Влашка могила",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/12926749982",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.894185,
+          41.553789
+        ]
+      },
+      "properties": {
+        "opis": "Вараде",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/12928107150",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.101616,
+          41.349567
+        ]
+      },
+      "properties": {
+        "opis": "Βήρσαν (Virsan (Varshen))",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D1%8A%D1%80%D1%88%D0%B5%D0%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.658604,
+          41.385562
+        ]
+      },
+      "properties": {
+        "opis": "Βαρβάρα",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/13275791091",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.04585,
+          41.412428
+        ]
+      },
+      "properties": {
+        "opis": "Κρεμαστά (Kremasta (Lozna))",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://en.wikipedia.org/wiki/List_of_former_toponyms_in_Drama_Prefecture",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.96342,
+          41.500968
+        ]
+      },
+      "properties": {
+        "opis": "Влаша глава",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/13484845963",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.723001,
+          41.628902
+        ]
+      },
+      "properties": {
+        "opis": "Вардището",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/14260536946",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              23.486413,
+              43.291441
+            ],
+            [
+              23.489383,
+              43.290922
+            ],
+            [
+              23.488095,
+              43.290233
+            ],
+            [
+              23.493011,
+              43.285561
+            ],
+            [
+              23.491723,
+              43.285436
+            ],
+            [
+              23.484696,
+              43.289591
+            ],
+            [
+              23.486413,
+              43.291441
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "яз. Влашки дол",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/25236713",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              23.385493,
+              41.757421
+            ],
+            [
+              23.386409,
+              41.757288
+            ],
+            [
+              23.38652,
+              41.756286
+            ],
+            [
+              23.385794,
+              41.756236
+            ],
+            [
+              23.385493,
+              41.757421
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Влахино езеро",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/185411070",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.780266,
+          42.730094
+        ]
+      },
+      "properties": {
+        "opis": "Лозица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B8%D1%86%D0%B0_(%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%91%D1%83%D1%80%D0%B3%D0%B0%D1%81)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.378071,
+          42.25916
+        ]
+      },
+      "properties": {
+        "opis": "Вършило",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D1%8A%D1%80%D1%88%D0%B8%D0%BB%D0%BE",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.23178,
+          42.21722
+        ]
+      },
+      "properties": {
+        "opis": "Варовник",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.51295,
+          41.86746
+        ]
+      },
+      "properties": {
+        "opis": "Варник",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273815296",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.71101,
+          42.63766
+        ]
+      },
+      "properties": {
+        "opis": "Лозенец",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B5%D0%BD%D0%B5%D1%86_(%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%AF%D0%BC%D0%B1%D0%BE%D0%BB)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.97202,
+          42.70903
+        ]
+      },
+      "properties": {
+        "opis": "Сигмен",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B3%D0%BC%D0%B5%D0%BD",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.76383,
+          42.68161
+        ]
+      },
+      "properties": {
+        "opis": "Терзијско",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%B7%D0%B8%D0%B9%D1%81%D0%BA%D0%BE_(%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%91%D1%83%D1%80%D0%B3%D0%B0%D1%81)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.806822,
+          42.208852
+        ]
+      },
+      "properties": {
+        "opis": "Лозенец",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B5%D0%BD%D0%B5%D1%86_(%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%91%D1%83%D1%80%D0%B3%D0%B0%D1%81)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.758804,
+          42.713841
+        ]
+      },
+      "properties": {
+        "opis": "Свети Влас",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%92%D0%BB%D0%B0%D1%81",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.02741,
+          41.80446
+        ]
+      },
+      "properties": {
+        "opis": "Лозен",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/273880158",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.85763,
+          41.76274
+        ]
+      },
+      "properties": {
+        "opis": "Върбово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273880723",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.900742,
+          42.120655
+        ]
+      },
+      "properties": {
+        "opis": "Варвара",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B2%D0%B0%D1%80%D0%B0_(%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%91%D1%83%D1%80%D0%B3%D0%B0%D1%81)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.409363,
+          42.533045
+        ]
+      },
+      "properties": {
+        "opis": "кв. Лозово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%BE%D0%B2%D0%BE",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.603838,
+          42.430377
+        ]
+      },
+      "properties": {
+        "opis": "кв. Лозенец",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/847060448",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.759582,
+          41.461541
+        ]
+      },
+      "properties": {
+        "opis": "Шербетар",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://tr.wikipedia.org/wiki/%C5%9Eerbettar%2C_Havsa",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.130711,
+          41.995922
+        ]
+      },
+      "properties": {
+        "opis": "Терзидере",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://tr.wikipedia.org/wiki/Terzidere%2C_Kof%C3%A7az",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.037531,
+          41.528397
+        ]
+      },
+      "properties": {
+        "opis": "Терзили",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://tr.wikipedia.org/wiki/Terzili%2C_Babaeski",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.641187,
+          41.406261
+        ]
+      },
+      "properties": {
+        "opis": "Сигирџили",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://tr.wikipedia.org/wiki/S%C4%B1%C4%9F%C4%B1rc%C4%B1l%C4%B1%2C_Uzunk%C3%B6pr%C3%BC",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.545759,
+          41.746808
+        ]
+      },
+      "properties": {
+        "opis": "Авариз",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://tr.wikipedia.org/wiki/Avar%C4%B1z%2C_Edirne",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.130686,
+          41.323676
+        ]
+      },
+      "properties": {
+        "opis": "Kışlatarlası Sırtı",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/7874135970",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.453013,
+          41.282337
+        ]
+      },
+      "properties": {
+        "opis": "İstasyon Civarı",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8703602829",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.816476,
+          41.549304
+        ]
+      },
+      "properties": {
+        "opis": "Varoş",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/10947829313",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.367278,
+          42.688678
+        ]
+      },
+      "properties": {
+        "opis": "Вилна Зона Лозята",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/12909359441",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.423087,
+          41.982902
+        ]
+      },
+      "properties": {
+        "opis": "Varımlı Tepe",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/13823080403",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.853388,
+              44.207322
+            ],
+            [
+              27.850696,
+              44.205972
+            ],
+            [
+              27.850495,
+              44.203883
+            ],
+            [
+              27.848343,
+              44.203558
+            ],
+            [
+              27.84906,
+              44.201715
+            ],
+            [
+              27.849738,
+              44.202524
+            ],
+            [
+              27.8512,
+              44.202487
+            ],
+            [
+              27.850249,
+              44.201026
+            ],
+            [
+              27.852303,
+              44.199419
+            ],
+            [
+              27.851957,
+              44.197717
+            ],
+            [
+              27.853552,
+              44.195504
+            ],
+            [
+              27.855232,
+              44.195898
+            ],
+            [
+              27.855993,
+              44.197969
+            ],
+            [
+              27.857329,
+              44.19795
+            ],
+            [
+              27.858911,
+              44.200856
+            ],
+            [
+              27.859831,
+              44.200805
+            ],
+            [
+              27.85731,
+              44.203585
+            ],
+            [
+              27.85941,
+              44.204726
+            ],
+            [
+              27.858606,
+              44.206873
+            ],
+            [
+              27.856433,
+              44.20784
+            ],
+            [
+              27.856886,
+              44.207162
+            ],
+            [
+              27.85436,
+              44.206775
+            ],
+            [
+              27.853388,
+              44.207322
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Balta Vlahi",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/88106708",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.051382,
+              41.544099
+            ],
+            [
+              27.054656,
+              41.55044
+            ],
+            [
+              27.058315,
+              41.55336
+            ],
+            [
+              27.060142,
+              41.557107
+            ],
+            [
+              27.057227,
+              41.553754
+            ],
+            [
+              27.052717,
+              41.550569
+            ],
+            [
+              27.052551,
+              41.553148
+            ],
+            [
+              27.053763,
+              41.553095
+            ],
+            [
+              27.052356,
+              41.55543
+            ],
+            [
+              27.049613,
+              41.549458
+            ],
+            [
+              27.045499,
+              41.548547
+            ],
+            [
+              27.048218,
+              41.547989
+            ],
+            [
+              27.047568,
+              41.545008
+            ],
+            [
+              27.051382,
+              41.544099
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Terzili Göleti",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/way/170262451",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              26.618779,
+              43.371884
+            ],
+            [
+              26.619816,
+              43.372335
+            ],
+            [
+              26.62079,
+              43.371104
+            ],
+            [
+              26.61841,
+              43.368688
+            ],
+            [
+              26.613706,
+              43.367257
+            ],
+            [
+              26.61119,
+              43.36464
+            ],
+            [
+              26.608882,
+              43.365564
+            ],
+            [
+              26.611398,
+              43.367079
+            ],
+            [
+              26.611976,
+              43.368362
+            ],
+            [
+              26.617409,
+              43.369404
+            ],
+            [
+              26.619212,
+              43.37113
+            ],
+            [
+              26.618779,
+              43.371884
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "яз. Лозница",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/way/181661994",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              26.903641,
+              43.315207
+            ],
+            [
+              26.902967,
+              43.316659
+            ],
+            [
+              26.893796,
+              43.313544
+            ],
+            [
+              26.89418,
+              43.31232
+            ],
+            [
+              26.894982,
+              43.312204
+            ],
+            [
+              26.899737,
+              43.313684
+            ],
+            [
+              26.902738,
+              43.313736
+            ],
+            [
+              26.903641,
+              43.315207
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Лозевският язовир",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/way/363875959",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.866112,
+              44.102194
+            ],
+            [
+              25.866987,
+              44.101392
+            ],
+            [
+              25.861893,
+              44.098292
+            ],
+            [
+              25.862645,
+              44.095879
+            ],
+            [
+              25.861813,
+              44.095581
+            ],
+            [
+              25.859734,
+              44.098507
+            ],
+            [
+              25.866112,
+              44.102194
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Balta Vlașin",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/1392220051",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.746887,
+          44.093048
+        ]
+      },
+      "properties": {
+        "opis": "Сегарча",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://ro.wikipedia.org/wiki/Segarcea",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.289397,
+          43.199245
+        ]
+      },
+      "properties": {
+        "opis": "Вършец",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273488805",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.76914,
+          43.61699
+        ]
+      },
+      "properties": {
+        "opis": "Върбовчец",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273812604",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.22242,
+          43.21509
+        ]
+      },
+      "properties": {
+        "opis": "Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/273813013",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.220725,
+          43.354693
+        ]
+      },
+      "properties": {
+        "opis": "Варана",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273813560",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.998515,
+          43.604304
+        ]
+      },
+      "properties": {
+        "opis": "Лозица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B8%D1%86%D0%B0_(%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%9F%D0%BB%D0%B5%D0%B2%D0%B5%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.031222,
+          42.979661
+        ]
+      },
+      "properties": {
+        "opis": "Върбница",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273813995",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.913815,
+          43.284663
+        ]
+      },
+      "properties": {
+        "opis": "Дива Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/273814334",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.46811,
+          43.3022
+        ]
+      },
+      "properties": {
+        "opis": "Власатица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/273815324",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.626976,
+          43.690503
+        ]
+      },
+      "properties": {
+        "opis": "Върба",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273815542",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.694751,
+          43.470597
+        ]
+      },
+      "properties": {
+        "opis": "Върбица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273815993",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.84254,
+          43.29062
+        ]
+      },
+      "properties": {
+        "opis": "Върбица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273816788",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.42749,
+          42.93674
+        ]
+      },
+      "properties": {
+        "opis": "Долни Върпища",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273817141",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.97491,
+          43.09209
+        ]
+      },
+      "properties": {
+        "opis": "Малки Вършец",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%BA%D0%B8_%D0%92%D1%8A%D1%80%D1%88%D0%B5%D1%86",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.676867,
+          43.204882
+        ]
+      },
+      "properties": {
+        "opis": "Върбешница",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273872960",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.615144,
+          42.890042
+        ]
+      },
+      "properties": {
+        "opis": "Терзијско",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/273875069",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.46148,
+          43.60948
+        ]
+      },
+      "properties": {
+        "opis": "Вардим",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273878764",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.64791,
+          43.54133
+        ]
+      },
+      "properties": {
+        "opis": "Върбово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273879961",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.45951,
+          43.42782
+        ]
+      },
+      "properties": {
+        "opis": "Вързулица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273880017",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.425688,
+          42.929948
+        ]
+      },
+      "properties": {
+        "opis": "Горни Върпища",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%BD%D0%B8_%D0%92%D1%8A%D1%80%D0%BF%D0%B8%D1%89%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.492366,
+          42.824759
+        ]
+      },
+      "properties": {
+        "opis": "Рани луг",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/273880186",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.730133,
+          43.253747
+        ]
+      },
+      "properties": {
+        "opis": "Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/273880833",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.197213,
+          43.238127
+        ]
+      },
+      "properties": {
+        "opis": "Върбовка",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273881197",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.63645,
+          44.09884
+        ]
+      },
+      "properties": {
+        "opis": "Косово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/273881281",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.791934,
+          43.800544
+        ]
+      },
+      "properties": {
+        "opis": "Въртоп",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273881352",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.970576,
+          43.094778
+        ]
+      },
+      "properties": {
+        "opis": "Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/273881380",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.806495,
+          43.816805
+        ]
+      },
+      "properties": {
+        "opis": "Segarcea-Vale",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://ro.wikipedia.org/wiki/Segarcea-Vale%2C_Teleorman",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.840201,
+          43.825476
+        ]
+      },
+      "properties": {
+        "opis": "Segarcea-Deal",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://ro.wikipedia.org/wiki/Segarcea-Deal%2C_Teleorman",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.212714,
+          42.88951
+        ]
+      },
+      "properties": {
+        "opis": "Влашко бърдо",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/1191160110",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9451,
+          43.469745
+        ]
+      },
+      "properties": {
+        "opis": "Бјала Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/1219668757",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.631727,
+          42.99733
+        ]
+      },
+      "properties": {
+        "opis": "Власи",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%81%D0%B8_(%D0%9F%D0%B8%D1%80%D0%BE%D1%82)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.054856,
+          42.808255
+        ]
+      },
+      "properties": {
+        "opis": "Лозище",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/3412517732",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.241621,
+          42.923985
+        ]
+      },
+      "properties": {
+        "opis": "Лоза",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/3826497269",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.285559,
+          43.054374
+        ]
+      },
+      "properties": {
+        "opis": "Варница",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3927762187",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.38139,
+          42.821598
+        ]
+      },
+      "properties": {
+        "opis": "м. Лозята",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/4725843426",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.406885,
+          42.821662
+        ]
+      },
+      "properties": {
+        "opis": "м. Яреви лозя",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/4725863432",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.181376,
+          43.034794
+        ]
+      },
+      "properties": {
+        "opis": "Лозето",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/5682597369",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.077984,
+          43.362436
+        ]
+      },
+      "properties": {
+        "opis": "Влашки връх",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/6315492198",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.993185,
+          43.58867
+        ]
+      },
+      "properties": {
+        "opis": "Варна Вода",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/6418146066",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.971035,
+          43.584743
+        ]
+      },
+      "properties": {
+        "opis": "Лозиското",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/7744842484",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.554517,
+          42.93695
+        ]
+      },
+      "properties": {
+        "opis": "Поповар",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/7812048084",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.398625,
+          42.883087
+        ]
+      },
+      "properties": {
+        "opis": "Влаховци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%85%D0%BE%D0%B2%D1%86%D0%B8",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.787551,
+          43.00485
+        ]
+      },
+      "properties": {
+        "opis": "Кьосовци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/9941001335",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.463619,
+          42.826459
+        ]
+      },
+      "properties": {
+        "opis": "Двата върха",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9966238158",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.12901,
+          42.923494
+        ]
+      },
+      "properties": {
+        "opis": "Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/10027579443",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.945051,
+          43.067645
+        ]
+      },
+      "properties": {
+        "opis": "Косовци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/10034533278",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.409389,
+          42.882643
+        ]
+      },
+      "properties": {
+        "opis": "Косовска могила",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/10068062444",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.488737,
+          43.862342
+        ]
+      },
+      "properties": {
+        "opis": "Лозята",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/10073910792",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2835,
+          42.906286
+        ]
+      },
+      "properties": {
+        "opis": "Жедвар",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/10788650247",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.721637,
+          43.857222
+        ]
+      },
+      "properties": {
+        "opis": "Лозята",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/11200852807",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.730391,
+          43.836759
+        ]
+      },
+      "properties": {
+        "opis": "Лозарски дол",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/11211150646",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.62967,
+          42.752428
+        ]
+      },
+      "properties": {
+        "opis": "Влашките мандри",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/11286024329",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.736341,
+          43.030658
+        ]
+      },
+      "properties": {
+        "opis": "Лозенска могила",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/11412170398",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.615407,
+          42.878954
+        ]
+      },
+      "properties": {
+        "opis": "Слатински дол",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/11927843590",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.64112,
+          43.435514
+        ]
+      },
+      "properties": {
+        "opis": "м. Печигарови лозя",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/13094455664",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.117002,
+          43.012111
+        ]
+      },
+      "properties": {
+        "opis": "в.з. Севлиевски лозя",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/13141639044",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.348977,
+          43.062618
+        ]
+      },
+      "properties": {
+        "opis": "Косовица",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/14359822954",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.916665,
+          43.207387
+        ]
+      },
+      "properties": {
+        "opis": "Варна",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BD%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.599404,
+          44.102052
+        ]
+      },
+      "properties": {
+        "opis": "Drăgănești-Vlașca",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://ro.wikipedia.org/wiki/Dr%C4%83g%C4%83ne%C8%99ti-Vla%C8%99ca%2C_Teleorman",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.405889,
+          43.748068
+        ]
+      },
+      "properties": {
+        "opis": "Тервел",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/273488720",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.669843,
+          42.993735
+        ]
+      },
+      "properties": {
+        "opis": "Върбица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273488815",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.602083,
+          43.370655
+        ]
+      },
+      "properties": {
+        "opis": "Лозница",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%BD%D0%B8%D1%86%D0%B0_(%D0%B3%D1%80%D0%B0%D0%B4)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.04051,
+          43.99314
+        ]
+      },
+      "properties": {
+        "opis": "Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/273814563",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.87558,
+          43.30066
+        ]
+      },
+      "properties": {
+        "opis": "Лозево",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/273815473",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.93408,
+          43.39095
+        ]
+      },
+      "properties": {
+        "opis": "Върбак",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273816123",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.587835,
+          42.806855
+        ]
+      },
+      "properties": {
+        "opis": "Власатили",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/273816220",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.61779,
+          43.94156
+        ]
+      },
+      "properties": {
+        "opis": "Варненци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BD%D0%B5%D0%BD%D1%86%D0%B8_(%D1%81%D0%B5%D0%BB%D0%BE)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.72398,
+          43.75985
+        ]
+      },
+      "properties": {
+        "opis": "Лозенец",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B5%D0%BD%D0%B5%D1%86_(%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D1%87)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2219,
+          42.94686
+        ]
+      },
+      "properties": {
+        "opis": "Върлище",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273817019",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.91598,
+          43.97065
+        ]
+      },
+      "properties": {
+        "opis": "Лозница",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/273817115",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.82218,
+          43.18217
+        ]
+      },
+      "properties": {
+        "opis": "Върбица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273817970",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.92205,
+          43.33993
+        ]
+      },
+      "properties": {
+        "opis": "Нова Върбовка",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273873360",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.087494,
+          43.397559
+        ]
+      },
+      "properties": {
+        "opis": "Върбяне",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273873745",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.99604,
+          43.50236
+        ]
+      },
+      "properties": {
+        "opis": "Каран Върбовка",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273874480",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.25019,
+          43.79247
+        ]
+      },
+      "properties": {
+        "opis": "Върбино",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273875607",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.87089,
+          43.32581
+        ]
+      },
+      "properties": {
+        "opis": "Лозен",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/273877382",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.53097,
+          43.13325
+        ]
+      },
+      "properties": {
+        "opis": "Вардун",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273877404",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.557318,
+          43.888658
+        ]
+      },
+      "properties": {
+        "opis": "Тертер",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/273879931",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.590015,
+          43.831619
+        ]
+      },
+      "properties": {
+        "opis": "Севар",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/273880178",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.75731,
+          43.42829
+        ]
+      },
+      "properties": {
+        "opis": "Тервел",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/273880594",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.879044,
+          42.771305
+        ]
+      },
+      "properties": {
+        "opis": "Лозарево",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%D0%BE",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.675618,
+          42.843158
+        ]
+      },
+      "properties": {
+        "opis": "Терзиите",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/273881303",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.968918,
+          44.214582
+        ]
+      },
+      "properties": {
+        "opis": "Vărăști",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ro.wikipedia.org/wiki/V%C4%83r%C4%83%C8%99ti%2C_C%C4%83l%C4%83ra%C8%99i",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.862631,
+          44.202415
+        ]
+      },
+      "properties": {
+        "opis": "Vlahii",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://ro.wikipedia.org/wiki/Vlahii%2C_Constan%C8%9Ba",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.859266,
+          44.099508
+        ]
+      },
+      "properties": {
+        "opis": "Vlașin",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://ro.wikipedia.org/wiki/Vla%C8%99in%2C_Giurgiu",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.815517,
+          43.554972
+        ]
+      },
+      "properties": {
+        "opis": "Лозята",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/1956351276",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.636596,
+          43.086213
+        ]
+      },
+      "properties": {
+        "opis": "кв. Варуша",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D1%83%D1%88%D0%B0_(%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.795869,
+          43.545402
+        ]
+      },
+      "properties": {
+        "opis": "Лозя Алмалии",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/2680853171",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.795448,
+          43.534803
+        ]
+      },
+      "properties": {
+        "opis": "Лозя Богдан",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/2680853172",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.636798,
+          42.963088
+        ]
+      },
+      "properties": {
+        "opis": "Върлинка",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D1%8A%D1%80%D0%BB%D0%B8%D0%BD%D0%BA%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.027598,
+          43.868703
+        ]
+      },
+      "properties": {
+        "opis": "м. Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/4382537099",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.531149,
+          43.525886
+        ]
+      },
+      "properties": {
+        "opis": "кв. Варош",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/4403902184",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.901231,
+          43.276497
+        ]
+      },
+      "properties": {
+        "opis": "в.з. Мантово лозе",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/6612864874",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.290219,
+          43.939857
+        ]
+      },
+      "properties": {
+        "opis": "Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/9501017342",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.811247,
+          42.92679
+        ]
+      },
+      "properties": {
+        "opis": "Вързилковци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/10297063589",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.674118,
+          42.823935
+        ]
+      },
+      "properties": {
+        "opis": "Лозята",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/11409133072",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.85984,
+          43.302864
+        ]
+      },
+      "properties": {
+        "opis": "Лозята",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/13589720412",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.779301,
+          43.26397
+        ]
+      },
+      "properties": {
+        "opis": "м-т Доброгледски Лозя",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/14089138617",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.611416,
+          43.326713
+        ]
+      },
+      "properties": {
+        "opis": "м. Новите лозя",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/14175789640",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.641563,
+          43.321289
+        ]
+      },
+      "properties": {
+        "opis": "м. Старите лозя",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/14175789642",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.821215,
+          43.210245
+        ]
+      },
+      "properties": {
+        "opis": "Старите лозя",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/14243500972",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.291351,
+            41.405664
+          ],
+          [
+            22.300841,
+            41.40333
+          ],
+          [
+            22.30797,
+            41.395902
+          ],
+          [
+            22.319898,
+            41.391574
+          ],
+          [
+            22.327424,
+            41.390284
+          ],
+          [
+            22.336498,
+            41.393174
+          ],
+          [
+            22.341669,
+            41.389588
+          ],
+          [
+            22.345049,
+            41.388761
+          ],
+          [
+            22.352674,
+            41.390658
+          ],
+          [
+            22.364237,
+            41.383027
+          ],
+          [
+            22.368041,
+            41.384621
+          ],
+          [
+            22.37036,
+            41.388514
+          ],
+          [
+            22.374231,
+            41.388151
+          ],
+          [
+            22.375776,
+            41.385893
+          ],
+          [
+            22.376211,
+            41.379521
+          ],
+          [
+            22.382197,
+            41.376193
+          ],
+          [
+            22.396861,
+            41.375828
+          ],
+          [
+            22.408711,
+            41.37011
+          ],
+          [
+            22.417195,
+            41.363226
+          ],
+          [
+            22.422283,
+            41.356961
+          ],
+          [
+            22.424874,
+            41.350804
+          ],
+          [
+            22.445322,
+            41.335307
+          ],
+          [
+            22.4501,
+            41.325546
+          ],
+          [
+            22.462948,
+            41.328084
+          ],
+          [
+            22.469519,
+            41.327463
+          ],
+          [
+            22.471099,
+            41.32385
+          ],
+          [
+            22.470517,
+            41.320188
+          ],
+          [
+            22.47785,
+            41.321227
+          ],
+          [
+            22.4816,
+            41.31547
+          ],
+          [
+            22.479004,
+            41.313209
+          ],
+          [
+            22.478939,
+            41.310054
+          ],
+          [
+            22.484121,
+            41.304248
+          ],
+          [
+            22.483301,
+            41.30212
+          ],
+          [
+            22.478001,
+            41.299972
+          ],
+          [
+            22.475308,
+            41.296478
+          ],
+          [
+            22.481616,
+            41.287356
+          ],
+          [
+            22.482909,
+            41.282257
+          ],
+          [
+            22.482502,
+            41.272873
+          ],
+          [
+            22.484282,
+            41.267743
+          ],
+          [
+            22.487544,
+            41.265606
+          ],
+          [
+            22.486975,
+            41.25792
+          ],
+          [
+            22.483547,
+            41.254859
+          ],
+          [
+            22.483842,
+            41.252924
+          ],
+          [
+            22.490446,
+            41.244236
+          ],
+          [
+            22.498374,
+            41.240331
+          ],
+          [
+            22.500746,
+            41.234502
+          ],
+          [
+            22.5003,
+            41.229738
+          ],
+          [
+            22.503653,
+            41.22766
+          ],
+          [
+            22.500858,
+            41.21999
+          ],
+          [
+            22.510734,
+            41.216023
+          ],
+          [
+            22.513325,
+            41.216382
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Вардар",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/17939264",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            23.369687,
+            42.67042
+          ],
+          [
+            23.375661,
+            42.674703
+          ],
+          [
+            23.373739,
+            42.678511
+          ],
+          [
+            23.378983,
+            42.688378
+          ],
+          [
+            23.372673,
+            42.698104
+          ],
+          [
+            23.373103,
+            42.700903
+          ],
+          [
+            23.366331,
+            42.717752
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Слатинска",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/way/157682420",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            23.26118,
+            41.735455
+          ],
+          [
+            23.247,
+            41.738229
+          ],
+          [
+            23.241291,
+            41.73816
+          ],
+          [
+            23.236372,
+            41.736495
+          ],
+          [
+            23.227803,
+            41.737429
+          ],
+          [
+            23.22449,
+            41.739516
+          ],
+          [
+            23.222532,
+            41.738517
+          ],
+          [
+            23.211979,
+            41.743393
+          ],
+          [
+            23.209633,
+            41.742469
+          ],
+          [
+            23.208468,
+            41.74367
+          ],
+          [
+            23.20834,
+            41.742432
+          ],
+          [
+            23.206823,
+            41.743955
+          ],
+          [
+            23.206462,
+            41.741346
+          ],
+          [
+            23.20294,
+            41.741438
+          ],
+          [
+            23.203022,
+            41.739616
+          ],
+          [
+            23.200055,
+            41.73954
+          ],
+          [
+            23.196039,
+            41.736444
+          ],
+          [
+            23.192929,
+            41.736069
+          ],
+          [
+            23.189893,
+            41.732869
+          ],
+          [
+            23.18037,
+            41.731845
+          ],
+          [
+            23.176051,
+            41.728297
+          ],
+          [
+            23.171475,
+            41.728231
+          ],
+          [
+            23.168338,
+            41.725853
+          ],
+          [
+            23.156202,
+            41.728299
+          ],
+          [
+            23.155184,
+            41.730318
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Влахина",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "1",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D1%85%D0%B8%D0%BD%D0%B0_%D1%80%D0%B5%D0%BA%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            23.051952,
+            43.899631
+          ],
+          [
+            23.00255,
+            43.913092
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Balta Sârbilor",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/way/308273951",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.416198,
+            43.313589
+          ],
+          [
+            22.417013,
+            43.308734
+          ],
+          [
+            22.428172,
+            43.299723
+          ],
+          [
+            22.427871,
+            43.294336
+          ],
+          [
+            22.425876,
+            43.291712
+          ],
+          [
+            22.426348,
+            43.288713
+          ],
+          [
+            22.428644,
+            43.28726
+          ],
+          [
+            22.428086,
+            43.28548
+          ],
+          [
+            22.433107,
+            43.273732
+          ],
+          [
+            22.432755,
+            43.271118
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Влашка река",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/590574670",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.596836,
+            43.823303
+          ],
+          [
+            22.600517,
+            43.825416
+          ],
+          [
+            22.613783,
+            43.828915
+          ],
+          [
+            22.6341,
+            43.830056
+          ],
+          [
+            22.637198,
+            43.829132
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Лозарска бара",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/way/1146035923",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    }
+  ]
+}

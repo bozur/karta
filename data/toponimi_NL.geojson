@@ -1,0 +1,1889 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.736122,
+          51.865553
+        ]
+      },
+      "properties": {
+        "opis": "Vardingholt",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://de.wikipedia.org/wiki/Vardingholt",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.443122,
+          51.251261
+        ]
+      },
+      "properties": {
+        "opis": "De Vlasgaerd",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/42254002",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.367991,
+          51.823471
+        ]
+      },
+      "properties": {
+        "opis": "Varik",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/43972168",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.463636,
+          51.943751
+        ]
+      },
+      "properties": {
+        "opis": "Varsseveld",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://nl.wikipedia.org/wiki/Varsseveld_(plaats)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.971865,
+          53.150254
+        ]
+      },
+      "properties": {
+        "opis": "Sigerswâld",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://fy.wikipedia.org/wiki/Sigersw%C3%A2ld_(Tytsjerksteradiel)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.092949,
+          50.938377
+        ]
+      },
+      "properties": {
+        "opis": "Windhausen",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://de.wikipedia.org/wiki/Windhausen_(%C3%9Cbach-Palenberg)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.418503,
+          51.207131
+        ]
+      },
+      "properties": {
+        "opis": "Windberg",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/143776529",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.473479,
+          51.42781
+        ]
+      },
+      "properties": {
+        "opis": "Windberg",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/255757798",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.093614,
+          51.247178
+        ]
+      },
+      "properties": {
+        "opis": "Varresbeck",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/266161448",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.127662,
+          51.323559
+        ]
+      },
+      "properties": {
+        "opis": "Windrath",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/270278261",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.674289,
+          50.828561
+        ]
+      },
+      "properties": {
+        "opis": "Varent",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/370163368",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.202002,
+          50.904557
+        ]
+      },
+      "properties": {
+        "opis": "Lüghausen",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://de.wikipedia.org/wiki/L%C3%BCghausen",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.566873,
+          50.91991
+        ]
+      },
+      "properties": {
+        "opis": "Lozer",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://nl.wikipedia.org/wiki/Lozer",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.368924,
+          51.162625
+        ]
+      },
+      "properties": {
+        "opis": "Vlasmeer",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/560989178",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.225188,
+          51.183131
+        ]
+      },
+      "properties": {
+        "opis": "Varbrook",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/738211089",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.098441,
+          51.106858
+        ]
+      },
+      "properties": {
+        "opis": "Windfoche",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1382817194",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.19747,
+          51.097537
+        ]
+      },
+      "properties": {
+        "opis": "Windgat",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1388396923",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.155216,
+          51.169624
+        ]
+      },
+      "properties": {
+        "opis": "Alte Wendung",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1450967833",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.775824,
+          50.943511
+        ]
+      },
+      "properties": {
+        "opis": "Vlasselaar",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/1501297174",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.130185,
+          51.048413
+        ]
+      },
+      "properties": {
+        "opis": "Vlassenbroek",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/1640331233",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.64124,
+          51.08764
+        ]
+      },
+      "properties": {
+        "opis": "Vinderhoute",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Vinderhoute",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.381377,
+          52.059634
+        ]
+      },
+      "properties": {
+        "opis": "Varssel",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1929093113",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.560092,
+          51.203639
+        ]
+      },
+      "properties": {
+        "opis": "Lozen",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://nl.wikipedia.org/wiki/Lozen_(Belgi%C3%AB)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.22273,
+          51.188477
+        ]
+      },
+      "properties": {
+        "opis": "Am Varbrooker Kirchweg",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2340459184",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.288898,
+          51.221607
+        ]
+      },
+      "properties": {
+        "opis": "Am Windhauser Weg",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2340459205",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.222238,
+          51.312148
+        ]
+      },
+      "properties": {
+        "opis": "Am Windmüllershof",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2340459206",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.215845,
+          51.173442
+        ]
+      },
+      "properties": {
+        "opis": "Varbrooker Heide",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2340461863",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.165532,
+          51.290724
+        ]
+      },
+      "properties": {
+        "opis": "Windberg",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2340461945",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.319024,
+          51.301443
+        ]
+      },
+      "properties": {
+        "opis": "Windberg",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2340461946",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.888448,
+          50.972665
+        ]
+      },
+      "properties": {
+        "opis": "Windraak",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://nl.wikipedia.org/wiki/Windraak",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.955225,
+          51.080132
+        ]
+      },
+      "properties": {
+        "opis": "Varendonk",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://nl.wikipedia.org/wiki/Varendonk",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.482565,
+          51.17559
+        ]
+      },
+      "properties": {
+        "opis": "Am Lügerbach",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/3475154537",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.142232,
+          52.775745
+        ]
+      },
+      "properties": {
+        "opis": "Segberg",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/3706206276",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.998974,
+          52.038067
+        ]
+      },
+      "properties": {
+        "opis": "Signaal Imbosch",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "5",
+        "izvor": "https://nl.wikipedia.org/wiki/Signaal_Imbosch",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.412038,
+          50.828388
+        ]
+      },
+      "properties": {
+        "opis": "Hinter der Windgensgasse",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/4431344705",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.684515,
+          51.574227
+        ]
+      },
+      "properties": {
+        "opis": "De Wind",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/4547988211",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.359853,
+          51.888251
+        ]
+      },
+      "properties": {
+        "opis": "Varsselder",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://nl.wikipedia.org/wiki/Varsselder",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.713644,
+          51.37036
+        ]
+      },
+      "properties": {
+        "opis": "Vlas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/5868718503",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.387616,
+          51.937768
+        ]
+      },
+      "properties": {
+        "opis": "Windas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://nl.wikipedia.org/wiki/Windas_(Kethel)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.675905,
+          52.062547
+        ]
+      },
+      "properties": {
+        "opis": "Varkenshouw",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/6079851709",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.695137,
+          52.005457
+        ]
+      },
+      "properties": {
+        "opis": "Vlasheg",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/6080387491",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.533998,
+          52.334258
+        ]
+      },
+      "properties": {
+        "opis": "Sigarenpoeltje",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/6247574577",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.267409,
+          52.077009
+        ]
+      },
+      "properties": {
+        "opis": "Segbroek",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://nl.wikipedia.org/wiki/Segbroek",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.476322,
+          53.188528
+        ]
+      },
+      "properties": {
+        "opis": "Windmolenpark Riedpolder",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6793669967",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.469763,
+          51.427507
+        ]
+      },
+      "properties": {
+        "opis": "Am Windberg",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7615923234",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.380863,
+          51.621803
+        ]
+      },
+      "properties": {
+        "opis": "Wendeltreppe",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7977073784",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.03601,
+          51.097311
+        ]
+      },
+      "properties": {
+        "opis": "Vars",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8199320917",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.297322,
+          51.463674
+        ]
+      },
+      "properties": {
+        "opis": "Vlaßrath",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/8491338028",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.452198,
+          50.774051
+        ]
+      },
+      "properties": {
+        "opis": "Varkensgat",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8944488409",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.132142,
+          52.447934
+        ]
+      },
+      "properties": {
+        "opis": "Windesheim",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9024348306",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.771211,
+          53.123215
+        ]
+      },
+      "properties": {
+        "opis": "Kiel-Windeweer",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://nl.wikipedia.org/wiki/Kiel-Windeweer",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.60903,
+          50.979211
+        ]
+      },
+      "properties": {
+        "opis": "Hinter dem Segelflugplatz",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/9688167149",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.592723,
+          50.878117
+        ]
+      },
+      "properties": {
+        "opis": "Windhausen",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9691141792",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.546643,
+          51.078548
+        ]
+      },
+      "properties": {
+        "opis": "Hinter dem Segelflugplatz",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/9709278606",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.084527,
+          50.942087
+        ]
+      },
+      "properties": {
+        "opis": "Windhauser Heidfeld",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9743782237",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.33127,
+          50.981922
+        ]
+      },
+      "properties": {
+        "opis": "Am Lügenpfad",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/9754382453",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.730992,
+          51.041224
+        ]
+      },
+      "properties": {
+        "opis": "An der Wendgeshüll",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9757414402",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.642209,
+          51.049831
+        ]
+      },
+      "properties": {
+        "opis": "Auf der Windfoche",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9757465529",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.312796,
+          51.457672
+        ]
+      },
+      "properties": {
+        "opis": "Vlaßrather Bruch",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/9798375563",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.147753,
+          51.444246
+        ]
+      },
+      "properties": {
+        "opis": "Varenholz",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9828385689",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.902035,
+          52.032096
+        ]
+      },
+      "properties": {
+        "opis": "Hengeler Wendfelder Mark",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9831152683",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.868545,
+          51.10568
+        ]
+      },
+      "properties": {
+        "opis": "Lozen Boer",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/9990028003",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3.891332,
+          51.815319
+        ]
+      },
+      "properties": {
+        "opis": "Varkensblok",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/10762018204",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.058787,
+          52.029454
+        ]
+      },
+      "properties": {
+        "opis": "Vlassenberg",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/10808983526",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.384343,
+          52.520576
+        ]
+      },
+      "properties": {
+        "opis": "Varsen",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/10904934781",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.306976,
+          51.217071
+        ]
+      },
+      "properties": {
+        "opis": "Vendoorn",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11022833854",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.143174,
+          51.451359
+        ]
+      },
+      "properties": {
+        "opis": "Lüger",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/11026946026",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.930898,
+          52.013796
+        ]
+      },
+      "properties": {
+        "opis": "Wendfeld",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11572456618",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.52703,
+          53.127138
+        ]
+      },
+      "properties": {
+        "opis": "Winde",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11991602964",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.686443,
+              51.332865
+            ],
+            [
+              6.689271,
+              51.330727
+            ],
+            [
+              6.692845,
+              51.329348
+            ],
+            [
+              6.693559,
+              51.328288
+            ],
+            [
+              6.693213,
+              51.32726
+            ],
+            [
+              6.689731,
+              51.326445
+            ],
+            [
+              6.684154,
+              51.329237
+            ],
+            [
+              6.683928,
+              51.331122
+            ],
+            [
+              6.686443,
+              51.332865
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Wendebecken",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/4088524",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              7.142973,
+              51.544453
+            ],
+            [
+              7.143764,
+              51.545175
+            ],
+            [
+              7.142413,
+              51.544918
+            ],
+            [
+              7.142973,
+              51.544453
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Altes Wendebecken",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/27879730",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.455736,
+              51.37509
+            ],
+            [
+              5.456695,
+              51.374649
+            ],
+            [
+              5.456042,
+              51.373915
+            ],
+            [
+              5.455113,
+              51.375144
+            ],
+            [
+              5.455736,
+              51.37509
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Vlasrootven",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/85885238",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              5.409827,
+              51.38351
+            ],
+            [
+              5.41077,
+              51.385181
+            ],
+            [
+              5.41194,
+              51.385459
+            ],
+            [
+              5.408652,
+              51.382085
+            ],
+            [
+              5.409827,
+              51.38351
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Groot Vlasroot",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/85888198",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.179476,
+              52.007444
+            ],
+            [
+              4.179083,
+              52.008307
+            ],
+            [
+              4.1816,
+              52.009642
+            ],
+            [
+              4.182652,
+              52.008281
+            ],
+            [
+              4.179476,
+              52.007444
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Plas van Alle Winden",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/140459905",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.919566,
+              50.862513
+            ],
+            [
+              4.918834,
+              50.861877
+            ],
+            [
+              4.919831,
+              50.861455
+            ],
+            [
+              4.920275,
+              50.861742
+            ],
+            [
+              4.919566,
+              50.862513
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Windmoleke",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/174513259",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              3.533169,
+              50.957643
+            ],
+            [
+              3.531391,
+              50.956092
+            ],
+            [
+              3.532503,
+              50.955144
+            ],
+            [
+              3.534627,
+              50.956925
+            ],
+            [
+              3.533169,
+              50.957643
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Windsurfing Deinze",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/182338986",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.822075,
+              52.370854
+            ],
+            [
+              4.82463,
+              52.371229
+            ],
+            [
+              4.82247,
+              52.371567
+            ],
+            [
+              4.822075,
+              52.370854
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varkensbaai",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/254152499",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.229283,
+              52.066412
+            ],
+            [
+              4.229545,
+              52.065807
+            ],
+            [
+              4.231609,
+              52.066518
+            ],
+            [
+              4.231089,
+              52.066997
+            ],
+            [
+              4.229283,
+              52.066412
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "'t Segmeertje",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/way/297008475",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.649928,
+              52.846583
+            ],
+            [
+              6.650124,
+              52.845719
+            ],
+            [
+              6.651213,
+              52.846343
+            ],
+            [
+              6.650736,
+              52.846953
+            ],
+            [
+              6.649928,
+              52.846583
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Vlasveentje",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/496371408",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              6.592973,
+              53.258558
+            ],
+            [
+              6.591128,
+              53.258056
+            ],
+            [
+              6.591086,
+              53.258688
+            ],
+            [
+              6.592973,
+              53.258558
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Windsloot",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/688152846",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              4.184001,
+              51.034942
+            ],
+            [
+              4.182618,
+              51.033196
+            ],
+            [
+              4.181713,
+              51.033185
+            ],
+            [
+              4.184175,
+              51.035634
+            ],
+            [
+              4.185107,
+              51.035345
+            ],
+            [
+              4.184144,
+              51.035094
+            ],
+            [
+              4.18474,
+              51.034848
+            ],
+            [
+              4.185961,
+              51.036132
+            ],
+            [
+              4.187168,
+              51.036193
+            ],
+            [
+              4.184001,
+              51.034942
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Vlaskil",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/953718569",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    }
+  ]
+}
