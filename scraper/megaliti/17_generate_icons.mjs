@@ -269,4 +269,22 @@ fs.mkdirSync('c:/karta/ikone/9', { recursive: true });
   fs.writeFileSync('c:/karta/ikone/9/3.png', c.toPngBuffer());
 }
 
-console.log('Generated all 6 icons in c:/karta/ikone/8/ and c:/karta/ikone/9/');
+// 9/4.png: пирамиде и монументални маузолеји (3D two-tone pyramid on warm desert-gold)
+{
+  const c = createPinCanvas('#f6ebd1', '#6e4a1a');
+  // Ground line
+  c.rect(6.0, 23.2, 20.0, 1.4, '#8c6630');
+  // Smaller background pyramid on right
+  c.poly([[17.5, 23.2], [21.8, 14.2], [25.6, 23.2]], '#9e763c');
+  c.poly([[21.8, 14.2], [25.6, 23.2], [21.8, 23.2]], '#6b4a1d');
+  // Main foreground pyramid (sunlit left face + shaded right face)
+  c.poly([[6.4, 23.2], [15.2, 8.0], [16.5, 23.2]], '#b8822e');
+  c.poly([[15.2, 8.0], [23.2, 23.2], [16.5, 23.2]], '#5c3d14');
+  // Subtle stone course lines on sunlit face
+  c.rect(12.2, 13.8, 3.3, 0.7, '#8f6320');
+  c.rect(10.0, 17.5, 5.7, 0.7, '#8f6320');
+  c.rect(8.0, 20.8, 8.0, 0.7, '#8f6320');
+  fs.writeFileSync('c:/karta/ikone/9/4.png', c.toPngBuffer());
+}
+
+console.log('Generated all 7 icons in c:/karta/ikone/8/ and c:/karta/ikone/9/');

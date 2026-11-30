@@ -11,7 +11,7 @@ async function addTheme9() {
 
         const themeResult = await request
             .input('naziv', sql.NVarChar, 'мегалити')
-            .input('opis', sql.NVarChar, 'Праисторијски и антички мегалитски споменици на Балкану и у окружењу')
+            .input('opis', sql.NVarChar, 'Праисторијски и антички мегалитски споменици у Европи, Малој Азији и северној Африци')
             .query(`
                 INSERT INTO teme (id, naziv, opis, zakljucano)
                 VALUES (9, @naziv, @opis, false)
@@ -26,11 +26,12 @@ async function addTheme9() {
         await new sql.Request(transaction).input('themeId', sql.Int, themeId).query('DELETE FROM teme_opcije WHERE tema_id = @themeId');
 
         const options = [
-            // razred (ikone/9/0.png .. 3.png)
+            // razred (ikone/9/0.png .. 4.png)
             { tip: 'razred', vrednost: 'долмени и гробнице' },
             { tip: 'razred', vrednost: 'клесане стене и светилишта' },
-            { tip: 'razred', vrednost: 'мегалитски бедеми' },
+            { tip: 'razred', vrednost: 'мегалитски бедеми и куле' },
             { tip: 'razred', vrednost: 'менхири и кругови' },
+            { tip: 'razred', vrednost: 'пирамиде' },
             // vrsta (очуваност)
             { tip: 'vrsta', vrednost: 'очувано' },
             { tip: 'vrsta', vrednost: 'оштећено' },
