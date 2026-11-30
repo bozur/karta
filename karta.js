@@ -576,6 +576,12 @@ $(document).ready(function () {
                         karta.removeLayer(window.currentDogadjajiMarker);
                         window.currentDogadjajiMarker = null;
                     }
+                    if (typeof window.clearDogadjajiSearchMarkers === 'function') {
+                        window.clearDogadjajiSearchMarkers();
+                    } else if (typeof window.dogadjajiClusterLayer !== 'undefined' && window.dogadjajiClusterLayer) {
+                        karta.removeLayer(window.dogadjajiClusterLayer);
+                        window.dogadjajiClusterLayer = null;
+                    }
 
                     if (data && data.features && data.features.length > 0) {
                         window.addedGeoJSON = L.geoJSON(data, {

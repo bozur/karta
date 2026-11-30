@@ -557,12 +557,14 @@ function handleDogadjajiSearch() {
         });
 }
 
-function displayDogadjajiResults(results, titleText) {
+function displayDogadjajiResults(results, titleText, options) {
     const resultsBody = $('#dogadjaji_results_body');
     const resultsContainer = $('#dogadjaji_results');
     const resultsTitle = $('#dogadjaji_results_title');
+    const opts = options || {};
 
     resultsBody.empty();
+    window.dogadjajiResultsById = {};
 
     if (titleText) {
         resultsTitle.text(titleText).show();
@@ -580,25 +582,183 @@ function displayDogadjajiResults(results, titleText) {
         `);
     } else {
         results.forEach(result => {
+            window.dogadjajiResultsById[String(result.id)] = result;
             const hasCoordinates = result.koordinate && result.koordinate.trim() !== '';
-            const locationIcon = hasCoordinates ? '<i class="bi bi-geo-alt-fill"></i>' : '';
+            const locationIcon = hasCoordinates
+                ? '<i class="bi bi-geo-alt-fill" title="Прикажи на карти"></i>'
+                : '';
+            const detailsIcon = `<i class="bi bi-card-text dogadjaj-details-btn ml-1" title="Детаљи" onclick="event.stopPropagation(); openDogadjajDetails(${result.id})"></i>`;
 
             resultsBody.append(`
-                <tr style="cursor: pointer;" onclick="viewDogadjaj(${result.id})">
+                <tr data-dogadjaj-id="${result.id}" style="cursor: pointer;" onclick="focusDogadjajOnMap(${result.id})">
                     <td style="padding: 5px 8px 5px 5px; width: 1%; white-space: nowrap; vertical-align: top;">${result.id}</td>
-                    <td style="padding: 5px; vertical-align: top;">${result.opis || ''}</td>
-                    <td style="padding: 5px; width: 1%; white-space: nowrap; text-align: center; vertical-align: top;">${locationIcon}</td>
+                    <td style="padding: 5px; vertical-align: top;">${escapeDogadjajHtml(result.opis || '')}</td>
+                    <td style="padding: 5px; width: 1%; white-space: nowrap; text-align: center; vertical-align: top;">${locationIcon}${detailsIcon}</td>
                 </tr>
             `);
         });
     }
 
     resultsContainer.show();
+    renderDogadjajiMarkersOnMap(results, opts.fitBounds !== false);
 }
 
-// Global variable to store the current dogadjaj marker (preserve across script reloads!)
+// Global variables to store dogadjaji markers (preserve across script reloads!)
 window.currentDogadjajiMarker = window.currentDogadjajiMarker || null;
 var currentDogadjajiMarker = window.currentDogadjajiMarker;
+window.dogadjajiClusterLayer = window.dogadjajiClusterLayer || null;
+window.dogadjajiMarkersById = window.dogadjajiMarkersById || {};
+window.dogadjajiResultsById = window.dogadjajiResultsById || {};
+
+function createDogadjajCalendarIcon() {
+    return L.icon({
+        iconUrl: '/ikone/calendar.png',
+        iconSize: [32, 37],
+        iconAnchor: [16, 37],
+        popupAnchor: [0, -30]
+    });
+}
+
+function clearDogadjajiSearchMarkers() {
+    if (window.dogadjajiClusterLayer && typeof karta !== 'undefined') {
+        karta.removeLayer(window.dogadjajiClusterLayer);
+    }
+    window.dogadjajiClusterLayer = null;
+    window.dogadjajiMarkersById = {};
+}
+
+window.clearDogadjajiSearchMarkers = clearDogadjajiSearchMarkers;
+
+function buildDogadjajPopupHtml(dogadjaj) {
+    const opisHtml = escapeDogadjajHtml(dogadjaj.opis || 'Није наведено');
+    const pocetakText = dogadjaj.pocetak ? formatDateTime(dogadjaj.pocetak) : '';
+    const krajText = dogadjaj.kraj ? formatDateTime(dogadjaj.kraj) : '';
+    let datumHtml = '';
+    if (pocetakText) {
+        datumHtml = krajText ? `${escapeDogadjajHtml(pocetakText)} – ${escapeDogadjajHtml(krajText)}` : escapeDogadjajHtml(pocetakText);
+    }
+
+    return `
+        <div style="max-width: 240px;">
+            <div style="margin-bottom: 4px;">${opisHtml}</div>
+            ${datumHtml ? `<div style="font-size: 0.8rem; color: #666; margin-bottom: 6px;">${datumHtml}</div>` : ''}
+            <button type="button" class="btn btn-sm btn-outline-dark" style="padding: 1px 8px; font-size: 0.8rem;" onclick="openDogadjajDetails(${dogadjaj.id})">Детаљи</button>
+        </div>
+    `;
+}
+
+function renderDogadjajiMarkersOnMap(results, fitToBounds) {
+    if (typeof karta === 'undefined') return;
+
+    clearDogadjajiSearchMarkers();
+
+    // Remove any standalone single event marker to avoid duplicates
+    if (window.currentDogadjajiMarker) {
+        karta.removeLayer(window.currentDogadjajiMarker);
+        window.currentDogadjajiMarker = null;
+    }
+    if (currentDogadjajiMarker) {
+        karta.removeLayer(currentDogadjajiMarker);
+        currentDogadjajiMarker = null;
+    }
+
+    if (!Array.isArray(results) || results.length === 0) return;
+
+    const clusterLayer = (typeof L.markerClusterGroup === 'function')
+        ? L.markerClusterGroup()
+        : L.featureGroup();
+    const calendarIcon = createDogadjajCalendarIcon();
+    let markerCount = 0;
+
+    results.forEach(dogadjaj => {
+        if (!dogadjaj.koordinate || !String(dogadjaj.koordinate).trim()) return;
+        const coordMatch = String(dogadjaj.koordinate).match(/POINT\s*\(\s*([\d.-]+)\s+([\d.-]+)\s*\)/i);
+        if (!coordMatch) return;
+
+        const lng = parseFloat(coordMatch[1]);
+        const lat = parseFloat(coordMatch[2]);
+        if (isNaN(lat) || isNaN(lng)) return;
+
+        const marker = L.marker([lat, lng], { icon: calendarIcon })
+            .bindPopup(buildDogadjajPopupHtml(dogadjaj));
+
+        clusterLayer.addLayer(marker);
+        window.dogadjajiMarkersById[String(dogadjaj.id)] = marker;
+        markerCount++;
+    });
+
+    if (markerCount > 0) {
+        window.dogadjajiClusterLayer = clusterLayer;
+        clusterLayer.addTo(karta);
+
+        if (fitToBounds) {
+            try {
+                const bounds = clusterLayer.getBounds();
+                if (bounds && bounds.isValid()) {
+                    karta.fitBounds(bounds, { padding: [40, 40], maxZoom: 12 });
+                }
+            } catch (e) {
+                console.warn('Could not fit bounds for dogadjaji markers:', e);
+            }
+        }
+    }
+}
+
+function highlightDogadjajRow(id) {
+    $('#dogadjaji_results_body tr').removeClass('dogadjaj-row-active');
+    $(`#dogadjaji_results_body tr[data-dogadjaj-id="${id}"]`).addClass('dogadjaj-row-active');
+}
+
+function focusDogadjajOnMap(id) {
+    highlightDogadjajRow(id);
+
+    const marker = window.dogadjajiMarkersById && window.dogadjajiMarkersById[String(id)];
+    if (marker && window.dogadjajiClusterLayer && typeof karta !== 'undefined' && karta.hasLayer(window.dogadjajiClusterLayer)) {
+        if (typeof window.dogadjajiClusterLayer.zoomToShowLayer === 'function') {
+            window.dogadjajiClusterLayer.zoomToShowLayer(marker, function () {
+                marker.openPopup();
+            });
+        } else {
+            karta.panTo(marker.getLatLng());
+            marker.openPopup();
+        }
+        return;
+    }
+
+    // Event has no coordinates (or markers layer not active): open details directly
+    openDogadjajDetails(id);
+}
+
+window.focusDogadjajOnMap = focusDogadjajOnMap;
+
+function openDogadjajDetails(id) {
+    highlightDogadjajRow(id);
+
+    const cached = window.dogadjajiResultsById && window.dogadjajiResultsById[String(id)];
+    if (cached) {
+        showDogadjajLayer(cached);
+        return;
+    }
+
+    fetch('/api/dogadjaji/search', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json'
+        },
+        body: JSON.stringify({ id: id })
+    })
+        .then(response => response.json())
+        .then(data => {
+            if (data.success && data.results && data.results.length > 0) {
+                showDogadjajLayer(data.results[0]);
+            }
+        })
+        .catch(error => {
+            console.error('Error fetching dogadjaj details:', error);
+        });
+}
+
+window.openDogadjajDetails = openDogadjajDetails;
 
 function viewDogadjaj(id) {
     console.log('Viewing dogadjaj with ID:', id);
@@ -647,12 +807,7 @@ function viewDogadjaj(id) {
 
                         console.log('Showing marker at:', lat, lng);
 
-                        var calendarIcon = L.icon({
-                            iconUrl: '/ikone/calendar.png',
-                            iconSize: [32, 37],
-                            iconAnchor: [16, 37],
-                            popupAnchor: [0, -30]
-                        });
+                        var calendarIcon = createDogadjajCalendarIcon();
 
                         currentDogadjajiMarker = L.marker([lat, lng], { icon: calendarIcon })
                             .addTo(karta)

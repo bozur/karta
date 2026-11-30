@@ -374,6 +374,12 @@ function handleTemeSearch(e) {
         karta.removeLayer(window.currentDogadjajiMarker);
         window.currentDogadjajiMarker = null;
     }
+    if (typeof window.clearDogadjajiSearchMarkers === 'function') {
+        window.clearDogadjajiSearchMarkers();
+    } else if (typeof window.dogadjajiClusterLayer !== 'undefined' && window.dogadjajiClusterLayer) {
+        karta.removeLayer(window.dogadjajiClusterLayer);
+        window.dogadjajiClusterLayer = null;
+    }
     if (typeof closeDogadjajLayer === 'function') {
         closeDogadjajLayer();
     }

@@ -1695,10 +1695,16 @@ function clearAllMapLayers() {
         window.submittedObjectsLayer = null;
     }
 
-    // Clear dogadjaji layer (current dogadjaj marker)
+    // Clear dogadjaji layer (current dogadjaj marker & search markers)
     if (typeof window.currentDogadjajiMarker !== 'undefined' && window.currentDogadjajiMarker) {
         karta.removeLayer(window.currentDogadjajiMarker);
         window.currentDogadjajiMarker = null;
+    }
+    if (typeof window.clearDogadjajiSearchMarkers === 'function') {
+        window.clearDogadjajiSearchMarkers();
+    } else if (typeof window.dogadjajiClusterLayer !== 'undefined' && window.dogadjajiClusterLayer) {
+        karta.removeLayer(window.dogadjajiClusterLayer);
+        window.dogadjajiClusterLayer = null;
     }
 
     // Close dogadjaj detail layer if open
@@ -3623,6 +3629,12 @@ async function openUrednikDogadjajDetail(id) {
             if (window.currentDogadjajiMarker) {
                 karta.removeLayer(window.currentDogadjajiMarker);
                 window.currentDogadjajiMarker = null;
+            }
+            if (typeof window.clearDogadjajiSearchMarkers === 'function') {
+                window.clearDogadjajiSearchMarkers();
+            } else if (window.dogadjajiClusterLayer) {
+                karta.removeLayer(window.dogadjajiClusterLayer);
+                window.dogadjajiClusterLayer = null;
             }
             if (window.urednikDogadjajMarker) {
                 karta.removeLayer(window.urednikDogadjajMarker);
