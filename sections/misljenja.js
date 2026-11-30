@@ -5,9 +5,25 @@ $(document).ready(function () {
     initializeMisljenja();
 });
 
+function syncMisljenjaMyFilterVisibility() {
+    const wrap = $('#misljenja_trazi_moje_wrap');
+    if (window.currentUserId) {
+        wrap.show();
+    } else {
+        $('#misljenja_trazi_moje').prop('checked', false);
+        wrap.hide();
+    }
+}
+
 function initializeMisljenja() {
     const accordion = $('#misljenja_accordion');
-    if (accordion.length === 0 || accordion.data('initialized')) {
+    if (accordion.length === 0) {
+        return;
+    }
+
+    syncMisljenjaMyFilterVisibility();
+
+    if (accordion.data('initialized')) {
         return;
     }
     accordion.data('initialized', true);
@@ -21,7 +37,7 @@ function initializeMisljenja() {
         handleMisljenjaSearch();
     });
 
-    $('#misljenja_trazi_tema, #misljenja_trazi_sort').off('change').on('change', function () {
+    $('#misljenja_trazi_tema, #misljenja_trazi_sort, #misljenja_trazi_moje').off('change').on('change', function () {
         handleMisljenjaSearch();
     });
 
@@ -78,7 +94,8 @@ function hasMisljenjaFilters() {
         $('#misljenja_trazi_tema').val() ||
         ($('#misljenja_trazi_tekst').val() || '').trim() ||
         ($('#misljenja_trazi_korisnik').val() || '').trim() ||
-        $('#misljenja_trazi_sort').val() !== 'newest'
+        $('#misljenja_trazi_sort').val() !== 'newest' ||
+        $('#misljenja_trazi_moje').is(':checked')
     );
 }
 
@@ -88,6 +105,7 @@ function handleMisljenjaSearch(isInitial) {
         sort: $('#misljenja_trazi_sort').val() || 'newest',
         tekst: ($('#misljenja_trazi_tekst').val() || '').trim(),
         korisnik: ($('#misljenja_trazi_korisnik').val() || '').trim(),
+        na_moje: $('#misljenja_trazi_moje').is(':checked'),
         limit: 100
     };
 

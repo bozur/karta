@@ -100,8 +100,12 @@ function populateEditForm(user) {
         $('#avatar_picker_collapse').addClass('show');
     }
     syncSelectedAvatar(user.slika_url || '');
-    // Set notifications checkbox
+    // Set notifications checkboxes
     $('#edit_obavjestenja').prop('checked', user.obavjestenja == 1);
+    const misljenjaNotif = (user.obavjestenja_misljenja === undefined || user.obavjestenja_misljenja === null)
+        ? true
+        : (user.obavjestenja_misljenja == 1 || user.obavjestenja_misljenja === true);
+    $('#edit_obavjestenja_misljenja').prop('checked', misljenjaNotif);
 
     // Password fields remain empty
     $('#edit_lozinka').val('');
@@ -475,6 +479,7 @@ function initKorisnikSection() {
         const nova_lozinka = $('#edit_nova_lozinka').val();
         const potvrdi_lozinka = $('#edit_potvrdi_lozinka').val();
         const obavjestenja = $('#edit_obavjestenja').is(':checked') ? 1 : 0;
+        const obavjestenja_misljenja = $('#edit_obavjestenja_misljenja').is(':checked') ? 1 : 0;
 
         let hasError = false;
 
@@ -552,7 +557,8 @@ function initKorisnikSection() {
                     slika_url: slika_url,
                     lozinka: lozinka,
                     nova_lozinka: nova_lozinka || null,
-                    obavjestenja: obavjestenja
+                    obavjestenja: obavjestenja,
+                    obavjestenja_misljenja: obavjestenja_misljenja
                 };
 
                 // Submit to server

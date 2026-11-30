@@ -554,7 +554,7 @@ app.get('/api/comments', async (req, res) => {
 // POST /api/misljenja/search (Browse and filter latest comments across themes and events)
 app.post('/api/misljenja/search', async (req, res) => {
     try {
-        const { tema, tekst, korisnik, sort, limit } = req.body || {};
+        const { tema, tekst, korisnik, sort, limit, na_moje } = req.body || {};
         const pool = await poolPromise;
         const request = pool.request();
 
@@ -579,11 +579,23 @@ app.post('/api/misljenja/search', async (req, res) => {
                 END AS tema_naziv,
                 (SELECT COUNT(*) FROM comments r WHERE r.parent = c.id) AS reply_count
             FROM comments c
+            LEFT JOIN comments p ON c.parent = p.id
             LEFT JOIN korisnik k ON c.creator = k.id
             LEFT JOIN teme t ON CAST(t.id AS VARCHAR) = REPLACE(c.target_type, 'Table_', '')
         `;
 
         const conditions = [];
+
+        if (na_moje) {
+            if (!req.session || !req.session.user || !req.session.user.id) {
+                return res.status(401).json({
+                    success: false,
+                    error: 'Морате бити пријављени да бисте видјели мишљења на ваше уносе.'
+                });
+            }
+            conditions.push("((c.parent IS NULL AND c.target_owner_id = @currentUserId) OR (c.parent IS NOT NULL AND p.creator = @currentUserId)) AND c.creator <> @currentUserId");
+            request.input('currentUserId', sql.Int, req.session.user.id);
+        }
 
         if (tema) {
             const temaStr = String(tema).trim();
@@ -886,6 +898,179 @@ app.post('/api/search', async (req, res) => {
 });
 
 
+// Comment email notification helpers (direct recipient only + 20-min cooldown)
+const COMMENT_EMAIL_COOLDOWN_MS = 20 * 60 * 1000;
+const commentEmailCooldown = new Map();
+
+function escapeEmailHtml(value) {
+    return String(value || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
+async function ensureCommentNotificationSchema() {
+    try {
+        const pool = await poolPromise;
+        await pool.request().query(`
+            ALTER TABLE korisnik ADD COLUMN IF NOT EXISTS obavjestenja_misljenja SMALLINT NOT NULL DEFAULT 1
+        `);
+        await pool.request().query(`
+            ALTER TABLE comments ADD COLUMN IF NOT EXISTS target_owner_id INTEGER
+        `);
+
+        // Backfill target_owner_id for existing top-level comments on dogadjaji
+        await pool.request().query(`
+            UPDATE comments c
+            SET target_owner_id = d.korisnik_id
+            FROM dogadjaji d
+            WHERE c.target_owner_id IS NULL
+              AND c.parent IS NULL
+              AND c.target_type = 'dogadjaji'
+              AND c.target_id = d.id
+              AND d.korisnik_id IS NOT NULL
+        `);
+
+        // Backfill target_owner_id for existing top-level comments on theme items
+        const themesRes = await pool.request().query('SELECT id FROM teme');
+        for (const row of themesRes.recordset) {
+            const temaId = parseInt(row.id, 10);
+            if (!Number.isInteger(temaId)) continue;
+            try {
+                await pool.request().query(`
+                    UPDATE comments c
+                    SET target_owner_id = s.dodao
+                    FROM table_${temaId} s
+                    WHERE c.target_owner_id IS NULL
+                      AND c.parent IS NULL
+                      AND (c.target_type = '${temaId}' OR c.target_type = 'Table_${temaId}')
+                      AND c.target_id = s.id
+                      AND s.dodao IS NOT NULL
+                `);
+            } catch (tableErr) {
+                // Skip if theme table does not exist
+            }
+        }
+        console.log('Comment notification schema ensured');
+    } catch (err) {
+        console.error('Error ensuring comment notification schema:', err);
+    }
+}
+
+async function resolveCommentTargetInfo(pool, table, targetId) {
+    const tableStr = String(table || '').trim();
+    const numericId = parseInt(targetId, 10);
+    if (!Number.isInteger(numericId)) {
+        return { ownerId: null, targetLabel: 'уноса' };
+    }
+
+    if (tableStr === 'dogadjaji') {
+        const res = await pool.request()
+            .input('targetId', sql.Int, numericId)
+            .query('SELECT korisnik_id FROM dogadjaji WHERE id = @targetId');
+        return {
+            ownerId: res.recordset[0]?.korisnik_id || null,
+            targetLabel: 'догађаја'
+        };
+    }
+
+    const temaMatch = tableStr.match(/^(?:Table_)?(\d+)$/i);
+    if (temaMatch) {
+        const temaId = parseInt(temaMatch[1], 10);
+        let ownerId = null;
+        let temaNaziv = '';
+        try {
+            const itemRes = await pool.request()
+                .input('targetId', sql.Int, numericId)
+                .query(`SELECT dodao FROM Table_${temaId} WHERE id = @targetId`);
+            ownerId = itemRes.recordset[0]?.dodao || null;
+        } catch (err) {
+            console.warn(`Could not resolve owner for Table_${temaId} #${numericId}:`, err.message);
+        }
+        try {
+            const temaRes = await pool.request()
+                .input('temaId', sql.Int, temaId)
+                .query('SELECT naziv FROM teme WHERE id = @temaId');
+            temaNaziv = temaRes.recordset[0]?.naziv || '';
+        } catch (err) {
+            // Ignore theme name lookup failure
+        }
+        return {
+            ownerId,
+            targetLabel: temaNaziv ? `теме „${temaNaziv}“` : 'теме'
+        };
+    }
+
+    return { ownerId: null, targetLabel: 'уноса' };
+}
+
+async function sendCommentNotificationEmail({ pool, parent, table, targetId, targetInfo, commenterId, commenterName }) {
+    try {
+        let recipientId = null;
+        let notificationTargetLabel = targetInfo.targetLabel;
+
+        if (parent) {
+            // Reply to an existing comment -> notify ONLY the parent comment author
+            const parentRes = await pool.request()
+                .input('parentId', sql.Int, parent)
+                .query('SELECT creator FROM comments WHERE id = @parentId');
+            recipientId = parentRes.recordset[0]?.creator || null;
+            notificationTargetLabel = 'мишљења';
+        } else {
+            // Top-level comment -> notify ONLY the owner of the theme item or event
+            recipientId = targetInfo.ownerId;
+        }
+
+        if (!recipientId || Number(recipientId) === Number(commenterId)) {
+            return;
+        }
+
+        const cooldownKey = `${recipientId}:${table}:${targetId}:${parent ? 'reply' : 'item'}`;
+        const now = Date.now();
+        const lastSent = commentEmailCooldown.get(cooldownKey);
+        if (lastSent && (now - lastSent) < COMMENT_EMAIL_COOLDOWN_MS) {
+            return;
+        }
+
+        const recipientRes = await pool.request()
+            .input('recipientId', sql.Int, recipientId)
+            .query('SELECT eposta, COALESCE(obavjestenja_misljenja, 1) AS obavjestenja_misljenja FROM korisnik WHERE id = @recipientId');
+
+        const recipient = recipientRes.recordset[0];
+        if (!recipient || !recipient.eposta || Number(recipient.obavjestenja_misljenja) !== 1) {
+            return;
+        }
+
+        commentEmailCooldown.set(cooldownKey, now);
+        // Prune stale cooldown entries occasionally
+        if (commentEmailCooldown.size > 500) {
+            for (const [k, ts] of commentEmailCooldown.entries()) {
+                if (now - ts >= COMMENT_EMAIL_COOLDOWN_MS) commentEmailCooldown.delete(k);
+            }
+        }
+
+        const safeCommenter = escapeEmailHtml(commenterName || 'Корисник');
+        const safeTarget = escapeEmailHtml(notificationTargetLabel);
+
+        await sendEmail({
+            to: recipient.eposta,
+            subject: 'Ново мишљење на ваш унос — karta.srb',
+            html: `
+                <p>Поштовани,</p>
+                <p>Корисник <strong>„${safeCommenter}“</strong> је дао мишљење у вези ${safeTarget} које сте унели на странама <a href="https://karta.srb">karta.srb</a>.</p>
+                <p>Поштујте свачије мишљење и будите благонаклони у опхођењу.</p>
+                <p style="font-size: 12px; color: #666; margin-top: 20px;">
+                    Ова обавјештења можете у сваком тренутку искључити на страни „Корисник“ на <a href="https://karta.srb">karta.srb</a>.
+                </p>
+            `
+        });
+    } catch (err) {
+        console.error('Error sending comment notification email:', err);
+    }
+}
+
 // POST /api/comments (Create new comment)
 app.post('/api/comments', async (req, res) => {
     const { parent, content, pings, table, id } = req.body;
@@ -925,18 +1110,21 @@ app.post('/api/comments', async (req, res) => {
 
     try {
         const pool = await poolPromise;
+        const targetInfo = await resolveCommentTargetInfo(pool, table, id);
+
         const result = await pool.request()
             .input('parent', sql.Int, parent)
             .input('target_type', sql.NVarChar, table)
             .input('target_id', sql.Int, id)
+            .input('target_owner_id', sql.Int, targetInfo.ownerId)
             .input('content', sql.NVarChar, content)
             .input('creator', sql.Int, creator)
             .input('fullname', sql.NVarChar, fullname)
             .input('profile_picture_url', sql.NVarChar, profile_picture_url)
             .input('created_by_admin', sql.Bit, created_by_admin)
             .query(`
-                INSERT INTO comments (parent, target_type, target_id, created, modified, content, creator, fullname, profile_picture_url, created_by_admin, upvote_count, is_new)
-                VALUES (@parent, @target_type, @target_id, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP, @content, @creator, @fullname, @profile_picture_url, @created_by_admin, 0, true)
+                INSERT INTO comments (parent, target_type, target_id, target_owner_id, created, modified, content, creator, fullname, profile_picture_url, created_by_admin, upvote_count, is_new)
+                VALUES (@parent, @target_type, @target_id, @target_owner_id, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP, @content, @creator, @fullname, @profile_picture_url, @created_by_admin, 0, true)
                 RETURNING *
             `);
 
@@ -955,6 +1143,17 @@ app.post('/api/comments', async (req, res) => {
         newComment.fullname = newComment.korisnik || (newComment.ime ? (newComment.ime + (newComment.prezime ? ' ' + newComment.prezime : '')) : (newComment.eposta ? newComment.eposta.split('@')[0] : (newComment.fullname || 'Anonymous')));
 
         res.json(newComment);
+
+        // Send email notification asynchronously without delaying the API response
+        sendCommentNotificationEmail({
+            pool,
+            parent,
+            table,
+            targetId: id,
+            targetInfo,
+            commenterId: creator,
+            commenterName: newComment.fullname
+        });
     } catch (err) {
         console.error(err);
         res.status(500).send(err.message);
@@ -2071,7 +2270,7 @@ app.get('/api/user-info', async (req, res) => {
         // 1. Fetch user profile
         const userResult = await pool.request()
             .input('id', sql.Int, userId)
-            .query('SELECT id, ime, prezime, korisnik, eposta, slika_url, pristup0, pristup1, brojac_pristupa, obavjestenja FROM korisnik WHERE id = @id');
+            .query('SELECT id, ime, prezime, korisnik, eposta, slika_url, pristup0, pristup1, brojac_pristupa, obavjestenja, COALESCE(obavjestenja_misljenja, 1) AS obavjestenja_misljenja FROM korisnik WHERE id = @id');
 
         if (userResult.recordset.length === 0) {
             return res.status(404).json({ error: 'User not found' });
@@ -2143,7 +2342,8 @@ app.get('/api/user-info', async (req, res) => {
                 pristup0: user.pristup0,
                 pristup1: user.pristup1,
                 brojac_pristupa: user.brojac_pristupa,
-                obavjestenja: user.obavjestenja
+                obavjestenja: user.obavjestenja,
+                obavjestenja_misljenja: user.obavjestenja_misljenja
             },
             stats: {
                 total: currentTotal,
@@ -2222,7 +2422,7 @@ app.put('/api/user/update', async (req, res) => {
         return res.status(401).json({ error: 'Not authenticated' });
     }
 
-    const { ime, prezime, korisnik, eposta, slika_url, lozinka, nova_lozinka, obavjestenja } = req.body;
+    const { ime, prezime, korisnik, eposta, slika_url, lozinka, nova_lozinka, obavjestenja, obavjestenja_misljenja } = req.body;
 
     // Validate mandatory fields
     if (!eposta || !lozinka) {
@@ -2315,6 +2515,11 @@ app.put('/api/user/update', async (req, res) => {
         if (obavjestenja !== null && obavjestenja !== undefined) {
             updateFields.push('obavjestenja = @obavjestenja');
             request.input('obavjestenja', sql.Int, obavjestenja ? 1 : 0);
+        }
+
+        if (obavjestenja_misljenja !== null && obavjestenja_misljenja !== undefined) {
+            updateFields.push('obavjestenja_misljenja = @obavjestenja_misljenja');
+            request.input('obavjestenja_misljenja', sql.Int, obavjestenja_misljenja ? 1 : 0);
         }
 
         // Execute update if there are fields to update
@@ -5767,6 +5972,7 @@ app.use(express.static(path.join(__dirname, '.')));
 
 app.listen(port, () => {
     console.log(`Server running on http://localhost:${port}`);
+    ensureCommentNotificationSchema();
 });
 
 // --- Monthly Digest Logic ---
