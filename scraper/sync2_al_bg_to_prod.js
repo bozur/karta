@@ -22,11 +22,12 @@ const { Pool } = require('pg');
 require('dotenv').config({ path: path.join(__dirname, '..', '.env') });
 
 const LOCAL_URL = process.env.DATABASE_URL || 'postgresql://postgres:postgres@localhost:5432/map';
-const PROD_URL = process.env.PROD_DATABASE_URL;
+const argUrl = process.argv.slice(2).find(a => a.startsWith('postgres://') || a.startsWith('postgresql://'));
+const PROD_URL = argUrl || process.env.PROD_DATABASE_URL;
 const DRY_RUN = process.argv.includes('--dry-run');
 
 if (!PROD_URL) {
-    console.error('Nedostaje PROD_DATABASE_URL env promenljiva!');
+    console.error('Nedostaje PROD_DATABASE_URL! Prosledite kao argument ili env promenljivu:\n  node scraper/sync2_al_bg_to_prod.js "postgresql://..." --dry-run');
     process.exit(1);
 }
 

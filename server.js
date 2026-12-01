@@ -37,10 +37,10 @@ const authLimiter = rateLimit({
     legacyHeaders: false,
 });
 
-// General API Rate Limiter (Search, etc.) - Moderate to prevent scraping
+// General API Rate Limiter (Search, etc.) - Tightened to prevent scraping
 const apiLimiter = rateLimit({
     windowMs: 60 * 60 * 1000, // 1 hour
-    max: 1000, // 1000 requests per hour
+    max: 200, // 200 requests per hour per IP
     message: { error: 'Превише захтјева. Сачекајте мало.' },
     standardHeaders: true,
     legacyHeaders: false,
@@ -49,7 +49,7 @@ const apiLimiter = rateLimit({
 // Dedicated short-window Rate Limiter for map search
 const searchLimiter = rateLimit({
     windowMs: 60 * 1000, // 1 minute
-    max: 20, // 20 searches per minute per IP
+    max: 15, // 15 searches per minute per IP
     message: { error: 'Превише претрага у кратком времену. Сачекајте минут.' },
     standardHeaders: true,
     legacyHeaders: false,
@@ -273,18 +273,45 @@ const upload = multer({
     }
 });
 const app = express();
-app.set('trust proxy', 1); // Trust Render's proxy for secure cookies
+app.disable('x-powered-by');
+app.set('trust proxy', 1); // Trust Render's proxy for secure cookies (set to 2 if adding your own Cloudflare proxy in front of Render)
 const port = process.env.PORT || 3000;
 
-// Apply General API Limiter to specific generic routes to prevent scraping
+// Apply General API Limiter to data routes to prevent scraping
 app.use('/api/search', searchLimiter, apiLimiter);
-app.use('/api/zapisi/search', apiLimiter);
+app.use('/api/zapisi', apiLimiter);
 app.use('/api/dogadjaji/search', apiLimiter);
 app.use('/api/misljenja/search', apiLimiter);
 app.use('/api/points', apiLimiter);
+app.use('/api/comments', apiLimiter);
 
-// Middleware
-app.use(cors());
+// Domain-restricted CORS (allows karta.srb / punycode, localhost dev, and optional ALLOWED_ORIGINS env var)
+const defaultAllowedOrigins = [
+    'https://xn--80aa2azak.xn--90a3ac',
+    'https://www.xn--80aa2azak.xn--90a3ac',
+    'https://карта.срб',
+    'https://www.карта.срб',
+    `http://localhost:${port}`,
+    `http://127.0.0.1:${port}`,
+    'http://localhost:3000',
+    'http://127.0.0.1:3000'
+];
+const extraAllowedOrigins = (process.env.ALLOWED_ORIGINS || '')
+    .split(',')
+    .map(o => o.trim())
+    .filter(Boolean);
+const allowedOrigins = new Set([...defaultAllowedOrigins, ...extraAllowedOrigins]);
+
+app.use(cors({
+    origin: (origin, callback) => {
+        // Allow same-origin requests without Origin header, server-to-server webhooks, and native mobile apps
+        if (!origin || allowedOrigins.has(origin)) {
+            return callback(null, true);
+        }
+        return callback(new Error('Not allowed by CORS'));
+    },
+    credentials: true
+}));
 app.use(morgan('dev'));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
@@ -304,6 +331,29 @@ app.use(session({
         sameSite: 'lax' // Protection against CSRF
     }
 }));
+
+// Global Authentication Guard for API routes (guests must log in to access data)
+const PUBLIC_API_PATHS = new Set([
+    '/api/health',
+    '/api/resend-webhook',
+    '/api/check-auth',
+    '/api/login',
+    '/api/auth/google',
+    '/api/register',
+    '/api/forgot-password',
+    '/api/logout'
+]);
+
+app.use('/api', (req, res, next) => {
+    const fullPath = '/api' + req.path;
+    if (PUBLIC_API_PATHS.has(fullPath)) {
+        return next();
+    }
+    if (!req.session || !req.session.user) {
+        return res.status(401).json({ error: 'Морате бити пријављени' });
+    }
+    next();
+});
 
 
 
@@ -6185,6 +6235,13 @@ app.use('/ikone', express.static(path.join(__dirname, 'uploads', 'ikone'), { max
 
 // Serve static files from the new relocated icon folder for backwards compatibility
 app.use('/slike/users', express.static(path.join(__dirname, 'uploads', 'slike', 'users')));
+// Require authentication for direct access to uploaded documents (zapisi)
+app.use('/uploads/zapisi', (req, res, next) => {
+    if (!req.session || !req.session.user) {
+        return res.status(401).json({ error: 'Морате бити пријављени' });
+    }
+    next();
+});
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // Serve static files (MUST be after API routes to avoid conflicts)
