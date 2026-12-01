@@ -18,4 +18,7 @@ scraper/recovered_user_opisi.json
 database/prod_table2_backup_*.json
 database/prod_table_*_backup_*.json
 scraper/toponyms_cache/
+scraper/megaliti/probe/
+scraper/megaliti/probe2/
+scraper/megaliti/probe3/
 uploads/
