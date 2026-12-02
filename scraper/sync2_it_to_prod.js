@@ -69,6 +69,13 @@ async function main() {
         )).rows;
         console.log(`2. Ucitano ${localRows.length} lokalnih redova iz table_2 (zapis=${LOCAL_ZAPIS_ID}).`);
 
+        // 3.5 Check unverified polygons to remove on production
+        const unverifiedPolys = ['Ломбардија >> Lombardia', 'Доломити >> Dolomiti'];
+        const toDeleteRows = (await prodClient.query(
+            `SELECT id, opis FROM table_2 WHERE tacke0 = 'Polygon' AND opis = ANY($1::text[])`,
+            [unverifiedPolys]
+        )).rows;
+
         // 4. Deduplicate against production + safe UPDATE for existing Italy rows missing zapis/izvor
         const prodExisting = (await prodClient.query(`SELECT id, opis, tacke0, zapis, izvor FROM table_2`)).rows;
         const prodMap = new Map();
@@ -118,6 +125,7 @@ async function main() {
         console.log('   Po geometriji:', byGeom);
         console.log('   Po vrsti/razredu:', byVrsta);
         console.log(`4. Spremno za bezbedan UPDATE postojecih redova: ${toUpdate.length} redova (zapis=${updZapisCnt}, prazan izvor=${updIzvorCnt}; vec kompletnih: ${skippedAlreadyComplete})`);
+        console.log(`5. Nepotvrdjeni poligoni za DELETE na produkciji: ${toDeleteRows.length}`, toDeleteRows.map(x => x.opis));
 
         if (DRY_RUN) {
             console.log('\n[DRY-RUN] Nista nije upisano na produkciju. Pokrenite bez --dry-run za stvarni uvoz.');
@@ -125,6 +133,13 @@ async function main() {
         }
 
         await prodClient.query('BEGIN');
+
+        if (toDeleteRows.length > 0) {
+            const delIds = toDeleteRows.map(x => x.id);
+            await prodClient.query(`DELETE FROM table_2 WHERE id = ANY($1::int[])`, [delIds]);
+            await prodClient.query(`UPDATE korisnik SET brojac_stavki = GREATEST(0, COALESCE(brojac_stavki, 0) - $1) WHERE id = 1`, [delIds.length]);
+            console.log(`   [-] Obrisano ${delIds.length} nepotvrdjenih poligona na produkciji.`);
+        }
 
         if (!hasTalijani) {
             await prodClient.query(
