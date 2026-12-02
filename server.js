@@ -56,7 +56,7 @@ const searchLimiter = rateLimit({
 });
 
 // Search safety limits & lightweight in-memory caches
-const SEARCH_MAX_RESULTS = 5000;
+const SEARCH_MAX_RESULTS = 10000;
 const SEARCH_CACHE_TTL_MS = 60 * 1000; // 60 seconds
 const SEARCH_CACHE_MAX_ENTRIES = 50;
 const THEME_COUNT_CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
