@@ -573,8 +573,10 @@ const pool = new Pool({
 3. **express.static()** - Serve static files
 4. **express-session** - Session management
 5. **Rate limiters:**
-   - `uploadLimiter` - 5 uploads per day
-   - General rate limiting (if configured)
+   - `apiLimiter` — 200 requests/hour per IP on `/api/search`, `/api/zapisi`, `/api/dogadjaji/search`, `/api/misljenja/search`, `/api/points`, `/api/comments`
+   - `searchLimiter` — 15 searches/minute per IP on `/api/search`
+   - `uploadLimiter` — 5 uploads per day
+   - `authLimiter` — brute-force protection on login/register endpoints
 
 ### File Upload
 
@@ -593,7 +595,11 @@ const pool = new Pool({
 - **Source:** Environment variable or default
 - **Recommendation:** Use strong random string in production
 
-**CORS:** Not configured (same-origin only)
+**CORS & Headers:**
+- `app.disable('x-powered-by')` enabled
+- Domain-restricted CORS (`credentials: true`) allowing `https://карта.срб`, `https://www.карта.срб`, punycode `https://xn--80aa2azak.xn--90a3ac` (+ `www`), `localhost` dev origins, and optional comma-separated `ALLOWED_ORIGINS` environment variable
+- `trust proxy` set to `1` for Render (set to `2` if placing Cloudflare proxy in front of Render)
+- Session cookie uses `sameSite: 'lax'` and `secure: true` in production
 
 ---
 
@@ -675,7 +681,7 @@ const pool = new Pool({
 - [ ] Configure strong session secret
 - [ ] Enable HTTPS
 - [ ] Set `secure: true` for cookies
-- [ ] Configure proper CORS if needed
+- [x] Configure proper CORS (`карта.срб` + `ALLOWED_ORIGINS`)
 
 ### Database
 - [ ] Use connection pooling
@@ -686,7 +692,7 @@ const pool = new Pool({
 ### Security
 - [ ] Implement CSRF protection
 - [ ] Add helmet.js for security headers
-- [ ] Configure rate limiting for all endpoints
+- [x] Configure rate limiting for all data/search/upload endpoints
 - [ ] Set up virus scanning (ClamAV)
 - [ ] Implement proper logging
 - [ ] Monitor for suspicious activity
