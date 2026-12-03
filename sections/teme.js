@@ -73,7 +73,49 @@ if (typeof window.SerbianCyrillic === 'undefined') {
     };
 }
 
-// Sort GeoJSON features: Polygons first (bottom), then Lines, then Points (top)
+// Compute approximate planar area of a linear ring using the shoelace formula
+function getRingArea(ring) {
+    if (!Array.isArray(ring) || ring.length < 3) return 0;
+    let sum = 0;
+    for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+        const p1 = ring[j];
+        const p2 = ring[i];
+        if (!p1 || !p2) continue;
+        sum += (p1[0] * p2[1]) - (p2[0] * p1[1]);
+    }
+    return Math.abs(sum) * 0.5;
+}
+
+// Compute area of a Polygon or MultiPolygon (outer rings minus holes)
+function getPolygonArea(geometry) {
+    if (!geometry || !Array.isArray(geometry.coordinates)) return 0;
+    if (geometry.type === 'Polygon') {
+        const rings = geometry.coordinates;
+        if (!rings.length) return 0;
+        let area = getRingArea(rings[0]);
+        for (let i = 1; i < rings.length; i++) {
+            area -= getRingArea(rings[i]);
+        }
+        return Math.max(0, area);
+    }
+    if (geometry.type === 'MultiPolygon') {
+        let total = 0;
+        for (let p = 0; p < geometry.coordinates.length; p++) {
+            const rings = geometry.coordinates[p];
+            if (!Array.isArray(rings) || !rings.length) continue;
+            let area = getRingArea(rings[0]);
+            for (let i = 1; i < rings.length; i++) {
+                area -= getRingArea(rings[i]);
+            }
+            total += Math.max(0, area);
+        }
+        return total;
+    }
+    return 0;
+}
+
+// Sort GeoJSON features: Polygons first (largest to smallest so smaller polygons render on top),
+// then Lines, then Points (top)
 function sortGeoJSONFeatures(data) {
     if (!data || !data.features || !Array.isArray(data.features)) return data;
 
@@ -86,10 +128,26 @@ function sortGeoJSONFeatures(data) {
         'MultiPoint': 3
     };
 
+    // Precompute polygon areas once so the sort comparator stays O(1)
+    const polygonAreas = new Map();
+    for (let i = 0; i < data.features.length; i++) {
+        const feature = data.features[i];
+        const geom = feature && feature.geometry;
+        if (geom && (geom.type === 'Polygon' || geom.type === 'MultiPolygon')) {
+            polygonAreas.set(feature, getPolygonArea(geom));
+        }
+    }
+
     data.features.sort((a, b) => {
         const typeA = a.geometry ? a.geometry.type : '';
         const typeB = b.geometry ? b.geometry.type : '';
-        return (order[typeA] || 0) - (order[typeB] || 0);
+        const orderDiff = (order[typeA] || 0) - (order[typeB] || 0);
+        if (orderDiff !== 0) return orderDiff;
+
+        if (order[typeA] === 1) {
+            return (polygonAreas.get(b) || 0) - (polygonAreas.get(a) || 0);
+        }
+        return 0;
     });
 
     return data;
@@ -1531,26 +1589,14 @@ function initTemeSection() {
             });
 
             if (window.temeState && window.temeState.searchResults) {
-                // Restore map markers
-                const data = sortGeoJSONFeatures(window.temeState.searchResults);
-                // Remove previous GeoJSON layer if exists
-                if (typeof addedGeoJSON !== 'undefined' && !$.isEmptyObject(addedGeoJSON)) {
-                    karta.removeLayer(addedGeoJSON);
-                }
-                window.addedGeoJSON = L.geoJSON(data, {
-                    pointToLayer: function (feature, latlng) {
-                        return L.marker(latlng, {
-                            icon: typeof createIcon === 'function'
-                                ? createIcon(feature.properties.r, window.temeState.searchData.tabela)
-                                : new L.Icon.Default()
-                        });
-                    },
-                    onEachFeature: typeof onEachFeature === 'function' ? onEachFeature : function () { }
-                }).addTo(karta);
-
-                if (window.addedGeoJSON && !$.isEmptyObject(window.addedGeoJSON)) {
-                    karta.fitBounds(window.addedGeoJSON.getBounds());
-                }
+                // Keep existing map layer and viewport intact (no re-rendering or fitBounds on tab switch)
+                const isClusterActive = Boolean(
+                    typeof window.temeClusterLayer !== 'undefined' &&
+                    window.temeClusterLayer &&
+                    typeof karta !== 'undefined' &&
+                    karta.hasLayer(window.temeClusterLayer)
+                );
+                $('#gr_cluster_checkbox').prop('checked', isClusterActive);
 
                 $('#teme_alat_container').show();
                 updateTemeResultsCount(window.temeState.searchResults);
