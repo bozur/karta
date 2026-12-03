@@ -1,0 +1,6375 @@
+[
+  {
+    "type": "node",
+    "id": 666206625,
+    "lat": 46.5808125,
+    "lon": 20.356944,
+    "tags": {
+      "historic": "castle",
+      "name": "Károlyi-kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1158770405,
+    "lat": 47.8610517,
+    "lon": 20.1923628,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Verpeléti földvár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1158771021,
+    "lat": 47.8505921,
+    "lon": 20.1446443,
+    "tags": {
+      "castle_type": "defensive",
+      "charge": "1400 HUF",
+      "contact:email": "var.kisnanai@gmail.com",
+      "contact:facebook": "https://www.facebook.com/kisnanavar/",
+      "contact:phone": "+36 37 324 065",
+      "contact:website": "https://www.kisnana.hu/a-kisnanai-var/",
+      "fee": "yes",
+      "historic": "castle",
+      "name": "Kisnánai vár",
+      "opening_hours": "Nov-Apr We-Su 10:00-16:00; 10:00-17:00",
+      "opening_hours:office": "Nov-Apr We-Su 10:00-15:00; 10:00-16:00",
+      "start_date": "1100",
+      "tourism": "attraction",
+      "url": "https://varlexikon.hu/kisnana",
+      "wikidata": "Q1111307",
+      "wikimedia_commons": "Category:Castle of Kisnána",
+      "wikipedia": "hu:Kisnánai vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1159039709,
+    "lat": 47.9973139,
+    "lon": 22.1677554,
+    "tags": {
+      "historic": "castle",
+      "name": "Vay-kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1214800822,
+    "lat": 48.0043437,
+    "lon": 20.9227438,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Ónodi vár",
+      "ruins": "yes",
+      "start_date": "~1350",
+      "tourism": "attraction",
+      "wikidata": "Q1471804",
+      "wikipedia": "hu:Ónodi vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1254341275,
+    "lat": 47.8396809,
+    "lon": 19.9740459,
+    "tags": {
+      "alt_name": "Bene-vár",
+      "castle_type": "defensive",
+      "description": "A honfoglaló Árpád fejedelem a Mátrában nagy földet adott Edömér vezérének. Edömér unokája Bene vitéz volt az első birtokosa annak a nagy kiterjedésű pogányvárnak, melyet róla Benevárnak neveztek.",
+      "ele": "460",
+      "heritage": "3",
+      "historic": "ruins",
+      "historic:category": "Középkori vár",
+      "historic:period": "middle-ages",
+      "name": "Benevár",
+      "ref": "1801; 24/2001 rend.",
+      "ruins": "castle",
+      "start_date": "1250",
+      "stop_date": "C15",
+      "website": "https://muemlekem.hu/muemlek/show/-1801",
+      "wikidata": "Q792866",
+      "wikipedia": "hu:Benevár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2063152543,
+    "lat": 47.9273982,
+    "lon": 19.7559365,
+    "tags": {
+      "alt_name": "Hasznosi vár",
+      "castle_type": "defensive",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Cserteri vár",
+      "opening_hours": "24/7",
+      "reservation": "no",
+      "ruins": "yes",
+      "start_date": "1300..1320",
+      "tourism": "attraction",
+      "url:geocaching": "https://geocaching.hu/caches.geo?id=1428",
+      "url:muemlekem": "https://www.muemlekem.hu/muemlek/show/6772",
+      "url:varak": "https://varak.hu/latnivalo/index/216-Hasznos-Cserteri-var/",
+      "wheelchair": "no",
+      "wikidata": "Q1034304",
+      "wikipedia": "hu:Hasznosi vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2166942659,
+    "lat": 48.3857464,
+    "lon": 21.6394084,
+    "tags": {
+      "historic": "ruins",
+      "name": "Sátoraljaújhelyi vár",
+      "ruins": "castle",
+      "start_date": "mid C13",
+      "wikidata": "Q1315126",
+      "wikimedia_commons": "Category:Sárosi várrom, Sátoraljaújhely",
+      "wikipedia": "hu:Sátoraljaújhelyi vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2293041451,
+    "lat": 48.2820934,
+    "lon": 20.6519049,
+    "tags": {
+      "historic": "castle",
+      "name": "Zöld titkok kastélyóvoda"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2322992325,
+    "lat": 48.1338484,
+    "lon": 20.4743735,
+    "tags": {
+      "historic": "ruins",
+      "name": "Dédesi vár",
+      "ruins": "castle",
+      "tourism": "attraction",
+      "wikidata": "Q912743",
+      "wikipedia": "hu:Dédesi vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2974306884,
+    "lat": 47.8846664,
+    "lon": 20.0839996,
+    "tags": {
+      "alt_name": "Oroszlánvár",
+      "archaeological_site": "fortification",
+      "castle_type": "defensive",
+      "description": "Árpád kori föld- és kővár maradványai.",
+      "ele": "604",
+      "fee": "no",
+      "fortification_type": "hill_fort",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Oroszlánkő vára",
+      "opening_hours": "24/7",
+      "ruins": "yes",
+      "start_date": "1325",
+      "website": "https://varak.hu/latnivalo/index/167-Domoszlo-Oroszlanko/",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2997164826,
+    "lat": 48.4232899,
+    "lon": 21.279507,
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Püspöki kastély",
+      "start_date": "1774",
+      "wikimedia_commons": "Category:Bishopric Mansion, Hejce"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2997165143,
+    "lat": 48.455583,
+    "lon": 21.3272739,
+    "tags": {
+      "historic": "ruins",
+      "name": "Amadé várrom",
+      "ruins": "castle",
+      "wikidata": "Q685981",
+      "wikipedia": "hu:Amadé-vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3029500252,
+    "lat": 47.9245262,
+    "lon": 19.8970347,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:category": "Középkori vár",
+      "historic:period": "middle-ages",
+      "name": "Orosz Mátyás vára",
+      "opening_hours": "24/7",
+      "ruins": "yes",
+      "url:tuhu": "http://turistautak.hu/poi.php?id=16415",
+      "website": "https://matrahegy.hu/varak/varak.php",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3211480031,
+    "lat": 48.1319445,
+    "lon": 20.0455991,
+    "tags": {
+      "historic": "castle",
+      "name": "Gazdaság"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3214757799,
+    "lat": 48.3291191,
+    "lon": 21.4531833,
+    "tags": {
+      "alt_name": "Pusztavár",
+      "historic": "ruins",
+      "name": "Solymos vára",
+      "ruins": "castle",
+      "wikidata": "Q1289898",
+      "wikimedia_commons": "Category:Castle of Solymos",
+      "wikipedia": "hu:Solymos vára (Magyarország)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3244576711,
+    "lat": 48.0909984,
+    "lon": 20.4323256,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "ruins",
+      "name": "Gerenna-vár",
+      "ruins": "castle",
+      "wikidata": "Q1009712",
+      "wikipedia": "hu:Gerenna-vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3263015891,
+    "lat": 47.8052213,
+    "lon": 22.1389546,
+    "tags": {
+      "historic": "castle",
+      "name": "Földvár (feltáratlan)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3332537223,
+    "lat": 47.9244946,
+    "lon": 19.9090821,
+    "tags": {
+      "castle_type": "defensive",
+      "checkpoint": "hiking",
+      "checkpoint:type": "code",
+      "course": "Várak a Mátrában",
+      "course_1": "Várak a Mátrában - A Nyugati-Mátra várai",
+      "description": "Középkori korai várrom csekély maradványai.",
+      "ele": "825",
+      "email": "szkgeza51@gmail.com",
+      "historic": "castle",
+      "historic:category": "Középkori vár",
+      "historic:period": "middle-ages",
+      "name": "Galyavár",
+      "opening_hours": "24/7",
+      "ruins": "yes",
+      "source": "survey",
+      "survey:date": "2021-09-11",
+      "url": "http://turistautak.hu/poi.php?id=16395",
+      "url:2": "https://matrahegy.hu/varak/varak.php",
+      "website": "https://varak.hu/latnivalo/index/420-Szuha-Galyavar/",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3332537255,
+    "lat": 47.9190717,
+    "lon": 19.8100149,
+    "tags": {
+      "checkpoint": "hiking",
+      "checkpoint:type": "code",
+      "course": "Várak a Mátrában",
+      "course_1": "Várak a Mátrában - A Nyugati-Mátra várai",
+      "description": "Fára rögzített kódtábla. Festett ismétlő kódot 2022-03-12-én nem találtam.",
+      "ele": "744",
+      "email": "szkgeza51@gmail.com",
+      "historic": "castle",
+      "historic:category": "Bronz- és középkori (egymásra épült) vár",
+      "historic:period": "bronze-age;middle-ages",
+      "name": "Óvár, Árpádkori",
+      "ruins": "yes",
+      "source": "survey;turistautak.hu;turabazis.hu",
+      "survey:date": "2022-03-12",
+      "url": "http://turistautak.hu/poi.php?id=19197",
+      "url:2": "https://www.turistamagazin.hu/hir/a-matra-esszenciaja-ami-megeri-a-kaptatozast",
+      "website": "https://matrahegy.hu/varak/varak.php"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3398751902,
+    "lat": 47.1862737,
+    "lon": 20.0006425,
+    "tags": {
+      "amenity": "social_facility",
+      "description": "Jelenleg egészségügyi intézményként működik. (Szociális Otthon)",
+      "fixme": "position",
+      "historic": "castle",
+      "name": "Fábián-Berg-kúria",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=172757"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3398751912,
+    "lat": 47.178583,
+    "lon": 20.01745,
+    "tags": {
+      "fixme": "position",
+      "historic": "castle",
+      "name": "Vigyázó-kúria",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=172765"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3404189433,
+    "lat": 47.7978268,
+    "lon": 19.7103021,
+    "tags": {
+      "historic": "castle",
+      "name": "Sáncvár - Kápolna",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=126420"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3422367315,
+    "lat": 47.9398564,
+    "lon": 20.6686151,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Eötvös-Gorove-kastély",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=59253",
+      "wikidata": "Q61082694"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3432034612,
+    "lat": 47.2402311,
+    "lon": 21.5766598,
+    "tags": {
+      "historic": "castle",
+      "name": "Bronzkori földvár",
+      "opening_hours": "24/7",
+      "source": "turistautak.hu",
+      "tourism": "attraction",
+      "url": "http://turistautak.hu/poi.php?id=54561"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3432048406,
+    "lat": 47.10743,
+    "lon": 19.58067,
+    "tags": {
+      "historic": "castle",
+      "name": "Ricsovári-kúria",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=125706"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3437148040,
+    "lat": 48.069118,
+    "lon": 20.78382,
+    "tags": {
+      "historic": "castle",
+      "name": "Bárczay-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172898"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3437148748,
+    "lat": 48.116497,
+    "lon": 20.852516,
+    "tags": {
+      "fixme": "position",
+      "historic": "castle",
+      "name": "Földvár",
+      "source": "turistautak.hu",
+      "source:date": "2012-11-22",
+      "url": "http://turistautak.hu/poi.php?id=127960"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3437149623,
+    "lat": 48.071536,
+    "lon": 20.680436,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Nagy-sánc (Kelta földvár)",
+      "source": "turistautak.hu",
+      "source:date": "2013-12-02",
+      "url": "http://turistautak.hu/poi.php?id=8997"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3437751770,
+    "lat": 48.045672,
+    "lon": 20.91731,
+    "tags": {
+      "historic": "castle",
+      "name": "Erdődy-vadászkastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-01-27",
+      "url": "http://turistautak.hu/poi.php?id=42507"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3437752495,
+    "lat": 47.998093,
+    "lon": 20.765156,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Bükkaranyosi földvár",
+      "source": "turistautak.hu",
+      "source:date": "2014-03-13",
+      "url": "http://turistautak.hu/poi.php?id=136236"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3437752995,
+    "lat": 48.027291,
+    "lon": 20.553101,
+    "tags": {
+      "archaeological_site": "fortification",
+      "description": "Földvár maradvány",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "source": "turistautak.hu",
+      "source:date": "2013-12-02",
+      "url": "http://turistautak.hu/poi.php?id=109578"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3437753607,
+    "lat": 48.0105,
+    "lon": 20.615889,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "ruins",
+      "name": "Alsó-Kecskevár romjai",
+      "ruins": "castle",
+      "source": "turistautak.hu",
+      "source:date": "2013-12-02",
+      "url": "http://turistautak.hu/poi.php?id=107903",
+      "wikidata": "Q662460",
+      "wikipedia": "hu:Alsó-Kecskevár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3437753914,
+    "lat": 48.009817,
+    "lon": 20.663537,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "ruins",
+      "name": "Majorvár romjai",
+      "ruins": "castle",
+      "source": "turistautak.hu",
+      "source:date": "2013-12-02",
+      "url": "http://turistautak.hu/poi.php?id=111344",
+      "wikidata": "Q1163734",
+      "wikipedia": "hu:Majorvár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3437754973,
+    "lat": 47.9931337,
+    "lon": 20.8362659,
+    "tags": {
+      "alt_name": "Egry–Szepessy kastély",
+      "historic": "castle",
+      "name": "Volt Szepessy-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2012-01-19",
+      "url": "http://turistautak.hu/poi.php?id=103727",
+      "wikimedia_commons": "Category:Szepessy mansion, Mezőnyék (Nyékládháza)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3439664050,
+    "lat": 48.2519807,
+    "lon": 21.0817483,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Földvár",
+      "source": "turistautak.hu",
+      "source:date": "2013-01-02",
+      "url": "http://turistautak.hu/poi.php?id=127979"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3439664051,
+    "lat": 48.253586,
+    "lon": 21.301297,
+    "tags": {
+      "archaeological_site": "fortification",
+      "ele": "470",
+      "fixme": "position",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Földvár",
+      "source": "turistautak.hu",
+      "source:date": "2013-06-21",
+      "url": "http://turistautak.hu/poi.php?id=127980"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3439664052,
+    "lat": 48.2641403,
+    "lon": 21.2900756,
+    "tags": {
+      "archaeological_site": "fortification",
+      "ele": "583",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Földvár",
+      "source": "turistautak.hu",
+      "source:date": "2013-06-21",
+      "source:url": "https://varak.hu/latnivalo/index/3897-Tallya-Ovar/",
+      "url": "http://turistautak.hu/poi.php?id=127981"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3439664053,
+    "lat": 48.315715,
+    "lon": 21.2838528,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fixme": "position",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Földvár",
+      "source": "turistautak.hu",
+      "source:date": "2013-01-02",
+      "url": "http://turistautak.hu/poi.php?id=127983"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3439664054,
+    "lat": 48.346871,
+    "lon": 21.254405,
+    "tags": {
+      "fixme": "position",
+      "historic": "castle",
+      "name": "Földvár",
+      "source": "turistautak.hu",
+      "source:date": "2013-01-02",
+      "url": "http://turistautak.hu/poi.php?id=127984"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3439664055,
+    "lat": 48.418235,
+    "lon": 21.332104,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fixme": "position",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Földvár",
+      "source": "turistautak.hu",
+      "source:date": "2013-06-21",
+      "url": "http://turistautak.hu/poi.php?id=127985"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3439664056,
+    "lat": 48.477893,
+    "lon": 21.371403,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fixme": "position",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Földvár",
+      "source": "turistautak.hu",
+      "source:date": "2013-06-21",
+      "url": "http://turistautak.hu/poi.php?id=127987"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3439664057,
+    "lat": 48.5274876,
+    "lon": 21.3122638,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Abaúj-vár",
+      "start_date": "C11",
+      "wikidata": "Q25456016",
+      "wikimedia_commons": "File:Abaújvár, földvár - légi felvétel.jpg",
+      "wikipedia": "hu:Abaúj-vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3439664060,
+    "lat": 48.300196,
+    "lon": 21.156142,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Gata földvár",
+      "source": "turistautak.hu",
+      "source:date": "2013-01-02",
+      "url": "http://turistautak.hu/poi.php?id=127982",
+      "wikidata": "Q25455969",
+      "wikipedia": "hu:Hernádbűdi vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3439664723,
+    "lat": 48.237167,
+    "lon": 21.2815,
+    "tags": {
+      "castle_type": "defensive",
+      "ele": "457",
+      "historic": "castle",
+      "name": "Tállyai várrom",
+      "ruins": "yes",
+      "source": "turistautak.hu",
+      "source:date": "2013-06-21",
+      "url": "http://turistautak.hu/poi.php?id=73683",
+      "wikidata": "Q25455689",
+      "wikipedia": "hu:Tállyai vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3445367441,
+    "lat": 47.191602,
+    "lon": 21.45396,
+    "tags": {
+      "fixme": "resurvey (source was old)",
+      "historic": "castle",
+      "name": "Nadányi-Miskolczi-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2008-11-10",
+      "url": "http://turistautak.hu/poi.php?id=54905"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3445367857,
+    "lat": 46.9599169,
+    "lon": 21.4463601,
+    "tags": {
+      "historic": "castle",
+      "name": "Vécsei-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-05-16",
+      "url": "http://turistautak.hu/poi.php?id=76155"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3445460163,
+    "lat": 47.9329417,
+    "lon": 20.5664883,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "ruins",
+      "name": "Cserépvár",
+      "ruins": "castle",
+      "source": "survey",
+      "survey:date": "2025-12-30",
+      "url": "http://turistautak.hu/poi.php?id=10641",
+      "wikidata": "Q872531",
+      "wikipedia": "hu:Cserépvár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3445462478,
+    "lat": 47.950062,
+    "lon": 20.62129,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "ruins",
+      "name": "Kácsi várrom",
+      "ruins": "castle",
+      "source": "turistautak.hu",
+      "source:date": "2013-12-02",
+      "tourism": "viewpoint",
+      "url": "http://turistautak.hu/poi.php?id=111331",
+      "wikidata": "Q1122686",
+      "wikipedia": "hu:Kácsi vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3445463820,
+    "lat": 47.98124,
+    "lon": 20.639494,
+    "tags": {
+      "castle_type": "defensive",
+      "description": "földvár maradvány",
+      "historic": "ruins",
+      "name": "Örsúr vára",
+      "ruins": "castle",
+      "source": "turistautak.hu",
+      "source:date": "2014-01-20",
+      "url": "http://turistautak.hu/poi.php?id=111343",
+      "wikidata": "Q1472332",
+      "wikipedia": "hu:Örsúr vára"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3446892708,
+    "lat": 47.76075,
+    "lon": 19.53745,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Szentmiklóssy-Kubinyi-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172743"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3446925453,
+    "lat": 47.405633,
+    "lon": 19.610833,
+    "tags": {
+      "archaeological_site": "fortification",
+      "description": "Löszdombtetőn, panoráma a falura, és a tápió ártéri rétjeire, csak egy pad kellene ide, valamint, hogy jóval sűrűbben legyen látogatva",
+      "ele": "132",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Löszdombok-földvár",
+      "source": "turistautak.hu",
+      "source:date": "2012-08-13",
+      "url": "http://turistautak.hu/poi.php?id=20071"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3446925462,
+    "lat": 47.344917,
+    "lon": 19.6203065,
+    "tags": {
+      "historic": "castle",
+      "name": "Montágh-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-16",
+      "url": "http://turistautak.hu/poi.php?id=79235"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3446927242,
+    "lat": 47.478233,
+    "lon": 19.7488,
+    "tags": {
+      "historic": "castle",
+      "name": "Katona-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172788"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3446927424,
+    "lat": 47.4597,
+    "lon": 19.503583,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Sőtér-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172785"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3447341685,
+    "lat": 48.0847345,
+    "lon": 20.4176576,
+    "tags": {
+      "alt_name": "Éleskő",
+      "castle_type": "defensive",
+      "historic": "ruins",
+      "name": "Éleskővár",
+      "reservation": "no",
+      "ruins": "castle",
+      "source": "turistautak.hu",
+      "source:date": "2013-12-02",
+      "tourism": "attraction",
+      "url": "http://turistautak.hu/poi.php?id=24785",
+      "wikidata": "Q1470654",
+      "wikipedia": "hu:Éleskővár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3454581490,
+    "lat": 47.1816,
+    "lon": 20.006217,
+    "tags": {
+      "historic": "castle",
+      "name": "Györe-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172758"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3454581647,
+    "lat": 47.185733,
+    "lon": 20.0065,
+    "tags": {
+      "fixme": "which building?",
+      "historic": "castle",
+      "name": "Márton-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172762"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3454581651,
+    "lat": 47.24365,
+    "lon": 19.624583,
+    "tags": {
+      "historic": "castle",
+      "name": "Nagy-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172767"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3455956867,
+    "lat": 48.4903097,
+    "lon": 20.7458456,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Martonyi földvár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3456353348,
+    "lat": 47.31246,
+    "lon": 21.309232,
+    "tags": {
+      "historic": "castle",
+      "name": "Zichy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-01-23",
+      "url": "http://turistautak.hu/poi.php?id=108454"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3458377907,
+    "lat": 46.585033,
+    "lon": 20.222117,
+    "tags": {
+      "historic": "castle",
+      "name": "Károlyi-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172656"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3459027451,
+    "lat": 47.939627,
+    "lon": 21.868553,
+    "tags": {
+      "historic": "castle",
+      "name": "Gyulaházi-kastély (most Jósika Miklós Általános Iskola)",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=102064"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3461952474,
+    "lat": 48.305901,
+    "lon": 21.460878,
+    "tags": {
+      "fixme": "position",
+      "historic": "ruins",
+      "name": "Földvár",
+      "ruins": "castle",
+      "source": "turistautak.hu",
+      "source:date": "2013-06-21",
+      "url": "http://turistautak.hu/poi.php?id=127989"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3461952699,
+    "lat": 48.207199,
+    "lon": 21.657161,
+    "tags": {
+      "description": "Kastély romjai",
+      "historic": "castle",
+      "ruins": "yes",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-03",
+      "url": "http://turistautak.hu/poi.php?id=99459"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3462206435,
+    "lat": 48.1974824,
+    "lon": 21.1157508,
+    "tags": {
+      "archaeological_site": "fortification",
+      "description": "földvár",
+      "ele": "215",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Ingvár",
+      "source": "turistautak.hu",
+      "source:date": "2013-01-02",
+      "url": "http://turistautak.hu/poi.php?id=54677"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3462242054,
+    "lat": 47.694392,
+    "lon": 19.547472,
+    "tags": {
+      "historic": "castle",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-15",
+      "url": "http://turistautak.hu/poi.php?id=97301"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3462303732,
+    "lat": 47.015696,
+    "lon": 21.1773203,
+    "tags": {
+      "historic": "castle",
+      "name": "Kárász-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-02",
+      "url": "http://turistautak.hu/poi.php?id=172674"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3462322211,
+    "lat": 47.294167,
+    "lon": 21.851217,
+    "tags": {
+      "historic": "castle",
+      "name": "Hosszúzugi (Tövisesi) földvár",
+      "source": "turistautak.hu",
+      "source:date": "2012-08-25",
+      "url": "http://turistautak.hu/poi.php?id=87343"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3462322239,
+    "lat": 47.3006729,
+    "lon": 21.8441682,
+    "tags": {
+      "description": "földvár",
+      "historic": "castle",
+      "name": "Leányvár",
+      "source": "turistautak.hu",
+      "source:date": "2012-08-25",
+      "url": "http://turistautak.hu/poi.php?id=87344"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3462322243,
+    "lat": 47.3842277,
+    "lon": 21.8673851,
+    "tags": {
+      "historic": "castle",
+      "name": "Lédig-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172929"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3462322264,
+    "lat": 47.316589,
+    "lon": 21.571046,
+    "tags": {
+      "historic": "castle",
+      "name": "Préposti kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-05-10",
+      "url": "http://turistautak.hu/poi.php?id=62040"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3465102237,
+    "lat": 48.2163292,
+    "lon": 22.2589059,
+    "tags": {
+      "historic": "castle",
+      "name": "Újhelyi-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-07-28",
+      "url": "http://turistautak.hu/poi.php?id=99046"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3465156738,
+    "lat": 47.943569,
+    "lon": 22.642296,
+    "tags": {
+      "historic": "castle",
+      "name": "Válly-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172923"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3465206158,
+    "lat": 46.9072945,
+    "lon": 21.1587286,
+    "tags": {
+      "historic": "castle",
+      "name": "Wenckheim Béla kastélya és vadászháza",
+      "source": "turistautak.hu",
+      "source:date": "2012-10-07",
+      "url": "http://turistautak.hu/poi.php?id=21731"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3468045792,
+    "lat": 47.408,
+    "lon": 21.9866,
+    "tags": {
+      "description": "A nemesi kúria a község központjából a csata emlékműhöz vezető út mellett található.",
+      "historic": "castle",
+      "name": "Bay-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2012-09-22",
+      "url": "http://turistautak.hu/poi.php?id=35253"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3468060037,
+    "lat": 47.409983,
+    "lon": 21.98135,
+    "tags": {
+      "historic": "castle",
+      "name": "Miskolczy-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2013-04-21",
+      "url": "http://turistautak.hu/poi.php?id=62003"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3468116041,
+    "lat": 47.7878242,
+    "lon": 19.9255457,
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Haller-Berényi-Orczy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172639"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3469930462,
+    "lat": 48.096358,
+    "lon": 21.358333,
+    "tags": {
+      "access": "private",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Szirmay-kastély",
+      "ruins": "yes",
+      "source": "turistautak.hu",
+      "source:date": "2013-04-21",
+      "url": "http://turistautak.hu/poi.php?id=12822"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3469930473,
+    "lat": 48.197655,
+    "lon": 21.358582,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Földvár",
+      "source": "turistautak.hu",
+      "source:date": "2013-06-21",
+      "url": "http://turistautak.hu/poi.php?id=127978"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3471734583,
+    "lat": 47.798799,
+    "lon": 22.070107,
+    "tags": {
+      "historic": "castle",
+      "name": "Bogáthy-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2010-09-22",
+      "url": "http://turistautak.hu/poi.php?id=102102"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3471735347,
+    "lat": 47.8395996,
+    "lon": 22.0012336,
+    "tags": {
+      "historic": "castle",
+      "name": "Volt Gencsy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-03",
+      "url": "http://turistautak.hu/poi.php?id=102099"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3471770354,
+    "lat": 48.1728501,
+    "lon": 22.0970988,
+    "tags": {
+      "fixme": "position",
+      "historic": "castle",
+      "name": "Teleky-Rabovay-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2010-07-28",
+      "url": "http://turistautak.hu/poi.php?id=99104"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3471770367,
+    "lat": 48.26937,
+    "lon": 22.008156,
+    "tags": {
+      "historic": "castle",
+      "name": "Víg-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2013-04-21",
+      "url": "http://turistautak.hu/poi.php?id=99115"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3471880470,
+    "lat": 48.199137,
+    "lon": 20.93119,
+    "tags": {
+      "amenity": "social_facility",
+      "historic": "castle",
+      "name": "Szociális otthon (volt Fischer-Colbrie-kastély)",
+      "social_facility": "group_home",
+      "source": "turistautak.hu",
+      "source:date": "2011-06-23",
+      "url": "http://turistautak.hu/poi.php?id=97822",
+      "wikidata": "Q875208",
+      "wikipedia": "hu:Csáky–Hunyady-kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3471880480,
+    "lat": 48.305995,
+    "lon": 20.996955,
+    "tags": {
+      "historic": "castle",
+      "name": "Volt Csoma-Farkas-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2011-06-23",
+      "url": "http://turistautak.hu/poi.php?id=97834"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3471880481,
+    "lat": 48.2912119,
+    "lon": 20.9796647,
+    "tags": {
+      "historic": "castle",
+      "name": "Volt Hegyi-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-06-23",
+      "url": "http://turistautak.hu/poi.php?id=97832"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3473637783,
+    "lat": 47.3679,
+    "lon": 19.526617,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Patay-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172777",
+      "wikidata": "Q22671560",
+      "wikipedia": "hu:Patay-kastély (Gomba)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3479922421,
+    "lat": 47.4434227,
+    "lon": 21.3880413,
+    "tags": {
+      "historic": "fort",
+      "name": "Erődfal",
+      "ruins": "yes",
+      "url": "http://turistautak.hu/poi.php?id=10454",
+      "wikimedia_commons": "File:Bastion, Ziegelmauer, Kálvin Platz, 2025 Hajdúszoboszló.jpg"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3479961331,
+    "lat": 47.64545,
+    "lon": 19.811133,
+    "tags": {
+      "historic": "castle",
+      "name": "Szigeti-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172635"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3484798433,
+    "lat": 48.2110225,
+    "lon": 20.4528935,
+    "tags": {
+      "historic": "ruins",
+      "name": "Dedevár",
+      "ruins": "castle",
+      "source": "turistautak.hu",
+      "source:date": "2013-12-02",
+      "url": "http://turistautak.hu/poi.php?id=121083",
+      "wikidata": "Q903294",
+      "wikipedia": "hu:Dedevár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3484823550,
+    "lat": 48.05804,
+    "lon": 22.30143,
+    "tags": {
+      "historic": "castle",
+      "name": "Perényi-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172925"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3485099549,
+    "lat": 46.544467,
+    "lon": 21.193083,
+    "tags": {
+      "historic": "castle",
+      "name": "Andrássy-Almásy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-02",
+      "url": "http://turistautak.hu/poi.php?id=172666"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3485118185,
+    "lat": 48.011176,
+    "lon": 21.619757,
+    "tags": {
+      "historic": "castle",
+      "name": "Dessewffy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-03",
+      "url": "http://turistautak.hu/poi.php?id=102062"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3485173312,
+    "lat": 46.7431,
+    "lon": 21.387283,
+    "tags": {
+      "historic": "castle",
+      "name": "Almásy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-02",
+      "url": "http://turistautak.hu/poi.php?id=172671"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3485189321,
+    "lat": 48.466856,
+    "lon": 21.136162,
+    "tags": {
+      "historic": "castle",
+      "name": "Pallavicini-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172900",
+      "wikidata": "Q1228483",
+      "wikimedia_commons": "Category:Pallavicini Mansion, Pusztaradvány",
+      "wikipedia": "hu:Pallavicini-kastély (Pusztaradvány)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3485189323,
+    "lat": 48.349329,
+    "lon": 21.144293,
+    "tags": {
+      "historic": "castle",
+      "name": "Purgly-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2011-06-23",
+      "url": "http://turistautak.hu/poi.php?id=91110"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3485189338,
+    "lat": 48.421033,
+    "lon": 21.0769,
+    "tags": {
+      "historic": "castle",
+      "name": "Fáy-kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3485189339,
+    "lat": 48.390767,
+    "lon": 21.126467,
+    "tags": {
+      "historic": "castle",
+      "name": "Volt Hönig-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-06-23",
+      "url": "http://turistautak.hu/poi.php?id=103745"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3485189926,
+    "lat": 48.4654739,
+    "lon": 21.1008314,
+    "tags": {
+      "addr:city": "Szemere",
+      "addr:postcode": "3866",
+      "amenity": "kindergarten",
+      "historic": "castle",
+      "name": "Óvoda (volt Pallavicini-Szemere-kastély)",
+      "source": "turistautak.hu",
+      "source:date": "2011-06-23",
+      "url": "http://turistautak.hu/poi.php?id=103759",
+      "wikidata": "Q1295880",
+      "wikimedia_commons": "Category:Szemere mansion in Szemere",
+      "wikipedia": "hu:Szemere-kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3487655373,
+    "lat": 46.281667,
+    "lon": 20.396667,
+    "tags": {
+      "historic": "castle",
+      "name": "Návay-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172653"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3487687935,
+    "lat": 47.6508944,
+    "lon": 20.1568618,
+    "tags": {
+      "addr:city": "Tarnaméra",
+      "addr:housenumber": "12",
+      "addr:postcode": "3284",
+      "addr:street": "Árpád út",
+      "castle_type": "castle",
+      "description": "Rendőrmúzeumként használják. Több információ GCREMU-nál.",
+      "historic": "castle",
+      "name": "Almásy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-01-28",
+      "url": "http://turistautak.hu/poi.php?id=68987",
+      "wikidata": "Q658543",
+      "wikipedia": "hu:Almásy-kastély (Tarnaméra)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3487687976,
+    "lat": 47.5584931,
+    "lon": 20.3595973,
+    "tags": {
+      "castle_type": "stately",
+      "description": "Épült: 1770",
+      "historic": "castle",
+      "name": "Szalgháry-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2008-11-30",
+      "url": "http://turistautak.hu/poi.php?id=61157"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3487687978,
+    "lat": 47.5572844,
+    "lon": 20.3553425,
+    "tags": {
+      "historic": "castle",
+      "name": "Szinay-Vratarics-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172643"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3487705785,
+    "lat": 47.51305,
+    "lon": 20.64035,
+    "tags": {
+      "historic": "castle",
+      "name": "Borbély-kúria romja",
+      "source": "turistautak.hu",
+      "source:date": "2010-10-27",
+      "url": "http://turistautak.hu/poi.php?id=103697"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3487710204,
+    "lat": 47.513767,
+    "lon": 20.63385,
+    "tags": {
+      "historic": "castle",
+      "name": "Losonczy-Szilassy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-02",
+      "url": "http://turistautak.hu/poi.php?id=172686"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3487710228,
+    "lat": 47.629571,
+    "lon": 20.754048,
+    "tags": {
+      "historic": "castle",
+      "old_name": "Kékessy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-10-27",
+      "url": "http://turistautak.hu/poi.php?id=103676"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3488434839,
+    "lat": 47.249418,
+    "lon": 20.676047,
+    "tags": {
+      "addr:city": "Kenderes",
+      "addr:housenumber": "27",
+      "addr:postcode": "5331",
+      "addr:street": "Szent István út",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Halasy–Horthy-kastély",
+      "source:date": "2009-02-17",
+      "url": "http://turistautak.hu/poi.php?id=66428",
+      "wikidata": "Q1032871",
+      "wikimedia_commons": "Category:Halasy–Horthy Mansion in Kenderes",
+      "wikipedia": "hu:Halasy–Horthy-kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3488473656,
+    "lat": 48.31885,
+    "lon": 22.047667,
+    "tags": {
+      "fixme": "position",
+      "historic": "castle",
+      "name": "Révleányvári vár",
+      "source": "turistautak.hu",
+      "source:date": "2011-11-15",
+      "url": "http://turistautak.hu/poi.php?id=127966"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3489588038,
+    "lat": 47.612183,
+    "lon": 21.344421,
+    "tags": {
+      "historic": "castle",
+      "name": "Semsey-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2012-12-04",
+      "url": "http://turistautak.hu/poi.php?id=148086"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3489588050,
+    "lat": 47.653551,
+    "lon": 20.991018,
+    "tags": {
+      "addr:conscriptionnumber": "0523/2",
+      "alt_name": "Nagymajori kastély",
+      "castle_type": "stately",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Vay-kastély",
+      "ref": "Műemléki azonosító: 5396;törzsszám: 8891",
+      "source": "turistautak.hu",
+      "source:date": "2010-03-26",
+      "start_date": "1819",
+      "url": "https://www.geocaching.hu/caches.geo?id=2595",
+      "url:tuhu": "http://turistautak.hu/poi.php?id=56661",
+      "website": "https://muemlekem.hu/muemlek/show/5396",
+      "wikidata": "Q61082277"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3489668103,
+    "lat": 46.939517,
+    "lon": 20.57195,
+    "tags": {
+      "historic": "castle",
+      "name": "Albrecht-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-02",
+      "url": "http://turistautak.hu/poi.php?id=172682"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3490698958,
+    "lat": 47.3945,
+    "lon": 20.441528,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Borbély-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172865"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3490698973,
+    "lat": 47.424367,
+    "lon": 20.702667,
+    "tags": {
+      "historic": "castle",
+      "name": "Magyari-Kossa-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-02",
+      "url": "http://turistautak.hu/poi.php?id=172683"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3490724514,
+    "lat": 48.089532,
+    "lon": 21.978857,
+    "tags": {
+      "historic": "castle",
+      "name": "Vay-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172920"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3490728155,
+    "lat": 47.123717,
+    "lon": 20.496367,
+    "tags": {
+      "historic": "castle",
+      "name": "Almásy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-02",
+      "url": "http://turistautak.hu/poi.php?id=172684"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3490731886,
+    "lat": 48.017652,
+    "lon": 21.964344,
+    "tags": {
+      "addr:city": "Nyíribrony",
+      "addr:postcode": "4535",
+      "amenity": "kindergarten",
+      "historic": "castle",
+      "name": "Jármy-Jordán-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-09-23",
+      "url": "http://turistautak.hu/poi.php?id=102083"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3490731892,
+    "lat": 47.966301,
+    "lon": 21.989567,
+    "tags": {
+      "addr:city": "Levelek",
+      "addr:postcode": "4555",
+      "amenity": "school",
+      "historic": "castle",
+      "name": "Molnár-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-08-15",
+      "url": "http://turistautak.hu/poi.php?id=102084"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3490733743,
+    "lat": 47.873317,
+    "lon": 22.651699,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Domahídy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172926"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3911016975,
+    "lat": 48.330463,
+    "lon": 20.438444,
+    "tags": {
+      "historic": "ruins",
+      "name": "Zsidóvár (Serényfalvai földvár)",
+      "ruins": "fort",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=127808"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3915307039,
+    "lat": 48.44653,
+    "lon": 20.776058,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Meszesi földvár",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=127810"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3921766607,
+    "lat": 48.397251,
+    "lon": 20.657583,
+    "tags": {
+      "access": "yes",
+      "historic": "ruins",
+      "name": "Csorbakő vára",
+      "ruins": "castle",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=120612",
+      "wikidata": "Q874478",
+      "wikipedia": "hu:Csorbakő vára"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3921766614,
+    "lat": 48.3971688,
+    "lon": 20.6577391,
+    "tags": {
+      "checkpoint": "hiking",
+      "checkpoint:type": "stamp",
+      "historic": "ruins",
+      "name": "Szuhogyi vár kód",
+      "ruins": "castle",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=23399"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4143240402,
+    "lat": 47.6863866,
+    "lon": 20.5696405,
+    "tags": {
+      "historic": "castle",
+      "name": "Graefl Major Kétútköz",
+      "website": "http://www.graeflmajor.hu/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4536280254,
+    "lat": 48.429229,
+    "lon": 20.525103,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fixme": "position",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Imolai földvár",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=127811"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4713866778,
+    "lat": 47.99745,
+    "lon": 22.168017,
+    "tags": {
+      "historic": "castle",
+      "name": "Vajai kastély",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=8635"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4743970831,
+    "lat": 47.608398,
+    "lon": 19.5352546,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "sconce",
+      "historic": "archaeological_site",
+      "name": "Földvár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4972223222,
+    "lat": 47.8309273,
+    "lon": 20.6912094,
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5536938452,
+    "lat": 47.9783828,
+    "lon": 20.6412573,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "ruins",
+      "name": "Latorvár (toronymaradvány)",
+      "ruins": "castle",
+      "source": "survey",
+      "survey:date": "2021-09-25",
+      "wikidata": "Q1128292",
+      "wikipedia": "hu:Latorvár (Sály)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5576008533,
+    "lat": 46.2517258,
+    "lon": 20.152764,
+    "tags": {
+      "alt_name": "Rondella",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "middle-ages",
+      "name": "Vízibástya",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5906926607,
+    "lat": 48.1715058,
+    "lon": 21.8330352,
+    "tags": {
+      "castle_type": "defensive",
+      "description": "egykori földvár",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6481184134,
+    "lat": 48.0977356,
+    "lon": 20.6893842,
+    "tags": {
+      "architect": "Cséfalvay Gyula",
+      "castle_type": "defensive",
+      "heritage": "2",
+      "historic": "castle",
+      "material": "stone",
+      "name": "Diósgyőri Vár",
+      "place": "square",
+      "start_date": "middle_ages",
+      "tourism": "attraction",
+      "wheelchair": "limited",
+      "wikidata": "Q647886",
+      "wikimedia_commons": "Category:Diósgyőr Castle",
+      "wikipedia": "hu:Diósgyőri vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7175936941,
+    "lat": 47.9203327,
+    "lon": 20.1918572,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Sirok-kisvárhegy földvár",
+      "website": "https://varak.hu/latnivalo/index/948-Sirok-Kisvarhegy/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8014762966,
+    "lat": 48.3113729,
+    "lon": 22.0476249,
+    "tags": {
+      "historic": "castle",
+      "name": "Vár-domb"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9913406866,
+    "lat": 47.7845485,
+    "lon": 19.9217089,
+    "tags": {
+      "historic": "castle",
+      "name": "Vármegyeház, volt huszárlaktanya"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10065857565,
+    "lat": 48.3984048,
+    "lon": 20.8697212,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Földvár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10724282987,
+    "lat": 47.3355749,
+    "lon": 19.9462999,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Györgyey-kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11742257516,
+    "lat": 48.1130618,
+    "lon": 20.1823917,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "source": "survey",
+      "survey:date": "2024-03-15"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11827240485,
+    "lat": 47.2532891,
+    "lon": 19.6000272,
+    "tags": {
+      "access": "yes",
+      "historic": "ruins",
+      "historic:civilization": "modern",
+      "inscription": "Alberti, volt Szeleczky-Szapáry-kastély kerítése és vasrácsa, klasszicista, 19. sz. első fele. Két kapupillér oldalain tagozott fejlemezekre profilállt félköríves árkád. Az ívezetek kőből faragottak. Csak a kapu kovácsoltvas, buzogánydíszes szárnya és a j",
+      "name": "Szeleczky-Szapáry kastély kerítése",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11897033109,
+    "lat": 47.9582709,
+    "lon": 19.6843509,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Romos kastélyépület"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12106879152,
+    "lat": 47.6254733,
+    "lon": 21.2949961,
+    "tags": {
+      "archaeological_site": "fortification",
+      "description": "síkvidéki késő római - kora középkori erődítmény nyomai",
+      "fortification_type": "sconce",
+      "historic": "archaeological_site",
+      "opening_hours": "24/7",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13685565405,
+    "lat": 47.9258454,
+    "lon": 19.8266047,
+    "tags": {
+      "castle_type": "defensive",
+      "description": "Árpád-kori várrom csekély maradványai.",
+      "ele": "785",
+      "historic": "castle",
+      "name": "Ágasvár",
+      "old_name": "Castrum Agas",
+      "ruins": "yes",
+      "start_date": "1264",
+      "tourism": "viewpoint",
+      "website": "https://varak.hu/latnivalo/index/215-Matraszentimre-Agasvar/",
+      "wikidata": "Q26233586",
+      "wikipedia": "hu:Ágasvár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14357072933,
+    "lat": 46.585573,
+    "lon": 20.2211303,
+    "tags": {
+      "access": "unknown",
+      "historic": "ruins",
+      "name": "Szegvári Vár",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 75393133,
+    "center": {
+      "lat": 46.5915552,
+      "lon": 20.4684948
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Károlyi-kastély",
+      "wikidata": "Q1123456",
+      "wikipedia": "hu:Károlyi-kastély (Nagymágocs)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 90975034,
+    "center": {
+      "lat": 47.0046703,
+      "lon": 19.5501087
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kláber Mór-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 102139887,
+    "center": {
+      "lat": 46.2172584,
+      "lon": 20.2374777
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Gerliczy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172864"
+    }
+  },
+  {
+    "type": "way",
+    "id": 149427101,
+    "center": {
+      "lat": 47.2870549,
+      "lon": 19.5422004
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Beleznay–Nyáry-kastély",
+      "wikidata": "Q116206638"
+    }
+  },
+  {
+    "type": "way",
+    "id": 156973349,
+    "center": {
+      "lat": 48.5455138,
+      "lon": 21.3492169
+    },
+    "tags": {
+      "addr:city": "Kéked",
+      "addr:housenumber": "21",
+      "addr:postcode": "3899",
+      "addr:street": "Fő utca",
+      "building": "yes",
+      "building:architecture": "romantic",
+      "building:levels": "2",
+      "castle_type": "stately",
+      "fixme": "building shape (garden in the middle)",
+      "historic": "castle",
+      "name": "Melczer-kastély",
+      "wikidata": "Q1175657",
+      "wikimedia_commons": "Category:Melczer Mansion in Alsókéked (Kéked)",
+      "wikipedia": "hu:Melczer-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 157419024,
+    "center": {
+      "lat": 48.0326759,
+      "lon": 20.7422287
+    },
+    "tags": {
+      "historic": "ruins",
+      "name": "Leányvár",
+      "ruins": "castle",
+      "start_date": "C13",
+      "wikidata": "Q1129752",
+      "wikipedia": "hu:Leányvár (Miskolc)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 157867349,
+    "center": {
+      "lat": 47.9005652,
+      "lon": 20.3735476
+    },
+    "tags": {
+      "addr:city": "Eger",
+      "addr:postcode": "3300",
+      "addr:street": "Széchenyi István utca",
+      "addr:unit": "3",
+      "building": "residential",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Érseki Palota",
+      "name:en": "Archbishop's Palace",
+      "wheelchair": "yes",
+      "wikidata": "Q1470946",
+      "wikipedia": "hu:Érseki palotaegyüttes (Eger)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 166545871,
+    "center": {
+      "lat": 47.939084,
+      "lon": 20.1957843
+    },
+    "tags": {
+      "addr:conscriptionnumber": "0193;0192/7;0192/8;0192/10;0192/11;0192/12",
+      "barrier": "city_wall",
+      "castle_type": "defensive",
+      "description": "Gótikus várrom, avar és honfoglalás kori erőd helyén. Első okleveles említése 1320-ból. A községtől É-ra sziklahegy csúcsán, szabálytalan alaprajzú, 3 olaszbástyával, sánc-árok rendszerrel erősített vár falmaradványai. Feltárások: Gerő’75; Fülöp’2004",
+      "fee": "yes",
+      "heritage": "2",
+      "historic": "castle",
+      "material": "stone",
+      "name": "Siroki vár",
+      "opening_hours": "Tu-Su 10:00-18:00",
+      "ref": "Műemléki azonosító: 5838; törzsszám: 2281",
+      "ruins": "yes",
+      "start_date": "1320",
+      "tourism": "attraction",
+      "url": "https://www.muemlekem.hu/muemlek/show/5838",
+      "website": "https://www.sirok.hu/a-var/tortenet",
+      "wheelchair": "no",
+      "wikidata": "Q1289052",
+      "wikipedia": "hu:Siroki vár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 178602730,
+    "center": {
+      "lat": 48.0092444,
+      "lon": 19.8367081
+    },
+    "tags": {
+      "building": "residential",
+      "building:levels": "2",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Gyürki-Solymossi-kastély",
+      "roof:levels": "1",
+      "roof:shape": "mansard",
+      "wikidata": "Q22348326",
+      "wikimedia_commons": "Category:Gyürky-Solymossy Mansion, Kisterenye",
+      "wikipedia": "hu:Gyürky–Solymossy-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 196094705,
+    "center": {
+      "lat": 48.1437637,
+      "lon": 21.3342636
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Gróf Degenfeld Kastélyszálló",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-08",
+      "toilets:wheelchair": "no",
+      "tourism": "hotel",
+      "url": "http://turistautak.hu/poi.php?id=49917",
+      "website": "https://grofdegenfeld.com",
+      "wheelchair": "no",
+      "wikidata": "Q111858536"
+    }
+  },
+  {
+    "type": "way",
+    "id": 207114467,
+    "center": {
+      "lat": 48.5419628,
+      "lon": 21.4593784
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Füzér Vára",
+      "tourism": "attraction",
+      "wikidata": "Q572357",
+      "wikimedia_commons": "Category:Castle of Füzér",
+      "wikipedia": "hu:Füzéri vár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 211366488,
+    "center": {
+      "lat": 47.4503133,
+      "lon": 19.5701777
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Hevesy-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 211766582,
+    "center": {
+      "lat": 48.1725743,
+      "lon": 21.5609629
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dessewffy-kastély",
+      "wikidata": "Q904368",
+      "wikipedia": "hu:Dessewffy-kastély (Gávavencsellő)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 221525567,
+    "center": {
+      "lat": 47.6214569,
+      "lon": 20.7386352
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kemény-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 221905176,
+    "center": {
+      "lat": 47.9116032,
+      "lon": 19.9856538
+    },
+    "tags": {
+      "addr:city": "Parádsasvár",
+      "addr:housenumber": "1",
+      "addr:postcode": "3242",
+      "addr:street": "Kossuth Lajos utca",
+      "architect": "Ybl Miklós",
+      "architect:wikidata": "Q1072997",
+      "architect:wikipedia": "hu:Ybl Miklós",
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Károlyi-kastély",
+      "source": "bing",
+      "start_date": "1880",
+      "url": "https://web.archive.org/web/20080210194215/http://wiki.utikonyvem.hu/hu/index.php?title=K%C3%A1rolyi-kast%C3%A9ly_%28Par%C3%A1dsasv%C3%A1r%29"
+    }
+  },
+  {
+    "type": "way",
+    "id": 222401888,
+    "center": {
+      "lat": 47.4486816,
+      "lon": 19.6947909
+    },
+    "tags": {
+      "alt_name": "Prónay-Dessewffy-kastély",
+      "amenity": "townhall",
+      "building": "public",
+      "historic": "castle",
+      "name": "Községháza"
+    }
+  },
+  {
+    "type": "way",
+    "id": 223946602,
+    "center": {
+      "lat": 47.6224314,
+      "lon": 20.752307
+    },
+    "tags": {
+      "addr:city": "Tiszafüred",
+      "addr:housenumber": "8",
+      "addr:postcode": "5350",
+      "addr:street": "Tariczky sétány",
+      "alt_name": "Lipcsey-kúria",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kiss Pál Múzeum",
+      "tourism": "museum",
+      "wikidata": "Q1111967"
+    }
+  },
+  {
+    "type": "way",
+    "id": 224369849,
+    "center": {
+      "lat": 47.6682266,
+      "lon": 19.6830504
+    },
+    "tags": {
+      "addr:city": "Hatvan",
+      "addr:housenumber": "24",
+      "addr:postcode": "3000",
+      "addr:street": "Kossuth tér",
+      "alt_name": "Széchenyi Zsigmond Kárpát-medencei Magyar Vadászati Múzeum",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Grassalkovich-kastély",
+      "opening_hours": "Mo off; Tu-Su 10:00-18:00",
+      "source": "knowledge",
+      "tourism": "museum"
+    }
+  },
+  {
+    "type": "way",
+    "id": 230414092,
+    "center": {
+      "lat": 48.4843536,
+      "lon": 21.5285616
+    },
+    "tags": {
+      "addr:city": "Füzérradvány",
+      "addr:housenumber": "2",
+      "addr:postcode": "3993",
+      "addr:street": "Kossuth Lajos utca",
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Károlyi-kastély",
+      "phone": "+36 47 370 036",
+      "tourism": "attraction",
+      "wikidata": "Q24756267",
+      "wikimedia_commons": "Category:Károlyi Mansion, Füzérradvány",
+      "wikipedia": "hu:Károlyi-kastély (Füzérradvány)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 234091215,
+    "center": {
+      "lat": 47.7661591,
+      "lon": 19.537269
+    },
+    "tags": {
+      "addr:city": "Erdőtarcsa",
+      "addr:housenumber": "7",
+      "addr:postcode": "2177",
+      "addr:street": "Dózsa utca",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kubinyi–Márkus-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 245554961,
+    "center": {
+      "lat": 47.9274841,
+      "lon": 20.6384924
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Bottlik-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-07-04",
+      "url": "http://turistautak.hu/poi.php?id=59251"
+    }
+  },
+  {
+    "type": "way",
+    "id": 245706738,
+    "center": {
+      "lat": 46.3602256,
+      "lon": 20.0984401
+    },
+    "tags": {
+      "building": "residential",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Pallavicini-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 254398583,
+    "center": {
+      "lat": 47.7684535,
+      "lon": 19.845757
+    },
+    "tags": {
+      "addr:city": "Nagyréde",
+      "addr:housenumber": "7",
+      "addr:postcode": "3214",
+      "addr:street": "Óvoda út",
+      "amenity": "kindergarten",
+      "building": "kindergarten",
+      "castle_type": "stately",
+      "email": "kastelyovi@freemail.hu",
+      "historic": "castle",
+      "name": "Kastély Óvoda",
+      "phone": "+36 37 373 016",
+      "source:building": "Bing"
+    }
+  },
+  {
+    "type": "way",
+    "id": 254597736,
+    "center": {
+      "lat": 47.8396597,
+      "lon": 19.9740423
+    },
+    "tags": {
+      "barrier": "wall",
+      "heritage": "3",
+      "historic": "yes",
+      "historic:category": "Középkori vár",
+      "historic:period": "middle-ages",
+      "material": "stone",
+      "ruins": "castle",
+      "start_date": "1250",
+      "wall": "castle_wall"
+    }
+  },
+  {
+    "type": "way",
+    "id": 272841520,
+    "center": {
+      "lat": 48.231187,
+      "lon": 22.0718973
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Kisvárdai vár",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 274085803,
+    "center": {
+      "lat": 48.293355,
+      "lon": 20.7387773
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 274085805,
+    "center": {
+      "lat": 48.2936002,
+      "lon": 20.739752
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 274085809,
+    "center": {
+      "lat": 48.2930245,
+      "lon": 20.7395192
+    },
+    "tags": {
+      "addr:city": "Edelény",
+      "addr:housenumber": "7",
+      "addr:postcode": "3780",
+      "addr:street": "Borsodi út",
+      "building": "yes",
+      "castle_type": "stately",
+      "contact:mobile": "+36 70 902 6856",
+      "contact:phone": "+36 48 524 030",
+      "contact:website": "https://edeleny-kastely.hu/",
+      "historic": "castle",
+      "name": "L’Huillier–Coburg-kastély",
+      "opening_hours": "Jan-Mar: Tu-Su 10:00-17:00; Apr-Oct: Tu-Su 10:00-18:00; Nov-Dec: Tu-Su 10:00-17:00",
+      "tourism": "museum",
+      "wikidata": "Q1160783",
+      "wikimedia_commons": "Category:L'Huillier-Coburg Palace in Edelény",
+      "wikipedia": "hu:L’Huillier–Coburg-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 287142782,
+    "center": {
+      "lat": 47.5111261,
+      "lon": 19.6534015
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Andrássy-kastély",
+      "start_date": "1895",
+      "wikidata": "Q768789",
+      "wikipedia": "hu:Andrássy-kastély (Tóalmás)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 290172272,
+    "center": {
+      "lat": 47.9504649,
+      "lon": 21.370831
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dessewffy-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 290819802,
+    "center": {
+      "lat": 46.7011046,
+      "lon": 20.7505979
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Geist Gáspár-kastély",
+      "wikidata": "Q118351888"
+    }
+  },
+  {
+    "type": "way",
+    "id": 293300567,
+    "center": {
+      "lat": 47.0941738,
+      "lon": 20.4370116
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Almásy-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 293899201,
+    "center": {
+      "lat": 47.9905361,
+      "lon": 20.3291239
+    },
+    "tags": {
+      "addr:conscriptionnumber": "068/1; 068/3",
+      "description": "Várrom, 13. sz.-i eredetű, bővítve, a 15. és 16. sz.-ban. Elpusztult a 18. sz. végén.",
+      "heritage": "2",
+      "historic": "ruins",
+      "name": "Szarvaskő vára",
+      "old_name": "Egri püspök vára",
+      "opening_hours": "24/7",
+      "ref": "Műemléki azonosító: 5629; törzsszám: 2151",
+      "ruins": "castle",
+      "start_date": "1295",
+      "url": "http://muemlekem.hu/muemlek/show/5629",
+      "website": "https://varak.hu/latnivalo/index/393-Szarvasko-Var/",
+      "wikidata": "Q19719432",
+      "wikipedia": "hu:Szarvaskői vár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 294195341,
+    "center": {
+      "lat": 47.1935699,
+      "lon": 20.578288
+    },
+    "tags": {
+      "access:conditional": "yes",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Glaser-kastély",
+      "note": "Open only at events"
+    }
+  },
+  {
+    "type": "way",
+    "id": 294195345,
+    "center": {
+      "lat": 47.199886,
+      "lon": 20.5601088
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Bíró-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 294812687,
+    "center": {
+      "lat": 47.2987447,
+      "lon": 20.0855714
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Szociális Otthon (Orczy-kastély)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 295658229,
+    "center": {
+      "lat": 46.1824266,
+      "lon": 19.5341506
+    },
+    "tags": {
+      "access": "permissive",
+      "addr:city": "Tompa",
+      "addr:housenumber": "47",
+      "addr:postcode": "6422",
+      "addr:street": "Szabadföld tanya",
+      "addr:suburb": "Bárómajor",
+      "alt_start_date": "C18..1863",
+      "amenity": "social_facility",
+      "building": "castle",
+      "historic": "castle",
+      "name": "Redl-kastély",
+      "operator": "Budapest V. kerületi Pszichiátriai Intézet",
+      "social_facility": "nursing_home",
+      "social_facility:for": "mental_health",
+      "start_date": "1702"
+    }
+  },
+  {
+    "type": "way",
+    "id": 297999798,
+    "center": {
+      "lat": 46.4490458,
+      "lon": 21.2411524
+    },
+    "tags": {
+      "alt_name": "Bréda-kastély",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Vásárhelyi-Bréda-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 300485081,
+    "center": {
+      "lat": 47.9536638,
+      "lon": 21.7119154
+    },
+    "tags": {
+      "addr:city": "Nyíregyháza",
+      "addr:housenumber": "15",
+      "addr:postcode": "4400",
+      "addr:street": "Bessenyei tér",
+      "building": "yes",
+      "building:levels": "1",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kállay-kúria",
+      "tourism": "museum"
+    }
+  },
+  {
+    "type": "way",
+    "id": 300499961,
+    "center": {
+      "lat": 47.6043919,
+      "lon": 19.6012683
+    },
+    "tags": {
+      "access": "customers",
+      "addr:city": "Tura",
+      "addr:conscriptionnumber": "2211/3",
+      "addr:housenumber": "37",
+      "addr:postcode": "2194",
+      "addr:street": "Park utca",
+      "architect": "Bukovics Gyula",
+      "architect:wikipedia": "hu:Bukovics Gyula",
+      "building": "yes",
+      "castle_type": "palace",
+      "description": "Volt Schossberger-kastély, eklektikus.",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Schossberger-kastély",
+      "name:en": "Palace of Tura (Schossberger)",
+      "ref": "Műemléki azonosító: 7474;törzsszám: 7396",
+      "start_date": "1883",
+      "tourism": "attraction",
+      "url": "http://muemlekem.hu/muemlek/show/7474",
+      "wikidata": "Q1286251",
+      "wikimedia_commons": "Category:Schossberger_Castle",
+      "wikipedia": "hu:Schossberger-kastély (Tura)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 300699419,
+    "center": {
+      "lat": 47.7155864,
+      "lon": 21.667611
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Degenfeld-kastély",
+      "wikidata": "Q903367",
+      "wikipedia": "hu:Degenfeld-kastély (Téglás)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 302389750,
+    "center": {
+      "lat": 48.0171304,
+      "lon": 21.1741234
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Andrássy-kastély",
+      "operator": "Szabolcs-Szatmár-Bereg Megyei Önkormányzat",
+      "website": "http://tiszadob.info/",
+      "wikidata": "Q768782",
+      "wikipedia": "hu:Andrássy-kastély (Tiszadob)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 311377545,
+    "center": {
+      "lat": 47.3792211,
+      "lon": 20.0648373
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "information": "visitor_centre",
+      "name": "Premontrei Rendház - Turisztikai és Látogató Központ",
+      "tourism": "information"
+    }
+  },
+  {
+    "type": "way",
+    "id": 314938084,
+    "center": {
+      "lat": 47.7525469,
+      "lon": 22.1633549
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Fábry-kúria",
+      "tourism": "attraction",
+      "website": "http://fabrykuria.hu/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 316952742,
+    "center": {
+      "lat": 47.8417338,
+      "lon": 19.8277512
+    },
+    "tags": {
+      "access": "private",
+      "building": "yes",
+      "building:levels": "1",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Scultéty-kastély",
+      "roof:colour": "gray",
+      "roof:levels": "0",
+      "roof:material": "slate"
+    }
+  },
+  {
+    "type": "way",
+    "id": 317357824,
+    "center": {
+      "lat": 46.1881196,
+      "lon": 20.4294613
+    },
+    "tags": {
+      "addr:city": "Kiszombor",
+      "addr:housenumber": "1-3",
+      "addr:postcode": "6775",
+      "addr:street": "Móricz Zsigmond utca",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Rónay-kastély",
+      "start_date": "~1858",
+      "wikidata": "Q56390696",
+      "wikipedia": "hu:Rónay-kastély (Kiszombor)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 319224365,
+    "center": {
+      "lat": 48.3381098,
+      "lon": 20.4270285
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Mohos földvár",
+      "source:url": "https://varak.hu/latnivalo/index/253-Kelemer-Mohosvar/",
+      "wikidata": "Q21092008",
+      "wikipedia": "hu:Mohos földvár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 321106908,
+    "center": {
+      "lat": 47.9977469,
+      "lon": 19.5818621
+    },
+    "tags": {
+      "addr:city": "Hollókő",
+      "addr:conscriptionnumber": "057/1",
+      "addr:postcode": "3176",
+      "building:material": "stone",
+      "castle_type": "defensive",
+      "contact:email": "holloko@gmail.com",
+      "contact:mobile": "+36 30 508 2454;+36 30 597 8952",
+      "contact:website": "http://www.hollokoivar.hu/",
+      "dog": "leashed",
+      "ele": "340",
+      "fee": "yes",
+      "fee:conditional": "no @ (age < 6)",
+      "historic": "castle",
+      "name": "Hollókői vár",
+      "name:en": "Hollókő Castle",
+      "opening_hours": "Apr 01-Oct 31 10:00-17:30",
+      "operator": "Hollókő Község Önkormányzata",
+      "operator:addr": "3176 Hollókő, Kossuth út 74",
+      "operator:type": "government",
+      "payment:cash": "yes",
+      "payment:maestro": "yes",
+      "payment:visa": "yes",
+      "ref": "Műemléki azonosító: 6601;törzsszám: 5864",
+      "ref:HU:vatin": "15451347-2-12",
+      "ref:vatin": "HU15451347",
+      "ruins": "yes",
+      "start_date": "1290",
+      "url:muemlekem": "https://muemlekem.hu/muemlek/show/6601",
+      "wikidata": "Q1037845",
+      "wikimedia_commons": "Category:Hollókő Castle",
+      "wikipedia": "hu:Hollókői vár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 322236387,
+    "center": {
+      "lat": 47.8981861,
+      "lon": 19.5345186
+    },
+    "tags": {
+      "ele": "314",
+      "historic": "ruins",
+      "name": "Bujáki vár",
+      "ruins": "castle",
+      "tourism": "attraction",
+      "wikidata": "Q851689",
+      "wikipedia": "hu:Bujáki vár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 324246302,
+    "center": {
+      "lat": 48.2817535,
+      "lon": 20.6511563
+    },
+    "tags": {
+      "addr:city": "Szuhakálló",
+      "addr:housenumber": "22",
+      "addr:postcode": "3731",
+      "addr:street": "Bajcsy-Zsilinszky Endre út",
+      "building": "house",
+      "historic": "castle",
+      "name": "Kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 327500646,
+    "center": {
+      "lat": 48.5445651,
+      "lon": 20.6637429
+    },
+    "tags": {
+      "historic": "ruins",
+      "name": "Szádvár",
+      "ruins": "castle",
+      "wikidata": "Q1300990",
+      "wikimedia_commons": "Category:Ruins of Szádvár (Szögliget)",
+      "wikipedia": "hu:Szádvár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 327582933,
+    "center": {
+      "lat": 48.3701084,
+      "lon": 20.9193555
+    },
+    "tags": {
+      "addr:city": "Felsővadász",
+      "addr:housenumber": "1",
+      "addr:postcode": "3814",
+      "addr:street": "Rákóczi tér",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Rákóczi-kastély",
+      "url": "http://turistautak.hu/poi.php?id=60801",
+      "wikidata": "Q1252506",
+      "wikimedia_commons": "Category:Rákóczi Mansion, Felsővadász",
+      "wikipedia": "hu:Rákóczi-kastély (Felsővadász)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 328591510,
+    "center": {
+      "lat": 47.9514269,
+      "lon": 19.594758
+    },
+    "tags": {
+      "building": "yes",
+      "building:colour": "white",
+      "building:levels": "1",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Mészáros–Veres-kúria",
+      "start_date": "1830"
+    }
+  },
+  {
+    "type": "way",
+    "id": 329372957,
+    "center": {
+      "lat": 48.0261277,
+      "lon": 21.1968042
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Ókenézi kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 331224633,
+    "center": {
+      "lat": 48.2962684,
+      "lon": 20.4333504
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Serényi-kastély",
+      "wikidata": "Q1287331",
+      "wikimedia_commons": "Category:Serényi mansion in Putnok",
+      "wikipedia": "hu:Serényi-kastély (Putnok)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 331358108,
+    "center": {
+      "lat": 48.0072376,
+      "lon": 19.5026736
+    },
+    "tags": {
+      "building": "mansion",
+      "building:colour": "white",
+      "building:levels": "1",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Balás-kúria",
+      "wikidata": "Q110242124"
+    }
+  },
+  {
+    "type": "way",
+    "id": 331359627,
+    "center": {
+      "lat": 48.0086316,
+      "lon": 19.5031038
+    },
+    "tags": {
+      "building": "mansion",
+      "building:colour": "white",
+      "building:levels": "1",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Nagy-kúria",
+      "wikidata": "Q110242396"
+    }
+  },
+  {
+    "type": "way",
+    "id": 332405090,
+    "center": {
+      "lat": 48.1315205,
+      "lon": 22.3170898
+    },
+    "tags": {
+      "addr:city": "Vásárosnamény",
+      "addr:housenumber": "26",
+      "addr:postcode": "4800",
+      "addr:street": "Szabadság tér",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Tomcsányi-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-05-10",
+      "source:geometry": "Maxar Premium Imagery (Beta)",
+      "url": "http://turistautak.hu/poi.php?id=85742",
+      "website": "https://www.beregi-muzeum.hu/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 333423710,
+    "center": {
+      "lat": 48.1446787,
+      "lon": 19.8470742
+    },
+    "tags": {
+      "addr:conscriptionnumber": "036/1;036/3;036/4",
+      "building": "castle",
+      "castle_type": "defensive",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Salgó vára",
+      "ref": "Műemléki azonosító: 6785; törzsszám: 5664",
+      "start_date": "1331",
+      "tourism": "attraction",
+      "url": "https://varak.hu/latnivalo/index/367-Salgotarjan-Salgovar/",
+      "url:muemlekem": "https://muemlekem.hu/muemlek/show/6785",
+      "website": "http://www.salgovar.hu",
+      "wikidata": "Q617538",
+      "wikipedia": "hu:Salgó vára"
+    }
+  },
+  {
+    "type": "way",
+    "id": 335899649,
+    "center": {
+      "lat": 47.6413802,
+      "lon": 20.1880681
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Szeleczky-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 339911513,
+    "center": {
+      "lat": 48.1724519,
+      "lon": 21.4934725
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Mudrányi-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 340373406,
+    "center": {
+      "lat": 48.5773204,
+      "lon": 21.4341947
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Lászlótanya",
+      "wikidata": "Q104530425",
+      "wikipedia": "hu:Lászlótanya"
+    }
+  },
+  {
+    "type": "way",
+    "id": 341722182,
+    "center": {
+      "lat": 47.6887679,
+      "lon": 20.3123284
+    },
+    "tags": {
+      "addr:city": "Erdőtelek",
+      "addr:postcode": "3358",
+      "addr:street": "Fő utca",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Butler-Kovács-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 341722184,
+    "center": {
+      "lat": 47.6962319,
+      "lon": 20.311765
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Benes-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172636"
+    }
+  },
+  {
+    "type": "way",
+    "id": 358441481,
+    "center": {
+      "lat": 48.2855007,
+      "lon": 20.4942226
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Vay-kastély, Borsod Volán Zrt. üdülő"
+    }
+  },
+  {
+    "type": "way",
+    "id": 359443050,
+    "center": {
+      "lat": 48.1852138,
+      "lon": 20.3972773
+    },
+    "tags": {
+      "addr:city": "Sáta",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Fáy-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 360207514,
+    "center": {
+      "lat": 48.3786209,
+      "lon": 21.3444722
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "middle-ages",
+      "name": "Regéci vár",
+      "opening_hours": "Apr-Oct 09:00-18:00",
+      "phone": "+36 46 387 533",
+      "tourism": "attraction",
+      "wikidata": "Q1246990",
+      "wikimedia_commons": "Category:Regéc Castle",
+      "wikipedia": "hu:Regéci vár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 362078639,
+    "center": {
+      "lat": 46.699575,
+      "lon": 21.1862995
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "historic:civilization": "modern",
+      "name": "Wenckheim-kastély",
+      "ruins": "yes",
+      "start_date": "1861",
+      "wikidata": "Q1464311",
+      "wikipedia": "hu:Wenckheim-kastély (Békéscsaba-Gerla)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 362082155,
+    "center": {
+      "lat": 46.6450664,
+      "lon": 20.7743062
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Rudolf majori Wenckheim-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 362592486,
+    "center": {
+      "lat": 46.8564347,
+      "lon": 20.5264018
+    },
+    "tags": {
+      "building": "residential",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Csáky-kastély, Körös-Maros Nemzeti Park Igazgatóság",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-02",
+      "url": "http://turistautak.hu/poi.php?id=172672"
+    }
+  },
+  {
+    "type": "way",
+    "id": 362765692,
+    "center": {
+      "lat": 46.6154663,
+      "lon": 20.5508201
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Károlyi-Berchtold-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 365004934,
+    "center": {
+      "lat": 48.0851486,
+      "lon": 20.4064011
+    },
+    "tags": {
+      "building": "residential",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Wessely-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172651"
+    }
+  },
+  {
+    "type": "way",
+    "id": 365010421,
+    "center": {
+      "lat": 48.1053409,
+      "lon": 20.3923189
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Erdődy-Pallavicini kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172650"
+    }
+  },
+  {
+    "type": "way",
+    "id": 380979480,
+    "center": {
+      "lat": 48.3455891,
+      "lon": 22.2186817
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Jármy-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 395366156,
+    "center": {
+      "lat": 48.3943175,
+      "lon": 20.8738954
+    },
+    "tags": {
+      "addr:city": "Irota",
+      "addr:housenumber": "42",
+      "addr:postcode": "3786",
+      "addr:street": "Petőfi Sándor út",
+      "building": "yes",
+      "building:levels": "2",
+      "castle_type": "manor",
+      "description": "The Mansion of Irota also acts as reception of Irota EcoLodge.",
+      "historic": "castle",
+      "old_name": "Fáy-kúria",
+      "start_date": "~1900s"
+    }
+  },
+  {
+    "type": "way",
+    "id": 397771473,
+    "center": {
+      "lat": 47.7625874,
+      "lon": 19.6576782
+    },
+    "tags": {
+      "addr:city": "Lőrinci",
+      "building": "school",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Tornyay-Schlossberger-kastély",
+      "start_date": "1925",
+      "wikidata": "Q24203680",
+      "wikipedia": "hu:Schossberger-kastély (Selyp)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 398134678,
+    "center": {
+      "lat": 48.3596175,
+      "lon": 21.5166476
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Meczner-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-08",
+      "url": "http://turistautak.hu/poi.php?id=114584",
+      "wikidata": "Q110248377"
+    }
+  },
+  {
+    "type": "way",
+    "id": 400570728,
+    "center": {
+      "lat": 48.1748636,
+      "lon": 21.4918227
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Szabolcsi földvár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 400650649,
+    "center": {
+      "lat": 47.9320398,
+      "lon": 20.4738761
+    },
+    "tags": {
+      "addr:city": "Noszvaj",
+      "addr:housenumber": "10",
+      "addr:postcode": "3325",
+      "addr:street": "Dobó István utca",
+      "building": "residential",
+      "castle_type": "manor",
+      "fee": "yes",
+      "historic": "castle",
+      "name": "De la Motte-kastély",
+      "opening_hours": "Mo-Su 11:00-17:00"
+    }
+  },
+  {
+    "type": "way",
+    "id": 402317743,
+    "center": {
+      "lat": 47.1795518,
+      "lon": 19.7888267
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "mapillary": "1437068193294663",
+      "name": "Kovács-kastély",
+      "source": "FŐMI Ortofotó 2005"
+    }
+  },
+  {
+    "type": "way",
+    "id": 405370048,
+    "center": {
+      "lat": 47.8454014,
+      "lon": 22.7040216
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "mansion",
+      "historic": "castle",
+      "name": "Becsky-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 406960115,
+    "center": {
+      "lat": 46.7365469,
+      "lon": 21.2446945
+    },
+    "tags": {
+      "building": "residential",
+      "building:levels": "2",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Wenckheim-kastély",
+      "roof:levels": "0",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172867"
+    }
+  },
+  {
+    "type": "way",
+    "id": 412054712,
+    "center": {
+      "lat": 46.6444292,
+      "lon": 21.2838403
+    },
+    "tags": {
+      "building": "residential",
+      "castle_type": "stately",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Almásy-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 424884280,
+    "center": {
+      "lat": 47.9672152,
+      "lon": 21.3456955
+    },
+    "tags": {
+      "alt_name": "Dagály-kúria",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Korniss–kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 427415349,
+    "center": {
+      "lat": 47.284537,
+      "lon": 19.5498523
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Beleznay-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172782"
+    }
+  },
+  {
+    "type": "way",
+    "id": 432513265,
+    "center": {
+      "lat": 46.8835661,
+      "lon": 21.5788076
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Tisza-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 442186097,
+    "center": {
+      "lat": 47.8417764,
+      "lon": 19.860164
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Borhy-kastély",
+      "phone": "+36 37 372 015",
+      "source": "turistautak.hu",
+      "source:date": "2012-11-10",
+      "tourism": "guest_house",
+      "url": "http://turistautak.hu/poi.php?id=369"
+    }
+  },
+  {
+    "type": "way",
+    "id": 444305408,
+    "center": {
+      "lat": 47.3565344,
+      "lon": 19.6967288
+    },
+    "tags": {
+      "addr:city": "Tápióbicske",
+      "addr:housenumber": "1",
+      "addr:postcode": "2764",
+      "addr:street": "Rákóczi út",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Bicskey-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 444305409,
+    "center": {
+      "lat": 47.3647935,
+      "lon": 19.6892565
+    },
+    "tags": {
+      "addr:city": "Tápióbicske",
+      "addr:housenumber": "9",
+      "addr:postcode": "2764",
+      "addr:street": "Nagykátai út",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Zsille-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 450455899,
+    "center": {
+      "lat": 48.1694975,
+      "lon": 20.4876712
+    },
+    "tags": {
+      "addr:city": "Dédestapolcsány",
+      "addr:housenumber": "21",
+      "addr:postcode": "3643",
+      "addr:street": "Dózsa György utca",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Serényi-kastély",
+      "wikidata": "Q16004765",
+      "wikipedia": "hu:Serényi-kastély (Dédestapolcsány)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 450586953,
+    "center": {
+      "lat": 48.2396303,
+      "lon": 21.1934283
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Régi Vay-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-08",
+      "url": "http://turistautak.hu/poi.php?id=94469",
+      "wikidata": "Q1420605",
+      "wikimedia_commons": "Category:Vay mansions in Golop",
+      "wikipedia": "hu:Vay-kastélyok (Golop)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 456428511,
+    "center": {
+      "lat": 48.0979945,
+      "lon": 20.6896051
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 469687842,
+    "center": {
+      "lat": 48.2101475,
+      "lon": 21.1483072
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Monaky-kastély",
+      "source": "turistautak.hu",
+      "wikidata": "Q28722704",
+      "wikimedia_commons": "Category:Monaky Mansion in Monok",
+      "wikipedia": "hu:Monaky-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 469733577,
+    "center": {
+      "lat": 48.208487,
+      "lon": 21.1529564
+    },
+    "tags": {
+      "addr:city": "Monok",
+      "addr:housenumber": "15",
+      "addr:postcode": "3905",
+      "addr:street": "Kossuth Lajos utca",
+      "building": "school",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Kossuth Lajos Általános Iskola (Andrássy-kastély)",
+      "old_name": "Andrássy-kastély",
+      "source": "turistautak.hu",
+      "wikidata": "Q12813581",
+      "wikimedia_commons": "Category:Andrássy Mansion in Monok",
+      "wikipedia": "hu:Andrássy-kastély (Monok)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 477413131,
+    "center": {
+      "lat": 47.6922828,
+      "lon": 19.911952
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Visontai Kovách-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 478518263,
+    "center": {
+      "lat": 47.0362513,
+      "lon": 19.5978046
+    },
+    "tags": {
+      "addr:city": "Lajosmizse",
+      "addr:place": "Geréby-kúria",
+      "building": "yes",
+      "castle_type": "manor",
+      "description": "Szállások",
+      "historic": "castle",
+      "name": "Geréby-kúria",
+      "tourism": "hotel",
+      "website": "http://hu.gereby.hu/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 478518264,
+    "center": {
+      "lat": 47.0357015,
+      "lon": 19.5974762
+    },
+    "tags": {
+      "addr:city": "Lajosmizse",
+      "addr:place": "Geréby-kúria",
+      "amenity": "restaurant",
+      "building": "yes",
+      "castle_type": "manor",
+      "description": "Főépület",
+      "historic": "castle",
+      "name": "Geréby-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 478518265,
+    "center": {
+      "lat": 47.0349549,
+      "lon": 19.5977676
+    },
+    "tags": {
+      "addr:city": "Lajosmizse",
+      "addr:place": "Geréby-kúria",
+      "building": "yes",
+      "castle_type": "manor",
+      "description": "Konferenciatermek",
+      "historic": "castle",
+      "name": "Geréby-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 479174465,
+    "center": {
+      "lat": 47.9240283,
+      "lon": 20.0604152
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Károlyi-kastély",
+      "start_date": "1872"
+    }
+  },
+  {
+    "type": "way",
+    "id": 486755402,
+    "center": {
+      "lat": 47.9539693,
+      "lon": 22.6978558
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Domahidy-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-05",
+      "url": "http://turistautak.hu/poi.php?id=172944"
+    }
+  },
+  {
+    "type": "way",
+    "id": 489319035,
+    "center": {
+      "lat": 48.3365637,
+      "lon": 21.2388793
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Péchy-Zichy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-08",
+      "url": "http://turistautak.hu/poi.php?id=40764",
+      "wikidata": "Q56219250",
+      "wikimedia_commons": "Category:Péchy–Zichy Mansion",
+      "wikipedia": "hu:Péchy–Zichy-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 493096694,
+    "center": {
+      "lat": 48.3417772,
+      "lon": 21.1013595
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Csoma István kastélya",
+      "source": "turistautak.hu",
+      "source:date": "2011-06-23",
+      "url": "http://turistautak.hu/poi.php?id=97800",
+      "wikidata": "Q110248497"
+    }
+  },
+  {
+    "type": "way",
+    "id": 493739559,
+    "center": {
+      "lat": 47.9280842,
+      "lon": 20.7354079
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Odescalchi-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-07-04",
+      "url": "http://turistautak.hu/poi.php?id=59259"
+    }
+  },
+  {
+    "type": "way",
+    "id": 494453959,
+    "center": {
+      "lat": 47.2621166,
+      "lon": 19.508615
+    },
+    "tags": {
+      "addr:city": "Nyáregyháza",
+      "addr:conscriptionnumber": "217",
+      "addr:housenumber": "30",
+      "addr:postcode": "2723",
+      "addr:street": "Dózsa György út",
+      "building": "castle",
+      "castle_type": "stately",
+      "description": "A kastélyt 1844-ben építtette Nyáry Pál , Pest vármegye alispánja, az 1848-as forradalom egyik vezéralakja majd a Honvédelmi Bizottmány alelnök. A görög Manno család 1910-ben eklektikus stílusban átalakíttatta. 1965-2006-ig óvoda.",
+      "heritage": "2",
+      "historic": "castle",
+      "loc_name": "Mannó-kastély",
+      "name": "Nyáry-Manno-kastély",
+      "official_name": "Nyári Pál kastély",
+      "ref": "Műemléki azonosító: 7187; törzsszám: 7152",
+      "source": "turistautak.hu",
+      "source:date": "2011-06-24",
+      "start_date": "1844",
+      "tourism": "attraction",
+      "url": "https://nyaregyhaza.asp.lgov.hu/manno-kastely",
+      "website": "https://muemlekem.hu/muemlek/show/7187",
+      "wikidata": "Q1185674",
+      "wikipedia": "hu:Nyáregyháza"
+    }
+  },
+  {
+    "type": "way",
+    "id": 497106699,
+    "center": {
+      "lat": 46.4899816,
+      "lon": 20.0700349
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Pallavicini-kastély",
+      "wikidata": "Q1228489",
+      "wikipedia": "hu:Pallavicini-kastély (Ópusztaszer)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 502781380,
+    "center": {
+      "lat": 47.5570888,
+      "lon": 19.7895567
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Balázsovich-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 511361223,
+    "center": {
+      "lat": 47.7490471,
+      "lon": 20.092802
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Tarródy-Gosztonyi-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172633"
+    }
+  },
+  {
+    "type": "way",
+    "id": 521369529,
+    "center": {
+      "lat": 47.0746612,
+      "lon": 20.4817142
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Báthy-(Dobos)-(Szebeni)-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-02",
+      "url": "http://turistautak.hu/poi.php?id=172680"
+    }
+  },
+  {
+    "type": "way",
+    "id": 526857768,
+    "center": {
+      "lat": 46.8504533,
+      "lon": 19.9829341
+    },
+    "tags": {
+      "addr:city": "Lakitelek",
+      "addr:housenumber": "65",
+      "addr:postcode": "6065",
+      "addr:street": "Szikra tanya",
+      "building": "yes",
+      "castle_type": "mansion",
+      "contact:mobile": "+36 30 748 6914;+36 30 409 5103",
+      "contact:phone": "+36 76 510 414",
+      "contact:website": "http://www.kefag.hu/index.php/hu/turizmus-szabadid/tserd-kastely",
+      "historic": "castle",
+      "name": "Tőserdő Kastély üdülő",
+      "source": "turistautak.hu",
+      "source:date": "2023-06-20",
+      "url": "http://turistautak.hu/poi.php?id=172630"
+    }
+  },
+  {
+    "type": "way",
+    "id": 535213584,
+    "center": {
+      "lat": 48.3120404,
+      "lon": 20.7493517
+    },
+    "tags": {
+      "fortification_type": "hill_fort",
+      "historic": "castle",
+      "name": "Borsodi földvár",
+      "ruins": "yes",
+      "start_date": "~1000",
+      "wikidata": "Q848017",
+      "wikimedia_commons": "Category:Castle of Borsod",
+      "wikipedia": "hu:Borsodi földvár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 538533755,
+    "center": {
+      "lat": 46.5718514,
+      "lon": 20.9416542
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Beliczey-kastély",
+      "start_date": "1870",
+      "wikimedia_commons": "File:Csabaszabadi - Palace.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 540268359,
+    "center": {
+      "lat": 48.4511483,
+      "lon": 20.7384148
+    },
+    "tags": {
+      "building": "yes",
+      "building:levels": "1",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Gedeon-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172905",
+      "wikidata": "Q57397257",
+      "wikimedia_commons": "Category:Bónis–Gedeon Mansion"
+    }
+  },
+  {
+    "type": "way",
+    "id": 547929567,
+    "center": {
+      "lat": 47.9894904,
+      "lon": 19.5513639
+    },
+    "tags": {
+      "historic": "ruins",
+      "name": "Sztrahora vára",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 552798891,
+    "center": {
+      "lat": 48.5634998,
+      "lon": 20.7828829
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "description": "Ma gyógypedagógiai intézet és iskola működik benne",
+      "historic": "castle",
+      "name": "Hadik-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-06-23",
+      "url": "http://turistautak.hu/poi.php?id=73366",
+      "wikidata": "Q61082419"
+    }
+  },
+  {
+    "type": "way",
+    "id": 560734024,
+    "center": {
+      "lat": 48.4717819,
+      "lon": 20.96972
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Szentimrey-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172897"
+    }
+  },
+  {
+    "type": "way",
+    "id": 561827782,
+    "center": {
+      "lat": 47.2237183,
+      "lon": 21.7281213
+    },
+    "tags": {
+      "addr:city": "Hencida",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Balásházy-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 562242652,
+    "center": {
+      "lat": 48.431993,
+      "lon": 20.9727093
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Vendéghy-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-11-01",
+      "start_date": "1822",
+      "url": "http://turistautak.hu/poi.php?id=173707"
+    }
+  },
+  {
+    "type": "way",
+    "id": 565720954,
+    "center": {
+      "lat": 47.1914764,
+      "lon": 21.4539133
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 568700273,
+    "center": {
+      "lat": 47.188627,
+      "lon": 20.0078228
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Ungár-kúria",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=172764"
+    }
+  },
+  {
+    "type": "way",
+    "id": 568700274,
+    "center": {
+      "lat": 47.1895916,
+      "lon": 20.0119927
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kostyán István-kúria",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=172760"
+    }
+  },
+  {
+    "type": "way",
+    "id": 568700275,
+    "center": {
+      "lat": 47.1867144,
+      "lon": 20.0084516
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Lavatka-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172761"
+    }
+  },
+  {
+    "type": "way",
+    "id": 568700276,
+    "center": {
+      "lat": 47.1863709,
+      "lon": 20.007381
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Sivó-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172763"
+    }
+  },
+  {
+    "type": "way",
+    "id": 568700281,
+    "center": {
+      "lat": 47.1847063,
+      "lon": 20.0048846
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kostyán Andor-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "url": "http://turistautak.hu/poi.php?id=172759"
+    }
+  },
+  {
+    "type": "way",
+    "id": 569456787,
+    "center": {
+      "lat": 48.3199511,
+      "lon": 22.1865485
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Forgách-kastély",
+      "toilets:wheelchair": "yes",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "type": "way",
+    "id": 574733902,
+    "center": {
+      "lat": 48.4165905,
+      "lon": 20.7775569
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "mapillary": "136731101810522",
+      "name": "Törley-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "source:url": "http://turistautak.hu/poi.php?id=172892",
+      "wikidata": "Q19883622",
+      "wikipedia": "hu:Törley-kastély (Galvács)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 574734077,
+    "center": {
+      "lat": 48.4052748,
+      "lon": 20.7273682
+    },
+    "tags": {
+      "amenity": "library",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "mapillary": "762445511336655",
+      "name": "Csáky-kastély",
+      "wikidata": "Q875123",
+      "wikimedia_commons": "Category:Csáky Mansion (Szendrő)",
+      "wikipedia": "hu:Csáky-kastély (Szendrő)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 585639252,
+    "center": {
+      "lat": 48.2336674,
+      "lon": 21.2341134
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Maillot-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-08",
+      "url": "http://turistautak.hu/poi.php?id=52314"
+    }
+  },
+  {
+    "type": "way",
+    "id": 585639255,
+    "center": {
+      "lat": 48.2340167,
+      "lon": 21.2338306
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Rákóczi-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-08",
+      "url": "http://turistautak.hu/poi.php?id=52315"
+    }
+  },
+  {
+    "type": "way",
+    "id": 585639256,
+    "center": {
+      "lat": 48.2324833,
+      "lon": 21.2275228
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Balogh-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-08",
+      "url": "http://turistautak.hu/poi.php?id=52313"
+    }
+  },
+  {
+    "type": "way",
+    "id": 595205989,
+    "center": {
+      "lat": 46.6426965,
+      "lon": 21.3403797
+    },
+    "tags": {
+      "addr:city": "Gyula",
+      "addr:housenumber": "71",
+      "addr:postcode": "5711",
+      "addr:street": "Széchenyi út",
+      "addr:suburb": "Gyulavári",
+      "building": "residential",
+      "contact:website": "https://gyulavarikastely.hu/",
+      "historic": "castle",
+      "name": "Wenckheim-Almássy-kastély",
+      "wikidata": "Q658538",
+      "wikipedia": "hu:Almásy-kastély (Gyulavári)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 612272332,
+    "center": {
+      "lat": 48.2894527,
+      "lon": 21.5170093
+    },
+    "tags": {
+      "architect": "Ybl Miklós",
+      "architect:wikidata": "Q1072997",
+      "architect:wikipedia": "hu:Ybl Miklós (építész, 1814–1891)",
+      "building": "castle",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Lónyay-kastély",
+      "operator:type": "religious",
+      "source": "turistautak.hu",
+      "source:date": "2012-08-21",
+      "start_date": "1860s",
+      "url": "http://turistautak.hu/poi.php?id=84353",
+      "wikidata": "Q56197865",
+      "wikimedia_commons": "Category:Lónyay Mansion, Bodrogolaszi",
+      "wikipedia": "hu:Lónyay-kastély (Bodrogolaszi)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 614563853,
+    "center": {
+      "lat": 47.9262971,
+      "lon": 19.8278933
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Ágasvár bronzkori vár",
+      "opening_hours": "24/7",
+      "wheelchair": "no",
+      "wikipedia": "hu:Ágasvár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 615881054,
+    "center": {
+      "lat": 46.8249612,
+      "lon": 19.9910838
+    },
+    "tags": {
+      "historic": "castle",
+      "man_made": "embankment",
+      "name": "Egykori földvár",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 616891108,
+    "center": {
+      "lat": 46.86468,
+      "lon": 20.5406955
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Bolza-kastély",
+      "wikidata": "Q834241",
+      "wikipedia": "hu:Bolza-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 628002305,
+    "center": {
+      "lat": 47.5137578,
+      "lon": 20.63376
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 631580322,
+    "center": {
+      "lat": 48.0832579,
+      "lon": 19.5188654
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "fee": "yes",
+      "historic": "castle",
+      "name": "Forgách-kastély",
+      "opening_hours": "Tu-Th 10:00-16:00; Fr-Su 10:00-18:00",
+      "source": "turistautak.hu",
+      "source:date": "2011-07-10",
+      "tourism": "museum",
+      "url": "http://turistautak.hu/poi.php?id=100379",
+      "wikidata": "Q1002881",
+      "wikipedia": "hu:Forgách-kastély (Szécsény)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 632461965,
+    "center": {
+      "lat": 47.9395973,
+      "lon": 20.8176058
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Volt Rhédey-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-07-04",
+      "url": "http://turistautak.hu/poi.php?id=59260",
+      "wikimedia_commons": "Category:Rhédey Mansion, Emőd"
+    }
+  },
+  {
+    "type": "way",
+    "id": 637471663,
+    "center": {
+      "lat": 46.86327,
+      "lon": 20.5470258
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Mittrovszky-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-02",
+      "url": "http://turistautak.hu/poi.php?id=172673"
+    }
+  },
+  {
+    "type": "way",
+    "id": 639919458,
+    "center": {
+      "lat": 47.5650221,
+      "lon": 21.6780351
+    },
+    "tags": {
+      "access": "private",
+      "addr:city": "Debrecen",
+      "addr:housenumber": "5",
+      "addr:postcode": "4002",
+      "addr:street": "Erdőmester utca",
+      "alt_name": "3894. Sámsoni úti vár (GCVAR)",
+      "building": "residential",
+      "building:levels": "3",
+      "castle_type": "stately",
+      "description": "Ilia de Riska görög volt a tulajdonos. A Csokonai Színházban dolgozott, jelmez- és díszlettervezőként. Édesanyja családjának egykori firenzei kastélya mintájára építette.",
+      "height": "15",
+      "historic": "castle",
+      "name": "Sámsoni úti vár",
+      "tourism": "attraction",
+      "website": "https://geocaching.hu/caches.geo?id=4634"
+    }
+  },
+  {
+    "type": "way",
+    "id": 661145919,
+    "center": {
+      "lat": 46.8706738,
+      "lon": 20.481446
+    },
+    "tags": {
+      "alt_name": "Hunyadi-kastély",
+      "building": "residential",
+      "castle_type": "manor",
+      "contact:phone": "+36 70 771 8111",
+      "contact:website": "https://hunyadikastely.hu/",
+      "historic": "castle",
+      "name": "Rudnyánszky-kúria",
+      "opening_hours": "\"by appointment\""
+    }
+  },
+  {
+    "type": "way",
+    "id": 664472151,
+    "center": {
+      "lat": 46.2813165,
+      "lon": 20.3958456
+    },
+    "tags": {
+      "addr:city": "Óföldeák",
+      "addr:conscriptionnumber": "0130/5",
+      "addr:postcode": "6923",
+      "addr:suburb": "Gencshát",
+      "building": "yes",
+      "heritage": "3",
+      "historic": "castle",
+      "name": "Návay-kastély",
+      "ref": "12279",
+      "website": "https://muemlekem.hu/muemlek/show/12279"
+    }
+  },
+  {
+    "type": "way",
+    "id": 691080765,
+    "center": {
+      "lat": 48.0591476,
+      "lon": 21.9346766
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Orosz-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-08-15",
+      "url": "http://turistautak.hu/poi.php?id=102073"
+    }
+  },
+  {
+    "type": "way",
+    "id": 697522694,
+    "center": {
+      "lat": 46.6089361,
+      "lon": 21.0837314
+    },
+    "tags": {
+      "architect": "Ybl Miklós",
+      "architect:wikidata": "Q1072997",
+      "architect:wikipedia": "hu:Ybl Miklós",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Wenckheim-kastély",
+      "start_date": "1875",
+      "tourism": "attraction",
+      "wikidata": "Q1464316",
+      "wikipedia": "hu:Wenckheim-kastély (Szabadkígyós)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 709004853,
+    "center": {
+      "lat": 47.8611123,
+      "lon": 21.9204409
+    },
+    "tags": {
+      "building": "yes",
+      "contact:website": "https://kallaykuria.hu/kezdooldal",
+      "historic": "castle",
+      "name": "Kállay-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 709004862,
+    "center": {
+      "lat": 47.8597734,
+      "lon": 21.9222728
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Wolkenstein-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 710221595,
+    "center": {
+      "lat": 46.6459877,
+      "lon": 21.2853395
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Rondella"
+    }
+  },
+  {
+    "type": "way",
+    "id": 710501923,
+    "center": {
+      "lat": 46.7223479,
+      "lon": 21.2629857
+    },
+    "tags": {
+      "building": "yes",
+      "building:material": "wood",
+      "historic": "castle",
+      "name": "Sámson vára - rekonstruált kaputorony",
+      "source": "turistautak.hu",
+      "source:date": "2012-08-01",
+      "url": "http://turistautak.hu/poi.php?id=27800"
+    }
+  },
+  {
+    "type": "way",
+    "id": 725973347,
+    "center": {
+      "lat": 47.5085018,
+      "lon": 21.6051614
+    },
+    "tags": {
+      "building": "castle",
+      "building:levels": "2",
+      "historic": "castle",
+      "name": "Vértessy-kúria",
+      "url": "https://amultemlekei.hu/vertessy-kuria-debrecen/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 731720690,
+    "center": {
+      "lat": 47.6974908,
+      "lon": 19.5802477
+    },
+    "tags": {
+      "alt_name": "Podmaniczky-kastély",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Fenyőharaszti Kastélyszálló",
+      "wikidata": "Q1237822"
+    }
+  },
+  {
+    "type": "way",
+    "id": 737404062,
+    "center": {
+      "lat": 47.9691431,
+      "lon": 19.776736
+    },
+    "tags": {
+      "addr:city": "Mátraverebély",
+      "addr:postcode": "3077",
+      "addr:street": "Ady Endre utca",
+      "building": "castle",
+      "castle_type": "manor",
+      "heritage": "8",
+      "historic": "castle",
+      "name": "Almásy-kastély",
+      "url:muemlekem": "https://www.muemlekem.hu/muemlek/show/-6361"
+    }
+  },
+  {
+    "type": "way",
+    "id": 744918255,
+    "center": {
+      "lat": 47.9414101,
+      "lon": 20.1097211
+    },
+    "tags": {
+      "addr:city": "Recsk",
+      "addr:housenumber": "2",
+      "addr:postcode": "3245",
+      "addr:street": "Hunyadi János út",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Barkóczy-kastély",
+      "start_date": "~1890s"
+    }
+  },
+  {
+    "type": "way",
+    "id": 783467352,
+    "center": {
+      "lat": 47.9050306,
+      "lon": 20.3809193
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Zárkándy bástya"
+    }
+  },
+  {
+    "type": "way",
+    "id": 803891998,
+    "center": {
+      "lat": 48.3936341,
+      "lon": 21.6554761
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Waldbott-kastély",
+      "start_date": "C18",
+      "url:turistautak": "https://turistautak.hu/poi.php?id=172904",
+      "wikidata": "Q1463579",
+      "wikimedia_commons": "Category:Waldbott Mansion (Sátoraljaújhely)",
+      "wikipedia": "hu:Waldbott-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 814499651,
+    "center": {
+      "lat": 48.2838833,
+      "lon": 21.2087625
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "maison",
+      "historic": "castle",
+      "name": "Patay-kastély",
+      "wikidata": "Q56121888",
+      "wikimedia_commons": "Category:Patay Mansion (Abaújszántó)",
+      "wikipedia": "hu:Patay-kastély (Abaújszántó)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 833454003,
+    "center": {
+      "lat": 46.8173674,
+      "lon": 21.208235
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Wenckheim-kastély",
+      "wikidata": "Q85974243",
+      "wikipedia": "eo:Kastelo Wenckheim (Tarhos)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 834006158,
+    "center": {
+      "lat": 48.118273,
+      "lon": 19.6644352
+    },
+    "tags": {
+      "addr:city": "Karancsság",
+      "addr:housenumber": "10",
+      "addr:postcode": "3163",
+      "addr:street": "Alkotmány utca",
+      "building": "residential",
+      "castle_type": "manor",
+      "description": "Későbarokk U alaprajzú, földszintes kastély, teknőboltozatokkal. Kubinyi Gáspár földesúr építtette, később a báró Prónay család tulajdonába került.",
+      "ele": "200",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Kubinyi-Prónay-kastély",
+      "ref": "Műemléki védelem azonosító: 6673; törzsszám: 5904",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "start_date": "1794",
+      "url": "https://szallashegyek.hu/hely/Kubinyi-Pronay-kastely-Karancssag-7951",
+      "url:kastelyok": "https://www.kastelyok.com/adatlap.php?details=570",
+      "url:tuhu": "http://turistautak.hu/poi.php?id=172744",
+      "website": "https://www.muemlekem.hu/muemlek/show/6673"
+    }
+  },
+  {
+    "type": "way",
+    "id": 834011771,
+    "center": {
+      "lat": 48.1058385,
+      "lon": 19.6809776
+    },
+    "tags": {
+      "addr:city": "Ságújfalu",
+      "addr:housenumber": "13",
+      "addr:postcode": "3162",
+      "addr:street": "Dózsa György utca",
+      "building": "public",
+      "castle_type": "manor",
+      "description": "Késő barokk stílusú kastély nagy dongaboltozatú pincével. Egykor magas kőfal vette körül, melynek ma is látható, felújított darabja az Etes felé vezető út mellett. 1770-ben épült Kubinyi-Prónay kúria, 1826-tól került a Prónay család birtokába",
+      "historic": "castle",
+      "ref": "Műemléki védelem; azonosító: 6790; törzsszám: 10344",
+      "website": "https://www.muemlekem.hu/muemlek/show/6790"
+    }
+  },
+  {
+    "type": "way",
+    "id": 856523947,
+    "center": {
+      "lat": 47.1347337,
+      "lon": 21.4367183
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Rhédey-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-05-16",
+      "url": "http://turistautak.hu/poi.php?id=78631"
+    }
+  },
+  {
+    "type": "way",
+    "id": 866487224,
+    "center": {
+      "lat": 48.5372546,
+      "lon": 20.731449
+    },
+    "tags": {
+      "addr:city": "Bódvaszilas",
+      "addr:housenumber": "12",
+      "addr:postcode": "3763",
+      "addr:street": "Petőfi Sándor út",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Esterházy-Koós-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 888836568,
+    "center": {
+      "lat": 47.2812244,
+      "lon": 20.0627302
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Orczy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2008-06-11",
+      "url": "http://turistautak.hu/poi.php?id=33811"
+    }
+  },
+  {
+    "type": "way",
+    "id": 892188084,
+    "center": {
+      "lat": 47.9398615,
+      "lon": 20.668591
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Gyógypedagógiai Módszertani Intézmény Sályi Mozgásjavító Tagintézménye",
+      "wikidata": "Q61082694"
+    }
+  },
+  {
+    "type": "way",
+    "id": 899265479,
+    "center": {
+      "lat": 48.1351297,
+      "lon": 19.5240745
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Ráday-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 902237602,
+    "center": {
+      "lat": 48.3303399,
+      "lon": 21.8285848
+    },
+    "tags": {
+      "alt_name": "Bodrogközi Kastélymúzeum",
+      "building": "yes",
+      "building:architecture": "renaissance",
+      "historic": "castle",
+      "name": "Mágocsy-kastély",
+      "source": "survey",
+      "start_date": "1581",
+      "tourism": "museum",
+      "wikidata": "Q1241872",
+      "wikimedia_commons": "Category:Mágóchy–Alaghy–Sennyei Castle, Pácin",
+      "wikipedia": "hu:Pácini várkastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 905426157,
+    "center": {
+      "lat": 47.742618,
+      "lon": 20.2408553
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Károlyi-kastély (Grassalkovich-kastély)",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172645"
+    }
+  },
+  {
+    "type": "way",
+    "id": 908014055,
+    "center": {
+      "lat": 48.0985472,
+      "lon": 20.8563775
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Bárczay-kastély",
+      "wikidata": "Q853335",
+      "wikipedia": "hu:Bárczay-kastély (Felsőzsolca)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 915184599,
+    "center": {
+      "lat": 47.4587914,
+      "lon": 19.5036654
+    },
+    "tags": {
+      "access": "yes",
+      "addr:city": "Sülysáp",
+      "addr:postcode": "2241",
+      "building": "school",
+      "castle_type": "stately",
+      "description": "Az egykori Hevesy-kastély megmaradt épületszárnya, átépítve iskolakonyhává és tornaszobává. Az eredeti épüle jellegéből csak az iskolakapu feletti homlokzati dísz maradt meg.",
+      "historic": "castle",
+      "name": "Hevesy-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 945772627,
+    "center": {
+      "lat": 47.6040651,
+      "lon": 19.6012969
+    },
+    "tags": {
+      "access": "customers",
+      "addr:city": "Tura",
+      "addr:conscriptionnumber": "2211/3",
+      "addr:housenumber": "37",
+      "addr:postcode": "2194",
+      "addr:street": "Park utca",
+      "architect": "Bukovics Gyula",
+      "architect:wikipedia": "hu:Bukovics Gyula",
+      "building": "yes",
+      "castle_type": "palace",
+      "description": "Volt Schossberger-kastély, eklektikus.",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Pálmaház",
+      "name:en": "Palace of Tura (Schossberger)",
+      "ref": "Műemléki azonosító: 7474;törzsszám: 7396",
+      "start_date": "1883",
+      "tourism": "attraction",
+      "url": "http://muemlekem.hu/muemlek/show/7474",
+      "wikidata": "Q1286251",
+      "wikimedia_commons": "Category:Schossberger_Castle",
+      "wikipedia": "hu:Schossberger-kastély (Tura)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 951661689,
+    "center": {
+      "lat": 48.1029592,
+      "lon": 22.0920293
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "material": "soil",
+      "name": "Földvár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 958830482,
+    "center": {
+      "lat": 48.2855577,
+      "lon": 21.4465862
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Szirmay-Waldbott-kastély",
+      "start_date": "1820"
+    }
+  },
+  {
+    "type": "way",
+    "id": 965617205,
+    "center": {
+      "lat": 48.0573869,
+      "lon": 22.5527937
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Luby-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-07-28",
+      "url": "http://turistautak.hu/poi.php?id=99067"
+    }
+  },
+  {
+    "type": "way",
+    "id": 985496902,
+    "center": {
+      "lat": 47.8394316,
+      "lon": 19.9743549
+    },
+    "tags": {
+      "barrier": "wall",
+      "heritage": "3",
+      "historic": "yes",
+      "historic:category": "Középkori vár",
+      "historic:period": "middle-ages",
+      "material": "stone",
+      "ruins": "castle",
+      "start_date": "1250",
+      "wall": "castle_wall"
+    }
+  },
+  {
+    "type": "way",
+    "id": 985496903,
+    "center": {
+      "lat": 47.8397891,
+      "lon": 19.97414
+    },
+    "tags": {
+      "barrier": "wall",
+      "heritage": "3",
+      "historic": "yes",
+      "historic:category": "Középkori vár",
+      "historic:period": "middle-ages",
+      "material": "stone",
+      "ruins": "castle",
+      "start_date": "1250",
+      "wall": "castle_wall"
+    }
+  },
+  {
+    "type": "way",
+    "id": 985496904,
+    "center": {
+      "lat": 47.8397331,
+      "lon": 19.9745105
+    },
+    "tags": {
+      "barrier": "wall",
+      "heritage": "3",
+      "historic": "yes",
+      "historic:category": "Középkori vár",
+      "historic:period": "middle-ages",
+      "material": "stone",
+      "ruins": "castle",
+      "start_date": "1250",
+      "wall": "castle_wall"
+    }
+  },
+  {
+    "type": "way",
+    "id": 997864887,
+    "center": {
+      "lat": 47.3928615,
+      "lon": 21.7316654
+    },
+    "tags": {
+      "addr:city": "Hosszúpályi",
+      "addr:conscriptionnumber": "819",
+      "addr:housenumber": "2",
+      "addr:postcode": "4274",
+      "addr:street": "Debreceni utca",
+      "building": "residential",
+      "historic": "castle",
+      "layer": "1",
+      "name": "Zichy Kastély",
+      "wikidata": "Q128815673"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1000626460,
+    "center": {
+      "lat": 48.2226293,
+      "lon": 20.5085342
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "contact:phone": "+36 48 344 269;+36 20 947 5629",
+      "historic": "castle",
+      "name": "Platthy-kastély",
+      "note": "1752",
+      "source": "turistautak.hu",
+      "source:date": "2011-07-04",
+      "url": "http://turistautak.hu/poi.php?id=14930",
+      "wikidata": "Q1237184",
+      "wikimedia_commons": "Category:Platthy Mansion",
+      "wikipedia": "hu:Platthy-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1001069153,
+    "center": {
+      "lat": 47.9945136,
+      "lon": 22.5117791
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1004647607,
+    "center": {
+      "lat": 46.6143812,
+      "lon": 19.8569902
+    },
+    "tags": {
+      "alt_name": "Endre-kastély",
+      "building": "residential",
+      "castle_type": "manor",
+      "disused": "yes",
+      "historic": "castle",
+      "local_name": "Kastély",
+      "name": "Endre-kúria",
+      "source": "https://pera-graner.blogspot.com/2018/07/az-endre-zsiga-duloben.html"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1005253812,
+    "center": {
+      "lat": 47.8632389,
+      "lon": 19.6428046
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Keglevich-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-15",
+      "url": "http://turistautak.hu/poi.php?id=172740"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1005349644,
+    "center": {
+      "lat": 47.8243704,
+      "lon": 19.5340212
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Teleki-Degenfeld-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-15",
+      "url": "http://turistautak.hu/poi.php?id=172736",
+      "wikidata": "Q140835210",
+      "wikipedia": "hu:Teleki–Degenfeld-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1011251550,
+    "center": {
+      "lat": 47.325082,
+      "lon": 21.7474766
+    },
+    "tags": {
+      "addr:city": "Hosszúpályi",
+      "addr:conscriptionnumber": "0186/71",
+      "addr:postcode": "4274",
+      "addr:suburb": "Messzelátó-Sóstó",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Volt Zichy-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1015511076,
+    "center": {
+      "lat": 48.5001148,
+      "lon": 21.277743
+    },
+    "tags": {
+      "addr:city": "Zsujta",
+      "addr:housenumber": "11",
+      "addr:postcode": "3897",
+      "addr:street": "Fő utca",
+      "building": "yes",
+      "castle_type": "mansion",
+      "historic": "castle",
+      "name": "Nagymáthé István-kúria",
+      "start_date": "1883"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1021945215,
+    "center": {
+      "lat": 47.6061258,
+      "lon": 21.8836885
+    },
+    "tags": {
+      "access": "private",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Reviczky-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1050762837,
+    "center": {
+      "lat": 48.1959022,
+      "lon": 22.424199
+    },
+    "tags": {
+      "building": "ruins",
+      "historic": "castle",
+      "name": "Büdy-várrom"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1056404012,
+    "center": {
+      "lat": 47.8370618,
+      "lon": 20.0390659
+    },
+    "tags": {
+      "alt_name": "Aba Sámuel vára",
+      "ele": "442",
+      "historic": "ruins",
+      "historic:category": "Középkori vár",
+      "historic:period": "middle-ages",
+      "name": "Markazi várrom",
+      "opening_hours": "24/7",
+      "reservation": "no",
+      "ruins": "castle",
+      "tourism": "attraction",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1068771944,
+    "center": {
+      "lat": 47.7722075,
+      "lon": 21.8596219
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "level": "2",
+      "name": "Gencsy-kastély",
+      "url": "http://turistautak.hu/poi.php?id=172921",
+      "wikidata": "Q1009077",
+      "wikimedia_commons": "Category:Gencsy Mansion, Balkány",
+      "wikipedia": "hu:Gencsy-kastély (Balkány)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1078910934,
+    "center": {
+      "lat": 48.5617937,
+      "lon": 20.8378298
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Gedeon-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1083985667,
+    "center": {
+      "lat": 47.5476292,
+      "lon": 22.0247957
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Eördögh-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1096730437,
+    "center": {
+      "lat": 47.9402079,
+      "lon": 22.3970574
+    },
+    "tags": {
+      "addr:city": "Kocsord",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Tisza-kastély",
+      "wikidata": "Q1321464",
+      "wikimedia_commons": "File:Kocsord, Kastély.jpg",
+      "wikipedia": "hu:Tisza-kastély (Kocsord)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1099371761,
+    "center": {
+      "lat": 47.6273994,
+      "lon": 21.9012675
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "contact:email": "guth@nyirerdo.hu",
+      "contact:phone": "+36 52 593 400",
+      "contact:website": "https://nyirerdo.hu/guthi-erdeszet/",
+      "historic": "castle",
+      "name": "Gúthi Erdészet",
+      "office": "forestry"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1120849270,
+    "center": {
+      "lat": 48.1079181,
+      "lon": 19.559187
+    },
+    "tags": {
+      "addr:city": "Szécsény",
+      "addr:housenumber": "2",
+      "addr:postcode": "3170",
+      "addr:street": "Fő út",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Benczúr-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1121542514,
+    "center": {
+      "lat": 48.0596874,
+      "lon": 21.7161283
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Ibrányi-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1126062617,
+    "center": {
+      "lat": 47.7840724,
+      "lon": 19.920262
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Erőss-Bíró-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172638"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1141832678,
+    "center": {
+      "lat": 48.000559,
+      "lon": 20.9158629
+    },
+    "tags": {
+      "alt_name": "Török-kastély",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Melczer-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-07-16",
+      "url": "http://turistautak.hu/poi.php?id=466"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1149945648,
+    "center": {
+      "lat": 47.0223001,
+      "lon": 21.1751999
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Wenckheim-D`Orsay-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2011-04-24",
+      "url": "http://turistautak.hu/poi.php?id=116332"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1163476597,
+    "center": {
+      "lat": 48.3859745,
+      "lon": 21.639191
+    },
+    "tags": {
+      "historic": "ruins",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1166233146,
+    "center": {
+      "lat": 47.5793048,
+      "lon": 21.47752
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Steinfeld-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1172740381,
+    "center": {
+      "lat": 47.1803192,
+      "lon": 20.0179856
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Vigyázó-kastély",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=172756"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1185631542,
+    "center": {
+      "lat": 48.2145241,
+      "lon": 20.6508017
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Miklósváry-kastély",
+      "url": "http://turistautak.hu/poi.php?id=90453",
+      "wikidata": "Q63890987"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1191421767,
+    "center": {
+      "lat": 46.968774,
+      "lon": 21.5977333
+    },
+    "tags": {
+      "addr:city": "Biharugra",
+      "addr:housenumber": "37",
+      "addr:postcode": "5538",
+      "addr:street": "Erzsébet utca",
+      "building": "castle",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Bölönyi-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1201234726,
+    "center": {
+      "lat": 48.0602585,
+      "lon": 21.3166242
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Patai-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172907"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1201587452,
+    "center": {
+      "lat": 48.305669,
+      "lon": 21.1996604
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Halmos kastély",
+      "wikidata": "Q63890966"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1201835210,
+    "center": {
+      "lat": 48.3061778,
+      "lon": 21.2013254
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Bárczay-kastély",
+      "wikidata": "Q62574243"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1213076651,
+    "center": {
+      "lat": 48.0094448,
+      "lon": 19.5013345
+    },
+    "tags": {
+      "building": "mansion",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Balás Barna-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1228018808,
+    "center": {
+      "lat": 47.4979919,
+      "lon": 21.6741612
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Lenz kastély",
+      "old_name": "Megyery-Wolf kastély",
+      "wikidata": "Q28723482",
+      "wikipedia": "hu:Lenz-kastély (Debrecen-Pac)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1230967130,
+    "center": {
+      "lat": 48.2674733,
+      "lon": 21.3566242
+    },
+    "tags": {
+      "addr:city": "Erdőbénye",
+      "addr:housenumber": "12",
+      "addr:postcode": "3932",
+      "addr:street": "Kossuth Lajos utca",
+      "building": "school",
+      "castle_type": "stately",
+      "heritage": "3",
+      "historic": "castle",
+      "name": "Szirmay-kastély",
+      "ref": "10305",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172890"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1231059362,
+    "center": {
+      "lat": 48.2866049,
+      "lon": 21.4447254
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Oremus-kastély",
+      "old_name": "Kurucz-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2011-05-08",
+      "url": "http://turistautak.hu/poi.php?id=97963"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1231893208,
+    "center": {
+      "lat": 48.4037563,
+      "lon": 20.5187015
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Balassa-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172902",
+      "wikidata": "Q789157",
+      "wikipedia": "hu:Balassa-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1235797865,
+    "center": {
+      "lat": 47.8308762,
+      "lon": 20.6913161
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Hoffman-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1236006432,
+    "center": {
+      "lat": 48.3470668,
+      "lon": 22.1186351
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Lónyai-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1253154962,
+    "center": {
+      "lat": 48.2961926,
+      "lon": 20.3512205
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Vay-Serényi-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "url": "http://turistautak.hu/poi.php?id=172888",
+      "wikidata": "Q63891003"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1283591283,
+    "center": {
+      "lat": 47.5918059,
+      "lon": 20.294915
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Dobóczky-kúria",
+      "url:muemlekem": "https://muemlekem.hu/muemlek/show/5742",
+      "url:tuhu": "http://turistautak.hu/poi.php?id=126321",
+      "wikimedia_commons": "Category:Dobóczky-kúria (Heves)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1312493858,
+    "center": {
+      "lat": 48.1513748,
+      "lon": 20.8003478
+    },
+    "tags": {
+      "access": "permissive",
+      "building": "castle",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Szirmay-kastély",
+      "name:en": "Szirmay Castle",
+      "source": "turistautak.hu;local knowledge",
+      "source:date": "2011-06-23",
+      "url": "http://turistautak.hu/poi.php?id=70776",
+      "wikidata": "Q56391429",
+      "wikimedia_commons": "Category:Szirmay Mansion, Szirmabesenyő",
+      "wikipedia": "hu:Szirmay-kastély (Szirmabesenyő)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1320732943,
+    "center": {
+      "lat": 48.1746851,
+      "lon": 22.0971172
+    },
+    "tags": {
+      "building": "museum",
+      "building:colour": "yellow",
+      "building:levels": "1",
+      "historic": "castle",
+      "name": "Czóbel-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2013-05-19",
+      "url": "http://turistautak.hu/poi.php?id=99107"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1320802195,
+    "center": {
+      "lat": 47.8386361,
+      "lon": 20.4162377
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Mocsáry-kastély",
+      "source": "turistautak.hu",
+      "url": "http://turistautak.hu/poi.php?id=126591"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1320802196,
+    "center": {
+      "lat": 47.7658729,
+      "lon": 19.8470928
+    },
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Izsák (Isaak)-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-01",
+      "url": "http://turistautak.hu/poi.php?id=172646"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1320971930,
+    "center": {
+      "lat": 48.0306181,
+      "lon": 21.2419657
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Zathureczky-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-07-16",
+      "url": "http://turistautak.hu/poi.php?id=98024"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1321000733,
+    "center": {
+      "lat": 48.0223633,
+      "lon": 21.5177805
+    },
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Pongrácz-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-07-15",
+      "url": "http://turistautak.hu/poi.php?id=97889"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1355357267,
+    "center": {
+      "lat": 46.4994479,
+      "lon": 21.0277375
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Telbisz-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1364499125,
+    "center": {
+      "lat": 47.4013085,
+      "lon": 19.6164184
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Szirmay-kastély lakótornya"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1365060663,
+    "center": {
+      "lat": 47.0695292,
+      "lon": 19.7548601
+    },
+    "tags": {
+      "building": "yes",
+      "building:levels": "2",
+      "club": "hunting",
+      "historic": "castle",
+      "name": "Szarvas kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1365300169,
+    "center": {
+      "lat": 47.2034683,
+      "lon": 21.3320112
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Des Echerolles-Kruspér kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1368050496,
+    "center": {
+      "lat": 46.9593151,
+      "lon": 20.3397748
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Göthi-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1421218517,
+    "center": {
+      "lat": 47.6008046,
+      "lon": 20.2818835
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Remenyik-kúria",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-03",
+      "start_date": "1840",
+      "url": "http://turistautak.hu/poi.php?id=172866",
+      "wikimedia_commons": "Category:Remenyik-kúria (Heves)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1421667775,
+    "center": {
+      "lat": 46.9598682,
+      "lon": 21.4463097
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Vécsei-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2010-05-16",
+      "url": "http://turistautak.hu/poi.php?id=76155"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1435201741,
+    "center": {
+      "lat": 46.8485826,
+      "lon": 21.2142577
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Kárász-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1456706081,
+    "center": {
+      "lat": 46.5344846,
+      "lon": 20.6270127
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "dun",
+      "historic": "archaeological_site",
+      "name": "kunhalom"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1458131817,
+    "center": {
+      "lat": 47.2343963,
+      "lon": 21.0984547
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Kornis-kastély",
+      "url": "http://turistautak.hu/poi.php?id=108448"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1460535525,
+    "center": {
+      "lat": 47.9043135,
+      "lon": 19.9251973
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "description": "Árpád kori földvár maradványai.",
+      "ele": "359",
+      "fee": "no",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "historic:barrier": "rampart",
+      "historic:civilization": "medieval",
+      "man_made": "embankment",
+      "opening_hours": "24/7",
+      "start_date": "C11",
+      "website": "https://varak.hu/latnivalo/index/202-Gyongyossolymos-Nyesettvar/",
+      "wheelchair": "no",
+      "wikidata": "Q28831576",
+      "wikipedia": "hu:Nyesettvár"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2115273,
+    "center": {
+      "lat": 47.784749,
+      "lon": 19.9321942
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Orczy-kastély",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 6434948,
+    "center": {
+      "lat": 47.981922,
+      "lon": 20.633593
+    },
+    "tags": {
+      "historic": "ruins",
+      "name": "Lélekl-yuk erődítés",
+      "ruins": "castle",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 6525183,
+    "center": {
+      "lat": 47.1875118,
+      "lon": 21.8004466
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Bocskai-vár",
+      "type": "multipolygon",
+      "wikidata": "Q61082634",
+      "wikimedia_commons": "File:Bocskai-várkastély 1.JPG"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 6746815,
+    "center": {
+      "lat": 48.0978765,
+      "lon": 20.6893742
+    },
+    "tags": {
+      "architect": "Cséfalvay Gyula építész (rekonstrukció, 2015)",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Diósgyőri vár",
+      "name:it": "Castello di Diósgyőr",
+      "start_date": "middle_ages",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q647886",
+      "wikimedia_commons": "Category:Diósgyőr Castle",
+      "wikipedia": "hu:Diósgyőri vár"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 6784664,
+    "center": {
+      "lat": 48.344434,
+      "lon": 21.2323321
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "fee": "yes",
+      "historic": "castle",
+      "name": "Boldogkői vár",
+      "name:de": "Burg Boldogkő",
+      "name:en": "Boldogkő Castle",
+      "opening_hours": "Jan-Mar 09:00-17:30; Apr-May,Sep-Oct 09:00-18:00; Jun-Aug 09:00-20:00; Nov-Dec 09:00-16:00",
+      "payment:cash": "yes",
+      "payment:credit_cards": "yes",
+      "payment:debit_cards": "yes",
+      "ruins": "castle",
+      "start_date": "~1280",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q833939",
+      "wikimedia_commons": "Category:Boldogkő Castle",
+      "wikipedia": "hu:Boldogkői vár"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 6860490,
+    "center": {
+      "lat": 48.5428172,
+      "lon": 21.4602855
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "name": "Alsó Vár",
+      "ruins": "castle",
+      "tourism": "attraction",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 9877192,
+    "center": {
+      "lat": 46.6459794,
+      "lon": 21.2859665
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "defensive",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Gyulai vár",
+      "opening_hours": "Tu-Su 10:00-18:00",
+      "tourism": "museum",
+      "type": "multipolygon",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 10036694,
+    "center": {
+      "lat": 47.9404799,
+      "lon": 20.0896591
+    },
+    "tags": {
+      "building": "yes",
+      "description:hu": "Mátraderecskei Kanázs vár rom (GCKAZS)",
+      "historic": "ruins",
+      "name": "Kanázsvár romjai",
+      "ruins": "castle",
+      "source": "survey",
+      "start_date": "C13",
+      "survey:date": "2021-08-22",
+      "type": "multipolygon",
+      "url": "http://turistautak.hu/poi.php?id=20105",
+      "website": "https://geocaching.hu/caches.geo?id=1257"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 12736980,
+    "center": {
+      "lat": 48.0194921,
+      "lon": 20.0973189
+    },
+    "tags": {
+      "addr:city": "Pétervására",
+      "addr:housenumber": "19",
+      "addr:postcode": "3250",
+      "addr:street": "Keglevich út",
+      "architect": "Quadri Kristóf",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "image": "https://d34-a.sdn.cz/d_34/c_img_QM_p/wnqHIA.mpo?fl=res,2200,2200,1",
+      "name": "Keglevich-kastély",
+      "source": "http://turistautak.hu/poi.php?id=172649",
+      "start_date": "1762",
+      "start_date:source": "https://elherdaltorokseg.blog.hu/2017/01/31/keglevich_kastely_petervasara",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13447813,
+    "center": {
+      "lat": 48.1616042,
+      "lon": 21.202579
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Rákóczi-vár",
+      "type": "multipolygon",
+      "wikidata": "Q1297564",
+      "wikimedia_commons": "Category:Szerencs Castle",
+      "wikipedia": "hu:Szerencs vára"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 17642134,
+    "center": {
+      "lat": 46.2529087,
+      "lon": 20.1523296
+    },
+    "tags": {
+      "building": "yes",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Szegedi várrom",
+      "toilets:wheelchair": "no",
+      "type": "multipolygon",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 17984994,
+    "center": {
+      "lat": 46.957967,
+      "lon": 21.0851575
+    },
+    "tags": {
+      "addr:city": "Körösladány",
+      "addr:housenumber": "6/4",
+      "addr:postcode": "5516",
+      "addr:street": "Wenckheim Béla utca",
+      "building": "school",
+      "castle_type": "stately",
+      "description": "A Wenckheim-kastély utolsó lakójával, a nagy tisztelet övezte Gróf Merán Jánossal készült interjú tekinthető meg a youtube videón.",
+      "historic": "castle",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 18124568,
+    "center": {
+      "lat": 48.1192096,
+      "lon": 21.4127266
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "description": "Barokk manzárdtetős kastély épület az 1700 as évekből. Két szabadon álló egyemeletes épület kapuzattal összekötve.",
+      "historic": "castle",
+      "name": "Rákóczi–Dessewffy-kastély",
+      "source": "turistautak.hu",
+      "source:date": "2014-10-04",
+      "start_date": "C18",
+      "type": "multipolygon",
+      "url": "http://turistautak.hu/poi.php?id=172909"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 18124569,
+    "center": {
+      "lat": 48.3157714,
+      "lon": 21.5686613
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Rákóczi-vár",
+      "opening_hours": "Mar-Oct Tu-Su 10:00-18:00; Nov-Feb Tu-Su 10:00-17:00",
+      "phone": "+36 47 511 135",
+      "tourism": "museum",
+      "type": "multipolygon",
+      "wikidata": "Q1013784",
+      "wikimedia_commons": "Category:Sárospatak castle",
+      "wikipedia": "hu:Sárospataki vár"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 18318703,
+    "center": {
+      "lat": 47.9041068,
+      "lon": 20.3798238
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "contact:phone": "+36 36 312 744",
+      "historic": "castle",
+      "leisure": "park",
+      "name": "Egri Vár",
+      "name:en": "Castle of Eger",
+      "name:zh": "埃格尔城堡",
+      "opening_hours": "Tu-Su 10:00-17:00",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "website": "https://www.egrivar.hu/",
+      "wikidata": "Q721728",
+      "wikipedia": "en:Eger Castle"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 19162863,
+    "center": {
+      "lat": 47.9012314,
+      "lon": 20.3737254
+    },
+    "tags": {
+      "addr:city": "Eger",
+      "addr:housenumber": "5",
+      "addr:postcode": "3300",
+      "addr:street": "Széchenyi István utca",
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Érsekudvar",
+      "type": "multipolygon"
+    }
+  }
+]

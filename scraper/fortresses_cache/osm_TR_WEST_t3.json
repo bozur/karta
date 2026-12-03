@@ -1,0 +1,451 @@
+[
+  {
+    "type": "node",
+    "id": 903467204,
+    "lat": 36.423269,
+    "lon": 30.4494454,
+    "tags": {
+      "historic": "ruins",
+      "name": "Ruins",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1904145303,
+    "lat": 36.6182365,
+    "lon": 29.1129732,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Fethiye Kalesi",
+      "name:en": "Castle of Fethiye",
+      "name:it": "Castello di Fethiye",
+      "name:tr": "Fethiye Kalesi",
+      "name:uk": "Фортеця Фетхіє",
+      "wikidata": "Q131902109"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2063865251,
+    "lat": 36.3951807,
+    "lon": 30.4759763,
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4704938326,
+    "lat": 36.7775646,
+    "lon": 30.4473271,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "byzantine",
+      "name": "Çandır Kalesi",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6312687088,
+    "lat": 36.2550209,
+    "lon": 30.4070813,
+    "tags": {
+      "historic": "castle",
+      "name:en": "Melanippe",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6392911387,
+    "lat": 36.1991092,
+    "lon": 29.8870997,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "roman",
+      "name": "Roman Castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6456126790,
+    "lat": 36.1703287,
+    "lon": 29.7329094,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "ancient_roman",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6977531685,
+    "lat": 38.5383564,
+    "lon": 29.0678836,
+    "tags": {
+      "addr:postcode": "64600",
+      "addr:street": "Düzköy, Eşme",
+      "historic": "castle",
+      "name": "Mesotimelos Antik Kenti",
+      "opening_hours": "24/7"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7410863285,
+    "lat": 36.2236808,
+    "lon": 29.9533788,
+    "tags": {
+      "historic": "castle",
+      "name:en": "Ruins"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7413409985,
+    "lat": 36.222786,
+    "lon": 29.9463759,
+    "tags": {
+      "historic": "castle",
+      "name:en": "Andriake Ancient Settlement"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7418938186,
+    "lat": 36.227545,
+    "lon": 29.9060928,
+    "tags": {
+      "historic": "ruins",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8830796817,
+    "lat": 36.1665775,
+    "lon": 29.7270885,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "ancient_roman",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9392171236,
+    "lat": 36.4105578,
+    "lon": 29.184162,
+    "tags": {
+      "historic": "castle",
+      "name": "Sidyma Acropolis"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9766455960,
+    "lat": 37.8760737,
+    "lon": 30.853078,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Eğirdir Kalesi",
+      "wikidata": "Q66686334",
+      "wikimedia_commons": "Category:Eğirdir Castle",
+      "wikipedia": "tr:Eğirdir Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10302113610,
+    "lat": 36.2915768,
+    "lon": 30.4692635,
+    "tags": {
+      "historic": "castle",
+      "name": "Duvarların ve tapınağın kalıntıları",
+      "name:ru": "Руины стен и храма",
+      "name:uk": "Руїни мурів та храму"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10744654405,
+    "lat": 36.3223685,
+    "lon": 30.4469763,
+    "tags": {
+      "historic": "castle",
+      "name:ru": "развалины древнего храма, крепости"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12919003619,
+    "lat": 38.5046509,
+    "lon": 30.4821488,
+    "tags": {
+      "historic": "castle",
+      "name": "Aydin Köyü Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13190451704,
+    "lat": 36.276655,
+    "lon": 30.1169782,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "historic:civilization": "ancient_roman",
+      "inscription": "hilltop watchtower 1st C"
+    }
+  },
+  {
+    "type": "way",
+    "id": 164766139,
+    "center": {
+      "lat": 36.6137735,
+      "lon": 30.4418232
+    },
+    "tags": {
+      "access": "no",
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Gedelme Castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 164766179,
+    "center": {
+      "lat": 36.6138663,
+      "lon": 30.4421457
+    },
+    "tags": {
+      "access": "no",
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 164959099,
+    "center": {
+      "lat": 36.3946359,
+      "lon": 30.4782125
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "genevoise",
+      "name": "Genevoise Castle",
+      "name:tr": "Ceneviz Kalesi",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 170599165,
+    "center": {
+      "lat": 36.5549737,
+      "lon": 29.4182032
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 202065363,
+    "center": {
+      "lat": 36.1912774,
+      "lon": 29.8620514
+    },
+    "tags": {
+      "alt_name": "Crusader's castle",
+      "barrier": "city_wall",
+      "height": "10",
+      "historic": "castle",
+      "name": "Simena Castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 321309346,
+    "center": {
+      "lat": 36.9695138,
+      "lon": 30.8543966
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "citadel",
+      "historic": "archaeological_site",
+      "name": "Acropolis",
+      "name:pl": "Akropol",
+      "name:ru": "Акрополь",
+      "name:tr": "Akropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 724390899,
+    "center": {
+      "lat": 36.6654476,
+      "lon": 30.5601018
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Magic Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 842142165,
+    "center": {
+      "lat": 37.5205932,
+      "lon": 30.8519255
+    },
+    "tags": {
+      "alt_name": "Sığırlı Kalesi",
+      "historic": "castle",
+      "name": "Sığırlık Kalesi",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1027094137,
+    "center": {
+      "lat": 36.39712,
+      "lon": 30.475448
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "layer": "-1",
+      "name": "Castle",
+      "name:tr": "Kale",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1081351248,
+    "center": {
+      "lat": 38.7567267,
+      "lon": 30.531666
+    },
+    "tags": {
+      "area": "yes",
+      "ele": "1242",
+      "historic": "castle",
+      "historic:civilization": "hittite",
+      "name": "Afyonkarahisar Kalesi",
+      "name:ar": "قلعة أفيون قره حصار",
+      "name:en": "Afyonkarahisar Castle",
+      "name:fi": "Afyonkarahisarin linnoitus",
+      "name:fr": "Château d'Afyonkarahisar",
+      "name:ja": "アフィヨンカラヒサール要塞",
+      "name:ko": "아욘카라히사르 요새",
+      "name:ru": "Крепость Афьонкарахисар",
+      "name:uk": "Фортеця Афьонкарахісар",
+      "name:zh": "阿丰卡拉希萨尔要塞",
+      "wikidata": "Q1014726",
+      "wikimedia_commons": "Category:Afyonkarahisar Castle",
+      "wikipedia": "tr:Afyonkarahisar Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1090758386,
+    "center": {
+      "lat": 36.186513,
+      "lon": 29.7642351
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Apollonia Citadel"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1098509748,
+    "center": {
+      "lat": 37.4368483,
+      "lon": 30.9016517
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Şahinkaya Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1104822453,
+    "center": {
+      "lat": 36.2598978,
+      "lon": 29.3252549
+    },
+    "tags": {
+      "historic": "yes",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1132964211,
+    "center": {
+      "lat": 36.880979,
+      "lon": 30.7036217
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1134795765,
+    "center": {
+      "lat": 36.3025695,
+      "lon": 29.9695661
+    },
+    "tags": {
+      "access": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Asar Tepe Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1254291040,
+    "center": {
+      "lat": 36.6179145,
+      "lon": 30.5505582
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  }
+]

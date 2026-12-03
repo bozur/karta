@@ -1,0 +1,6349 @@
+console.log('--- SERVER RESTARTING: V2 LOADED ---');
+const express = require('express');
+const cors = require('cors');
+const morgan = require('morgan');
+const path = require('path');
+const { poolPromise, sql, pool } = require('./db');
+const session = require('express-session');
+const PgSession = require('connect-pg-simple')(session);
+const bcrypt = require('bcryptjs');
+const rateLimit = require('express-rate-limit');
+const multer = require('multer');
+const fs = require('fs');
+const zlib = require('zlib');
+const archiver = require('archiver');
+const FormData = require('form-data');
+const axios = require('axios');
+
+// Dynamic import for file-type (ESM module)
+let FileType;
+(async () => {
+    FileType = await import('file-type');
+})();
+const uploadLimiter = rateLimit({
+    windowMs: 24 * 60 * 60 * 1000, // 24 hours
+    max: 5, // 5 uploads per day
+    message: { error: 'Можете учитати максимално 5 записа дневно.' },
+    standardHeaders: true,
+    legacyHeaders: false,
+});
+
+// Auth Rate Limiter (Login, Register, Forgot Password) - Strict
+const authLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000, // 15 minutes
+    max: 10, // 10 attempts per IP
+    message: { error: 'Превише покушаја. Сачекајте 15 минута.' },
+    standardHeaders: true,
+    legacyHeaders: false,
+});
+
+// General API Rate Limiter (Search, etc.) - Tightened to prevent scraping
+const apiLimiter = rateLimit({
+    windowMs: 60 * 60 * 1000, // 1 hour
+    max: 200, // 200 requests per hour per IP
+    message: { error: 'Превише захтјева. Сачекајте мало.' },
+    standardHeaders: true,
+    legacyHeaders: false,
+});
+
+// Dedicated short-window Rate Limiter for map search
+const searchLimiter = rateLimit({
+    windowMs: 60 * 1000, // 1 minute
+    max: 15, // 15 searches per minute per IP
+    message: { error: 'Превише претрага у кратком времену. Сачекајте минут.' },
+    standardHeaders: true,
+    legacyHeaders: false,
+});
+
+// Search safety limits & lightweight in-memory caches
+const SEARCH_MAX_RESULTS = 10000;
+const SEARCH_CACHE_TTL_MS = 60 * 1000; // 60 seconds
+const SEARCH_CACHE_MAX_ENTRIES = 50;
+const THEME_COUNT_CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
+const searchResultsCache = new Map();
+const themeCountCache = new Map();
+const activeSearchesByIp = new Set();
+
+async function getThemeApprovedCount(poolInstance, temaId) {
+    const key = String(temaId);
+    const cached = themeCountCache.get(key);
+    if (cached && cached.expiresAt > Date.now()) {
+        return cached.count;
+    }
+
+    const countResult = await poolInstance.request().query(`SELECT COUNT(*) AS cnt FROM Table_${key} WHERE stanje = '1'`);
+    const count = parseInt(countResult.recordset[0]?.cnt, 10) || 0;
+    themeCountCache.set(key, { count, expiresAt: Date.now() + THEME_COUNT_CACHE_TTL_MS });
+    return count;
+}
+
+// Bot Protection Helper (Honeypot + CAPTCHA)
+async function validateBotProtection(req) {
+    // 1. Honeypot Check (Hidden field should be empty)
+    if (req.body._hp_check && req.body._hp_check.length > 0) {
+        console.warn(`Bot detected via honeypot from IP ${req.ip}`);
+        return { valid: false, error: "Откривен 'бот' (HP)" };
+    }
+
+    // 2. reCAPTCHA v3 Check (Only if configured)
+    const recaptchaToken = req.body['g-recaptcha-response'];
+    const recaptchaSecret = process.env.RECAPTCHA_SECRET_KEY;
+
+    if (recaptchaSecret && recaptchaToken) {
+        try {
+            const verifyUrl = `https://www.google.com/recaptcha/api/siteverify?secret=${recaptchaSecret}&response=${recaptchaToken}`;
+            const response = await axios.post(verifyUrl);
+            const data = response.data;
+
+            if (!data.success) {
+                // Check if failure is due to domain mismatch or browser error (common in localhost/dev)
+                // Google response: { "success": false, "error-codes": ["domain-mismatch"] } or ["browser-error"]
+                if (data['error-codes'] && (data['error-codes'].includes('domain-mismatch') || data['error-codes'].includes('browser-error'))) {
+                    console.warn(`reCAPTCHA dev/localhost error (${data['error-codes'].join(',')}) - Allowing request from IP ${req.ip}`);
+                    return { valid: true };
+                }
+
+                // Real bot detection failure (score low)
+                if (data.score !== undefined && data.score < 0.5) {
+                    console.warn(`Bot detected via reCAPTCHA (score: ${data.score}) from IP ${req.ip}`);
+                    return { valid: false, error: "Откривен 'бот' (CAPTCHA)" };
+                }
+
+                // Other errors (invalid key, etc) - Fail open or closed?
+                // Let's treat undefined score as suspicious only if success is false AND not domain mismatch?
+                // Actually, if success is false, score is usually undefined.
+                // If success is false and NOT domain mismatch, it might be a bot (invalid token) OR config error.
+                // To be safe against bots, we should block if token is invalid.
+                // But for now, user is blocked. Let's return error if success is false.
+                console.warn(`Bot detected or CAPTCHA error (success: false, codes: ${JSON.stringify(data['error-codes'])}) from IP ${req.ip}`);
+                return { valid: false, error: "Откривен 'бот' (CAPTCHA)" };
+            }
+
+            // Success true, check score
+            if (data.score < 0.5) {
+                console.warn(`Bot detected via reCAPTCHA (score: ${data.score}) from IP ${req.ip}`);
+                return { valid: false, error: "Откривен 'бот' (CAPTCHA)" };
+            }
+        } catch (error) {
+            console.error('reCAPTCHA verification error:', error.message);
+            // Fail open if CAPTCHA service is down? Or fail closed? 
+            // Let's log but allow for now to avoid locking users out if config is wrong
+        }
+    }
+
+    return { valid: true };
+}
+// VirusTotal API configuration
+const VIRUSTOTAL_API_KEY = process.env.VIRUSTOTAL_API_KEY;
+
+// VirusTotal virus scanning function
+async function scanFileWithVirusTotal(filePath) {
+    if (!VIRUSTOTAL_API_KEY) {
+        console.warn('⚠ VirusTotal API key not configured. Files will not be scanned for viruses.');
+        return { isInfected: false, viruses: [] };
+    }
+
+    try {
+        // Step 1: Upload file to VirusTotal
+        const form = new FormData();
+        form.append('file', fs.createReadStream(filePath));
+
+        const uploadResponse = await axios.post(
+            'https://www.virustotal.com/api/v3/files',
+            form,
+            {
+                headers: {
+                    ...form.getHeaders(),
+                    'x-apikey': VIRUSTOTAL_API_KEY
+                },
+                maxContentLength: Infinity,
+                maxBodyLength: Infinity
+            }
+        );
+
+        const analysisId = uploadResponse.data.data.id;
+        console.log(`VirusTotal: File uploaded for analysis (ID: ${analysisId})`);
+
+        // Step 2: Wait for analysis to complete (poll with timeout)
+        const maxAttempts = 12; // 12 attempts * 5 seconds = 60 seconds max
+        let attempts = 0;
+
+        while (attempts < maxAttempts) {
+            await new Promise(resolve => setTimeout(resolve, 5000)); // Wait 5 seconds
+            attempts++;
+
+            try {
+                const analysisResponse = await axios.get(
+                    `https://www.virustotal.com/api/v3/analyses/${analysisId}`,
+                    {
+                        headers: { 'x-apikey': VIRUSTOTAL_API_KEY }
+                    }
+                );
+
+                const status = analysisResponse.data.data.attributes.status;
+
+                if (status === 'completed') {
+                    const stats = analysisResponse.data.data.attributes.stats;
+                    const isInfected = stats.malicious > 0 || stats.suspicious > 0;
+
+                    if (isInfected) {
+                        console.log(`✓ VirusTotal scan complete: INFECTED (${stats.malicious} malicious, ${stats.suspicious} suspicious)`);
+                        return {
+                            isInfected: true,
+                            viruses: [`Detected by ${stats.malicious + stats.suspicious} engines`]
+                        };
+                    } else {
+                        console.log(`✓ VirusTotal scan complete: Clean (${stats.harmless} harmless, ${stats.undetected} undetected)`);
+                        return { isInfected: false, viruses: [] };
+                    }
+                }
+
+                console.log(`VirusTotal: Analysis in progress (attempt ${attempts}/${maxAttempts})...`);
+            } catch (pollError) {
+                console.error('VirusTotal polling error:', pollError.message);
+            }
+        }
+
+        // Timeout - assume clean to avoid blocking uploads
+        console.warn('⚠ VirusTotal scan timeout - proceeding without scan result');
+        return { isInfected: false, viruses: [] };
+
+    } catch (error) {
+        console.error('VirusTotal scan error:', error.response?.data || error.message);
+        // On error, allow upload to proceed (fail open)
+        return { isInfected: false, viruses: [] };
+    }
+}
+
+// Log VirusTotal status on startup
+if (VIRUSTOTAL_API_KEY) {
+    console.log('✓ VirusTotal virus scanning enabled');
+} else {
+    console.warn('⚠ VirusTotal API key not configured. Set VIRUSTOTAL_API_KEY in .env file.');
+}
+// Configure multer for file uploads
+const uploadDir = path.join(__dirname, 'uploads', 'zapisi');
+if (!fs.existsSync(uploadDir)) {
+    fs.mkdirSync(uploadDir, { recursive: true });
+}
+function buildSafeFilename(rawOriginalName, uniqueSuffix, fallbackBase = 'file', maxBaseBytes = 100) {
+    // Multer/busboy decodes multipart filenames as latin1; recover original UTF-8
+    const decoded = Buffer.from(rawOriginalName || '', 'latin1').toString('utf8');
+    const rawExt = path.extname(decoded);
+    const ext = rawExt.toLowerCase().replace(/[^a-z0-9.]/g, '');
+    let base = path.basename(decoded, rawExt)
+        .replace(/[<>:"/\\|?*\x00-\x1F]+/g, '_')
+        .replace(/\s+/g, ' ')
+        .trim();
+
+    // Truncate by UTF-8 byte length so the final filename always stays well under Linux's 255-byte NAME_MAX
+    let truncated = '';
+    let byteLen = 0;
+    for (const ch of base) {
+        const chBytes = Buffer.byteLength(ch, 'utf8');
+        if (byteLen + chBytes > maxBaseBytes) break;
+        truncated += ch;
+        byteLen += chBytes;
+    }
+    truncated = truncated.trim().replace(/\.+$/, '');
+    if (!truncated) truncated = fallbackBase;
+
+    return `${truncated}_${uniqueSuffix}${ext}`;
+}
+
+const storage = multer.diskStorage({
+    destination: function (req, file, cb) { cb(null, uploadDir); },
+    filename: function (req, file, cb) {
+        const uniqueSuffix = Date.now() + '_' + Math.round(Math.random() * 1E9);
+        cb(null, buildSafeFilename(file.originalname, uniqueSuffix, 'zapis', 100));
+    }
+});
+const upload = multer({
+    storage: storage,
+    limits: { fileSize: 10 * 1024 * 1024 }, // 10MB limit
+    fileFilter: function (req, file, cb) {
+        const allowedTypes = /pdf|jpg|jpeg|png/;
+        const extname = allowedTypes.test(path.extname(file.originalname).toLowerCase());
+        const mimetype = allowedTypes.test(file.mimetype);
+        if (extname && mimetype) {
+            return cb(null, true);
+        } else {
+            cb(new Error('Дозвољене врсте записа су: PDF, JPG, PNG'));
+        }
+    }
+});
+const app = express();
+app.disable('x-powered-by');
+app.set('trust proxy', 1); // Trust Render's proxy for secure cookies (set to 2 if adding your own Cloudflare proxy in front of Render)
+const port = process.env.PORT || 3000;
+
+// Apply General API Limiter to data routes to prevent scraping
+app.use('/api/search', searchLimiter, apiLimiter);
+app.use('/api/zapisi', apiLimiter);
+app.use('/api/dogadjaji/search', apiLimiter);
+app.use('/api/misljenja/search', apiLimiter);
+app.use('/api/points', apiLimiter);
+app.use('/api/comments', apiLimiter);
+
+// Domain-restricted CORS (allows karta.srb / punycode, localhost dev, and optional ALLOWED_ORIGINS env var)
+const defaultAllowedOrigins = [
+    'https://xn--80aa2azak.xn--90a3ac',
+    'https://www.xn--80aa2azak.xn--90a3ac',
+    'https://карта.срб',
+    'https://www.карта.срб',
+    `http://localhost:${port}`,
+    `http://127.0.0.1:${port}`,
+    'http://localhost:3000',
+    'http://127.0.0.1:3000'
+];
+const extraAllowedOrigins = (process.env.ALLOWED_ORIGINS || '')
+    .split(',')
+    .map(o => o.trim())
+    .filter(Boolean);
+const allowedOrigins = new Set([...defaultAllowedOrigins, ...extraAllowedOrigins]);
+
+app.use(cors({
+    origin: (origin, callback) => {
+        // Allow same-origin requests without Origin header, server-to-server webhooks, and native mobile apps
+        if (!origin || allowedOrigins.has(origin)) {
+            return callback(null, true);
+        }
+        return callback(new Error('Not allowed by CORS'));
+    },
+    credentials: true
+}));
+app.use(morgan('dev'));
+app.use(express.json());
+app.use(express.urlencoded({ extended: true }));
+
+// Session configuration
+app.use(session({
+    store: new PgSession({
+        pool: pool,
+        tableName: 'session' // Default is "session"
+    }),
+    secret: process.env.SESSION_SECRET || 'secret_key_change_this',
+    resave: false,
+    saveUninitialized: false,
+    cookie: {
+        secure: process.env.NODE_ENV === 'production', // Set to true if using HTTPS
+        maxAge: 24 * 60 * 60 * 1000, // 24 hours (can be extended with remember me)
+        sameSite: 'lax' // Protection against CSRF
+    }
+}));
+
+// Global Authentication Guard for API routes (guests must log in to access data)
+const PUBLIC_API_PATHS = new Set([
+    '/api/health',
+    '/api/resend-webhook',
+    '/api/check-auth',
+    '/api/login',
+    '/api/auth/google',
+    '/api/register',
+    '/api/forgot-password',
+    '/api/logout'
+]);
+
+app.use('/api', (req, res, next) => {
+    const fullPath = '/api' + req.path;
+    if (PUBLIC_API_PATHS.has(fullPath)) {
+        return next();
+    }
+    if (!req.session || !req.session.user) {
+        return res.status(401).json({ error: 'Морате бити пријављени' });
+    }
+    next();
+});
+
+
+
+// ============================================
+// Role & Per-Theme Permission System (Cached)
+// ============================================
+const USER_PERMS_CACHE_TTL_MS = 120 * 1000; // 2 minutes safety TTL; invalidated immediately on admin update
+const userPermissionsCache = new Map();
+let permissionSchemaReadyPromise = null;
+
+function isOwnerValue(val) {
+    return val === 1 || val === '1' || val === true || val === 'vlasnik';
+}
+
+function ensurePermissionSchema(pool) {
+    if (!permissionSchemaReadyPromise) {
+        permissionSchemaReadyPromise = (async () => {
+            await pool.request().query(`
+                CREATE TABLE IF NOT EXISTS korisnik_tema_prava (
+                    korisnik_id INTEGER NOT NULL,
+                    tema_id INTEGER NOT NULL,
+                    nivo VARCHAR(20) NOT NULL CHECK (nivo IN ('direktan_unos', 'urednik')),
+                    PRIMARY KEY (korisnik_id, tema_id)
+                )
+            `);
+            await pool.request().query(`
+                CREATE INDEX IF NOT EXISTS idx_ktp_korisnik ON korisnik_tema_prava (korisnik_id)
+            `);
+            await pool.request().query(`
+                ALTER TABLE dogadjaji ADD COLUMN IF NOT EXISTS odobrio INTEGER
+            `);
+            await pool.request().query(`
+                ALTER TABLE dogadjaji ADD COLUMN IF NOT EXISTS odobrio_vrijeme TIMESTAMP WITH TIME ZONE
+            `);
+            await pool.request().query(`
+                ALTER TABLE zapisi ADD COLUMN IF NOT EXISTS odobrio INTEGER
+            `);
+            await pool.request().query(`
+                ALTER TABLE zapisi ADD COLUMN IF NOT EXISTS odobrio_vrijeme TIMESTAMP WITH TIME ZONE
+            `);
+        })().catch(err => {
+            permissionSchemaReadyPromise = null;
+            throw err;
+        });
+    }
+    return permissionSchemaReadyPromise;
+}
+
+function invalidateUserPermissions(userId) {
+    if (userId !== undefined && userId !== null) {
+        userPermissionsCache.delete(Number(userId));
+    }
+}
+
+async function getUserPermissions(userId, existingPool) {
+    const uid = Number(userId);
+    if (!Number.isInteger(uid) || uid <= 0) {
+        return null;
+    }
+
+    const now = Date.now();
+    const cached = userPermissionsCache.get(uid);
+    if (cached && cached.expiresAt > now) {
+        return cached.perms;
+    }
+
+    const pool = existingPool || await poolPromise;
+    await ensurePermissionSchema(pool);
+
+    const [userRes, pravaRes] = await Promise.all([
+        pool.request()
+            .input('id', sql.Int, uid)
+            .query('SELECT urednik, moze_ucitati, blokiran, zabranjen FROM korisnik WHERE id = @id'),
+        pool.request()
+            .input('id', sql.Int, uid)
+            .query('SELECT tema_id, nivo FROM korisnik_tema_prava WHERE korisnik_id = @id')
+    ]);
+
+    if (userRes.recordset.length === 0) {
+        return null;
+    }
+
+    const row = userRes.recordset[0];
+    const isBlocked = row.blokiran === 1 || row.blokiran === true || row.zabranjen === 1 || row.zabranjen === true;
+    const isOwner = !isBlocked && isOwnerValue(row.urednik);
+    const globalAutoApprove = !isBlocked && (row.moze_ucitati === 1 || row.moze_ucitati === true);
+
+    const editorTemaSet = new Set();
+    const autoApproveTemaSet = new Set();
+
+    if (!isBlocked) {
+        for (const p of (pravaRes.recordset || [])) {
+            const tid = Number(p.tema_id);
+            if (!Number.isInteger(tid)) continue;
+            if (p.nivo === 'urednik') {
+                editorTemaSet.add(tid);
+                autoApproveTemaSet.add(tid);
+            } else if (p.nivo === 'direktan_unos') {
+                autoApproveTemaSet.add(tid);
+            }
+        }
+    }
+
+    const editorTemaIds = Array.from(editorTemaSet);
+    const autoApproveTemaIds = Array.from(autoApproveTemaSet);
+
+    const perms = {
+        userId: uid,
+        isBlocked,
+        isOwner,
+        globalAutoApprove,
+        editorTemaIds,
+        autoApproveTemaIds,
+        canAccessUrednikTab: !isBlocked && (isOwner || editorTemaIds.length > 0),
+        canModerateTema: (temaId) => !isBlocked && (isOwner || editorTemaSet.has(Number(temaId))),
+        canAutoApproveTema: (temaId) => !isBlocked && (isOwner || globalAutoApprove || autoApproveTemaSet.has(Number(temaId))),
+        canAutoApproveDogadjaj: !isBlocked && (isOwner || globalAutoApprove || autoApproveTemaSet.size > 0),
+        canAutoApproveZapis: !isBlocked && (isOwner || globalAutoApprove)
+    };
+
+    userPermissionsCache.set(uid, { perms, expiresAt: now + USER_PERMS_CACHE_TTL_MS });
+    return perms;
+}
+
+async function requireOwner(req, res) {
+    if (!req.session || !req.session.user) {
+        res.status(401).json({ error: 'Морате бити пријављени' });
+        return null;
+    }
+    const perms = await getUserPermissions(req.session.user.id);
+    if (!perms || perms.isBlocked) {
+        res.status(403).json({ error: 'Ваш налог је блокиран' });
+        return null;
+    }
+    if (!perms.isOwner) {
+        res.status(403).json({ error: 'Немате дозволу' });
+        return null;
+    }
+    return perms;
+}
+
+async function requireUrednikAccess(req, res) {
+    if (!req.session || !req.session.user) {
+        res.status(401).json({ error: 'Морате бити пријављени' });
+        return null;
+    }
+    const perms = await getUserPermissions(req.session.user.id);
+    if (!perms || perms.isBlocked) {
+        res.status(403).json({ error: 'Ваш налог је блокиран' });
+        return null;
+    }
+    if (!perms.canAccessUrednikTab) {
+        res.status(403).json({ error: 'Немате дозволу' });
+        return null;
+    }
+    return perms;
+}
+
+// API Routes
+
+// Email helper function using Resend API
+async function sendEmail({ to, subject, html, bcc }) {
+    const apiKey = process.env.RESEND_API_KEY;
+    if (!apiKey) {
+        console.error('RESEND_API_KEY is missing in .env file');
+        throw new Error('API кључ није подешен.');
+    }
+
+    try {
+        const payload = {
+            from: 'Kontakt obrazac <kontakt@xn--80aa2azak.xn--90a3ac>',
+            to: Array.isArray(to) ? to : [to],
+            subject: subject,
+            html: html
+        };
+        if (bcc) {
+            payload.bcc = Array.isArray(bcc) ? bcc : [bcc];
+        }
+
+        const response = await axios.post('https://api.resend.com/emails', payload, {
+            headers: {
+                'Authorization': `Bearer ${apiKey}`,
+                'Content-Type': 'application/json'
+            }
+        });
+        return response.data;
+    } catch (error) {
+        const errorData = error.response ? error.response.data : error.message;
+        console.error('Resend API error details:', JSON.stringify(errorData, null, 2));
+        throw error;
+    }
+}
+
+// Health Check Endpoint
+app.get('/api/health', async (req, res) => {
+    try {
+        const pool = await poolPromise;
+        const result = await pool.query('SELECT 1 as connected');
+        res.json({
+            status: 'ok',
+            database: 'connected',
+            node_env: process.env.NODE_ENV,
+            timestamp: new Date().toISOString()
+        });
+    } catch (err) {
+        res.status(500).json({
+            status: 'error',
+            database: 'disconnected',
+            error: err.message,
+            timestamp: new Date().toISOString()
+        });
+    }
+});
+
+function napraviKontaktIsecak(message) {
+    const ocisceno = String(message || '').replace(/\s+/g, ' ').trim();
+    const prvihDeset = Array.from(ocisceno).slice(0, 10).join('');
+    return prvihDeset + '...';
+}
+
+// GET /api/kontakt/poruke (Public list of latest sent contact messages - minimal metadata only)
+app.get('/api/kontakt/poruke', async (req, res) => {
+    const parsedLimit = parseInt(req.query.limit, 10);
+    const limit = Number.isFinite(parsedLimit) ? Math.min(Math.max(parsedLimit, 1), 20) : 10;
+
+    try {
+        await poolPromise;
+        const [listResult, countResult] = await Promise.all([
+            pool.query(
+                `SELECT id, naslov, isecak, poslato_u
+                 FROM kontakt_poruke
+                 ORDER BY poslato_u DESC, id DESC
+                 LIMIT $1`,
+                [limit]
+            ),
+            pool.query('SELECT COUNT(*)::int AS ukupno FROM kontakt_poruke')
+        ]);
+
+        res.json({
+            poruke: listResult.rows,
+            ukupno: countResult.rows[0] ? countResult.rows[0].ukupno : 0
+        });
+    } catch (error) {
+        console.error('Error fetching kontakt_poruke:', error.message);
+        res.status(500).json({ error: 'Грешка при учитавању листе порука.' });
+    }
+});
+
+// POST /api/kontakt (Contact form submission via Resend)
+app.post('/api/kontakt', async (req, res) => {
+    const { subject, message } = req.body;
+    const cleanSubject = String(subject || '').trim();
+    const cleanMessage = String(message || '').trim();
+
+    if (!cleanSubject || !cleanMessage) {
+        return res.status(400).json({ error: 'Наслов и порука су обавезни.' });
+    }
+
+    const ownerEmail = process.env.OWNER_GMAIL || 'bozur.vujicic@gmail.com';
+    const userEmail = req.session.user ? (req.session.user.email || req.session.user.eposta || 'anonymous@karta.rs') : 'anonymous@karta.rs';
+    const userName = req.session.user ? (req.session.user.username || req.session.user.korisnik || req.session.user.ime || 'Anonymous User') : 'Anonymous User';
+
+    try {
+        const data = await sendEmail({
+            to: ownerEmail,
+            subject: `Kontakt obrazac: ${cleanSubject}`,
+            html: `
+                <p><strong>Od:</strong> ${userName} (${userEmail})</p>
+                <p><strong>Naslov:</strong> ${cleanSubject}</p>
+                <p><strong>Poruka:</strong></p>
+                <p>${cleanMessage.replace(/\n/g, '<br>')}</p>
+            `
+        });
+
+        let poruka = null;
+        try {
+            await poolPromise;
+            const isecak = napraviKontaktIsecak(cleanMessage);
+            const insertResult = await pool.query(
+                `INSERT INTO kontakt_poruke (naslov, isecak)
+                 VALUES ($1, $2)
+                 RETURNING id, naslov, isecak, poslato_u`,
+                [cleanSubject.slice(0, 150), isecak]
+            );
+            poruka = insertResult.rows[0] || null;
+        } catch (dbError) {
+            console.error('Error saving kontakt_poruke entry:', dbError.message);
+        }
+
+        res.json({ success: true, data, poruka });
+    } catch (error) {
+        res.status(500).json({ error: 'Грешка при слању е-поште.' });
+    }
+});
+
+// POST /api/resend-webhook (Handling inbound emails from Resend)
+app.post('/api/resend-webhook', async (req, res) => {
+    console.log('--- Resend Webhook Received ---');
+    console.log('Headers:', JSON.stringify(req.headers, null, 2));
+    console.log('Payload:', JSON.stringify(req.body, null, 2));
+
+    const payload = req.body;
+
+    if (payload.type !== 'email.received') {
+        console.log(`Webhook received: ${payload.type}`);
+        return res.sendStatus(200);
+    }
+
+    const emailData = payload.data;
+    const ownerEmail = process.env.OWNER_GMAIL || 'bozur.vujicic@gmail.com';
+
+    console.log(`Inbound email received from ${emailData.from} to ${emailData.to}`);
+
+    try {
+        // Forward the inbound email to owner's Gmail
+        await sendEmail({
+            to: ownerEmail,
+            subject: `Fwd: [Inbound] ${emailData.subject}`,
+            html: `
+                <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 20px;">
+                    <p><strong>Originalna poruka primljena na:</strong> ${emailData.to}</p>
+                    <p><strong>Od:</strong> ${emailData.from}</p>
+                    <p><strong>Datum:</strong> ${emailData.created_at}</p>
+                </div>
+                ${emailData.html || emailData.text || 'Nema sadržaja.'}
+            `
+        });
+
+        res.sendStatus(200);
+    } catch (error) {
+        console.error('Error forwarding inbound email:', error.message);
+        res.status(500).send('Error forwarding email');
+    }
+});
+
+// GET /api/comments (Modified to support filtering by target)
+app.get('/api/comments', async (req, res) => {
+    const { table, id } = req.query; // table = target_type, id = target_id
+
+    try {
+        const pool = await poolPromise;
+        const userId = req.session.user ? req.session.user.id : 0;
+
+        let query = `
+            SELECT 
+                c.*, 
+                CASE WHEN cu.user_id IS NOT NULL THEN 1 ELSE 0 END AS user_has_upvoted,
+                CASE WHEN cd.user_id IS NOT NULL THEN 1 ELSE 0 END AS user_has_downvoted,
+                k.slika_url AS author_picture_url,
+                k.korisnik,
+                k.eposta,
+                k.ime,
+                k.prezime
+            FROM comments c
+            LEFT JOIN korisnik k ON c.creator = k.id
+            LEFT JOIN comment_upvotes cu ON c.id = cu.comment_id AND cu.user_id = @userId
+            LEFT JOIN comment_downvotes cd ON c.id = cd.comment_id AND cd.user_id = @userId
+        `;
+
+        if (table && id) {
+            query += ` WHERE c.target_type = @target_type AND c.target_id = @target_id`;
+        }
+
+        query += ` ORDER BY c.created ASC`;
+
+        const request = pool.request()
+            .input('userId', sql.Int, userId);
+
+        if (table && id) {
+            request.input('target_type', sql.NVarChar, table)
+                .input('target_id', sql.Int, id);
+        }
+
+        const result = await request.query(query);
+
+        // Process results to handle dynamic fullname/username
+        const processedResults = result.recordset.map(row => {
+            let displayName = row.fullname; // Default to stored fullname
+
+            // Fallback logic for username/email
+            if (row.korisnik) {
+                displayName = row.korisnik;
+            } else if (row.ime) {
+                displayName = row.ime + (row.prezime ? ' ' + row.prezime : '');
+            } else if (row.eposta) {
+                displayName = row.eposta.split('@')[0];
+            }
+
+            return {
+                ...row,
+                fullname: displayName
+            };
+        });
+
+        res.set('Cache-Control', 'no-store');
+        res.json(processedResults);
+    } catch (err) {
+        console.error(err);
+        res.status(500).send(err.message);
+    }
+});
+
+// POST /api/misljenja/search (Browse and filter latest comments across themes and events)
+app.post('/api/misljenja/search', async (req, res) => {
+    try {
+        const { tema, tekst, korisnik, sort, limit, na_moje } = req.body || {};
+        const pool = await poolPromise;
+        const request = pool.request();
+
+        let query = `
+            SELECT
+                c.id,
+                c.parent,
+                c.target_type,
+                c.target_id,
+                c.created,
+                c.content,
+                COALESCE(c.upvote_count, 0) AS upvote_count,
+                COALESCE(c.downvote_count, 0) AS downvote_count,
+                c.fullname,
+                k.korisnik,
+                k.ime,
+                k.prezime,
+                k.eposta,
+                CASE
+                    WHEN c.target_type = 'dogadjaji' THEN 'Догађаји'
+                    ELSE COALESCE(t.naziv, c.target_type)
+                END AS tema_naziv,
+                (SELECT COUNT(*) FROM comments r WHERE r.parent = c.id) AS reply_count
+            FROM comments c
+            LEFT JOIN comments p ON c.parent = p.id
+            LEFT JOIN korisnik k ON c.creator = k.id
+            LEFT JOIN teme t ON CAST(t.id AS VARCHAR) = REPLACE(c.target_type, 'Table_', '')
+        `;
+
+        const conditions = [];
+
+        if (na_moje) {
+            if (!req.session || !req.session.user || !req.session.user.id) {
+                return res.status(401).json({
+                    success: false,
+                    error: 'Морате бити пријављени да бисте видјели мишљења на ваше уносе.'
+                });
+            }
+            conditions.push("((c.parent IS NULL AND c.target_owner_id = @currentUserId) OR (c.parent IS NOT NULL AND p.creator = @currentUserId)) AND c.creator <> @currentUserId");
+            request.input('currentUserId', sql.Int, req.session.user.id);
+        }
+
+        if (tema) {
+            const temaStr = String(tema).trim();
+            if (temaStr === 'dogadjaji') {
+                conditions.push("c.target_type = 'dogadjaji'");
+            } else if (/^\d+$/.test(temaStr)) {
+                conditions.push("(c.target_type = @tema OR c.target_type = @temaTable)");
+                request.input('tema', sql.NVarChar, temaStr);
+                request.input('temaTable', sql.NVarChar, 'Table_' + temaStr);
+            }
+        }
+
+        if (tekst && String(tekst).trim()) {
+            conditions.push("c.content LIKE @tekst");
+            request.input('tekst', sql.NVarChar, `%${String(tekst).trim()}%`);
+        }
+
+        if (korisnik && String(korisnik).trim()) {
+            conditions.push("(COALESCE(k.korisnik, '') LIKE @korisnik OR COALESCE(c.fullname, '') LIKE @korisnik)");
+            request.input('korisnik', sql.NVarChar, `%${String(korisnik).trim()}%`);
+        }
+
+        if (conditions.length > 0) {
+            query += ' WHERE ' + conditions.join(' AND ');
+        }
+
+        switch (sort) {
+            case 'oldest':
+                query += ' ORDER BY c.created ASC, c.id ASC';
+                break;
+            case 'upvotes':
+                query += ' ORDER BY COALESCE(c.upvote_count, 0) DESC, c.created DESC';
+                break;
+            case 'downvotes':
+                query += ' ORDER BY COALESCE(c.downvote_count, 0) DESC, c.created DESC';
+                break;
+            case 'active':
+                query += ' ORDER BY (COALESCE(c.upvote_count, 0) + COALESCE(c.downvote_count, 0)) DESC, c.created DESC';
+                break;
+            case 'newest':
+            default:
+                query += ' ORDER BY c.created DESC, c.id DESC';
+                break;
+        }
+
+        const parsedLimit = parseInt(limit, 10);
+        const safeLimit = (!isNaN(parsedLimit) && parsedLimit > 0 && parsedLimit <= 200) ? parsedLimit : 100;
+        query += ' LIMIT @limit';
+        request.input('limit', sql.Int, safeLimit);
+
+        const result = await request.query(query);
+
+        const results = result.recordset.map(row => {
+            let displayName = row.fullname;
+            if (row.korisnik) {
+                displayName = row.korisnik;
+            } else if (row.ime) {
+                displayName = row.ime + (row.prezime ? ' ' + row.prezime : '');
+            } else if (row.eposta) {
+                displayName = row.eposta.split('@')[0];
+            }
+
+            return {
+                id: row.id,
+                parent: row.parent,
+                target_type: row.target_type,
+                target_id: row.target_id,
+                tema_naziv: row.tema_naziv,
+                created: row.created,
+                content: row.content || '',
+                upvote_count: parseInt(row.upvote_count, 10) || 0,
+                downvote_count: parseInt(row.downvote_count, 10) || 0,
+                reply_count: parseInt(row.reply_count, 10) || 0,
+                author: displayName || 'Непознат'
+            };
+        });
+
+        res.json({
+            success: true,
+            results
+        });
+    } catch (err) {
+        console.error('Error searching misljenja:', err);
+        res.status(500).json({ error: 'Грешка при учитавању мишљења' });
+    }
+});
+
+
+// GET /api/points/:id (Replaces back/test4.asp)
+app.get('/api/points/:id', async (req, res) => {
+    const { id } = req.params;
+    const { table } = req.query;
+
+    // Basic validation for table name to prevent SQL injection
+    if (!/^\d+$/.test(table)) {
+        return res.status(400).json({ error: "Invalid table parameter" });
+    }
+
+    const tableName = `Table_${table}`;
+
+    try {
+        const pool = await poolPromise;
+        const result = await pool.request()
+            .input('uid', sql.Int, id)
+            .query(`select vrsta, podvrsta, razred, vrijeme0, vrijeme1, opis, izvor, tp, tv, dodao_vrijeme, izmjenio_vrijeme, zapis from ${tableName} WHERE id = @uid`);
+
+        if (result.recordset.length === 0) {
+            return res.status(404).json({ error: "Point not found" });
+        }
+
+        const row = result.recordset[0];
+
+        // Fetch zapis naziv if exists
+        let zapisNaziv = null;
+        if (row.zapis) {
+            const zapisResult = await pool.request()
+                .input('zid', sql.Int, row.zapis)
+                .query('SELECT naziv FROM zapisi WHERE id = @zid');
+            if (zapisResult.recordset.length > 0) {
+                zapisNaziv = zapisResult.recordset[0].naziv;
+            }
+        }
+
+        res.json({
+            vrs: row.vrsta,
+            pod: row.podvrsta,
+            raz: row.razred,
+            vri0: row.vrijeme0,
+            vri1: row.vrijeme1,
+            opi: row.opis,
+            izv: row.izvor,
+            prostorno: row.tp,
+            vremenski: row.tv,
+            dodao_vrijeme: row.dodao_vrijeme,
+            izmjenio_vrijeme: row.izmjenio_vrijeme,
+            zapis: row.zapis,
+            zapis_naziv: zapisNaziv
+        });
+    } catch (err) {
+        res.status(500).send(err.message);
+    }
+});
+
+// POST /api/search (Replaces back/test5.asp)
+app.post('/api/search', async (req, res) => {
+    const { tabela, vrsta, podvrsta, razred, prostorno, vremenski, izvor, opis, od, do: doDate } = req.body;
+
+    // Basic validation for table name
+    if (!/^\d+$/.test(tabela)) {
+        return res.status(400).json({ error: "Invalid table parameter" });
+    }
+
+    const tableName = `Table_${tabela}`;
+    const hasRazred = razred !== undefined && razred !== null && String(razred).trim() !== '';
+    const hasVrsta = vrsta !== undefined && vrsta !== null && String(vrsta).trim() !== '';
+
+    const cacheKey = JSON.stringify({
+        tabela: String(tabela),
+        id: req.body.id ? String(req.body.id) : '',
+        vrsta: hasVrsta ? String(vrsta).trim() : '',
+        podvrsta: podvrsta !== undefined && podvrsta !== null ? String(podvrsta).trim() : '',
+        razred: hasRazred ? String(razred).trim() : '',
+        prostorno: prostorno || '',
+        vremenski: vremenski || '',
+        izvor: izvor || '',
+        opis: opis || '',
+        od: od || '',
+        doDate: doDate || ''
+    });
+
+    // Serve identical recent search from short-TTL in-memory cache
+    const cachedEntry = searchResultsCache.get(cacheKey);
+    if (cachedEntry && cachedEntry.expiresAt > Date.now()) {
+        return res.json(cachedEntry.payload);
+    }
+
+    const clientIp = req.ip || req.connection?.remoteAddress || 'unknown';
+    if (activeSearchesByIp.has(clientIp)) {
+        return res.status(429).json({ error: 'Претходна претрага је још у току. Сачекајте тренутак.' });
+    }
+
+    activeSearchesByIp.add(clientIp);
+    try {
+        const pool = await poolPromise;
+
+        // For large themes (> 5000 approved items), require razred or vrsta unless searching by specific id
+        if (!req.body.id && !hasRazred && !hasVrsta) {
+            const approvedCount = await getThemeApprovedCount(pool, tabela);
+            if (approvedCount > SEARCH_MAX_RESULTS) {
+                return res.status(400).json({
+                    error: 'Ова тема има много ставки, укључите разред или врсту ради приказа.'
+                });
+            }
+        }
+
+        const request = pool.request();
+
+        let query = `SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke FROM ${tableName}`;
+        let conditions = [];
+
+        if (req.body.id) {
+            conditions.push("id = @id");
+            request.input('id', sql.Int, req.body.id);
+        }
+
+        if (hasVrsta) {
+            conditions.push("TRIM(vrsta) = @vrsta");
+            request.input('vrsta', sql.NVarChar, String(vrsta).trim());
+        }
+        if (podvrsta !== undefined && podvrsta !== null && String(podvrsta).trim() !== '') {
+            conditions.push("TRIM(podvrsta) = @podvrsta");
+            request.input('podvrsta', sql.NVarChar, String(podvrsta).trim());
+        }
+        if (hasRazred) {
+            conditions.push("TRIM(razred) = @razred");
+            request.input('razred', sql.NVarChar, String(razred).trim());
+        }
+        if (prostorno) {
+            conditions.push("tp LIKE @prostorno");
+            request.input('prostorno', sql.NVarChar, `%${prostorno}%`);
+        }
+        if (vremenski) {
+            conditions.push("tv LIKE @vremenski");
+            request.input('vremenski', sql.NVarChar, `%${vremenski}%`);
+        }
+        if (izvor && izvor !== '-1') {
+            if (izvor === '1') {
+                conditions.push("(zapis IS NOT NULL OR LEN(ISNULL(izvor,'')) > 20)");
+            } else {
+                conditions.push("(zapis IS NULL AND LEN(ISNULL(izvor,'')) <= 20)");
+            }
+        }
+        if (opis) {
+            conditions.push("opis LIKE @opis");
+            request.input('opis', sql.NVarChar, `%${opis}%`);
+        }
+
+        // Filter to only show objects with stanje '1'
+        conditions.push("stanje = '1'");
+
+        if (od) {
+            conditions.push("vrijeme0 >= @od");
+            const odVal = od.length === 16 ? od + ':00' : od;
+            request.input('od', sql.DateTime2, odVal);
+        }
+        if (doDate) {
+            conditions.push("vrijeme1 <= @do");
+            const doVal = doDate.length === 16 ? doDate + ':59' : doDate;
+            request.input('do', sql.DateTime2, doVal);
+        }
+
+        if (conditions.length > 0) {
+            query += " WHERE " + conditions.join(" AND ");
+        }
+
+        query += ` LIMIT ${SEARCH_MAX_RESULTS + 1}`;
+
+        const result = await request.query(query);
+        const truncated = result.recordset.length > SEARCH_MAX_RESULTS;
+        const rows = truncated ? result.recordset.slice(0, SEARCH_MAX_RESULTS) : result.recordset;
+
+        const geojson = {
+            type: "FeatureCollection",
+            truncated: truncated,
+            features: rows.map(row => ({
+                type: "Feature",
+                geometry: {
+                    type: row.tacke0,
+                    coordinates: JSON.parse(row.tacke)
+                },
+                properties: {
+                    id: row.id,
+                    v: row.vrsta,
+                    p: row.podvrsta,
+                    r: row.razred,
+                    v0: row.vrijeme0,
+                    v1: row.vrijeme1
+                }
+            }))
+        };
+
+        // Store in short-TTL LRU-like cache
+        if (searchResultsCache.size >= SEARCH_CACHE_MAX_ENTRIES) {
+            const oldestKey = searchResultsCache.keys().next().value;
+            if (oldestKey !== undefined) searchResultsCache.delete(oldestKey);
+        }
+        searchResultsCache.set(cacheKey, {
+            expiresAt: Date.now() + SEARCH_CACHE_TTL_MS,
+            payload: geojson
+        });
+
+        res.json(geojson);
+
+    } catch (err) {
+        console.error(err);
+        res.status(500).send(err.message);
+    } finally {
+        activeSearchesByIp.delete(clientIp);
+    }
+});
+
+
+// Comment email notification helpers (direct recipient only + 20-min cooldown)
+const COMMENT_EMAIL_COOLDOWN_MS = 20 * 60 * 1000;
+const commentEmailCooldown = new Map();
+
+function escapeEmailHtml(value) {
+    return String(value || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
+async function ensureCommentNotificationSchema() {
+    try {
+        const pool = await poolPromise;
+        await pool.request().query(`
+            ALTER TABLE korisnik ADD COLUMN IF NOT EXISTS obavjestenja_misljenja SMALLINT NOT NULL DEFAULT 1
+        `);
+        await pool.request().query(`
+            ALTER TABLE comments ADD COLUMN IF NOT EXISTS target_owner_id INTEGER
+        `);
+
+        // Backfill target_owner_id for existing top-level comments on dogadjaji
+        await pool.request().query(`
+            UPDATE comments c
+            SET target_owner_id = d.korisnik_id
+            FROM dogadjaji d
+            WHERE c.target_owner_id IS NULL
+              AND c.parent IS NULL
+              AND c.target_type = 'dogadjaji'
+              AND c.target_id = d.id
+              AND d.korisnik_id IS NOT NULL
+        `);
+
+        // Backfill target_owner_id for existing top-level comments on theme items
+        const themesRes = await pool.request().query('SELECT id FROM teme');
+        for (const row of themesRes.recordset) {
+            const temaId = parseInt(row.id, 10);
+            if (!Number.isInteger(temaId)) continue;
+            try {
+                await pool.request().query(`
+                    UPDATE comments c
+                    SET target_owner_id = s.dodao
+                    FROM table_${temaId} s
+                    WHERE c.target_owner_id IS NULL
+                      AND c.parent IS NULL
+                      AND (c.target_type = '${temaId}' OR c.target_type = 'Table_${temaId}')
+                      AND c.target_id = s.id
+                      AND s.dodao IS NOT NULL
+                `);
+            } catch (tableErr) {
+                // Skip if theme table does not exist
+            }
+        }
+        console.log('Comment notification schema ensured');
+    } catch (err) {
+        console.error('Error ensuring comment notification schema:', err);
+    }
+}
+
+async function resolveCommentTargetInfo(pool, table, targetId) {
+    const tableStr = String(table || '').trim();
+    const numericId = parseInt(targetId, 10);
+    if (!Number.isInteger(numericId)) {
+        return { ownerId: null, targetLabel: 'уноса' };
+    }
+
+    if (tableStr === 'dogadjaji') {
+        const res = await pool.request()
+            .input('targetId', sql.Int, numericId)
+            .query('SELECT korisnik_id FROM dogadjaji WHERE id = @targetId');
+        return {
+            ownerId: res.recordset[0]?.korisnik_id || null,
+            targetLabel: 'догађаја'
+        };
+    }
+
+    const temaMatch = tableStr.match(/^(?:Table_)?(\d+)$/i);
+    if (temaMatch) {
+        const temaId = parseInt(temaMatch[1], 10);
+        let ownerId = null;
+        let temaNaziv = '';
+        try {
+            const itemRes = await pool.request()
+                .input('targetId', sql.Int, numericId)
+                .query(`SELECT dodao FROM Table_${temaId} WHERE id = @targetId`);
+            ownerId = itemRes.recordset[0]?.dodao || null;
+        } catch (err) {
+            console.warn(`Could not resolve owner for Table_${temaId} #${numericId}:`, err.message);
+        }
+        try {
+            const temaRes = await pool.request()
+                .input('temaId', sql.Int, temaId)
+                .query('SELECT naziv FROM teme WHERE id = @temaId');
+            temaNaziv = temaRes.recordset[0]?.naziv || '';
+        } catch (err) {
+            // Ignore theme name lookup failure
+        }
+        return {
+            ownerId,
+            targetLabel: temaNaziv ? `теме „${temaNaziv}“` : 'теме'
+        };
+    }
+
+    return { ownerId: null, targetLabel: 'уноса' };
+}
+
+async function sendCommentNotificationEmail({ pool, parent, table, targetId, targetInfo, commenterId, commenterName }) {
+    try {
+        let recipientId = null;
+        let notificationTargetLabel = targetInfo.targetLabel;
+
+        if (parent) {
+            // Reply to an existing comment -> notify ONLY the parent comment author
+            const parentRes = await pool.request()
+                .input('parentId', sql.Int, parent)
+                .query('SELECT creator FROM comments WHERE id = @parentId');
+            recipientId = parentRes.recordset[0]?.creator || null;
+            notificationTargetLabel = 'мишљења';
+        } else {
+            // Top-level comment -> notify ONLY the owner of the theme item or event
+            recipientId = targetInfo.ownerId;
+        }
+
+        if (!recipientId || Number(recipientId) === Number(commenterId)) {
+            return;
+        }
+
+        const cooldownKey = `${recipientId}:${table}:${targetId}:${parent ? 'reply' : 'item'}`;
+        const now = Date.now();
+        const lastSent = commentEmailCooldown.get(cooldownKey);
+        if (lastSent && (now - lastSent) < COMMENT_EMAIL_COOLDOWN_MS) {
+            return;
+        }
+
+        const recipientRes = await pool.request()
+            .input('recipientId', sql.Int, recipientId)
+            .query('SELECT eposta, COALESCE(obavjestenja_misljenja, 1) AS obavjestenja_misljenja FROM korisnik WHERE id = @recipientId');
+
+        const recipient = recipientRes.recordset[0];
+        if (!recipient || !recipient.eposta || Number(recipient.obavjestenja_misljenja) !== 1) {
+            return;
+        }
+
+        commentEmailCooldown.set(cooldownKey, now);
+        // Prune stale cooldown entries occasionally
+        if (commentEmailCooldown.size > 500) {
+            for (const [k, ts] of commentEmailCooldown.entries()) {
+                if (now - ts >= COMMENT_EMAIL_COOLDOWN_MS) commentEmailCooldown.delete(k);
+            }
+        }
+
+        const safeCommenter = escapeEmailHtml(commenterName || 'Корисник');
+        const safeTarget = escapeEmailHtml(notificationTargetLabel);
+
+        await sendEmail({
+            to: recipient.eposta,
+            subject: 'Ново мишљење на ваш унос — karta.srb',
+            html: `
+                <p>Поштовани,</p>
+                <p>Корисник <strong>„${safeCommenter}“</strong> је дао мишљење у вези ${safeTarget} које сте унели на странама <a href="https://karta.srb">karta.srb</a>.</p>
+                <p>Поштујте свачије мишљење и будите благонаклони у опхођењу.</p>
+                <p style="font-size: 12px; color: #666; margin-top: 20px;">
+                    Ова обавјештења можете у сваком тренутку искључити на страни „Корисник“ на <a href="https://karta.srb">karta.srb</a>.
+                </p>
+            `
+        });
+    } catch (err) {
+        console.error('Error sending comment notification email:', err);
+    }
+}
+
+// POST /api/comments (Create new comment)
+app.post('/api/comments', async (req, res) => {
+    const { parent, content, pings, table, id } = req.body;
+
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Morate biti prijavljeni' });
+    }
+
+    const creator = req.session.user.id;
+    const fullname = req.session.user.fullname || req.session.user.ime; // Adjust based on user session structure
+
+    // Fetch fresh profile picture from DB in case it was just updated
+    let profile_picture_url;
+    try {
+        const pool = await poolPromise;
+        const userRes = await pool.request()
+            .input('uid', sql.Int, creator)
+            .query('SELECT slika_url FROM korisnik WHERE id = @uid');
+
+        if (userRes.recordset.length > 0) {
+            profile_picture_url = userRes.recordset[0].slika_url;
+        }
+    } catch (e) {
+        console.error('Error fetching fresh profile pic for comment:', e);
+    }
+
+    if (!profile_picture_url) {
+        profile_picture_url = req.session.user.slika_url || 'https://viima-app.s3.amazonaws.com/media/public/defaults/user-icon.png';
+    }
+
+    const commentPerms = await getUserPermissions(req.session.user.id);
+    if (!commentPerms || commentPerms.isBlocked) {
+        return res.status(403).json({ error: 'Ваш налог је блокиран' });
+    }
+    const created_by_admin = commentPerms.isOwner;
+
+    // Validate target
+    if (!table || !id) {
+        return res.status(400).json({ error: "Missing target parameters" });
+    }
+
+    try {
+        const pool = await poolPromise;
+        const targetInfo = await resolveCommentTargetInfo(pool, table, id);
+
+        const result = await pool.request()
+            .input('parent', sql.Int, parent)
+            .input('target_type', sql.NVarChar, table)
+            .input('target_id', sql.Int, id)
+            .input('target_owner_id', sql.Int, targetInfo.ownerId)
+            .input('content', sql.NVarChar, content)
+            .input('creator', sql.Int, creator)
+            .input('fullname', sql.NVarChar, fullname)
+            .input('profile_picture_url', sql.NVarChar, profile_picture_url)
+            .input('created_by_admin', sql.Bit, created_by_admin)
+            .query(`
+                INSERT INTO comments (parent, target_type, target_id, target_owner_id, created, modified, content, creator, fullname, profile_picture_url, created_by_admin, upvote_count, is_new)
+                VALUES (@parent, @target_type, @target_id, @target_owner_id, CURRENT_TIMESTAMP, CURRENT_TIMESTAMP, @content, @creator, @fullname, @profile_picture_url, @created_by_admin, 0, true)
+                RETURNING *
+            `);
+
+        // Add 'user_has_upvoted' = false for the response since the creator hasn't upvoted yet
+        const newComment = result.recordset[0];
+        newComment.user_has_upvoted = false;
+        newComment.user_has_downvoted = false;
+        newComment.created_by_current_user = true;
+
+        // Apply fallback logic for session user fields (since INSERTED.* only has stored comment fields)
+        newComment.korisnik = req.session.user.korisnik;
+        newComment.eposta = req.session.user.eposta;
+        newComment.ime = req.session.user.ime;
+        newComment.prezime = req.session.user.prezime;
+
+        newComment.fullname = newComment.korisnik || (newComment.ime ? (newComment.ime + (newComment.prezime ? ' ' + newComment.prezime : '')) : (newComment.eposta ? newComment.eposta.split('@')[0] : (newComment.fullname || 'Anonymous')));
+
+        res.json(newComment);
+
+        // Send email notification asynchronously without delaying the API response
+        sendCommentNotificationEmail({
+            pool,
+            parent,
+            table,
+            targetId: id,
+            targetInfo,
+            commenterId: creator,
+            commenterName: newComment.fullname
+        });
+    } catch (err) {
+        console.error(err);
+        res.status(500).send(err.message);
+    }
+});
+
+// PUT /api/comments/:id (Update comment)
+app.put('/api/comments/:id', async (req, res) => {
+    const { id } = req.params;
+    const { content } = req.body;
+
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Morate biti prijavljeni' });
+    }
+
+    try {
+        const pool = await poolPromise;
+
+        // Verifikacija da je korisnik vlasnik komentara
+        const check = await pool.request()
+            .input('id', sql.Int, id)
+            .query('SELECT creator FROM comments WHERE id = @id');
+
+        if (check.recordset.length === 0) return res.status(404).json({ error: "Comment not found" });
+        if (check.recordset[0].creator !== req.session.user.id && !req.session.user.admin) {
+            return res.status(403).json({ error: "Not authorized" });
+        }
+
+        const result = await pool.request()
+            .input('id', sql.Int, id)
+            .input('content', sql.NVarChar, content)
+            .query(`
+                UPDATE comments
+                SET content = @content, modified = GETUTCDATE()
+                OUTPUT INSERTED.*
+                WHERE id = @id
+            `);
+
+        res.json(result.recordset[0]);
+    } catch (err) {
+        console.error(err);
+        res.status(500).send(err.message);
+    }
+});
+
+// DELETE /api/comments/:id (Delete comment RECURSIVELY)
+app.delete('/api/comments/:id', async (req, res) => {
+    const { id } = req.params;
+
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Morate biti prijavljeni' });
+    }
+
+    try {
+        const pool = await poolPromise;
+
+        // Verifikacija da je korisnik vlasnik komentara ILI admin
+        const check = await pool.request()
+            .input('id', sql.Int, id)
+            .query('SELECT creator FROM comments WHERE id = @id');
+
+        if (check.recordset.length === 0) return res.status(404).json({ error: "Comment not found" });
+
+        const commentPerms = await getUserPermissions(req.session.user.id, pool);
+        if (!commentPerms || commentPerms.isBlocked) {
+            return res.status(403).json({ error: 'Ваш налог је блокиран' });
+        }
+
+        const isOwner = check.recordset[0].creator === req.session.user.id;
+        const isAdmin = commentPerms.isOwner;
+
+        if (!isOwner && !isAdmin) {
+            return res.status(403).json({ error: "Not authorized" });
+        }
+
+        // Recursive delete using CTE
+        // 1. Find all descendant IDs
+        // 2. Delete upvotes for all those IDs
+        // 3. Delete the comments
+
+        await pool.request()
+            .input('rootId', sql.Int, id)
+            .query(`
+                WITH RECURSIVE descendants AS (
+                    SELECT id FROM comments WHERE id = @rootId
+                    UNION ALL
+                    SELECT c.id FROM comments c
+                    INNER JOIN descendants d ON c.parent = d.id
+                )
+                DELETE FROM comment_upvotes WHERE comment_id IN (SELECT id FROM descendants);
+            `);
+
+        await pool.request()
+            .input('rootId', sql.Int, id)
+            .query(`
+                WITH RECURSIVE descendants AS (
+                    SELECT id FROM comments WHERE id = @rootId
+                    UNION ALL
+                    SELECT c.id FROM comments c
+                    INNER JOIN descendants d ON c.parent = d.id
+                )
+                DELETE FROM comment_downvotes WHERE comment_id IN (SELECT id FROM descendants);
+            `);
+
+        await pool.request()
+            .input('rootId', sql.Int, id)
+            .query(`
+                WITH RECURSIVE descendants AS (
+                    SELECT id FROM comments WHERE id = @rootId
+                    UNION ALL
+                    SELECT c.id FROM comments c
+                    INNER JOIN descendants d ON c.parent = d.id
+                )
+                DELETE FROM comments WHERE id IN (SELECT id FROM descendants);
+            `);
+
+        res.sendStatus(200);
+    } catch (err) {
+        console.error(err);
+        res.status(500).send(err.message);
+    }
+});
+
+// POST /api/comments/:id/upvote (Upvote comment)
+app.post('/api/comments/:id/upvote', async (req, res) => {
+    const { id } = req.params;
+
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Morate biti prijavljeni' });
+    }
+
+    const userId = req.session.user.id;
+
+    try {
+        const pool = await poolPromise;
+
+        const commentExists = await pool.request()
+            .input('cid', sql.Int, id)
+            .query('SELECT id FROM comments WHERE id = @cid');
+        if (commentExists.recordset.length === 0) {
+            return res.status(404).json({ error: 'Comment not found' });
+        }
+
+        // Check current state
+        const upvoteCheck = await pool.request()
+            .input('cid', sql.Int, id)
+            .input('uid', sql.Int, userId)
+            .query('SELECT id FROM comment_upvotes WHERE comment_id = @cid AND user_id = @uid');
+        const hasUpvoted = upvoteCheck.recordset.length > 0;
+
+        const downvoteCheck = await pool.request()
+            .input('cid', sql.Int, id)
+            .input('uid', sql.Int, userId)
+            .query('SELECT id FROM comment_downvotes WHERE comment_id = @cid AND user_id = @uid');
+        const hasDownvoted = downvoteCheck.recordset.length > 0;
+
+        const transaction = new sql.Transaction(pool);
+        await transaction.begin();
+        const request = new sql.Request(transaction);
+
+        try {
+            // If already upvoted, remove upvote (toggle off)
+            if (hasUpvoted) {
+                await request.query(`
+                    DELETE FROM comment_upvotes WHERE comment_id = ${id} AND user_id = ${userId};
+                    UPDATE comments SET upvote_count = GREATEST(COALESCE(upvote_count, 0) - 1, 0) WHERE id = ${id};
+               `);
+            } else {
+                // If downvoted, remove downvote first
+                if (hasDownvoted) {
+                    await request.query(`
+                        DELETE FROM comment_downvotes WHERE comment_id = ${id} AND user_id = ${userId};
+                        UPDATE comments SET downvote_count = GREATEST(COALESCE(downvote_count, 0) - 1, 0) WHERE id = ${id};
+                    `);
+                }
+                // Add upvote
+                await request.query(`
+                    INSERT INTO comment_upvotes (comment_id, user_id) VALUES (${id}, ${userId});
+                    UPDATE comments SET upvote_count = COALESCE(upvote_count, 0) + 1 WHERE id = ${id};
+               `);
+            }
+
+            await transaction.commit();
+        } catch (err) {
+            await transaction.rollback();
+            throw err;
+        }
+
+        // Return updated comment state
+        const result = await pool.request()
+            .input('id', sql.Int, id)
+            .input('userId', sql.Int, userId) // Use param here safe
+            .query(`
+                SELECT c.*, 
+                CASE WHEN cu.user_id IS NOT NULL THEN 1 ELSE 0 END AS user_has_upvoted,
+                CASE WHEN cd.user_id IS NOT NULL THEN 1 ELSE 0 END AS user_has_downvoted,
+                k.slika_url AS author_picture_url, k.korisnik, k.eposta, k.ime, k.prezime
+                FROM comments c
+                LEFT JOIN korisnik k ON c.creator = k.id
+                LEFT JOIN comment_upvotes cu ON c.id = cu.comment_id AND cu.user_id = @userId
+                LEFT JOIN comment_downvotes cd ON c.id = cd.comment_id AND cd.user_id = @userId
+                WHERE c.id = @id
+             `);
+
+        const updatedComment = result.recordset[0];
+        // Ensure boolean conversion if driver doesn't do it (it returns 1/0 for calculated fields sometimes)
+        updatedComment.user_has_upvoted = !!updatedComment.user_has_upvoted;
+        updatedComment.user_has_downvoted = !!updatedComment.user_has_downvoted;
+
+        // Apply dynamic display name (fallback logic)
+        updatedComment.fullname = updatedComment.korisnik || (updatedComment.ime ? (updatedComment.ime + (updatedComment.prezime ? ' ' + updatedComment.prezime : '')) : (updatedComment.eposta ? updatedComment.eposta.split('@')[0] : updatedComment.fullname));
+
+        res.json(updatedComment);
+    } catch (err) {
+        console.error(err);
+        res.status(500).send(err.message);
+    }
+});
+
+// POST /api/comments/:id/downvote (Downvote comment)
+app.post('/api/comments/:id/downvote', async (req, res) => {
+    const { id } = req.params;
+
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Morate biti prijavljeni' });
+    }
+
+    const userId = req.session.user.id;
+
+    try {
+        const pool = await poolPromise;
+
+        const commentExists = await pool.request()
+            .input('cid', sql.Int, id)
+            .query('SELECT id FROM comments WHERE id = @cid');
+        if (commentExists.recordset.length === 0) {
+            return res.status(404).json({ error: 'Comment not found' });
+        }
+
+        const upvoteCheck = await pool.request()
+            .input('cid', sql.Int, id)
+            .input('uid', sql.Int, userId)
+            .query('SELECT id FROM comment_upvotes WHERE comment_id = @cid AND user_id = @uid');
+        const hasUpvoted = upvoteCheck.recordset.length > 0;
+
+        const downvoteCheck = await pool.request()
+            .input('cid', sql.Int, id)
+            .input('uid', sql.Int, userId)
+            .query('SELECT id FROM comment_downvotes WHERE comment_id = @cid AND user_id = @uid');
+        const hasDownvoted = downvoteCheck.recordset.length > 0;
+
+        const transaction = new sql.Transaction(pool);
+        await transaction.begin();
+        const request = new sql.Request(transaction);
+
+        try {
+            if (hasDownvoted) {
+                // Toggle off
+                await request.query(`
+                    DELETE FROM comment_downvotes WHERE comment_id = ${id} AND user_id = ${userId};
+                    UPDATE comments SET downvote_count = GREATEST(COALESCE(downvote_count, 0) - 1, 0) WHERE id = ${id};
+               `);
+            } else {
+                if (hasUpvoted) {
+                    await request.query(`
+                        DELETE FROM comment_upvotes WHERE comment_id = ${id} AND user_id = ${userId};
+                        UPDATE comments SET upvote_count = GREATEST(COALESCE(upvote_count, 0) - 1, 0) WHERE id = ${id};
+                    `);
+                }
+                await request.query(`
+                    INSERT INTO comment_downvotes (comment_id, user_id) VALUES (${id}, ${userId});
+                    UPDATE comments SET downvote_count = COALESCE(downvote_count, 0) + 1 WHERE id = ${id};
+               `);
+            }
+            await transaction.commit();
+        } catch (err) {
+            await transaction.rollback();
+            throw err;
+        }
+
+        const result = await pool.request()
+            .input('id', sql.Int, id)
+            .input('userId', sql.Int, userId) // Use param here safe
+            .query(`
+                SELECT c.*, 
+                CASE WHEN cu.user_id IS NOT NULL THEN 1 ELSE 0 END AS user_has_upvoted,
+                CASE WHEN cd.user_id IS NOT NULL THEN 1 ELSE 0 END AS user_has_downvoted,
+                k.slika_url AS author_picture_url, k.korisnik, k.eposta, k.ime, k.prezime
+                FROM comments c
+                LEFT JOIN korisnik k ON c.creator = k.id
+                LEFT JOIN comment_upvotes cu ON c.id = cu.comment_id AND cu.user_id = @userId
+                LEFT JOIN comment_downvotes cd ON c.id = cd.comment_id AND cd.user_id = @userId
+                WHERE c.id = @id
+             `);
+
+        const updatedComment = result.recordset[0];
+        updatedComment.user_has_upvoted = !!updatedComment.user_has_upvoted;
+        updatedComment.user_has_downvoted = !!updatedComment.user_has_downvoted;
+
+        // Apply dynamic display name (fallback logic)
+        updatedComment.fullname = updatedComment.korisnik || (updatedComment.ime ? (updatedComment.ime + (updatedComment.prezime ? ' ' + updatedComment.prezime : '')) : (updatedComment.eposta ? updatedComment.eposta.split('@')[0] : updatedComment.fullname));
+
+        res.json(updatedComment);
+
+    } catch (err) {
+        console.error(err);
+        res.status(500).send(err.message);
+    }
+});
+
+// ============================================
+// Zapisi (File Records) API Routes
+// ============================================
+// GET /api/v2/themes
+app.get('/api/v2/themes', async (req, res) => {
+    try {
+        const pool = await poolPromise;
+        const result = await pool.request().query('SELECT id, naziv, opis, zakljucano, COALESCE(vaznost, 0) AS vaznost, COALESCE(aktuelnost, 0) AS aktuelnost FROM teme ORDER BY id');
+        console.log('Themes fetched:', result.recordset);
+        res.json({ themes: result.recordset });
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+});
+
+// GET /api/v2/theme-options/:tema_id
+app.get('/api/v2/theme-options/:tema_id', async (req, res) => {
+    try {
+        const { tema_id } = req.params;
+
+        // Validate tema_id is a number
+        if (!/^\d+$/.test(tema_id)) {
+            return res.status(400).json({ error: 'Invalid tema_id parameter' });
+        }
+
+        const pool = await poolPromise;
+
+        // Verify tema exists
+        const temaCheck = await pool.request()
+            .input('tema_id', sql.Int, tema_id)
+            .query('SELECT id FROM teme WHERE id = @tema_id');
+
+        if (temaCheck.recordset.length === 0) {
+            return res.status(404).json({ error: 'Theme not found' });
+        }
+
+        // Fetch all options for this theme
+        const result = await pool.request()
+            .input('tema_id', sql.Int, tema_id)
+            .query('SELECT tip, redosled, vrednost FROM teme_opcije WHERE tema_id = @tema_id ORDER BY tip, redosled');
+
+        // Group options by type
+        const options = {
+            razred: [],
+            vrsta: [],
+            podvrsta: []
+        };
+
+        result.recordset.forEach(row => {
+            if (options[row.tip]) {
+                options[row.tip].push(row.vrednost);
+            }
+        });
+
+        let requiresCriteria = false;
+        try {
+            const approvedCount = await getThemeApprovedCount(pool, tema_id);
+            requiresCriteria = approvedCount > SEARCH_MAX_RESULTS;
+        } catch (countErr) {
+            console.warn(`Could not count rows for Table_${tema_id}:`, countErr.message);
+        }
+
+        console.log(`Theme options fetched for tema_id ${tema_id}:`, options);
+        res.json({ options, requiresCriteria });
+
+    } catch (err) {
+        console.error('Error fetching theme options:', err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+});
+
+// POST /api/teme/insert (Insert new theme data)
+app.post('/api/teme/insert', async (req, res) => {
+    try {
+        // 1. Authenticate
+        if (!req.session.user) {
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+
+        const { temaId, rows } = req.body;
+        const userId = req.session.user.id;
+
+        if (!temaId || !rows || !Array.isArray(rows) || rows.length === 0) {
+            return res.status(400).json({ error: 'Неисправни подаци' });
+        }
+
+        const tableName = `Table_${temaId}`;
+        // Basic SQL injection protection for table name
+        if (!/^\d+$/.test(temaId)) {
+            return res.status(400).json({ error: "Invalid theme ID" });
+        }
+
+        const pool = await poolPromise;
+
+        // Check if theme is locked
+        const lockCheck = await pool.request()
+            .input('temaId', sql.Int, temaId)
+            .query('SELECT zakljucano FROM teme WHERE id = @temaId');
+
+        if (lockCheck.recordset.length > 0 && (lockCheck.recordset[0].zakljucano === 1 || lockCheck.recordset[0].zakljucano === true)) {
+            return res.status(403).json({ error: 'Тема је тренутно закључана!' });
+        }
+
+        // Fetch cached user permissions (includes blocked check and per-theme/global auto-approve)
+        const perms = await getUserPermissions(userId, pool);
+        if (!perms || perms.isBlocked) {
+            return res.status(403).json({ error: 'Ваш налог је блокиран' });
+        }
+
+        const mozeUcitati = perms.canAutoApproveTema(temaId);
+        const stanje = mozeUcitati ? '1' : '0';
+        const message = mozeUcitati ? 'подаци су учитани' : 'подаци чекају на одобрење';
+
+        // Loop through rows and insert
+        for (const row of rows) {
+            const request = pool.request();
+            // ... (rest of the logic inside loop remains same except the query)
+            // Need to repeat some logic because I'm replacing a block
+
+            // Logic for tp and tv (1 if "одређено", 0 if "неодређено")
+            const tp = row.dp === 'одређено' ? '1' : (row.prostorno === 'одређено' ? '1' : '0'); // Field name is prostorno in frontend
+            const tv = row.vremenski === 'одређено' ? '1' : '0';
+
+            // Logic for kraj (if empty, use pocetak)
+            let pocetak = row.pocetak;
+            let kraj = row.kraj;
+            if (!kraj) kraj = pocetak;
+
+            // Ensure proper datetime format (append :00 if missing seconds)
+            if (pocetak && pocetak.length === 16) pocetak += ':00';
+            if (kraj && kraj.length === 16) kraj += ':00';
+
+            // Coordinates Conversion (GeoJSON -> WKT)
+            let wkt = null;
+
+            let coords = null;
+            let type = null;
+
+            if (row.geometry) {
+                const geo = row.geometry;
+                type = geo.type.toUpperCase();
+                coords = geo.coordinates;
+
+                if (type === 'POINT') {
+                    // Coordinates: [lng, lat]
+                    wkt = `POINT (${coords[0]} ${coords[1]})`;
+                } else if (type === 'LINESTRING') {
+                    // Coordinates: [[lng, lat], [lng, lat], ...]
+                    const points = coords.map(c => `${c[0]} ${c[1]}`).join(', ');
+                    wkt = `LINESTRING (${points})`;
+                } else if (type === 'POLYGON') {
+                    // Coordinates: [[[lng, lat], ...]] (Leaflet usually nests polygons)
+                    // WKT expects closed ring (first point == last point)
+                    // Leaflet might not close it, but SQL often requires it.
+                    // Let's assume input is simple polygon
+                    let ring = coords[0];
+                    // Check if closed
+                    const first = ring[0];
+                    const last = ring[ring.length - 1];
+                    if (first[0] !== last[0] || first[1] !== last[1]) {
+                        ring.push(first);
+                    }
+                    const points = ring.map(c => `${c[0]} ${c[1]}`).join(', ');
+                    wkt = `POLYGON ((${points}))`;
+                }
+            }
+
+            if (!wkt) {
+                // If geometry is required this should be an error, but let's continue or skip
+                continue;
+            }
+
+            request.input('vrsta', sql.NVarChar, row.vrsta || null);
+            request.input('podvrsta', sql.NVarChar, row.podvrsta || null);
+            request.input('razred', sql.NVarChar, row.razred);
+            request.input('tp', sql.NVarChar, tp);
+            request.input('vrijeme0', sql.DateTime2, pocetak);
+            request.input('vrijeme1', sql.DateTime2, kraj);
+            request.input('tv', sql.NVarChar, tv);
+            request.input('opis', sql.NVarChar, row.opis);
+            request.input('izvor', sql.NVarChar, row.izvor || null);
+            request.input('dodao', sql.Int, userId);
+            request.input('zapis', sql.Int, row.zapis ? parseInt(row.zapis) : null);
+            // stanje defaults to '0'
+
+            request.input('stanje', sql.NVarChar, stanje);
+            request.input('odobrio', sql.Int, mozeUcitati ? userId : null);
+            request.input('tacke', sql.NVarChar, JSON.stringify(coords));
+            request.input('tacke0', sql.NVarChar, type === 'POINT' ? 'Point' : (type === 'LINESTRING' ? 'LineString' : 'Polygon'));
+
+            // Note: We use query with specific parameter for WKT injection
+            const query = `
+                INSERT INTO ${tableName} 
+                (vrsta, podvrsta, razred, prostorno, tp, vrijeme0, vrijeme1, tv, opis, izvor, dodao, dodao_vrijeme, odobrio, odobrio_vrijeme, zapis, stanje, tacke, tacke0)
+                VALUES 
+                (@vrsta, @podvrsta, @razred, ST_GeomFromText('${wkt}', 4326), @tp, @vrijeme0, @vrijeme1, @tv, @opis, @izvor, @dodao, GETUTCDATE(), @odobrio, ${mozeUcitati ? 'GETUTCDATE()' : 'NULL'}, @zapis, @stanje, @tacke, @tacke0)
+            `;
+            await request.query(query);
+        }
+
+        // Update user counter for stavki
+        await pool.request()
+            .input('userId', sql.Int, userId)
+            .input('count', sql.Int, rows.length)
+            .query('UPDATE korisnik SET brojac_stavki = ISNULL(brojac_stavki, 0) + @count WHERE id = @userId');
+
+        res.json({ success: true, message: message });
+
+    } catch (err) {
+        console.error('Error in teme insert:', err);
+        res.status(500).json({ error: 'Грешка при упису података: ' + err.message });
+    }
+});
+
+// PUT /api/urednik/stavke/:tabela/:id (Update theme record)
+app.put('/api/urednik/stavke/:tabela/:id', async (req, res) => {
+    try {
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
+
+        const { tabela, id } = req.params;
+        const { vrsta, podvrsta, razred, prostorno, vremenski, vrijeme0, vrijeme1, opis, izvor, zapis } = req.body;
+        const userId = req.session.user.id;
+
+        if (!/^\d+$/.test(tabela) || !/^\d+$/.test(id)) {
+            return res.status(400).json({ error: "Invalid parameters" });
+        }
+
+        if (!perms.canModerateTema(tabela)) {
+            return res.status(403).json({ error: 'Немате дозволу за ову тему' });
+        }
+
+        const tableName = `Table_${tabela}`;
+        const pool = await poolPromise;
+
+        // Logic for tp and tv
+        const tp = prostorno === '1' || prostorno === 'одређено' ? '1' : '0';
+        const tv = vremenski === '1' || vremenski === 'одређено' ? '1' : '0';
+
+        let v0 = vrijeme0;
+        let v1 = vrijeme1 || v0;
+
+        if (v0 && v0.length === 16) v0 += ':00';
+        if (v1 && v1.length === 16) v1 += ':00';
+
+        await pool.request()
+            .input('vrsta', sql.NVarChar, vrsta || null)
+            .input('podvrsta', sql.NVarChar, podvrsta || null)
+            .input('razred', sql.NVarChar, razred || null)
+            .input('tp', sql.NVarChar, tp)
+            .input('v0', sql.DateTime2, v0)
+            .input('v1', sql.DateTime2, v1)
+            .input('tv', sql.NVarChar, tv)
+            .input('opis', sql.NVarChar, opis)
+            .input('izvor', sql.NVarChar, izvor || null)
+            .input('zapis', sql.Int, zapis ? parseInt(zapis) : null)
+            .input('userId', sql.Int, userId)
+            .input('id', sql.Int, id)
+            .query(`
+                UPDATE ${tableName}
+                SET vrsta = @vrsta, podvrsta = @podvrsta, razred = @razred,
+                    tp = @tp, vrijeme0 = @v0, vrijeme1 = @v1, tv = @tv,
+                    opis = @opis, izvor = @izvor, zapis = @zapis,
+                    izmjenio = @userId, izmjenio_vrijeme = GETUTCDATE()
+                WHERE ID = @id
+            `);
+
+        res.json({ success: true, message: 'Подаци успјешно измијењени' });
+    } catch (err) {
+        console.error('Error updating record:', err);
+        res.status(500).json({ error: 'Грешка при измјени података' });
+    }
+});
+
+// DELETE /api/urednik/stavke/:tabela/:id (Delete theme record)
+app.delete('/api/urednik/stavke/:tabela/:id', async (req, res) => {
+    try {
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
+
+        const { tabela, id } = req.params;
+
+        if (!/^\d+$/.test(tabela) || !/^\d+$/.test(id)) {
+            return res.status(400).json({ error: "Invalid parameters" });
+        }
+
+        if (!perms.canModerateTema(tabela)) {
+            return res.status(403).json({ error: 'Немате дозволу за ову тему' });
+        }
+
+        const tableName = `Table_${tabela}`;
+        const pool = await poolPromise;
+
+        await pool.request()
+            .input('id', sql.Int, id)
+            .query(`DELETE FROM ${tableName} WHERE ID = @id`);
+
+        res.json({ success: true, message: 'Податак успјешно обрисан' });
+    } catch (err) {
+        console.error('Error deleting record:', err);
+        res.status(500).json({ error: 'Грешка при брисању података' });
+    }
+});
+// GET /api/urednik/all-zapisi (List all zapisi for dropdowns)
+app.get('/api/urednik/all-zapisi', async (req, res) => {
+    try {
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
+        const pool = await poolPromise;
+        const result = await pool.request().query('SELECT id, naziv, tema_id FROM zapisi ORDER BY naziv');
+        res.set('Cache-Control', 'no-store');
+        res.json({ success: true, results: result.recordset });
+    } catch (err) {
+        console.error('Error fetching all zapisi:', err);
+        res.status(500).json({ error: 'Грешка при учитавању записа' });
+    }
+});
+
+const handleZapisUpload = (req, res, next) => {
+    upload.single('file')(req, res, (err) => {
+        if (!err) return next();
+        console.error('Multer upload error:', err);
+        if (err instanceof multer.MulterError) {
+            if (err.code === 'LIMIT_FILE_SIZE') {
+                return res.status(400).json({ error: 'Фајл је превелик (максимално 10MB)' });
+            }
+            return res.status(400).json({ error: 'Грешка при учитавању фајла: ' + err.message });
+        }
+        if (err.message && err.message.includes('врсте записа')) {
+            return res.status(400).json({ error: err.message });
+        }
+        return res.status(500).json({ error: 'Грешка при чувању фајла на серверу' });
+    });
+};
+
+app.post('/api/zapisi/upload', uploadLimiter, handleZapisUpload, async (req, res) => {
+    try {
+        // 1. Authentication check
+        if (!req.session.user) {
+            if (req.file) fs.unlinkSync(req.file.path);
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+        // 2. User approval check (cached)
+        const pool = await poolPromise;
+        const perms = await getUserPermissions(req.session.user.id, pool);
+        if (!perms || perms.isBlocked) {
+            if (req.file) fs.unlinkSync(req.file.path);
+            return res.status(403).json({ error: 'Ваш налог је блокиран' });
+        }
+
+        const mozeUcitati = perms.canAutoApproveZapis;
+        const stanje = mozeUcitati ? '1' : '0';
+        const message = mozeUcitati ? 'подаци су учитани' : 'подаци чекају на одобрење';
+        // 3. File presence check
+        if (!req.file) {
+            return res.status(400).json({ error: 'Фајл није изабран' });
+        }
+        const { naziv, opis, tema_id, tagovi } = req.body;
+        const korisnik_id = req.session.user.id;
+        // 4. Required fields validation
+        if (!naziv || !tema_id || !opis || !tagovi) {
+            fs.unlinkSync(req.file.path);
+            return res.status(400).json({ error: 'Сва поља морају бити попуњена' });
+        }
+        // 4.1 Field length validation
+        if (naziv.length > 255) {
+            fs.unlinkSync(req.file.path);
+            return res.status(400).json({ error: 'Назив може имати највише 255 карактера' });
+        }
+        if (opis.length > 500) {
+            fs.unlinkSync(req.file.path);
+            return res.status(400).json({ error: 'Опис може имати највише 500 карактера' });
+        }
+        if (tagovi.length > 255) {
+            fs.unlinkSync(req.file.path);
+            return res.status(400).json({ error: 'Тагови могу имати највише 255 карактера' });
+        }
+        // 4a. Validate tema_id exists
+        const temaCheck = await pool.request()
+            .input('tema_id', sql.Int, tema_id)
+            .query('SELECT id FROM teme WHERE id = @tema_id');
+        if (temaCheck.recordset.length === 0) {
+            fs.unlinkSync(req.file.path);
+            return res.status(400).json({ error: 'Неисправна тема' });
+        }
+        // 5. File content validation - verify actual file type
+        const { fileTypeFromFile } = FileType;
+        const fileTypeResult = await fileTypeFromFile(req.file.path);
+        const allowedMimeTypes = ['application/pdf', 'image/jpeg', 'image/png'];
+
+        if (!fileTypeResult || !allowedMimeTypes.includes(fileTypeResult.mime)) {
+            fs.unlinkSync(req.file.path);
+            return res.status(400).json({
+                error: 'Дозвољене врсте записа су: PDF, JPG, PNG'
+            });
+        }
+        // 6. Virus scanning with VirusTotal
+        const { isInfected, viruses } = await scanFileWithVirusTotal(req.file.path);
+        if (isInfected) {
+            fs.unlinkSync(req.file.path);
+            console.warn(`⚠ Virus detected in upload by user ${korisnik_id}: ${viruses.join(', ')}`);
+            return res.status(400).json({
+                error: 'Фајл садржи вирус и није могао бити учитан'
+            });
+        }
+        // 7. Save to database
+        const result = await pool.request()
+            .input('naziv', sql.NVarChar, naziv)
+            .input('opis', sql.NVarChar, opis || null)
+            .input('tema_id', sql.Int, tema_id)
+            .input('korisnik_id', sql.Int, korisnik_id)
+            .input('tagovi', sql.NVarChar, tagovi)
+            .input('file_path', sql.NVarChar, req.file.path)
+            .input('file_type', sql.NVarChar, path.extname(req.file.originalname).substring(1))
+            .input('file_size', sql.Int, req.file.size)
+            .input('stanje', sql.NVarChar, stanje)
+            .input('odobrio', sql.Int, mozeUcitati ? korisnik_id : null)
+            .query(`
+                INSERT INTO zapisi (naziv, opis, tema_id, korisnik_id, tagovi, file_path, file_type, file_size, stanje, odobrio, odobrio_vrijeme, created_at)
+                VALUES (@naziv, @opis, @tema_id, @korisnik_id, @tagovi, @file_path, @file_type, @file_size, @stanje, @odobrio, ${mozeUcitati ? 'CURRENT_TIMESTAMP' : 'NULL'}, CURRENT_TIMESTAMP)
+                RETURNING id
+            `);
+
+        // Update user counter for zapisi
+        await pool.request()
+            .input('userId', sql.Int, korisnik_id)
+            .query('UPDATE korisnik SET brojac_zapisa = ISNULL(brojac_zapisa, 0) + 1 WHERE id = @userId');
+
+        console.log(`✓ File uploaded by user ${korisnik_id}: ${naziv} (${fileTypeResult.mime}, ${req.file.size} bytes)`);
+        res.json({
+            success: true,
+            message: message,
+            id: result.recordset[0].id
+        });
+    } catch (err) {
+        console.error('Error uploading file:', err);
+        if (req.file) {
+            try { fs.unlinkSync(req.file.path); }
+            catch (unlinkErr) { console.error('Error deleting file:', unlinkErr); }
+        }
+
+        if (err.message.includes('врсте записа')) {
+            res.status(400).json({ error: err.message });
+        } else {
+            res.status(500).json({ error: 'Грешка при додавању фајла' });
+        }
+    }
+});
+// POST /api/zapisi/search
+app.post('/api/zapisi/search', async (req, res) => {
+    try {
+        const { naziv, tema_id, korisnik, opis, tagovi, limit } = req.body;
+        const pool = await poolPromise;
+        const request = pool.request();
+        let query = `
+            SELECT z.id, z.naziv, z.opis, t.naziv AS tema, k.korisnik, z.tagovi, z.file_type, z.file_size, z.created_at
+            FROM zapisi z
+            INNER JOIN teme t ON z.tema_id = t.id
+            INNER JOIN korisnik k ON z.korisnik_id = k.id
+                `;
+        let conditions = [];
+        conditions.push("z.stanje = '1'");
+
+        if (naziv) {
+            conditions.push("z.naziv LIKE @naziv");
+            request.input('naziv', sql.NVarChar, `% ${naziv} % `);
+        }
+        if (tema_id) {
+            conditions.push("z.tema_id = @tema_id");
+            request.input('tema_id', sql.Int, tema_id);
+        }
+        if (korisnik) {
+            conditions.push("k.korisnik LIKE @korisnik");
+            request.input('korisnik', sql.NVarChar, `% ${korisnik} % `);
+        }
+        if (opis) {
+            conditions.push("z.opis LIKE @opis");
+            request.input('opis', sql.NVarChar, `% ${opis} % `);
+        }
+        if (tagovi) {
+            conditions.push("z.tagovi LIKE @tagovi");
+            request.input('tagovi', sql.NVarChar, `% ${tagovi} % `);
+        }
+        if (conditions.length > 0) {
+            query += " WHERE " + conditions.join(" AND ");
+        }
+        query += " ORDER BY z.created_at DESC";
+        const parsedLimit = parseInt(limit, 10);
+        if (!isNaN(parsedLimit) && parsedLimit > 0 && parsedLimit <= 100) {
+            query += " LIMIT @limit";
+            request.input('limit', sql.Int, parsedLimit);
+        }
+        const result = await request.query(query);
+        res.json({
+            success: true,
+            results: result.recordset.map(row => ({
+                id: row.id,
+                naziv: row.naziv,
+                opis: row.opis,
+                tema: row.tema,
+                korisnik: row.korisnik,
+                tagovi: row.tagovi,
+                file_type: row.file_type,
+                file_size: row.file_size,
+                created_at: row.created_at
+            }))
+        });
+    } catch (err) {
+        console.error('Error searching zapisi:', err);
+        res.status(500).json({ error: 'Грешка при претрази' });
+    }
+});
+// GET /api/zapisi/:id - Download file
+app.get('/api/zapisi/:id', async (req, res) => {
+    try {
+        const { id } = req.params;
+        const pool = await poolPromise;
+        const result = await pool.request()
+            .input('id', sql.Int, id)
+            .query('SELECT * FROM zapisi WHERE id = @id');
+        if (result.recordset.length === 0) {
+            return res.status(404).json({ error: 'Запис није пронађен' });
+        }
+        const record = result.recordset[0];
+
+        // Check visibility: only owner can see/download unapproved records
+        const perms = req.session.user ? await getUserPermissions(req.session.user.id, pool) : null;
+        const isOwner = !!(perms && perms.isOwner);
+        if (record.stanje !== '1' && !isOwner) {
+            return res.status(403).json({ error: 'Запис још није одобрен' });
+        }
+
+        if (!fs.existsSync(record.file_path)) {
+            return res.status(404).json({ error: 'Фајл није пронађен' });
+        }
+        res.download(record.file_path, record.naziv + '.' + record.file_type);
+    } catch (err) {
+        console.error('Error retrieving file:', err);
+        res.status(500).json({ error: 'Грешка при преузимању фајла' });
+    }
+});
+
+// ============================================
+// Dogadjaji (Events) API Routes
+// ============================================
+
+// POST /api/dogadjaji/insert
+app.post('/api/dogadjaji/insert', async (req, res) => {
+    try {
+        // 1. Authentication check
+        if (!req.session.user) {
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+
+        const { opis, pocetak, kraj, izvor, zapis, koordinate, vremenski } = req.body;
+        const korisnik_id = req.session.user.id;
+
+        console.log('=== DOGADJAJI INSERT REQUEST ===');
+        console.log('User ID:', korisnik_id);
+        console.log('Request body:', JSON.stringify(req.body, null, 2));
+
+        // 1.5 Check cached user permissions (owner, global auto-approve, or any per-theme auto-approve/editor)
+        const pool = await poolPromise;
+        const perms = await getUserPermissions(korisnik_id, pool);
+        if (!perms || perms.isBlocked) {
+            return res.status(403).json({ error: 'Ваш налог је блокиран' });
+        }
+
+        const mozeUcitati = perms.canAutoApproveDogadjaj;
+        const stanje = mozeUcitati ? '1' : '0';
+        const message = mozeUcitati ? 'подаци су учитани' : 'подаци чекају на одобрење';
+
+        console.log('Permission status:', mozeUcitati ? 'can upload' : 'proposing only');
+
+        // 2. Required fields validation
+        if (!opis || !pocetak || !izvor) {
+            console.log('Validation failed: missing required fields');
+            return res.status(400).json({ error: 'Сва обавезна поља морају бити попуњена' });
+        }
+
+        // 3. Validate opis length (min 10 chars)
+        if (opis.trim().length < 10) {
+            console.log('Validation failed: opis too short');
+            return res.status(400).json({ error: 'Опис мора имати најмање 10 карактера' });
+        }
+
+        // 4. Validate opis length (max 500 chars)
+        if (opis.length > 500) {
+            console.log('Validation failed: opis too long');
+            return res.status(400).json({ error: 'Опис може имати највише 500 карактера' });
+        }
+
+        // 4.5 Validate izvor length (max 500 chars)
+        if (izvor.length > 500) {
+            console.log('Validation failed: izvor too long');
+            return res.status(400).json({ error: 'Извор може имати највише 500 карактера' });
+        }
+
+        // 4.6 Validate optional zapis ID
+        let parsedZapis = null;
+        if (zapis !== undefined && zapis !== null && String(zapis).trim() !== '') {
+            const trimmedZapis = String(zapis).trim();
+            if (!/^\d+$/.test(trimmedZapis)) {
+                return res.status(400).json({ error: 'Неисправан ID записа' });
+            }
+            parsedZapis = parseInt(trimmedZapis, 10);
+            if (isNaN(parsedZapis) || parsedZapis <= 0) {
+                return res.status(400).json({ error: 'Неисправан ID записа' });
+            }
+        }
+
+        // Pool already declared above for permission check
+        const request = pool.request();
+
+        // 5. Convert datetime-local format (YYYY-MM-DDTHH:mm) to SQL Server format (YYYY-MM-DDTHH:mm:ss)
+        const pocetakFormatted = pocetak ? pocetak + ':00' : null;
+        const krajFormatted = kraj ? kraj + ':00' : null;
+
+        // 6. Insert into database
+        request.input('opis', sql.NVarChar, opis);
+        request.input('pocetak', sql.DateTime2, pocetakFormatted);
+        request.input('kraj', sql.DateTime2, krajFormatted);
+        request.input('izvor', sql.NVarChar, izvor);
+        request.input('korisnik_id', sql.Int, korisnik_id);
+        request.input('zapis', sql.Int, parsedZapis);
+        request.input('koordinate', sql.NVarChar, koordinate || null);
+        request.input('stanje', sql.NVarChar, stanje);
+        request.input('odobrio', sql.Int, mozeUcitati ? korisnik_id : null);
+
+        console.log('Executing SQL insert...');
+        await request.query(`
+            INSERT INTO dogadjaji(opis, pocetak, kraj, izvor, korisnik_id, zapis, koordinate, stanje, odobrio, odobrio_vrijeme, unos)
+            VALUES(@opis, @pocetak, @kraj, @izvor, @korisnik_id, @zapis, @koordinate, @stanje, @odobrio, ${mozeUcitati ? 'GETUTCDATE()' : 'NULL'}, GETUTCDATE())
+                    `);
+        // Update user counter for dogadjaji
+        await pool.request()
+            .input('userId', sql.Int, korisnik_id)
+            .query('UPDATE korisnik SET brojac_dogadjaja = ISNULL(brojac_dogadjaja, 0) + 1 WHERE id = @userId');
+
+        console.log(`✓ Event created by user ${korisnik_id}: ${opis.substring(0, 50)}...`);
+        res.json({
+            success: true,
+            message: message
+        });
+
+    } catch (err) {
+        console.error('=== ERROR INSERTING DOGADJAJ ===');
+        console.error('Error message:', err.message);
+        console.error('Error code:', err.code);
+        console.error('Error number:', err.number);
+        console.error('Full error:', err);
+        res.status(500).json({ error: 'Грешка при додавању догађаја' });
+    }
+});
+
+// POST /api/dogadjaji/search
+app.post('/api/dogadjaji/search', async (req, res) => {
+    try {
+        const { id, opis, pocetak, kraj, izvor, prostorno, vremenski, limit } = req.body;
+        const pool = await poolPromise;
+        const request = pool.request();
+
+        let query = `
+            SELECT d.id, d.opis, d.pocetak, d.kraj, d.izvor, d.zapis, z.naziv AS zapis_naziv, d.koordinate, d.unos, k.korisnik
+            FROM dogadjaji d
+            INNER JOIN korisnik k ON d.korisnik_id = k.id
+            LEFT JOIN zapisi z ON d.zapis = z.id
+                `;
+        let conditions = [];
+
+        // Filter: Only show approved events (stanje = 1)
+        conditions.push("d.stanje = '1'");
+
+        // Build WHERE clause based on search criteria
+        if (id) {
+            conditions.push("d.id = @id");
+            request.input('id', sql.Int, id);
+        }
+
+        if (opis) {
+            conditions.push("d.opis LIKE @opis");
+            request.input('opis', sql.NVarChar, `% ${opis} % `);
+        }
+
+        if (pocetak) {
+            conditions.push("d.pocetak >= @pocetak");
+            request.input('pocetak', sql.DateTime2, pocetak + ':00');
+        }
+
+        if (kraj) {
+            conditions.push("d.kraj <= @kraj");
+            request.input('kraj', sql.DateTime2, kraj + ':00');
+        }
+
+        if (izvor) {
+            conditions.push("d.izvor LIKE @izvor");
+            request.input('izvor', sql.NVarChar, `% ${izvor} % `);
+        }
+
+        // Prostorno filter: check if koordinate field is populated
+        if (prostorno === '1') {
+            conditions.push("d.koordinate IS NOT NULL AND d.koordinate != ''");
+        } else if (prostorno === '0') {
+            conditions.push("(d.koordinate IS NULL OR d.koordinate = '')");
+        }
+
+        // Vremenski filter: check if kraj differs from pocetak (determined time range)
+        if (vremenski === '1') {
+            conditions.push("d.kraj != d.pocetak");
+        } else if (vremenski === '0') {
+            conditions.push("d.kraj = d.pocetak");
+        }
+
+        if (conditions.length > 0) {
+            query += " WHERE " + conditions.join(" AND ");
+        }
+
+        query += " ORDER BY d.id DESC";
+
+        const parsedLimit = parseInt(limit, 10);
+        if (!isNaN(parsedLimit) && parsedLimit > 0 && parsedLimit <= 100) {
+            query += " LIMIT @limit";
+            request.input('limit', sql.Int, parsedLimit);
+        }
+
+        const result = await request.query(query);
+
+        // Format dates for display
+        const formattedResults = result.recordset.map(row => ({
+            id: row.id,
+            opis: row.opis,
+            pocetak: row.pocetak ? new Date(row.pocetak).toLocaleString('sr-RS') : '',
+            kraj: row.kraj ? new Date(row.kraj).toLocaleString('sr-RS') : '',
+            izvor: row.izvor,
+            zapis: row.zapis,
+            zapis_naziv: row.zapis_naziv || null,
+            koordinate: row.koordinate,
+            korisnik: row.korisnik,
+            unos: row.unos ? new Date(row.unos).toLocaleString('sr-RS') : ''
+        }));
+
+        res.json({
+            success: true,
+            results: formattedResults
+        });
+
+    } catch (err) {
+        console.error('Error searching dogadjaji:', err);
+        res.status(500).json({ error: 'Грешка при претрази' });
+    }
+});
+
+// Authentication Routes
+
+// POST /api/login
+// GET /api/check-auth
+app.get('/api/check-auth', async (req, res) => {
+    console.log(`Checking auth for session: ${req.sessionID}`);
+    if (req.session.user) {
+        console.log(`User found in session: ${req.session.user.id}`);
+        let perms = null;
+        try {
+            // Fetch latest profile picture URL, intro video status, and cached permissions
+            const pool = await poolPromise;
+            const [result, loadedPerms] = await Promise.all([
+                pool.request()
+                    .input('id', sql.Int, req.session.user.id)
+                    .query('SELECT slika_url, COALESCE(vidio_uvod, FALSE) AS vidio_uvod FROM korisnik WHERE id = @id'),
+                getUserPermissions(req.session.user.id, pool)
+            ]);
+            perms = loadedPerms;
+
+            if (perms && perms.isBlocked) {
+                req.session.destroy(() => {});
+                return res.status(403).json({ error: 'Ваш налог је блокиран' });
+            }
+
+            if (result.recordset.length > 0) {
+                req.session.user.slika_url = result.recordset[0].slika_url;
+                req.session.user.vidio_uvod = Boolean(result.recordset[0].vidio_uvod);
+            }
+        } catch (err) {
+            console.error('Error fetching latest user details in check-auth:', err);
+        }
+
+        const isOwner = perms ? perms.isOwner : isOwnerValue(req.session.user.urednik);
+        const editorTemaIds = perms ? perms.editorTemaIds : [];
+        const canAccessUrednik = perms ? perms.canAccessUrednikTab : isOwner;
+
+        console.log(`✓ Auth check successful for user: ${req.session.user.id}`);
+        res.json({
+            user: req.session.user,
+            is_admin: canAccessUrednik,
+            is_owner: isOwner,
+            editor_tema_ids: editorTemaIds
+        });
+    } else {
+        console.log('⚠ Auth check: No user session found');
+        res.status(401).json({ error: 'Not authenticated' });
+    }
+});
+
+// POST /api/user/intro-seen - Mark welcome intro video as seen for current user
+app.post('/api/user/intro-seen', async (req, res) => {
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Not authenticated' });
+    }
+    try {
+        const pool = await poolPromise;
+        await pool.request()
+            .input('id', sql.Int, req.session.user.id)
+            .query('UPDATE korisnik SET vidio_uvod = TRUE WHERE id = @id');
+        req.session.user.vidio_uvod = true;
+        res.json({ success: true });
+    } catch (err) {
+        console.error('Error marking intro video as seen:', err);
+        res.status(500).json({ error: 'Database error' });
+    }
+});
+
+// GET /api/user-info - Get detailed user information
+app.get('/api/user-info', async (req, res) => {
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Not authenticated' });
+    }
+
+    try {
+        const pool = await poolPromise;
+        const userId = req.session.user.id;
+        const previousVisit = req.session.user.previousVisit || '1970-01-01';
+
+        // 1. Fetch user profile
+        const userResult = await pool.request()
+            .input('id', sql.Int, userId)
+            .query('SELECT id, ime, prezime, korisnik, eposta, slika_url, pristup0, pristup1, brojac_pristupa, obavjestenja, COALESCE(obavjestenja_misljenja, 1) AS obavjestenja_misljenja FROM korisnik WHERE id = @id');
+
+        if (userResult.recordset.length === 0) {
+            return res.status(404).json({ error: 'User not found' });
+        }
+
+        const user = userResult.recordset[0];
+
+        // 2. Fetch User-Specific Total Stats (from counters)
+        const statsResult = await pool.request()
+            .input('id', sql.Int, userId)
+            .query('SELECT brojac_stavki, brojac_zapisa, brojac_dogadjaja FROM korisnik WHERE id = @id');
+
+        const userStats = statsResult.recordset[0] || { brojac_stavki: 0, brojac_zapisa: 0, brojac_dogadjaja: 0 };
+
+        // 3. Fetch Site-Wide "Since Last Visit" Stats (timestamp based)
+        // a. Zapisi
+        const zapisiSince = await pool.request()
+            .input('prevVisit', sql.DateTime2, previousVisit)
+            .query("SELECT COUNT(*) as count FROM zapisi WHERE created_at > @prevVisit AND stanje IN('0', '1')");
+
+        // b. Dogadjaji
+        const dogadjajiSince = await pool.request()
+            .input('prevVisit', sql.DateTime2, previousVisit)
+            .query("SELECT COUNT(*) as count FROM dogadjaji WHERE unos > @prevVisit AND stanje IN('0', '1')");
+
+        // c. Novosti
+        const novostiSince = await pool.request()
+            .input('prevVisit', sql.DateTime2, previousVisit)
+            .query("SELECT COUNT(*) as count FROM novosti WHERE vrijeme > @prevVisit");
+
+        // d. Stavki (Site-wide across all Table_X)
+        const themesResult = await pool.request().query('SELECT id FROM teme');
+        let sinceLastStavki = 0;
+
+        for (const theme of themesResult.recordset) {
+            const tableName = `Table_${theme.id}`;
+            try {
+                const stavkiSince = await pool.request()
+                    .input('prevVisit', sql.DateTime2, previousVisit)
+                    .query(`SELECT COUNT(*) as count FROM ${tableName} WHERE dodao_vrijeme > @prevVisit AND stanje IN('0', '1')`);
+                sinceLastStavki += parseInt(stavkiSince.recordset[0].count, 10) || 0;
+            } catch (err) {
+                // Table might not exist
+            }
+        }
+
+        const currentTotal = {
+            stavki: userStats.brojac_stavki || 0,
+            zapisi: userStats.brojac_zapisa || 0,
+            dogadjaji: userStats.brojac_dogadjaja || 0
+        };
+
+        const sinceLast = {
+            stavki: parseInt(sinceLastStavki, 10) || 0,
+            zapisi: parseInt(zapisiSince.recordset[0].count, 10) || 0,
+            dogadjaji: parseInt(dogadjajiSince.recordset[0].count, 10) || 0,
+            novosti: parseInt(novostiSince.recordset[0].count, 10) || 0,
+            teme: 0 // No specific tracking for new themes yet
+        };
+
+        res.json({
+            user: {
+                id: user.id,
+                ime: user.ime,
+                prezime: user.prezime,
+                username: user.korisnik,
+                email: user.eposta,
+                slika_url: user.slika_url,
+                pristup0: user.pristup0,
+                pristup1: user.pristup1,
+                brojac_pristupa: user.brojac_pristupa,
+                obavjestenja: user.obavjestenja,
+                obavjestenja_misljenja: user.obavjestenja_misljenja
+            },
+            stats: {
+                total: currentTotal,
+                sinceLast: sinceLast
+            }
+        });
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+});
+
+// POST /api/user/check-username - Check if username is available
+app.post('/api/user/check-username', async (req, res) => {
+    const { username } = req.body;
+
+    if (!username) {
+        return res.status(400).json({ error: 'Username is required' });
+    }
+
+    try {
+        const pool = await poolPromise;
+        // Check if username exists, excluding current user if logged in
+        let query = 'SELECT id FROM korisnik WHERE korisnik = @username';
+
+        const request = pool.request()
+            .input('username', sql.NVarChar, username);
+
+        if (req.session.user) {
+            query += ' AND id != @id';
+            request.input('id', sql.Int, req.session.user.id);
+        }
+
+        const result = await request.query(query);
+
+        res.json({ available: result.recordset.length === 0 });
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+});
+
+// POST /api/user/check-email - Check if email is available
+app.post('/api/user/check-email', async (req, res) => {
+    const { email } = req.body;
+
+    if (!email) {
+        return res.status(400).json({ error: 'Email is required' });
+    }
+
+    try {
+        const pool = await poolPromise;
+        // Check if email exists, excluding current user if logged in
+        let query = 'SELECT id FROM korisnik WHERE eposta = @email';
+
+        const request = pool.request()
+            .input('email', sql.NVarChar, email);
+
+        if (req.session.user) {
+            query += ' AND id != @id';
+            request.input('id', sql.Int, req.session.user.id);
+        }
+
+        const result = await request.query(query);
+
+        res.json({ available: result.recordset.length === 0 });
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+});
+
+// PUT /api/user/update - Update user profile
+app.put('/api/user/update', async (req, res) => {
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Not authenticated' });
+    }
+
+    const { ime, prezime, korisnik, eposta, slika_url, lozinka, nova_lozinka, obavjestenja, obavjestenja_misljenja } = req.body;
+
+    // Validate mandatory fields
+    if (!eposta || !lozinka) {
+        return res.status(400).json({ error: 'лозинка/е-пошта су обавезни' });
+    }
+
+    // Validate email format
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(eposta)) {
+        return res.status(400).json({ error: 'неисправна е-пошта' });
+    }
+
+    try {
+        const pool = await poolPromise;
+
+        // Get current user data and verify password
+        const userResult = await pool.request()
+            .input('id', sql.Int, req.session.user.id)
+            .query('SELECT * FROM korisnik WHERE id = @id');
+
+        if (userResult.recordset.length === 0) {
+            return res.status(404).json({ error: 'User not found' });
+        }
+
+        const currentUser = userResult.recordset[0];
+
+        // Verify current password
+        const passwordMatch = await bcrypt.compare(lozinka, currentUser.lozinka);
+        if (!passwordMatch) {
+            return res.status(401).json({ error: 'Неисправна лозинка' });
+        }
+
+        // Prepare update query
+        let updateFields = [];
+        const request = pool.request();
+        request.input('id', sql.Int, req.session.user.id);
+
+        if (ime !== null && ime !== undefined) {
+            updateFields.push('ime = @ime');
+            request.input('ime', sql.NVarChar, ime || null);
+        }
+
+        if (prezime !== null && prezime !== undefined) {
+            updateFields.push('prezime = @prezime');
+            request.input('prezime', sql.NVarChar, prezime || null);
+        }
+
+        if (korisnik !== null && korisnik !== undefined) {
+            // Check if username is already taken by another user
+            const usernameCheck = await pool.request()
+                .input('korisnik', sql.NVarChar, korisnik)
+                .input('id', sql.Int, req.session.user.id)
+                .query('SELECT id FROM korisnik WHERE korisnik = @korisnik AND id != @id');
+
+            if (usernameCheck.recordset.length > 0) {
+                return res.status(409).json({ error: 'Корисничко име је већ у употреби' });
+            }
+
+            updateFields.push('korisnik = @korisnik');
+            request.input('korisnik', sql.NVarChar, korisnik || null);
+        }
+
+        if (eposta) {
+            // Check if email is already taken by another user
+            const emailCheck = await pool.request()
+                .input('eposta', sql.NVarChar, eposta)
+                .input('id', sql.Int, req.session.user.id)
+                .query('SELECT id FROM korisnik WHERE eposta = @eposta AND id != @id');
+
+            if (emailCheck.recordset.length > 0) {
+                return res.status(409).json({ error: 'Адреса е-поште се већ користи' });
+            }
+
+            updateFields.push('eposta = @eposta');
+            request.input('eposta', sql.NVarChar, eposta);
+        }
+
+        if (slika_url !== null && slika_url !== undefined) {
+            updateFields.push('slika_url = @slika_url');
+            request.input('slika_url', sql.NVarChar, slika_url || null);
+        }
+
+        // Handle new password if provided
+        if (nova_lozinka) {
+            const hashedPassword = await bcrypt.hash(nova_lozinka, 10);
+            updateFields.push('lozinka = @nova_lozinka');
+            request.input('nova_lozinka', sql.NVarChar, hashedPassword);
+        }
+
+        if (obavjestenja !== null && obavjestenja !== undefined) {
+            updateFields.push('obavjestenja = @obavjestenja');
+            request.input('obavjestenja', sql.Int, obavjestenja ? 1 : 0);
+        }
+
+        if (obavjestenja_misljenja !== null && obavjestenja_misljenja !== undefined) {
+            updateFields.push('obavjestenja_misljenja = @obavjestenja_misljenja');
+            request.input('obavjestenja_misljenja', sql.Int, obavjestenja_misljenja ? 1 : 0);
+        }
+
+        // Execute update if there are fields to update
+        if (updateFields.length > 0) {
+            const updateQuery = `UPDATE korisnik SET ${updateFields.join(', ')} WHERE id = @id`;
+            await request.query(updateQuery);
+        }
+
+        // Update session if email, username, or profile picture changed
+        if (eposta) {
+            req.session.user.email = eposta;
+        }
+        if (korisnik) {
+            req.session.user.username = korisnik;
+        }
+        if (slika_url !== null && slika_url !== undefined) {
+            req.session.user.slika_url = slika_url || null;
+        }
+
+        res.json({ success: true, message: 'Подаци су успјешно ажурирани' });
+
+    } catch (err) {
+        console.error('Error updating user profile:');
+        console.error('Error message:', err.message);
+        console.error('Error stack:', err.stack);
+        console.error('Request body:', req.body);
+        res.status(500).json({ error: 'Internal server error: ' + err.message });
+    }
+});
+
+
+// GET /api/user/contributed-themes - Get themes where user has contributed
+app.get('/api/user/contributed-themes', async (req, res) => {
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Not authenticated' });
+    }
+
+    try {
+        const userId = req.session.user.id;
+        const pool = await poolPromise;
+
+        // Fetch all themes
+        const themesResult = await pool.request().query('SELECT id, naziv FROM teme');
+        const themes = themesResult.recordset;
+        const contributedThemes = [];
+
+        // For each theme, check if user has records in its Table_X
+        for (const theme of themes) {
+            const tableName = `Table_${theme.id}`;
+            try {
+                const checkResult = await pool.request()
+                    .input('userId', sql.Int, userId)
+                    .query(`SELECT TOP 1 id FROM ${tableName} WHERE dodao = @userId`);
+
+                if (checkResult.recordset.length > 0) {
+                    contributedThemes.push(theme);
+                }
+            } catch (err) {
+                // Table might not exist yet
+                console.warn(`Table ${tableName} check failed:`, err.message);
+            }
+        }
+
+        res.json({ themes: contributedThemes });
+    } catch (err) {
+        console.error('Error fetching contributed themes:', err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+});
+
+// GET /api/user/download-geojson/:temaId - Download user records for a theme as GeoJSON
+app.get('/api/user/download-geojson/:temaId', async (req, res) => {
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Not authenticated' });
+    }
+
+    const { temaId } = req.params;
+    if (!/^\d+$/.test(temaId)) {
+        return res.status(400).json({ error: 'Invalid theme ID' });
+    }
+
+    try {
+        const userId = req.session.user.id;
+        const pool = await poolPromise;
+
+        // Fetch theme name for filename
+        const themeResult = await pool.request()
+            .input('id', sql.Int, temaId)
+            .query('SELECT naziv FROM teme WHERE id = @id');
+
+        if (themeResult.recordset.length === 0) {
+            return res.status(404).json({ error: 'Theme not found' });
+        }
+        const themeName = themeResult.recordset[0].naziv;
+
+        // Fetch theme options for mapping numeric IDs to text
+        const optionsResult = await pool.request()
+            .input('tema_id', sql.Int, temaId)
+            .query('SELECT tip, redosled, vrednost FROM teme_opcije WHERE tema_id = @tema_id');
+
+        const optionsMap = {
+            razred: {},
+            vrsta: {},
+            podvrsta: {}
+        };
+        optionsResult.recordset.forEach(row => {
+            if (optionsMap[row.tip]) {
+                optionsMap[row.tip][row.redosled] = row.vrednost;
+            }
+        });
+
+        const tableName = `Table_${temaId}`;
+        const recordsResult = await pool.request()
+            .input('userId', sql.Int, userId)
+            .query(`
+                SELECT t.*, z.naziv as zapis_naziv, z.opis as zapis_opis
+                FROM ${tableName} t
+                LEFT JOIN zapisi z ON t.zapis = z.id
+                WHERE t.dodao = @userId
+            `);
+
+        const records = recordsResult.recordset;
+
+        // Construct GeoJSON
+        const geojson = {
+            type: 'FeatureCollection',
+            features: records.map(record => {
+                let coords = [];
+                try {
+                    coords = JSON.parse(record.tacke);
+                } catch (e) {
+                    console.error('Error parsing coordinates for record', record.id);
+                }
+
+                return {
+                    type: 'Feature',
+                    geometry: {
+                        type: record.tacke0 || 'Point',
+                        coordinates: coords
+                    },
+                    properties: {
+                        id: record.id,
+                        opis: record.opis,
+                        vrsta: optionsMap.vrsta[record.vrsta] || record.vrsta,
+                        podvrsta: optionsMap.podvrsta[record.podvrsta] || record.podvrsta,
+                        razred: optionsMap.razred[record.razred] || record.razred,
+                        vrijeme0: record.vrijeme0,
+                        vrijeme1: record.vrijeme1,
+                        izvor: record.izvor,
+                        izmjena: record.izmjena,
+                        zapis: record.zapis_naziv || record.zapis_opis || (record.zapis ? `Запис ID: ${record.zapis}` : null)
+                    }
+                };
+            })
+        };
+
+        const filename = `${themeName}_vasi_podaci.geojson`.replace(/[/\\?%*:|"<>]/g, '-');
+        res.setHeader('Content-Type', 'application/json');
+        res.setHeader('Content-Disposition', `attachment; filename="${encodeURIComponent(filename)}"`);
+        res.send(JSON.stringify(geojson, null, 2));
+
+    } catch (err) {
+        console.error('Error generating GeoJSON:', err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+});
+
+app.post('/api/login', authLimiter, async (req, res) => {
+    // Bot Protection
+    const botCheck = await validateBotProtection(req);
+    if (!botCheck.valid) {
+        return res.status(400).json({ error: botCheck.error });
+    }
+
+    const { username, password, remember } = req.body;
+
+    try {
+        const pool = await poolPromise;
+        // Check if username matches email or username column
+        const result = await pool.request()
+            .input('username', sql.NVarChar, username)
+            .query('SELECT * FROM korisnik WHERE (korisnik = @username OR eposta = @username)');
+
+        if (result.recordset.length === 0) {
+            return res.status(401).json({ error: 'неисправно корисничко име/е-пошта или лозинка' });
+        }
+
+        const user = result.recordset[0];
+        const previousVisit = user.pristup1;
+
+        // Check if user is blocked
+        if (user.blokiran === 1 || user.blokiran === true) {
+            return res.status(403).json({ error: 'Ваш налог је блокиран. Обратите се уреднику,' });
+        }
+
+        // Verify password
+        if (!user.lozinka) {
+            return res.status(401).json({ error: 'Овај налог је регистрован путем Google-а. Пријавите се преко Google дугмета.' });
+        }
+
+        const match = await bcrypt.compare(password, user.lozinka);
+        if (!match) {
+            return res.status(401).json({ error: 'неисправно корисничко име/е-пошта или лозинка' });
+        }
+
+        // Update access stats
+        // Set pristup0 only if it's NULL (first login)
+        // Always update pristup1 and increment brojac_pristupa
+        await pool.request()
+            .input('id', sql.Int, user.id)
+            .query(`
+                UPDATE korisnik 
+                SET pristup0 = CASE WHEN pristup0 IS NULL THEN GETUTCDATE() ELSE pristup0 END,
+            pristup1 = GETUTCDATE(),
+            brojac_pristupa = ISNULL(brojac_pristupa, 0) + 1 
+                WHERE id = @id
+            `);
+
+        // Set session with extended timeout if remember me is checked
+        if (remember) {
+            req.session.cookie.maxAge = 30 * 24 * 60 * 60 * 1000; // 30 days
+        }
+
+        req.session.user = {
+            id: user.id,
+            username: user.korisnik,
+            email: user.eposta,
+            urednik: user.urednik,
+            previousVisit: previousVisit,
+            statsAtLogin: {
+                stavki: user.brojac_stavki || 0,
+                zapisi: user.brojac_zapisa || 0,
+                dogadjaji: user.brojac_dogadjaja || 0
+            }
+        };
+
+        console.log(`✓ User ${user.id} authenticated. Saving session...`);
+        req.session.save(err => {
+            if (err) {
+                console.error('CRITICAL: Session save error during login:', err);
+                return res.status(500).json({ error: 'Internal server error' });
+            }
+            console.log(`✓ Session saved for user ${user.id}. Redirecting to /karta.html`);
+            res.json({ success: true, redirect: '/karta.html' });
+        });
+
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+});
+
+// POST /api/auth/google - Google OAuth 2.0 / OpenID Connect Login & Registration
+app.post('/api/auth/google', authLimiter, async (req, res) => {
+    const { credential, access_token } = req.body;
+
+    if (!credential && !access_token) {
+        return res.status(400).json({ error: 'Недостаје Google акредитив.' });
+    }
+
+    try {
+        let email, googleId, picture, givenName;
+
+        if (credential) {
+            // Verify Google token via Google OAuth2 tokeninfo endpoint
+            const tokenRes = await axios.get(`https://oauth2.googleapis.com/tokeninfo?id_token=${encodeURIComponent(credential)}`);
+            const payload = tokenRes.data;
+
+            // Verify audience matches our Client ID
+            if (payload.aud !== process.env.GOOGLE_CLIENT_ID) {
+                console.error('Google Auth: Invalid aud:', payload.aud);
+                return res.status(401).json({ error: 'Неважећи Google ID клијента.' });
+            }
+
+            email = payload.email;
+            googleId = payload.sub;
+            picture = payload.picture;
+            givenName = payload.given_name;
+        } else if (access_token) {
+            // Verify access_token via Google tokeninfo endpoint
+            const tokeninfoRes = await axios.get(`https://oauth2.googleapis.com/tokeninfo?access_token=${encodeURIComponent(access_token)}`);
+            if (tokeninfoRes.data.aud !== process.env.GOOGLE_CLIENT_ID && tokeninfoRes.data.azp !== process.env.GOOGLE_CLIENT_ID) {
+                console.error('Google Auth: Invalid access_token aud:', tokeninfoRes.data.aud);
+                return res.status(401).json({ error: 'Неважећи Google ID клијента.' });
+            }
+
+            // Fetch user info from Google userinfo endpoint
+            const userinfoRes = await axios.get('https://www.googleapis.com/oauth2/v3/userinfo', {
+                headers: { Authorization: `Bearer ${access_token}` }
+            });
+            const payload = userinfoRes.data;
+
+            email = payload.email;
+            googleId = payload.sub;
+            picture = payload.picture;
+            givenName = payload.given_name || payload.name;
+        }
+
+        if (!email) {
+            return res.status(400).json({ error: 'Google није испоручио адресу е-поште.' });
+        }
+
+        const pool = await poolPromise;
+
+        // 1. Check if user already exists (by google_id or email)
+        const userResult = await pool.request()
+            .input('googleId', sql.NVarChar, googleId)
+            .input('email', sql.NVarChar, email)
+            .query('SELECT * FROM korisnik WHERE google_id = @googleId OR eposta = @email');
+
+        let user;
+
+        if (userResult.recordset.length > 0) {
+            user = userResult.recordset[0];
+
+            // If account existed by email without google_id, link it now
+            if (!user.google_id) {
+                await pool.request()
+                    .input('id', sql.Int, user.id)
+                    .input('googleId', sql.NVarChar, googleId)
+                    .query('UPDATE korisnik SET google_id = @googleId WHERE id = @id');
+                user.google_id = googleId;
+            }
+
+            // Update profile picture if user doesn't have one and Google provides one
+            if (!user.slika_url && picture) {
+                await pool.request()
+                    .input('id', sql.Int, user.id)
+                    .input('picture', sql.NVarChar, picture)
+                    .query('UPDATE korisnik SET slika_url = @picture WHERE id = @id');
+            }
+        } else {
+            // 2. New user registration via Google
+            const baseUsername = (givenName || email.split('@')[0]).replace(/[^a-zA-Z0-9а-яА-ЯёЁ_]/g, '');
+            const username = (baseUsername.length > 0 ? baseUsername : 'korisnik').substring(0, 20);
+
+            const insertResult = await pool.request()
+                .input('email', sql.NVarChar, email)
+                .input('username', sql.NVarChar, username)
+                .input('googleId', sql.NVarChar, googleId)
+                .input('picture', sql.NVarChar, picture || null)
+                .query(`
+                    INSERT INTO korisnik (eposta, korisnik, google_id, slika_url, pristup0, brojac_pristupa)
+                    VALUES (@email, @username, @googleId, @picture, GETUTCDATE(), 0)
+                    RETURNING *
+                `);
+            user = insertResult.recordset[0];
+        }
+
+        // Check if user is blocked or banned
+        if (user.blokiran === 1 || user.blokiran === true || user.zabranjen === true) {
+            return res.status(403).json({ error: 'Ваш налог је блокиран. Обратите се уреднику.' });
+        }
+
+        const previousVisit = user.pristup1;
+
+        // Update access timestamps and counter
+        await pool.request()
+            .input('id', sql.Int, user.id)
+            .query(`
+                UPDATE korisnik 
+                SET pristup0 = CASE WHEN pristup0 IS NULL THEN GETUTCDATE() ELSE pristup0 END,
+                    pristup1 = GETUTCDATE(),
+                    brojac_pristupa = ISNULL(brojac_pristupa, 0) + 1 
+                WHERE id = @id
+            `);
+
+        // Set session with standard or extended timeout (30 days)
+        req.session.cookie.maxAge = 30 * 24 * 60 * 60 * 1000;
+
+        req.session.user = {
+            id: user.id,
+            username: user.korisnik,
+            email: user.eposta,
+            urednik: user.urednik,
+            previousVisit: previousVisit,
+            statsAtLogin: {
+                stavki: user.brojac_stavki || 0,
+                zapisi: user.brojac_zapisa || 0,
+                dogadjaji: user.brojac_dogadjaja || 0
+            }
+        };
+
+        console.log(`✓ Google User ${user.id} (${user.eposta}) authenticated. Saving session...`);
+        req.session.save(err => {
+            if (err) {
+                console.error('CRITICAL: Session save error during Google login:', err);
+                return res.status(500).json({ error: 'Internal server error' });
+            }
+            console.log(`✓ Session saved for Google user ${user.id}. Redirecting to /karta.html`);
+            res.json({ success: true, redirect: '/karta.html' });
+        });
+
+    } catch (err) {
+        console.error('Google Auth Error:', err.response?.data || err.message);
+        res.status(500).json({ error: 'Грешка приликом провере Google налога.' });
+    }
+});
+
+app.post('/api/register', authLimiter, async (req, res) => {
+    // Bot Protection
+    const botCheck = await validateBotProtection(req);
+    if (!botCheck.valid) {
+        return res.status(400).json({ error: botCheck.error });
+    }
+
+    const { email } = req.body;
+
+    // Basic email validation
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+        return res.status(400).json({ error: 'Invalid email format' });
+    }
+
+    try {
+        const pool = await poolPromise;
+
+        // Check if email exists
+        const checkResult = await pool.request()
+            .input('email', sql.NVarChar, email)
+            .query('SELECT id FROM korisnik WHERE eposta = @email');
+
+        if (checkResult.recordset.length > 0) {
+            return res.status(409).json({ error: 'Адреса е-поште се већ користи' });
+        }
+
+        // Generate random password
+        const password = Math.random().toString(36).slice(-8);
+        const hashedPassword = await bcrypt.hash(password, 10);
+
+        // Insert new user
+        // Note: 'korisnik' (username) is set to email initially or part of email
+        const username = email.split('@')[0].substring(0, 20);
+
+        await pool.request()
+            .input('email', sql.NVarChar, email)
+            .input('username', sql.NVarChar, username)
+            .input('password', sql.NVarChar, hashedPassword)
+            .query(`
+                INSERT INTO korisnik (eposta, korisnik, lozinka, pristup0, brojac_pristupa)
+                VALUES (@email, @username, @password, GETUTCDATE(), 0)
+            `);
+
+        // Send real email via Resend
+        await sendEmail({
+            to: email,
+            subject: 'Лозинка за приступ',
+            html: `Добродошли на стране карта.СРБ! 
+<br><br>
+Ваша лозинка за приступ странама је: '${password}'. 
+<br><br>
+Након што се пријавите у дијелу 'корисник' можете да промјените лозинку и унесете остале податке. У горњем десном углу се налази листа веза према свим функцијама које можете да користите, а предлажемо да почнете од везе 'упутство' која је означена упитником и која појашњава све могућности на странама.`
+        });
+
+        res.json({ success: true, message: 'Password sent to email' });
+
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+});
+
+// POST /api/forgot-password
+app.post('/api/forgot-password', authLimiter, async (req, res) => {
+    // Bot Protection
+    const botCheck = await validateBotProtection(req);
+    if (!botCheck.valid) {
+        return res.status(400).json({ error: botCheck.error });
+    }
+
+    const { email } = req.body;
+
+    // Basic email validation
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(email)) {
+        return res.status(400).json({ error: 'Invalid email format' });
+    }
+
+    try {
+        const pool = await poolPromise;
+
+        // Check if email exists
+        const result = await pool.request()
+            .input('email', sql.NVarChar, email)
+            .query('SELECT id FROM korisnik WHERE eposta = @email');
+
+        if (result.recordset.length === 0) {
+            return res.status(404).json({ error: 'User not found' });
+        }
+
+        // Generate new random password
+        const newPassword = Math.random().toString(36).slice(-8);
+        const hashedPassword = await bcrypt.hash(newPassword, 10);
+
+        // Update password
+        await pool.request()
+            .input('email', sql.NVarChar, email)
+            .input('password', sql.NVarChar, hashedPassword)
+            .query('UPDATE korisnik SET lozinka = @password WHERE eposta = @email');
+
+        // Send real email via Resend
+        await sendEmail({
+            to: email,
+            subject: 'Заборављена лозинка',
+            html: `Ваша нова лозинка је '${newPassword}'. У дијелу 'корисник' можете да измјените лозинку поред осталих ваших података.`
+        });
+
+        res.json({ success: true, message: 'Password sent to email' });
+
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({ error: 'Internal server error' });
+    }
+});
+
+app.post('/api/logout', (req, res) => {
+    req.session.destroy(err => {
+        if (err) {
+            return res.status(500).json({ error: 'Could not log out' });
+        }
+        res.json({ success: true });
+    });
+});
+
+// ============================================
+// Urednik (Editor) API Routes - Zapisi Approval
+// ============================================
+
+// GET /api/urednik/zapisi/pending - Fetch pending zapisi (stanje='0')
+app.get('/api/urednik/zapisi/pending', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const pool = await poolPromise;
+        const result = await pool.request().query(`
+            SELECT z.id, z.naziv, z.opis, t.naziv AS tema, k.korisnik, z.tagovi, z.created_at
+            FROM zapisi z
+            LEFT JOIN teme t ON z.tema_id = t.id
+            LEFT JOIN korisnik k ON z.korisnik_id = k.id
+            WHERE z.stanje = '0'
+            ORDER BY z.created_at DESC
+        `);
+
+        res.json({
+            success: true,
+            results: result.recordset.map(row => ({
+                id: row.id,
+                naziv: row.naziv,
+                opis: row.opis,
+                tema: row.tema,
+                korisnik: row.korisnik,
+                tagovi: row.tagovi,
+                created_at: row.created_at
+            }))
+        });
+
+    } catch (err) {
+        console.error('Error fetching pending zapisi:', err);
+        res.status(500).json({ error: 'Грешка при добављању записа' });
+    }
+});
+
+// POST /api/urednik/zapisi/process - Approve and/or delete zapisi
+app.post('/api/urednik/zapisi/process', async (req, res) => {
+    try {
+        const perms = await requireOwner(req, res);
+        if (!perms) return;
+
+        const { approve, delete: deleteIds } = req.body;
+        const pool = await poolPromise;
+        let approvedCount = 0;
+        let deletedCount = 0;
+
+        // 3. Approve records (set stanje='1', odobrio, odobrio_vrijeme)
+        if (approve && approve.length > 0) {
+            const approveRequest = pool.request();
+            approveRequest.input('odobrio', sql.Int, req.session.user.id);
+            const placeholders = approve.map((_, i) => `@id${i}`).join(',');
+            approve.forEach((id, i) => {
+                approveRequest.input(`id${i}`, sql.Int, id);
+            });
+
+            const approveResult = await approveRequest.query(`
+                UPDATE zapisi 
+                SET stanje = '1', odobrio = @odobrio, odobrio_vrijeme = CURRENT_TIMESTAMP 
+                WHERE id IN (${placeholders}) AND stanje = '0'
+            `);
+            approvedCount = approveResult.rowsAffected[0];
+        }
+
+        // 4. Delete records and their files
+        if (deleteIds && deleteIds.length > 0) {
+            // First, get file paths for cleanup
+            const fileRequest = pool.request();
+            const filePlaceholders = deleteIds.map((_, i) => `@id${i}`).join(',');
+            deleteIds.forEach((id, i) => {
+                fileRequest.input(`id${i}`, sql.Int, id);
+            });
+
+            const fileResult = await fileRequest.query(`
+                SELECT id, file_path FROM zapisi WHERE id IN (${filePlaceholders}) AND stanje = '0'
+            `);
+
+            // Delete files from filesystem
+            for (const record of fileResult.recordset) {
+                if (record.file_path && fs.existsSync(record.file_path)) {
+                    try {
+                        fs.unlinkSync(record.file_path);
+                        console.log(`Deleted file: ${record.file_path}`);
+                    } catch (err) {
+                        console.error(`Error deleting file ${record.file_path}:`, err);
+                    }
+                }
+            }
+
+            // Delete records from database
+            const deleteRequest = pool.request();
+            deleteIds.forEach((id, i) => {
+                deleteRequest.input(`id${i}`, sql.Int, id);
+            });
+
+            const deleteResult = await deleteRequest.query(`
+                DELETE FROM zapisi WHERE id IN (${filePlaceholders}) AND stanje = '0'
+            `);
+            deletedCount = deleteResult.rowsAffected[0];
+        }
+
+        res.json({
+            success: true,
+            approved: approvedCount,
+            deleted: deletedCount
+        });
+
+    } catch (err) {
+        console.error('Error processing zapisi:', err);
+        res.status(500).json({ error: 'Грешка при обради записа' });
+    }
+});
+
+// ============================================
+// Urednik (Editor) API Routes - Dogadjaji Approval
+// ============================================
+
+// GET /api/urednik/dogadjaji/pending - Fetch pending dogadjaji (stanje='0')
+app.get('/api/urednik/dogadjaji/pending', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const pool = await poolPromise;
+        const result = await pool.request().query(`
+            SELECT d.id, d.opis, d.pocetak, d.kraj, d.koordinate, d.izvor, d.unos, k.korisnik
+            FROM dogadjaji d
+            LEFT JOIN korisnik k ON d.korisnik_id = k.id
+            WHERE d.stanje = '0'
+            ORDER BY d.unos DESC
+        `);
+
+        res.json({
+            success: true,
+            results: result.recordset.map(row => ({
+                id: row.id,
+                opis: row.opis,
+                pocetak: row.pocetak ? new Date(row.pocetak).toLocaleString('sr-RS') : '',
+                kraj: row.kraj ? new Date(row.kraj).toLocaleString('sr-RS') : '',
+                koordinate: row.koordinate,
+                izvor: row.izvor,
+                korisnik: row.korisnik,
+                unos: row.unos
+            }))
+        });
+
+    } catch (err) {
+        console.error('Error fetching pending dogadjaji:', err);
+        res.status(500).json({ error: 'Грешка при добављању догађаја' });
+    }
+});
+
+// POST /api/urednik/dogadjaji/process - Approve and/or delete dogadjaji
+app.post('/api/urednik/dogadjaji/process', async (req, res) => {
+    try {
+        const perms = await requireOwner(req, res);
+        if (!perms) return;
+
+        const { approve, delete: deleteIds } = req.body;
+        const pool = await poolPromise;
+        let approvedCount = 0;
+        let deletedCount = 0;
+
+        // 3. Approve records (set stanje='1', odobrio, odobrio_vrijeme)
+        if (approve && approve.length > 0) {
+            const approveRequest = pool.request();
+            approveRequest.input('odobrio', sql.Int, req.session.user.id);
+            const placeholders = approve.map((_, i) => `@id${i}`).join(',');
+            approve.forEach((id, i) => {
+                approveRequest.input(`id${i}`, sql.Int, id);
+            });
+
+            const approveResult = await approveRequest.query(`
+                UPDATE dogadjaji 
+                SET stanje = '1', odobrio = @odobrio, odobrio_vrijeme = CURRENT_TIMESTAMP 
+                WHERE id IN (${placeholders}) AND stanje = '0'
+            `);
+            approvedCount = approveResult.rowsAffected[0];
+        }
+
+        // 4. Delete records
+        if (deleteIds && deleteIds.length > 0) {
+            const deleteRequest = pool.request();
+            const placeholders = deleteIds.map((_, i) => `@id${i}`).join(',');
+            deleteIds.forEach((id, i) => {
+                deleteRequest.input(`id${i}`, sql.Int, id);
+            });
+
+            const deleteResult = await deleteRequest.query(`
+                DELETE FROM dogadjaji WHERE id IN (${placeholders}) AND stanje = '0'
+            `);
+            deletedCount = deleteResult.rowsAffected[0];
+        }
+
+        res.json({
+            success: true,
+            approved: approvedCount,
+            deleted: deletedCount
+        });
+
+    } catch (err) {
+        console.error('Error processing dogadjaji:', err);
+        res.status(500).json({ error: 'Грешка при обради догађаја' });
+    }
+});
+
+// ============================================
+// Urednik (Editor) API Routes - Zapisi Search, Edit, Delete
+// ============================================
+
+// POST /api/urednik/zapisi/search - Search all zapisi (approved and pending)
+app.post('/api/urednik/zapisi/search', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { id, naziv, tema_id, korisnik, opis, tagovi, stanje } = req.body;
+        const pool = await poolPromise;
+        const request = pool.request();
+
+        let query = `
+            SELECT z.id, z.naziv, z.opis, z.tema_id, t.naziv AS tema, z.korisnik_id, k.korisnik,
+                   z.tagovi, z.file_type, z.file_size, z.stanje, z.created_at
+            FROM zapisi z
+            LEFT JOIN teme t ON z.tema_id = t.id
+            LEFT JOIN korisnik k ON z.korisnik_id = k.id
+        `;
+        const conditions = [];
+
+        if (id && /^\d+$/.test(String(id).trim())) {
+            conditions.push('z.id = @id');
+            request.input('id', sql.Int, parseInt(String(id).trim(), 10));
+        }
+        if (naziv && naziv.trim()) {
+            conditions.push('z.naziv LIKE @naziv');
+            request.input('naziv', sql.NVarChar, `%${naziv.trim()}%`);
+        }
+        if (tema_id && /^\d+$/.test(String(tema_id).trim()) && String(tema_id).trim() !== '0') {
+            conditions.push('z.tema_id = @tema_id');
+            request.input('tema_id', sql.Int, parseInt(String(tema_id).trim(), 10));
+        }
+        if (korisnik && korisnik.trim()) {
+            conditions.push('k.korisnik LIKE @korisnik');
+            request.input('korisnik', sql.NVarChar, `%${korisnik.trim()}%`);
+        }
+        if (opis && opis.trim()) {
+            conditions.push('z.opis LIKE @opis');
+            request.input('opis', sql.NVarChar, `%${opis.trim()}%`);
+        }
+        if (tagovi && tagovi.trim()) {
+            conditions.push('z.tagovi LIKE @tagovi');
+            request.input('tagovi', sql.NVarChar, `%${tagovi.trim()}%`);
+        }
+        if (stanje === '0' || stanje === '1') {
+            conditions.push('z.stanje = @stanje');
+            request.input('stanje', sql.NVarChar, stanje);
+        }
+
+        if (conditions.length > 0) {
+            query += ' WHERE ' + conditions.join(' AND ');
+        }
+        query += ' ORDER BY z.id DESC LIMIT 100';
+
+        const result = await request.query(query);
+        res.set('Cache-Control', 'no-store');
+        res.json({ success: true, results: result.recordset });
+    } catch (err) {
+        console.error('Error searching urednik zapisi:', err);
+        res.status(500).json({ error: 'Грешка при претрази записа' });
+    }
+});
+
+// GET /api/urednik/zapisi/:id - Get single zapis details
+app.get('/api/urednik/zapisi/:id', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { id } = req.params;
+        if (!/^\d+$/.test(id)) {
+            return res.status(400).json({ error: 'Неисправан ID записа' });
+        }
+
+        const pool = await poolPromise;
+        const result = await pool.request()
+            .input('id', sql.Int, parseInt(id, 10))
+            .query(`
+                SELECT z.id, z.naziv, z.opis, z.tema_id, t.naziv AS tema, z.korisnik_id, k.korisnik,
+                       z.tagovi, z.file_type, z.file_size, z.stanje, z.created_at
+                FROM zapisi z
+                LEFT JOIN teme t ON z.tema_id = t.id
+                LEFT JOIN korisnik k ON z.korisnik_id = k.id
+                WHERE z.id = @id
+            `);
+
+        if (result.recordset.length === 0) {
+            return res.status(404).json({ error: 'Запис није пронађен' });
+        }
+
+        res.set('Cache-Control', 'no-store');
+        res.json({ success: true, zapis: result.recordset[0] });
+    } catch (err) {
+        console.error('Error fetching urednik zapis:', err);
+        res.status(500).json({ error: 'Грешка при учитавању записа' });
+    }
+});
+
+// PUT /api/urednik/zapisi/:id - Edit zapis metadata
+app.put('/api/urednik/zapisi/:id', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { id } = req.params;
+        if (!/^\d+$/.test(id)) {
+            return res.status(400).json({ error: 'Неисправан ID записа' });
+        }
+
+        const { naziv, tema_id, opis, tagovi, stanje } = req.body;
+        if (!naziv || !naziv.trim()) {
+            return res.status(400).json({ error: 'Назив је обавезан' });
+        }
+        if (naziv.trim().length > 255) {
+            return res.status(400).json({ error: 'Назив може имати највише 255 карактера' });
+        }
+        if (!tema_id || !/^\d+$/.test(String(tema_id))) {
+            return res.status(400).json({ error: 'Тема је обавезна' });
+        }
+        if (!opis || !opis.trim()) {
+            return res.status(400).json({ error: 'Опис је обавезан' });
+        }
+        if (opis.trim().length > 500) {
+            return res.status(400).json({ error: 'Опис може имати највише 500 карактера' });
+        }
+        if (!tagovi || !tagovi.trim()) {
+            return res.status(400).json({ error: 'Тагови су обавезни' });
+        }
+        if (tagovi.trim().length > 255) {
+            return res.status(400).json({ error: 'Тагови могу имати највише 255 карактера' });
+        }
+
+        const pool = await poolPromise;
+        const temaCheck = await pool.request()
+            .input('tema_id', sql.Int, parseInt(String(tema_id), 10))
+            .query('SELECT id FROM teme WHERE id = @tema_id');
+        if (temaCheck.recordset.length === 0) {
+            return res.status(400).json({ error: 'Неисправна тема' });
+        }
+
+        const reqUpdate = pool.request()
+            .input('id', sql.Int, parseInt(id, 10))
+            .input('naziv', sql.NVarChar, naziv.trim())
+            .input('tema_id', sql.Int, parseInt(String(tema_id), 10))
+            .input('opis', sql.NVarChar, opis.trim())
+            .input('tagovi', sql.NVarChar, tagovi.trim());
+
+        let updateSql = `
+            UPDATE zapisi
+            SET naziv = @naziv, tema_id = @tema_id, opis = @opis, tagovi = @tagovi
+        `;
+        if (stanje === '0' || stanje === '1') {
+            reqUpdate.input('stanje', sql.NVarChar, stanje);
+            updateSql += ', stanje = @stanje';
+        }
+        updateSql += ' WHERE id = @id';
+
+        const result = await reqUpdate.query(updateSql);
+        if (result.rowsAffected[0] === 0) {
+            return res.status(404).json({ error: 'Запис није пронађен' });
+        }
+
+        res.json({ success: true, message: 'Запис је успјешно измијењен' });
+    } catch (err) {
+        console.error('Error updating urednik zapis:', err);
+        res.status(500).json({ error: 'Грешка при измјени записа' });
+    }
+});
+
+// DELETE /api/urednik/zapisi/:id - Delete zapis and its file
+app.delete('/api/urednik/zapisi/:id', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { id } = req.params;
+        if (!/^\d+$/.test(id)) {
+            return res.status(400).json({ error: 'Неисправан ID записа' });
+        }
+
+        const pool = await poolPromise;
+        const existing = await pool.request()
+            .input('id', sql.Int, parseInt(id, 10))
+            .query('SELECT id, file_path, korisnik_id FROM zapisi WHERE id = @id');
+
+        if (existing.recordset.length === 0) {
+            return res.status(404).json({ error: 'Запис није пронађен' });
+        }
+
+        const record = existing.recordset[0];
+        if (record.file_path && fs.existsSync(record.file_path)) {
+            try {
+                fs.unlinkSync(record.file_path);
+            } catch (fileErr) {
+                console.error(`Error deleting zapis file ${record.file_path}:`, fileErr);
+            }
+        }
+
+        await pool.request()
+            .input('id', sql.Int, parseInt(id, 10))
+            .query('UPDATE dogadjaji SET zapis = NULL WHERE zapis = @id');
+
+        await pool.request()
+            .input('id', sql.Int, parseInt(id, 10))
+            .query('DELETE FROM zapisi WHERE id = @id');
+
+        if (record.korisnik_id) {
+            await pool.request()
+                .input('userId', sql.Int, record.korisnik_id)
+                .query('UPDATE korisnik SET brojac_zapisa = GREATEST(COALESCE(brojac_zapisa, 0) - 1, 0) WHERE id = @userId');
+        }
+
+        res.json({ success: true, message: 'Запис је успјешно обрисан' });
+    } catch (err) {
+        console.error('Error deleting urednik zapis:', err);
+        res.status(500).json({ error: 'Грешка при брисању записа' });
+    }
+});
+
+// ============================================
+// Urednik (Editor) API Routes - Dogadjaji Search, Edit, Delete
+// ============================================
+
+// POST /api/urednik/dogadjaji/search - Search all dogadjaji (approved and pending)
+app.post('/api/urednik/dogadjaji/search', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { id, opis, pocetak, kraj, izvor, korisnik, prostorno, vremenski, stanje } = req.body;
+        const pool = await poolPromise;
+        const request = pool.request();
+
+        let query = `
+            SELECT d.id, d.opis, d.pocetak, d.kraj, d.izvor, d.zapis, z.naziv AS zapis_naziv,
+                   d.koordinate, d.stanje, d.unos, d.korisnik_id, k.korisnik
+            FROM dogadjaji d
+            LEFT JOIN korisnik k ON d.korisnik_id = k.id
+            LEFT JOIN zapisi z ON d.zapis = z.id
+        `;
+        const conditions = [];
+
+        if (id && /^\d+$/.test(String(id).trim())) {
+            conditions.push('d.id = @id');
+            request.input('id', sql.Int, parseInt(String(id).trim(), 10));
+        }
+        if (opis && opis.trim()) {
+            conditions.push('d.opis LIKE @opis');
+            request.input('opis', sql.NVarChar, `%${opis.trim()}%`);
+        }
+        if (pocetak && pocetak.trim()) {
+            const pVal = pocetak.trim().length === 16 ? pocetak.trim() + ':00' : pocetak.trim();
+            conditions.push('d.pocetak >= @pocetak');
+            request.input('pocetak', sql.DateTime2, pVal);
+        }
+        if (kraj && kraj.trim()) {
+            const kVal = kraj.trim().length === 16 ? kraj.trim() + ':00' : kraj.trim();
+            conditions.push('d.kraj <= @kraj');
+            request.input('kraj', sql.DateTime2, kVal);
+        }
+        if (izvor && izvor.trim()) {
+            const izvVal = izvor.trim();
+            if (izvVal === '1') {
+                conditions.push("d.izvor IS NOT NULL AND d.izvor != ''");
+            } else if (izvVal === '0') {
+                conditions.push("(d.izvor IS NULL OR d.izvor = '')");
+            } else {
+                conditions.push('d.izvor LIKE @izvor');
+                request.input('izvor', sql.NVarChar, `%${izvVal}%`);
+            }
+        }
+        if (korisnik && korisnik.trim()) {
+            conditions.push('k.korisnik LIKE @korisnik');
+            request.input('korisnik', sql.NVarChar, `%${korisnik.trim()}%`);
+        }
+        if (prostorno === '1') {
+            conditions.push("d.koordinate IS NOT NULL AND d.koordinate != ''");
+        } else if (prostorno === '0') {
+            conditions.push("(d.koordinate IS NULL OR d.koordinate = '')");
+        }
+        if (vremenski === '1') {
+            conditions.push('d.kraj IS NOT NULL AND d.kraj != d.pocetak');
+        } else if (vremenski === '0') {
+            conditions.push('(d.kraj IS NULL OR d.kraj = d.pocetak)');
+        }
+        if (stanje === '0' || stanje === '1') {
+            conditions.push('d.stanje = @stanje');
+            request.input('stanje', sql.NVarChar, stanje);
+        }
+
+        if (conditions.length > 0) {
+            query += ' WHERE ' + conditions.join(' AND ');
+        }
+        query += ' ORDER BY d.id DESC LIMIT 100';
+
+        const result = await request.query(query);
+        const results = result.recordset.map(row => ({
+            id: row.id,
+            opis: row.opis,
+            pocetak: row.pocetak,
+            kraj: row.kraj,
+            pocetak_fmt: row.pocetak ? new Date(row.pocetak).toLocaleString('sr-RS') : '',
+            kraj_fmt: row.kraj ? new Date(row.kraj).toLocaleString('sr-RS') : '',
+            izvor: row.izvor,
+            zapis: row.zapis,
+            zapis_naziv: row.zapis_naziv || null,
+            koordinate: row.koordinate,
+            stanje: row.stanje,
+            korisnik: row.korisnik,
+            unos: row.unos ? new Date(row.unos).toLocaleString('sr-RS') : ''
+        }));
+
+        res.set('Cache-Control', 'no-store');
+        res.json({ success: true, results });
+    } catch (err) {
+        console.error('Error searching urednik dogadjaji:', err);
+        res.status(500).json({ error: 'Грешка при претрази догађаја' });
+    }
+});
+
+// GET /api/urednik/dogadjaji/:id - Get single dogadjaj details
+app.get('/api/urednik/dogadjaji/:id', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { id } = req.params;
+        if (!/^\d+$/.test(id)) {
+            return res.status(400).json({ error: 'Неисправан ID догађаја' });
+        }
+
+        const pool = await poolPromise;
+        const result = await pool.request()
+            .input('id', sql.Int, parseInt(id, 10))
+            .query(`
+                SELECT d.id, d.opis, d.pocetak, d.kraj, d.izvor, d.zapis, z.naziv AS zapis_naziv,
+                       d.koordinate, d.stanje, d.unos, d.korisnik_id, k.korisnik
+                FROM dogadjaji d
+                LEFT JOIN korisnik k ON d.korisnik_id = k.id
+                LEFT JOIN zapisi z ON d.zapis = z.id
+                WHERE d.id = @id
+            `);
+
+        if (result.recordset.length === 0) {
+            return res.status(404).json({ error: 'Догађај није пронађен' });
+        }
+
+        res.set('Cache-Control', 'no-store');
+        res.json({ success: true, dogadjaj: result.recordset[0] });
+    } catch (err) {
+        console.error('Error fetching urednik dogadjaj:', err);
+        res.status(500).json({ error: 'Грешка при учитавању догађаја' });
+    }
+});
+
+// PUT /api/urednik/dogadjaji/:id - Edit dogadjaj
+app.put('/api/urednik/dogadjaji/:id', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { id } = req.params;
+        if (!/^\d+$/.test(id)) {
+            return res.status(400).json({ error: 'Неисправан ID догађаја' });
+        }
+
+        const { opis, pocetak, kraj, izvor, zapis, koordinate, stanje } = req.body;
+        if (!opis || opis.trim().length < 10) {
+            return res.status(400).json({ error: 'Опис мора имати најмање 10 карактера' });
+        }
+        if (opis.trim().length > 500) {
+            return res.status(400).json({ error: 'Опис може имати највише 500 карактера' });
+        }
+        if (!pocetak || !String(pocetak).trim()) {
+            return res.status(400).json({ error: 'Почетак је обавезан' });
+        }
+        if (!izvor || !izvor.trim()) {
+            return res.status(400).json({ error: 'Извор је обавезан' });
+        }
+        if (izvor.trim().length > 500) {
+            return res.status(400).json({ error: 'Извор може имати највише 500 карактера' });
+        }
+
+        let parsedZapis = null;
+        if (zapis !== undefined && zapis !== null && String(zapis).trim() !== '') {
+            const trimmedZapis = String(zapis).trim();
+            if (!/^\d+$/.test(trimmedZapis)) {
+                return res.status(400).json({ error: 'Неисправан ID записа' });
+            }
+            parsedZapis = parseInt(trimmedZapis, 10);
+        }
+
+        let pVal = String(pocetak).trim();
+        if (pVal.length === 16) pVal += ':00';
+        let kVal = kraj && String(kraj).trim() ? String(kraj).trim() : null;
+        if (kVal && kVal.length === 16) kVal += ':00';
+
+        const pool = await poolPromise;
+        const reqUpdate = pool.request()
+            .input('id', sql.Int, parseInt(id, 10))
+            .input('opis', sql.NVarChar, opis.trim())
+            .input('pocetak', sql.DateTime2, pVal)
+            .input('kraj', sql.DateTime2, kVal)
+            .input('izvor', sql.NVarChar, izvor.trim())
+            .input('zapis', sql.Int, parsedZapis)
+            .input('koordinate', sql.NVarChar, koordinate && String(koordinate).trim() ? String(koordinate).trim() : null);
+
+        let updateSql = `
+            UPDATE dogadjaji
+            SET opis = @opis, pocetak = @pocetak, kraj = @kraj,
+                izvor = @izvor, zapis = @zapis, koordinate = @koordinate
+        `;
+        if (stanje === '0' || stanje === '1') {
+            reqUpdate.input('stanje', sql.NVarChar, stanje);
+            updateSql += ', stanje = @stanje';
+        }
+        updateSql += ' WHERE id = @id';
+
+        const result = await reqUpdate.query(updateSql);
+        if (result.rowsAffected[0] === 0) {
+            return res.status(404).json({ error: 'Догађај није пронађен' });
+        }
+
+        res.json({ success: true, message: 'Догађај је успјешно измијењен' });
+    } catch (err) {
+        console.error('Error updating urednik dogadjaj:', err);
+        res.status(500).json({ error: 'Грешка при измјени догађаја' });
+    }
+});
+
+// DELETE /api/urednik/dogadjaji/:id - Delete dogadjaj
+app.delete('/api/urednik/dogadjaji/:id', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { id } = req.params;
+        if (!/^\d+$/.test(id)) {
+            return res.status(400).json({ error: 'Неисправан ID догађаја' });
+        }
+
+        const pool = await poolPromise;
+        const existing = await pool.request()
+            .input('id', sql.Int, parseInt(id, 10))
+            .query('SELECT id, korisnik_id FROM dogadjaji WHERE id = @id');
+
+        if (existing.recordset.length === 0) {
+            return res.status(404).json({ error: 'Догађај није пронађен' });
+        }
+
+        const record = existing.recordset[0];
+        await pool.request()
+            .input('id', sql.Int, parseInt(id, 10))
+            .query('DELETE FROM dogadjaji WHERE id = @id');
+
+        if (record.korisnik_id) {
+            await pool.request()
+                .input('userId', sql.Int, record.korisnik_id)
+                .query('UPDATE korisnik SET brojac_dogadjaja = GREATEST(COALESCE(brojac_dogadjaja, 0) - 1, 0) WHERE id = @userId');
+        }
+
+        res.json({ success: true, message: 'Догађај је успјешно обрисан' });
+    } catch (err) {
+        console.error('Error deleting urednik dogadjaj:', err);
+        res.status(500).json({ error: 'Грешка при брисању догађаја' });
+    }
+});
+
+// ============================================
+// Stavke (Theme Items) Urednik API Routes
+// ============================================
+
+// GET /api/v2/urednik/stavke/pending-summary - List themes with pending counts
+app.get('/api/v2/urednik/stavke/pending-summary', async (req, res) => {
+    try {
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
+
+        const pool = await poolPromise;
+        const themesResult = await pool.request().query('SELECT id, naziv FROM teme');
+        const allThemes = themesResult.recordset || [];
+        const themes = perms.isOwner
+            ? allThemes
+            : allThemes.filter(t => perms.canModerateTema(t.id));
+        const summary = [];
+
+        for (const theme of themes) {
+            const tableName = `Table_${theme.id}`;
+            try {
+                const countResult = await pool.request().query(`SELECT COUNT(*) as count FROM ${tableName} WHERE stanje = '0'`);
+                const pendingCount = countResult.recordset[0].count;
+                if (pendingCount > 0) {
+                    summary.push({
+                        id: theme.id,
+                        naziv: theme.naziv,
+                        count: pendingCount
+                    });
+                }
+            } catch (err) {
+                // Table might not exist or other issues, skip
+            }
+        }
+
+        // Sort by count descending
+        summary.sort((a, b) => b.count - a.count);
+        res.json({ success: true, results: summary });
+
+    } catch (err) {
+        console.error('Error fetching stavke pending summary:', err);
+        res.status(500).json({ error: 'Грешка при добављању извјештаја' });
+    }
+});
+
+// GET /api/v2/urednik/stavke/pending/:tema_id - Detailed pending items for a theme
+app.get('/api/v2/urednik/stavke/pending/:tema_id', async (req, res) => {
+    try {
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
+
+        const { tema_id } = req.params;
+        if (!/^\d+$/.test(tema_id)) {
+            return res.status(400).json({ error: 'Неисправан ID теме' });
+        }
+
+        if (!perms.canModerateTema(tema_id)) {
+            return res.status(403).json({ error: 'Немате дозволу за ову тему' });
+        }
+
+        const tableName = `Table_${tema_id}`;
+        const pool = await poolPromise;
+
+        // 1. Fetch pending records - Join with zapisi for filename
+        const pendingResult = await pool.request().query(`
+            SELECT t.ID, t.vrsta, t.podvrsta, t.razred, t.vrijeme0, t.vrijeme1, 
+                   t.tacke, t.tacke0, t.opis, t.izvor, t.dodao, t.dodao_vrijeme, t.tv, t.tp, t.zapis,
+                   k.korisnik, z.naziv as zapis_naziv
+            FROM ${tableName} t
+            LEFT JOIN korisnik k ON t.dodao = k.id
+            LEFT JOIN zapisi z ON t.zapis = z.id
+            WHERE t.stanje = '0'
+            ORDER BY t.dodao_vrijeme DESC
+        `);
+        const pending = pendingResult.recordset;
+
+        if (pending.length === 0) {
+            return res.json({ success: true, pending: [], existing: [] });
+        }
+
+        // 2. Calculate time window
+        let minDate = null;
+        let maxDate = null;
+        pending.forEach(row => {
+            if (row.vrijeme0 && (!minDate || row.vrijeme0 < minDate)) minDate = row.vrijeme0;
+            if (row.vrijeme1 && (!maxDate || row.vrijeme1 > maxDate)) maxDate = row.vrijeme1;
+        });
+
+        // 3. Fetch existing records in window - Join with zapisi
+        let existing = [];
+        if (minDate && maxDate) {
+            const request = pool.request();
+            request.input('min', sql.DateTime2, minDate);
+            request.input('max', sql.DateTime2, maxDate);
+            const existingResult = await request.query(`
+                SELECT t.ID, t.vrsta, t.podvrsta, t.razred, t.vrijeme0, t.vrijeme1, t.tacke0, t.tacke, t.opis, t.izvor, t.dodao_vrijeme, t.izmjenio_vrijeme, t.tp, t.tv, t.zapis,
+                       z.naziv as zapis_naziv
+                FROM ${tableName} t
+                LEFT JOIN zapisi z ON t.zapis = z.id
+                WHERE t.stanje = '1' AND (
+                    (t.vrijeme0 <= @max AND t.vrijeme1 >= @min)
+                )
+            `);
+            existing = existingResult.recordset;
+        }
+
+        // 4. Fetch theme options for display mapping
+        const optionsResult = await pool.request()
+            .input('tema_id', sql.Int, tema_id)
+            .query('SELECT tip, redosled, vrednost FROM teme_opcije WHERE tema_id = @tema_id');
+
+        const options = { razred: {}, vrsta: {}, podvrsta: {} };
+        optionsResult.recordset.forEach(row => {
+            if (options[row.tip]) options[row.tip][row.redosled] = row.vrednost;
+        });
+
+        res.json({
+            success: true,
+            pending: pending.map(row => ({
+                ...row,
+                vrijeme0_fmt: row.vrijeme0 ? new Date(row.vrijeme0).toLocaleString('sr-RS') : '',
+                vrijeme1_fmt: row.vrijeme1 ? new Date(row.vrijeme1).toLocaleString('sr-RS') : ''
+            })),
+            existing: existing,
+            options: options
+        });
+
+    } catch (err) {
+        console.error('Error fetching stavke pending detail:', err);
+        res.status(500).json({ error: 'Грешка при добављању детаља' });
+    }
+});
+
+// POST /api/v2/urednik/stavke/process - Bulk approve/delete stavke
+app.post('/api/v2/urednik/stavke/process', async (req, res) => {
+    try {
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
+
+        const { tema_id, approve, delete: deleteIds } = req.body;
+        if (!/^\d+$/.test(tema_id)) {
+            return res.status(400).json({ error: 'Неисправан ID теме' });
+        }
+
+        if (!perms.canModerateTema(tema_id)) {
+            return res.status(403).json({ error: 'Немате дозволу за ову тему' });
+        }
+
+        const tableName = `Table_${tema_id}`;
+        const pool = await poolPromise;
+        let approvedCount = 0;
+        let deletedCount = 0;
+
+        if (approve && approve.length > 0) {
+            const request = pool.request();
+            request.input('odobrio', sql.Int, req.session.user.id);
+            const placeholders = approve.map((_, i) => `@id${i}`).join(',');
+            approve.forEach((id, i) => request.input(`id${i}`, sql.Int, id));
+            const result = await request.query(`UPDATE ${tableName} SET stanje = '1', odobrio = @odobrio, odobrio_vrijeme = GETUTCDATE() WHERE ID IN (${placeholders}) AND stanje = '0'`);
+            approvedCount = result.rowsAffected[0];
+        }
+
+        if (deleteIds && deleteIds.length > 0) {
+            const request = pool.request();
+            const placeholders = deleteIds.map((_, i) => `@id${i}`).join(',');
+            deleteIds.forEach((id, i) => request.input(`id${i}`, sql.Int, id));
+            const result = await request.query(`DELETE FROM ${tableName} WHERE ID IN (${placeholders}) AND stanje = '0'`);
+            deletedCount = result.rowsAffected[0];
+        }
+
+        res.json({ success: true, approved: approvedCount, deleted: deletedCount });
+
+    } catch (err) {
+        console.error('Error processing stavke:', err);
+        res.status(500).json({ error: 'Грешка при обради' });
+    }
+});
+
+// ============================================
+// Novosti (News) API Routes
+// ============================================
+
+// POST /api/novosti (Insert new news)
+app.post('/api/novosti', async (req, res) => {
+    try {
+        // 1. Authentication & editor check
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { opis, vaznost, posalji_epostom } = req.body;
+        const korisnik_id = req.session.user.id;
+        const parsedVaznost = Number.isInteger(Number(vaznost)) ? Number(vaznost) : 0;
+        const safeVaznost = [0, 1, 2].includes(parsedVaznost) ? parsedVaznost : 0;
+        const shouldSendEmail = posalji_epostom === undefined ? (safeVaznost === 2) : Boolean(posalji_epostom);
+
+        // 2. Validation
+        if (!opis) {
+            return res.status(400).json({ error: 'Опис је обавезан.' });
+        }
+
+        if (opis.length < 10) {
+            return res.status(400).json({ error: 'Опис мора имати најмање 10 карактера.' });
+        }
+
+        if (opis.length > 4000) {
+            return res.status(400).json({ error: 'Опис не смије бити дужи од 4000 карактера.' });
+        }
+
+        const pool = await poolPromise;
+        const request = pool.request();
+
+        request.input('opis', sql.NVarChar, opis);
+        request.input('uneo', sql.Int, korisnik_id);
+        request.input('vaznost', sql.Int, safeVaznost);
+
+        // Insert with current server time (UTC)
+        await request.query(`
+            INSERT INTO novosti (vrijeme, opis, uneo, vaznost)
+            VALUES (GETUTCDATE(), @opis, @uneo, @vaznost)
+        `);
+
+        // Send notifications to subscribers only when requested
+        let emailSentCount = 0;
+        if (shouldSendEmail) {
+            try {
+                console.log('Fetching subscribers for news notification...');
+                const subscribersResult = await pool.request()
+                    .query("SELECT eposta FROM korisnik WHERE obavjestenja IS TRUE");
+                const subscribers = subscribersResult.recordset.map(r => r.eposta).filter(e => e);
+
+                console.log(`Found ${subscribers.length} subscribers.`);
+
+                if (subscribers.length > 0) {
+                    const subject = safeVaznost === 2
+                        ? 'Важна новост на странама Карта.СРБ'
+                        : 'Новости на странама Карта.СРБ';
+                    const data = await sendEmail({
+                        to: 'kontakt@1.xn--80aa2azak.xn--90a3ac', // Primary recipient (self)
+                        bcc: subscribers,
+                        subject: subject,
+                        html: `На странама Карта.СРБ је објављена новост: '${opis}'.
+<br><br>
+Ако желите да се одјавите са примања ових порука то можете да учините у дијелу "корисник" измјеном поља за обавјештавање!`
+                    });
+                    emailSentCount = subscribers.length;
+                    console.log('News notifications sent successfully:', data);
+                }
+            } catch (emailErr) {
+                console.error('Error sending news notifications:', emailErr);
+                // Non-blocking error for the user
+            }
+        }
+
+        res.json({
+            success: true,
+            message: shouldSendEmail
+                ? `Новости успјешно додате (послато е-поштом: ${emailSentCount}).`
+                : 'Новости успјешно додате.',
+            vaznost: safeVaznost,
+            emailSent: shouldSendEmail,
+            emailSentCount
+        });
+
+    } catch (err) {
+        console.error('Error in novosti insert:', err);
+        res.status(500).json({ error: 'Грешка при упису новости.' });
+    }
+});
+
+// PUT /api/novosti/:id/vaznost (Update importance of an existing news item)
+app.put('/api/novosti/:id/vaznost', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const id = parseInt(req.params.id, 10);
+        const parsedVaznost = parseInt(req.body.vaznost, 10);
+
+        if (!Number.isInteger(id) || id <= 0) {
+            return res.status(400).json({ error: 'Неисправан ИД новости.' });
+        }
+        if (![0, 1, 2].includes(parsedVaznost)) {
+            return res.status(400).json({ error: 'Неисправна важност (дозвољено: 0, 1 или 2).' });
+        }
+
+        const pool = await poolPromise;
+        const request = pool.request();
+        request.input('id', sql.Int, id);
+        request.input('vaznost', sql.Int, parsedVaznost);
+
+        const result = await request.query(`
+            UPDATE novosti SET vaznost = @vaznost WHERE id = @id
+        `);
+
+        if (!result.rowsAffected || result.rowsAffected[0] === 0) {
+            return res.status(404).json({ error: 'Новост није пронађена.' });
+        }
+
+        res.json({ success: true, id, vaznost: parsedVaznost });
+    } catch (err) {
+        console.error('Error updating novosti vaznost:', err);
+        res.status(500).json({ error: 'Грешка при измјени важности новости.' });
+    }
+});
+
+// PUT /api/novosti/:id (Edit opis, vrijeme, vaznost of an existing news item)
+app.put('/api/novosti/:id', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const id = parseInt(req.params.id, 10);
+        if (!Number.isInteger(id) || id <= 0) {
+            return res.status(400).json({ error: 'Неисправан ИД новости.' });
+        }
+
+        const opis = req.body.opis ? String(req.body.opis).trim() : '';
+        if (opis.length < 10) {
+            return res.status(400).json({ error: 'Опис мора имати најмање 10 карактера.' });
+        }
+        if (opis.length > 4000) {
+            return res.status(400).json({ error: 'Опис не смије бити дужи од 4000 карактера.' });
+        }
+
+        const parsedVaznost = req.body.vaznost !== undefined ? parseInt(req.body.vaznost, 10) : 0;
+        if (![0, 1, 2].includes(parsedVaznost)) {
+            return res.status(400).json({ error: 'Неисправна важност (дозвољено: 0, 1 или 2).' });
+        }
+
+        let parsedVrijeme = null;
+        if (req.body.vrijeme && String(req.body.vrijeme).trim()) {
+            let vStr = String(req.body.vrijeme).trim();
+            if (/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(vStr)) {
+                vStr = vStr.replace(' ', 'T') + ':00';
+            } else if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(vStr)) {
+                vStr += ':00';
+            }
+            const d = new Date(vStr);
+            if (isNaN(d.getTime())) {
+                return res.status(400).json({ error: 'Неисправан датум/вријеме.' });
+            }
+            parsedVrijeme = d;
+        }
+
+        const pool = await poolPromise;
+        const request = pool.request()
+            .input('id', sql.Int, id)
+            .input('opis', sql.NVarChar, opis)
+            .input('vaznost', sql.Int, parsedVaznost);
+
+        let updateSql = 'UPDATE novosti SET opis = @opis, vaznost = @vaznost';
+        if (parsedVrijeme) {
+            request.input('vrijeme', sql.DateTime2, parsedVrijeme);
+            updateSql += ', vrijeme = @vrijeme';
+        }
+        updateSql += ' WHERE id = @id RETURNING id, vrijeme, opis, COALESCE(vaznost, 0) AS vaznost';
+
+        const result = await request.query(updateSql);
+        if (!result.recordset || result.recordset.length === 0) {
+            return res.status(404).json({ error: 'Новост није пронађена.' });
+        }
+
+        res.json({
+            success: true,
+            message: 'Новост је успјешно измијењена.',
+            novost: result.recordset[0]
+        });
+    } catch (err) {
+        console.error('Error updating novost:', err);
+        res.status(500).json({ error: 'Грешка при измјени новости.' });
+    }
+});
+
+// DELETE /api/novosti/:id (Delete an existing news item)
+app.delete('/api/novosti/:id', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const id = parseInt(req.params.id, 10);
+        if (!Number.isInteger(id) || id <= 0) {
+            return res.status(400).json({ error: 'Неисправан ИД новости.' });
+        }
+
+        const pool = await poolPromise;
+        const result = await pool.request()
+            .input('id', sql.Int, id)
+            .query('DELETE FROM novosti WHERE id = @id');
+
+        if (!result.rowsAffected || result.rowsAffected[0] === 0) {
+            return res.status(404).json({ error: 'Новост није пронађена.' });
+        }
+
+        res.json({ success: true, message: 'Новост је успјешно обрисана.' });
+    } catch (err) {
+        console.error('Error deleting novost:', err);
+        res.status(500).json({ error: 'Грешка при брисању новости.' });
+    }
+});
+
+// GET /api/novosti (Fetch news)
+app.get('/api/novosti', async (req, res) => {
+    try {
+        const pool = await poolPromise;
+        // Fetch top 25, ordered by time DESC
+        const result = await pool.request().query('SELECT TOP 25 id, vrijeme, opis, COALESCE(vaznost, 0) AS vaznost FROM novosti ORDER BY vrijeme DESC');
+
+        res.json(result.recordset);
+    } catch (err) {
+        console.error('Error fetching novosti:', err);
+        res.status(500).json({ error: 'Грешка при добављању новости.' });
+    }
+});
+
+// GET /api/opste/stats (General statistics for Opste tab)
+app.get('/api/opste/stats', async (req, res) => {
+    try {
+        const pool = await poolPromise;
+
+        // 1. Basic counts
+        const novostiCount = await pool.request().query('SELECT COUNT(*) as count FROM novosti');
+        const temeCount = await pool.request().query('SELECT COUNT(*) as count FROM teme');
+        const dogadjajiCount = await pool.request().query('SELECT COUNT(*) as count FROM dogadjaji WHERE stanje = \'1\'');
+        const zapisiCount = await pool.request().query('SELECT COUNT(*) as count FROM zapisi WHERE stanje = \'1\'');
+        const korisnikCount = await pool.request().query('SELECT COUNT(*) as count FROM korisnik');
+
+        // 2. Sum of all Table_X records
+        const themesResult = await pool.request().query('SELECT id FROM teme');
+        const themes = themesResult.recordset;
+        let stavkiTotal = 0;
+
+        for (const theme of themes) {
+            const tableName = `Table_${theme.id}`;
+            try {
+                const stavkiResult = await pool.request().query(`SELECT COUNT(*) as count FROM ${tableName} WHERE stanje = '1'`);
+                // Ensure integer addition, Postgres returns COUNT as string (bigint)
+                stavkiTotal += parseInt(stavkiResult.recordset[0].count, 10) || 0;
+            } catch (err) {
+                // Ignore if table doesn't exist
+            }
+        }
+
+        // 3. Top 5 contributors
+        // Formula: (brojac_stavki * 10) + brojac_dogadjaja + brojac_zapisa
+        const topContributors = await pool.request().query(`
+            SELECT TOP 5 
+                korisnik, 
+                brojac_stavki, 
+                brojac_dogadjaja, 
+                brojac_zapisa,
+                (ISNULL(brojac_stavki, 0) * 10 + ISNULL(brojac_dogadjaja, 0) + ISNULL(brojac_zapisa, 0)) as points
+            FROM korisnik
+            ORDER BY points DESC
+        `);
+
+        res.json({
+            pregled: {
+                novosti: novostiCount.recordset[0].count,
+                tema: temeCount.recordset[0].count,
+                stavki: stavkiTotal,
+                dogadjaja: dogadjajiCount.recordset[0].count,
+                zapisa: zapisiCount.recordset[0].count,
+                korisnika: korisnikCount.recordset[0].count
+            },
+            izbor: topContributors.recordset.map(u => ({
+                username: u.korisnik,
+                stavki: u.brojac_stavki || 0,
+                dogadjaja: u.brojac_dogadjaja || 0,
+                zapisa: u.brojac_zapisa || 0,
+                points: u.points
+            }))
+        });
+
+    } catch (err) {
+        console.error('Error fetching opste stats:', err);
+        res.status(500).json({ error: 'Грешка при добављању статистике.' });
+    }
+});
+
+// ============================================
+// Urednik (Editor) API Routes - User Management
+// ============================================
+
+// GET /api/urednik/users/search - Search users by username or email
+app.get('/api/urednik/users/search', async (req, res) => {
+    try {
+        const perms = await requireOwner(req, res);
+        if (!perms) return;
+
+        const { q } = req.query;
+        if (!q || q.length < 2) {
+            return res.json({ success: true, results: [] });
+        }
+
+        const pool = await poolPromise;
+        await ensurePermissionSchema(pool);
+        const result = await pool.request()
+            .input('search', sql.NVarChar, `%${q}%`)
+            .query(`
+                SELECT k.id, k.korisnik, k.eposta, k.urednik, k.moze_ucitati, k.blokiran,
+                       (SELECT COUNT(*) FROM korisnik_tema_prava p WHERE p.korisnik_id = k.id AND p.nivo = 'urednik') AS urednik_tema_cnt,
+                       (SELECT COUNT(*) FROM korisnik_tema_prava p WHERE p.korisnik_id = k.id AND p.nivo = 'direktan_unos') AS direktan_tema_cnt
+                FROM korisnik k
+                WHERE k.korisnik LIKE @search OR k.eposta LIKE @search
+                ORDER BY k.id
+            `);
+
+        res.set('Cache-Control', 'no-store');
+        res.json({
+            success: true,
+            results: (result.recordset || []).map(r => ({
+                id: r.id,
+                korisnik: r.korisnik,
+                eposta: r.eposta,
+                is_owner: isOwnerValue(r.urednik),
+                moze_ucitati: r.moze_ucitati === 1 || r.moze_ucitati === true,
+                blokiran: r.blokiran === 1 || r.blokiran === true,
+                urednik_tema_cnt: parseInt(r.urednik_tema_cnt, 10) || 0,
+                direktan_tema_cnt: parseInt(r.direktan_tema_cnt, 10) || 0
+            }))
+        });
+    } catch (err) {
+        console.error('Error searching users:', err);
+        res.status(500).json({ error: 'Грешка при претрази корисника' });
+    }
+});
+
+// GET /api/urednik/users/:id - Get detailed user info, stats, and per-theme permissions
+app.get('/api/urednik/users/:id', async (req, res) => {
+    try {
+        const perms = await requireOwner(req, res);
+        if (!perms) return;
+
+        const { id } = req.params;
+        const pool = await poolPromise;
+        await ensurePermissionSchema(pool);
+
+        // Fetch user data, per-theme permissions, and list of all themes in parallel
+        const [userResult, pravaResult, temeResult] = await Promise.all([
+            pool.request()
+                .input('id', sql.Int, id)
+                .query(`
+                    SELECT k.id, k.ime, k.prezime, k.korisnik, k.eposta, k.slika_url, k.pristup0, k.pristup1,
+                           k.brojac_pristupa, k.brojac_stavki, k.brojac_zapisa, k.brojac_dogadjaja,
+                           (SELECT COUNT(*) FROM comments c WHERE c.creator = k.id) AS brojac_misljenja,
+                           k.moze_ucitati, k.urednik, k.blokiran, k.napomena
+                    FROM korisnik k
+                    WHERE k.id = @id
+                `),
+            pool.request()
+                .input('id', sql.Int, id)
+                .query('SELECT tema_id, nivo FROM korisnik_tema_prava WHERE korisnik_id = @id'),
+            pool.request()
+                .query('SELECT id, naziv FROM teme ORDER BY id')
+        ]);
+
+        if (userResult.recordset.length === 0) {
+            return res.status(404).json({ error: 'Корисник није пронађен' });
+        }
+
+        const user = userResult.recordset[0];
+        user.brojac_misljenja = parseInt(user.brojac_misljenja, 10) || 0;
+        user.is_owner = isOwnerValue(user.urednik);
+        user.tema_prava = (pravaResult.recordset || []).map(r => ({
+            tema_id: Number(r.tema_id),
+            nivo: r.nivo
+        }));
+
+        res.set('Cache-Control', 'no-store');
+        res.json({
+            success: true,
+            user,
+            teme: (temeResult.recordset || []).map(t => ({ id: Number(t.id), naziv: t.naziv }))
+        });
+    } catch (err) {
+        console.error('Error fetching user details:', err);
+        res.status(500).json({ error: 'Грешка при добављању података о кориснику' });
+    }
+});
+
+// POST /api/urednik/users/update - Update user status and per-theme permissions (Owner only)
+app.post('/api/urednik/users/update', async (req, res) => {
+    try {
+        const perms = await requireOwner(req, res);
+        if (!perms) return;
+
+        const { id, moze_ucitati, blokiran, napomena, tema_prava } = req.body;
+        const targetId = parseInt(id, 10);
+
+        if (!Number.isInteger(targetId) || targetId <= 0) {
+            return res.status(400).json({ error: 'Недостаје ID корисника' });
+        }
+
+        const pool = await poolPromise;
+        await ensurePermissionSchema(pool);
+
+        // Protect owner account from being blocked
+        const targetCheck = await pool.request()
+            .input('id', sql.Int, targetId)
+            .query('SELECT urednik FROM korisnik WHERE id = @id');
+
+        if (targetCheck.recordset.length === 0) {
+            return res.status(404).json({ error: 'Корисник није пронађен' });
+        }
+
+        const targetIsOwner = isOwnerValue(targetCheck.recordset[0].urednik);
+        if (targetIsOwner && blokiran) {
+            return res.status(400).json({ error: 'Главни уредник (власник) не може бити блокиран' });
+        }
+
+        await pool.request()
+            .input('id', sql.Int, targetId)
+            .input('moze_ucitati', sql.Bit, moze_ucitati ? 1 : 0)
+            .input('blokiran', sql.Bit, targetIsOwner ? 0 : (blokiran ? 1 : 0))
+            .input('napomena', sql.NVarChar, napomena || null)
+            .query(`
+                UPDATE korisnik 
+                SET moze_ucitati = @moze_ucitati, 
+                    blokiran = @blokiran, 
+                    napomena = @napomena 
+                WHERE id = @id
+            `);
+
+        // Update per-theme permissions if provided (replace cleanly)
+        if (Array.isArray(tema_prava)) {
+            await pool.request()
+                .input('korisnik_id', sql.Int, targetId)
+                .query('DELETE FROM korisnik_tema_prava WHERE korisnik_id = @korisnik_id');
+
+            for (const entry of tema_prava) {
+                const tid = parseInt(entry && entry.tema_id, 10);
+                const nivo = entry && entry.nivo;
+                if (Number.isInteger(tid) && tid > 0 && (nivo === 'direktan_unos' || nivo === 'urednik')) {
+                    await pool.request()
+                        .input('korisnik_id', sql.Int, targetId)
+                        .input('tema_id', sql.Int, tid)
+                        .input('nivo', sql.NVarChar, nivo)
+                        .query(`
+                            INSERT INTO korisnik_tema_prava (korisnik_id, tema_id, nivo)
+                            VALUES (@korisnik_id, @tema_id, @nivo)
+                            ON CONFLICT (korisnik_id, tema_id) DO UPDATE SET nivo = EXCLUDED.nivo
+                        `);
+                }
+            }
+        }
+
+        // Immediately invalidate cached permissions so changes take effect right away
+        invalidateUserPermissions(targetId);
+
+        res.json({ success: true, message: 'Подаци успјешно ажурирани' });
+    } catch (err) {
+        console.error('Error updating user:', err);
+        res.status(500).json({ error: 'Грешка при ажурирању корисника' });
+    }
+});
+
+// ============================================
+// Urednik (Editor) API Routes - Summary Counts & Backup Tracking
+// ============================================
+
+async function ensureCommentsModerationColumn(pool) {
+    await pool.request().query(`
+        ALTER TABLE comments ADD COLUMN IF NOT EXISTS pregledano_downvotes INTEGER DEFAULT 0
+    `);
+}
+
+async function ensureBekapLogTable(pool) {
+    await pool.request().query(`
+        CREATE TABLE IF NOT EXISTS bekap_log (
+            id SERIAL PRIMARY KEY,
+            created_at TIMESTAMP WITH TIME ZONE DEFAULT CURRENT_TIMESTAMP,
+            korisnik_id INTEGER,
+            tip VARCHAR(20) DEFAULT 'baza',
+            napomena VARCHAR(255)
+        )
+    `);
+    await pool.request().query(`
+        ALTER TABLE bekap_log ADD COLUMN IF NOT EXISTS tip VARCHAR(20) DEFAULT 'baza'
+    `);
+}
+
+function collectUploadFiles(rootDir, sinceDate) {
+    const files = [];
+    let totalSize = 0;
+    if (!fs.existsSync(rootDir)) {
+        return { files, totalSize };
+    }
+    const sinceMs = sinceDate ? new Date(sinceDate).getTime() : null;
+
+    function walk(dir) {
+        let entries;
+        try {
+            entries = fs.readdirSync(dir, { withFileTypes: true });
+        } catch (e) {
+            return;
+        }
+        for (const entry of entries) {
+            const fullPath = path.join(dir, entry.name);
+            if (entry.isDirectory()) {
+                walk(fullPath);
+            } else if (entry.isFile()) {
+                try {
+                    const stat = fs.statSync(fullPath);
+                    if (!sinceMs || stat.mtimeMs > sinceMs) {
+                        const relPath = path.relative(rootDir, fullPath).replace(/\\/g, '/');
+                        files.push({ fullPath, relPath, size: stat.size, mtime: stat.mtime });
+                        totalSize += stat.size;
+                    }
+                } catch (e) {
+                    // Skip unreadable file
+                }
+            }
+        }
+    }
+
+    walk(rootDir);
+    return { files, totalSize };
+}
+
+function formatBackupFilenameTimestamp(date = new Date()) {
+    const yyyy = date.getFullYear();
+    const mm = String(date.getMonth() + 1).padStart(2, '0');
+    const dd = String(date.getDate()).padStart(2, '0');
+    const hh = String(date.getHours()).padStart(2, '0');
+    const mi = String(date.getMinutes()).padStart(2, '0');
+    return `${yyyy}-${mm}-${dd}_${hh}-${mi}`;
+}
+
+// GET /api/urednik/summary-counts - Pending approval counts, reported opinions count, and backup status
+app.get('/api/urednik/summary-counts', async (req, res) => {
+    try {
+        const perms = await requireUrednikAccess(req, res);
+        if (!perms) return;
+
+        const pool = await poolPromise;
+
+        // Fast scoped path for Theme Editors (only count pending stavke in their assigned themes)
+        if (!perms.isOwner) {
+            let pendingStavki = 0;
+            for (const tid of perms.editorTemaIds) {
+                try {
+                    const r = await pool.request().query(`SELECT COUNT(*) AS pending_cnt FROM Table_${tid} WHERE stanje = '0'`);
+                    pendingStavki += parseInt(r.recordset[0]?.pending_cnt, 10) || 0;
+                } catch (e) {
+                    // Table might not exist yet
+                }
+            }
+            res.set('Cache-Control', 'no-store');
+            return res.json({
+                success: true,
+                isOwner: false,
+                pendingStavki
+            });
+        }
+
+        await Promise.all([
+            ensureBekapLogTable(pool),
+            ensureCommentsModerationColumn(pool)
+        ]);
+
+        const [
+            pendingDogadjajiRes,
+            pendingZapisiRes,
+            reportedRes,
+            themesRes,
+            lastDbBackupRes,
+            lastFilesBackupRes
+        ] = await Promise.all([
+            pool.request().query("SELECT COUNT(*) AS count FROM dogadjaji WHERE stanje = '0'"),
+            pool.request().query("SELECT COUNT(*) AS count FROM zapisi WHERE stanje = '0'"),
+            pool.request().query('SELECT COUNT(*) AS count FROM comments WHERE downvote_count > COALESCE(pregledano_downvotes, 0)'),
+            pool.request().query('SELECT id FROM teme'),
+            pool.request().query("SELECT id, created_at, napomena FROM bekap_log WHERE COALESCE(tip, 'baza') = 'baza' ORDER BY created_at DESC LIMIT 1"),
+            pool.request().query("SELECT id, created_at, napomena FROM bekap_log WHERE tip = 'fajlovi' ORDER BY created_at DESC LIMIT 1")
+        ]);
+
+        const pendingDogadjaja = parseInt(pendingDogadjajiRes.recordset[0]?.count, 10) || 0;
+        const pendingZapisa = parseInt(pendingZapisiRes.recordset[0]?.count, 10) || 0;
+        const reportedMisljenja = parseInt(reportedRes.recordset[0]?.count, 10) || 0;
+        const themes = themesRes.recordset || [];
+        const lastBackupRow = lastDbBackupRes.recordset[0] || null;
+        const lastBackupAt = lastBackupRow ? lastBackupRow.created_at : null;
+        const lastFilesBackupRow = lastFilesBackupRes.recordset[0] || null;
+        const lastFileBackupAt = lastFilesBackupRow ? lastFilesBackupRow.created_at : null;
+
+        // Pending stavki across all themes + new stavki since last backup in one pass per theme
+        let pendingStavki = 0;
+        let newStavki = 0;
+
+        for (const theme of themes) {
+            const tableName = `Table_${theme.id}`;
+            try {
+                if (lastBackupAt) {
+                    const r = await pool.request()
+                        .input('since', sql.DateTime2, lastBackupAt)
+                        .query(`
+                            SELECT
+                                SUM(CASE WHEN stanje = '0' THEN 1 ELSE 0 END) AS pending_cnt,
+                                SUM(CASE WHEN dodao_vrijeme > @since THEN 1 ELSE 0 END) AS new_cnt
+                            FROM ${tableName}
+                        `);
+                    pendingStavki += parseInt(r.recordset[0]?.pending_cnt, 10) || 0;
+                    newStavki += parseInt(r.recordset[0]?.new_cnt, 10) || 0;
+                } else {
+                    const r = await pool.request().query(`
+                        SELECT
+                            SUM(CASE WHEN stanje = '0' THEN 1 ELSE 0 END) AS pending_cnt,
+                            COUNT(*) AS total_cnt
+                        FROM ${tableName}
+                    `);
+                    pendingStavki += parseInt(r.recordset[0]?.pending_cnt, 10) || 0;
+                    newStavki += parseInt(r.recordset[0]?.total_cnt, 10) || 0;
+                }
+            } catch (e) {
+                // Table might not exist yet for new themes
+            }
+        }
+
+        let newDogadjaji = 0;
+        let newZapisi = 0;
+        let newMisljenja = 0;
+
+        if (lastBackupAt) {
+            const [dRes, zRes, cRes] = await Promise.all([
+                pool.request().input('since', sql.DateTime2, lastBackupAt)
+                    .query('SELECT COUNT(*) AS count FROM dogadjaji WHERE unos > @since'),
+                pool.request().input('since', sql.DateTime2, lastBackupAt)
+                    .query('SELECT COUNT(*) AS count FROM zapisi WHERE created_at > @since'),
+                pool.request().input('since', sql.DateTime2, lastBackupAt)
+                    .query('SELECT COUNT(*) AS count FROM comments WHERE created > @since')
+            ]);
+            newDogadjaji = parseInt(dRes.recordset[0]?.count, 10) || 0;
+            newZapisi = parseInt(zRes.recordset[0]?.count, 10) || 0;
+            newMisljenja = parseInt(cRes.recordset[0]?.count, 10) || 0;
+        } else {
+            const [dRes, zRes, cRes] = await Promise.all([
+                pool.request().query('SELECT COUNT(*) AS count FROM dogadjaji'),
+                pool.request().query('SELECT COUNT(*) AS count FROM zapisi'),
+                pool.request().query('SELECT COUNT(*) AS count FROM comments')
+            ]);
+            newDogadjaji = parseInt(dRes.recordset[0]?.count, 10) || 0;
+            newZapisi = parseInt(zRes.recordset[0]?.count, 10) || 0;
+            newMisljenja = parseInt(cRes.recordset[0]?.count, 10) || 0;
+        }
+
+        const newEntriesSinceBackup = newStavki + newDogadjaji + newZapisi + newMisljenja;
+        const uploadsRoot = path.join(__dirname, 'uploads');
+        const deltaFiles = collectUploadFiles(uploadsRoot, lastFileBackupAt);
+
+        res.set('Cache-Control', 'no-store');
+        res.json({
+            success: true,
+            isOwner: true,
+            pendingStavki,
+            pendingDogadjaja,
+            pendingZapisa,
+            reportedMisljenja,
+            backup: {
+                lastBackupAt,
+                napomena: lastBackupRow ? lastBackupRow.napomena : null,
+                newEntriesSinceBackup,
+                breakdown: {
+                    stavki: newStavki,
+                    dogadjaji: newDogadjaji,
+                    zapisi: newZapisi,
+                    misljenja: newMisljenja
+                }
+            },
+            filesBackup: {
+                lastFileBackupAt,
+                newFilesCount: deltaFiles.files.length,
+                newFilesSizeBytes: deltaFiles.totalSize
+            }
+        });
+    } catch (err) {
+        console.error('Error fetching urednik summary counts:', err);
+        res.status(500).json({ error: 'Грешка при учитавању прегледа' });
+    }
+});
+
+// GET /api/urednik/backup/database - Stream compressed JSON backup (.json.gz) of all public tables
+app.get('/api/urednik/backup/database', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const poolObj = await poolPromise;
+        await ensureBekapLogTable(poolObj);
+
+        const tablesRes = await poolObj.request().query(`
+            SELECT tablename
+            FROM pg_tables
+            WHERE schemaname = 'public' AND tablename != 'session'
+            ORDER BY tablename
+        `);
+        const tableNames = (tablesRes.recordset || []).map(r => r.tablename);
+
+        const filename = `karta-baza-${formatBackupFilenameTimestamp()}.json.gz`;
+        res.setHeader('Content-Type', 'application/gzip');
+        res.setHeader('Content-Disposition', `attachment; filename="${filename}"`);
+        res.setHeader('Cache-Control', 'no-store');
+
+        const gzip = zlib.createGzip({ level: 6 });
+        gzip.pipe(res);
+
+        const writeChunk = (str) => new Promise((resolve, reject) => {
+            if (gzip.write(str)) {
+                resolve();
+            } else {
+                gzip.once('drain', resolve);
+                gzip.once('error', reject);
+            }
+        });
+
+        await writeChunk(`{"exported_at":${JSON.stringify(new Date().toISOString())},"tables":{`);
+
+        for (let i = 0; i < tableNames.length; i++) {
+            const tbl = tableNames[i];
+            if (!/^[a-zA-Z0-9_]+$/.test(tbl)) continue;
+            const prefix = i > 0 ? ',' : '';
+            await writeChunk(`${prefix}${JSON.stringify(tbl)}:[`);
+
+            const rowsRes = await pool.query(`SELECT * FROM "${tbl}"`);
+            const rows = rowsRes.rows || [];
+            for (let j = 0; j < rows.length; j++) {
+                const rowPrefix = j > 0 ? ',' : '';
+                await writeChunk(`${rowPrefix}${JSON.stringify(rows[j])}`);
+            }
+            await writeChunk(']');
+        }
+
+        await writeChunk('}}');
+        gzip.end();
+
+        res.on('finish', async () => {
+            try {
+                await poolObj.request()
+                    .input('userId', sql.Int, req.session.user.id)
+                    .input('tip', sql.NVarChar, 'baza')
+                    .input('napomena', sql.NVarChar, filename)
+                    .query('INSERT INTO bekap_log (korisnik_id, tip, napomena) VALUES (@userId, @tip, @napomena)');
+            } catch (logErr) {
+                console.error('Error logging database backup:', logErr);
+            }
+        });
+    } catch (err) {
+        console.error('Error streaming database backup:', err);
+        if (!res.headersSent) {
+            res.status(500).json({ error: 'Грешка при креирању бекапа базе' });
+        } else {
+            res.end();
+        }
+    }
+});
+
+// GET /api/urednik/backup/files - Stream ZIP backup of uploads/ (delta by default, or ?mode=full)
+app.get('/api/urednik/backup/files', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const mode = req.query.mode === 'full' ? 'full' : 'delta';
+        const poolObj = await poolPromise;
+        await ensureBekapLogTable(poolObj);
+
+        let sinceDate = null;
+        if (mode === 'delta') {
+            const lastRes = await poolObj.request().query(
+                "SELECT created_at FROM bekap_log WHERE tip = 'fajlovi' ORDER BY created_at DESC LIMIT 1"
+            );
+            sinceDate = lastRes.recordset[0] ? lastRes.recordset[0].created_at : null;
+        }
+
+        const uploadsRoot = path.join(__dirname, 'uploads');
+        const { files, totalSize } = collectUploadFiles(uploadsRoot, sinceDate);
+
+        if (files.length === 0) {
+            return res.status(404).json({ error: 'Нема нових фајлова од последњег бекапа.' });
+        }
+
+        const effectiveMode = (mode === 'delta' && sinceDate) ? 'delta' : 'full';
+        const filename = `karta-fajlovi-${effectiveMode}-${formatBackupFilenameTimestamp()}.zip`;
+
+        res.setHeader('Content-Type', 'application/zip');
+        res.setHeader('Content-Disposition', `attachment; filename="${filename}"`);
+        res.setHeader('Cache-Control', 'no-store');
+
+        // store: true avoids re-compressing already-compressed PDF/JPG/PNG -> minimal RAM & CPU
+        const archive = typeof archiver === 'function'
+            ? archiver('zip', { store: true })
+            : new archiver.ZipArchive({ store: true });
+        archive.on('error', (err) => {
+            console.error('Archive error:', err);
+            if (!res.headersSent) {
+                res.status(500).json({ error: 'Грешка при паковању фајлова' });
+            } else {
+                res.end();
+            }
+        });
+
+        archive.pipe(res);
+
+        const manifest = {
+            exported_at: new Date().toISOString(),
+            mode: effectiveMode,
+            since: sinceDate || null,
+            file_count: files.length,
+            total_size_bytes: totalSize,
+            files: files.map(f => ({ path: f.relPath, size: f.size, mtime: f.mtime }))
+        };
+        archive.append(JSON.stringify(manifest, null, 2), { name: 'manifest.json' });
+
+        for (const f of files) {
+            archive.file(f.fullPath, { name: f.relPath });
+        }
+
+        res.on('finish', async () => {
+            try {
+                await poolObj.request()
+                    .input('userId', sql.Int, req.session.user.id)
+                    .input('tip', sql.NVarChar, 'fajlovi')
+                    .input('napomena', sql.NVarChar, `${filename} (${files.length})`)
+                    .query('INSERT INTO bekap_log (korisnik_id, tip, napomena) VALUES (@userId, @tip, @napomena)');
+            } catch (logErr) {
+                console.error('Error logging files backup:', logErr);
+            }
+        });
+
+        await archive.finalize();
+    } catch (err) {
+        console.error('Error streaming files backup:', err);
+        if (!res.headersSent) {
+            res.status(500).json({ error: 'Грешка при креирању бекапа фајлова' });
+        } else {
+            res.end();
+        }
+    }
+});
+
+// POST /api/urednik/backup/mark - Record a completed backup timestamp manually
+app.post('/api/urednik/backup/mark', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const tip = req.body && req.body.tip === 'fajlovi' ? 'fajlovi' : 'baza';
+        const napomena = req.body && req.body.napomena ? String(req.body.napomena).trim().slice(0, 255) : null;
+        const poolObj = await poolPromise;
+        await ensureBekapLogTable(poolObj);
+
+        const result = await poolObj.request()
+            .input('userId', sql.Int, req.session.user.id)
+            .input('tip', sql.NVarChar, tip)
+            .input('napomena', sql.NVarChar, napomena)
+            .query(`
+                INSERT INTO bekap_log (korisnik_id, tip, napomena)
+                VALUES (@userId, @tip, @napomena)
+                RETURNING id, created_at, tip, napomena
+            `);
+
+        res.json({
+            success: true,
+            message: 'Бекап је евидентиран',
+            backup: result.recordset[0]
+        });
+    } catch (err) {
+        console.error('Error marking backup:', err);
+        res.status(500).json({ error: 'Грешка при евидентирању бекапа' });
+    }
+});
+
+// ============================================
+// Urednik (Editor) API Routes - Counter Sync
+// ============================================
+
+
+// POST /api/urednik/sync-counters - Manually trigger counter synchronization
+app.post('/api/urednik/sync-counters', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const pool = await poolPromise;
+
+        // Get all users
+        const usersResult = await pool.request().query('SELECT id, korisnik FROM korisnik');
+        const users = usersResult.recordset;
+
+        // Get all themes to know which Table_X to check
+        const themesResult = await pool.request().query('SELECT id FROM teme');
+        const themes = themesResult.recordset;
+
+        let updatedCount = 0;
+
+        for (const user of users) {
+            // a. Count Zapisi
+            const zapisiResult = await pool.request()
+                .input('userId', sql.Int, user.id)
+                .query("SELECT COUNT(*) as count FROM zapisi WHERE korisnik_id = @userId AND stanje IN ('0', '1')");
+            const zapisiCount = parseInt(zapisiResult.recordset[0].count, 10) || 0;
+
+            // b. Count Dogadjaji
+            const dogadjajiResult = await pool.request()
+                .input('userId', sql.Int, user.id)
+                .query("SELECT COUNT(*) as count FROM dogadjaji WHERE korisnik_id = @userId AND stanje IN ('0', '1')");
+            const dogadjajiCount = parseInt(dogadjajiResult.recordset[0].count, 10) || 0;
+
+            // c. Count Stavki (Iterate through all Table_X)
+            let stavkiCount = 0;
+            for (const theme of themes) {
+                const tableName = `Table_${theme.id}`;
+                try {
+                    const stavkiResult = await pool.request()
+                        .input('userId', sql.Int, user.id)
+                        .query(`SELECT COUNT(*) as count FROM ${tableName} WHERE dodao = @userId AND stanje IN ('0', '1')`);
+                    stavkiCount += parseInt(stavkiResult.recordset[0].count, 10) || 0;
+                } catch (err) {
+                    // Table might not exist yet for new themes
+                }
+            }
+
+            // d. Update korisnik table
+            await pool.request()
+                .input('userId', sql.Int, user.id)
+                .input('stavki', sql.Int, stavkiCount)
+                .input('zapisi', sql.Int, zapisiCount)
+                .input('dogadjaji', sql.Int, dogadjajiCount)
+                .query(`
+                    UPDATE korisnik 
+                    SET brojac_stavki = @stavki, 
+                        brojac_zapisa = @zapisi, 
+                        brojac_dogadjaja = @dogadjaji 
+                    WHERE id = @userId
+                `);
+
+            updatedCount++;
+        }
+
+        res.json({
+            success: true,
+            message: `Бројачи синхронизовани за ${updatedCount} корисника`
+        });
+
+    } catch (err) {
+        console.error('Error syncing counters:', err);
+        res.status(500).json({ error: 'Грешка при синхронизацији бројача' });
+    }
+});
+
+// POST /api/urednik/teme/toggle-lock - Toggle theme lock status
+app.post('/api/urednik/teme/toggle-lock', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { tema_id } = req.body;
+
+        if (!tema_id) {
+            return res.status(400).json({ error: 'ID теме је обавезан' });
+        }
+
+        const pool = await poolPromise;
+
+        // Get current lock status
+        const currentResult = await pool.request()
+            .input('tema_id', sql.Int, tema_id)
+            .query('SELECT zakljucano FROM teme WHERE id = @tema_id');
+
+        if (currentResult.recordset.length === 0) {
+            return res.status(404).json({ error: 'Тема није пронађена' });
+        }
+
+        const currentStatus = currentResult.recordset[0].zakljucano;
+        const newStatus = !currentStatus; // Toggle
+
+        // Update the lock status
+        await pool.request()
+            .input('tema_id', sql.Int, tema_id)
+            .input('zakljucano', sql.Bit, newStatus ? true : false)
+            .query('UPDATE teme SET zakljucano = @zakljucano WHERE id = @tema_id');
+
+        res.json({
+            success: true,
+            zakljucano: newStatus
+        });
+
+    } catch (err) {
+        console.error('Error toggling theme lock:', err);
+        res.status(500).json({ error: 'Грешка при измјени статуса закључавања' });
+    }
+});
+
+// POST /api/urednik/teme/update-oznake (Update vaznost / aktuelnost flags 0-2)
+app.post('/api/urednik/teme/update-oznake', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { tema_id, vaznost, aktuelnost } = req.body;
+        if (!tema_id) {
+            return res.status(400).json({ error: 'ID теме је обавезан' });
+        }
+
+        const pool = await poolPromise;
+        const existing = await pool.request()
+            .input('tema_id', sql.Int, tema_id)
+            .query('SELECT COALESCE(vaznost, 0) AS vaznost, COALESCE(aktuelnost, 0) AS aktuelnost FROM teme WHERE id = @tema_id');
+
+        if (existing.recordset.length === 0) {
+            return res.status(404).json({ error: 'Тема није пронађена' });
+        }
+
+        const nextVaznost = (vaznost !== undefined && vaznost !== null)
+            ? Math.max(0, Math.min(2, parseInt(vaznost, 10) || 0))
+            : existing.recordset[0].vaznost;
+        const nextAktuelnost = (aktuelnost !== undefined && aktuelnost !== null)
+            ? Math.max(0, Math.min(2, parseInt(aktuelnost, 10) || 0))
+            : existing.recordset[0].aktuelnost;
+
+        await pool.request()
+            .input('tema_id', sql.Int, tema_id)
+            .input('vaznost', sql.Int, nextVaznost)
+            .input('aktuelnost', sql.Int, nextAktuelnost)
+            .query('UPDATE teme SET vaznost = @vaznost, aktuelnost = @aktuelnost WHERE id = @tema_id');
+
+        res.json({
+            success: true,
+            vaznost: nextVaznost,
+            aktuelnost: nextAktuelnost
+        });
+    } catch (err) {
+        console.error('Error updating theme flags:', err);
+        res.status(500).json({ error: 'Грешка при измјени ознака теме' });
+    }
+});
+
+// ============================================
+// Urednik Theme Management & Icons API Routes
+// ============================================
+
+const themeIconUpload = multer({
+    storage: multer.memoryStorage(),
+    limits: { fileSize: 500 * 1024 }, // 500 KB max per icon
+    fileFilter: (req, file, cb) => {
+        const allowed = ['image/png', 'image/jpeg', 'image/webp', 'image/gif'];
+        if (allowed.includes(file.mimetype)) {
+            cb(null, true);
+        } else {
+            cb(new Error('Дозвољени формати иконице су PNG, JPG, WebP или GIF.'));
+        }
+    }
+});
+
+function isUrednikUser(req) {
+    return !!(req.session && req.session.user && isOwnerValue(req.session.user.urednik));
+}
+
+function resolveThemeIconInfo(temaId, redosled) {
+    const uploadPath = path.join(__dirname, 'uploads', 'ikone', String(temaId), `${redosled}.png`);
+    if (fs.existsSync(uploadPath)) {
+        const stat = fs.statSync(uploadPath);
+        return { exists: true, url: `ikone/${temaId}/${redosled}.png?v=${Math.floor(stat.mtimeMs)}` };
+    }
+    const staticPath = path.join(__dirname, 'ikone', String(temaId), `${redosled}.png`);
+    if (fs.existsSync(staticPath)) {
+        const stat = fs.statSync(staticPath);
+        return { exists: true, url: `ikone/${temaId}/${redosled}.png?v=${Math.floor(stat.mtimeMs)}` };
+    }
+    return { exists: false, url: null };
+}
+
+function sanitizeThemeOptionList(arr, maxLen = 99) {
+    if (!Array.isArray(arr)) return [];
+    const cleaned = [];
+    for (const item of arr) {
+        const val = String(item || '').trim();
+        if (val.length > 0) {
+            cleaned.push(val.slice(0, 100));
+        }
+        if (cleaned.length >= maxLen) break;
+    }
+    return cleaned;
+}
+
+// GET /api/urednik/ikone - List available existing icons for the gallery picker
+app.get('/api/urednik/ikone', async (req, res) => {
+    try {
+        if (!req.session.user) {
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+        if (!isUrednikUser(req)) {
+            return res.status(403).json({ error: 'Немате дозволу' });
+        }
+
+        const iconMap = new Map();
+        const scanDir = (baseDir, isUpload) => {
+            if (!fs.existsSync(baseDir)) return;
+            const entries = fs.readdirSync(baseDir, { withFileTypes: true });
+            for (const entry of entries) {
+                if (entry.isDirectory()) {
+                    if (entry.name.toLowerCase() === 'staro' || entry.name.startsWith('.')) continue;
+                    const subDir = path.join(baseDir, entry.name);
+                    const files = fs.readdirSync(subDir, { withFileTypes: true });
+                    for (const f of files) {
+                        if (!f.isFile() || !f.name.toLowerCase().endsWith('.png')) continue;
+                        const relPath = `ikone/${entry.name}/${f.name}`;
+                        const fullPath = path.join(subDir, f.name);
+                        const stat = fs.statSync(fullPath);
+                        if (isUpload || !iconMap.has(relPath)) {
+                            iconMap.set(relPath, {
+                                path: relPath,
+                                url: `${relPath}?v=${Math.floor(stat.mtimeMs)}`,
+                                group: entry.name,
+                                name: f.name
+                            });
+                        }
+                    }
+                }
+            }
+        };
+
+        // Scan static ikone/ first, then uploads/ikone/ so uploaded overrides win
+        scanDir(path.join(__dirname, 'ikone'), false);
+        scanDir(path.join(__dirname, 'uploads', 'ikone'), true);
+
+        const icons = Array.from(iconMap.values()).sort((a, b) => {
+            // Put uploaded library icons ('biblioteka') first
+            if (a.group === 'biblioteka' && b.group !== 'biblioteka') return -1;
+            if (b.group === 'biblioteka' && a.group !== 'biblioteka') return 1;
+            const gA = parseInt(a.group, 10);
+            const gB = parseInt(b.group, 10);
+            if (!isNaN(gA) && !isNaN(gB) && gA !== gB) return gA - gB;
+            if (a.group !== b.group) return a.group.localeCompare(b.group);
+            return a.name.localeCompare(b.name, undefined, { numeric: true });
+        });
+
+        res.json({ icons });
+    } catch (err) {
+        console.error('Error listing icons:', err);
+        res.status(500).json({ error: 'Грешка при учитавању галерије иконица' });
+    }
+});
+
+// POST /api/urednik/ikone/upload - Bulk upload new icons into the shared icon library (uploads/ikone/biblioteka)
+app.post('/api/urednik/ikone/upload', (req, res, next) => {
+    themeIconUpload.array('ikone', 30)(req, res, (err) => {
+        if (err) {
+            return res.status(400).json({ error: err.message || 'Грешка при отпремању иконица' });
+        }
+        next();
+    });
+}, async (req, res) => {
+    try {
+        if (!req.session.user) {
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+        if (!isUrednikUser(req)) {
+            return res.status(403).json({ error: 'Немате дозволу' });
+        }
+
+        const files = req.files || [];
+        if (files.length === 0) {
+            return res.status(400).json({ error: 'Није изабрана ниједна иконица.' });
+        }
+
+        const libDir = path.join(__dirname, 'uploads', 'ikone', 'biblioteka');
+        fs.mkdirSync(libDir, { recursive: true });
+
+        const uploaded = [];
+        for (const file of files) {
+            const base = path.basename(file.originalname || 'ikona', path.extname(file.originalname || ''))
+                .replace(/[^a-zA-Z0-9_\-]/g, '_')
+                .replace(/_+/g, '_')
+                .replace(/^_|_$/g, '')
+                .slice(0, 40) || 'ikona';
+
+            let fileName = `${base}.png`;
+            let counter = 1;
+            while (fs.existsSync(path.join(libDir, fileName))) {
+                fileName = `${base}_${counter}.png`;
+                counter++;
+            }
+
+            fs.writeFileSync(path.join(libDir, fileName), file.buffer);
+            uploaded.push({
+                path: `ikone/biblioteka/${fileName}`,
+                url: `ikone/biblioteka/${fileName}?v=${Date.now()}`,
+                group: 'biblioteka',
+                name: fileName
+            });
+        }
+
+        res.json({ success: true, uploaded });
+    } catch (err) {
+        console.error('Error uploading library icons:', err);
+        res.status(500).json({ error: 'Грешка при чувању иконица у библиотеку' });
+    }
+});
+
+// DELETE /api/urednik/ikone/biblioteka/:filename - Remove an icon from the shared library
+app.delete('/api/urednik/ikone/biblioteka/:filename', async (req, res) => {
+    try {
+        if (!req.session.user) {
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+        if (!isUrednikUser(req)) {
+            return res.status(403).json({ error: 'Немате дозволу' });
+        }
+
+        const filename = String(req.params.filename || '').trim();
+        if (!/^[a-zA-Z0-9_\-]+\.png$/i.test(filename)) {
+            return res.status(400).json({ error: 'Неисправан назив фајла иконице' });
+        }
+
+        const targetFile = path.join(__dirname, 'uploads', 'ikone', 'biblioteka', filename);
+        if (fs.existsSync(targetFile)) {
+            fs.unlinkSync(targetFile);
+        }
+        res.json({ success: true });
+    } catch (err) {
+        console.error('Error deleting library icon:', err);
+        res.status(500).json({ error: 'Грешка при брисању иконице' });
+    }
+});
+
+// GET /api/urednik/teme/:id - Get full theme metadata, options, counts, and icon status
+app.get('/api/urednik/teme/:id', async (req, res) => {
+    try {
+        if (!req.session.user) {
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+        if (!isUrednikUser(req)) {
+            return res.status(403).json({ error: 'Немате дозволу' });
+        }
+
+        const { id } = req.params;
+        if (!/^\d+$/.test(id)) {
+            return res.status(400).json({ error: 'Неисправан ID теме' });
+        }
+        const temaId = parseInt(id, 10);
+
+        const pool = await poolPromise;
+        const themeRes = await pool.request()
+            .input('id', sql.Int, temaId)
+            .query('SELECT id, naziv, opis, zakljucano FROM teme WHERE id = @id');
+
+        if (themeRes.recordset.length === 0) {
+            return res.status(404).json({ error: 'Тема није пронађена' });
+        }
+
+        const theme = themeRes.recordset[0];
+        const optRes = await pool.request()
+            .input('tema_id', sql.Int, temaId)
+            .query('SELECT tip, redosled, vrednost FROM teme_opcije WHERE tema_id = @tema_id ORDER BY tip, redosled');
+
+        const options = { razred: [], vrsta: [], podvrsta: [] };
+        optRes.recordset.forEach(row => {
+            if (options[row.tip]) {
+                options[row.tip].push(row.vrednost);
+            }
+        });
+
+        let stavkiCount = 0;
+        try {
+            const countRes = await pool.request().query(`SELECT COUNT(*) AS count FROM "table_${temaId}"`);
+            stavkiCount = parseInt(countRes.recordset[0]?.count, 10) || 0;
+        } catch (e) {
+            console.warn(`Could not count rows in table_${temaId}:`, e.message);
+        }
+
+        let zapisiCount = 0;
+        try {
+            const zRes = await pool.request()
+                .input('tema_id', sql.Int, temaId)
+                .query('SELECT COUNT(*) AS count FROM zapisi WHERE tema_id = @tema_id');
+            zapisiCount = parseInt(zRes.recordset[0]?.count, 10) || 0;
+        } catch (e) {
+            console.warn(`Could not count zapisi for tema ${temaId}:`, e.message);
+        }
+
+        const icons = options.razred.map((_, idx) => resolveThemeIconInfo(temaId, idx));
+
+        res.json({
+            theme: {
+                id: theme.id,
+                naziv: theme.naziv,
+                opis: theme.opis || '',
+                zakljucano: theme.zakljucano === 1 || theme.zakljucano === true
+            },
+            options,
+            stavkiCount,
+            zapisiCount,
+            icons
+        });
+    } catch (err) {
+        console.error('Error fetching theme details for urednik:', err);
+        res.status(500).json({ error: 'Грешка при учитавању теме' });
+    }
+});
+
+// POST /api/urednik/teme - Create a new theme (locked by default) + dynamic table_<id>
+app.post('/api/urednik/teme', async (req, res) => {
+    let transaction = null;
+    try {
+        if (!req.session.user) {
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+        if (!isUrednikUser(req)) {
+            return res.status(403).json({ error: 'Немате дозволу' });
+        }
+
+        const naziv = String(req.body.naziv || '').trim();
+        const opis = String(req.body.opis || '').trim();
+        const razred = sanitizeThemeOptionList(req.body.razred);
+        const vrsta = sanitizeThemeOptionList(req.body.vrsta);
+        const podvrsta = sanitizeThemeOptionList(req.body.podvrsta);
+
+        if (!naziv) {
+            return res.status(400).json({ error: 'Назив теме је обавезан.' });
+        }
+        if (naziv.length > 100) {
+            return res.status(400).json({ error: 'Назив теме може имати највише 100 карактера.' });
+        }
+        if (razred.length === 0) {
+            return res.status(400).json({ error: 'Морате унијети бар једну вриједност за разред.' });
+        }
+
+        const pool = await poolPromise;
+
+        // Check duplicate name
+        const dupCheck = await pool.request()
+            .input('naziv', sql.NVarChar, naziv)
+            .query('SELECT id FROM teme WHERE LOWER(naziv) = LOWER(@naziv)');
+        if (dupCheck.recordset.length > 0) {
+            return res.status(409).json({ error: 'Тема са овим називом већ постоји.' });
+        }
+
+        transaction = new sql.Transaction(pool);
+        await transaction.begin();
+
+        // Sync sequences safely before inserting
+        await new sql.Request(transaction).query(
+            "SELECT setval(pg_get_serial_sequence('teme', 'id'), COALESCE((SELECT MAX(id) FROM teme), 1), true)"
+        );
+
+        const insertRes = await new sql.Request(transaction)
+            .input('naziv', sql.NVarChar, naziv)
+            .input('opis', sql.Text, opis)
+            .input('zakljucano', sql.Bit, true)
+            .query('INSERT INTO teme (naziv, opis, zakljucano) VALUES (@naziv, @opis, @zakljucano) RETURNING id');
+
+        const newId = insertRes.recordset[0].id;
+
+        // Create theme table with 100% identical schema to table_1..table_6
+        await new sql.Request(transaction).query(`
+            CREATE TABLE "table_${newId}" (
+                "id" SERIAL PRIMARY KEY,
+                "vrsta" VARCHAR(2),
+                "podvrsta" VARCHAR(2),
+                "razred" VARCHAR(2),
+                "prostorno" TEXT,
+                "prostorno2" TEXT,
+                "tp" VARCHAR(2),
+                "vrijeme0" TIMESTAMP WITH TIME ZONE,
+                "vrijeme1" TIMESTAMP WITH TIME ZONE,
+                "tv" VARCHAR(2),
+                "opis" VARCHAR(255),
+                "izvor" VARCHAR(255),
+                "dodao" INTEGER,
+                "dodao_vrijeme" TIMESTAMP WITH TIME ZONE,
+                "odobrio" INTEGER,
+                "odobrio_vrijeme" TIMESTAMP WITH TIME ZONE,
+                "tacke" TEXT,
+                "tacke0" VARCHAR(4000),
+                "zapis" INTEGER,
+                "stanje" VARCHAR(2),
+                "izmjenio" INTEGER,
+                "izmjenio_vrijeme" TIMESTAMP WITH TIME ZONE
+            )
+        `);
+
+        const insertOptions = async (tip, list) => {
+            for (let i = 0; i < list.length; i++) {
+                await new sql.Request(transaction)
+                    .input('tema_id', sql.Int, newId)
+                    .input('tip', sql.NVarChar, tip)
+                    .input('redosled', sql.Int, i)
+                    .input('vrednost', sql.NVarChar, list[i])
+                    .query('INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost) VALUES (@tema_id, @tip, @redosled, @vrednost)');
+            }
+        };
+
+        await insertOptions('razred', razred);
+        await insertOptions('vrsta', vrsta);
+        await insertOptions('podvrsta', podvrsta);
+
+        await transaction.commit();
+        transaction = null;
+
+        res.json({
+            success: true,
+            id: newId,
+            theme: { id: newId, naziv, opis, zakljucano: true }
+        });
+    } catch (err) {
+        if (transaction) {
+            await transaction.rollback();
+        }
+        console.error('Error creating new theme:', err);
+        res.status(500).json({ error: 'Грешка при креирању нове теме' });
+    }
+});
+
+// PUT /api/urednik/teme/:id - Update theme metadata and options
+app.put('/api/urednik/teme/:id', async (req, res) => {
+    let transaction = null;
+    try {
+        if (!req.session.user) {
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+        if (!isUrednikUser(req)) {
+            return res.status(403).json({ error: 'Немате дозволу' });
+        }
+
+        const { id } = req.params;
+        if (!/^\d+$/.test(id)) {
+            return res.status(400).json({ error: 'Неисправан ID теме' });
+        }
+        const temaId = parseInt(id, 10);
+
+        const naziv = String(req.body.naziv || '').trim();
+        const opis = String(req.body.opis || '').trim();
+        const razred = sanitizeThemeOptionList(req.body.razred);
+        const vrsta = sanitizeThemeOptionList(req.body.vrsta);
+        const podvrsta = sanitizeThemeOptionList(req.body.podvrsta);
+        const razredIconMap = Array.isArray(req.body.razredIconMap) ? req.body.razredIconMap : null;
+
+        if (!naziv) {
+            return res.status(400).json({ error: 'Назив теме је обавезан.' });
+        }
+        if (naziv.length > 100) {
+            return res.status(400).json({ error: 'Назив теме може имати највише 100 карактера.' });
+        }
+        if (razred.length === 0) {
+            return res.status(400).json({ error: 'Морате унијети бар једну вриједност за разред.' });
+        }
+
+        const pool = await poolPromise;
+
+        const existingRes = await pool.request()
+            .input('id', sql.Int, temaId)
+            .query('SELECT id FROM teme WHERE id = @id');
+        if (existingRes.recordset.length === 0) {
+            return res.status(404).json({ error: 'Тема није пронађена' });
+        }
+
+        // Check duplicate name among other themes
+        const dupCheck = await pool.request()
+            .input('naziv', sql.NVarChar, naziv)
+            .input('id', sql.Int, temaId)
+            .query('SELECT id FROM teme WHERE LOWER(naziv) = LOWER(@naziv) AND id <> @id');
+        if (dupCheck.recordset.length > 0) {
+            return res.status(409).json({ error: 'Друга тема са овим називом већ постоји.' });
+        }
+
+        // Check if table already has data
+        let stavkiCount = 0;
+        try {
+            const countRes = await pool.request().query(`SELECT COUNT(*) AS count FROM "table_${temaId}"`);
+            stavkiCount = parseInt(countRes.recordset[0]?.count, 10) || 0;
+        } catch (e) {
+            stavkiCount = 0;
+        }
+
+        if (stavkiCount > 0) {
+            const curOptsRes = await pool.request()
+                .input('tema_id', sql.Int, temaId)
+                .query('SELECT tip, COUNT(*) AS cnt FROM teme_opcije WHERE tema_id = @tema_id GROUP BY tip');
+            const curCounts = { razred: 0, vrsta: 0, podvrsta: 0 };
+            curOptsRes.recordset.forEach(r => {
+                if (curCounts[r.tip] !== undefined) curCounts[r.tip] = parseInt(r.cnt, 10) || 0;
+            });
+
+            if (razred.length < curCounts.razred || vrsta.length < curCounts.vrsta || podvrsta.length < curCounts.podvrsta) {
+                return res.status(400).json({
+                    error: 'Тема већ има унесених ставки — није дозвољено брисање постојећих опција (дозвољено је преименовање и додавање нових на крај).'
+                });
+            }
+        }
+
+        transaction = new sql.Transaction(pool);
+        await transaction.begin();
+
+        await new sql.Request(transaction)
+            .input('id', sql.Int, temaId)
+            .input('naziv', sql.NVarChar, naziv)
+            .input('opis', sql.Text, opis)
+            .query('UPDATE teme SET naziv = @naziv, opis = @opis WHERE id = @id');
+
+        await new sql.Request(transaction)
+            .input('tema_id', sql.Int, temaId)
+            .query('DELETE FROM teme_opcije WHERE tema_id = @tema_id');
+
+        const insertOptions = async (tip, list) => {
+            for (let i = 0; i < list.length; i++) {
+                await new sql.Request(transaction)
+                    .input('tema_id', sql.Int, temaId)
+                    .input('tip', sql.NVarChar, tip)
+                    .input('redosled', sql.Int, i)
+                    .input('vrednost', sql.NVarChar, list[i])
+                    .query('INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost) VALUES (@tema_id, @tip, @redosled, @vrednost)');
+            }
+        };
+
+        await insertOptions('razred', razred);
+        await insertOptions('vrsta', vrsta);
+        await insertOptions('podvrsta', podvrsta);
+
+        await transaction.commit();
+        transaction = null;
+
+        // If theme is empty and razred rows were reordered/deleted, remap existing icon files safely
+        if (stavkiCount === 0 && razredIconMap && razredIconMap.length === razred.length) {
+            const uploadThemeDir = path.join(__dirname, 'uploads', 'ikone', String(temaId));
+            const staticThemeDir = path.join(__dirname, 'ikone', String(temaId));
+            const needsRemap = razredIconMap.some((oldIdx, newIdx) => oldIdx !== newIdx);
+            if (needsRemap && (fs.existsSync(uploadThemeDir) || fs.existsSync(staticThemeDir))) {
+                const stagedBuffers = new Map();
+                for (let newIdx = 0; newIdx < razredIconMap.length; newIdx++) {
+                    const oldIdx = razredIconMap[newIdx];
+                    if (oldIdx === null || oldIdx === undefined || !Number.isInteger(oldIdx) || oldIdx < 0) continue;
+                    const upSrc = path.join(uploadThemeDir, `${oldIdx}.png`);
+                    const stSrc = path.join(staticThemeDir, `${oldIdx}.png`);
+                    if (fs.existsSync(upSrc)) {
+                        stagedBuffers.set(newIdx, fs.readFileSync(upSrc));
+                    } else if (fs.existsSync(stSrc)) {
+                        stagedBuffers.set(newIdx, fs.readFileSync(stSrc));
+                    }
+                }
+                fs.mkdirSync(uploadThemeDir, { recursive: true });
+                // Remove old numbered PNGs in uploads/ikone/<temaId>
+                const existingFiles = fs.readdirSync(uploadThemeDir);
+                for (const f of existingFiles) {
+                    if (/^\d+\.png$/.test(f)) {
+                        fs.unlinkSync(path.join(uploadThemeDir, f));
+                    }
+                }
+                for (const [newIdx, buf] of stagedBuffers.entries()) {
+                    fs.writeFileSync(path.join(uploadThemeDir, `${newIdx}.png`), buf);
+                }
+            }
+        }
+
+        res.json({ success: true, id: temaId });
+    } catch (err) {
+        if (transaction) {
+            await transaction.rollback();
+        }
+        console.error('Error updating theme:', err);
+        res.status(500).json({ error: 'Грешка при измјени теме' });
+    }
+});
+
+// DELETE /api/urednik/teme/:id - Delete an empty, locked theme
+app.delete('/api/urednik/teme/:id', async (req, res) => {
+    let transaction = null;
+    try {
+        if (!req.session.user) {
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+        if (!isUrednikUser(req)) {
+            return res.status(403).json({ error: 'Немате дозволу' });
+        }
+
+        const { id } = req.params;
+        if (!/^\d+$/.test(id)) {
+            return res.status(400).json({ error: 'Неисправан ID теме' });
+        }
+        const temaId = parseInt(id, 10);
+
+        const pool = await poolPromise;
+        const themeRes = await pool.request()
+            .input('id', sql.Int, temaId)
+            .query('SELECT id, zakljucano FROM teme WHERE id = @id');
+
+        if (themeRes.recordset.length === 0) {
+            return res.status(404).json({ error: 'Тема није пронађена' });
+        }
+
+        const isLocked = themeRes.recordset[0].zakljucano === 1 || themeRes.recordset[0].zakljucano === true;
+        if (!isLocked) {
+            return res.status(400).json({ error: 'Само закључана тема може бити обрисана.' });
+        }
+
+        let stavkiCount = 0;
+        try {
+            const cRes = await pool.request().query(`SELECT COUNT(*) AS count FROM "table_${temaId}"`);
+            stavkiCount = parseInt(cRes.recordset[0]?.count, 10) || 0;
+        } catch (e) {
+            stavkiCount = 0;
+        }
+        if (stavkiCount > 0) {
+            return res.status(400).json({ error: `Тема има ${stavkiCount} ставки и не може бити обрисана.` });
+        }
+
+        const zRes = await pool.request()
+            .input('tema_id', sql.Int, temaId)
+            .query('SELECT COUNT(*) AS count FROM zapisi WHERE tema_id = @tema_id');
+        const zapisiCount = parseInt(zRes.recordset[0]?.count, 10) || 0;
+        if (zapisiCount > 0) {
+            return res.status(400).json({ error: `Тема има ${zapisiCount} записа и не може бити обрисана.` });
+        }
+
+        transaction = new sql.Transaction(pool);
+        await transaction.begin();
+
+        await new sql.Request(transaction)
+            .input('tema_id', sql.Int, temaId)
+            .query('DELETE FROM teme_opcije WHERE tema_id = @tema_id');
+
+        await new sql.Request(transaction)
+            .input('id', sql.Int, temaId)
+            .query('DELETE FROM teme WHERE id = @id');
+
+        await new sql.Request(transaction)
+            .query(`DROP TABLE IF EXISTS "table_${temaId}"`);
+
+        await transaction.commit();
+        transaction = null;
+
+        // Clean up uploaded icons folder for this theme
+        const uploadThemeDir = path.join(__dirname, 'uploads', 'ikone', String(temaId));
+        if (fs.existsSync(uploadThemeDir)) {
+            fs.rmSync(uploadThemeDir, { recursive: true, force: true });
+        }
+
+        res.json({ success: true });
+    } catch (err) {
+        if (transaction) {
+            await transaction.rollback();
+        }
+        console.error('Error deleting theme:', err);
+        res.status(500).json({ error: 'Грешка при брисању теме' });
+    }
+});
+
+// POST /api/urednik/teme/:id/ikona/:redosled - Upload or copy icon from gallery for a razred
+app.post('/api/urednik/teme/:id/ikona/:redosled', (req, res, next) => {
+    const ct = req.headers['content-type'] || '';
+    if (ct.includes('multipart/form-data')) {
+        themeIconUpload.single('ikona')(req, res, (err) => {
+            if (err) {
+                return res.status(400).json({ error: err.message || 'Грешка при отпремању иконице' });
+            }
+            next();
+        });
+    } else {
+        next();
+    }
+}, async (req, res) => {
+    try {
+        if (!req.session.user) {
+            return res.status(401).json({ error: 'Морате бити пријављени' });
+        }
+        if (!isUrednikUser(req)) {
+            return res.status(403).json({ error: 'Немате дозволу' });
+        }
+
+        const { id, redosled } = req.params;
+        if (!/^\d+$/.test(id) || !/^\d+$/.test(redosled) || parseInt(redosled, 10) > 99) {
+            return res.status(400).json({ error: 'Неисправни параметри иконице' });
+        }
+        const temaId = parseInt(id, 10);
+        const idx = parseInt(redosled, 10);
+
+        const pool = await poolPromise;
+        const themeCheck = await pool.request()
+            .input('id', sql.Int, temaId)
+            .query('SELECT id FROM teme WHERE id = @id');
+        if (themeCheck.recordset.length === 0) {
+            return res.status(404).json({ error: 'Тема није пронађена' });
+        }
+
+        const targetDir = path.join(__dirname, 'uploads', 'ikone', String(temaId));
+        fs.mkdirSync(targetDir, { recursive: true });
+        const targetFile = path.join(targetDir, `${idx}.png`);
+
+        if (req.file && req.file.buffer) {
+            fs.writeFileSync(targetFile, req.file.buffer);
+        } else if (req.body && req.body.sourcePath) {
+            const sourcePath = String(req.body.sourcePath).trim().replace(/^\/+/, '');
+            if (!/^ikone\/[a-zA-Z0-9_\-\/ .()]+\.png$/i.test(sourcePath) || sourcePath.includes('..')) {
+                return res.status(400).json({ error: 'Неисправна путања иконице' });
+            }
+            const relInsideIkone = sourcePath.replace(/^ikone\//i, '');
+            const uploadCandidate = path.resolve(__dirname, 'uploads', 'ikone', relInsideIkone);
+            const staticCandidate = path.resolve(__dirname, 'ikone', relInsideIkone);
+            const uploadsRoot = path.resolve(__dirname, 'uploads', 'ikone');
+            const staticRoot = path.resolve(__dirname, 'ikone');
+
+            let srcFile = null;
+            if (uploadCandidate.startsWith(uploadsRoot + path.sep) && fs.existsSync(uploadCandidate)) {
+                srcFile = uploadCandidate;
+            } else if (staticCandidate.startsWith(staticRoot + path.sep) && fs.existsSync(staticCandidate)) {
+                srcFile = staticCandidate;
+            }
+
+            if (!srcFile) {
+                return res.status(404).json({ error: 'Изабрана иконица није пронађена' });
+            }
+            fs.copyFileSync(srcFile, targetFile);
+        } else {
+            return res.status(400).json({ error: 'Није послата иконица' });
+        }
+
+        res.json({
+            success: true,
+            url: `ikone/${temaId}/${idx}.png?v=${Date.now()}`
+        });
+    } catch (err) {
+        console.error('Error saving theme icon:', err);
+        res.status(500).json({ error: 'Грешка при чувању иконице' });
+    }
+});
+
+// GET /api/urednik/comments/reported - Fetch comments with unreviewed downvotes
+app.get('/api/urednik/comments/reported', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const pool = await poolPromise;
+        await ensureCommentsModerationColumn(pool);
+
+        // Query to get reported comments with downvotes above last reviewed count
+        const result = await pool.request().query(`
+            SELECT 
+                c.id, 
+                c.content, 
+                c.upvote_count, 
+                c.downvote_count, 
+                c.target_type, 
+                c.target_id,
+                c.created,
+                k.slika_url AS author_picture_url,
+                k.korisnik,
+                k.eposta,
+                k.ime,
+                k.prezime,
+                CASE 
+                    WHEN c.target_type IN ('dogadjaj', 'dogadjaji') THEN 'догађаји'
+                    ELSE t.naziv 
+                END as theme_name
+            FROM comments c
+            LEFT JOIN teme t ON c.target_type = CAST(t.id AS VARCHAR)
+            LEFT JOIN korisnik k ON c.creator = k.id
+            WHERE c.downvote_count > COALESCE(c.pregledano_downvotes, 0)
+            ORDER BY c.downvote_count DESC, c.created DESC
+        `);
+
+        res.set('Cache-Control', 'no-store');
+        res.json({ success: true, results: result.recordset });
+    } catch (err) {
+        console.error('Error fetching reported comments:', err);
+        res.status(500).json({ error: 'Грешка при добављању мишљења' });
+    }
+});
+
+// POST /api/urednik/comments/:id/dismiss - Mark reported comment as reviewed at its current downvote count
+app.post('/api/urednik/comments/:id/dismiss', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { id } = req.params;
+        if (!/^\d+$/.test(id)) {
+            return res.status(400).json({ error: 'Неисправан ID мишљења' });
+        }
+
+        const pool = await poolPromise;
+        await ensureCommentsModerationColumn(pool);
+
+        const result = await pool.request()
+            .input('id', sql.Int, parseInt(id, 10))
+            .query(`
+                UPDATE comments
+                SET pregledano_downvotes = COALESCE(downvote_count, 0)
+                WHERE id = @id
+            `);
+
+        if (result.rowsAffected[0] === 0) {
+            return res.status(404).json({ error: 'Мишљење није пронађено' });
+        }
+
+        res.json({ success: true, message: 'Мишљење је означено као прегледано.' });
+    } catch (err) {
+        console.error('Error dismissing reported comment:', err);
+        res.status(500).json({ error: 'Грешка при означавању мишљења' });
+    }
+});
+
+// GET /api/config/mapbox - Provide Mapbox public tokens from environment variables
+app.get('/api/config/mapbox', (req, res) => {
+    res.json({
+        tokenDefault: process.env.MAPBOX_TOKEN_DEFAULT || '',
+        tokenClean: process.env.MAPBOX_TOKEN_CLEAN || process.env.MAPBOX_TOKEN_DEFAULT || ''
+    });
+});
+
+// ============================================
+// Podrska & Urednik API Routes - Uplate (Donations)
+// ============================================
+
+let podrskaTablesInitialized = false;
+
+async function ensurePodrskaTables(pool) {
+    if (podrskaTablesInitialized) return;
+    await pool.request().query(`
+        CREATE TABLE IF NOT EXISTS podrska_podesavanja (
+            kljuc VARCHAR(100) PRIMARY KEY,
+            vrednost VARCHAR(255) NOT NULL,
+            azurirano TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+        )
+    `);
+    await pool.request().query(`
+        INSERT INTO podrska_podesavanja (kljuc, vrednost)
+        VALUES ('mesecni_troskovi', '5500'), ('troskovi_odrzavanja', '30000')
+        ON CONFLICT (kljuc) DO NOTHING
+    `);
+    await pool.request().query(`
+        CREATE TABLE IF NOT EXISTS uplate_mesecne (
+            godina INTEGER NOT NULL,
+            mesec INTEGER NOT NULL CHECK (mesec >= 1 AND mesec <= 12),
+            iznos INTEGER NOT NULL DEFAULT 0 CHECK (iznos >= 0),
+            azurirano TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+            PRIMARY KEY (godina, mesec)
+        )
+    `);
+    podrskaTablesInitialized = true;
+}
+
+// GET /api/podrska/uplate - Fetch monthly technical costs and last 12 months of donations
+app.get('/api/podrska/uplate', async (req, res) => {
+    try {
+        const pool = await poolPromise;
+        await ensurePodrskaTables(pool);
+
+        const settingsRes = await pool.request().query(`
+            SELECT kljuc, vrednost FROM podrska_podesavanja
+            WHERE kljuc IN ('mesecni_troskovi', 'troskovi_odrzavanja')
+        `);
+        const podesavanjaMapa = {};
+        for (const row of settingsRes.recordset) {
+            podesavanjaMapa[row.kljuc] = row.vrednost;
+        }
+        const mesecniTroskovi = podesavanjaMapa.mesecni_troskovi !== undefined
+            ? Math.max(0, parseInt(podesavanjaMapa.mesecni_troskovi, 10) || 0)
+            : 5500;
+        const troskoviOdrzavanja = podesavanjaMapa.troskovi_odrzavanja !== undefined
+            ? Math.max(0, parseInt(podesavanjaMapa.troskovi_odrzavanja, 10) || 0)
+            : 30000;
+
+        // Build list of last 12 months (current month first)
+        const now = new Date();
+        const meseci = [];
+        for (let i = 0; i < 12; i++) {
+            const d = new Date(now.getFullYear(), now.getMonth() - i, 1);
+            meseci.push({
+                godina: d.getFullYear(),
+                mesec: d.getMonth() + 1,
+                iznos: 0
+            });
+        }
+
+        const oldest = meseci[meseci.length - 1];
+        const uplateRes = await pool.request()
+            .input('minGodina', sql.Int, oldest.godina)
+            .query(`
+                SELECT godina, mesec, iznos
+                FROM uplate_mesecne
+                WHERE godina >= @minGodina
+            `);
+
+        const mapa = {};
+        for (const row of uplateRes.recordset) {
+            mapa[`${row.godina}-${row.mesec}`] = parseInt(row.iznos, 10) || 0;
+        }
+
+        for (const m of meseci) {
+            const key = `${m.godina}-${m.mesec}`;
+            if (Object.prototype.hasOwnProperty.call(mapa, key)) {
+                m.iznos = mapa[key];
+            }
+        }
+
+        res.json({
+            success: true,
+            mesecniTroskovi,
+            troskoviOdrzavanja,
+            meseci
+        });
+    } catch (err) {
+        console.error('Error fetching podrska uplate:', err);
+        res.status(500).json({ error: 'Грешка при учитавању података о уплатама.' });
+    }
+});
+
+// POST /api/urednik/uplate - Save monthly technical costs and 12 months of donations (admin only)
+app.post('/api/urednik/uplate', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const { mesecniTroskovi, troskoviOdrzavanja, meseci } = req.body;
+        const troskoviInt = parseInt(mesecniTroskovi, 10);
+        const odrzavanjeInt = troskoviOdrzavanja !== undefined && troskoviOdrzavanja !== ''
+            ? parseInt(troskoviOdrzavanja, 10)
+            : 30000;
+
+        if (isNaN(troskoviInt) || troskoviInt < 0) {
+            return res.status(400).json({ error: 'Месечни технички трошкови морају бити ненегативан број.' });
+        }
+
+        if (isNaN(odrzavanjeInt) || odrzavanjeInt < 0) {
+            return res.status(400).json({ error: 'Минимални трошкови одржавања морају бити ненегативан број.' });
+        }
+
+        if (!Array.isArray(meseci) || meseci.length === 0) {
+            return res.status(400).json({ error: 'Недостају подаци за месеце.' });
+        }
+
+        const pool = await poolPromise;
+        await ensurePodrskaTables(pool);
+
+        await pool.request()
+            .input('vrednost', sql.VarChar, String(troskoviInt))
+            .query(`
+                INSERT INTO podrska_podesavanja (kljuc, vrednost, azurirano)
+                VALUES ('mesecni_troskovi', @vrednost, CURRENT_TIMESTAMP)
+                ON CONFLICT (kljuc)
+                DO UPDATE SET vrednost = EXCLUDED.vrednost, azurirano = CURRENT_TIMESTAMP
+            `);
+
+        await pool.request()
+            .input('vrednostOdrz', sql.VarChar, String(odrzavanjeInt))
+            .query(`
+                INSERT INTO podrska_podesavanja (kljuc, vrednost, azurirano)
+                VALUES ('troskovi_odrzavanja', @vrednostOdrz, CURRENT_TIMESTAMP)
+                ON CONFLICT (kljuc)
+                DO UPDATE SET vrednost = EXCLUDED.vrednost, azurirano = CURRENT_TIMESTAMP
+            `);
+
+        for (const item of meseci) {
+            const godina = parseInt(item.godina, 10);
+            const mesec = parseInt(item.mesec, 10);
+            const iznos = parseInt(item.iznos, 10);
+
+            if (isNaN(godina) || isNaN(mesec) || mesec < 1 || mesec > 12 || isNaN(iznos) || iznos < 0) {
+                return res.status(400).json({ error: 'Неисправан формат података за месец или износ.' });
+            }
+
+            await pool.request()
+                .input('godina', sql.Int, godina)
+                .input('mesec', sql.Int, mesec)
+                .input('iznos', sql.Int, iznos)
+                .query(`
+                    INSERT INTO uplate_mesecne (godina, mesec, iznos, azurirano)
+                    VALUES (@godina, @mesec, @iznos, CURRENT_TIMESTAMP)
+                    ON CONFLICT (godina, mesec)
+                    DO UPDATE SET iznos = EXCLUDED.iznos, azurirano = CURRENT_TIMESTAMP
+                `);
+        }
+
+        res.json({
+            success: true,
+            message: 'Подаци о уплатама и техничким трошковима су успешно сачувани.'
+        });
+    } catch (err) {
+        console.error('Error saving podrska uplate:', err);
+        res.status(500).json({ error: 'Грешка при чувању података о уплатама.' });
+    }
+});
+
+// POST /api/upload-profile-picture
+app.post('/api/upload-profile-picture', (req, res) => {
+    // Check for upload directory existence - moved to consolidated /uploads path
+    const uploadDir = path.join(__dirname, 'uploads', 'slike', 'users');
+    if (!fs.existsSync(uploadDir)) {
+        fs.mkdirSync(uploadDir, { recursive: true });
+    }
+
+    // Use a specific storage config for profile pictures to ensure correct path
+    const profileStorage = multer.diskStorage({
+        destination: function (req, file, cb) {
+            cb(null, uploadDir);
+        },
+        filename: function (req, file, cb) {
+            const ext = path.extname(file.originalname).toLowerCase().replace(/[^a-z0-9.]/g, '');
+            const base = path.basename(file.originalname, path.extname(file.originalname))
+                .replace(/[^a-zA-Z0-9_-]/g, '_')
+                .slice(0, 80) || 'avatar';
+            cb(null, Date.now() + '-' + base + ext);
+        }
+    });
+
+    const profileUpload = multer({
+        storage: profileStorage,
+        limits: { fileSize: 100 * 1024 }, // 100KB limit
+        fileFilter: (req, file, cb) => {
+            if (file.mimetype.startsWith('image/')) {
+                cb(null, true);
+            } else {
+                cb(new Error('Није дозвољен формат фајла. Само слике су дозвољене.'));
+            }
+        }
+    }).single('profile_picture');
+
+    profileUpload(req, res, async function (err) {
+        if (err instanceof multer.MulterError) {
+            return res.status(400).json({ error: 'Грешка при отпремању: ' + err.message });
+        } else if (err) {
+            return res.status(400).json({ error: err.message });
+        }
+
+        if (!req.file) {
+            return res.status(400).json({ error: 'Нисте изабрали фајл.' });
+        }
+
+        // Virus scanning
+        try {
+            const { isInfected, viruses } = await scanFileWithVirusTotal(req.file.path);
+            if (isInfected) {
+                fs.unlinkSync(req.file.path);
+                console.warn(`⚠ Virus detected in profile picture upload: ${viruses.join(', ')}`);
+                return res.status(400).json({
+                    error: 'Фајл садржи вирус и није могао бити учитан'
+                });
+            }
+        } catch (scanErr) {
+            console.error('Virus scan error (fail-open):', scanErr);
+            // Continue if scan fails
+        }
+
+        const fileUrl = '/slike/users/' + req.file.filename;
+        res.json({ url: fileUrl });
+    });
+});
+
+// GET /api/avatars - List built-in preset avatars from slike/avatari
+app.get('/api/avatars', (req, res) => {
+    const avatarsDir = path.join(__dirname, 'slike', 'avatari');
+    if (!fs.existsSync(avatarsDir)) {
+        return res.json({ avatars: [] });
+    }
+    try {
+        const allowedExts = /\.(svg|png|jpe?g|gif|webp)$/i;
+        const files = fs.readdirSync(avatarsDir)
+            .filter(f => allowedExts.test(f))
+            .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+        res.json({
+            avatars: files.map(f => '/slike/avatari/' + f)
+        });
+    } catch (err) {
+        console.error('Error reading avatars directory:', err);
+        res.status(500).json({ error: 'Грешка при учитавању аватара' });
+    }
+});
+
+// Serve uploaded/custom theme icons from persistent uploads/ikone first (falls back to static ikone/)
+app.use('/ikone', express.static(path.join(__dirname, 'uploads', 'ikone'), { maxAge: 0 }));
+
+// Serve static files from the new relocated icon folder for backwards compatibility
+app.use('/slike/users', express.static(path.join(__dirname, 'uploads', 'slike', 'users')));
+// Require authentication for direct access to uploaded documents (zapisi)
+app.use('/uploads/zapisi', (req, res, next) => {
+    if (!req.session || !req.session.user) {
+        return res.status(401).json({ error: 'Морате бити пријављени' });
+    }
+    next();
+});
+app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
+
+// Serve static files (MUST be after API routes to avoid conflicts)
+app.use(express.static(path.join(__dirname, '.')));
+
+app.listen(port, () => {
+    console.log(`Server running on http://localhost:${port}`);
+    ensureCommentNotificationSchema();
+});
+
+// --- Monthly Digest Logic ---
+async function runMonthlyDigest() {
+    try {
+        const pool = await poolPromise;
+        const now = new Date();
+        const currentMonthKey = `${now.getFullYear()}-${now.getMonth() + 1}`;
+        const statusPath = path.join(__dirname, 'monthly_digest_status.json');
+
+        // Skip if not the first day of the month or already sent this month
+        // For testing purposes during implementation, you might want to bypass the date check
+        if (now.getDate() !== 1) return;
+
+        let status = { lastSentMonth: '' };
+        if (fs.existsSync(statusPath)) {
+            try {
+                status = JSON.parse(fs.readFileSync(statusPath, 'utf8'));
+            } catch (e) {
+                console.error('Error reading monthly_digest_status.json:', e);
+            }
+        }
+
+        if (status.lastSentMonth === currentMonthKey) return;
+
+        console.log(`Starting monthly digest check for ${currentMonthKey}...`);
+
+        const startOfLastMonth = new Date(now.getFullYear(), now.getMonth() - 1, 1);
+        const startOfThisMonth = new Date(now.getFullYear(), now.getMonth(), 1);
+
+        // 1. Gather stats from the previous month
+        const newsCountResult = await pool.request()
+            .input('start', sql.DateTime2, startOfLastMonth)
+            .input('end', sql.DateTime2, startOfThisMonth)
+            .query("SELECT COUNT(*) as count FROM novosti WHERE vrijeme >= @start AND vrijeme < @end");
+        const newsCount = newsCountResult.recordset[0].count;
+
+        const dogadjajiCountResult = await pool.request()
+            .input('start', sql.DateTime2, startOfLastMonth)
+            .input('end', sql.DateTime2, startOfThisMonth)
+            .query("SELECT COUNT(*) as count FROM dogadjaji WHERE unos >= @start AND unos < @end AND stanje = '1'");
+        const dogadjajiCount = dogadjajiCountResult.recordset[0].count;
+
+        // Sum of Table_X records (items)
+        const themesResult = await pool.request().query("SELECT id FROM teme");
+        let itemsCount = 0;
+        for (const theme of themesResult.recordset) {
+            try {
+                const tableResult = await pool.request()
+                    .input('start', sql.DateTime2, startOfLastMonth)
+                    .input('end', sql.DateTime2, startOfThisMonth)
+                    .query(`SELECT COUNT(*) as count FROM Table_${theme.id} WHERE dodao_vrijeme >= @start AND dodao_vrijeme < @end AND stanje = '1'`);
+                itemsCount += parseInt(tableResult.recordset[0].count) || 0;
+            } catch (e) { }
+        }
+
+        // Teme table doesn't have created_at, so we count 0 for now as a placeholder
+        const themesCount = 0;
+
+        // 2. Find users who were inactive for the entire last month and have notifications enabled
+        const recipientsResult = await pool.request()
+            .input('start', sql.DateTime2, startOfLastMonth)
+            .query(`
+                SELECT eposta FROM korisnik 
+                WHERE (obavjestenja = true OR obavjestenja = 'true' OR obavjestenja = 1)
+                AND (pristup1 < @start OR (pristup1 IS NULL AND (pristup0 < @start OR pristup0 IS NULL)))
+            `);
+        const recipients = recipientsResult.recordset.map(r => r.eposta).filter(e => e);
+
+        // 3. Only send if there were updates and there are recipients
+        if (recipients.length > 0 && (newsCount > 0 || dogadjajiCount > 0 || itemsCount > 0)) {
+            await sendEmail({
+                to: 'kontakt@1.xn--80aa2azak.xn--90a3ac', // System address as primary recipient
+                bcc: recipients,
+                subject: 'У међувремену на странама карта.СРБ',
+                html: `У протеклих мјесец дана колико нисте били на странама, унето је новости: '${newsCount}', тема: '${themesCount}', ставки: '${itemsCount}', догађаја: '${dogadjajiCount}'. Надамо се да би нешто од овога било вриједно ваше пажње! До поновног логовања, срдачно вас поздрављамо! 
+<br><br>
+Ако желите да се одјавите са примања ових порука то можете да учините у дијелу "контакт" измјеном поља за обавјештавање!`
+            });
+            console.log(`✓ Monthly digest sent to ${recipients.length} recipients for period ending ${startOfThisMonth.toDateString()}`);
+        } else {
+            console.log('Monthly digest skipped: No updates or no inactive recipients found.');
+        }
+
+        // 4. Update status so we don't send again this month
+        status.lastSentMonth = currentMonthKey;
+        fs.writeFileSync(statusPath, JSON.stringify(status, null, 2));
+
+    } catch (err) {
+        console.error('Error in monthly digest task:', err);
+    }
+}
+
+// Check every hour
+setInterval(runMonthlyDigest, 3600000);
+// Also run on startup after 1 minute to allow server to stabilize
+setTimeout(runMonthlyDigest, 60000);

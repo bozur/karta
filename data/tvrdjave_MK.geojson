@@ -1,0 +1,1941 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7910898,
+          41.1152413
+        ]
+      },
+      "properties": {
+        "opis": "Самуилова тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BC%D1%83%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0_%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4335243,
+          42.0008134
+        ]
+      },
+      "properties": {
+        "opis": "Скопско кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/Skopsko_kale",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5385014,
+          41.361658
+        ]
+      },
+      "properties": {
+        "opis": "Марков Град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B5_%D0%BA%D1%83%D0%BB%D0%B5_(%D0%9F%D1%80%D0%B8%D0%BB%D0%B5%D0%BF)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6300225,
+          41.4324514
+        ]
+      },
+      "properties": {
+        "opis": "Струмичка тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D1%83%D0%BC%D0%B8%D1%87%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5896205,
+          41.29937
+        ]
+      },
+      "properties": {
+        "opis": "Марков Ѕид",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2_%D0%85%D0%B8%D0%B4_(%D0%9F%D1%80%D0%B8%D0%BB%D0%B5%D0%BF%D0%B5%D1%86)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3312769,
+          41.0155657
+        ]
+      },
+      "properties": {
+        "opis": "Битолска Тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BE%D0%BB%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6992332,
+          41.8381737
+        ]
+      },
+      "properties": {
+        "opis": "Маркови Кули",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8_%D0%9A%D1%83%D0%BB%D0%B8_(%D0%9B%D0%B5%D1%82%D0%B5%D0%B2%D1%86%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5932989,
+          41.4481748
+        ]
+      },
+      "properties": {
+        "opis": "Свети Град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B5_(%D0%9A%D0%BE%D1%9F%D0%B0%D1%9F%D0%B8%D0%BA)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.5026473,
+          41.877182
+        ]
+      },
+      "properties": {
+        "opis": "Виничко Кале",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://en.wikipedia.org/wiki/Vini%C4%8Dko_Kale",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.261555555,
+          41.408111111
+        ]
+      },
+      "properties": {
+        "opis": "Просек (тврђава)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D0%B5%D0%BA_(%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.15388889,
+          42.10777778
+        ]
+      },
+      "properties": {
+        "opis": "Орашко Кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9E%D1%80%D0%B0%D1%88%D0%BA%D0%BE_%D0%9A%D0%B0%D0%BB%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3265,
+          41.027833333
+        ]
+      },
+      "properties": {
+        "opis": "Зандан куле - Битола",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%97%D0%B0%D0%BD%D0%B4%D0%B0%D0%BD_%D0%BA%D1%83%D0%BB%D0%B5_-_%D0%91%D0%B8%D1%82%D0%BE%D0%BB%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.790029833,
+          41.701683553
+        ]
+      },
+      "properties": {
+        "opis": "Велешка тврдина",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B5%D1%88%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.628,
+          41.6947
+        ]
+      },
+      "properties": {
+        "opis": "Бањичко Кале (Бањица)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%91%D0%B0%D1%9A%D0%B8%D1%87%D0%BA%D0%BE_%D0%9A%D0%B0%D0%BB%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.96444444,
+          41.69472222
+        ]
+      },
+      "properties": {
+        "opis": "Чрешче",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A7%D1%80%D0%B5%D1%88%D1%87%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.96611111,
+          41.51277778
+        ]
+      },
+      "properties": {
+        "opis": "Китино Кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B8%D1%82%D0%B8%D0%BD%D0%BE_%D0%9A%D0%B0%D0%BB%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.43333333,
+          41.96861111
+        ]
+      },
+      "properties": {
+        "opis": "Маркови Кули (Водно)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8_%D0%9A%D1%83%D0%BB%D0%B8_(%D0%92%D0%BE%D0%B4%D0%BD%D0%BE)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.29138889,
+          41.94944444
+        ]
+      },
+      "properties": {
+        "opis": "Марков Град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2_%D0%93%D1%80%D0%B0%D0%B4",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.35452778,
+          42.08588889
+        ]
+      },
+      "properties": {
+        "opis": "Давина Кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%94%D0%B0%D0%B2%D0%B8%D0%BD%D0%B0_%D0%9A%D1%83%D0%BB%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.02416667,
+          41.59444444
+        ]
+      },
+      "properties": {
+        "opis": "Маркулија (Арангел)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BA%D1%83%D0%BB%D0%B8%D1%98%D0%B0_(%D0%90%D1%80%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.74333333,
+          41.38361111
+        ]
+      },
+      "properties": {
+        "opis": "Градиште (Банско)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D1%88%D1%82%D0%B5_(%D0%91%D0%B0%D0%BD%D1%81%D0%BA%D0%BE)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.14166667,
+          42.09916667
+        ]
+      },
+      "properties": {
+        "opis": "Јегуновска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%88%D0%B5%D0%B3%D1%83%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.91333333,
+          41.92333333
+        ]
+      },
+      "properties": {
+        "opis": "Долнолешничка тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D0%BD%D0%BE%D0%BB%D0%B5%D1%88%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.16527778,
+          41.96777778
+        ]
+      },
+      "properties": {
+        "opis": "Роглевска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B3%D0%BB%D0%B5%D0%B2%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.95583333,
+          42.02555556
+        ]
+      },
+      "properties": {
+        "opis": "Тетовско кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE_%D0%BA%D0%B0%D0%BB%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.67694444,
+          41.26027778
+        ]
+      },
+      "properties": {
+        "opis": "Кале (Горно Татеши)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B5_(%D0%93%D0%BE%D1%80%D0%BD%D0%BE_%D0%A2%D0%B0%D1%82%D0%B5%D1%88%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.58166667,
+          41.53861111
+        ]
+      },
+      "properties": {
+        "opis": "Заградишта (Долно Косоврасти)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D1%88%D1%82%D0%B0_(%D0%94%D0%BE%D0%BB%D0%BD%D0%BE_%D0%9A%D0%BE%D1%81%D0%BE%D0%B2%D1%80%D0%B0%D1%81%D1%82%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.90666667,
+          41.44666667
+        ]
+      },
+      "properties": {
+        "opis": "Богородичина Краста (Брждани)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%87%D0%B8%D0%BD%D0%B0_%D0%9A%D1%80%D0%B0%D1%81%D1%82%D0%B0_(%D0%91%D1%80%D0%B6%D0%B4%D0%B0%D0%BD%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.71805556,
+          41.20666667
+        ]
+      },
+      "properties": {
+        "opis": "Антанија",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D0%B0%D0%BD%D0%B8%D1%98%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.06305556,
+          41.32416667
+        ]
+      },
+      "properties": {
+        "opis": "Градиште (Железнец)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D1%88%D1%82%D0%B5_(%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D0%B5%D1%86)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.15916667,
+          40.90638889
+        ]
+      },
+      "properties": {
+        "opis": "Кула (Брајчино)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D0%B0_(%D0%91%D1%80%D0%B0%D1%98%D1%87%D0%B8%D0%BD%D0%BE)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.06833333,
+          40.98527778
+        ]
+      },
+      "properties": {
+        "opis": "Кула (Курбиново)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D0%B0_(%D0%9A%D1%83%D1%80%D0%B1%D0%B8%D0%BD%D0%BE%D0%B2%D0%BE)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.92805556,
+          41.00444444
+        ]
+      },
+      "properties": {
+        "opis": "Кале (Шурленци)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B5_(%D0%A8%D1%83%D1%80%D0%BB%D0%B5%D0%BD%D1%86%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.91666667,
+          40.93361111
+        ]
+      },
+      "properties": {
+        "opis": "Кула (Стење)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D0%B0_(%D0%A1%D1%82%D0%B5%D1%9A%D0%B5)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.74027778,
+          41.09166667
+        ]
+      },
+      "properties": {
+        "opis": "Пешта (Старавина)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9F%D0%B5%D1%88%D1%82%D0%B0_(%D0%A1%D1%82%D0%B0%D1%80%D0%B0%D0%B2%D0%B8%D0%BD%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.18605556,
+          41.73827778
+        ]
+      },
+      "properties": {
+        "opis": "Штипска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A8%D1%82%D0%B8%D0%BF%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3525,
+          41.51666667
+        ]
+      },
+      "properties": {
+        "opis": "Волкашинска Кула (Зрзе)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%92%D0%BE%D0%BB%D0%BA%D0%B0%D1%88%D0%B8%D0%BD%D1%81%D0%BA%D0%B0_%D0%9A%D1%83%D0%BB%D0%B0_(%D0%97%D1%80%D0%B7%D0%B5)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.07972222,
+          41.29944444
+        ]
+      },
+      "properties": {
+        "opis": "Кула (Бабино)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D0%B0_(%D0%91%D0%B0%D0%B1%D0%B8%D0%BD%D0%BE)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.36388889,
+          41.48583333
+        ]
+      },
+      "properties": {
+        "opis": "Кале (Рилево)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B5_(%D0%A0%D0%B8%D0%BB%D0%B5%D0%B2%D0%BE)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.45166667,
+          41.50055556
+        ]
+      },
+      "properties": {
+        "opis": "Ѓупско Кале (Слепче)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%83%D1%83%D0%BF%D1%81%D0%BA%D0%BE_%D0%9A%D0%B0%D0%BB%D0%B5_(%D0%A1%D0%BB%D0%B5%D0%BF%D1%87%D0%B5)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.99555556,
+          41.78166667
+        ]
+      },
+      "properties": {
+        "opis": "Градиште (Долно Ѓуѓанци)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D1%88%D1%82%D0%B5_(%D0%94%D0%BE%D0%BB%D0%BD%D0%BE_%D0%83%D1%83%D1%93%D0%B0%D0%BD%D1%86%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.83666667,
+          41.1325
+        ]
+      },
+      "properties": {
+        "opis": "Кале (Велгошти)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B5_(%D0%92%D0%B5%D0%BB%D0%B3%D0%BE%D1%88%D1%82%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.33416667,
+          41.21
+        ]
+      },
+      "properties": {
+        "opis": "Маркова Кула (Серменин)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B0_%D0%9A%D1%83%D0%BB%D0%B0_(%D0%A1%D0%B5%D1%80%D0%BC%D0%B5%D0%BD%D0%B8%D0%BD)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.105,
+          41.78694444
+        ]
+      },
+      "properties": {
+        "opis": "Градиште (Криви Дол)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D1%88%D1%82%D0%B5_(%D0%9A%D1%80%D0%B8%D0%B2%D0%B8_%D0%94%D0%BE%D0%BB)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8175,
+          42.12138889
+        ]
+      },
+      "properties": {
+        "opis": "Орловац (Клечевце)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9E%D1%80%D0%BB%D0%BE%D0%B2%D0%B0%D1%86_(%D0%9A%D0%BB%D0%B5%D1%87%D0%B5%D0%B2%D1%86%D0%B5)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.78194444,
+          41.4
+        ]
+      },
+      "properties": {
+        "opis": "Кула (Годивје)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D0%B0_(%D0%93%D0%BE%D0%B4%D0%B8%D0%B2%D1%98%D0%B5)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.92166667,
+          41.20694444
+        ]
+      },
+      "properties": {
+        "opis": "Пирчишта (Свиништа)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9F%D0%B8%D1%80%D1%87%D0%B8%D1%88%D1%82%D0%B0_(%D0%A1%D0%B2%D0%B8%D0%BD%D0%B8%D1%88%D1%82%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.78194444,
+          40.94611111
+        ]
+      },
+      "properties": {
+        "opis": "Градиште (Трпејца)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D1%88%D1%82%D0%B5_(%D0%A2%D1%80%D0%BF%D0%B5%D1%98%D1%86%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.64527778,
+          41.25666667
+        ]
+      },
+      "properties": {
+        "opis": "Маркови Кули (Кален)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8_%D0%9A%D1%83%D0%BB%D0%B8_(%D0%9A%D0%B0%D0%BB%D0%B5%D0%BD)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.55555556,
+          41.34444444
+        ]
+      },
+      "properties": {
+        "opis": "Баба (Прилеп)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%91%D0%B0%D0%B1%D0%B0_(%D0%9F%D1%80%D0%B8%D0%BB%D0%B5%D0%BF)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.75916667,
+          41.99416667
+        ]
+      },
+      "properties": {
+        "opis": "Кале (Винце)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B5_(%D0%92%D0%B8%D0%BD%D1%86%D0%B5)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.07472222,
+          41.41666667
+        ]
+      },
+      "properties": {
+        "opis": "Тареа Краста (Цер)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A2%D0%B0%D1%80%D0%B5%D0%B0_%D0%9A%D1%80%D0%B0%D1%81%D1%82%D0%B0_(%D0%A6%D0%B5%D1%80)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.49805556,
+          41.42916667
+        ]
+      },
+      "properties": {
+        "opis": "Попоа Капица (Забрчани)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BF%D0%BE%D0%B0_%D0%9A%D0%B0%D0%BF%D0%B8%D1%86%D0%B0_(%D0%97%D0%B0%D0%B1%D1%80%D1%87%D0%B0%D0%BD%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.87472222,
+          40.95277778
+        ]
+      },
+      "properties": {
+        "opis": "Зихна",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%97%D0%B8%D1%85%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1045,
+          40.9538
+        ]
+      },
+      "properties": {
+        "opis": "Мегленска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B3%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7416,
+          40.9425
+        ]
+      },
+      "properties": {
+        "opis": "Женско (тврдина)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%96%D0%B5%D0%BD%D1%81%D0%BA%D0%BE_(%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3963,
+          41.2388
+        ]
+      },
+      "properties": {
+        "opis": "Хисар (Валовишта)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A5%D0%B8%D1%81%D0%B0%D1%80_(%D0%92%D0%B0%D0%BB%D0%BE%D0%B2%D0%B8%D1%88%D1%82%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.68555556,
+          41.16527778
+        ]
+      },
+      "properties": {
+        "opis": "Убава Глава (Чаниште)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A3%D0%B1%D0%B0%D0%B2%D0%B0_%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_(%D0%A7%D0%B0%D0%BD%D0%B8%D1%88%D1%82%D0%B5)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.864,
+          40.6817
+        ]
+      },
+      "properties": {
+        "opis": "Град (Катраница)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4_(%D0%9A%D0%B0%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9503,
+          40.7722
+        ]
+      },
+      "properties": {
+        "opis": "Орфанска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9E%D1%80%D1%84%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1935,
+          41.0267
+        ]
+      },
+      "properties": {
+        "opis": "Горица (Новоселци)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%B8%D1%86%D0%B0_(%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B5%D0%BB%D1%86%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6693,
+          40.8717
+        ]
+      },
+      "properties": {
+        "opis": "Сетинска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A1%D0%B5%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0639,
+          40.4166
+        ]
+      },
+      "properties": {
+        "opis": "Град (Нестрам)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4_(%D0%9D%D0%B5%D1%81%D1%82%D1%80%D0%B0%D0%BC)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1108,
+          40.9224
+        ]
+      },
+      "properties": {
+        "opis": "Рудинско кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A0%D1%83%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%BE_%D0%BA%D0%B0%D0%BB%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1736,
+          40.5725
+        ]
+      },
+      "properties": {
+        "opis": "Градишта (Д’мбени)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D1%88%D1%82%D0%B0_(%D0%94%E2%80%99%D0%BC%D0%B1%D0%B5%D0%BD%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5507,
+          41.0974
+        ]
+      },
+      "properties": {
+        "opis": "Серска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2183,
+          40.663
+        ]
+      },
+      "properties": {
+        "opis": "Градишта (Кономлади)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D1%88%D1%82%D0%B0_(%D0%9A%D0%BE%D0%BD%D0%BE%D0%BC%D0%BB%D0%B0%D0%B4%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1895,
+          40.5485
+        ]
+      },
+      "properties": {
+        "opis": "Сливенска кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B8%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1778,
+          40.6556
+        ]
+      },
+      "properties": {
+        "opis": "Градишта (Габреш)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D1%88%D1%82%D0%B0_(%D0%93%D0%B0%D0%B1%D1%80%D0%B5%D1%88)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.278,
+          40.5905
+        ]
+      },
+      "properties": {
+        "opis": "Градиште (Шестево)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D1%88%D1%82%D0%B5_(%D0%A8%D0%B5%D1%81%D1%82%D0%B5%D0%B2%D0%BE)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1898,
+          40.9455
+        ]
+      },
+      "properties": {
+        "opis": "Вранина тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%92%D1%80%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2833,
+          40.0066
+        ]
+      },
+      "properties": {
+        "opis": "Спилиска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D0%BB%D0%B8%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9823,
+          40.8041
+        ]
+      },
+      "properties": {
+        "opis": "Владовска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2688,
+          40.5179
+        ]
+      },
+      "properties": {
+        "opis": "Костурска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D1%82%D1%83%D1%80%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.818,
+          40.5015
+        ]
+      },
+      "properties": {
+        "opis": "Карабурунска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D0%B0%D0%B1%D1%83%D1%80%D1%83%D0%BD%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6316,
+          40.4523
+        ]
+      },
+      "properties": {
+        "opis": "Паљухорска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9F%D0%B0%D1%99%D1%83%D1%85%D0%BE%D1%80%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.41,
+          40.7753
+        ]
+      },
+      "properties": {
+        "opis": "Кула (Лерин)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D0%B0_(%D0%9B%D0%B5%D1%80%D0%B8%D0%BD)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1445,
+          41.2646
+        ]
+      },
+      "properties": {
+        "opis": "Циганска кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A6%D0%B8%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6232,
+          40.6563
+        ]
+      },
+      "properties": {
+        "opis": "Рендинска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A0%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2539,
+          40.2872
+        ]
+      },
+      "properties": {
+        "opis": "Зографска кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%97%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D1%81%D0%BA%D0%B0_%D0%BA%D1%83%D0%BB%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7663,
+          40.1759
+        ]
+      },
+      "properties": {
+        "opis": "Стенска тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8859,
+          40.8136
+        ]
+      },
+      "properties": {
+        "opis": "Кале (Ени Маала)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B5_(%D0%95%D0%BD%D0%B8_%D0%9C%D0%B0%D0%B0%D0%BB%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5769,
+          40.7373
+        ]
+      },
+      "properties": {
+        "opis": "Кале (Баница, Леринско)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B5_(%D0%91%D0%B0%D0%BD%D0%B8%D1%86%D0%B0,_%D0%9B%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%BE)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3439,
+          41.2866
+        ]
+      },
+      "properties": {
+        "opis": "Зандан (Пулево)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%97%D0%B0%D0%BD%D0%B4%D0%B0%D0%BD_(%D0%9F%D1%83%D0%BB%D0%B5%D0%B2%D0%BE)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.4133,
+          41.255
+        ]
+      },
+      "properties": {
+        "opis": "Ески Хисар (Валовишта)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%95%D1%81%D0%BA%D0%B8_%D0%A5%D0%B8%D1%81%D0%B0%D1%80_(%D0%92%D0%B0%D0%BB%D0%BE%D0%B2%D0%B8%D1%88%D1%82%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.4551,
+          41.2661
+        ]
+      },
+      "properties": {
+        "opis": "Елешничка тврдина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%95%D0%BB%D0%B5%D1%88%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0886,
+          40.7793
+        ]
+      },
+      "properties": {
+        "opis": "Кале (Ахил)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BB%D0%B5_(%D0%90%D1%85%D0%B8%D0%BB)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.960082,
+          42.0193826
+        ]
+      },
+      "properties": {
+        "opis": "Тетовско Кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/33100249",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    }
+  ]
+}

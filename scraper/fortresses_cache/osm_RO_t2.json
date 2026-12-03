@@ -1,0 +1,1919 @@
+[
+  {
+    "type": "node",
+    "id": 449876341,
+    "lat": 46.3844298,
+    "lon": 21.3102064,
+    "tags": {
+      "addr:city": "Macea",
+      "addr:housename": "Castelul Cernovici",
+      "addr:postcode": "317210",
+      "alt_name": "Castelul Csernovics",
+      "amenity": "university",
+      "historic": "castle",
+      "name": "Castelul Cernovici - Universitatea de Vest „Vasile Goldiș”",
+      "wikidata": "Q12723617"
+    }
+  },
+  {
+    "type": "node",
+    "id": 611631377,
+    "lat": 46.2252328,
+    "lon": 24.5774522,
+    "tags": {
+      "facebook": "https://www.facebook.com/pg/casteldumbraveni/posts/",
+      "historic": "castle",
+      "name": "Castelul Apaffi",
+      "name:hu": "Apaffy-kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 726608634,
+    "lat": 46.5472097,
+    "lon": 24.5667102,
+    "tags": {
+      "addr:street": "Strada Avram Iancu",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Cetatea medievală",
+      "name:hu": "Marosvásárhelyi vár",
+      "name:ro": "Cetatea medievală",
+      "name:tr": "Ortaçağ kalesi",
+      "tourism": "attraction",
+      "wikidata": "Q12723882",
+      "wikipedia": "ro:Cetatea medievală din Târgu Mureș"
+    }
+  },
+  {
+    "type": "node",
+    "id": 892598127,
+    "lat": 46.1963748,
+    "lon": 24.9520384,
+    "tags": {
+      "historic": "fort",
+      "name": "Cetatea țărănească Saschiz",
+      "name:en": "Peasant fortress",
+      "ruins": "yes",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1366329055,
+    "lat": 46.2667161,
+    "lon": 21.6570686,
+    "tags": {
+      "castle_type": "defensive",
+      "ele": "470",
+      "historic": "castle",
+      "name": "Cetatea Șiria",
+      "opening_hours": "24/7",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wheelchair": "no",
+      "wikidata": "Q18538889",
+      "wikipedia": "ro:Cetatea Șiriei"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1721570468,
+    "lat": 46.1430456,
+    "lon": 24.6926589,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Bethlen",
+      "name:en": "Bethlen Mansion",
+      "name:hu": "Bethlen-kastély",
+      "wikipedia": "ro:Castelul Bethlen din Criș"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1955628927,
+    "lat": 47.6539268,
+    "lon": 22.8879984,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Cetatea Ardud - Karoly",
+      "tourism": "attraction",
+      "wikidata": "Q18547579",
+      "wikipedia": "ro:Ruinele cetății Károlyi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2056076184,
+    "lat": 46.9102532,
+    "lon": 23.8103208,
+    "tags": {
+      "access": "yes",
+      "historic": "castle",
+      "name": "Castelul Bánffy",
+      "name:en": "Bánffy Castle",
+      "name:hu": "Bánffy-kastély",
+      "name:ro": "Castelul Bánffy",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2260504457,
+    "lat": 46.1815726,
+    "lon": 23.6212356,
+    "tags": {
+      "historic": "castle",
+      "name": "Castelul Kemény"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2755513174,
+    "lat": 46.2198566,
+    "lon": 24.7924693,
+    "tags": {
+      "addr:city": "Sighișoara",
+      "addr:street": "Piața Muzeului",
+      "alt_name": "Centrul istoric Sighișoara",
+      "castle_type": "citadel",
+      "heritage": "2",
+      "historic": "castle",
+      "name": "Cetatea Sighișoara",
+      "name:de": "Zitadelle Schäßburg",
+      "name:en": "Sighișoara Citadel",
+      "tourism": "attraction",
+      "wheelchair": "yes",
+      "wikidata": "Q1075681"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3153826946,
+    "lat": 47.6811216,
+    "lon": 23.5113745,
+    "tags": {
+      "historic": "castle",
+      "name": "Castelul Pocol"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3555908053,
+    "lat": 47.8780182,
+    "lon": 24.0265121,
+    "tags": {
+      "access": "no",
+      "historic": "castle",
+      "name": "Castelul Apafi",
+      "name:hu": "Apafi kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3594846726,
+    "lat": 47.2307914,
+    "lon": 22.7992456,
+    "tags": {
+      "access": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Cetatea Báthory",
+      "ruins": "yes",
+      "start_date": "1592",
+      "wikidata": "Q8083865",
+      "wikipedia": "en:Șimleu Silvaniei Fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3650517928,
+    "lat": 46.108802,
+    "lon": 21.7231977,
+    "tags": {
+      "historic": "castle",
+      "name": "Șoimoș",
+      "name:hu": "Solymos",
+      "name:ro": "Șoimoș",
+      "ruins": "yes",
+      "wikidata": "Q397035",
+      "wikipedia": "hu:Solymosvár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3686469092,
+    "lat": 47.862235,
+    "lon": 23.1252018,
+    "tags": {
+      "historic": "castle",
+      "name": "Vécsey kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3737064958,
+    "lat": 46.0065084,
+    "lon": 22.1057336,
+    "tags": {
+      "addr:city": "Bulci",
+      "historic": "castle",
+      "name": "Castelul Mocioni",
+      "note": "Castelul impresionează prin dimensiune și eleganță, întregul domeniu fiind constituit din mai multe locuințe. Închis turiștilor.",
+      "start_date": "1858"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4335801090,
+    "lat": 46.1354066,
+    "lon": 24.5211996,
+    "tags": {
+      "historic": "castle",
+      "name": "Biertan",
+      "opening_hours": "Tu-Su 11:00-15:00"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4792032540,
+    "lat": 46.6540959,
+    "lon": 22.1106173,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Sólyom vára"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4792035654,
+    "lat": 46.6168289,
+    "lon": 22.2968982,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Cetatea Finiş",
+      "name:hu": "Béla vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4932057219,
+    "lat": 47.0734606,
+    "lon": 23.7349961,
+    "tags": {
+      "castle_type": "reconstruction",
+      "historic": "castle",
+      "name": "Castelul Corneni"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5299069767,
+    "lat": 46.3785872,
+    "lon": 24.4836881,
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Bonyha"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5299069773,
+    "lat": 46.367676,
+    "lon": 24.4116903,
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Mikefalva"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5299069788,
+    "lat": 46.3571617,
+    "lon": 24.3818107,
+    "tags": {
+      "access": "private",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Apor",
+      "name:hu": "Apor-kastél"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5299078331,
+    "lat": 46.3315289,
+    "lon": 24.3289547,
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Szőkefalva"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5299103958,
+    "lat": 46.2929211,
+    "lon": 24.2118002,
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Sövényfalva"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5299121588,
+    "lat": 46.2439246,
+    "lon": 24.0630622,
+    "tags": {
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Szentmiklós"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5330520631,
+    "lat": 46.5795839,
+    "lon": 24.0855973,
+    "tags": {
+      "castle_type": "mansion",
+      "historic": "castle",
+      "name": "Conacul Mezőtóhát"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5344803820,
+    "lat": 46.350982,
+    "lon": 24.6176191,
+    "tags": {
+      "castle_type": "mansion",
+      "historic": "castle",
+      "name": "Castelul Rode"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5491056761,
+    "lat": 46.1060078,
+    "lon": 21.9961812,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "name": "Conacul Borza (1870)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6250569418,
+    "lat": 46.6264551,
+    "lon": 24.8759674,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "ancient_roman",
+      "name": "Castrul roman de la Călugăreni",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6807893633,
+    "lat": 46.6055119,
+    "lon": 24.643259,
+    "tags": {
+      "historic": "castle",
+      "name": "Castelul Bálintitt",
+      "name:hu": "Bálintitt kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6808038210,
+    "lat": 46.9334049,
+    "lon": 23.65775,
+    "tags": {
+      "access": "no",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Bánffy",
+      "name:hu": "Bánffy-kastély"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7090484113,
+    "lat": 46.9549392,
+    "lon": 24.5557546,
+    "tags": {
+      "access": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Pinticu",
+      "name:hu": "Szászpénteki vár",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7096451957,
+    "lat": 47.0321957,
+    "lon": 24.672206,
+    "tags": {
+      "access": "yes",
+      "castle_type": "medieval",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Ardani"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8597793728,
+    "lat": 47.1984926,
+    "lon": 22.7053148,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Bánffy",
+      "name:hu": "Bánffy kastély",
+      "name:ro": "Castelul Bánffy"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9045696453,
+    "lat": 46.9361126,
+    "lon": 23.1472955,
+    "tags": {
+      "ele": "440",
+      "historic": "ruins",
+      "name": "Cetatea Almașului",
+      "name:hu": "Almási vár (Dezsővár);Almásvár",
+      "ruins": "castle",
+      "source": "https://civilterkep.ro/varalmas/",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9320286458,
+    "lat": 47.2880015,
+    "lon": 23.2394076,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Béldy din Jibou",
+      "name:hu": "Zsibói Béldy kastély",
+      "name:ro": "Castelul Béldy din Jibou",
+      "start_date": "1903",
+      "wikidata": "Q12723622",
+      "wikipedia": "ro:Castelul Béldy din Jibou"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9320380935,
+    "lat": 47.2631072,
+    "lon": 23.2535304,
+    "tags": {
+      "access": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Ansamblul castelului Wesselényi din Jibou",
+      "name:hu": "Zsibói Wesselényi kastély épületegyüttes",
+      "name:ro": "Ansamblul castelului Wesselényi din Jibou",
+      "wikidata": "Q18537444",
+      "wikipedia": "ro:Ansamblul castelului Wesselényi din Jibou"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12698960902,
+    "lat": 46.670452,
+    "lon": 22.3389529,
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13458712636,
+    "lat": 47.7609212,
+    "lon": 23.3119073,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "ruins",
+      "name": "Cetatea din Seini",
+      "name:hu": "Szinyér vára",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13547191885,
+    "lat": 46.0820713,
+    "lon": 23.4460706,
+    "tags": {
+      "historic": "ruins",
+      "name": "Cetatea Tăuți",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13556307797,
+    "lat": 46.2858446,
+    "lon": 21.6854759,
+    "tags": {
+      "historic": "ruins",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13785248911,
+    "lat": 47.1106021,
+    "lon": 22.3850393,
+    "tags": {
+      "historic": "ruins",
+      "name": "Cetatea Piatra Șoimului",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14152524384,
+    "lat": 46.4128918,
+    "lon": 23.8647472,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "castrum",
+      "historic": "archaeological_site",
+      "historic:civilization": "ancient_roman",
+      "name": "Castrul roman de la Războieni-Cetate",
+      "wikidata": "Q12723662",
+      "wikipedia": "ro:Castrul roman de la Războieni-Cetate"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14252561573,
+    "lat": 46.0742637,
+    "lon": 23.5894696,
+    "tags": {
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Nelutzu Jupânu's Home"
+    }
+  },
+  {
+    "type": "way",
+    "id": 49041429,
+    "center": {
+      "lat": 46.3096568,
+      "lon": 23.717613
+    },
+    "tags": {
+      "barrier": "fence",
+      "castle_type": "fortress",
+      "fee": "no",
+      "historic": "castle",
+      "name": "Cetatea Aiudului",
+      "name:en": "Aiud Citadel",
+      "name:hu": "Nagyenyedi vár",
+      "name:ro": "Cetatea Aiudului",
+      "tourism": "attraction",
+      "wikidata": "Q12723860",
+      "wikipedia": "ro:Cetatea Aiudului"
+    }
+  },
+  {
+    "type": "way",
+    "id": 98098076,
+    "center": {
+      "lat": 47.4033469,
+      "lon": 23.0256661
+    },
+    "tags": {
+      "addr:city": "Hodod",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Conacul Deigenfield",
+      "name:hu": "Degenfeld-kastély",
+      "name:ro": "Conacul Deigenfield",
+      "source": "bing",
+      "tourism": "attraction",
+      "wikidata": "Q43123349"
+    }
+  },
+  {
+    "type": "way",
+    "id": 136882543,
+    "center": {
+      "lat": 46.015449,
+      "lon": 22.2356908
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "historic:civilization": "modern",
+      "name": "Castelul regal de la Săvârșin",
+      "note": "Castelul regal de la Săvârșin se află în satul cu același nume și a fost construit între anii 1650-1680 de familia nobiliară Forray.",
+      "start_date": "1650..1680",
+      "wikidata": "Q7666962",
+      "wikipedia": "ro:Castelul regal de la Săvârșin"
+    }
+  },
+  {
+    "type": "way",
+    "id": 169490991,
+    "center": {
+      "lat": 47.2628961,
+      "lon": 23.2534857
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Ansamblul castelului Wesselényi din Jibou",
+      "name:hu": "Zsibói Wesselényi kastély épületegyüttes",
+      "name:ro": "Ansamblul castelului Wesselényi din Jibou",
+      "wikidata": "Q18537444",
+      "wikipedia": "ro:Ansamblul castelului Wesselényi din Jibou"
+    }
+  },
+  {
+    "type": "way",
+    "id": 175996705,
+    "center": {
+      "lat": 47.6837936,
+      "lon": 22.467324
+    },
+    "tags": {
+      "building": "residential",
+      "castle_type": "stately",
+      "historic": "castle",
+      "image": "https://photos.app.goo.gl/Wy1pw2kLjHQxcyQy9",
+      "name": "Castelul Károlyi",
+      "name:en": "Károlyi Castle",
+      "name:hu": "Károlyi kastély",
+      "name:ro": "Castelul Károlyi",
+      "tourism": "attraction",
+      "wikidata": "Q21850180",
+      "wikipedia": "hu:Károlyi-kastély (Nagykároly)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 190653999,
+    "center": {
+      "lat": 47.0515925,
+      "lon": 21.942771
+    },
+    "tags": {
+      "alt_name": "Fortăreața Oradea",
+      "barrier": "city_wall",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Cetatea Oradea",
+      "name:en": "Oradea Fortress",
+      "name:hu": "Vár",
+      "source": "local info, survey",
+      "tourism": "attraction",
+      "wikidata": "Q12723866"
+    }
+  },
+  {
+    "type": "way",
+    "id": 202167715,
+    "center": {
+      "lat": 46.1737632,
+      "lon": 23.9199565
+    },
+    "tags": {
+      "building": "yes",
+      "building:levels": "2",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Mitropolitan",
+      "name:hu": "Bagdi-kastély",
+      "name:ro": "Castelul Mitropolitan"
+    }
+  },
+  {
+    "type": "way",
+    "id": 206305822,
+    "center": {
+      "lat": 47.1791339,
+      "lon": 23.1571981
+    },
+    "tags": {
+      "access": "customers",
+      "castle_type": "castrum",
+      "end_date": "~0400",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name": "Castrul Roman Porolissum",
+      "name:ro": "Castrul Roman Porolissum",
+      "start_date": "~0106",
+      "tourism": "attraction",
+      "wikidata": "Q542391",
+      "wikipedia": "ro:Porolissum",
+      "wikipedia:de": "Porolissum",
+      "wikipedia:en": "Porolissum"
+    }
+  },
+  {
+    "type": "way",
+    "id": 211764618,
+    "center": {
+      "lat": 46.499831,
+      "lon": 23.6619361
+    },
+    "tags": {
+      "building": "residential",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Jósika",
+      "name:hu": "Jósika-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 212386737,
+    "center": {
+      "lat": 46.3933409,
+      "lon": 23.868267
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castelul Teleki"
+    }
+  },
+  {
+    "type": "way",
+    "id": 213105836,
+    "center": {
+      "lat": 46.2895666,
+      "lon": 23.7392234
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Bánffy",
+      "name:hu": "Bánffy-kastély",
+      "name:ro": "Castelul Bánffy",
+      "website": "https://castelsancrai.ro/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 220423041,
+    "center": {
+      "lat": 46.1238472,
+      "lon": 21.3797094
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Kövér-Appel",
+      "name:hu": "Kövér-Appel-kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 220843954,
+    "center": {
+      "lat": 46.4669971,
+      "lon": 24.1592642
+    },
+    "tags": {
+      "addr:city": "Cuci",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Degenfeld",
+      "name:hu": "Degenfeld-kastély",
+      "name:ro": "Castelul Degenfeld",
+      "wikidata": "Q25461947"
+    }
+  },
+  {
+    "type": "way",
+    "id": 221466490,
+    "center": {
+      "lat": 46.6540781,
+      "lon": 24.6090665
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Teleki",
+      "name:hu": "Teleki-kastély",
+      "wikipedia": "hu:Teleki-kastély (Marossárpatak)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 221480684,
+    "center": {
+      "lat": 46.1754436,
+      "lon": 21.3171776
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palatul Neumann",
+      "name:hu": "Neumann-palota",
+      "wikidata": "Q13652730",
+      "wikipedia": "hu:Neumann-palota (Arad);ro:Palatul Neumann din Arad"
+    }
+  },
+  {
+    "type": "way",
+    "id": 223001754,
+    "center": {
+      "lat": 46.7528277,
+      "lon": 24.6920686
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Ruinele Castelului Huszar",
+      "name:en": "Ruins of Huszár Castle",
+      "name:hu": "Huszár kastély romjai",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 228886054,
+    "center": {
+      "lat": 47.0482065,
+      "lon": 23.0446503
+    },
+    "tags": {
+      "access": "yes",
+      "castle_type": "castrum",
+      "end_date": "~0400",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name": "Castra of Buciumi",
+      "name:en": "Castra of Buciumi",
+      "name:ro": "Castrul roman de la Buciumi",
+      "start_date": "~0106",
+      "tourism": "attraction",
+      "wikidata": "Q499806",
+      "wikipedia": "ro:Castrul roman de la Buciumi",
+      "wikipedia:de": "Kastell Buciumi",
+      "wikipedia:en": "Castra of Buciumi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 231044575,
+    "center": {
+      "lat": 46.3844255,
+      "lon": 21.3101556
+    },
+    "tags": {
+      "addr:city": "Macea",
+      "addr:country": "RO",
+      "addr:housename": "Castelul Cernovici",
+      "addr:postcode": "317210",
+      "alt_name": "Castelul Csernovics",
+      "building": "castle",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Cernovici"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240812489,
+    "center": {
+      "lat": 46.8856643,
+      "lon": 22.884621
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0450",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name": "Castrum Resculum",
+      "ruins": "yes",
+      "start_date": "~0110",
+      "tourism": "attraction",
+      "wikidata": "Q499798",
+      "wikipedia": "ro:Castrul roman Resculum",
+      "wikipedia:de": "Kastell Bologa",
+      "wikipedia:en": "Resculum (castra)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 241917530,
+    "center": {
+      "lat": 46.0683093,
+      "lon": 23.5731603
+    },
+    "tags": {
+      "barrier": "wall",
+      "castle_type": "castrum",
+      "end_date": "~0400",
+      "height": "-0,1",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name": "Apulum",
+      "ruins": "yes",
+      "start_date": "~0107",
+      "wikidata": "Q774266",
+      "wikipedia": "ro:Castrul roman Apulum"
+    }
+  },
+  {
+    "type": "way",
+    "id": 261801651,
+    "center": {
+      "lat": 46.0711043,
+      "lon": 20.6262391
+    },
+    "tags": {
+      "amenity": "community_centre",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Nako",
+      "name:en": "Nako Castle",
+      "name:hu": "Nákó-kastély",
+      "source": "Cerere legea 544/2001",
+      "wikidata": "Q12723632"
+    }
+  },
+  {
+    "type": "way",
+    "id": 264948147,
+    "center": {
+      "lat": 47.2107896,
+      "lon": 24.0917164
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0300",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name:de": "Kastell Ilișua",
+      "name:ro": "Castrul roman Arcobara",
+      "start_date": "~0106",
+      "tourism": "attraction",
+      "wikidata": "Q499818",
+      "wikipedia": "de:Kastell Ilișua",
+      "wikipedia:en": "Arcobara (castra)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 282445918,
+    "center": {
+      "lat": 47.2424741,
+      "lon": 23.3352309
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0700",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "name": "Castrul roman de la Tihău",
+      "name:en": "Castra of Tihău",
+      "name:ro": "Castrul roman de la Tihău",
+      "ruins": "yes",
+      "start_date": "0101",
+      "tourism": "attraction",
+      "wikidata": "Q499854",
+      "wikipedia": "ro:Castrul roman de la Tihău",
+      "wikipedia:de": "Kastell Tihău",
+      "wikipedia:en": "Castra of Tihău"
+    }
+  },
+  {
+    "type": "way",
+    "id": 287719006,
+    "center": {
+      "lat": 46.6695659,
+      "lon": 24.6454144
+    },
+    "tags": {
+      "addr:city": "Gornești",
+      "addr:housenumber": "479",
+      "addr:postcode": "547280",
+      "addr:street": "Strada Principală",
+      "building": "residential",
+      "castle_type": "stately",
+      "contact:website": "http://telekicastle.com/",
+      "height": "9",
+      "historic": "castle",
+      "name": "Castelul Teleki",
+      "name:hu": "Teleki-kastély",
+      "roof:height": "3",
+      "roof:material": "roof_tiles",
+      "roof:shape": "hipped",
+      "start_date": "1772",
+      "wikidata": "Q18538726",
+      "wikipedia": "hu:Teleki-kastély (Gernyeszeg)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 290671974,
+    "center": {
+      "lat": 46.4247406,
+      "lon": 23.5440837
+    },
+    "tags": {
+      "alt_name": "Cetatea Colțești",
+      "alt_name:en": "Colțești Citadel",
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Cetatea Trascăului",
+      "name:en": "Trascău Citadel",
+      "name:hu": "Torockószentgyörgyi vár",
+      "name:ro": "Cetatea Trascăului",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikipedia": "ro:Cetatea Trascăului"
+    }
+  },
+  {
+    "type": "way",
+    "id": 291301300,
+    "center": {
+      "lat": 46.2556676,
+      "lon": 24.1735604
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Bethlen-Haller",
+      "tourism": "attraction",
+      "wikidata": "Q18538716",
+      "wikipedia": "ro:Castelul Bethlen-Haller din Cetatea de Baltă"
+    }
+  },
+  {
+    "type": "way",
+    "id": 292077918,
+    "center": {
+      "lat": 46.9104425,
+      "lon": 23.8101976
+    },
+    "tags": {
+      "access": "yes",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Clădirea Principală"
+    }
+  },
+  {
+    "type": "way",
+    "id": 296968566,
+    "center": {
+      "lat": 46.3241973,
+      "lon": 21.6874811
+    },
+    "tags": {
+      "building": "yes",
+      "designation": "LMI: AR-II-m-A-00639",
+      "historic": "castle",
+      "name": "Castelul Dietrich-Sukowsky - Consiliul Local Pâncota"
+    }
+  },
+  {
+    "type": "way",
+    "id": 304430204,
+    "center": {
+      "lat": 46.3278466,
+      "lon": 21.4050875
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castel Scânteia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 316703303,
+    "center": {
+      "lat": 46.0811537,
+      "lon": 23.6696811
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "mansion",
+      "historic": "castle",
+      "name": "Conacul Herepe",
+      "source": "primariaciugud.ro PUG2009 hires img"
+    }
+  },
+  {
+    "type": "way",
+    "id": 329664797,
+    "center": {
+      "lat": 47.1862701,
+      "lon": 23.8376494
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0400",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "level": "-1",
+      "name": "Samum",
+      "ruins": "yes",
+      "start_date": "~0107",
+      "wikidata": "Q499850",
+      "wikipedia": "ro:Castrul roman Samum",
+      "wikipedia:de": "Kastell Cășeiu",
+      "wikipedia:en": "Samum (castra)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 333039526,
+    "center": {
+      "lat": 47.5648126,
+      "lon": 23.3691021
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Grofului",
+      "name:ro": "Castelul Grofului"
+    }
+  },
+  {
+    "type": "way",
+    "id": 342700297,
+    "center": {
+      "lat": 46.3340668,
+      "lon": 24.3560261
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castelul Rhédey-Rothenthal",
+      "name:ru": "Castelul Rhédey-Rothenthal"
+    }
+  },
+  {
+    "type": "way",
+    "id": 344077809,
+    "center": {
+      "lat": 46.1804571,
+      "lon": 23.1501929
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Castelul Botești"
+    }
+  },
+  {
+    "type": "way",
+    "id": 368951668,
+    "center": {
+      "lat": 46.0214147,
+      "lon": 24.7918362
+    },
+    "tags": {
+      "building:part": "defense_tower",
+      "castle_type": "fortress;defensive",
+      "heritage": "2",
+      "heritage:operator": "lmi",
+      "historic": "castle",
+      "historic_1": "heritage",
+      "name": "Biserica fortificată din Movile",
+      "name:en": "Defense Tower of the Fortified Church of Movile",
+      "note": "15th Century (Source: Fabini 2002: Atlas der siebenbürgisch-sächsischen Kirchenburgen und Dorfkirchen Band 1)",
+      "ref:RO:lmi": "SB-II-a-B-12474",
+      "source": "bing;Lista_monumentelor_istorice_din_România_(LMI)_2015",
+      "wikidata": "Q1589177"
+    }
+  },
+  {
+    "type": "way",
+    "id": 369974255,
+    "center": {
+      "lat": 47.0160537,
+      "lon": 22.5183622
+    },
+    "tags": {
+      "addr:city": "Gheghie",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul de vanatoare Zichy",
+      "note": "Este un frumos castel de vânătoare din sec. al XVIII-lea, declarat monument istoric. Închis turiștilor.",
+      "start_date": "1860"
+    }
+  },
+  {
+    "type": "way",
+    "id": 373949786,
+    "center": {
+      "lat": 46.3559186,
+      "lon": 24.1132252
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Pekry-Radák kastély",
+      "name:ro": "Castelul Pekry-Radák",
+      "wikidata": "Q21848678"
+    }
+  },
+  {
+    "type": "way",
+    "id": 379927844,
+    "center": {
+      "lat": 47.1446014,
+      "lon": 22.3808659
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Zichy",
+      "name:hu": "Zichy-kastély",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 405749049,
+    "center": {
+      "lat": 46.6167353,
+      "lon": 22.2969743
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "layer": "1",
+      "name": "Béla vár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 417375221,
+    "center": {
+      "lat": 47.110617,
+      "lon": 22.3848059
+    },
+    "tags": {
+      "historic": "ruins",
+      "name": "Cetatea Piatra Șoimului",
+      "name:hu": "Sólyomkő vára",
+      "ruins": "castle",
+      "source": "bing",
+      "tourism": "attraction",
+      "wikipedia": "hu:Sólyomkő vára"
+    }
+  },
+  {
+    "type": "way",
+    "id": 423122934,
+    "center": {
+      "lat": 47.0522169,
+      "lon": 21.9337515
+    },
+    "tags": {
+      "building": "apartments",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palatul Ullmann",
+      "name:hu": "Ullmann-palota",
+      "wikidata": "Q12737435",
+      "wikipedia": "hu:Ullmann-palota"
+    }
+  },
+  {
+    "type": "way",
+    "id": 439899494,
+    "center": {
+      "lat": 47.1676417,
+      "lon": 21.9244027
+    },
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Biharia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 489418401,
+    "center": {
+      "lat": 46.9053738,
+      "lon": 23.0978089
+    },
+    "tags": {
+      "building": "house",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Conacul Szentiványi",
+      "name:hu": "Szentiványi udvarház"
+    }
+  },
+  {
+    "type": "way",
+    "id": 493651856,
+    "center": {
+      "lat": 46.4471978,
+      "lon": 24.3226766
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Haller"
+    }
+  },
+  {
+    "type": "way",
+    "id": 494833906,
+    "center": {
+      "lat": 46.3100193,
+      "lon": 23.7176894
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palatul Princiar Bethlen"
+    }
+  },
+  {
+    "type": "way",
+    "id": 513680191,
+    "center": {
+      "lat": 47.0435271,
+      "lon": 21.6678568
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Donjonul Cheresig",
+      "name:hu": "Körösszegi vár",
+      "start_date": "C13",
+      "wikidata": "Q31092128",
+      "wikipedia": "hu:Körösszegi vár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 531250911,
+    "center": {
+      "lat": 47.1101803,
+      "lon": 22.3876751
+    },
+    "tags": {
+      "historic": "ruins",
+      "name": "Cetatea Piatra Șoimului - bastion",
+      "name:hu": "Sólyomkő vára - bástya",
+      "ruins": "castle",
+      "source": "bing",
+      "tourism": "attraction",
+      "wikipedia": "hu:Sólyomkő vára"
+    }
+  },
+  {
+    "type": "way",
+    "id": 550801067,
+    "center": {
+      "lat": 46.391056,
+      "lon": 24.6803265
+    },
+    "tags": {
+      "building": "residential",
+      "castle_type": "manor",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 550933031,
+    "center": {
+      "lat": 46.2788147,
+      "lon": 23.8575779
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Bánffy",
+      "name:hu": "Bánffy-kastély",
+      "name:ro": "Castelul Bánffy"
+    }
+  },
+  {
+    "type": "way",
+    "id": 551428987,
+    "center": {
+      "lat": 46.4227398,
+      "lon": 23.560423
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Torockószentgyörgy"
+    }
+  },
+  {
+    "type": "way",
+    "id": 552086032,
+    "center": {
+      "lat": 46.331861,
+      "lon": 24.2843816
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Conacul Perky"
+    }
+  },
+  {
+    "type": "way",
+    "id": 555618398,
+    "center": {
+      "lat": 46.1092488,
+      "lon": 24.6465612
+    },
+    "tags": {
+      "access": "customers",
+      "building": "palace",
+      "historic": "castle",
+      "name": "Conacul Apafi",
+      "name:hu": "Apafi-kúria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 566779173,
+    "center": {
+      "lat": 46.138555,
+      "lon": 23.6620792
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Conacul Gáldtő"
+    }
+  },
+  {
+    "type": "way",
+    "id": 702693149,
+    "center": {
+      "lat": 46.8280683,
+      "lon": 23.4129229
+    },
+    "tags": {
+      "addr:city": "Nădășelu",
+      "addr:country": "RO",
+      "addr:housenumber": "62",
+      "addr:postcode": "407297",
+      "addr:street": "Strada Principală",
+      "building": "castle",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Conacul Lészai"
+    }
+  },
+  {
+    "type": "way",
+    "id": 793414853,
+    "center": {
+      "lat": 46.5767957,
+      "lon": 24.60179
+    },
+    "tags": {
+      "building": "residential",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Mariaffi",
+      "name:hu": "Máriaffi-kastély",
+      "wikipedia": "hu:Máriaffi-kastély (Marosszentgyörgy)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 793430081,
+    "center": {
+      "lat": 46.9064401,
+      "lon": 23.7742684
+    },
+    "tags": {
+      "building": "residential",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Bánffy în Răscruci",
+      "name:hu": "Válaszúti Bánffy Kastély",
+      "name:ro": "Castelul Bánffy în Răscruci",
+      "wikidata": "Q2967849",
+      "wikipedia": "ro:Castelul Bánffy din Răscruci"
+    }
+  },
+  {
+    "type": "way",
+    "id": 793431980,
+    "center": {
+      "lat": 46.4735174,
+      "lon": 23.9518926
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Kemeny-Banffy"
+    }
+  },
+  {
+    "type": "way",
+    "id": 861299770,
+    "center": {
+      "lat": 46.3571628,
+      "lon": 24.3818152
+    },
+    "tags": {
+      "access": "private",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Apor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 977089097,
+    "center": {
+      "lat": 46.8804655,
+      "lon": 22.8781203
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Bologa",
+      "name:hu": "Sebesvár",
+      "ruins": "castle",
+      "tourism": "attraction",
+      "wikidata": "Q12723861",
+      "wikipedia": "ro:Cetatea Bologa"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1010150816,
+    "center": {
+      "lat": 47.287988,
+      "lon": 23.2394282
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Béldy din Jibou",
+      "name:hu": "Zsibói Béldy kastély",
+      "name:ro": "Castelul Béldy din Jibou",
+      "start_date": "1903",
+      "wikidata": "Q12723622",
+      "wikipedia": "ro:Castelul Béldy din Jibou"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1039050649,
+    "center": {
+      "lat": 47.198492,
+      "lon": 22.705333
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Castelul Bánffy",
+      "name:hu": "Bánffy kastély",
+      "name:ro": "Castelul Bánffy"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1102659211,
+    "center": {
+      "lat": 47.512507,
+      "lon": 22.1419562
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Bernáth-Bujanovics",
+      "name:hu": "Bernáth-Bujanovics kastély"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1105285288,
+    "center": {
+      "lat": 46.8802533,
+      "lon": 22.8781002
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Bologa",
+      "name:hu": "Sebesvár",
+      "ruins": "castle",
+      "tourism": "attraction",
+      "wikidata": "Q12723861",
+      "wikipedia": "ro:Cetatea Bologa"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1105285289,
+    "center": {
+      "lat": 46.8802735,
+      "lon": 22.8778898
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Bologa",
+      "name:hu": "Sebesvár",
+      "ruins": "castle",
+      "tourism": "attraction",
+      "wikidata": "Q12723861",
+      "wikipedia": "ro:Cetatea Bologa"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1175897527,
+    "center": {
+      "lat": 46.8606273,
+      "lon": 23.791371
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Kemény"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1306141035,
+    "center": {
+      "lat": 46.1708865,
+      "lon": 21.3324933
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Cetatea Aradului",
+      "name:de": "Festung Arad",
+      "name:en": "Fortress of Arad",
+      "name:es": "Fortaleza de Arad",
+      "name:hu": "Aradi vár",
+      "wikidata": "Q914303",
+      "wikipedia": "ro:Cetatea Aradului"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1328645254,
+    "center": {
+      "lat": 47.0854565,
+      "lon": 24.354095
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Bethlen"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1328645958,
+    "center": {
+      "lat": 47.0769973,
+      "lon": 24.4379757
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Lázár"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1348374013,
+    "center": {
+      "lat": 47.6003546,
+      "lon": 23.5228674
+    },
+    "tags": {
+      "building": "public",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Teleki-kastély",
+      "start_date": "before 1821",
+      "wikidata": "Q1115788",
+      "wikipedia": "hu:Teleki-kastély (Koltó)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1377280853,
+    "center": {
+      "lat": 47.8620347,
+      "lon": 23.1252305
+    },
+    "tags": {
+      "access": "no",
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Castelul Vecsey",
+      "start_date": "1760"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1382801718,
+    "center": {
+      "lat": 47.7047435,
+      "lon": 23.3078056
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castelul Tholdy-Ujfalussy"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1420271523,
+    "center": {
+      "lat": 46.155497,
+      "lon": 21.3983987
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1534824825,
+    "center": {
+      "lat": 47.0543228,
+      "lon": 21.9329783
+    },
+    "tags": {
+      "alt_name": "Casa Füchsl",
+      "building": "apartments",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palatul Füchsl",
+      "name:hu": "Füchsl-palota",
+      "wikidata": "Q12723533",
+      "wikipedia": "hu:Füchsl-palota"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2832495,
+    "center": {
+      "lat": 46.7567478,
+      "lon": 23.382473
+    },
+    "tags": {
+      "building": "residential",
+      "charge": "10 RON",
+      "fee": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castelul Wass-Bánffy",
+      "name:de": "Schloss Gilău",
+      "name:hu": "Rákóczi-Bánffy kastély",
+      "name:ro": "Castelul Wass-Bánffy",
+      "opening_hours": "Tu-Sa 10:00-17:00",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "website": "https://castelwassbanffygilau.ro/",
+      "wikidata": "Q1415653",
+      "wikipedia": "ro:Castelul Wass-Banffy de la Gilău"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2873706,
+    "center": {
+      "lat": 46.0669129,
+      "lon": 23.5707186
+    },
+    "tags": {
+      "addr:city": "Alba Iulia",
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palatul Princiar",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2954622,
+    "center": {
+      "lat": 46.8611897,
+      "lon": 24.7671563
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Kendy-Kemény",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q20275883",
+      "wikipedia": "ro:Castelul Kemény din Brâncovenești"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 4231858,
+    "center": {
+      "lat": 46.450274,
+      "lon": 24.2461241
+    },
+    "tags": {
+      "access": "yes",
+      "building": "yes",
+      "building:colour": "#FFEBCD",
+      "castle_type": "manor",
+      "height": "10",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castelul Kornis-Rákóczi-Bethlen",
+      "roof:height": "3",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "type": "multipolygon",
+      "wheelchair": "limited",
+      "wikidata": "Q1119167"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 5995591,
+    "center": {
+      "lat": 46.0215047,
+      "lon": 24.7915781
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Biserica fortificată din Movile (St. Michael)",
+      "type": "multipolygon",
+      "wikidata": "Q12722685",
+      "wikipedia": "ro:Biserica fortificată din Movile"
+    }
+  }
+]

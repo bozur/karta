@@ -1,0 +1,2297 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.98159,
+          51.607816
+        ]
+      },
+      "properties": {
+        "opis": "Ballynavar Bridge",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/52219022",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.930429,
+          53.333805
+        ]
+      },
+      "properties": {
+        "opis": "Windmill Cross Roads",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/52221963",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.39723,
+          52.461794
+        ]
+      },
+      "properties": {
+        "opis": "Windgap",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Windgap%2C_County_Kilkenny",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.12575,
+          52.947217
+        ]
+      },
+      "properties": {
+        "opis": "Luggacurren",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/52230524",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.854846,
+          53.214349
+        ]
+      },
+      "properties": {
+        "opis": "Lug",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/52234723",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.16181,
+          52.874632
+        ]
+      },
+      "properties": {
+        "opis": "Slatt Bridge",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/52241182",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.280399,
+          51.898784
+        ]
+      },
+      "properties": {
+        "opis": "Slatty Bridge",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/52253122",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.483252,
+          52.701937
+        ]
+      },
+      "properties": {
+        "opis": "Lughinny",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/52257676",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.486467,
+          53.108179
+        ]
+      },
+      "properties": {
+        "opis": "Lugnaskeagh",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/52259438",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.599033,
+          55.156111
+        ]
+      },
+      "properties": {
+        "opis": "Gleann Bhairr",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/52261663",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.4225,
+          54.328889
+        ]
+      },
+      "properties": {
+        "opis": "Lugnagall",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/52263156",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.246972,
+          53.302851
+        ]
+      },
+      "properties": {
+        "opis": "Windy Arbour",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Windy_Arbour",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.477597,
+          51.987747
+        ]
+      },
+      "properties": {
+        "opis": "Carrignavar",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/52269880",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.708796,
+          53.672215
+        ]
+      },
+      "properties": {
+        "opis": "Windtown",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/307059085",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.797482,
+          53.642784
+        ]
+      },
+      "properties": {
+        "opis": "Ben Lugmore",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://en.wikipedia.org/wiki/Ben_Lugmore",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.806573,
+          53.64542
+        ]
+      },
+      "properties": {
+        "opis": "Ben Lugmore West Top",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/332372538",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.403712,
+          52.998709
+        ]
+      },
+      "properties": {
+        "opis": "Lugduff",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://en.wikipedia.org/wiki/Lugduff",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.390317,
+          52.994196
+        ]
+      },
+      "properties": {
+        "opis": "Lugduff SE Top",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/332372720",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.283611,
+          53.105089
+        ]
+      },
+      "properties": {
+        "opis": "Luggala",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://en.wikipedia.org/wiki/Luggala",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.564282,
+          53.537175
+        ]
+      },
+      "properties": {
+        "opis": "Lugnabrick NE Top",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/332372979",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.487318,
+          53.153464
+        ]
+      },
+      "properties": {
+        "opis": "Lugnagun",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/332373133",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.456964,
+          52.961329
+        ]
+      },
+      "properties": {
+        "opis": "Lug Bog",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/600437045",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.737275,
+          54.967563
+        ]
+      },
+      "properties": {
+        "opis": "Windhall",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/796666308",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.464629,
+          52.96715
+        ]
+      },
+      "properties": {
+        "opis": "Lugnaquilla",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://en.wikipedia.org/wiki/Lugnaquilla",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.838105,
+          53.626035
+        ]
+      },
+      "properties": {
+        "opis": "Lugderry",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/2508524483",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.790256,
+          53.652358
+        ]
+      },
+      "properties": {
+        "opis": "Lugmore",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/2519563213",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.823461,
+          52.205061
+        ]
+      },
+      "properties": {
+        "opis": "Windy Gap",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2577548688",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.613518,
+          52.190436
+        ]
+      },
+      "properties": {
+        "opis": "Windy Gap",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2661681653",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.56099,
+          54.271056
+        ]
+      },
+      "properties": {
+        "opis": "Slatequay Bay",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/2675601595",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.007713,
+          53.371004
+        ]
+      },
+      "properties": {
+        "opis": "Windmill",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2713584559",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.502416,
+          53.272694
+        ]
+      },
+      "properties": {
+        "opis": "Windmillhill",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3089764193",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.978009,
+          53.800025
+        ]
+      },
+      "properties": {
+        "opis": "Slatta",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/3189296647",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.527733,
+          54.642959
+        ]
+      },
+      "properties": {
+        "opis": "Mulnavar",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3192082384",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.45908,
+          53.56027
+        ]
+      },
+      "properties": {
+        "opis": "Windmill Hill",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3202317610",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.562647,
+          53.113095
+        ]
+      },
+      "properties": {
+        "opis": "Lugnacroagh",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/3285642374",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.098524,
+          54.206472
+        ]
+      },
+      "properties": {
+        "opis": "Lugnabannagh",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/3346002954",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.133192,
+          54.611065
+        ]
+      },
+      "properties": {
+        "opis": "Windy Hill",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3402570269",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.725138,
+          54.731697
+        ]
+      },
+      "properties": {
+        "opis": "Windy Castle",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3482134998",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.743897,
+          52.281611
+        ]
+      },
+      "properties": {
+        "opis": "Windmill Hill",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3724579197",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.636473,
+          55.088759
+        ]
+      },
+      "properties": {
+        "opis": "Slate Hill",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/3738040551",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.92044,
+          55.124257
+        ]
+      },
+      "properties": {
+        "opis": "Windy Hall",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3741490405",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.771219,
+          53.633191
+        ]
+      },
+      "properties": {
+        "opis": "Lugboy",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/3754166719",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.031788,
+          52.682079
+        ]
+      },
+      "properties": {
+        "opis": "Lugnaskagh",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/3800065796",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.070661,
+          54.704358
+        ]
+      },
+      "properties": {
+        "opis": "Ardinarvar",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3810255158",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.561587,
+          52.084865
+        ]
+      },
+      "properties": {
+        "opis": "Slate Hill",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/4270558795",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.246896,
+          53.244419
+        ]
+      },
+      "properties": {
+        "opis": "Lugdoo",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/4340499826",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.763415,
+          53.986238
+        ]
+      },
+      "properties": {
+        "opis": "Lugadadorris",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/4385086650",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.77622,
+          53.610025
+        ]
+      },
+      "properties": {
+        "opis": "Lugmore",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5327650802",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.857449,
+          53.551884
+        ]
+      },
+      "properties": {
+        "opis": "Luggastere",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5328112002",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.870274,
+          53.54396
+        ]
+      },
+      "properties": {
+        "opis": "Lugbawn",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5328119147",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.845211,
+          53.527097
+        ]
+      },
+      "properties": {
+        "opis": "Luggatarriff",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5328129649",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.909334,
+          53.537579
+        ]
+      },
+      "properties": {
+        "opis": "Lugnagreagh",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5328148468",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.892115,
+          53.600408
+        ]
+      },
+      "properties": {
+        "opis": "Lugnacorra",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5328172335",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.853615,
+          53.586888
+        ]
+      },
+      "properties": {
+        "opis": "Lugnbaun",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5328172337",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.00391,
+          51.599511
+        ]
+      },
+      "properties": {
+        "opis": "The Slath",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/5555205400",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.598448,
+          51.943907
+        ]
+      },
+      "properties": {
+        "opis": "Windy Gap",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6589998704",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.203294,
+          54.30974
+        ]
+      },
+      "properties": {
+        "opis": "Windsor Hill",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6746594204",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.475846,
+          52.336825
+        ]
+      },
+      "properties": {
+        "opis": "Windmill Hill",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6976081932",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.388574,
+          52.196087
+        ]
+      },
+      "properties": {
+        "opis": "The Cowld (Cold) / Windy Harbour",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7022513889",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.378658,
+          52.177613
+        ]
+      },
+      "properties": {
+        "opis": "The Lugs",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/7236467801",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.382032,
+          54.431476
+        ]
+      },
+      "properties": {
+        "opis": "Lugnagall",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/7553579508",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.566066,
+          53.634804
+        ]
+      },
+      "properties": {
+        "opis": "Luga Gowlan",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/8067030206",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.644712,
+          53.761634
+        ]
+      },
+      "properties": {
+        "opis": "Lugnademon",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/8750191091",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.318999,
+          51.920064
+        ]
+      },
+      "properties": {
+        "opis": "Windsor Hill",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9273011903",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.022536,
+          53.168414
+        ]
+      },
+      "properties": {
+        "opis": "Windmill Hill",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9288464473",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.449988,
+          52.979316
+        ]
+      },
+      "properties": {
+        "opis": "Lugueer",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/9315584173",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.504761,
+          52.188644
+        ]
+      },
+      "properties": {
+        "opis": "The Windysheard",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9886750228",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.459475,
+          52.967509
+        ]
+      },
+      "properties": {
+        "opis": "Lugculmean",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/10589280187",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.717038,
+          53.929247
+        ]
+      },
+      "properties": {
+        "opis": "Lugganammer",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/11093782689",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.65612,
+          53.739392
+        ]
+      },
+      "properties": {
+        "opis": "Windy Harbour",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11194751639",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.198765,
+          54.170348
+        ]
+      },
+      "properties": {
+        "opis": "Lugnagran",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/11945128681",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.092977,
+          53.171961
+        ]
+      },
+      "properties": {
+        "opis": "Windgates",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/12177234747",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.085671,
+          53.162801
+        ]
+      },
+      "properties": {
+        "opis": "Lower Windgates",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/14121269510",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.202196,
+              53.061366
+            ],
+            [
+              -6.199623,
+              53.061137
+            ],
+            [
+              -6.198125,
+              53.059914
+            ],
+            [
+              -6.19212,
+              53.058382
+            ],
+            [
+              -6.189256,
+              53.056655
+            ],
+            [
+              -6.186777,
+              53.058236
+            ],
+            [
+              -6.182415,
+              53.059473
+            ],
+            [
+              -6.182016,
+              53.058822
+            ],
+            [
+              -6.186587,
+              53.057239
+            ],
+            [
+              -6.185489,
+              53.055745
+            ],
+            [
+              -6.186223,
+              53.0535
+            ],
+            [
+              -6.193812,
+              53.050903
+            ],
+            [
+              -6.198756,
+              53.054706
+            ],
+            [
+              -6.201593,
+              53.055824
+            ],
+            [
+              -6.206106,
+              53.055933
+            ],
+            [
+              -6.207198,
+              53.057033
+            ],
+            [
+              -6.211318,
+              53.05849
+            ],
+            [
+              -6.219621,
+              53.064778
+            ],
+            [
+              -6.218015,
+              53.065463
+            ],
+            [
+              -6.217785,
+              53.067494
+            ],
+            [
+              -6.216013,
+              53.067564
+            ],
+            [
+              -6.217907,
+              53.067933
+            ],
+            [
+              -6.215557,
+              53.069916
+            ],
+            [
+              -6.213625,
+              53.070479
+            ],
+            [
+              -6.211826,
+              53.073513
+            ],
+            [
+              -6.212361,
+              53.073
+            ],
+            [
+              -6.211139,
+              53.072738
+            ],
+            [
+              -6.211435,
+              53.071133
+            ],
+            [
+              -6.214797,
+              53.067803
+            ],
+            [
+              -6.215695,
+              53.067735
+            ],
+            [
+              -6.214867,
+              53.067363
+            ],
+            [
+              -6.214796,
+              53.065002
+            ],
+            [
+              -6.210212,
+              53.064651
+            ],
+            [
+              -6.207766,
+              53.065391
+            ],
+            [
+              -6.20739,
+              53.063792
+            ],
+            [
+              -6.204795,
+              53.061297
+            ],
+            [
+              -6.202196,
+              53.061366
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Vartry Reservoir Lower",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://en.wikipedia.org/wiki/Vartry_Reservoir",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -10.032762,
+              52.203972
+            ],
+            [
+              -10.030049,
+              52.206159
+            ],
+            [
+              -10.030109,
+              52.20696
+            ],
+            [
+              -10.034305,
+              52.207051
+            ],
+            [
+              -10.035529,
+              52.206369
+            ],
+            [
+              -10.035855,
+              52.204248
+            ],
+            [
+              -10.034718,
+              52.203546
+            ],
+            [
+              -10.032762,
+              52.203972
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Lough Slat",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/way/38236305",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -9.650227,
+              53.684138
+            ],
+            [
+              -9.65654,
+              53.686626
+            ],
+            [
+              -9.660896,
+              53.684393
+            ],
+            [
+              -9.658583,
+              53.681373
+            ],
+            [
+              -9.656167,
+              53.680333
+            ],
+            [
+              -9.650803,
+              53.681479
+            ],
+            [
+              -9.650524,
+              53.682379
+            ],
+            [
+              -9.649198,
+              53.68281
+            ],
+            [
+              -9.650227,
+              53.684138
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Lugacolliwee Lough",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/way/190655316",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -9.823253,
+              53.629818
+            ],
+            [
+              -9.822336,
+              53.630439
+            ],
+            [
+              -9.824123,
+              53.630593
+            ],
+            [
+              -9.823253,
+              53.629818
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Lugaloughan Lough",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/way/190669938",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.962213,
+              54.442769
+            ],
+            [
+              -7.953264,
+              54.443546
+            ],
+            [
+              -7.951111,
+              54.441923
+            ],
+            [
+              -7.951656,
+              54.440761
+            ],
+            [
+              -7.953605,
+              54.440657
+            ],
+            [
+              -7.954746,
+              54.439666
+            ],
+            [
+              -7.965518,
+              54.440641
+            ],
+            [
+              -7.965051,
+              54.44151
+            ],
+            [
+              -7.961119,
+              54.441991
+            ],
+            [
+              -7.962213,
+              54.442769
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Lough Navar",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/191250651",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -7.558114,
+              53.490217
+            ],
+            [
+              -7.558394,
+              53.489563
+            ],
+            [
+              -7.557767,
+              53.489693
+            ],
+            [
+              -7.558114,
+              53.490217
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Loch Lugh",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/way/1082647396",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.211148,
+            53.072323
+          ],
+          [
+            -6.21546,
+            53.068743
+          ],
+          [
+            -6.216139,
+            53.064806
+          ],
+          [
+            -6.186597,
+            53.053401
+          ],
+          [
+            -6.188055,
+            53.049883
+          ],
+          [
+            -6.186662,
+            53.04761
+          ],
+          [
+            -6.192768,
+            53.040753
+          ],
+          [
+            -6.192829,
+            53.039194
+          ],
+          [
+            -6.189755,
+            53.037605
+          ],
+          [
+            -6.191026,
+            53.036397
+          ],
+          [
+            -6.190277,
+            53.0342
+          ],
+          [
+            -6.186057,
+            53.032574
+          ],
+          [
+            -6.185231,
+            53.030996
+          ],
+          [
+            -6.181647,
+            53.030549
+          ],
+          [
+            -6.178051,
+            53.028208
+          ],
+          [
+            -6.167072,
+            53.028655
+          ],
+          [
+            -6.162689,
+            53.027387
+          ],
+          [
+            -6.144001,
+            53.02843
+          ],
+          [
+            -6.142701,
+            53.026333
+          ],
+          [
+            -6.139037,
+            53.025301
+          ],
+          [
+            -6.138488,
+            53.021662
+          ],
+          [
+            -6.126049,
+            53.016199
+          ],
+          [
+            -6.123402,
+            53.01186
+          ],
+          [
+            -6.116435,
+            53.01331
+          ],
+          [
+            -6.108035,
+            53.012624
+          ],
+          [
+            -6.105402,
+            53.008222
+          ],
+          [
+            -6.101837,
+            53.006707
+          ],
+          [
+            -6.093563,
+            53.005918
+          ],
+          [
+            -6.090597,
+            53.007387
+          ],
+          [
+            -6.088495,
+            53.006425
+          ],
+          [
+            -6.088637,
+            53.005046
+          ],
+          [
+            -6.075928,
+            53.006491
+          ],
+          [
+            -6.074363,
+            53.004827
+          ],
+          [
+            -6.074017,
+            53.005769
+          ],
+          [
+            -6.071242,
+            53.005458
+          ],
+          [
+            -6.065572,
+            53.00318
+          ],
+          [
+            -6.06211,
+            53.003312
+          ],
+          [
+            -6.054656,
+            53.006702
+          ],
+          [
+            -6.055019,
+            52.998131
+          ],
+          [
+            -6.051943,
+            52.991127
+          ],
+          [
+            -6.04086,
+            52.980929
+          ],
+          [
+            -6.036124,
+            52.980418
+          ],
+          [
+            -6.033867,
+            52.981453
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Vartry",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/35304500",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.818415,
+            53.285541
+          ],
+          [
+            -6.820877,
+            53.28408
+          ],
+          [
+            -6.818031,
+            53.280643
+          ],
+          [
+            -6.819153,
+            53.278904
+          ],
+          [
+            -6.824915,
+            53.277506
+          ],
+          [
+            -6.842763,
+            53.277198
+          ],
+          [
+            -6.846345,
+            53.275815
+          ],
+          [
+            -6.8526,
+            53.276292
+          ],
+          [
+            -6.866426,
+            53.271482
+          ],
+          [
+            -6.882689,
+            53.269788
+          ],
+          [
+            -6.898465,
+            53.265402
+          ],
+          [
+            -6.901573,
+            53.263909
+          ],
+          [
+            -6.901991,
+            53.261884
+          ],
+          [
+            -6.932626,
+            53.249885
+          ],
+          [
+            -6.956819,
+            53.235712
+          ],
+          [
+            -6.966966,
+            53.232497
+          ],
+          [
+            -6.980451,
+            53.224149
+          ],
+          [
+            -6.990935,
+            53.221785
+          ],
+          [
+            -6.993251,
+            53.220084
+          ],
+          [
+            -7.004602,
+            53.218778
+          ],
+          [
+            -7.005949,
+            53.216977
+          ],
+          [
+            -7.005366,
+            53.215373
+          ],
+          [
+            -7.006764,
+            53.214505
+          ],
+          [
+            -7.022973,
+            53.211561
+          ],
+          [
+            -7.027318,
+            53.211842
+          ],
+          [
+            -7.04259,
+            53.206232
+          ],
+          [
+            -7.052177,
+            53.205293
+          ],
+          [
+            -7.062403,
+            53.202305
+          ],
+          [
+            -7.064909,
+            53.200208
+          ],
+          [
+            -7.082469,
+            53.197068
+          ],
+          [
+            -7.084161,
+            53.195227
+          ],
+          [
+            -7.088776,
+            53.194439
+          ],
+          [
+            -7.089109,
+            53.193468
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Slate",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/way/85591666",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.079514,
+            54.152096
+          ],
+          [
+            -6.076988,
+            54.147908
+          ],
+          [
+            -6.077016,
+            54.14556
+          ],
+          [
+            -6.083237,
+            54.138981
+          ],
+          [
+            -6.08123,
+            54.137822
+          ],
+          [
+            -6.081034,
+            54.135988
+          ],
+          [
+            -6.070524,
+            54.128465
+          ],
+          [
+            -6.069008,
+            54.125875
+          ],
+          [
+            -6.069379,
+            54.123124
+          ],
+          [
+            -6.065352,
+            54.119725
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Windy Gap or Pigeon Rock River",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/96715574",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -9.821509,
+            54.275988
+          ],
+          [
+            -9.826773,
+            54.277765
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "River Lugnafulla",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/way/858534233",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    }
+  ]
+}

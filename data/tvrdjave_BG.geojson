@@ -1,0 +1,2733 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6359477,
+          41.4957323
+        ]
+      },
+      "properties": {
+        "opis": "Агушеви конаци",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D0%B3%D1%83%D1%88%D0%B5%D0%B2%D0%B8_%D0%BA%D0%BE%D0%BD%D0%B0%D1%86%D0%B8",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6504738,
+          43.0835635
+        ]
+      },
+      "properties": {
+        "opis": "Царевец",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A6%D0%B0%D1%80%D0%B5%D0%B2%D0%B5%D1%86_(%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.5240486,
+          43.890652
+        ]
+      },
+      "properties": {
+        "opis": "Кастра Мартис",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%82%D1%80%D0%B0_%D0%9C%D0%B0%D1%80%D1%82%D0%B8%D1%81",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3825928,
+          42.6919996
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Крн",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%9A%D1%80%D0%BD",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.678045,
+          43.6229805
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Белоградчик",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%91%D0%B5%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%87%D0%B8%D0%BA",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8734763,
+          41.9866844
+        ]
+      },
+      "properties": {
+        "opis": "Асенова тврђава",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D1%81%D0%B5%D0%BD%D0%BE%D0%B2%D0%B0_%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7328897,
+          42.6820625
+        ]
+      },
+      "properties": {
+        "opis": "Аневско кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%90%D0%BD%D0%B5%D0%B2%D1%81%D0%BA%D0%BE_%D0%BA%D0%B0%D0%BB%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8926909,
+          43.7031573
+        ]
+      },
+      "properties": {
+        "opis": "Никополска крепост",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%BE%D0%BF%D0%BE%D0%BB%D1%81%D0%BA%D0%B0_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5477833,
+          43.2024829
+        ]
+      },
+      "properties": {
+        "opis": "Кулата на Мешчиите",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9A%D1%83%D0%BB%D0%B0_%D0%BD%D0%B0_%D0%9C%D0%B5%D1%88%D1%87%D0%B8%D0%B8%D1%82%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.0836438,
+          41.7375377
+        ]
+      },
+      "properties": {
+        "opis": "Мезешка крепост",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B7%D0%B5%D1%88%D0%BA%D0%B0_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6734941,
+          42.9850174
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Состра",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A1%D0%BE%D1%81%D1%82%D1%80%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6916355,
+          42.2746301
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Хисарлъка",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A5%D0%B8%D1%81%D0%B0%D1%80%D0%BB%D1%8A%D0%BA%D0%B0_(%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7156468,
+          43.1278866
+        ]
+      },
+      "properties": {
+        "opis": "Ловешка средновековна крепост \"Хисаря\"",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B2%D0%B5%D1%88%D0%BA%D0%B0_%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%BE%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%D0%BD%D0%B0_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.741617,
+          41.654715
+        ]
+      },
+      "properties": {
+        "opis": "Градище",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D1%89%D0%B5_(%D0%93%D0%BE%D1%81%D0%BF%D0%BE%D0%B4%D0%B8%D0%BD%D1%86%D0%B8)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3818405,
+          42.3540035
+        ]
+      },
+      "properties": {
+        "opis": "Цари Мали град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A6%D0%B0%D1%80%D0%B8_%D0%9C%D0%B0%D0%BB%D0%B8_%D0%B3%D1%80%D0%B0%D0%B4",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3043324,
+          42.0389214
+        ]
+      },
+      "properties": {
+        "opis": "Крепост \"Перистера\"",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B5%D1%80%D0%B0_(%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3480862,
+          41.9399467
+        ]
+      },
+      "properties": {
+        "opis": "Свети Дух",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%94%D1%83%D1%85_(%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4079712,
+          41.6165425
+        ]
+      },
+      "properties": {
+        "opis": "Вишеград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%B8%D1%88%D0%B5%D0%B3%D1%80%D0%B0%D0%B4_(%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1239097,
+          42.0857343
+        ]
+      },
+      "properties": {
+        "opis": "крепост Цепина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://de.wikipedia.org/wiki/Zepina",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2135768,
+          41.7592621
+        ]
+      },
+      "properties": {
+        "opis": "Тракийско светилище и крепост Дженевра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%94%D0%B6%D0%B5%D0%BD%D0%B5%D0%B2%D1%80%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.886369,
+          43.9929721
+        ]
+      },
+      "properties": {
+        "opis": "Баба Вида",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%91%D0%B0%D0%B1%D0%B0_%D0%92%D0%B8%D0%B4%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8946099,
+          43.2625335
+        ]
+      },
+      "properties": {
+        "opis": "Шуменска крепост",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A8%D1%83%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%B0_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2568178,
+          44.1022855
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Меджиди Табия",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%B6%D0%B8%D0%B4%D0%B8_%D1%82%D0%B0%D0%B1%D0%B8%D1%8F",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6461634,
+          43.0853759
+        ]
+      },
+      "properties": {
+        "opis": "Трапезица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BF%D0%B5%D0%B7%D0%B8%D1%86%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.944863,
+          43.8460747
+        ]
+      },
+      "properties": {
+        "opis": "Сексагинта Приста",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A1%D0%B5%D0%BA%D1%81%D0%B0%D0%B3%D0%B8%D0%BD%D1%82%D0%B0_%D0%9F%D1%80%D0%B8%D1%81%D1%82%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.0217108,
+          43.6227662
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Червен",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Cherven_(fortress)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2442786,
+          42.8692695
+        ]
+      },
+      "properties": {
+        "opis": "Кипилово Кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Kipilovo_Fortress",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.546855,
+          41.8536226
+        ]
+      },
+      "properties": {
+        "opis": "Букелон",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%BE%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%B0_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.1449895,
+          43.3590446
+        ]
+      },
+      "properties": {
+        "opis": "Ковачевско кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B2%D0%B0%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%BE_%D0%BA%D0%B0%D0%BB%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.2257092,
+          41.4702448
+        ]
+      },
+      "properties": {
+        "opis": "Крепост \"Устра\"",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A3%D1%81%D1%82%D1%80%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.642778,
+          43.162222
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Петрич Кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D1%87_%D0%9A%D0%B0%D0%BB%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.4245192,
+          42.558005
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Урвич",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Urvich",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9057126,
+          43.180315
+        ]
+      },
+      "properties": {
+        "opis": "Аспарухов вал",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7112751587",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.062947,
+          41.5024466
+        ]
+      },
+      "properties": {
+        "opis": "Лютица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Lyutitsa",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5524454,
+          43.3146923
+        ]
+      },
+      "properties": {
+        "opis": "Лиляшка крепост",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/relation/21035382",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.671944,
+          42.389167
+        ]
+      },
+      "properties": {
+        "opis": "Замък „Влюбен във вятъра”",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%92%D0%BB%D1%8E%D0%B1%D0%B5%D0%BD_%D0%B2%D1%8A%D0%B2_%D0%B2%D1%8F%D1%82%D1%8A%D1%80%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1257465,
+          43.2417955
+        ]
+      },
+      "properties": {
+        "opis": "Крепост „Берковско кале“",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE_%D0%BA%D0%B0%D0%BB%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.367,
+          42.567
+        ]
+      },
+      "properties": {
+        "opis": "Бузово кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%91%D1%83%D0%B7%D0%BE%D0%B2%D0%BE_%D0%BA%D0%B0%D0%BB%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.467972,
+          42.35
+        ]
+      },
+      "properties": {
+        "opis": "Castellum of Băile Homorod",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Castellum_of_B%C4%83ile_Homorod",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.08333,
+          42.1
+        ]
+      },
+      "properties": {
+        "opis": "Севото Калеси",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q21779516",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.158055555,
+          42.4875
+        ]
+      },
+      "properties": {
+        "opis": "Русокастрон",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%A0%D1%83%D1%81%D0%BE%D0%BA%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%BD",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.465805555,
+          43.363888888
+        ]
+      },
+      "properties": {
+        "opis": "Калиакра Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q126372112",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.405387827,
+          42.0756743
+        ]
+      },
+      "properties": {
+        "opis": "Хасара",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131828684",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.09222222,
+          41.93222222
+        ]
+      },
+      "properties": {
+        "opis": "Кастра Рубра",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%82%D1%80%D0%B0_%D0%A0%D1%83%D0%B1%D1%80%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2189,
+          43.4015
+        ]
+      },
+      "properties": {
+        "opis": "Castra ad Montanesium",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://en.wikipedia.org/wiki/Castra_ad_Montanesium",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.56305556,
+          43.63166667
+        ]
+      },
+      "properties": {
+        "opis": "Ятрус",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%AF%D1%82%D1%80%D1%83%D1%81",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3414922,
+          42.8832562
+        ]
+      },
+      "properties": {
+        "opis": "Старобългарско селище Градището",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://bg.wikipedia.org/wiki/%D0%93%D1%80%D0%B0%D0%B4%D0%B8%D1%89%D0%B5_(%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82_%D0%93%D0%B0%D0%B1%D1%80%D0%BE%D0%B2%D0%BE)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9939817,
+          42.1804208
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Левке",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/4851641622",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2231837,
+          43.0355881
+        ]
+      },
+      "properties": {
+        "opis": "крепост Кулата",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/5682645118",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1333913,
+          41.8132093
+        ]
+      },
+      "properties": {
+        "opis": "Ташбоазко кале",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/node/5923678773",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.965204,
+          42.0035485
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Градище",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6295824259",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.5030093,
+          43.8879192
+        ]
+      },
+      "properties": {
+        "opis": "Арап табия",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6365328469",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5107907,
+          41.6483669
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Хисара",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7218580721",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1453281,
+          42.8515649
+        ]
+      },
+      "properties": {
+        "opis": "Chertigrad",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11056326005",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4614618,
+          41.6230282
+        ]
+      },
+      "properties": {
+        "opis": "крепост Моняк (Мнеакос)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11088920115",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9016796,
+          42.4121383
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Калето",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11310577237",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8777289,
+          41.537464
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Исар тепе",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13274642314",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.793674,
+          41.6186324
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Градец",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/13274642315",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8397535,
+          41.5798604
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Градище",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13274642316",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7089028,
+          41.556214
+        ]
+      },
+      "properties": {
+        "opis": "Момина кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13398103788",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7333879,
+          41.5306583
+        ]
+      },
+      "properties": {
+        "opis": "Судинград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13398103791",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.243016,
+          41.8955754
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Каменишкото кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13804978527",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3397546,
+          41.6440432
+        ]
+      },
+      "properties": {
+        "opis": "Тракийска крепост",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13804978551",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2809775,
+          41.609085
+        ]
+      },
+      "properties": {
+        "opis": "Тракийска крепост Виденица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13804978552",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.310584,
+          41.6828666
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Турлатемечи",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/node/13804978554",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7082653,
+          42.5047834
+        ]
+      },
+      "properties": {
+        "opis": "Вила \"Бояна\"",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/14119793702",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7249207,
+          41.5729074
+        ]
+      },
+      "properties": {
+        "opis": "Алибеев конак",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/249568790",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4643988,
+          41.7156441
+        ]
+      },
+      "properties": {
+        "opis": "Перперикон",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/way/505127979",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8497095,
+          42.9603833
+        ]
+      },
+      "properties": {
+        "opis": "Калето",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/1035992033",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0297129,
+          41.6234628
+        ]
+      },
+      "properties": {
+        "opis": "Средновековна крепост Извора",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1395470724",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0476032,
+          41.6197224
+        ]
+      },
+      "properties": {
+        "opis": "Тракийска крепост Мараша",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1395470727",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0549522,
+          41.6149022
+        ]
+      },
+      "properties": {
+        "opis": "Тракийска крепост Падибога",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1395470728",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0819289,
+          41.6205804
+        ]
+      },
+      "properties": {
+        "opis": "Антична и средновековна крепост",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1446741128",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9539998,
+          41.5497924
+        ]
+      },
+      "properties": {
+        "opis": "Kрепост Градище",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1446750757",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9606565,
+          41.4948074
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Кальота",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1446750760",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9598784,
+          41.6320299
+        ]
+      },
+      "properties": {
+        "opis": "Късноантична крепост",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/1446750761",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0239128,
+          41.6875735
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Калето",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1446750762",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2120091,
+          41.6639653
+        ]
+      },
+      "properties": {
+        "opis": "Сигнално охранителна кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1446756404",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1939705,
+          41.6822684
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Крали Маркова бърчина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1446756405",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.155588,
+          41.645919
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Хисарлъка",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1446756406",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1395626,
+          41.6403084
+        ]
+      },
+      "properties": {
+        "opis": "Крепост и светилище Каука",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1446788202",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1614954,
+          41.6830863
+        ]
+      },
+      "properties": {
+        "opis": "Крепост и светилище \"Подшилената бърчина\"",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1446788203",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9007929,
+          41.5105736
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Миленау",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1446788204",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8384224,
+          41.6627077
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Градешки камък",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1446788205",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0129139,
+          41.4763191
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Чуката",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1470391273",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.048509,
+          41.8262113
+        ]
+      },
+      "properties": {
+        "opis": "Късноантична крепост Калето",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1510042047",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.2834492,
+          41.7322614
+        ]
+      },
+      "properties": {
+        "opis": "Тракийска крепост Калето",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/way/1510042048",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3037675,
+          41.7172591
+        ]
+      },
+      "properties": {
+        "opis": "Тракийска крепост Голямото кале",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/way/1510042049",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3204564,
+          42.6987523
+        ]
+      },
+      "properties": {
+        "opis": "Западна стена на Сердика",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1531887826",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7419496,
+          41.6910858
+        ]
+      },
+      "properties": {
+        "opis": "Крепост Калие",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1565023847",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7006719,
+          42.691144
+        ]
+      },
+      "properties": {
+        "opis": "Camelot",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/776002326",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9334425,
+          41.4066077
+        ]
+      },
+      "properties": {
+        "opis": "White Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1562656562",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9683893,
+          43.2495747
+        ]
+      },
+      "properties": {
+        "opis": "Стар виадукт",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6776888585",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8480846,
+          43.3385423
+        ]
+      },
+      "properties": {
+        "opis": "Крумовско кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7112518685",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9011065,
+          43.2438349
+        ]
+      },
+      "properties": {
+        "opis": "Орман табия",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7112519285",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6929773,
+          42.4222111
+        ]
+      },
+      "properties": {
+        "opis": "Южна крепостна кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7112801485",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8753925,
+          41.9118478
+        ]
+      },
+      "properties": {
+        "opis": "Долното кале",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7208478497",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3272839,
+          41.9922262
+        ]
+      },
+      "properties": {
+        "opis": "крепост Вишеград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10889059663",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6623033,
+          41.5192807
+        ]
+      },
+      "properties": {
+        "opis": "Тракийска крепост „Асар“",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10889059670",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6501113,
+          41.5327518
+        ]
+      },
+      "properties": {
+        "opis": "Средновековна крепост „Хисар“",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10889059671",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6544158,
+          41.5392797
+        ]
+      },
+      "properties": {
+        "opis": "Тракийска крепост „Таш аул“",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10889059672",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5449388,
+          42.0432755
+        ]
+      },
+      "properties": {
+        "opis": "Градището",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11749588184",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.962269,
+          43.3852548
+        ]
+      },
+      "properties": {
+        "opis": "крепост Саралъка",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/12578682965",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9000422,
+          42.7115582
+        ]
+      },
+      "properties": {
+        "opis": "Градище",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/246396394",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6494485,
+          43.1341544
+        ]
+      },
+      "properties": {
+        "opis": "Крепостта Ряховец",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/442886210",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0055013,
+          43.2217794
+        ]
+      },
+      "properties": {
+        "opis": "Крепост \"Кастрици\"",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/465636902",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9914431,
+          43.8241398
+        ]
+      },
+      "properties": {
+        "opis": "Форт Ялдъз табия",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/499605056",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9578852,
+          43.8249644
+        ]
+      },
+      "properties": {
+        "opis": "Крепост \"Левент табия\"",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/499607218",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.895724,
+          42.6377582
+        ]
+      },
+      "properties": {
+        "opis": "Крепост \"Маркели\"",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/509293083",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9553766,
+          41.3979693
+        ]
+      },
+      "properties": {
+        "opis": "Бялград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/563699937",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6341243,
+          42.4666155
+        ]
+      },
+      "properties": {
+        "opis": "кале \"Цветни рид\"",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/relation/12790103",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2619444,
+          43.2738889
+        ]
+      },
+      "properties": {
+        "opis": "Тракийска крепост “Малкото Елеме”",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/9871070728",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6542039,
+          43.9521331
+        ]
+      },
+      "properties": {
+        "opis": "Св. Кирил",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1075863612",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2422046,
+          43.2815052
+        ]
+      },
+      "properties": {
+        "opis": "Османска табия Имам",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1076425203",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3296673,
+          41.7016813
+        ]
+      },
+      "properties": {
+        "opis": "Землено укрепление",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13804978553",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7031543,
+          42.5011039
+        ]
+      },
+      "properties": {
+        "opis": "Римска крепост",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/246540335",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7307274,
+          43.6541202
+        ]
+      },
+      "properties": {
+        "opis": "Римска крепост \"Утус\"",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/1246789181",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8581667,
+          43.2579271
+        ]
+      },
+      "properties": {
+        "opis": "Търнов табия",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/340383949",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3019448,
+          42.6133575
+        ]
+      },
+      "properties": {
+        "opis": "Кв. Драгалевци - крепост Голямо градище",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7837763507",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.234494,
+          43.0231473
+        ]
+      },
+      "properties": {
+        "opis": "Тракийска крепост",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9504594937",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3728523,
+          43.0024264
+        ]
+      },
+      "properties": {
+        "opis": "Дискодуратере",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/11792897011",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3911966,
+          42.965842
+        ]
+      },
+      "properties": {
+        "opis": "Минин чукар",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11822198781",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.3787487,
+          42.9642189
+        ]
+      },
+      "properties": {
+        "opis": "Крепост \"Градът\"",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/11843733783",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.6247372,
+          42.4266943
+        ]
+      },
+      "properties": {
+        "opis": "Западна порта на Августа Траяна",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/way/954856693",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    }
+  ]
+}

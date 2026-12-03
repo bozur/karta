@@ -1,0 +1,1808 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Санторини (Тера, Егејско море) – минојска хипотеза (Маринатос, Галанопулос): катастрофална ерупција ~1600. п. н. е. и колапс калдере.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B0%D0%BD%D1%82%D0%BE%D1%80%D0%B8%D0%BD%D0%B8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4324,
+          36.3932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Ришат структура („Око Сахаре“, Мауританија) – сахарска хипотеза: концентрични прстенови пречника ~40 км у западној Сахари.",
+        "izvor": "https://en.wikipedia.org/wiki/Richat_Structure"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -11.402,
+          21.124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Тартес / Донања (ушће Гвадалкивира, Шпанија) – андалузијска хипотеза (Шултен, Фројнд): иза Херкулових стубова, плодна равница и рудници.",
+        "izvor": "https://en.wikipedia.org/wiki/Tartessos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.43,
+          36.98
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Спартал (потопљено острво код Гибралтара) – хипотеза Жака Колина-Жирара: острво испред мореуза потопљено порастом мора око 9600. п. н. е.",
+        "izvor": "https://en.wikipedia.org/wiki/Spartel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.98,
+          35.92
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Азори (Средњоатлантски гребен) – класична атлантска хипотеза (Игнацијус Донели): острва као наводни врхови потопљеног континента.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D0%B7%D0%BE%D1%80%D0%B8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.22,
+          38.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Сардинија (Средоземно море) – хипотеза Серђа Фрауа: „Херкулови стубови“ у Сицилијанском мореузу, нураги куле и древни цунами.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D0%B4%D0%B8%D0%BD%D0%B8%D1%98%D0%B0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.0129,
+          40.1209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Догерленд (Северно море) – северноморска хипотеза: потопљено копно између Британије и Европе, уништено Стурега цунамијем ~6200. п. н. е.",
+        "izvor": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.5,
+          54.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Крит (Кносос) – минојска таласократија (К. Т. Фрост): поморска сила бронзаног доба чији је култ бика и веза са Египтом инспирисала Платона.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D1%80%D0%B8%D1%82"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1631,
+          35.2979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; потопљена Јадранска равница – јадранска хипотеза о праисторијском копну северног и средњег Јадрана потопљеном на крају леденог доба.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%B4%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%BE_%D0%BC%D0%BE%D1%80%D0%B5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6,
+          43.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Троја (Хисарлик, Мала Азија) – анадолска хипотеза (Еберхард Цангер): поистовећивање Атлантиде са бронзанодопском Тројом и поморским савезом.",
+        "izvor": "https://en.wikipedia.org/wiki/Location_hypotheses_of_Atlantis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2389,
+          39.9575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Пампа Ауљагас (Алтиплано, Боливија) – андска хипотеза (Џим Ален): висораван са правоугаоном равницом и лежиштима бакра и злата.",
+        "izvor": "https://en.wikipedia.org/wiki/Location_hypotheses_of_Atlantis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.07,
+          -19.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Хелике (Пелопонез, Грчка) – антички град посвећен Посејдону који је 373. п. н. е., за Платоновог живота, потонуо у једној ноћи.",
+        "izvor": "https://en.wikipedia.org/wiki/Helike"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1333,
+          38.2167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; потопљена обала Црног мора – хипотеза везана за нагли потоп Црног мора (~5600. п. н. е.) и потопљена праисторијска насеља (Теорија: Црно море).",
+        "izvor": "https://en.wikipedia.org/wiki/Black_Sea_deluge_hypothesis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8,
+          44.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Северни пол / Арктик (Хипербореја) – хипотеза (Беји, Ворен) која Атлантиду повезује са митском земљом „иза северног ветра“ (Теорија: Хипербореја).",
+        "izvor": "https://en.wikipedia.org/wiki/Hyperborea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          0,
+          81.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "По једној од теорија ово је Платонова Атлантида; Антарктик – хипотеза померања Земљине коре (Хепгуд, Флем-Ат) о наводно безледном континенту пре ~11.600 година (Теорија: Антарктик).",
+        "izvor": "https://en.wikipedia.org/wiki/Location_hypotheses_of_Atlantis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -45,
+          -72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Херкулови стубови (Гибралтарски мореуз) – античка граница Средоземља и Атлантика; Платон у Тимају смешта острво Атлантиду „испред ушћа званог Херкулови стубови“.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A5%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%BE%D0%B2%D0%B8_%D1%81%D1%82%D1%83%D0%B1%D0%BE%D0%B2%D0%B8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -5.35,
+          36.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Гадес / Кадиз (Шпанија) – древна феничанска лука иза Гибралтара; у Критији се помиње Гадир, Атласов брат близанац, владар крајњег дела острва према Гадиру (Теорија: Тартес).",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D0%B4%D0%B8%D0%B7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2929,
+          36.5271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Планина Атлас (Мароко) – планински венац назван по титану и краљу Атласу; антички писци (Херодот, Плиније) бележе име Атланта на северозападу Африке (Теорија: Ришат).",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D1%82%D0%BB%D0%B0%D1%81_(%D0%BF%D0%BB%D0%B0%D0%BD%D0%B8%D0%BD%D0%B0)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.9167,
+          31.06
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Атлантски океан („Атлантско море“) – назив који се већ код Херодота (V век п. н. е.) везује за Атлас, а од Платона трајно и за предање о Атлантиди (Теорија: Азори).",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D1%82%D0%BB%D0%B0%D0%BD%D1%82%D1%81%D0%BA%D0%B8_%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -30,
+          32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Сицилијански мореуз („стари Херкулови стубови“) – у хипотези Серђа Фрауа предложено раније значење Херкулових стубова између Сицилије и Туниса (Теорија: Сардинија).",
+        "izvor": "https://en.wikipedia.org/wiki/Strait_of_Sicily"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6,
+          37.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Таршиш / Тартес (Уелва и доњи Гвадалкивир) – богато античко краљевство сребра, калаја и бакра у библијским и грчким изворима (Теорија: Тартес).",
+        "izvor": "https://en.wikipedia.org/wiki/Tartessos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.94,
+          37.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Кефтију – древни египатски назив за Крит и минојске поморце у гробницама Новог царства; веза између минојског света и египатских записа (Теорија: Санторини / Крит).",
+        "izvor": "https://en.wikipedia.org/wiki/Keftiu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8,
+          35.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Шерден (Народи са мора) – поморски ратници са рогатим шлемовима из египатских натписа; део истраживача их повезује са Сардинијом и бронзаним фигурицама (Теорија: Сардинија).",
+        "izvor": "https://en.wikipedia.org/wiki/Sherden"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.55,
+          39.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Канарска острва („Острва блажених“) – антички назив за острва иза Херкулових стубова, често повезивана са траговима Атлантиде у Атлантику.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D0%BD%D0%B0%D1%80%D1%81%D0%BA%D0%B0_%D0%BE%D1%81%D1%82%D1%80%D0%B2%D0%B0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.5,
+          28.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Адрар (Мауританија) – пустињска висораван око Ришат структуре; заговорници сахарске теорије истичу сличност са античким именом Атлас (берб. Адрар = планина) (Теорија: Ришат).",
+        "izvor": "https://en.wikipedia.org/wiki/Adrar_Plateau"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -12.8,
+          20.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Антилија (Острво седам градова) – средњовековно картографско „фантомско острво“ у Атлантику, настало на трагу античког предања о Атлантиди (Теорија: Азори).",
+        "izvor": "https://en.wikipedia.org/wiki/Antillia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -24,
+          35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Атланти (Херодотова Либија) – племе у северозападној Африци које Херодот (Историја IV, 184) описује код планине Атлас као народ који „не сања и проклиње Сунце“.",
+        "izvor": "https://en.wikipedia.org/wiki/Atarantes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.5,
+          32.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Схирија (земља Феачана) – Хомерово острво вештих помораца (често поистовећено са Крфом), чији опис лука и двораца поједини тумачи пореде са Платоновом Атлантидом.",
+        "izvor": "https://en.wikipedia.org/wiki/Scheria"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.92,
+          39.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Хипербореја („иза северног ветра Бореја“) – антички грчки назив за крајњу северну земљу вечног сунца и благог поднебља „где ветрови не дувају“, иза планина Рипеја (Теорија: Хипербореја).",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A5%D0%B8%D0%BF%D0%B5%D1%80%D0%B1%D0%BE%D1%80%D0%B5%D1%98%D0%B0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15,
+          79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Река Атлас (Херодот IV, 49, Балкан) – антички хидроним; Херодот бележи реку Атлас (Ἄτλας) која тече са Хема (Старе планине) на север у Дунав (данас се повезује са Јантром, дугом 285 км, или Осамом).",
+        "izvor": "https://en.wikipedia.org/wiki/Yantra_(river)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.568,
+          43.642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Острво Аталанти (Евбејски залив, Грчка) – античко острво које је 426. п. н. е. погодио земљотрес и цунами (Тукидид III, 89); уз Хелике, наводи се као могући Платонов узор за потонуће Атлантиде.",
+        "izvor": "https://en.wikipedia.org/wiki/Atalanti_Island"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.095,
+          38.672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Азтлан (Aztlán, Мексико) – митско острво-прапостојбина Астека (на науатлу „atl“ = вода); у америчким хипотезама и компаративној митологији често се повезује са Атлантидом.",
+        "izvor": "https://en.wikipedia.org/wiki/Aztl%C3%A1n"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -105.45,
+          21.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Античка Аталанта (Ботијеја / Македонија) – древни град у долини Вардара који помиње Тукидид (II, 100), још један стари балкански топоним из корена Атл-/Атал-.",
+        "izvor": "https://en.wikipedia.org/wiki/Atalanta_(Macedonia)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.55,
+          40.98
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Калдера Санторинија (Тера) – потопљени вулкански кратер настао у минојској ерупцији ~1600. п. н. е. (VEI 7), кључни природни доказ за егејску теорију (Теорија: Санторини).",
+        "izvor": "https://en.wikipedia.org/wiki/Santorini_caldera"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.32,
+              36.48
+            ],
+            [
+              25.43,
+              36.48
+            ],
+            [
+              25.49,
+              36.4
+            ],
+            [
+              25.46,
+              36.33
+            ],
+            [
+              25.35,
+              36.33
+            ],
+            [
+              25.31,
+              36.4
+            ],
+            [
+              25.32,
+              36.48
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Око Сахаре – структура Ришат (Мауританија) – кружна геолошка купола пречника ~40 км са концентричним слојевима ерозије, главна природна одлика сахарске теорије (Теорија: Ришат).",
+        "izvor": "https://en.wikipedia.org/wiki/Richat_Structure"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -11.6,
+              21.12
+            ],
+            [
+              -11.54,
+              21.26
+            ],
+            [
+              -11.4,
+              21.32
+            ],
+            [
+              -11.26,
+              21.26
+            ],
+            [
+              -11.2,
+              21.12
+            ],
+            [
+              -11.26,
+              20.98
+            ],
+            [
+              -11.4,
+              20.92
+            ],
+            [
+              -11.54,
+              20.98
+            ],
+            [
+              -11.6,
+              21.12
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Потопљени Догерленд (Северно море) – некадашња плодна низија између Британије и Данске, потопљена порастом нивоа мора и Стурега цунамијем ~6200. п. н. е. (Теорија: Догерленд).",
+        "izvor": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              0.5,
+              53.2
+            ],
+            [
+              1.2,
+              55.6
+            ],
+            [
+              3.5,
+              56.8
+            ],
+            [
+              6.5,
+              56.2
+            ],
+            [
+              8,
+              54.5
+            ],
+            [
+              6,
+              53.1
+            ],
+            [
+              3.2,
+              52.4
+            ],
+            [
+              0.5,
+              53.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Потопљена Јадранска равница – плитки северни и средњи Јадран који је у последњем леденом добу био сува равница са реком По, потопљен порастом нивоа мора (Теорија: Јадран).",
+        "izvor": "https://en.wikipedia.org/wiki/Adriatic_Sea"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              12.3,
+              45.4
+            ],
+            [
+              13.7,
+              45.55
+            ],
+            [
+              15.2,
+              44.1
+            ],
+            [
+              16,
+              43.2
+            ],
+            [
+              14.5,
+              42.9
+            ],
+            [
+              13.6,
+              43.65
+            ],
+            [
+              12.5,
+              44.5
+            ],
+            [
+              12.3,
+              45.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Азорски подморски плато – вулканска висораван на тројном споју тектонских плоча; савремена геологија одбацује постојање потопљеног континента (Теорија: Азори).",
+        "izvor": "https://en.wikipedia.org/wiki/Azores_Plateau"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -31.5,
+              39.8
+            ],
+            [
+              -24.5,
+              39.8
+            ],
+            [
+              -24.5,
+              36.8
+            ],
+            [
+              -31.5,
+              36.8
+            ],
+            [
+              -31.5,
+              39.8
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Мочварна делта Донања (Lacus Ligustinus, Шпанија) – некадашњи антички залив на ушћу Гвадалкивира засут наносима и траговима древних цунамија (Теорија: Тартес).",
+        "izvor": "https://en.wikipedia.org/wiki/Do%C3%B1ana_National_Park"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.65,
+              37.18
+            ],
+            [
+              -6.12,
+              37.18
+            ],
+            [
+              -6.05,
+              36.82
+            ],
+            [
+              -6.52,
+              36.78
+            ],
+            [
+              -6.65,
+              37.18
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Подморски гребен Спартал (Махуан) – потопљени плићак на западном улазу у Гибралтарски мореуз, који је био острво пре пораста мора ~9600. п. н. е. (Теорија: Спартал).",
+        "izvor": "https://en.wikipedia.org/wiki/Spartel"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -6.12,
+              35.98
+            ],
+            [
+              -5.84,
+              35.98
+            ],
+            [
+              -5.84,
+              35.86
+            ],
+            [
+              -6.12,
+              35.86
+            ],
+            [
+              -6.12,
+              35.98
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Стурега клизиште (Норвешко море) – масивно подморско клизиште око 6200. п. н. е. које је покренуло мегацунами висок до 20 м и потопило Догерленд (Теорија: Догерленд).",
+        "izvor": "https://en.wikipedia.org/wiki/Storegga_Slide"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.5,
+          64.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Палеорека Таманрасет (западна Сахара) – исушени џиновски речни систем из доба „Зелене Сахаре“ који је водио воду из унутрашњости крај Ришата ка Атлантику (Теорија: Ришат).",
+        "izvor": "https://en.wikipedia.org/wiki/Tamanrasset_River"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -14.5,
+          20.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Азорско-гибралтарски расед – зона снажних земљотреса и цунамија (Лисабон 1755); геолошки доказ да су обални градови Шпаније и Марока могли страдати од мора (Теорија: Тартес / Спартал).",
+        "izvor": "https://en.wikipedia.org/wiki/Azores%E2%80%93Gibraltar_Transform_Fault"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5,
+          36.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Босфорски праг – место хипотезе Рајана и Питмана о наглом продору Средоземног у Црно море (~5600. п. н. е.) као природној основи митова о потопу (Теорија: Црно море).",
+        "izvor": "https://en.wikipedia.org/wiki/Black_Sea_deluge_hypothesis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.08,
+          41.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Потопљени северозападни шелф Црног мора – плитки праг између Дунава, Бугарске и Крима који је пре ~5600. п. н. е. био плодна низија око слатководног језера (Теорија: Црно море).",
+        "izvor": "https://en.wikipedia.org/wiki/Black_Sea_deluge_hypothesis"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              28.5,
+              43.2
+            ],
+            [
+              29.6,
+              45.2
+            ],
+            [
+              31.2,
+              46.5
+            ],
+            [
+              33.4,
+              45.8
+            ],
+            [
+              33.1,
+              44.3
+            ],
+            [
+              31,
+              43.4
+            ],
+            [
+              28.5,
+              43.2
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Платоново „непроходно блато“ иза Херкулових стубова – опис плитких спрудова после потонућа Атлантиде, доводи се у везу са Спарталом, Донањом или Саргашким морем.",
+        "izvor": "https://en.wikipedia.org/wiki/Atlantis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -7.2,
+          36.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Акротири (Санторини) – добро очуван бронзанодопски град затрпан вулканским пепелом (~1600. п. н. е.), са вишеспратницама, водоводом и фрескама бродова (Теорија: Санторини).",
+        "izvor": "https://en.wikipedia.org/wiki/Akrotiri_(prehistoric_city)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.4036,
+          36.3514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Палата у Кнососу (Крит) – средиште минојске цивилизације; фреске прескакања бика подсећају на Платонов опис обреда са биком у Посејдоновом храму (Теорија: Санторини / Крит).",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BD%D0%BE%D1%81%D0%BE%D1%81"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.1631,
+          35.2979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Канчо Роано (Бадахоз, Шпанија) – тартесијско светилиште окружено јарком и степенастим зидовима, често навођено у андалузијским тумачењима (Теорија: Тартес).",
+        "izvor": "https://en.wikipedia.org/wiki/Cancho_Roano"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.0919,
+          38.7058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Су Нуракси ди Барумини (Сардинија) – монументални мегалитски комплекс нураги кула из бронзаног доба под заштитом УНЕСКО-а (Теорија: Сардинија).",
+        "izvor": "https://whc.unesco.org/en/list/833/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.9906,
+          39.7058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Павлопетри (Лаконија, Грчка) – најстарији познати потопљени град на свету (~5000 година), са очуваним улицама, кућама и гробницама на дну мора.",
+        "izvor": "https://en.wikipedia.org/wiki/Pavlopetri"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.9894,
+          36.5161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Мегалитски храмови Малте (Џгантија, ~3600. п. н. е.) – праисторијски камени храмови старији од пирамида, навођени у медитеранским хипотезама о древној поморској култури.",
+        "izvor": "https://whc.unesco.org/en/list/132/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2692,
+          36.0472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Археолошки локалитет Хелике (Ахаја) – 2001. откривени остаци античког града под слојевима лагуне после земљотреса и цунамија 373. п. н. е.; могући Платонов узор.",
+        "izvor": "https://en.wikipedia.org/wiki/Helike"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.138,
+          38.221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Бимини пут (Бахами) – подводни низ кречњачких блокова; геолози га тумаче као природну стену (beachrock), а заговорници Кејсијеве хипотезе као траг Атлантиде.",
+        "izvor": "https://en.wikipedia.org/wiki/Bimini_Road"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.28,
+          25.764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Јонагуни подводни споменик (Јапан) – степенаста подводна стеновита формација; спорна између геолошког тумачења и хипотеза о потопљеним праисторијским цивилизацијама.",
+        "izvor": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.0128,
+          24.4328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Тонис / Хераклеон (залив Абукир, Египат) – стварни антички египатски лучки град потопљен услед слегања тла и цунамија, поново откривен под морем 2000. године.",
+        "izvor": "https://en.wikipedia.org/wiki/Heracleion"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1,
+          31.31
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Гобекли Тепе (Турска) – монументално мегалитско светилиште из ~9600. п. н. е.; временски се поклапа са Платоновим датумом („9000 година пре Солона“).",
+        "izvor": "https://whc.unesco.org/en/list/1572/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.9224,
+          37.2232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Атлит Јам (Израел) – неолитско насеље потопљено ~6300. п. н. е. са каменим кругом и бунарима под Средоземним морем, доказ стварних потопљених насеља.",
+        "izvor": "https://en.wikipedia.org/wiki/Atlit_Yam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.935,
+          32.711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Подводни остаци код Синопа (Црно море, Турска) – експедиција Роберта Баларда (2000) пронашла је на дубини ~100 м древну обалу и трагове дрвених грађевина пре потопа (Теорија: Црно море).",
+        "izvor": "https://en.wikipedia.org/wiki/Black_Sea_deluge_hypothesis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.15,
+          42.18
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Солоново путовање у Египат (~590. п. н. е.). Почетак: Атина → Крај: Саис (делта Нила), где је по Платону чуо предање о Атлантиди.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BB%D0%BE%D0%BD"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            23.7275,
+            37.9838
+          ],
+          [
+            24.8,
+            36.8
+          ],
+          [
+            26.8,
+            35
+          ],
+          [
+            29.8,
+            31.6
+          ],
+          [
+            30.7667,
+            30.9667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Поход Атлантиде по Платону (Тимај). Почетак: иза Херкулових стубова → Крај: Тиренија, Египат и пра-Атина, где је поход заустављен.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D1%82%D0%BB%D0%B0%D0%BD%D1%82%D0%B8%D0%B4%D0%B0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6,
+            36
+          ],
+          [
+            -3,
+            36.2
+          ],
+          [
+            2.5,
+            37.5
+          ],
+          [
+            9,
+            38.8
+          ],
+          [
+            13.5,
+            37
+          ],
+          [
+            20,
+            35.5
+          ],
+          [
+            23.7275,
+            37.9838
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Минојска поморска трговачка рута (Теорија: Санторини / Крит). Почетак: Акротири и Кносос → Крај: делта Нила (Египат).",
+        "izvor": "https://en.wikipedia.org/wiki/Minoan_civilization"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.4036,
+            36.3514
+          ],
+          [
+            25.1631,
+            35.2979
+          ],
+          [
+            27,
+            33.8
+          ],
+          [
+            29.9,
+            31.3
+          ],
+          [
+            30.7667,
+            30.9667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Тартесијско-феничанска рута метала (Теорија: Тартес). Почетак: Гадес / Тартес → Крај: Сардинија и Картагина (трговина сребром и калајем).",
+        "izvor": "https://en.wikipedia.org/wiki/Tartessos"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -6.2929,
+            36.5271
+          ],
+          [
+            -5.35,
+            36
+          ],
+          [
+            0.5,
+            37.2
+          ],
+          [
+            8.5,
+            39
+          ],
+          [
+            10.32,
+            36.85
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Трансатлантска острвска рута (Теорија: Азори). Почетак: Херкулови стубови → Крај: „супротни континент“ преко Мадеире и Азора, по Платоновом опису.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D1%82%D0%BB%D0%B0%D0%BD%D1%82%D0%B8%D0%B4%D0%B0"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -5.6,
+            36
+          ],
+          [
+            -16.9,
+            32.65
+          ],
+          [
+            -27.22,
+            38.65
+          ],
+          [
+            -52,
+            32
+          ],
+          [
+            -74,
+            24
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Веза Ришата са океаном (Теорија: Ришат). Почетак: Око Сахаре → Крај: Атлантски океан, дуж некадашњег корита палеореке Таманрасет.",
+        "izvor": "https://en.wikipedia.org/wiki/Tamanrasset_River"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -11.402,
+            21.124
+          ],
+          [
+            -13.2,
+            20.6
+          ],
+          [
+            -15.2,
+            20.1
+          ],
+          [
+            -16.8,
+            19.6
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Стурега мегацунами (~6200. п. н. е., Теорија: Догерленд). Почетак: Норвешко море → Крај: Догерленд и обала Шкотске.",
+        "izvor": "https://en.wikipedia.org/wiki/Storegga_Slide"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            4.5,
+            64.5
+          ],
+          [
+            3.8,
+            61
+          ],
+          [
+            3,
+            58
+          ],
+          [
+            2.5,
+            54.8
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Ударни цунами од ерупције Тере (~1600. п. н. е., Теорија: Санторини). Почетак: калдера Санторинија → Крај: северна обала Крита.",
+        "izvor": "https://en.wikipedia.org/wiki/Minoan_eruption"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.4324,
+            36.3932
+          ],
+          [
+            25.3,
+            35.8
+          ],
+          [
+            25.1631,
+            35.34
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Продор Средоземног у Црно море (~5600. п. н. е., Теорија: Црно море). Почетак: Мраморно море / Босфор → Крај: северозападни шелф Црног мора.",
+        "izvor": "https://en.wikipedia.org/wiki/Black_Sea_deluge_hypothesis"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.8,
+            40.95
+          ],
+          [
+            29.08,
+            41.22
+          ],
+          [
+            29.6,
+            42.6
+          ],
+          [
+            30.8,
+            44.6
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "",
+        "opis": "Пут хиперборејских дарова по Херодоту (IV, 33, Теорија: Хипербореја). Почетак: Хипербореја (крајњи север) → Крај: Аполонов храм на Делосу (преко Скитије, Јадрана и Додоне).",
+        "izvor": "https://en.wikipedia.org/wiki/Hyperborea"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15,
+            78
+          ],
+          [
+            28,
+            60
+          ],
+          [
+            26,
+            48
+          ],
+          [
+            16.5,
+            43.5
+          ],
+          [
+            20.78,
+            39.55
+          ],
+          [
+            23.8,
+            38.2
+          ],
+          [
+            25.267,
+            37.396
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Платонова Академија (Атина) – место где је Платон око 360. п. н. е. написао дијалоге „Тимај“ и „Критија“, једини изворни антички запис о Атлантиди.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9F%D0%BB%D0%B0%D1%82%D0%BE%D0%BD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7081,
+          37.9922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Храм богиње Неит у Саису (Египат) – светилиште где су, по Платону, египатски свештеници Солону превели хијероглифске записе о Атлантиди и пра-Атини.",
+        "izvor": "https://en.wikipedia.org/wiki/Sais,_Egypt"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7667,
+          30.9667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Атински Акропољ (пра-Атина) – у Платоновом предању, пра-Атина пре 9000 година предводи одбрану Средоземља и побеђује војску Атлантиде пре њеног потонућа.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D0%B0%D0%BA%D1%80%D0%BE%D0%BF%D0%BE%D1%99"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.7257,
+          37.9715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Храм Мединет Хабу (Теба, Египат) – рељефи Рамзеса III (~1177. п. н. е.) о одбрани од „Народа са мора“, могућа историјска основа египатског предања о инвазији са запада.",
+        "izvor": "https://en.wikipedia.org/wiki/Medinet_Habu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6008,
+          25.7197
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Халикарнас (Херодот, V век п. н. е.) – век пре Платона, Херодот у „Историји“ помиње планину Атлас, народ Атланте и Атлантско море, али не и потопљено острво.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A5%D0%B5%D1%80%D0%BE%D0%B4%D0%BE%D1%82"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4305,
+          37.0344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Предање о Гуанчима (Тенерифе, Канарска острва) – домородачки народ Атлантика кога су писци XIX века (Донели) романтично сматрали преживелим потомцима Атлантиде.",
+        "izvor": "https://en.wikipedia.org/wiki/Guanches"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -16.6291,
+          28.2916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Северноафричко предање о краљу Атласу (Мароко / Мауританија) – античка и берберска традиција о Атласу као првом астроному и владару крајњег запада (Теорија: Ришат).",
+        "izvor": "https://en.wikipedia.org/wiki/Atlas_(mythology)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.5,
+          30.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Нипур (Месопотамија) – најстарија сумерска плочица о Великом потопу (Зиусудра, ~1600. п. н. е.), древна паралела митовима о катаклизми и потонућу.",
+        "izvor": "https://en.wikipedia.org/wiki/Sumerian_creation_myth"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.23,
+          32.126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Келтско предање о потопљеном граду Ису (залив Дуарнене, Бретања) – бретонска легенда о раскошном граду кога је море прогутало због охолости, блиска мотиву Атлантиде.",
+        "izvor": "https://en.wikipedia.org/wiki/Ys"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.35,
+          48.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Велшко предање о земљи Кантре’р Гваелод (Кардигански залив) – велшки мит о плодној приобалној земљи коју је море потопило након пробоја насипа.",
+        "izvor": "https://en.wikipedia.org/wiki/Cantre%27r_Gwaelod"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.2,
+          52.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Парнас (Деукалионов потоп, Грчка) – антички грчки мит о великом потопу који сам Платон помиње у Тимају непосредно пре увођења приче о Атлантиди.",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D0%B5%D1%83%D0%BA%D0%B0%D0%BB%D0%B8%D0%BE%D0%BD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.62,
+          38.535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Предање о Кумари Кандаму (Јужна Индија) – тамилско предање о древној потопљеној земљи на југу Индијског океана, често поређено са митом о Атлантиди.",
+        "izvor": "https://en.wikipedia.org/wiki/Kumari_Kandam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.55,
+          8.08
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Антички записи о Хиперборејцима (Делос, Грчка) – Херодот, Пиндар и Диодор описују народ иза северног ветра (где ветрови не дувају) који је слао дарове у храм на Делосу (Теорија: Хипербореја).",
+        "izvor": "https://en.wikipedia.org/wiki/Hyperborea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.267,
+          37.396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "",
+        "opis": "Карта Пири Реиса (Истанбул, 1513) – османска карта чији јужни део заговорници антарктичке хипотезе тумаче као обалу Антарктика без леда (историчари као Јужну Америку) (Теорија: Антарктик).",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%9F%D0%B8%D1%80%D0%B8_%D0%A0%D0%B5%D0%B8%D1%81%D0%B0"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9833,
+          41.0115
+        ]
+      }
+    }
+  ]
+}

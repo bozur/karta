@@ -1,0 +1,4005 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.638437,
+          46.23299
+        ]
+      },
+      "properties": {
+        "opis": "Рогашка Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B3%D0%B0%D1%88%D0%BA%D0%B0_%D0%A1%D0%BB%D0%B0%D1%82%D0%B8%D0%BD%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.769663,
+          46.836733
+        ]
+      },
+      "properties": {
+        "opis": "Lugitsch",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/240051138",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.206149,
+          46.688524
+        ]
+      },
+      "properties": {
+        "opis": "Windischbach",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/240051435",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.521667,
+          46.771225
+        ]
+      },
+      "properties": {
+        "opis": "Seggauberg",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/240053935",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.803323,
+          46.693213
+        ]
+      },
+      "properties": {
+        "opis": "Windisch - Grutschen",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/240054221",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.816348,
+          46.556064
+        ]
+      },
+      "properties": {
+        "opis": "Sigmontitsch/Zmotiče",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/240073915",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.50683,
+          46.804213
+        ]
+      },
+      "properties": {
+        "opis": "Sankt Sigmund",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/240074699",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.977571,
+          46.62755
+        ]
+      },
+      "properties": {
+        "opis": "Terlach",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://sl.wikipedia.org/wiki/Vernberk",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.239108,
+          46.490622
+        ]
+      },
+      "properties": {
+        "opis": "Windisch Bleiberg/Slovenji Plajberk",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/240092356",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.479524,
+          46.797658
+        ]
+      },
+      "properties": {
+        "opis": "Windisch",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/240102751",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.568025,
+          46.710923
+        ]
+      },
+      "properties": {
+        "opis": "Terpetzen",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/240127743",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.773012,
+          45.653061
+        ]
+      },
+      "properties": {
+        "opis": "Borgo Teresiano",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://it.wikipedia.org/wiki/Borgo_Teresiano",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.456679,
+          46.284151
+        ]
+      },
+      "properties": {
+        "opis": "Слатина при Поникви",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B0%D1%82%D0%B8%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8_%D0%9F%D0%BE%D0%BD%D0%B8%D0%BA%D0%B2%D0%B8",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.515533,
+          45.885886
+        ]
+      },
+      "properties": {
+        "opis": "Poggio Terza Armata - Sdraussina",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://it.wikipedia.org/wiki/Poggio_Terza_Armata",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.33782,
+          46.307964
+        ]
+      },
+      "properties": {
+        "opis": "Вараждин",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://hr.wikipedia.org/wiki/Vara%C5%BEdin",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.602469,
+          46.123405
+        ]
+      },
+      "properties": {
+        "opis": "Varch / Varh",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/347546258",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.556532,
+          46.131322
+        ]
+      },
+      "properties": {
+        "opis": "Podcravero / Podkravar",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/353877496",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.688344,
+          45.763989
+        ]
+      },
+      "properties": {
+        "opis": "Слатник",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B0%D1%82%D0%BD%D0%B8%D0%BA",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.45215,
+          46.426645
+        ]
+      },
+      "properties": {
+        "opis": "Cima di Terrarossa",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://sl.wikipedia.org/wiki/%C5%A0pik_Hude_police",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.705401,
+          45.764527
+        ]
+      },
+      "properties": {
+        "opis": "Ternova / Trnovca",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://it.wikipedia.org/wiki/Ternova",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.421158,
+          46.209264
+        ]
+      },
+      "properties": {
+        "opis": "Вараждинске Топлице",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://hr.wikipedia.org/wiki/Vara%C5%BEdinske_Toplice",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.471965,
+          45.756953
+        ]
+      },
+      "properties": {
+        "opis": "Terranova",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/506699681",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.697594,
+          45.828229
+        ]
+      },
+      "properties": {
+        "opis": "Lug Samoborski",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://hr.wikipedia.org/wiki/Lug_Samoborski",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.595979,
+          45.583441
+        ]
+      },
+      "properties": {
+        "opis": "Donja Vlahinička",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/540077236",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.262305,
+          45.65319
+        ]
+      },
+      "properties": {
+        "opis": "Veleševec",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/674920687",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.795947,
+          45.786988
+        ]
+      },
+      "properties": {
+        "opis": "Косовеље",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BE%D1%81%D0%BE%D0%B2%D0%B5%D1%99%D0%B5",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.464236,
+          46.147968
+        ]
+      },
+      "properties": {
+        "opis": "Spignon / Varh",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/759805865",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.226659,
+          46.368513
+        ]
+      },
+      "properties": {
+        "opis": "Слатна",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B0%D1%82%D0%BD%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.015618,
+          45.477478
+        ]
+      },
+      "properties": {
+        "opis": "Slatina Pokupska",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/771698073",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.68417,
+          46.437447
+        ]
+      },
+      "properties": {
+        "opis": "Monte Termine / V Koncu špica",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.wikidata.org/wiki/Q21057955",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.443233,
+          46.198217
+        ]
+      },
+      "properties": {
+        "opis": "Montefosca / Čàrni Vàrh",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/783336967",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.544533,
+          46.1717
+        ]
+      },
+      "properties": {
+        "opis": "Tercimonte / Tarčmun",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/791617032",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.47481,
+          46.794814
+        ]
+      },
+      "properties": {
+        "opis": "Windischberg",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/800687669",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.574641,
+          45.552757
+        ]
+      },
+      "properties": {
+        "opis": "Lug",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/872493271",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.576685,
+          45.833496
+        ]
+      },
+      "properties": {
+        "opis": "Quota 208 Sud / Varda",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/982260894",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.463933,
+          46.814274
+        ]
+      },
+      "properties": {
+        "opis": "Windschnurn",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/999551756",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.40278,
+          45.674342
+        ]
+      },
+      "properties": {
+        "opis": "Varaštovac",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1162364893",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.176097,
+          45.882748
+        ]
+      },
+      "properties": {
+        "opis": "Беловар",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://hr.wikipedia.org/wiki/Belovar",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.420017,
+          45.82569
+        ]
+      },
+      "properties": {
+        "opis": "Poljanski Lug",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/1276477201",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.422388,
+          45.909375
+        ]
+      },
+      "properties": {
+        "opis": "Lovrečka Varoš",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1277528543",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.460467,
+          46.266954
+        ]
+      },
+      "properties": {
+        "opis": "Трата при Велесовем",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D1%82%D0%B0_%D0%BF%D1%80%D0%B8_%D0%92%D0%B5%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%B5%D0%BC",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.656849,
+          45.531186
+        ]
+      },
+      "properties": {
+        "opis": "Mali Lug",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://en.wikipedia.org/wiki/Mali_Lug",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.918758,
+          46.694449
+        ]
+      },
+      "properties": {
+        "opis": "Сеговци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B3%D0%BE%D0%B2%D1%86%D0%B8",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.031737,
+          45.627638
+        ]
+      },
+      "properties": {
+        "opis": "Вареје",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B5%D1%98%D0%B5",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.565708,
+          45.450271
+        ]
+      },
+      "properties": {
+        "opis": "Srbarica",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/node/1573056669",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.711168,
+          45.769921
+        ]
+      },
+      "properties": {
+        "opis": "Colle di Ternova / Trnovski hrib",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/1585153945",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.589938,
+          46.455841
+        ]
+      },
+      "properties": {
+        "opis": "Terza",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/1599241957",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.245332,
+          45.563662
+        ]
+      },
+      "properties": {
+        "opis": "Илирска Бистрица",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%98%D0%BB%D0%B8%D1%80%D1%81%D0%BA%D0%B0_%D0%91%D0%B8%D1%81%D1%82%D1%80%D0%B8%D1%86%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.670158,
+          45.72536
+        ]
+      },
+      "properties": {
+        "opis": "Vlaškovec",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/1606364901",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.592201,
+          45.435109
+        ]
+      },
+      "properties": {
+        "opis": "Vardica",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://it.wikipedia.org/wiki/Vardizza",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.205769,
+          45.809127
+        ]
+      },
+      "properties": {
+        "opis": "Мали Слатник",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%B8_%D0%A1%D0%BB%D0%B0%D1%82%D0%BD%D0%B8%D0%BA",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.227698,
+          45.795269
+        ]
+      },
+      "properties": {
+        "opis": "Велики Слатник",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8_%D0%A1%D0%BB%D0%B0%D1%82%D0%BD%D0%B8%D0%BA",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.375012,
+          45.759207
+        ]
+      },
+      "properties": {
+        "opis": "Terreno Bruciato",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/1873256218",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.73372,
+          46.61814
+        ]
+      },
+      "properties": {
+        "opis": "Слатеник",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B0%D1%82%D0%B5%D0%BD%D0%B8%D0%BA",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.381566,
+          45.977781
+        ]
+      },
+      "properties": {
+        "opis": "Località Segheria Roggia",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/2161079600",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.517329,
+          46.441552
+        ]
+      },
+      "properties": {
+        "opis": "Cima delle Rondini terza",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/2217050375",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.365165,
+          46.23991
+        ]
+      },
+      "properties": {
+        "opis": "Varaždin Breg",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2233870059",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.507305,
+          45.442552
+        ]
+      },
+      "properties": {
+        "opis": "Mrežnički Varoš",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://hr.wikipedia.org/wiki/Mre%C5%BEni%C4%8Dki_Varo%C5%A1",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.015746,
+          46.048771
+        ]
+      },
+      "properties": {
+        "opis": "Lug Poznanovečki",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/2290331644",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.616397,
+          45.786894
+        ]
+      },
+      "properties": {
+        "opis": "Monte Ter / Ter",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/2294518394",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.45264,
+          46.265905
+        ]
+      },
+      "properties": {
+        "opis": "Велесово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B5%D1%81%D0%BE%D0%B2%D0%BE",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.968301,
+          45.756447
+        ]
+      },
+      "properties": {
+        "opis": "Ter",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.wikidata.org/wiki/Q31531492",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.046514,
+          45.701269
+        ]
+      },
+      "properties": {
+        "opis": "Slatna",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/2431252643",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.907507,
+          46.314293
+        ]
+      },
+      "properties": {
+        "opis": "Варпоље",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BF%D0%BE%D1%99%D0%B5",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.693698,
+          45.753969
+        ]
+      },
+      "properties": {
+        "opis": "Gornji Terihaji",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/2470469809",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.651898,
+          45.791536
+        ]
+      },
+      "properties": {
+        "opis": "Varda",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2672843137",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.147224,
+          45.741363
+        ]
+      },
+      "properties": {
+        "opis": "Varda",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2705020321",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.434581,
+          46.395694
+        ]
+      },
+      "properties": {
+        "opis": "Pian della Sega",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/2826292574",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.40696,
+          46.411601
+        ]
+      },
+      "properties": {
+        "opis": "Livinâl di Vandul",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2826417311",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.247071,
+          45.546328
+        ]
+      },
+      "properties": {
+        "opis": "Vlaščansko selo",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/2861501435",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.818817,
+          45.557393
+        ]
+      },
+      "properties": {
+        "opis": "Slatine",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/2898846240",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.80522,
+          46.328552
+        ]
+      },
+      "properties": {
+        "opis": "Slatna",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/2914618288",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.609111,
+          45.857809
+        ]
+      },
+      "properties": {
+        "opis": "Segeti",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/2957564823",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.516428,
+          45.981528
+        ]
+      },
+      "properties": {
+        "opis": "Slatno",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/2960899664",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.368495,
+          46.439825
+        ]
+      },
+      "properties": {
+        "opis": "Windhöhe / Pišenca",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q21876926",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.765655,
+          45.676392
+        ]
+      },
+      "properties": {
+        "opis": "Terstenico / Trstenik",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/3007005091",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.389984,
+          46.343939
+        ]
+      },
+      "properties": {
+        "opis": "Slatina inferiore",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/3051340947",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.390557,
+          46.338275
+        ]
+      },
+      "properties": {
+        "opis": "Slatina superiore",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/3051340948",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.874846,
+          45.976343
+        ]
+      },
+      "properties": {
+        "opis": "Stubička Slatina",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://hr.wikipedia.org/wiki/Stubi%C4%8Dka_Slatina",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.91795,
+          46.022128
+        ]
+      },
+      "properties": {
+        "opis": "Lug Zabočki",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/3132155421",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.002973,
+          46.065239
+        ]
+      },
+      "properties": {
+        "opis": "Lug Orehovički",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://hr.wikipedia.org/wiki/Lug_Orehovi%C4%8Dki",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.990906,
+          46.110299
+        ]
+      },
+      "properties": {
+        "opis": "Belovar Zlatarski",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://hr.wikipedia.org/wiki/Belovar_Zlatarski",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.812636,
+          46.157168
+        ]
+      },
+      "properties": {
+        "opis": "Slatina Svedruška",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://hr.wikipedia.org/wiki/Slatina_Svedru%C5%A1ka",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.12544,
+          46.648368
+        ]
+      },
+      "properties": {
+        "opis": "Windischberg",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3376247948",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.018861,
+          46.54754
+        ]
+      },
+      "properties": {
+        "opis": "Тербеговци",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%B1%D0%B5%D0%B3%D0%BE%D0%B2%D1%86%D0%B8",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.111938,
+          46.050118
+        ]
+      },
+      "properties": {
+        "opis": "Veleškovec",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://hr.wikipedia.org/wiki/Vele%C5%A1kovec",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.561617,
+          46.780686
+        ]
+      },
+      "properties": {
+        "opis": "Lug-ins-Land",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/3465607810",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.688738,
+          45.531071
+        ]
+      },
+      "properties": {
+        "opis": "Segadici / Segadizzi",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/3502488406",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.556287,
+          46.175882
+        ]
+      },
+      "properties": {
+        "opis": "Località Vartacia",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3615095609",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.478383,
+          46.071013
+        ]
+      },
+      "properties": {
+        "opis": "Tercimonte",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/3619689479",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.418877,
+          46.840286
+        ]
+      },
+      "properties": {
+        "opis": "Városszer",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3671942132",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.551532,
+          45.999835
+        ]
+      },
+      "properties": {
+        "opis": "Seget",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/3677287023",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.387536,
+          46.838265
+        ]
+      },
+      "properties": {
+        "opis": "Vendégszél",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3683430567",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.414373,
+          46.780084
+        ]
+      },
+      "properties": {
+        "opis": "Luggenhütte",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/3742482501",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.790496,
+          45.742995
+        ]
+      },
+      "properties": {
+        "opis": "Quota Loza / Loza",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/3989529858",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.999159,
+          45.780944
+        ]
+      },
+      "properties": {
+        "opis": "Лозице",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%B8%D1%86%D0%B5_(%D0%92%D0%B8%D0%BF%D0%B0%D0%B2%D0%B0)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.815804,
+          45.910425
+        ]
+      },
+      "properties": {
+        "opis": "Lozarji",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/4111355131",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.993649,
+          46.237323
+        ]
+      },
+      "properties": {
+        "opis": "Slatnik",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "6",
+        "izvor": "https://sl.wikipedia.org/wiki/Slatnik_(vrh)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.422159,
+          46.14022
+        ]
+      },
+      "properties": {
+        "opis": "Слатина при Добјем",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B0%D1%82%D0%B8%D0%BD%D0%B0_%D0%BF%D1%80%D0%B8_%D0%94%D0%BE%D0%B1%D1%98%D0%B5%D0%BC",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.863801,
+          46.352012
+        ]
+      },
+      "properties": {
+        "opis": "Ter",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/4584367422",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.794676,
+          46.024189
+        ]
+      },
+      "properties": {
+        "opis": "Slivar",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/4605296601",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.246953,
+          46.280258
+        ]
+      },
+      "properties": {
+        "opis": "Слатина в Рожни долини",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B0%D1%82%D0%B8%D0%BD%D0%B0_%D0%B2_%D0%A0%D0%BE%D0%B6%D0%BD%D0%B8_%D0%B4%D0%BE%D0%BB%D0%B8%D0%BD%D0%B8",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.472278,
+          46.059897
+        ]
+      },
+      "properties": {
+        "opis": "Colle Ternunich",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/4873821398",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.526377,
+          46.208632
+        ]
+      },
+      "properties": {
+        "opis": "Mali Varch",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/4875556264",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.282111,
+          45.931229
+        ]
+      },
+      "properties": {
+        "opis": "Сегоње",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B5%D0%B3%D0%BE%D1%9A%D0%B5",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.691515,
+          46.055387
+        ]
+      },
+      "properties": {
+        "opis": "Kosivna ravan",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/5073177878",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.317964,
+          46.65475
+        ]
+      },
+      "properties": {
+        "opis": "Terndorf",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/5133969917",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.937952,
+          46.311729
+        ]
+      },
+      "properties": {
+        "opis": "Мала Варница",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D0%BB%D0%B0_%D0%92%D0%B0%D1%80%D0%BD%D0%B8%D1%86%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.876496,
+          45.579262
+        ]
+      },
+      "properties": {
+        "opis": "Vard",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5556123480",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.354021,
+          46.108106
+        ]
+      },
+      "properties": {
+        "opis": "Kosov hrib",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/5753636434",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.930836,
+          46.302875
+        ]
+      },
+      "properties": {
+        "opis": "Велика Варница",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B0_%D0%92%D0%B0%D1%80%D0%BD%D0%B8%D1%86%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.646435,
+          46.25372
+        ]
+      },
+      "properties": {
+        "opis": "Vovar",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/6045846214",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.591475,
+          45.77458
+        ]
+      },
+      "properties": {
+        "opis": "Secada terza / Tretja sekada",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/6058920889",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.635289,
+          45.851152
+        ]
+      },
+      "properties": {
+        "opis": "Vrh Varde",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/6237570164",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.610309,
+          46.609089
+        ]
+      },
+      "properties": {
+        "opis": "Windischgraben",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6782898773",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.976341,
+          46.323832
+        ]
+      },
+      "properties": {
+        "opis": "Слатина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B0%D1%82%D0%B8%D0%BD%D0%B0_(%D0%A6%D0%B8%D1%80%D0%BA%D1%83%D0%BB%D0%B0%D0%BD%D0%B5)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.292353,
+          46.48589
+        ]
+      },
+      "properties": {
+        "opis": "Mali Slatnjak",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/7368949416",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.301969,
+          46.487382
+        ]
+      },
+      "properties": {
+        "opis": "Veliki Slatnjak",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/7368949417",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.325298,
+          46.476664
+        ]
+      },
+      "properties": {
+        "opis": "Lugovec",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/7386328721",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.778595,
+          46.596473
+        ]
+      },
+      "properties": {
+        "opis": "Варда",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B4%D0%B0_(%D0%A1%D0%B2%D0%B5%D1%82%D0%B8_%D0%88%D1%83%D1%80%D0%B8%D1%98_%D0%B2_%D0%A1%D0%BB%D0%BE%D0%B2%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D1%85_%D0%93%D0%BE%D1%80%D0%B8%D1%86%D0%B0%D1%85)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.94295,
+          46.827596
+        ]
+      },
+      "properties": {
+        "opis": "Windhütte",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/8017528494",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.385576,
+          45.956994
+        ]
+      },
+      "properties": {
+        "opis": "Slatina",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/8378153689",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.563617,
+          46.099985
+        ]
+      },
+      "properties": {
+        "opis": "Varde",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8378511985",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.319873,
+          45.677838
+        ]
+      },
+      "properties": {
+        "opis": "Vardijanščica",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8551137165",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.491271,
+          45.763122
+        ]
+      },
+      "properties": {
+        "opis": "Loza",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/8570780368",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.85804,
+          45.523044
+        ]
+      },
+      "properties": {
+        "opis": "Varda",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8624995550",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.846568,
+          45.507033
+        ]
+      },
+      "properties": {
+        "opis": "Zabavska Varda",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8625019217",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.802556,
+          45.489593
+        ]
+      },
+      "properties": {
+        "opis": "Varda",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8625117349",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.75654,
+          45.673685
+        ]
+      },
+      "properties": {
+        "opis": "Terrapieno di Barcola",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/8725921018",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.738848,
+          46.043281
+        ]
+      },
+      "properties": {
+        "opis": "Vlahovina",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/8753933085",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.75611,
+          46.03401
+        ]
+      },
+      "properties": {
+        "opis": "Slatna",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/8753944831",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.451458,
+          46.119219
+        ]
+      },
+      "properties": {
+        "opis": "Sige",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/8956393425",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.270883,
+          46.42165
+        ]
+      },
+      "properties": {
+        "opis": "Slatinškov vrh",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/9235711397",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.284669,
+          45.698152
+        ]
+      },
+      "properties": {
+        "opis": "Vrh Loze",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/9240260178",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.234064,
+          45.796762
+        ]
+      },
+      "properties": {
+        "opis": "Slatenska gora",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/9249051293",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.255679,
+          45.558589
+        ]
+      },
+      "properties": {
+        "opis": "Vlaški vrhi",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/9286432648",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.175875,
+          46.072688
+        ]
+      },
+      "properties": {
+        "opis": "Kosovečko",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/9356541550",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.444889,
+          46.671188
+        ]
+      },
+      "properties": {
+        "opis": "Windischgraben",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9362436496",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.930236,
+          46.10613
+        ]
+      },
+      "properties": {
+        "opis": "Varnejšek",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9416356295",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.798122,
+          45.554509
+        ]
+      },
+      "properties": {
+        "opis": "Na Vardi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9434444954",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.868447,
+          46.037451
+        ]
+      },
+      "properties": {
+        "opis": "Teroh",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/9563344320",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.082489,
+          46.087899
+        ]
+      },
+      "properties": {
+        "opis": "Varlčev hrib",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9627375425",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.695595,
+          46.150839
+        ]
+      },
+      "properties": {
+        "opis": "Varda",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9723421839",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.737144,
+          45.959806
+        ]
+      },
+      "properties": {
+        "opis": "Lugarski Breg",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/9738254995",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.480035,
+          45.580513
+        ]
+      },
+      "properties": {
+        "opis": "Lugče",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/9761380086",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.695117,
+          45.513024
+        ]
+      },
+      "properties": {
+        "opis": "Varoški Kraj",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9762518607",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.907182,
+          45.719759
+        ]
+      },
+      "properties": {
+        "opis": "Kosov hrib",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/9783835256",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.853696,
+          45.508808
+        ]
+      },
+      "properties": {
+        "opis": "Vlašići",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/9802043559",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.815906,
+          45.794799
+        ]
+      },
+      "properties": {
+        "opis": "Loza",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/9888568884",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.79737,
+          45.794323
+        ]
+      },
+      "properties": {
+        "opis": "Siget",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/9888568901",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.791034,
+          45.787964
+        ]
+      },
+      "properties": {
+        "opis": "Loza",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/9890637662",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.795145,
+          45.786323
+        ]
+      },
+      "properties": {
+        "opis": "Siget",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/9890637663",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.760756,
+          45.796915
+        ]
+      },
+      "properties": {
+        "opis": "Lug",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/9890637711",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.464556,
+          45.698573
+        ]
+      },
+      "properties": {
+        "opis": "Vlašići",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/9892291002",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.491674,
+          45.706593
+        ]
+      },
+      "properties": {
+        "opis": "Vlašić Brdo",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/9892294136",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.796755,
+          45.980242
+        ]
+      },
+      "properties": {
+        "opis": "Kosovići",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/9895972189",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.833279,
+          45.617648
+        ]
+      },
+      "properties": {
+        "opis": "Varga",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9900559341",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.777075,
+          45.712467
+        ]
+      },
+      "properties": {
+        "opis": "Terihaj",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/9925485678",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.635225,
+          45.424825
+        ]
+      },
+      "properties": {
+        "opis": "Stara Lugarnica",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/9935013437",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.29953,
+          46.169145
+        ]
+      },
+      "properties": {
+        "opis": "Slatina",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/9975638935",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.062408,
+          46.620639
+        ]
+      },
+      "properties": {
+        "opis": "Kosov vrh",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/9980292951",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.724558,
+          46.620984
+        ]
+      },
+      "properties": {
+        "opis": "Slatenik",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/9982080172",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.32471,
+          46.157713
+        ]
+      },
+      "properties": {
+        "opis": "Slatinske brde",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/9983888631",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.166149,
+          45.898288
+        ]
+      },
+      "properties": {
+        "opis": "Vlašići",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/10017126285",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.013677,
+          46.312768
+        ]
+      },
+      "properties": {
+        "opis": "Kosov hrib",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/10040173170",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.269667,
+          46.419834
+        ]
+      },
+      "properties": {
+        "opis": "Slatinek",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/10084274934",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.313476,
+          46.048416
+        ]
+      },
+      "properties": {
+        "opis": "Kosov grič",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/10096050295",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.561706,
+          46.254123
+        ]
+      },
+      "properties": {
+        "opis": "Varta",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/10133342266",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.921626,
+          46.364248
+        ]
+      },
+      "properties": {
+        "opis": "Jaševar",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/10136129720",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.871536,
+          46.516908
+        ]
+      },
+      "properties": {
+        "opis": "Terčarca",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/10240870618",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.905849,
+          46.50951
+        ]
+      },
+      "properties": {
+        "opis": "Terčerca",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/10242067485",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.694709,
+          46.452516
+        ]
+      },
+      "properties": {
+        "opis": "Kosova kopa",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/10683332993",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.68033,
+          45.903164
+        ]
+      },
+      "properties": {
+        "opis": "Slatno",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/10709313155",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.260473,
+          45.717414
+        ]
+      },
+      "properties": {
+        "opis": "Prosenjakova Loza",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/10719851476",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.194953,
+          45.509339
+        ]
+      },
+      "properties": {
+        "opis": "Nerajski lugi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/10863721999",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.421439,
+          46.490529
+        ]
+      },
+      "properties": {
+        "opis": "Terklturm / Kriva peč",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/11186375250",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.474728,
+          46.200838
+        ]
+      },
+      "properties": {
+        "opis": "Segled",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/11397638061",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.868374,
+          45.895766
+        ]
+      },
+      "properties": {
+        "opis": "Slatna",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/11609981189",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.444216,
+          46.480103
+        ]
+      },
+      "properties": {
+        "opis": "Terkl / Trkelj",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/11630128193",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.702318,
+          46.46731
+        ]
+      },
+      "properties": {
+        "opis": "Kosov vrh",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/11657941302",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.12359,
+          45.695757
+        ]
+      },
+      "properties": {
+        "opis": "Slatna",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/11667056223",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.988212,
+          46.304442
+        ]
+      },
+      "properties": {
+        "opis": "Kosov breg",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/11748845973",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.151961,
+          45.928118
+        ]
+      },
+      "properties": {
+        "opis": "Lozaki",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/11993272874",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.091364,
+          46.086393
+        ]
+      },
+      "properties": {
+        "opis": "Vargi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/11993549011",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.159089,
+          46.07202
+        ]
+      },
+      "properties": {
+        "opis": "Kosovci",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/11998757917",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.148015,
+          46.08901
+        ]
+      },
+      "properties": {
+        "opis": "Vlaheki",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/11998757921",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.161462,
+          46.089432
+        ]
+      },
+      "properties": {
+        "opis": "Lugarići",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/11998757923",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.163102,
+          46.100305
+        ]
+      },
+      "properties": {
+        "opis": "Lugari",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/11998757928",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.188809,
+          46.086139
+        ]
+      },
+      "properties": {
+        "opis": "Kosovci",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/11998757934",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.585825,
+          45.740098
+        ]
+      },
+      "properties": {
+        "opis": "Bosiljevački Lug",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/12011894613",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.880271,
+          45.971125
+        ]
+      },
+      "properties": {
+        "opis": "Srednja Slatina",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/12012360984",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.939953,
+          45.766723
+        ]
+      },
+      "properties": {
+        "opis": "Sigurni hrib",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/12013037628",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.140839,
+          46.097789
+        ]
+      },
+      "properties": {
+        "opis": "Vargi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/12089562941",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.471003,
+          45.610379
+        ]
+      },
+      "properties": {
+        "opis": "Vlahovka",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/13263807461",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.59287,
+          45.840445
+        ]
+      },
+      "properties": {
+        "opis": "Vlaški Gaj",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/13289799101",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.008368,
+          45.888872
+        ]
+      },
+      "properties": {
+        "opis": "Lokvar",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/13374854035",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.823167,
+          46.079986
+        ]
+      },
+      "properties": {
+        "opis": "Vindija",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13421916003",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.314985,
+          46.162654
+        ]
+      },
+      "properties": {
+        "opis": "Kosovci",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/13436517741",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.037569,
+          45.450572
+        ]
+      },
+      "properties": {
+        "opis": "Kosovo kamenje",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/13672905099",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.089177,
+          46.085837
+        ]
+      },
+      "properties": {
+        "opis": "Vargov breg",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/14127114079",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,858 @@
+[
+  {
+    "qid": "Q19951035",
+    "lat": 44.101056942,
+    "lon": 19.302796222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Donji Grad Fortress, Srebrenica",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Srebrenica_Fortress",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort",
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q29454232",
+    "lat": 43.052797222,
+    "lon": 17.697775,
+    "srLabel": null,
+    "localLabel": "Kulina na rijeci Krupi",
+    "enLabel": "Rt kula",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Kulina_na_rijeci_Krupi",
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q1735363",
+    "lat": 43.18222222,
+    "lon": 17.52888889,
+    "srLabel": null,
+    "localLabel": "Rimski vojni logor u Humcu",
+    "enLabel": "Castra of Gračine",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Rimski_vojni_logor_u_Humcu_(Ljubu%C5%A1ki)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q19406974",
+    "lat": 44.291957,
+    "lon": 17.904017,
+    "srLabel": "Tvrđava Vranduk",
+    "localLabel": "Tvrđava Vranduk",
+    "enLabel": "Vranduk Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/Tvr%C4%91ava_Vranduk",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Vranduk_Fortress",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Tvr%C4%91ava_Vranduk",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q25555158",
+    "lat": 44.580490322,
+    "lon": 16.18372905,
+    "srLabel": null,
+    "localLabel": "Stari grad Bjelaj",
+    "enLabel": "Bjelaj Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bjelaj_Fortress",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Stari_grad_Bjelaj",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q97241989",
+    "lat": 44.2425,
+    "lon": 17.535833333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Toričan fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Tori%C4%8Dan_fortress",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q3395456",
+    "lat": 43.97664402,
+    "lon": 18.176248604,
+    "srLabel": "Високи",
+    "localLabel": "Stari grad Visoki",
+    "enLabel": "Visoki Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%92%D0%B8%D1%81%D0%BE%D0%BA%D0%B8",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Old_town_of_Visoki",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Stari_grad_Visoki",
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q25554880",
+    "lat": 43.934746291,
+    "lon": 17.898698725,
+    "srLabel": null,
+    "localLabel": "Kozograd",
+    "enLabel": "Kozograd Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kozograd_castle",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Kozograd",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q25554891",
+    "lat": 44.021060448,
+    "lon": 17.931488697,
+    "srLabel": null,
+    "localLabel": "Kaštela, srednjovjekovna utvrda",
+    "enLabel": "Kaštela fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ka%C5%A1tela_fortress",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Ka%C5%A1tela,_srednjovjekovna_utvrda",
+    "inceptionYear": 15,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q25555219",
+    "lat": 44.78578,
+    "lon": 15.89501,
+    "srLabel": null,
+    "localLabel": "Sokolačka tvrđava",
+    "enLabel": "Sokol Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Sokolac_(fortress_near_Biha%C4%87)",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Sokola%C4%8Dka_tvr%C4%91ava",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q138034923",
+    "lat": 45.058900166,
+    "lon": 15.896935896,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Pećigrad Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q118502002",
+    "lat": 43.134499219,
+    "lon": 17.732638788,
+    "srLabel": null,
+    "localLabel": "Počiteljske zidine",
+    "enLabel": "City walls of Počitelj",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q3798371",
+    "lat": 43.135330208,
+    "lon": 17.73157404,
+    "srLabel": null,
+    "localLabel": "Počiteljska tvrđava",
+    "enLabel": "Počitelj Citadel",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Po%C4%8Ditelj_Citadel",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Po%C4%8Diteljska_tvr%C4%91ava",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3396162",
+    "lat": 44.703641495,
+    "lon": 18.531371998,
+    "srLabel": "Тврђава Сребреник",
+    "localLabel": "Tvrđava Srebrenik",
+    "enLabel": "Srebrenik Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%A1%D1%80%D0%B5%D0%B1%D1%80%D0%B5%D0%BD%D0%B8%D0%BA",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Srebrenik_Castle",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Tvr%C4%91ava_Srebrenik",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q23396015",
+    "lat": 44.093333,
+    "lon": 18.845556,
+    "srLabel": "Пошијак",
+    "localLabel": null,
+    "enLabel": "Pošijak",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%9F%D0%BE%D1%88%D0%B8%D1%98%D0%B0%D0%BA",
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q139819194",
+    "lat": 43.178125,
+    "lon": 17.6823425,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Latta Castle (Medjugorje)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3403257",
+    "lat": 44.543793181,
+    "lon": 18.10223523,
+    "srLabel": null,
+    "localLabel": "Gradina",
+    "enLabel": "Maglaj Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Maglaj_Fortress",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Maglajska_tvr%C4%91ava",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21734881",
+    "lat": 43.835277777,
+    "lon": 18.497222222,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21718434",
+    "lat": 44.78,
+    "lon": 16.565,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q2968336",
+    "lat": 44.904,
+    "lon": 15.937,
+    "srLabel": "Острожац (тврђава)",
+    "localLabel": "Ostrožac (Cazin)",
+    "enLabel": "Ostrožac Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B6%D0%B0%D1%86_(%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0)",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ostro%C5%BEac_Castle",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Ostro%C5%BEac_(tvr%C4%91ava)",
+    "inceptionYear": 1600,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q25556748",
+    "lat": 44.336608,
+    "lon": 16.4227,
+    "srLabel": null,
+    "localLabel": "Visuć (Drvar)",
+    "enLabel": "Visuć Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Visu%C4%87_(Drvar)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q19951034",
+    "lat": 43.4997,
+    "lon": 18.4361,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fortress of Kalinovik",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q19544634",
+    "lat": 43.0674,
+    "lon": 17.6767,
+    "srLabel": null,
+    "localLabel": "Arheološko područje Gabela",
+    "enLabel": "Fortress of Gabela",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Arheolo%C5%A1ko_podru%C4%8Dje_Gabela",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q19406971",
+    "lat": 43.834689,
+    "lon": 17.011516,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fortress of Livno",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21720622",
+    "lat": 44.671666666,
+    "lon": 17.160277777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21722035",
+    "lat": 44.608611111,
+    "lon": 17.136944444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q13090499",
+    "lat": 44.28457,
+    "lon": 17.03165,
+    "srLabel": "Соко Град (пливски)",
+    "localLabel": "Sokograd, Šipovo",
+    "enLabel": "Sokograd Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BA%D0%BE_%D0%B3%D1%80%D0%B0%D0%B4_(%D0%9F%D0%BB%D0%B8%D0%B2%D0%B0)",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Sokograd_(Pliva)",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Sokograd_(%C5%A0ipovo)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18530017",
+    "lat": 44.8853,
+    "lon": 16.1551,
+    "srLabel": null,
+    "localLabel": "Tvrđava u Bosanskoj Krupi",
+    "enLabel": "Krupa Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Tvr%C4%91ava_u_Bosanskoj_Krupi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q19406973",
+    "lat": 43.080606022,
+    "lon": 17.955676286,
+    "srLabel": null,
+    "localLabel": "Vidovski",
+    "enLabel": "Walled town of Vidoški",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Walled_town_of_Vido%C5%A1ki",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Vidovski",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3402418",
+    "lat": 44.613459804,
+    "lon": 17.989396254,
+    "srLabel": null,
+    "localLabel": "Tešanjska tvrđava",
+    "enLabel": "Tešanj Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Te%C5%A1anj_Castle",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Te%C5%A1anjska_tvr%C4%91ava",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q15217509",
+    "lat": 43.16666667,
+    "lon": 18.53333333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fazlagić Tower",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fazlagi%C4%87_Tower",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q19544635",
+    "lat": 44.0948,
+    "lon": 17.3794,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fortress of Prusac",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q17480886",
+    "lat": 44.558,
+    "lon": 16.081,
+    "srLabel": null,
+    "localLabel": "Stari grad Ostrovica",
+    "enLabel": "Ostrovica Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ostrovica_Castle",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Stari_grad_Ostrovica",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12629913",
+    "lat": 44.971006,
+    "lon": 18.266826,
+    "srLabel": "Стари град Добор",
+    "localLabel": "Dobor",
+    "enLabel": "Dobor Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B8_%D0%B3%D1%80%D0%B0%D0%B4_%D0%94%D0%BE%D0%B1%D0%BE%D1%80",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Dobor_Fortress",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Dobor",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q13081405",
+    "lat": 43.732142,
+    "lon": 19.018589,
+    "srLabel": "Борач на Прачи",
+    "localLabel": "Borač",
+    "enLabel": "Borač Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%B0%D1%87_%D0%BD%D0%B0_%D0%9F%D1%80%D0%B0%D1%87%D0%B8",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bora%C4%8D_(fortress)",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Bora%C4%8D",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q7918954",
+    "lat": 45.1819,
+    "lon": 15.8002,
+    "srLabel": null,
+    "localLabel": "Velikokladuška tvrđava",
+    "enLabel": "Velika Kladuša Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Velika_Kladu%C5%A1a_Castle",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Velikokladu%C5%A1ka_tvr%C4%91ava",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q17998370",
+    "lat": 44.2766,
+    "lon": 19.1103,
+    "srLabel": "Кучлат",
+    "localLabel": "Kušlat",
+    "enLabel": "Kušlat",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%9A%D1%83%D1%87%D0%BB%D0%B0%D1%82",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ku%C5%A1lat",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Ku%C5%A1lat",
+    "inceptionYear": 1346,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21733496",
+    "lat": 43.7525,
+    "lon": 18.778333333,
+    "srLabel": "Павловац",
+    "localLabel": "Pavlovac",
+    "enLabel": "Pavlovac Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B0%D1%86_(%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0)",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Pavlovac_(fortress)",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Pavlovac_(Novi_u_Pra%C4%8Di)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q19951033",
+    "lat": 42.950944444,
+    "lon": 17.803305555,
+    "srLabel": null,
+    "localLabel": "Hutovo",
+    "enLabel": "Hutovo Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A5%D1%83%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%B8_%D0%B3%D1%80%D0%B0%D0%B4",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Hutovo_Fortress",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Hutovo_(tvr%C4%91ava)",
+    "inceptionYear": 1525,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21734284",
+    "lat": 43.671388888,
+    "lon": 19.113333333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q25555225",
+    "lat": 43.146749018,
+    "lon": 18.018702302,
+    "srLabel": "Стари град Коштун",
+    "localLabel": "Tvrđava Koštun",
+    "enLabel": "Koštun Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B8_%D0%B3%D1%80%D0%B0%D0%B4_%D0%9A%D0%BE%D1%88%D1%82%D1%83%D0%BD",
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Tvr%C4%91ava_Ko%C5%A1tun",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q5566582",
+    "lat": 44.041969,
+    "lon": 16.84401,
+    "srLabel": "Гламочка тврђава",
+    "localLabel": "Glamočka tvrđava",
+    "enLabel": "Glamoč Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%93%D0%BB%D0%B0%D0%BC%D0%BE%D1%87%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Glamo%C4%8D_Fortress",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Glamo%C4%8Dka_tvr%C4%91ava",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3396154",
+    "lat": 44.737,
+    "lon": 18.088,
+    "srLabel": "Добојска тврђава",
+    "localLabel": "Dobojska tvrđava",
+    "enLabel": "Fortress of Doboj",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B8_%D0%B3%D1%80%D0%B0%D0%B4_%D0%94%D0%BE%D0%B1%D0%BE%D1%98",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fortress_of_Doboj",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Dobojska_tvr%C4%91ava",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q31082487",
+    "lat": 44.599444444,
+    "lon": 19.024166666,
+    "srLabel": "Стари град Теочак",
+    "localLabel": "Tvrđava Teočak",
+    "enLabel": "Teočak Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B8_%D0%B3%D1%80%D0%B0%D0%B4_%D0%A2%D0%B5%D0%BE%D1%87%D0%B0%D0%BA",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Teo%C4%8Dak_Fortress",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Tvr%C4%91ava_Teo%C4%8Dak",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21720927",
+    "lat": 44.5375,
+    "lon": 16.785833333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q108919886",
+    "lat": 43.093401,
+    "lon": 18.4889,
+    "srLabel": "Стари град Кључ",
+    "localLabel": "Ključ (stari grad)",
+    "enLabel": "Ključ Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B8_%D0%B3%D1%80%D0%B0%D0%B4_%D0%9A%D1%99%D1%83%D1%87_(%D0%93%D0%B0%D1%86%D0%BA%D0%BE)",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Klju%C4%8D_Castle_(Gacko)",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Klju%C4%8D_(stari_grad)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q20723412",
+    "lat": 44.9760633,
+    "lon": 16.8457583,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fortress of Kozarac",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q18217435",
+    "lat": 44.3697,
+    "lon": 19.0903,
+    "srLabel": "Зворничка тврђава",
+    "localLabel": "Stari grad Zvornik",
+    "enLabel": "Zvornik Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%97%D0%B2%D0%BE%D1%80%D0%BD%D0%B8%D1%87%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Zvornik_Fortress",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Stari_grad_Zvornik",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12643835",
+    "lat": 44.229991,
+    "lon": 17.67106,
+    "srLabel": null,
+    "localLabel": "Travnička tvrđava",
+    "enLabel": "Travnik Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Travnik_Castle",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Travni%C4%8Dka_tvr%C4%91ava",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21726281",
+    "lat": 44.99549,
+    "lon": 15.92054,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Radetina Kula",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q25554982",
+    "lat": 44.53764,
+    "lon": 16.78589,
+    "srLabel": null,
+    "localLabel": "Ključ na Sani",
+    "enLabel": "Fortress of Ključ",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Klju%C4%8D_Castle_(Klju%C4%8D)",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Klju%C4%8D_na_Sani",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q7943148",
+    "lat": 45.162479,
+    "lon": 15.95393,
+    "srLabel": null,
+    "localLabel": "Vrnogračka tvrđava",
+    "enLabel": "Vrnograč Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Vrnogra%C4%8D_Castle",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Vrnogra%C4%8Dka_tvr%C4%91ava",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21729345",
+    "lat": 44.0275,
+    "lon": 16.82444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3403139",
+    "lat": 44.877688858,
+    "lon": 18.425794357,
+    "srLabel": null,
+    "localLabel": "Gradačačka tvrđava",
+    "enLabel": "Gradačac Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Grada%C4%8Dac_Castle",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Grada%C4%8Da%C4%8Dka_tvr%C4%91ava",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q4923842",
+    "lat": 43.25997222,
+    "lon": 17.90233333,
+    "srLabel": "Стари град Благај",
+    "localLabel": "Stari grad Blagaj",
+    "enLabel": "Blagaj Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D1%80%D0%B8_%D0%B3%D1%80%D0%B0%D0%B4_%D0%91%D0%BB%D0%B0%D0%B3%D0%B0%D1%98",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Blagaj_Fortress",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Stari_grad_Blagaj",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3407103",
+    "lat": 45.048,
+    "lon": 16.031,
+    "srLabel": null,
+    "localLabel": "Bužimska tvrđava",
+    "enLabel": "Bužim Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bu%C5%BEim_Fort",
+    "localWikiUrl": "https://bs.wikipedia.org/wiki/Bu%C5%BEimska_tvr%C4%91ava",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q19406972",
+    "lat": 43.19,
+    "lon": 17.5579,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fortress of Ljubuški",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  }
+]

@@ -1,0 +1,3539 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.238828,
+          58.493347
+        ]
+      },
+      "properties": {
+        "opis": "Varnja",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/31502078",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.455122,
+          59.044504
+        ]
+      },
+      "properties": {
+        "opis": "Varbola",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://et.wikipedia.org/wiki/Varbola",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.032606,
+          58.657765
+        ]
+      },
+      "properties": {
+        "opis": "Vändra",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/262199847",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.749755,
+          58.429575
+        ]
+      },
+      "properties": {
+        "opis": "Varbla",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/267393320",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.588725,
+          59.112596
+        ]
+      },
+      "properties": {
+        "opis": "Vargamäe",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/270047231",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.63326,
+          57.958397
+        ]
+      },
+      "properties": {
+        "opis": "Värska",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://et.wikipedia.org/wiki/V%C3%A4rska",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.971946,
+          58.756288
+        ]
+      },
+      "properties": {
+        "opis": "Луги",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3%D0%B8_(%D0%93%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.897864,
+          58.181964
+        ]
+      },
+      "properties": {
+        "opis": "Sigaste",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/430001012",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.912561,
+          58.029981
+        ]
+      },
+      "properties": {
+        "opis": "Varbuse",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/457324217",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.95012,
+          57.767228
+        ]
+      },
+      "properties": {
+        "opis": "Lugaži",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/471562107",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.891372,
+          58.510021
+        ]
+      },
+      "properties": {
+        "opis": "Vara",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/560235390",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.042763,
+          59.374449
+        ]
+      },
+      "properties": {
+        "opis": "Lüganuse",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/659837178",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.267748,
+          57.625914
+        ]
+      },
+      "properties": {
+        "opis": "Varšava",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/954708496",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.314961,
+          57.736672
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/959807388",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.196314,
+          57.501891
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1072791859",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.444501,
+          57.636394
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1073830667",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.526843,
+          57.740415
+        ]
+      },
+      "properties": {
+        "opis": "Vārpiņas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1073831906",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1681,
+          57.5371
+        ]
+      },
+      "properties": {
+        "opis": "Луговицы",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3%D0%BE%D0%B2%D0%B8%D1%86%D1%8B_(%D0%9F%D0%B0%D0%BB%D0%BA%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.616846,
+          58.251881
+        ]
+      },
+      "properties": {
+        "opis": "Луг",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3_(%D0%93%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.18009,
+          57.710035
+        ]
+      },
+      "properties": {
+        "opis": "Vārpuļi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1243775963",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.661996,
+          59.338439
+        ]
+      },
+      "properties": {
+        "opis": "Vargamäe",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1299975286",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.574687,
+          59.442861
+        ]
+      },
+      "properties": {
+        "opis": "Sigula",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/1609202549",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.611185,
+          58.328216
+        ]
+      },
+      "properties": {
+        "opis": "Vardja",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1827908708",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.340976,
+          59.469582
+        ]
+      },
+      "properties": {
+        "opis": "Varangu",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1869972503",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.206089,
+          59.314722
+        ]
+      },
+      "properties": {
+        "opis": "Vandu",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1973425388",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.074417,
+          59.436248
+        ]
+      },
+      "properties": {
+        "opis": "Vandjala",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1973425389",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.096206,
+          59.032543
+        ]
+      },
+      "properties": {
+        "opis": "Varangu",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425396",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.651387,
+          58.71191
+        ]
+      },
+      "properties": {
+        "opis": "Varbevere",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425397",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.500061,
+          58.305597
+        ]
+      },
+      "properties": {
+        "opis": "Vardi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425398",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.036526,
+          57.971908
+        ]
+      },
+      "properties": {
+        "opis": "Vardja",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425399",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.211133,
+          59.172571
+        ]
+      },
+      "properties": {
+        "opis": "Vardja",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425400",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.802523,
+          57.874369
+        ]
+      },
+      "properties": {
+        "opis": "Varese",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425401",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.384038,
+          59.111638
+        ]
+      },
+      "properties": {
+        "opis": "Varesmetsa",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425402",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.529329,
+          58.053428
+        ]
+      },
+      "properties": {
+        "opis": "Varesmäe",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425403",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.210442,
+          57.973253
+        ]
+      },
+      "properties": {
+        "opis": "Vareste",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425404",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.798687,
+          59.125906
+        ]
+      },
+      "properties": {
+        "opis": "Variku",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425405",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.902477,
+          59.354786
+        ]
+      },
+      "properties": {
+        "opis": "Varinurme",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425406",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.144151,
+          58.362826
+        ]
+      },
+      "properties": {
+        "opis": "Varkja",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425407",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.532584,
+          58.836554
+        ]
+      },
+      "properties": {
+        "opis": "Varni",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425408",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.060447,
+          58.266375
+        ]
+      },
+      "properties": {
+        "opis": "Varpe",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425409",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.660061,
+          57.642761
+        ]
+      },
+      "properties": {
+        "opis": "Varstu",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://et.wikipedia.org/wiki/Varstu",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.632842,
+          59.415185
+        ]
+      },
+      "properties": {
+        "opis": "Varudi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425411",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.592541,
+          59.422619
+        ]
+      },
+      "properties": {
+        "opis": "Varudi-Altküla",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425412",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.587244,
+          59.406329
+        ]
+      },
+      "properties": {
+        "opis": "Varudi-Vanaküla",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425413",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.099994,
+          59.401793
+        ]
+      },
+      "properties": {
+        "opis": "Varja",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425414",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.339253,
+          58.400119
+        ]
+      },
+      "properties": {
+        "opis": "Vendise",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1973425458",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.358707,
+          57.990413
+        ]
+      },
+      "properties": {
+        "opis": "Vändra",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1973425788",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.984449,
+          58.318206
+        ]
+      },
+      "properties": {
+        "opis": "Värati",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425794",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.941821,
+          58.924856
+        ]
+      },
+      "properties": {
+        "opis": "Värssu",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/1973425796",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.032358,
+          58.225597
+        ]
+      },
+      "properties": {
+        "opis": "Kosova",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "4",
+        "izvor": "https://www.openstreetmap.org/node/1973426693",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.721103,
+          58.810815
+        ]
+      },
+      "properties": {
+        "opis": "Luguse",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/1973428091",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.532728,
+          59.010554
+        ]
+      },
+      "properties": {
+        "opis": "Sigala",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/1973430128",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.26363,
+          57.502039
+        ]
+      },
+      "properties": {
+        "opis": "Kalna Vārnas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073587130",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.897006,
+          57.544594
+        ]
+      },
+      "properties": {
+        "opis": "Luguži",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/2073639615",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.645493,
+          57.690143
+        ]
+      },
+      "properties": {
+        "opis": "Segrumi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/2073724094",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.408576,
+          57.648704
+        ]
+      },
+      "properties": {
+        "opis": "Segrumi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/2073725845",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.485213,
+          57.546642
+        ]
+      },
+      "properties": {
+        "opis": "Varoņvilki",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745776",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.40162,
+          57.534036
+        ]
+      },
+      "properties": {
+        "opis": "Varasi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745800",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.047682,
+          57.85285
+        ]
+      },
+      "properties": {
+        "opis": "Varkaļi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745823",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.193047,
+          57.518264
+        ]
+      },
+      "properties": {
+        "opis": "Varoņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745848",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.681747,
+          57.54004
+        ]
+      },
+      "properties": {
+        "opis": "Varuļi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745857",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.448687,
+          57.820487
+        ]
+      },
+      "properties": {
+        "opis": "Varži",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745887",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.904713,
+          57.518209
+        ]
+      },
+      "properties": {
+        "opis": "Vārbeļi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752226",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.056829,
+          57.836027
+        ]
+      },
+      "properties": {
+        "opis": "Vārnas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752254",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.665994,
+          57.507409
+        ]
+      },
+      "properties": {
+        "opis": "Vārnas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752276",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.951486,
+          57.768866
+        ]
+      },
+      "properties": {
+        "opis": "Vārnas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752277",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.999287,
+          57.524411
+        ]
+      },
+      "properties": {
+        "opis": "Vārnukalni",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752285",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.25981,
+          57.500495
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752387",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.836219,
+          57.531766
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752388",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.780735,
+          57.56988
+        ]
+      },
+      "properties": {
+        "opis": "Tiegažu Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752389",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.076288,
+          57.615169
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752390",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.995147,
+          57.643843
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752391",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.722911,
+          57.707592
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752393",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.59632,
+          57.714586
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752396",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.303165,
+          57.802432
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752397",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.498178,
+          57.847303
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752410",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.124867,
+          57.991963
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752415",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.17459,
+          58.012731
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752420",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.399039,
+          57.647498
+        ]
+      },
+      "properties": {
+        "opis": "Vārpiņas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752489",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.392408,
+          57.702347
+        ]
+      },
+      "properties": {
+        "opis": "Vārpiņas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752494",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.681389,
+          57.780687
+        ]
+      },
+      "properties": {
+        "opis": "Vārpiņas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752498",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.872767,
+          57.542011
+        ]
+      },
+      "properties": {
+        "opis": "Vārtiņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752550",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.202628,
+          57.544209
+        ]
+      },
+      "properties": {
+        "opis": "Vārtiņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752555",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.639225,
+          57.851627
+        ]
+      },
+      "properties": {
+        "opis": "Vārtnieki",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752568",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.936381,
+          57.515633
+        ]
+      },
+      "properties": {
+        "opis": "Vārņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752631",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.909282,
+          57.796703
+        ]
+      },
+      "properties": {
+        "opis": "Vīndedzes",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2073754234",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.391838,
+          57.522577
+        ]
+      },
+      "properties": {
+        "opis": "Vīndedži",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2073754269",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.12873,
+          59.17111
+        ]
+      },
+      "properties": {
+        "opis": "Varessaare",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2216769893",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.458618,
+          58.295749
+        ]
+      },
+      "properties": {
+        "opis": "Variku",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2339026735",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.728412,
+          58.269581
+        ]
+      },
+      "properties": {
+        "opis": "Varbola",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2343367648",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.689025,
+          58.343457
+        ]
+      },
+      "properties": {
+        "opis": "Varika",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2344280194",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.655237,
+          58.346107
+        ]
+      },
+      "properties": {
+        "opis": "Varikmäe",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2344344653",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.788461,
+          57.886493
+        ]
+      },
+      "properties": {
+        "opis": "Variku",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2349167956",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.716591,
+          57.857148
+        ]
+      },
+      "properties": {
+        "opis": "Vareme",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2349288253",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.658127,
+          57.941961
+        ]
+      },
+      "properties": {
+        "opis": "Varahoidla",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2349431330",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.642825,
+          57.941775
+        ]
+      },
+      "properties": {
+        "opis": "Variku",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2349445157",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.670617,
+          57.998726
+        ]
+      },
+      "properties": {
+        "opis": "Variku",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2349567397",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.632807,
+          58.222909
+        ]
+      },
+      "properties": {
+        "opis": "Värvamäe",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2354612371",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.533451,
+          58.488983
+        ]
+      },
+      "properties": {
+        "opis": "Variku",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2354806472",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.598762,
+          57.996784
+        ]
+      },
+      "properties": {
+        "opis": "Varese",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2358202999",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.201097,
+          58.173646
+        ]
+      },
+      "properties": {
+        "opis": "Vändriku",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2361285426",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.664972,
+          57.710514
+        ]
+      },
+      "properties": {
+        "opis": "Сигово",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://ru.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B3%D0%BE%D0%B2%D0%BE_(%D0%9F%D0%B5%D1%87%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.990008,
+          57.847821
+        ]
+      },
+      "properties": {
+        "opis": "Варопаново",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BE%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%BE",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.599546,
+          57.60884
+        ]
+      },
+      "properties": {
+        "opis": "Луги-1",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3%D0%B8_1-%D0%B5",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.609241,
+          57.621737
+        ]
+      },
+      "properties": {
+        "opis": "Луги-2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3%D0%B8_2-%D0%B5",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.906195,
+          58.693934
+        ]
+      },
+      "properties": {
+        "opis": "Варваровщина",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3951394200",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.812038,
+          57.793251
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/4896859575",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.00204,
+          57.846475
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/4948915059",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.026005,
+          57.767108
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5193767736",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.485765,
+          57.849309
+        ]
+      },
+      "properties": {
+        "opis": "Segliņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/5205937764",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.389788,
+          57.753647
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5229884494",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.653737,
+          57.882897
+        ]
+      },
+      "properties": {
+        "opis": "Lūgšanu nams",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5230447559",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.243694,
+          57.969229
+        ]
+      },
+      "properties": {
+        "opis": "Varoņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5268021634",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.956828,
+          57.579775
+        ]
+      },
+      "properties": {
+        "opis": "Vārpiņas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5283745652",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.859715,
+          57.536994
+        ]
+      },
+      "properties": {
+        "opis": "Vārpiņas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5284027928",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.520278,
+          57.523466
+        ]
+      },
+      "properties": {
+        "opis": "Vārpiņas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5377512461",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.406651,
+          58.405116
+        ]
+      },
+      "properties": {
+        "opis": "Varblase",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/7616309117",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.262331,
+          58.365745
+        ]
+      },
+      "properties": {
+        "opis": "Värandi-Sepa",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/7687866307",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.529536,
+          58.231403
+        ]
+      },
+      "properties": {
+        "opis": "Värava",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8688702741",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.698915,
+          58.232073
+        ]
+      },
+      "properties": {
+        "opis": "Varjupaiga",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/11170175640",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.683799,
+          58.218428
+        ]
+      },
+      "properties": {
+        "opis": "Varsakabja",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/11295806622",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.741777,
+          58.904342
+        ]
+      },
+      "properties": {
+        "opis": "Värava",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/11497124904",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.780672,
+          58.195375
+        ]
+      },
+      "properties": {
+        "opis": "Variku",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/11534836769",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              26.668481,
+              57.648198
+            ],
+            [
+              26.667782,
+              57.648886
+            ],
+            [
+              26.670061,
+              57.649496
+            ],
+            [
+              26.668481,
+              57.648198
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varstu paisjärv",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://et.wikipedia.org/wiki/Varstu_j%C3%A4rv",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              26.81729,
+              57.825338
+            ],
+            [
+              26.818363,
+              57.825912
+            ],
+            [
+              26.817038,
+              57.825966
+            ],
+            [
+              26.81729,
+              57.825338
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varõsjärv",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://et.wikipedia.org/wiki/Var%C3%B5sj%C3%A4rv",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              26.859905,
+              58.513926
+            ],
+            [
+              26.859312,
+              58.513523
+            ],
+            [
+              26.862662,
+              58.511695
+            ],
+            [
+              26.863332,
+              58.512083
+            ],
+            [
+              26.859905,
+              58.513926
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Vara paisjärv",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/391938410",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.684772,
+              58.414754
+            ],
+            [
+              25.685761,
+              58.414865
+            ],
+            [
+              25.683617,
+              58.415126
+            ],
+            [
+              25.684772,
+              58.414754
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varesemäe tehisjärv",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/596639348",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              21.968072,
+              58.404394
+            ],
+            [
+              21.969998,
+              58.403253
+            ],
+            [
+              21.967749,
+              58.402848
+            ],
+            [
+              21.965558,
+              58.403591
+            ],
+            [
+              21.965131,
+              58.404582
+            ],
+            [
+              21.968072,
+              58.404394
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varesemaa laht",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/1186156558",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.240879,
+              57.762293
+            ],
+            [
+              27.240806,
+              57.76166
+            ],
+            [
+              27.241589,
+              57.76198
+            ],
+            [
+              27.240879,
+              57.762293
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varsangulump",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://et.wikipedia.org/wiki/Varsangulump",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            25.046003,
+            58.868199
+          ],
+          [
+            25.049359,
+            58.862318
+          ],
+          [
+            25.057452,
+            58.857886
+          ],
+          [
+            25.064875,
+            58.849713
+          ],
+          [
+            25.059209,
+            58.843021
+          ],
+          [
+            25.063955,
+            58.841571
+          ],
+          [
+            25.061934,
+            58.836451
+          ],
+          [
+            25.066416,
+            58.833236
+          ],
+          [
+            25.062957,
+            58.826404
+          ],
+          [
+            25.063098,
+            58.820249
+          ],
+          [
+            25.058957,
+            58.813778
+          ],
+          [
+            25.065559,
+            58.806703
+          ],
+          [
+            25.067672,
+            58.79491
+          ],
+          [
+            25.06491,
+            58.790342
+          ],
+          [
+            25.06759,
+            58.788114
+          ],
+          [
+            25.058933,
+            58.775353
+          ],
+          [
+            25.058094,
+            58.7682
+          ],
+          [
+            25.06465,
+            58.767397
+          ],
+          [
+            25.071381,
+            58.758705
+          ],
+          [
+            25.0708,
+            58.752307
+          ],
+          [
+            25.074195,
+            58.751049
+          ],
+          [
+            25.0738,
+            58.7485
+          ],
+          [
+            25.069639,
+            58.742961
+          ],
+          [
+            25.071744,
+            58.742416
+          ],
+          [
+            25.070501,
+            58.740794
+          ],
+          [
+            25.063087,
+            58.738614
+          ],
+          [
+            25.064112,
+            58.736297
+          ],
+          [
+            25.060812,
+            58.733857
+          ],
+          [
+            25.064354,
+            58.729266
+          ],
+          [
+            25.059969,
+            58.721619
+          ],
+          [
+            25.057276,
+            58.721677
+          ],
+          [
+            25.05347,
+            58.717367
+          ],
+          [
+            25.055237,
+            58.715603
+          ],
+          [
+            25.052233,
+            58.715876
+          ],
+          [
+            25.050798,
+            58.71131
+          ],
+          [
+            25.028364,
+            58.70574
+          ],
+          [
+            25.032334,
+            58.702127
+          ],
+          [
+            25.030209,
+            58.698934
+          ],
+          [
+            25.038067,
+            58.691026
+          ],
+          [
+            25.032792,
+            58.688296
+          ],
+          [
+            25.037624,
+            58.683844
+          ],
+          [
+            25.035575,
+            58.679571
+          ],
+          [
+            25.037304,
+            58.678705
+          ],
+          [
+            25.033726,
+            58.675466
+          ],
+          [
+            25.035753,
+            58.672725
+          ],
+          [
+            25.034105,
+            58.668133
+          ],
+          [
+            25.030236,
+            58.665457
+          ],
+          [
+            25.029692,
+            58.655278
+          ],
+          [
+            25.024195,
+            58.65371
+          ],
+          [
+            25.025714,
+            58.652399
+          ],
+          [
+            25.022803,
+            58.650074
+          ],
+          [
+            25.026013,
+            58.647291
+          ],
+          [
+            25.022841,
+            58.642789
+          ],
+          [
+            25.023771,
+            58.638931
+          ],
+          [
+            25.019462,
+            58.638491
+          ],
+          [
+            25.013559,
+            58.630069
+          ],
+          [
+            24.997038,
+            58.633073
+          ],
+          [
+            24.989681,
+            58.631748
+          ],
+          [
+            24.986347,
+            58.628558
+          ],
+          [
+            24.987871,
+            58.627207
+          ],
+          [
+            24.985987,
+            58.624178
+          ],
+          [
+            24.982474,
+            58.622549
+          ],
+          [
+            24.986149,
+            58.620922
+          ],
+          [
+            24.983617,
+            58.617932
+          ],
+          [
+            24.986608,
+            58.615958
+          ],
+          [
+            24.981637,
+            58.615515
+          ],
+          [
+            24.981476,
+            58.612656
+          ],
+          [
+            24.977729,
+            58.612146
+          ],
+          [
+            24.977834,
+            58.609344
+          ],
+          [
+            24.968732,
+            58.608158
+          ],
+          [
+            24.969563,
+            58.606463
+          ],
+          [
+            24.964828,
+            58.600166
+          ],
+          [
+            24.955166,
+            58.591332
+          ],
+          [
+            24.954255,
+            58.583246
+          ],
+          [
+            24.946183,
+            58.578871
+          ],
+          [
+            24.947082,
+            58.567706
+          ],
+          [
+            24.954699,
+            58.564831
+          ],
+          [
+            24.952686,
+            58.564417
+          ],
+          [
+            24.954465,
+            58.561032
+          ],
+          [
+            24.951722,
+            58.556681
+          ],
+          [
+            24.954234,
+            58.552748
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Vändra jõgi",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/24224115",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.525074,
+            59.410869
+          ],
+          [
+            28.511667,
+            59.418165
+          ],
+          [
+            28.494366,
+            59.42024
+          ],
+          [
+            28.483943,
+            59.426976
+          ],
+          [
+            28.456993,
+            59.42881
+          ],
+          [
+            28.430963,
+            59.422632
+          ],
+          [
+            28.42438,
+            59.423538
+          ],
+          [
+            28.40869,
+            59.428649
+          ],
+          [
+            28.398989,
+            59.430059
+          ],
+          [
+            28.391119,
+            59.428901
+          ],
+          [
+            28.378746,
+            59.422204
+          ],
+          [
+            28.372014,
+            59.420592
+          ],
+          [
+            28.365283,
+            59.42029
+          ],
+          [
+            28.353206,
+            59.42301
+          ],
+          [
+            28.346976,
+            59.41933
+          ],
+          [
+            28.336458,
+            59.419724
+          ],
+          [
+            28.314108,
+            59.429558
+          ],
+          [
+            28.307689,
+            59.433963
+          ],
+          [
+            28.305792,
+            59.438064
+          ],
+          [
+            28.308104,
+            59.445217
+          ],
+          [
+            28.306452,
+            59.449927
+          ],
+          [
+            28.283835,
+            59.456694
+          ],
+          [
+            28.269632,
+            59.46403
+          ],
+          [
+            28.259709,
+            59.475143
+          ],
+          [
+            28.253857,
+            59.483847
+          ],
+          [
+            28.249507,
+            59.484828
+          ],
+          [
+            28.239528,
+            59.483039
+          ],
+          [
+            28.235226,
+            59.484658
+          ],
+          [
+            28.234867,
+            59.486856
+          ],
+          [
+            28.238629,
+            59.491137
+          ],
+          [
+            28.250229,
+            59.500872
+          ],
+          [
+            28.249516,
+            59.503383
+          ],
+          [
+            28.246207,
+            59.50464
+          ],
+          [
+            28.244776,
+            59.506888
+          ],
+          [
+            28.253662,
+            59.5118
+          ],
+          [
+            28.259886,
+            59.522563
+          ],
+          [
+            28.259318,
+            59.525451
+          ],
+          [
+            28.251818,
+            59.534257
+          ],
+          [
+            28.246833,
+            59.548601
+          ],
+          [
+            28.236904,
+            59.555405
+          ],
+          [
+            28.222376,
+            59.56056
+          ],
+          [
+            28.199388,
+            59.575838
+          ],
+          [
+            28.197255,
+            59.579753
+          ],
+          [
+            28.197486,
+            59.585467
+          ],
+          [
+            28.200347,
+            59.592044
+          ],
+          [
+            28.199651,
+            59.597524
+          ],
+          [
+            28.190927,
+            59.605671
+          ],
+          [
+            28.184284,
+            59.609209
+          ],
+          [
+            28.176882,
+            59.610886
+          ],
+          [
+            28.152666,
+            59.612726
+          ],
+          [
+            28.141428,
+            59.621179
+          ],
+          [
+            28.143954,
+            59.624953
+          ],
+          [
+            28.167477,
+            59.636271
+          ],
+          [
+            28.214742,
+            59.643244
+          ],
+          [
+            28.238271,
+            59.644562
+          ],
+          [
+            28.251585,
+            59.651175
+          ],
+          [
+            28.282623,
+            59.660112
+          ],
+          [
+            28.30509,
+            59.672455
+          ],
+          [
+            28.31219,
+            59.677701
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Луга",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "9",
+        "izvor": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3%D0%B0_(%D1%80%D0%B5%D0%BA%D0%B0)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.58624,
+            59.051828
+          ],
+          [
+            24.58461,
+            59.04975
+          ],
+          [
+            24.573844,
+            59.047883
+          ],
+          [
+            24.557876,
+            59.049902
+          ],
+          [
+            24.546919,
+            59.05372
+          ],
+          [
+            24.543796,
+            59.056311
+          ],
+          [
+            24.533373,
+            59.057556
+          ],
+          [
+            24.528872,
+            59.060959
+          ],
+          [
+            24.500759,
+            59.059195
+          ],
+          [
+            24.499343,
+            59.055279
+          ],
+          [
+            24.488632,
+            59.049482
+          ],
+          [
+            24.482561,
+            59.05257
+          ],
+          [
+            24.477083,
+            59.052645
+          ],
+          [
+            24.456097,
+            59.044382
+          ],
+          [
+            24.454452,
+            59.042074
+          ],
+          [
+            24.456063,
+            59.039595
+          ],
+          [
+            24.451905,
+            59.037712
+          ],
+          [
+            24.441573,
+            59.037706
+          ],
+          [
+            24.437991,
+            59.040732
+          ],
+          [
+            24.431083,
+            59.040496
+          ],
+          [
+            24.431316,
+            59.041488
+          ],
+          [
+            24.428035,
+            59.042541
+          ],
+          [
+            24.427197,
+            59.044196
+          ],
+          [
+            24.424512,
+            59.044478
+          ],
+          [
+            24.424913,
+            59.045775
+          ],
+          [
+            24.421804,
+            59.046304
+          ],
+          [
+            24.423396,
+            59.04918
+          ],
+          [
+            24.421202,
+            59.05213
+          ],
+          [
+            24.409064,
+            59.051951
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Vardi jõgi",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/243683393",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.597396,
+            58.844266
+          ],
+          [
+            22.592366,
+            58.829911
+          ],
+          [
+            22.601361,
+            58.822722
+          ],
+          [
+            22.60094,
+            58.820593
+          ],
+          [
+            22.61981,
+            58.81457
+          ],
+          [
+            22.637569,
+            58.812819
+          ],
+          [
+            22.649625,
+            58.810234
+          ],
+          [
+            22.672558,
+            58.814513
+          ],
+          [
+            22.698638,
+            58.81412
+          ],
+          [
+            22.709772,
+            58.811902
+          ],
+          [
+            22.717689,
+            58.806348
+          ],
+          [
+            22.717934,
+            58.804841
+          ],
+          [
+            22.721443,
+            58.804543
+          ],
+          [
+            22.727272,
+            58.800713
+          ],
+          [
+            22.733635,
+            58.799696
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Luguse jõgi",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/way/326074722",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            27.643828,
+            57.943879
+          ],
+          [
+            27.6272,
+            57.95174
+          ],
+          [
+            27.626318,
+            57.953239
+          ],
+          [
+            27.628083,
+            57.954222
+          ],
+          [
+            27.628539,
+            57.95741
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Värska",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/484500088",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    }
+  ]
+}

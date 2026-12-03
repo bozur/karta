@@ -1,0 +1,617 @@
+[
+  {
+    "type": "node",
+    "id": 380541235,
+    "lat": 47.4259138,
+    "lon": 26.8977816,
+    "tags": {
+      "access": "yes",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Curtea Domnească",
+      "ruins": "castle",
+      "tourism": "attraction",
+      "wikidata": "Q12726121",
+      "wikipedia": "ro:Curtea Domnească din Hârlău"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1857176408,
+    "lat": 46.1138797,
+    "lon": 25.9652345,
+    "tags": {
+      "access": "yes",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Bálványos",
+      "name:hu": "Bálványosvár",
+      "name:ro": "Cetatea Bálványos",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikidata": "Q852875",
+      "wikipedia": "hu:Bálványosvár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3696002284,
+    "lat": 46.0235798,
+    "lon": 25.4083411,
+    "tags": {
+      "historic": "castle",
+      "name": "Sükösd-Bethlen",
+      "tourism": "attraction",
+      "wikidata": "Q20430181",
+      "wikipedia": "ro:Castelul Sükösd-Bethlen"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4334131622,
+    "lat": 47.0674033,
+    "lon": 27.6554889,
+    "tags": {
+      "historic": "castle",
+      "name": "Nashpa's Crib"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5261072577,
+    "lat": 46.449922,
+    "lon": 25.1438802,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Cetatea Firtos",
+      "name:hu": "Firtos vára",
+      "ruins": "yes",
+      "wikidata": "Q1001656",
+      "wikipedia": "hu:Firtos vár"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10166254909,
+    "lat": 46.316876,
+    "lon": 25.7853436,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Harom Vára",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11459202323,
+    "lat": 46.3727321,
+    "lon": 25.8422677,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name:hu": "Sóvár",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11473223552,
+    "lat": 46.1105506,
+    "lon": 25.3823192,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Cetatea Jimbor",
+      "name:hu": "Székelyzsombori parasztvár",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13233446113,
+    "lat": 46.4697306,
+    "lon": 25.8655104,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13418993308,
+    "lat": 46.2693655,
+    "lon": 25.0123769,
+    "tags": {
+      "historic": "castle",
+      "name": "Ugron Castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13546321154,
+    "lat": 47.81177,
+    "lon": 26.6642713,
+    "tags": {
+      "historic": "castle",
+      "name": "Melik"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13717038927,
+    "lat": 46.1136472,
+    "lon": 25.8477563,
+    "tags": {
+      "historic": "ruins",
+      "name:hu": "Alsó-Sólyomkő vára",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 113550043,
+    "center": {
+      "lat": 47.1808897,
+      "lon": 27.565454
+    },
+    "tags": {
+      "addr:housenumber": "2",
+      "addr:postcode": "700503",
+      "addr:street": "Aleea Ghica Vodă",
+      "historic": "castle",
+      "name": "Palatul Oștirii din Iași",
+      "website": "https://www.bg15mc.ro"
+    }
+  },
+  {
+    "type": "way",
+    "id": 133603949,
+    "center": {
+      "lat": 46.5641897,
+      "lon": 26.9116139
+    },
+    "tags": {
+      "access": "permit",
+      "addr:city": "Bacău",
+      "addr:housenumber": "2",
+      "addr:street": "Calea Mărășești",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "2",
+      "heritage:operator": "lmi",
+      "historic": "castle",
+      "name": "Palatul Administrativ",
+      "name:en": "Administrative Palace of Bacău",
+      "name:ro": "Palatul Administrativ din Bacăului",
+      "ref:RO:lmi": "BC-II-m-A-00773",
+      "wikidata": "Q20432040",
+      "wikipedia": "ro:Palatul Administrativ din Bacău"
+    }
+  },
+  {
+    "type": "way",
+    "id": 173670061,
+    "center": {
+      "lat": 46.5840903,
+      "lon": 25.1886101
+    },
+    "tags": {
+      "alt_name": "Rapsonné vára",
+      "historic": "castle",
+      "name": "Rapsóné vára",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikipedia": "hu:Rapsóné vára"
+    }
+  },
+  {
+    "type": "way",
+    "id": 173929238,
+    "center": {
+      "lat": 47.1572934,
+      "lon": 27.5869164
+    },
+    "tags": {
+      "addr:city": "Iași",
+      "addr:housenumber": "1",
+      "addr:postcode": "700019",
+      "addr:postcode:source": "Date de la Poșta Română, publicate sub Licența pentru Guvernare Deschisă v1.0 la http://date.gov.ro/organization/posta-romana",
+      "addr:street": "Strada Palat",
+      "building:levels": "2",
+      "historic": "castle",
+      "name": "Palatul Culturii",
+      "name:it": "Palazzo della Cultura",
+      "phone": "040232275979",
+      "website": "https://palatulculturii.ro/",
+      "wheelchair": "yes",
+      "wikidata": "Q2522104",
+      "wikipedia": "ro:Palatul Culturii din Iași",
+      "wikipedia:en": "Palace of Culture (Iași)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 209206172,
+    "center": {
+      "lat": 47.1195214,
+      "lon": 27.5967448
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Grecilor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 233236934,
+    "center": {
+      "lat": 47.6448482,
+      "lon": 26.2703121
+    },
+    "tags": {
+      "SIRUTA:code": "146272",
+      "addr:city": "Suceava",
+      "addr:postcode": "720028",
+      "alt_name": "Cetatea Sucevei",
+      "alt_name:en": "Suceava Fortress",
+      "building": "yes",
+      "castle_type": "fortress",
+      "codul_entității_muzeale": "6968507.0",
+      "description:ro": "Ridicata de Petru I Musat (1375 - 1391), atestata documentar la 10/11 februarie 1388;constructii ulterioare din timpul domnitorilor Alexandru cel Bun (1400-1432), stefan cel Mare (1457 - 1504), Vasile Lupu (1634 - 1653).",
+      "historic": "castle",
+      "museum_type": "Site Museum",
+      "name": "Cetatea de Scaun a Sucevei",
+      "name:en": "Princely Court of Suceava",
+      "name:pl": "Zamek w Suczawie",
+      "opening_hours": "Apr-Sep 08:00-20:00; Oct-Mar 09:00-17:00; Mo closed",
+      "phone": "0230/216.439",
+      "start_date": "C14",
+      "website": "https://muzeulbucovinei.ro/mnb/obiective-culturale/cetatea-de-scaun-a-sucevei",
+      "wikidata": "Q4463736",
+      "wikipedia": "ro:Cetatea de Scaun a Sucevei"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240857811,
+    "center": {
+      "lat": 46.0509451,
+      "lon": 26.3128899
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0300",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name": "Angustia",
+      "ruins": "yes",
+      "source": "https://legiregesz.blog.hu/2010/03/11/erdelyi_teluto_1",
+      "start_date": "~0106",
+      "tourism": "attraction",
+      "wikidata": "Q612993",
+      "wikipedia": "ro:Castrul roman Angustia",
+      "wikipedia:de": "Kastell Brețcu",
+      "wikipedia:en": "Angustia (castra)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 250799610,
+    "center": {
+      "lat": 47.1505119,
+      "lon": 27.2372019
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Palatul Sturdza"
+    }
+  },
+  {
+    "type": "way",
+    "id": 264721095,
+    "center": {
+      "lat": 47.2143949,
+      "lon": 26.3434503
+    },
+    "tags": {
+      "addr:city": "Târgu Neamț",
+      "area": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Cetatea Neamțului",
+      "source": "Bing, survey",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 282070083,
+    "center": {
+      "lat": 46.3057012,
+      "lon": 25.2962676
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "end_date": "~0400",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "historic:period": "principate",
+      "name:hu": "Római erőd maradványai",
+      "name:ro": "Castrul roman de la Odorheiu Secuiesc",
+      "start_date": "~0120",
+      "tourism": "attraction",
+      "wikidata": "Q612792",
+      "wikipedia": "ro:Castrul roman de la Odorheiu Secuiesc",
+      "wikipedia:de": "Kastell Odorheiu Secuiesc",
+      "wikipedia:en": "Castra of Odorheiu Secuiesc"
+    }
+  },
+  {
+    "type": "way",
+    "id": 342740062,
+    "center": {
+      "lat": 46.0548742,
+      "lon": 25.0885325
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Zid fortificat",
+      "wikidata": "Q16749640"
+    }
+  },
+  {
+    "type": "way",
+    "id": 544289942,
+    "center": {
+      "lat": 46.2349813,
+      "lon": 25.3914473
+    },
+    "tags": {
+      "addr:city": "Mărtiniș",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Conacul Ugron",
+      "name:hu": "Ugron-kúria",
+      "wikidata": "Q18539193",
+      "wikipedia": "hu:Ugron-kúria (Homoródszentmárton)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 645425195,
+    "center": {
+      "lat": 46.7491901,
+      "lon": 25.5305342
+    },
+    "tags": {
+      "contact:phone": "+40 745 295 925",
+      "historic": "castle",
+      "name": "Castelul Lăzarea",
+      "name:de": "Zitadelle Lázár",
+      "name:en": "Lázár Castle",
+      "name:hu": "Lázár-kastély",
+      "opening_hours": "Tu-Sa 10:00-14:00; Su \"on appointment\"",
+      "tourism": "attraction",
+      "wikidata": "Q6710829"
+    }
+  },
+  {
+    "type": "way",
+    "id": 665367954,
+    "center": {
+      "lat": 46.0813598,
+      "lon": 25.1466285
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 685799074,
+    "center": {
+      "lat": 47.2437065,
+      "lon": 26.845753
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Palatul Ruginoasa"
+    }
+  },
+  {
+    "type": "way",
+    "id": 793420026,
+    "center": {
+      "lat": 46.1196882,
+      "lon": 25.5626669
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castelul Daniel",
+      "wikidata": "Q42890039"
+    }
+  },
+  {
+    "type": "way",
+    "id": 944208201,
+    "center": {
+      "lat": 46.0103633,
+      "lon": 25.5821539
+    },
+    "tags": {
+      "addr:postcode": "525104",
+      "addr:street": "DJ131",
+      "building": "yes",
+      "castle_type": "maison",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castelul Kálnoky",
+      "name:en": "Kálnoky Castle",
+      "name:hu": "Kálnoky Kastély",
+      "opening_hours": "Fr-We 11:00-17:00",
+      "phone": "0743 221 101",
+      "website": "https://muzeulvietiitransilvanene.ro/web/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1064464009,
+    "center": {
+      "lat": 46.0297535,
+      "lon": 26.060482
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "mansion",
+      "historic": "castle",
+      "name": "Conacul Apor",
+      "name:en": "Mansion Apor",
+      "name:hu": "Apor-kúria",
+      "name:ro": "Conacul Apor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1149599965,
+    "center": {
+      "lat": 46.5554002,
+      "lon": 26.1095922
+    },
+    "tags": {
+      "building": "yes",
+      "heritage": "2",
+      "heritage:operator": "lmi",
+      "historic": "fort",
+      "layer": "1",
+      "name": "Cetatea Rákóczi",
+      "name:hu": "Rákóczi-vár (Gyimesbükk)",
+      "ref:RO:lmi": "BC-II-m-B-00830",
+      "ruins": "yes",
+      "start_date": "1780",
+      "wikidata": "Q1615762",
+      "wikipedia": "ro:Cetatea Rákóczi din Ghimeș"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1273073460,
+    "center": {
+      "lat": 46.9972492,
+      "lon": 25.6630059
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1431646399,
+    "center": {
+      "lat": 46.7358353,
+      "lon": 25.658242
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3132264,
+    "center": {
+      "lat": 46.0373462,
+      "lon": 25.2124194
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Cetatea Rupea",
+      "name:en": "Rupea Fortress",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q12723870",
+      "wikipedia": "ro:Cetatea Rupea"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 4438693,
+    "center": {
+      "lat": 46.3557948,
+      "lon": 25.8020956
+    },
+    "tags": {
+      "access": "customers",
+      "building": "yes",
+      "building:architecture": "renaissance",
+      "building:colour": "#96a1a3",
+      "building:levels": "2",
+      "castle_type": "defensive",
+      "height": "15",
+      "heritage": "2",
+      "heritage:operator": "lmi",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castelul Mikó",
+      "name:en": "Mikó Castle",
+      "name:hu": "Mikó-vár",
+      "ref:RO:lmi": "HR-II-a-A-12726",
+      "roof:colour": "#c75d4d",
+      "roof:height": "8",
+      "roof:shape": "hipped",
+      "start_date": "1631",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q614686",
+      "wikipedia": "hu:Mikó-vár"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 7114832,
+    "center": {
+      "lat": 46.3058033,
+      "lon": 25.2962102
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "description:hu": "Amikor Mihai Viteazul havasalföldi vajda Erdélybe betört, a székelyek azzal a feltétellel álltak mellé, hogy visszakapják régi szabadságjogaikat, és az ellenük emelt két várat, a székelyudvarhelyi Székelytámadt várat és a Várhegyen emelt Székelybánja vára",
+      "historic": "castle",
+      "name": "Ruinele cetății Székely Támadt",
+      "name:en": "Ruinele cetății Székely Támadt",
+      "name:hu": "Székely támadt vár",
+      "name:ro": "Ruinele cetății Székely Támadt",
+      "source": "http://udvarhelyszek.eloerdely.ro/epitett-orokseg/var/szekely-tamadt-var",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikipedia": "hu:Székelytámadt vár",
+      "wikipedia:ro": "Ruinele cetății Székely Támadt"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 15570844,
+    "center": {
+      "lat": 46.1228969,
+      "lon": 25.0173851
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "type": "multipolygon"
+    }
+  }
+]
