@@ -4,6 +4,27 @@ $(document).ready(function () {
     const currentYear = new Date().getFullYear();
     $('#current-year').text(currentYear);
 
+    // Mobile PWA Info Modal
+    const $pwaOverlay = $('#pwa-info-overlay');
+    function openPwaModal() {
+        $pwaOverlay.addClass('show');
+    }
+    function closePwaModal() {
+        $pwaOverlay.removeClass('show');
+    }
+    $('#pwa-info-trigger').on('click', openPwaModal);
+    $('#pwa-info-close, #pwa-info-close-btn').on('click', closePwaModal);
+    $pwaOverlay.on('click', function (e) {
+        if (e.target === this) {
+            closePwaModal();
+        }
+    });
+    $(document).on('keydown', function (e) {
+        if (e.key === 'Escape' && $pwaOverlay.hasClass('show')) {
+            closePwaModal();
+        }
+    });
+
     // Cookie Consent
     if (!localStorage.getItem('cookieConsent')) {
         let consentHtml = `
