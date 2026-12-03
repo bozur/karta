@@ -527,6 +527,130 @@
         top: 0;
         white-space: nowrap;
     }
+
+    .podrska-unos-lista {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 8px;
+        text-align: left;
+    }
+
+    .podrska-unos-stavka {
+        background: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-left: 3px solid #f5a615;
+        border-radius: 5px;
+        padding: 8px 10px;
+        font-size: 0.84rem;
+        line-height: 1.5;
+    }
+
+    .podrska-unos-naslov {
+        font-weight: 600;
+        color: #222;
+        margin-bottom: 3px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .podrska-unos-naslov i {
+        color: #d98a00;
+    }
+
+    .podrska-promo-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-top: 6px;
+    }
+
+    .podrska-promo-kartica {
+        background: #ffffff;
+        border: 1px solid #ced4da;
+        border-radius: 5px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: border-color 0.15s;
+    }
+
+    .podrska-promo-kartica:hover {
+        border-color: #f5a615;
+    }
+
+    .podrska-promo-pregled {
+        display: block;
+        width: 100%;
+        height: 82px;
+        background: #eef0f2;
+        overflow: hidden;
+        text-decoration: none;
+    }
+
+    .podrska-promo-pregled img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .podrska-promo-video-ikonica {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.8rem;
+        color: #d98a00;
+    }
+
+    .podrska-promo-telo {
+        padding: 6px 7px;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        flex: 1;
+        justify-content: space-between;
+    }
+
+    .podrska-promo-naslov {
+        font-size: 0.76rem;
+        font-weight: 600;
+        color: #222;
+        line-height: 1.25;
+        word-break: break-word;
+    }
+
+    .podrska-promo-preuzmi {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        font-size: 0.74rem;
+        padding: 3px 6px;
+        border-radius: 4px;
+        border: 1px solid #ced4da;
+        background: #f8f9fa;
+        color: #222;
+        text-decoration: none;
+        transition: border-color 0.15s, background-color 0.15s;
+    }
+
+    .podrska-promo-preuzmi:hover {
+        border-color: #f5a615;
+        background: #fff4dd;
+        color: #000;
+        text-decoration: none;
+    }
+
+    .podrska-promo-prazno {
+        grid-column: 1 / -1;
+        font-size: 0.78rem;
+        color: #666;
+        line-height: 1.45;
+    }
 </style>
 
 
@@ -543,29 +667,44 @@
                 <strong>унос података</strong> <span class="bi bi-arrows-expand ml-2"></span>
             </div>
             <div id="podrska_unos_podataka_sadrzaj" class="collapse" data-parent="#podrska_accordion">
-        <div style="margin-top: 10px; line-height: 1.6;">
-            <p>
-                У дијелу "теме" избором одговарајуће можете да предложите нове ставке као и да унесете примједбе на
-                постојеће.</br>
-                На страни "опште" можете наћи приједлоге за рад на уносу података на основу предложених записа.
-            </p>
-        </div>
-    </div>
-
-    <!-- Унос записа -->
-    <div id="podrska_unos_zapisa" class="mt-2 podrska-header" data-toggle="collapse"
-        data-target="#podrska_unos_zapisa_sadrzaj">
-        <strong>унос записа</strong> <span class="bi bi-arrows-expand ml-2"></span>
-    </div>
-    <div id="podrska_unos_zapisa_sadrzaj" class="collapse" data-parent="#podrska_accordion">
-        <div style="margin-top: 10px; line-height: 1.6;">
-            <p>
-                Можете нас подржати и уносом докумената у дијелу "записи" које би онда препоручили осталим корисницима
-                за унос и обраду. Наравно ту треба бити пажљив и предлагати само оне записе до којих се тешко долази или
-                нису познати као могући извор података.
-            </p>
-        </div>
-    </div>
+                <div style="margin-top: 10px; line-height: 1.55;">
+                    <div class="podrska-unos-lista">
+                        <div class="podrska-unos-stavka">
+                            <div class="podrska-unos-naslov">
+                                <i class="bi bi-layers"></i> 1. Унос ставки (теме)
+                            </div>
+                            У дијелу „теме“, избором одговарајуће теме, можете да предложите нове ставке (тачке, линије
+                            или области) на карти. Сваки нови провјерени унос директно обогаћује карту, а на страни
+                            „опште“ можете пронаћи приједлоге за рад на основу постојећих записа.
+                        </div>
+                        <div class="podrska-unos-stavka">
+                            <div class="podrska-unos-naslov">
+                                <i class="bi bi-calendar3"></i> 2. Унос догађаја
+                            </div>
+                            У дијелу „догађаји“ можете да додајете важне историјске и друге догађаје који објашњавају
+                            контекст, међузависност и размјере приказаних ставки. Додавање догађаја је важан вид
+                            подршке јер повезује просторну и временску слику на карти.
+                        </div>
+                        <div class="podrska-unos-stavka">
+                            <div class="podrska-unos-naslov">
+                                <i class="bi bi-folder"></i> 3. Унос записа
+                            </div>
+                            Можете нас подржати и уносом докумената у дијелу „записи“, који затим служе као поуздани
+                            извори и препорука осталим корисницима за унос и обраду. Наравно, ту треба бити пажљив и
+                            предлагати првенствено оне записе до којих се тешко долази или нису познати као могући
+                            извор података.
+                        </div>
+                        <div class="podrska-unos-stavka">
+                            <div class="podrska-unos-naslov">
+                                <i class="bi bi-chat-dots"></i> 4. Унос мишљења и оцјењивање
+                            </div>
+                            У дијелу „мишљења“, као и директно на појединим ставкама и догађајима, можете уносити
+                            примједбе, допуне и оцјене постојећих података. Свако аргументовано мишљење и указивање на
+                            непрецизност представља драгоцјен вид подршке у одржавању тачности и квалитета садржаја.
+                        </div>
+                    </div>
+                </div>
+            </div>
 
     <!-- Друштвене мреже -->
     <div id="podrska_drustvene_mreze" class="mt-2 podrska-header" data-toggle="collapse"
@@ -575,7 +714,7 @@
     <div id="podrska_drustvene_mreze_sadrzaj" class="collapse" data-parent="#podrska_accordion">
         <div style="margin-top: 10px; line-height: 1.6;">
             <p>
-                Поделите приказе на карти особама којима би то било занимљиво.
+                Поделите са особама које би ово занимало.
             </p>
 
             <div class="podrska-mreze-kartica">
@@ -633,6 +772,15 @@
                         title="Копирај или подели линк">
                         <i class="bi bi-share"></i> Подели
                     </button>
+                </div>
+            </div>
+
+            <div class="podrska-mreze-kartica" id="podrska_promo_blok">
+                <div style="font-weight: 600; font-size: 0.86rem; margin-bottom: 4px;">
+                    Приједлози и идеје за подјелу
+                </div>
+                <div id="podrska_promo_lista" class="podrska-promo-grid">
+                    <div class="podrska-promo-prazno">Учитавање...</div>
                 </div>
             </div>
         </div>

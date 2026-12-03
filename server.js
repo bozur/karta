@@ -6003,6 +6003,48 @@ async function ensurePodrskaTables(pool) {
     podrskaTablesInitialized = true;
 }
 
+// GET /api/podrska/promo-slike - List pre-made promo images/videos from /slike/mreze
+app.get('/api/podrska/promo-slike', async (req, res) => {
+    try {
+        const promoDir = path.join(__dirname, 'slike', 'mreze');
+        if (!fs.existsSync(promoDir)) {
+            return res.json({ success: true, files: [] });
+        }
+
+        const imageExts = new Set(['.png', '.jpg', '.jpeg', '.webp', '.gif']);
+        const videoExts = new Set(['.mp4', '.webm']);
+
+        const entries = await fs.promises.readdir(promoDir, { withFileTypes: true });
+        const files = entries
+            .filter(entry => entry.isFile())
+            .map(entry => entry.name)
+            .filter(name => {
+                const ext = path.extname(name).toLowerCase();
+                return imageExts.has(ext) || videoExts.has(ext);
+            })
+            .sort((a, b) => a.localeCompare(b, 'sr'))
+            .map(name => {
+                const ext = path.extname(name).toLowerCase();
+                const base = path.basename(name, path.extname(name));
+                const cleanTitle = base
+                    .replace(/^\d+[\s_-]+/, '')
+                    .replace(/[_-]+/g, ' ')
+                    .trim() || base;
+                return {
+                    filename: name,
+                    title: cleanTitle,
+                    url: '/slike/mreze/' + encodeURIComponent(name),
+                    isVideo: videoExts.has(ext)
+                };
+            });
+
+        res.json({ success: true, files });
+    } catch (err) {
+        console.error('Error listing promo images:', err);
+        res.status(500).json({ success: false, error: 'Грешка при учитавању припремљених слика.' });
+    }
+});
+
 // GET /api/podrska/uplate - Fetch monthly technical costs and last 12 months of donations
 app.get('/api/podrska/uplate', async (req, res) => {
     try {

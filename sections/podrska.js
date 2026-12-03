@@ -1194,7 +1194,80 @@ async function napraviVideoZaTikTok(dugme) {
     }
 }
 
+function ucitajPromoSlike() {
+    var listaEl = document.getElementById('podrska_promo_lista');
+    if (!listaEl) return;
+
+    fetch('/api/podrska/promo-slike', { cache: 'no-store' })
+        .then(function (resp) {
+            if (!resp.ok) throw new Error('HTTP ' + resp.status);
+            return resp.json();
+        })
+        .then(function (data) {
+            var files = (data && Array.isArray(data.files)) ? data.files : [];
+            listaEl.innerHTML = '';
+
+            if (!files.length) {
+                var prazno = document.createElement('div');
+                prazno.className = 'podrska-promo-prazno';
+                prazno.textContent = 'тренутно празно';
+                listaEl.appendChild(prazno);
+                return;
+            }
+
+            files.forEach(function (file) {
+                var kartica = document.createElement('div');
+                kartica.className = 'podrska-promo-kartica';
+
+                var pregledLink = document.createElement('a');
+                pregledLink.className = 'podrska-promo-pregled';
+                pregledLink.href = file.url;
+                pregledLink.target = '_blank';
+                pregledLink.rel = 'noopener noreferrer';
+                pregledLink.title = 'Отвори у пуној величини';
+
+                if (file.isVideo) {
+                    var vidBox = document.createElement('div');
+                    vidBox.className = 'podrska-promo-video-ikonica';
+                    vidBox.innerHTML = '<i class="bi bi-film"></i>';
+                    pregledLink.appendChild(vidBox);
+                } else {
+                    var img = document.createElement('img');
+                    img.src = file.url;
+                    img.alt = file.title || file.filename;
+                    img.loading = 'lazy';
+                    pregledLink.appendChild(img);
+                }
+
+                var telo = document.createElement('div');
+                telo.className = 'podrska-promo-telo';
+
+                var naslov = document.createElement('div');
+                naslov.className = 'podrska-promo-naslov';
+                naslov.textContent = file.title || file.filename;
+
+                var dlBtn = document.createElement('a');
+                dlBtn.className = 'podrska-promo-preuzmi';
+                dlBtn.href = file.url;
+                dlBtn.setAttribute('download', file.filename);
+                dlBtn.innerHTML = '<i class="bi bi-download"></i> Преузми';
+
+                telo.appendChild(naslov);
+                telo.appendChild(dlBtn);
+
+                kartica.appendChild(pregledLink);
+                kartica.appendChild(telo);
+                listaEl.appendChild(kartica);
+            });
+        })
+        .catch(function (err) {
+            console.warn('Није могуће учитати припремљене слике:', err);
+            listaEl.innerHTML = '<div class="podrska-promo-prazno">Припремљене слике тренутно нису доступне.</div>';
+        });
+}
+
 function pripremiDrustveneMreze() {
+    ucitajPromoSlike();
     var natpisInput = document.getElementById('podrska_mreze_natpis');
     if (natpisInput && !natpisInput.value) {
         var aktivnaTema = dohvatiNazivAktivneTeme();
