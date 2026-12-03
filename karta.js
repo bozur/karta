@@ -117,6 +117,9 @@ $(document).ready(function () {
             if (typeof window.applyUrednikRoleVisibility === 'function') {
                 window.applyUrednikRoleVisibility();
             }
+            if (typeof window.updatePrikaziSveVisibility === 'function') {
+                window.updatePrikaziSveVisibility();
+            }
             if (data.user) {
                 window.currentUserId = data.user.id;
                 window.currentUserProfilePic = data.user.slika_url; // Global storage
@@ -601,6 +604,9 @@ $(document).ready(function () {
                 dataType: 'json',
                 data: { tabela: cleanTabela, id: idpoint },
                 success: function (data) {
+                    if (typeof window.stopTemeViewportRefresh === 'function') {
+                        window.stopTemeViewportRefresh();
+                    }
                     if (typeof window.addedGeoJSON !== 'undefined' && window.addedGeoJSON) {
                         karta.removeLayer(window.addedGeoJSON);
                         window.addedGeoJSON = null;
@@ -608,6 +614,10 @@ $(document).ready(function () {
                     if (typeof window.temeClusterLayer !== 'undefined' && window.temeClusterLayer) {
                         karta.removeLayer(window.temeClusterLayer);
                         window.temeClusterLayer = null;
+                    }
+                    if (typeof window.temeServerClusterLayer !== 'undefined' && window.temeServerClusterLayer) {
+                        karta.removeLayer(window.temeServerClusterLayer);
+                        window.temeServerClusterLayer = null;
                     }
                     if (typeof window.currentDogadjajiMarker !== 'undefined' && window.currentDogadjajiMarker) {
                         karta.removeLayer(window.currentDogadjajiMarker);

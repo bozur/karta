@@ -40,7 +40,7 @@ The teme tab allows users to select a theme/category, then search for map marker
 
 ### Table: `Table_{tema_id}`
 
-**Dynamic tables** for each theme (table_1 through table_6) containing actual map data:
+**Dynamic tables** for each theme (`table_1`, `table_2`, ... — including all newly created themes) containing actual map data:
 
 | Column | Type | Description |
 |--------|------|-------------|
@@ -48,7 +48,13 @@ The teme tab allows users to select a theme/category, then search for map marker
 | vrsta | VARCHAR(2) | Type code |
 | podvrsta | VARCHAR(2) | Subtype code |
 | razred | VARCHAR(2) | Class code |
-| prostorno | TEXT | Spatial data (GeoJSON) |
+| prostorno | TEXT | Spatial data (WKT/legacy geometry) |
+| tacke | TEXT | GeoJSON coordinates array (`[lng, lat]`, etc.) |
+| tacke0 | VARCHAR(4000) | GeoJSON geometry type (`Point`, `LineString`, `Polygon`) |
+| min_lat | DOUBLE PRECISION | Minimum latitude of feature bounding box (auto-populated) |
+| max_lat | DOUBLE PRECISION | Maximum latitude of feature bounding box (auto-populated) |
+| min_lng | DOUBLE PRECISION | Minimum longitude of feature bounding box (auto-populated) |
+| max_lng | DOUBLE PRECISION | Maximum longitude of feature bounding box (auto-populated) |
 | vrijeme0 | TIMESTAMP | Start time |
 | vrijeme1 | TIMESTAMP | End time |
 | opis | VARCHAR(255) | Description |
@@ -59,6 +65,8 @@ The teme tab allows users to select a theme/category, then search for map marker
 | izmjenio_vrijeme | TIMESTAMP | Modification timestamp |
 | zapis | INTEGER | Reference to zapisi |
 | stanje | VARCHAR(2) | Approval status: '0' = pending, '1' = approved |
+
+**Spatial Index:** Partial composite B-tree index `idx_table_{tema_id}_bbox_approved` on `(min_lat, max_lat, min_lng, max_lng) WHERE stanje = '1'`, automatically verified/migrated on startup in `db.js` and created for every new theme.
 
 ---
 
@@ -116,7 +124,16 @@ The teme tab allows users to select a theme/category, then search for map marker
 
 ### Behavior
 - **API:** POST `/api/search`
-- **Result:** GeoJSON FeatureCollection.
+- **Universal Threshold (1,500 items):**
+  - **≤ 1,500 matching items:** Returns all matching items directly as a GeoJSON `FeatureCollection` (`mode: 'features'`, `viewportMode: false`).
+  - **> 1,500 matching items:** Automatically switches to **bbox + server-side grid clustering** (`viewportMode: true`) for speed and anti-scraping protection:
+    - When > 1,500 items fall inside the current visible viewport (`bbox`), the server returns only aggregated cluster markers (`mode: 'clusters'`) with `{ count, lat, lng, south, west, north, east }` — no raw coordinates or item IDs.
+    - Clicking a cluster zooms into its bounding box.
+    - Panning or zooming automatically refreshes the visible viewport (debounced 350ms, aborting stale requests). Once ≤ 1,500 items are in view, individual clickable markers/geometries are returned (`mode: 'features'`).
+- **„Све“ (`#teme_prikazi_sve_checkbox`):**
+  - Located next to „скупи“ (`#gr_cluster_checkbox`) in the Teme tab.
+  - Visible **only** to the owner (all themes) or an editor assigned to the selected theme; unchecked by default.
+  - Strictly verified on the server (`perms.canModerateTema(tabela)`); unauthorized `showAll` requests are ignored.
 - **Icons:** Uses `window.createIcon` to generate theme-specific markers (`ikone/{tema}/{razred}.png`).
 - **Events:** Automatically triggers `searchDogadjajiForTeme(od, do)` to find overlapping events.
 

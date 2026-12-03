@@ -3,7 +3,7 @@ const express = require('express');
 const cors = require('cors');
 const morgan = require('morgan');
 const path = require('path');
-const { poolPromise, sql, pool } = require('./db');
+const { poolPromise, sql, pool, computeBboxFromCoords, computeBboxFromTacke } = require('./db');
 const session = require('express-session');
 const PgSession = require('connect-pg-simple')(session);
 const bcrypt = require('bcryptjs');
@@ -40,7 +40,7 @@ const authLimiter = rateLimit({
 // General API Rate Limiter (Search, etc.) - Tightened to prevent scraping
 const apiLimiter = rateLimit({
     windowMs: 60 * 60 * 1000, // 1 hour
-    max: 200, // 200 requests per hour per IP
+    max: 400, // 400 requests per hour per IP
     message: { error: 'Превише захтјева. Сачекајте мало.' },
     standardHeaders: true,
     legacyHeaders: false,
@@ -49,20 +49,85 @@ const apiLimiter = rateLimit({
 // Dedicated short-window Rate Limiter for map search
 const searchLimiter = rateLimit({
     windowMs: 60 * 1000, // 1 minute
-    max: 15, // 15 searches per minute per IP
+    max: 60, // 60 searches/viewport refreshes per minute per IP
     message: { error: 'Превише претрага у кратком времену. Сачекајте минут.' },
     standardHeaders: true,
     legacyHeaders: false,
 });
 
 // Search safety limits & lightweight in-memory caches
-const SEARCH_MAX_RESULTS = 10000;
+const SEARCH_DIRECT_LIMIT = 1500;
+const SEARCH_SHOW_ALL_LIMIT = 50000;
 const SEARCH_CACHE_TTL_MS = 60 * 1000; // 60 seconds
-const SEARCH_CACHE_MAX_ENTRIES = 50;
+const SEARCH_CACHE_MAX_ENTRIES = 150;
 const THEME_COUNT_CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
 const searchResultsCache = new Map();
 const themeCountCache = new Map();
-const activeSearchesByIp = new Set();
+const activeSearchesByIp = new Map();
+
+function invalidateThemeSearchCaches(temaId) {
+    const key = String(temaId);
+    themeCountCache.delete(key);
+    for (const cacheKey of searchResultsCache.keys()) {
+        if (cacheKey.includes(`"tabela":"${key}"`)) {
+            searchResultsCache.delete(cacheKey);
+        }
+    }
+}
+
+function parseSearchBbox(rawBbox) {
+    if (!rawBbox) return null;
+    let obj = rawBbox;
+    if (typeof rawBbox === 'string') {
+        const trimmed = rawBbox.trim();
+        if (!trimmed) return null;
+        if (trimmed.startsWith('{') || trimmed.startsWith('[')) {
+            try {
+                obj = JSON.parse(trimmed);
+            } catch (e) {
+                return null;
+            }
+        } else {
+            const parts = trimmed.split(',').map(Number);
+            if (parts.length === 4 && parts.every(Number.isFinite)) {
+                obj = { south: parts[0], west: parts[1], north: parts[2], east: parts[3] };
+            } else {
+                return null;
+            }
+        }
+    }
+
+    let south, west, north, east;
+    if (Array.isArray(obj) && obj.length === 4) {
+        [west, south, east, north] = obj.map(Number);
+    } else if (obj && typeof obj === 'object') {
+        south = Number(obj.south);
+        west = Number(obj.west);
+        north = Number(obj.north);
+        east = Number(obj.east);
+    } else {
+        return null;
+    }
+
+    if (![south, west, north, east].every(Number.isFinite)) return null;
+    if (south > north) [south, north] = [north, south];
+
+    south = Math.max(-90, Math.min(90, south));
+    north = Math.max(-90, Math.min(90, north));
+
+    // If viewport spans >= 360 degrees longitude, cover full longitude range
+    if (east - west >= 360) {
+        west = -180;
+        east = 180;
+    } else {
+        // Normalize longitudes to [-180, 180]
+        const normLng = (lng) => ((((lng + 180) % 360) + 360) % 360) - 180;
+        west = normLng(west);
+        east = normLng(east);
+    }
+
+    return { south, west, north, east };
+}
 
 async function getThemeApprovedCount(poolInstance, temaId) {
     const key = String(temaId);
@@ -944,31 +1009,56 @@ app.get('/api/points/:id', async (req, res) => {
     }
 });
 
-// POST /api/search (Replaces back/test5.asp)
+// POST /api/search (Universal bbox + server-side clustering for all table_X)
 app.post('/api/search', async (req, res) => {
     const { tabela, vrsta, podvrsta, razred, prostorno, vremenski, izvor, opis, od, do: doDate } = req.body;
 
     // Basic validation for table name
-    if (!/^\d+$/.test(tabela)) {
+    if (!/^\d+$/.test(String(tabela || ''))) {
         return res.status(400).json({ error: "Invalid table parameter" });
     }
 
     const tableName = `Table_${tabela}`;
     const hasRazred = razred !== undefined && razred !== null && String(razred).trim() !== '';
     const hasVrsta = vrsta !== undefined && vrsta !== null && String(vrsta).trim() !== '';
+    const hasPodvrsta = podvrsta !== undefined && podvrsta !== null && String(podvrsta).trim() !== '';
+    const isIdLookup = req.body.id !== undefined && req.body.id !== null && String(req.body.id).trim() !== '';
 
+    const bbox = isIdLookup ? null : parseSearchBbox(req.body.bbox);
+    const rawZoom = Number(req.body.zoom);
+    const parsedZoom = Number.isFinite(rawZoom) ? Math.max(1, Math.min(20, Math.round(rawZoom))) : null;
+
+    // Role check for showAll ("прикажи све"): only owner or editor for this theme
+    const requestedShowAll = req.body.showAll === true || req.body.showAll === 'true' || req.body.showAll === '1' || req.body.showAll === 1;
+    let allowShowAll = false;
+    if (requestedShowAll && !isIdLookup && req.session && req.session.user && req.session.user.id) {
+        try {
+            const poolForPerms = await poolPromise;
+            const perms = await getUserPermissions(req.session.user.id, poolForPerms);
+            if (perms && !perms.isBlocked && perms.canModerateTema(tabela)) {
+                allowShowAll = true;
+            }
+        } catch (permErr) {
+            console.warn('Could not verify showAll permissions:', permErr.message);
+        }
+    }
+
+    const roundCoord = (v) => Math.round(v * 1000) / 1000;
     const cacheKey = JSON.stringify({
         tabela: String(tabela),
-        id: req.body.id ? String(req.body.id) : '',
+        id: isIdLookup ? String(req.body.id) : '',
         vrsta: hasVrsta ? String(vrsta).trim() : '',
-        podvrsta: podvrsta !== undefined && podvrsta !== null ? String(podvrsta).trim() : '',
+        podvrsta: hasPodvrsta ? String(podvrsta).trim() : '',
         razred: hasRazred ? String(razred).trim() : '',
         prostorno: prostorno || '',
         vremenski: vremenski || '',
         izvor: izvor || '',
         opis: opis || '',
         od: od || '',
-        doDate: doDate || ''
+        doDate: doDate || '',
+        bbox: (!allowShowAll && bbox) ? [roundCoord(bbox.south), roundCoord(bbox.west), roundCoord(bbox.north), roundCoord(bbox.east)] : null,
+        zoom: (!allowShowAll && parsedZoom !== null) ? parsedZoom : null,
+        showAll: allowShowAll
     });
 
     // Serve identical recent search from short-TTL in-memory cache
@@ -978,109 +1068,257 @@ app.post('/api/search', async (req, res) => {
     }
 
     const clientIp = req.ip || req.connection?.remoteAddress || 'unknown';
-    if (activeSearchesByIp.has(clientIp)) {
+    const currentInFlight = activeSearchesByIp.get(clientIp) || 0;
+    if (currentInFlight >= 3) {
         return res.status(429).json({ error: 'Претходна претрага је још у току. Сачекајте тренутак.' });
     }
 
-    activeSearchesByIp.add(clientIp);
+    activeSearchesByIp.set(clientIp, currentInFlight + 1);
     try {
         const pool = await poolPromise;
 
-        // For large themes (> 5000 approved items), require razred or vrsta unless searching by specific id
-        if (!req.body.id && !hasRazred && !hasVrsta) {
-            const approvedCount = await getThemeApprovedCount(pool, tabela);
-            if (approvedCount > SEARCH_MAX_RESULTS) {
-                return res.status(400).json({
-                    error: 'Ова тема има много ставки, укључите разред или врсту ради приказа.'
-                });
-            }
+        // Build base filter conditions & parameter binder
+        const baseConditions = [];
+        const baseParams = [];
+
+        if (isIdLookup) {
+            baseConditions.push("id = @id");
+            baseParams.push(['id', sql.Int, parseInt(req.body.id, 10)]);
         }
-
-        const request = pool.request();
-
-        let query = `SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke FROM ${tableName}`;
-        let conditions = [];
-
-        if (req.body.id) {
-            conditions.push("id = @id");
-            request.input('id', sql.Int, req.body.id);
-        }
-
         if (hasVrsta) {
-            conditions.push("TRIM(vrsta) = @vrsta");
-            request.input('vrsta', sql.NVarChar, String(vrsta).trim());
+            baseConditions.push("TRIM(vrsta) = @vrsta");
+            baseParams.push(['vrsta', sql.NVarChar, String(vrsta).trim()]);
         }
-        if (podvrsta !== undefined && podvrsta !== null && String(podvrsta).trim() !== '') {
-            conditions.push("TRIM(podvrsta) = @podvrsta");
-            request.input('podvrsta', sql.NVarChar, String(podvrsta).trim());
+        if (hasPodvrsta) {
+            baseConditions.push("TRIM(podvrsta) = @podvrsta");
+            baseParams.push(['podvrsta', sql.NVarChar, String(podvrsta).trim()]);
         }
         if (hasRazred) {
-            conditions.push("TRIM(razred) = @razred");
-            request.input('razred', sql.NVarChar, String(razred).trim());
+            baseConditions.push("TRIM(razred) = @razred");
+            baseParams.push(['razred', sql.NVarChar, String(razred).trim()]);
         }
         if (prostorno) {
-            conditions.push("tp LIKE @prostorno");
-            request.input('prostorno', sql.NVarChar, `%${prostorno}%`);
+            baseConditions.push("tp LIKE @prostorno");
+            baseParams.push(['prostorno', sql.NVarChar, `%${prostorno}%`]);
         }
         if (vremenski) {
-            conditions.push("tv LIKE @vremenski");
-            request.input('vremenski', sql.NVarChar, `%${vremenski}%`);
+            baseConditions.push("tv LIKE @vremenski");
+            baseParams.push(['vremenski', sql.NVarChar, `%${vremenski}%`]);
         }
         if (izvor && izvor !== '-1') {
             if (izvor === '1') {
-                conditions.push("(zapis IS NOT NULL OR LEN(ISNULL(izvor,'')) > 20)");
+                baseConditions.push("(zapis IS NOT NULL OR LEN(ISNULL(izvor,'')) > 20)");
             } else {
-                conditions.push("(zapis IS NULL AND LEN(ISNULL(izvor,'')) <= 20)");
+                baseConditions.push("(zapis IS NULL AND LEN(ISNULL(izvor,'')) <= 20)");
             }
         }
         if (opis) {
-            conditions.push("opis LIKE @opis");
-            request.input('opis', sql.NVarChar, `%${opis}%`);
+            baseConditions.push("opis LIKE @opis");
+            baseParams.push(['opis', sql.NVarChar, `%${opis}%`]);
         }
 
-        // Filter to only show objects with stanje '1'
-        conditions.push("stanje = '1'");
+        // Filter to only show approved objects
+        baseConditions.push("stanje = '1'");
 
         if (od) {
-            conditions.push("vrijeme0 >= @od");
+            baseConditions.push("vrijeme0 >= @od");
             const odVal = od.length === 16 ? od + ':00' : od;
-            request.input('od', sql.DateTime2, odVal);
+            baseParams.push(['od', sql.DateTime2, odVal]);
         }
         if (doDate) {
-            conditions.push("vrijeme1 <= @do");
+            baseConditions.push("vrijeme1 <= @do");
             const doVal = doDate.length === 16 ? doDate + ':59' : doDate;
-            request.input('do', sql.DateTime2, doVal);
+            baseParams.push(['do', sql.DateTime2, doVal]);
         }
 
-        if (conditions.length > 0) {
-            query += " WHERE " + conditions.join(" AND ");
-        }
-
-        query += ` LIMIT ${SEARCH_MAX_RESULTS + 1}`;
-
-        const result = await request.query(query);
-        const truncated = result.recordset.length > SEARCH_MAX_RESULTS;
-        const rows = truncated ? result.recordset.slice(0, SEARCH_MAX_RESULTS) : result.recordset;
-
-        const geojson = {
-            type: "FeatureCollection",
-            truncated: truncated,
-            features: rows.map(row => ({
-                type: "Feature",
-                geometry: {
-                    type: row.tacke0,
-                    coordinates: JSON.parse(row.tacke)
-                },
-                properties: {
-                    id: row.id,
-                    v: row.vrsta,
-                    p: row.podvrsta,
-                    r: row.razred,
-                    v0: row.vrijeme0,
-                    v1: row.vrijeme1
-                }
-            }))
+        const bindBaseParams = (reqObj) => {
+            for (const [name, type, val] of baseParams) {
+                reqObj.input(name, type, val);
+            }
+            return reqObj;
         };
+
+        const bindBboxParams = (reqObj, box) => {
+            reqObj.input('south', sql.Float, box.south);
+            reqObj.input('north', sql.Float, box.north);
+            reqObj.input('west', sql.Float, box.west);
+            reqObj.input('east', sql.Float, box.east);
+            return reqObj;
+        };
+
+        const buildBboxCondition = (box) => {
+            if (box.west <= box.east) {
+                return "(min_lat IS NOT NULL AND max_lat >= @south AND min_lat <= @north AND max_lng >= @west AND min_lng <= @east)";
+            }
+            // Antimeridian wrap
+            return "(min_lat IS NOT NULL AND max_lat >= @south AND min_lat <= @north AND (max_lng >= @west OR min_lng <= @east))";
+        };
+
+        const mapRowsToFeatures = (rows) => rows.map(row => ({
+            type: "Feature",
+            geometry: {
+                type: row.tacke0,
+                coordinates: JSON.parse(row.tacke)
+            },
+            properties: {
+                id: row.id,
+                v: row.vrsta,
+                p: row.podvrsta,
+                r: row.razred,
+                v0: row.vrijeme0,
+                v1: row.vrijeme1
+            }
+        }));
+
+        const baseWhere = " WHERE " + baseConditions.join(" AND ");
+        let payload;
+
+        if (isIdLookup || allowShowAll) {
+            const limit = isIdLookup ? 1 : SEARCH_SHOW_ALL_LIMIT;
+            const reqQuery = bindBaseParams(pool.request());
+            const result = await reqQuery.query(
+                `SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke FROM ${tableName}${baseWhere} LIMIT ${limit + 1}`
+            );
+            const truncated = !isIdLookup && result.recordset.length > limit;
+            const rows = truncated ? result.recordset.slice(0, limit) : result.recordset;
+
+            payload = {
+                type: "FeatureCollection",
+                mode: "features",
+                viewportMode: false,
+                showAll: allowShowAll,
+                totalCount: rows.length,
+                bboxCount: rows.length,
+                truncated,
+                features: mapRowsToFeatures(rows)
+            };
+        } else {
+            // Compute totalCount (and overall bounds on initial search without bbox)
+            const totalReq = bindBaseParams(pool.request());
+            const totalSql = bbox
+                ? `SELECT COUNT(*)::int AS cnt FROM ${tableName}${baseWhere}`
+                : `SELECT COUNT(*)::int AS cnt, MIN(min_lat) AS south, MAX(max_lat) AS north, MIN(min_lng) AS west, MAX(max_lng) AS east FROM ${tableName}${baseWhere}`;
+
+            const bboxWhere = bbox ? (baseWhere + " AND " + buildBboxCondition(bbox)) : baseWhere;
+
+            let totalRow;
+            let bboxCount;
+
+            if (bbox) {
+                const bboxCountReq = bindBboxParams(bindBaseParams(pool.request()), bbox);
+                const [totalRes, bboxRes] = await Promise.all([
+                    totalReq.query(totalSql),
+                    bboxCountReq.query(`SELECT COUNT(*)::int AS cnt FROM ${tableName}${bboxWhere}`)
+                ]);
+                totalRow = totalRes.recordset[0] || { cnt: 0 };
+                bboxCount = parseInt(bboxRes.recordset[0]?.cnt, 10) || 0;
+            } else {
+                const totalRes = await totalReq.query(totalSql);
+                totalRow = totalRes.recordset[0] || { cnt: 0 };
+                bboxCount = parseInt(totalRow.cnt, 10) || 0;
+            }
+
+            const totalCount = parseInt(totalRow.cnt, 10) || 0;
+            const overallBounds = (!bbox && totalRow.south !== null && totalRow.south !== undefined && totalRow.north !== null)
+                ? {
+                    south: Number(totalRow.south),
+                    north: Number(totalRow.north),
+                    west: Number(totalRow.west),
+                    east: Number(totalRow.east)
+                }
+                : null;
+
+            const viewportMode = totalCount > SEARCH_DIRECT_LIMIT;
+
+            if (bboxCount === 0) {
+                payload = {
+                    type: "FeatureCollection",
+                    mode: "features",
+                    viewportMode,
+                    totalCount,
+                    bboxCount: 0,
+                    bounds: overallBounds,
+                    truncated: false,
+                    features: []
+                };
+            } else if (bboxCount <= SEARCH_DIRECT_LIMIT) {
+                const featReq = bbox
+                    ? bindBboxParams(bindBaseParams(pool.request()), bbox)
+                    : bindBaseParams(pool.request());
+                const featRes = await featReq.query(
+                    `SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke FROM ${tableName}${bboxWhere} LIMIT ${SEARCH_DIRECT_LIMIT}`
+                );
+                payload = {
+                    type: "FeatureCollection",
+                    mode: "features",
+                    viewportMode,
+                    totalCount,
+                    bboxCount: featRes.recordset.length,
+                    bounds: overallBounds,
+                    truncated: false,
+                    features: mapRowsToFeatures(featRes.recordset)
+                };
+            } else {
+                // > 1500 items in current scope: return server-side grid clusters only (no raw items)
+                let effectiveZoom = parsedZoom;
+                if (effectiveZoom === null) {
+                    if (overallBounds) {
+                        const span = Math.max(
+                            Math.abs(overallBounds.north - overallBounds.south),
+                            Math.abs(overallBounds.east - overallBounds.west),
+                            0.05
+                        );
+                        effectiveZoom = Math.max(2, Math.min(12, Math.floor(Math.log2(360 / span))));
+                    } else {
+                        effectiveZoom = 6;
+                    }
+                }
+                const gridDeg = Math.max(0.002, 360 / Math.pow(2, effectiveZoom) / 6);
+
+                const clusterReq = bbox
+                    ? bindBboxParams(bindBaseParams(pool.request()), bbox)
+                    : bindBaseParams(pool.request());
+                clusterReq.input('gridDeg', sql.Float, gridDeg);
+
+                const clusterWhere = bboxWhere + " AND min_lat IS NOT NULL AND max_lat IS NOT NULL AND min_lng IS NOT NULL AND max_lng IS NOT NULL";
+                const clusterRes = await clusterReq.query(`
+                    SELECT
+                        COUNT(*)::int AS count,
+                        AVG((min_lat + max_lat) / 2.0) AS lat,
+                        AVG((min_lng + max_lng) / 2.0) AS lng,
+                        MIN(min_lat) AS south,
+                        MAX(max_lat) AS north,
+                        MIN(min_lng) AS west,
+                        MAX(max_lng) AS east
+                    FROM ${tableName}${clusterWhere}
+                    GROUP BY
+                        FLOOR(((min_lat + max_lat) / 2.0) / @gridDeg),
+                        FLOOR(((min_lng + max_lng) / 2.0) / @gridDeg)
+                `);
+
+                const clusters = clusterRes.recordset.map(r => ({
+                    count: parseInt(r.count, 10) || 0,
+                    lat: Number(r.lat),
+                    lng: Number(r.lng),
+                    south: Number(r.south),
+                    north: Number(r.north),
+                    west: Number(r.west),
+                    east: Number(r.east)
+                }));
+
+                payload = {
+                    type: "FeatureCollection",
+                    mode: "clusters",
+                    viewportMode: true,
+                    totalCount,
+                    bboxCount,
+                    bounds: overallBounds,
+                    truncated: false,
+                    features: [],
+                    clusters
+                };
+            }
+        }
 
         // Store in short-TTL LRU-like cache
         if (searchResultsCache.size >= SEARCH_CACHE_MAX_ENTRIES) {
@@ -1089,16 +1327,21 @@ app.post('/api/search', async (req, res) => {
         }
         searchResultsCache.set(cacheKey, {
             expiresAt: Date.now() + SEARCH_CACHE_TTL_MS,
-            payload: geojson
+            payload
         });
 
-        res.json(geojson);
+        res.json(payload);
 
     } catch (err) {
         console.error(err);
         res.status(500).send(err.message);
     } finally {
-        activeSearchesByIp.delete(clientIp);
+        const remaining = (activeSearchesByIp.get(clientIp) || 1) - 1;
+        if (remaining <= 0) {
+            activeSearchesByIp.delete(clientIp);
+        } else {
+            activeSearchesByIp.set(clientIp, remaining);
+        }
     }
 });
 
@@ -1728,13 +1971,8 @@ app.get('/api/v2/theme-options/:tema_id', async (req, res) => {
             }
         });
 
-        let requiresCriteria = false;
-        try {
-            const approvedCount = await getThemeApprovedCount(pool, tema_id);
-            requiresCriteria = approvedCount > SEARCH_MAX_RESULTS;
-        } catch (countErr) {
-            console.warn(`Could not count rows for Table_${tema_id}:`, countErr.message);
-        }
+        // Large themes now use universal bbox + server-side clustering, so extra criteria are no longer required
+        const requiresCriteria = false;
 
         console.log(`Theme options fetched for tema_id ${tema_id}:`, options);
         res.json({ options, requiresCriteria });
@@ -1859,20 +2097,28 @@ app.post('/api/teme/insert', async (req, res) => {
             request.input('zapis', sql.Int, row.zapis ? parseInt(row.zapis) : null);
             // stanje defaults to '0'
 
+            const bbox = computeBboxFromCoords(coords);
+
             request.input('stanje', sql.NVarChar, stanje);
             request.input('odobrio', sql.Int, mozeUcitati ? userId : null);
             request.input('tacke', sql.NVarChar, JSON.stringify(coords));
             request.input('tacke0', sql.NVarChar, type === 'POINT' ? 'Point' : (type === 'LINESTRING' ? 'LineString' : 'Polygon'));
+            request.input('min_lat', sql.Float, bbox ? bbox.min_lat : null);
+            request.input('max_lat', sql.Float, bbox ? bbox.max_lat : null);
+            request.input('min_lng', sql.Float, bbox ? bbox.min_lng : null);
+            request.input('max_lng', sql.Float, bbox ? bbox.max_lng : null);
 
             // Note: We use query with specific parameter for WKT injection
             const query = `
                 INSERT INTO ${tableName} 
-                (vrsta, podvrsta, razred, prostorno, tp, vrijeme0, vrijeme1, tv, opis, izvor, dodao, dodao_vrijeme, odobrio, odobrio_vrijeme, zapis, stanje, tacke, tacke0)
+                (vrsta, podvrsta, razred, prostorno, tp, vrijeme0, vrijeme1, tv, opis, izvor, dodao, dodao_vrijeme, odobrio, odobrio_vrijeme, zapis, stanje, tacke, tacke0, min_lat, max_lat, min_lng, max_lng)
                 VALUES 
-                (@vrsta, @podvrsta, @razred, ST_GeomFromText('${wkt}', 4326), @tp, @vrijeme0, @vrijeme1, @tv, @opis, @izvor, @dodao, GETUTCDATE(), @odobrio, ${mozeUcitati ? 'GETUTCDATE()' : 'NULL'}, @zapis, @stanje, @tacke, @tacke0)
+                (@vrsta, @podvrsta, @razred, ST_GeomFromText('${wkt}', 4326), @tp, @vrijeme0, @vrijeme1, @tv, @opis, @izvor, @dodao, GETUTCDATE(), @odobrio, ${mozeUcitati ? 'GETUTCDATE()' : 'NULL'}, @zapis, @stanje, @tacke, @tacke0, @min_lat, @max_lat, @min_lng, @max_lng)
             `;
             await request.query(query);
         }
+
+        invalidateThemeSearchCaches(temaId);
 
         // Update user counter for stavki
         await pool.request()
@@ -1919,7 +2165,30 @@ app.put('/api/urednik/stavke/:tabela/:id', async (req, res) => {
         if (v0 && v0.length === 16) v0 += ':00';
         if (v1 && v1.length === 16) v1 += ':00';
 
-        await pool.request()
+        // Recompute bbox if geometry/tacke is updated or if existing bbox is NULL
+        let updatedTacke = null;
+        let updatedTacke0 = null;
+        let bbox = null;
+
+        if (req.body.geometry && req.body.geometry.coordinates) {
+            const gType = String(req.body.geometry.type || 'Point').toUpperCase();
+            updatedTacke0 = gType === 'POINT' ? 'Point' : (gType === 'LINESTRING' ? 'LineString' : 'Polygon');
+            updatedTacke = JSON.stringify(req.body.geometry.coordinates);
+            bbox = computeBboxFromCoords(req.body.geometry.coordinates);
+        } else if (req.body.tacke) {
+            updatedTacke = typeof req.body.tacke === 'string' ? req.body.tacke : JSON.stringify(req.body.tacke);
+            updatedTacke0 = req.body.tacke0 || null;
+            bbox = computeBboxFromTacke(updatedTacke);
+        } else {
+            const existingRow = await pool.request()
+                .input('id', sql.Int, id)
+                .query(`SELECT tacke, min_lat FROM ${tableName} WHERE ID = @id`);
+            if (existingRow.recordset.length > 0 && existingRow.recordset[0].min_lat === null && existingRow.recordset[0].tacke) {
+                bbox = computeBboxFromTacke(existingRow.recordset[0].tacke);
+            }
+        }
+
+        const updateReq = pool.request()
             .input('vrsta', sql.NVarChar, vrsta || null)
             .input('podvrsta', sql.NVarChar, podvrsta || null)
             .input('razred', sql.NVarChar, razred || null)
@@ -1931,15 +2200,35 @@ app.put('/api/urednik/stavke/:tabela/:id', async (req, res) => {
             .input('izvor', sql.NVarChar, izvor || null)
             .input('zapis', sql.Int, zapis ? parseInt(zapis) : null)
             .input('userId', sql.Int, userId)
-            .input('id', sql.Int, id)
-            .query(`
+            .input('id', sql.Int, id);
+
+        let extraSet = '';
+        if (updatedTacke !== null) {
+            updateReq.input('tacke', sql.NVarChar, updatedTacke);
+            extraSet += ', tacke = @tacke';
+            if (updatedTacke0) {
+                updateReq.input('tacke0', sql.NVarChar, updatedTacke0);
+                extraSet += ', tacke0 = @tacke0';
+            }
+        }
+        if (bbox) {
+            updateReq.input('min_lat', sql.Float, bbox.min_lat);
+            updateReq.input('max_lat', sql.Float, bbox.max_lat);
+            updateReq.input('min_lng', sql.Float, bbox.min_lng);
+            updateReq.input('max_lng', sql.Float, bbox.max_lng);
+            extraSet += ', min_lat = @min_lat, max_lat = @max_lat, min_lng = @min_lng, max_lng = @max_lng';
+        }
+
+        await updateReq.query(`
                 UPDATE ${tableName}
                 SET vrsta = @vrsta, podvrsta = @podvrsta, razred = @razred,
                     tp = @tp, vrijeme0 = @v0, vrijeme1 = @v1, tv = @tv,
                     opis = @opis, izvor = @izvor, zapis = @zapis,
-                    izmjenio = @userId, izmjenio_vrijeme = GETUTCDATE()
+                    izmjenio = @userId, izmjenio_vrijeme = GETUTCDATE()${extraSet}
                 WHERE ID = @id
             `);
+
+        invalidateThemeSearchCaches(tabela);
 
         res.json({ success: true, message: 'Подаци успјешно измијењени' });
     } catch (err) {
@@ -1970,6 +2259,8 @@ app.delete('/api/urednik/stavke/:tabela/:id', async (req, res) => {
         await pool.request()
             .input('id', sql.Int, id)
             .query(`DELETE FROM ${tableName} WHERE ID = @id`);
+
+        invalidateThemeSearchCaches(tabela);
 
         res.json({ success: true, message: 'Податак успјешно обрисан' });
     } catch (err) {
@@ -4132,6 +4423,10 @@ app.post('/api/v2/urednik/stavke/process', async (req, res) => {
             deletedCount = result.rowsAffected[0];
         }
 
+        if (approvedCount > 0 || deletedCount > 0) {
+            invalidateThemeSearchCaches(tema_id);
+        }
+
         res.json({ success: true, approved: approvedCount, deleted: deletedCount });
 
     } catch (err) {
@@ -5515,7 +5810,7 @@ app.post('/api/urednik/teme', async (req, res) => {
 
         const newId = insertRes.recordset[0].id;
 
-        // Create theme table with 100% identical schema to table_1..table_6
+        // Create theme table with identical schema to existing table_X tables (including bbox columns & index)
         await new sql.Request(transaction).query(`
             CREATE TABLE "table_${newId}" (
                 "id" SERIAL PRIMARY KEY,
@@ -5539,8 +5834,17 @@ app.post('/api/urednik/teme', async (req, res) => {
                 "zapis" INTEGER,
                 "stanje" VARCHAR(2),
                 "izmjenio" INTEGER,
-                "izmjenio_vrijeme" TIMESTAMP WITH TIME ZONE
+                "izmjenio_vrijeme" TIMESTAMP WITH TIME ZONE,
+                "min_lat" DOUBLE PRECISION,
+                "max_lat" DOUBLE PRECISION,
+                "min_lng" DOUBLE PRECISION,
+                "max_lng" DOUBLE PRECISION
             )
+        `);
+        await new sql.Request(transaction).query(`
+            CREATE INDEX IF NOT EXISTS "idx_table_${newId}_bbox_approved"
+                ON "table_${newId}" (min_lat, max_lat, min_lng, max_lng)
+                WHERE stanje = '1'
         `);
 
         const insertOptions = async (tip, list) => {

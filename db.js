@@ -52,6 +52,7 @@ const sql = {
     VarChar: 'varchar',
     Text: 'text',
     Bit: 'boolean',
+    Float: 'float8',
 
     Transaction: class {
         constructor(poolWrapper) {
@@ -124,6 +125,135 @@ const sql = {
 };
 
 const delay = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
+// Recursively compute bounding box { min_lat, max_lat, min_lng, max_lng } from GeoJSON coordinates ([lng, lat])
+function computeBboxFromCoords(coords) {
+    let minLat = Infinity;
+    let maxLat = -Infinity;
+    let minLng = Infinity;
+    let maxLng = -Infinity;
+
+    function visit(node) {
+        if (!Array.isArray(node) || node.length === 0) return;
+        if (typeof node[0] === 'number' && typeof node[1] === 'number') {
+            const lng = node[0];
+            const lat = node[1];
+            if (Number.isFinite(lat) && Number.isFinite(lng)) {
+                if (lat < minLat) minLat = lat;
+                if (lat > maxLat) maxLat = lat;
+                if (lng < minLng) minLng = lng;
+                if (lng > maxLng) maxLng = lng;
+            }
+            return;
+        }
+        for (let i = 0; i < node.length; i++) {
+            visit(node[i]);
+        }
+    }
+
+    visit(coords);
+
+    if (!Number.isFinite(minLat) || !Number.isFinite(maxLat) || !Number.isFinite(minLng) || !Number.isFinite(maxLng)) {
+        return null;
+    }
+
+    return {
+        min_lat: minLat,
+        max_lat: maxLat,
+        min_lng: minLng,
+        max_lng: maxLng
+    };
+}
+
+function computeBboxFromTacke(tacke) {
+    if (!tacke) return null;
+    try {
+        const parsed = typeof tacke === 'string' ? JSON.parse(tacke) : tacke;
+        return computeBboxFromCoords(parsed);
+    } catch (e) {
+        return null;
+    }
+}
+
+async function ensureTableXBboxSchema(client) {
+    const { rows: tables } = await client.query(`
+        SELECT table_name
+        FROM information_schema.tables
+        WHERE table_schema = 'public' AND table_name ~ '^table_[0-9]+$'
+        ORDER BY substring(table_name from '[0-9]+')::int
+    `);
+
+    const BATCH_SIZE = 1000;
+    let totalBackfilled = 0;
+
+    for (const { table_name } of tables) {
+        await client.query(`
+            ALTER TABLE "${table_name}"
+                ADD COLUMN IF NOT EXISTS min_lat DOUBLE PRECISION,
+                ADD COLUMN IF NOT EXISTS max_lat DOUBLE PRECISION,
+                ADD COLUMN IF NOT EXISTS min_lng DOUBLE PRECISION,
+                ADD COLUMN IF NOT EXISTS max_lng DOUBLE PRECISION
+        `);
+
+        // Backfill missing bbox values in batches
+        let lastId = -1;
+        while (true) {
+            const { rows } = await client.query(
+                `SELECT id, tacke FROM "${table_name}"
+                 WHERE id > $1
+                   AND (min_lat IS NULL OR max_lat IS NULL OR min_lng IS NULL OR max_lng IS NULL)
+                   AND tacke IS NOT NULL AND TRIM(tacke) <> ''
+                 ORDER BY id ASC
+                 LIMIT $2`,
+                [lastId, BATCH_SIZE]
+            );
+            if (rows.length === 0) break;
+
+            const ids = [];
+            const minLats = [];
+            const maxLats = [];
+            const minLngs = [];
+            const maxLngs = [];
+
+            for (const row of rows) {
+                lastId = row.id;
+                const bbox = computeBboxFromTacke(row.tacke);
+                if (bbox) {
+                    ids.push(row.id);
+                    minLats.push(bbox.min_lat);
+                    maxLats.push(bbox.max_lat);
+                    minLngs.push(bbox.min_lng);
+                    maxLngs.push(bbox.max_lng);
+                }
+            }
+
+            if (ids.length > 0) {
+                await client.query(
+                    `UPDATE "${table_name}" AS t
+                     SET min_lat = v.min_lat,
+                         max_lat = v.max_lat,
+                         min_lng = v.min_lng,
+                         max_lng = v.max_lng
+                     FROM unnest($1::int[], $2::double precision[], $3::double precision[], $4::double precision[], $5::double precision[])
+                          AS v(id, min_lat, max_lat, min_lng, max_lng)
+                     WHERE t.id = v.id`,
+                    [ids, minLats, maxLats, minLngs, maxLngs]
+                );
+                totalBackfilled += ids.length;
+            }
+
+            if (rows.length < BATCH_SIZE) break;
+        }
+
+        await client.query(`
+            CREATE INDEX IF NOT EXISTS "idx_${table_name}_bbox_approved"
+                ON "${table_name}" (min_lat, max_lat, min_lng, max_lng)
+                WHERE stanje = '1'
+        `);
+    }
+
+    console.log(`✓ table_X bbox columns and indexes verified (${tables.length} tables, ${totalBackfilled} rows backfilled)`);
+}
 
 const poolPromise = (async () => {
     let client;
@@ -269,6 +399,8 @@ const poolPromise = (async () => {
         `);
         console.log('✓ teme columns and sequences verified');
 
+        await ensureTableXBboxSchema(client);
+
         client.release();
 
         // Return a mock pool object that server.js expects
@@ -295,5 +427,7 @@ const poolPromise = (async () => {
 module.exports = {
     sql,
     poolPromise,
-    pool
+    pool,
+    computeBboxFromCoords,
+    computeBboxFromTacke
 };
