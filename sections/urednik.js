@@ -2315,9 +2315,13 @@ function displayPendingStavke(data, temaId, themeName) {
     const pending = data.pending;
     const options = data.options;
 
-    // Date formatting: Backend returns ISO, we want DD.MM.YYYY HH:mm
+    // Date formatting: Backend returns ISO, we want DD.MM.YYYY. [п.н.е.] HH:mm
     const formatDate = (isoStr) => {
         if (!isoStr) return '';
+        if (window.HistoricalDate) {
+            const formatted = window.HistoricalDate.formatForDisplay(isoStr, true);
+            if (formatted) return formatted;
+        }
         const d = new Date(isoStr);
         if (isNaN(d.getTime())) return isoStr;
         return d.getDate().toString().padStart(2, '0') + '.' +
@@ -2994,8 +2998,13 @@ function initUrednikStavkeSearch() {
     // Form submission
     $('#form_pretraga_stavki').on('submit', handleStavkaSearch);
 
-    // Initialize Flatpickr
-    if (typeof flatpickr !== 'undefined') {
+    // Initialize Flatpickr (with BC/AD era support)
+    if (typeof window.initHistoricalFlatpickr === 'function') {
+        window.initHistoricalFlatpickr('.flatpickr-datetime', {
+            locale: typeof window.SerbianCyrillic !== 'undefined' ? window.SerbianCyrillic : "sr",
+            strict: false
+        });
+    } else if (typeof flatpickr !== 'undefined') {
         flatpickr('.flatpickr-datetime', {
             enableTime: true,
             dateFormat: "Y-m-d H:i",
@@ -3028,6 +3037,16 @@ function handleStavkaSearch(e) {
         izvor: $('#stavka_izvor').val(),
         opis: $('#stavka_opis').val()
     };
+
+    $('#stavka_do').css('border-color', '');
+    if (searchData.od && searchData.do && window.HistoricalDate) {
+        const cmp = window.HistoricalDate.compare(searchData.do, searchData.od);
+        if (cmp !== null && cmp < 0) {
+            $('#stavka_do').css('border-color', 'red');
+            $('#stavka_alert_area').text('Вријеме краја мора бити послије почетка!').show();
+            return;
+        }
+    }
 
     const spinner = $('#stavka_search_cekanje');
     spinner.css('visibility', 'visible');
@@ -3155,13 +3174,13 @@ function openStavkaEditForm(id, tabela) {
                     <div class="col-6">
                         <div class="form-group mb-1">
                             <label class="mb-0">Почетак:</label>
-                            <input type="text" class="form-control form-control-sm edit-flatpickr" id="edit_v0" value="${data.vri0 ? data.vri0.replace('T', ' ').substring(0, 16) : ''}">
+                            <input type="text" class="form-control form-control-sm edit-flatpickr" id="edit_v0" value="${formatDateTimeForInput(data.vri0)}">
                         </div>
                     </div>
                     <div class="col-6">
                         <div class="form-group mb-1">
                             <label class="mb-0">Крај:</label>
-                            <input type="text" class="form-control form-control-sm edit-flatpickr" id="edit_v1" value="${data.vri1 ? data.vri1.replace('T', ' ').substring(0, 16) : ''}">
+                            <input type="text" class="form-control form-control-sm edit-flatpickr" id="edit_v1" value="${formatDateTimeForInput(data.vri1)}">
                         </div>
                     </div>
                 </div>
@@ -3195,32 +3214,21 @@ function openStavkaEditForm(id, tabela) {
 
         $('#sidebar').html(html);
 
-        if (typeof flatpickr !== 'undefined') {
+        if (typeof window.initHistoricalFlatpickr === 'function') {
+            window.initHistoricalFlatpickr('.edit-flatpickr', {
+                locale: typeof window.SerbianCyrillic !== 'undefined' ? window.SerbianCyrillic : "sr",
+                strict: true,
+                validateOnBlur: true
+            });
+        } else if (typeof flatpickr !== 'undefined') {
             const fpConfig = {
                 enableTime: true,
                 dateFormat: "Y-m-d H:i",
                 locale: "sr",
                 time_24hr: true,
-                allowInput: true,
-                parseDate: (dateStr) => {
-                    const regex = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/;
-                    if (!regex.test(dateStr)) return null;
-                    const d = new Date(dateStr.replace(' ', 'T'));
-                    return isNaN(d.getTime()) ? null : d;
-                }
+                allowInput: true
             };
             flatpickr('.edit-flatpickr', fpConfig);
-
-            // Add visual alarm on blur
-            $('.edit-flatpickr').on('blur', function () {
-                const val = $(this).val();
-                const regex = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/;
-                if (val && !regex.test(val)) {
-                    $(this).css('border-color', 'red');
-                } else {
-                    $(this).css('border-color', '');
-                }
-            });
         }
 
         // Initialize comments
@@ -3373,6 +3381,16 @@ function updateStavka(id, tabela) {
     };
     if ($('#edit_broj').length > 0) {
         data.broj = parseInt($('#edit_broj').val(), 10) || 1;
+    }
+
+    $('#edit_v1').css('border-color', '');
+    if (data.vrijeme0 && data.vrijeme1 && window.HistoricalDate) {
+        const cmp = window.HistoricalDate.compare(data.vrijeme1, data.vrijeme0);
+        if (cmp !== null && cmp < 0) {
+            $('#edit_v1').css('border-color', 'red');
+            $('#edit_stavka_msg').css('color', 'red').text('Вријеме краја мора бити послије почетка!');
+            return;
+        }
     }
 
     $('#edit_stavka_msg').css('color', 'orange').text('Чувам...');
@@ -3579,6 +3597,10 @@ function escapeUrednikHtml(text) {
 
 function formatDateTimeForInput(dateVal) {
     if (!dateVal) return '';
+    if (window.HistoricalDate) {
+        const formatted = window.HistoricalDate.formatForInput(dateVal);
+        if (formatted) return formatted;
+    }
     const d = new Date(dateVal);
     if (isNaN(d.getTime())) {
         return String(dateVal).replace('T', ' ').substring(0, 16);
@@ -3625,7 +3647,13 @@ function initUrednikDogadjajiSearch() {
         }
     });
 
-    if (typeof flatpickr !== 'undefined') {
+    if (typeof window.initHistoricalFlatpickr === 'function') {
+        window.initHistoricalFlatpickr('.ud-dogadjaj-flatpickr', {
+            locale: typeof window.SerbianCyrillic !== 'undefined' ? window.SerbianCyrillic : 'sr',
+            strict: false,
+            validateOnBlur: true
+        });
+    } else if (typeof flatpickr !== 'undefined') {
         flatpickr('.ud-dogadjaj-flatpickr', {
             enableTime: true,
             dateFormat: 'Y-m-d H:i',
@@ -3655,6 +3683,16 @@ function handleUrednikDogadjajiSearch(e) {
     const alertArea = $('#ud_dogadjaj_alert_area');
     const resultsDiv = $('#ud_dogadjaj_search_results');
     const detailPanel = $('#ud_dogadjaj_detail_panel');
+
+    $('#ud_dogadjaj_do').css('border-color', '');
+    if (searchData.pocetak && searchData.kraj && window.HistoricalDate) {
+        const cmp = window.HistoricalDate.compare(searchData.kraj, searchData.pocetak);
+        if (cmp !== null && cmp < 0) {
+            $('#ud_dogadjaj_do').css('border-color', 'red');
+            alertArea.css('color', 'red').text('Вријеме краја мора бити послије почетка!').show();
+            return;
+        }
+    }
 
     spinner.css('visibility', 'visible');
     alertArea.hide().text('');
@@ -3814,6 +3852,16 @@ async function updateUrednikDogadjaj() {
         koordinate: $('#ud_edit_dogadjaj_koordinate').val(),
         stanje: $('#ud_edit_dogadjaj_stanje').val()
     };
+
+    $('#ud_edit_dogadjaj_kraj').css('border-color', '');
+    if (payload.pocetak && payload.kraj && window.HistoricalDate) {
+        const cmp = window.HistoricalDate.compare(payload.kraj, payload.pocetak);
+        if (cmp !== null && cmp < 0) {
+            $('#ud_edit_dogadjaj_kraj').css('border-color', 'red');
+            msgDiv.css('color', 'red').text('Вријеме краја мора бити послије почетка!');
+            return;
+        }
+    }
 
     msgDiv.css('color', 'orange').text('Чувам...');
 

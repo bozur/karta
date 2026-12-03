@@ -63,6 +63,100 @@ const SEARCH_CACHE_MAX_ENTRIES = 150;
 const THEME_COUNT_CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
 const searchResultsCache = new Map();
 const themeCountCache = new Map();
+
+/**
+ * Normalize a historical date/time input string for PostgreSQL TIMESTAMP WITH TIME ZONE.
+ * Supports:
+ *   - AD: "YYYY-MM-DD HH:mm[:ss]" (or 1-4 digit year, optional "н.е." / "AD") -> "YYYY-MM-DD HH:mm:ss"
+ *   - BC: "YYYY-MM-DD HH:mm[:ss] п.н.е." / "BC" / "p.n.e." or "-YYYY-MM-DD HH:mm[:ss]" -> "YYYY-MM-DD HH:mm:ss BC"
+ *   - Already-valid Date or ISO string -> returned cleanly
+ * Returns null if empty/null; throws Error if invalid year 0 or out of PostgreSQL BC range (> 4713 BC).
+ */
+function normalizeHistoricalTimestamp(rawVal, isEndOfMinute = false) {
+    if (rawVal === null || rawVal === undefined) return null;
+    if (rawVal instanceof Date) {
+        return isNaN(rawVal.getTime()) ? null : rawVal;
+    }
+    const str = String(rawVal).trim();
+    if (!str) return null;
+
+    // Match optional '-', 1-4 digit year, month, day, optional time, optional era suffix
+    const m = str.match(
+        /^(-)?(\d{1,4})-(\d{1,2})-(\d{1,2})(?:[ T](\d{1,2}):(\d{2})(?::(\d{2}))?)?(?:\s*(п\.?\s*н\.?\s*е\.?|пне|p\.?\s*n\.?\s*e\.?|pne|bc|bce|н\.?\s*е\.?|не|n\.?\s*e\.?|ne|ad|ce))?$/i
+    );
+    if (!m) {
+        // Fallback: if caller passed an ISO string or already-formatted PG timestamp, return as-is
+        return str;
+    }
+
+    const hasMinus = Boolean(m[1]);
+    const yearNum = parseInt(m[2], 10);
+    const month = String(parseInt(m[3], 10)).padStart(2, '0');
+    const day = String(parseInt(m[4], 10)).padStart(2, '0');
+    const hour = m[5] !== undefined ? String(parseInt(m[5], 10)).padStart(2, '0') : (isEndOfMinute ? '23' : '00');
+    const minute = m[6] !== undefined ? String(parseInt(m[6], 10)).padStart(2, '0') : (isEndOfMinute ? '59' : '00');
+    const second = m[7] !== undefined ? String(parseInt(m[7], 10)).padStart(2, '0') : (isEndOfMinute ? '59' : '00');
+    const eraToken = m[8] ? m[8].toLowerCase().replace(/\s+/g, '') : '';
+    const isBcToken = /^(п\.?н\.?е\.?|пне|p\.?n\.?e\.?|pne|bc|bce)$/.test(eraToken);
+    const isBC = hasMinus || isBcToken;
+
+    if (yearNum < 1 || (isBC && yearNum > 4713) || (!isBC && yearNum > 9999)) {
+        throw new Error('Неисправна година датума (дозвољено: 4713 п.н.е. – 9999 н.е., без године 0)');
+    }
+
+    const yearPadded = String(yearNum).padStart(4, '0');
+    const base = `${yearPadded}-${month}-${day} ${hour}:${minute}:${second}`;
+    return isBC ? `${base} BC` : base;
+}
+
+/**
+ * Compare two normalized PostgreSQL historical timestamp strings ("YYYY-MM-DD HH:mm:ss[ BC]").
+ * Returns true if endVal is strictly before startVal.
+ */
+function isHistoricalEndBeforeStart(startNormalized, endNormalized) {
+    if (!startNormalized || !endNormalized) return false;
+    const toComparableMs = (val) => {
+        if (val instanceof Date) return isNaN(val.getTime()) ? null : val.getTime();
+        const s = String(val).trim();
+        const m = s.match(/^(\d{4})-(\d{2})-(\d{2})[ T](\d{2}):(\d{2}):(\d{2})(?:\s+(BC))?$/i);
+        if (!m) {
+            const d = new Date(s);
+            return isNaN(d.getTime()) ? null : d.getTime();
+        }
+        const histYear = parseInt(m[1], 10);
+        const isBC = Boolean(m[7]);
+        const jsYear = isBC ? (1 - histYear) : histYear;
+        const d = new Date(Date.UTC(2000, parseInt(m[2], 10) - 1, parseInt(m[3], 10),
+            parseInt(m[4], 10), parseInt(m[5], 10), parseInt(m[6], 10)));
+        d.setUTCFullYear(jsYear);
+        return isNaN(d.getTime()) ? null : d.getTime();
+    };
+    const startMs = toComparableMs(startNormalized);
+    const endMs = toComparableMs(endNormalized);
+    if (startMs === null || endMs === null) return false;
+    return endMs < startMs;
+}
+
+/**
+ * Format a PostgreSQL Date/timestamp into Serbian display string with proper BC ("п.н.е.") handling.
+ * For AD dates, preserves the exact Serbian formatting ("D. M. YYYY. HH:mm:ss").
+ * For BC dates (jsYear <= 0), converts astronomical year to historical year (1 - jsYear) and appends "п.н.е.".
+ */
+function formatHistoricalDateSr(dateVal) {
+    if (!dateVal) return '';
+    const d = dateVal instanceof Date ? dateVal : new Date(dateVal);
+    if (isNaN(d.getTime())) return String(dateVal);
+
+    const jsYear = d.getFullYear();
+    const pad2 = (n) => String(n).padStart(2, '0');
+    const timePart = `${pad2(d.getHours())}:${pad2(d.getMinutes())}:${pad2(d.getSeconds())}`;
+
+    if (jsYear <= 0) {
+        const bcYear = 1 - jsYear;
+        return `${d.getDate()}. ${d.getMonth() + 1}. ${bcYear}. п.н.е. ${timePart}`;
+    }
+    return `${d.getDate()}. ${d.getMonth() + 1}. ${jsYear}. ${timePart}`;
+}
 const themeKoristiBrojCache = new Map();
 const activeSearchesByIp = new Map();
 
@@ -1149,12 +1243,12 @@ app.post('/api/search', async (req, res) => {
 
         if (od) {
             baseConditions.push("vrijeme0 >= @od");
-            const odVal = od.length === 16 ? od + ':00' : od;
+            const odVal = normalizeHistoricalTimestamp(od, false);
             baseParams.push(['od', sql.DateTime2, odVal]);
         }
         if (doDate) {
             baseConditions.push("vrijeme1 <= @do");
-            const doVal = doDate.length === 16 ? doDate + ':59' : doDate;
+            const doVal = normalizeHistoricalTimestamp(doDate, true);
             baseParams.push(['do', sql.DateTime2, doVal]);
         }
 
@@ -2074,13 +2168,12 @@ app.post('/api/teme/insert', async (req, res) => {
             const tv = row.vremenski === 'одређено' ? '1' : '0';
 
             // Logic for kraj (if empty, use pocetak)
-            let pocetak = row.pocetak;
-            let kraj = row.kraj;
+            let pocetak = normalizeHistoricalTimestamp(row.pocetak, false);
+            let kraj = normalizeHistoricalTimestamp(row.kraj, false);
             if (!kraj) kraj = pocetak;
-
-            // Ensure proper datetime format (append :00 if missing seconds)
-            if (pocetak && pocetak.length === 16) pocetak += ':00';
-            if (kraj && kraj.length === 16) kraj += ':00';
+            if (isHistoricalEndBeforeStart(pocetak, kraj)) {
+                return res.status(400).json({ error: 'Вријеме краја мора бити послије почетка!' });
+            }
 
             // Coordinates Conversion (GeoJSON -> WKT)
             let wkt = null;
@@ -2199,11 +2292,11 @@ app.put('/api/urednik/stavke/:tabela/:id', async (req, res) => {
         const tp = prostorno === '1' || prostorno === 'одређено' ? '1' : '0';
         const tv = vremenski === '1' || vremenski === 'одређено' ? '1' : '0';
 
-        let v0 = vrijeme0;
-        let v1 = vrijeme1 || v0;
-
-        if (v0 && v0.length === 16) v0 += ':00';
-        if (v1 && v1.length === 16) v1 += ':00';
+        let v0 = normalizeHistoricalTimestamp(vrijeme0, false);
+        let v1 = normalizeHistoricalTimestamp(vrijeme1, false) || v0;
+        if (isHistoricalEndBeforeStart(v0, v1)) {
+            return res.status(400).json({ error: 'Вријеме краја мора бити послије почетка!' });
+        }
 
         // Recompute bbox if geometry/tacke is updated or if existing bbox is NULL
         let updatedTacke = null;
@@ -2623,9 +2716,12 @@ app.post('/api/dogadjaji/insert', async (req, res) => {
         // Pool already declared above for permission check
         const request = pool.request();
 
-        // 5. Convert datetime-local format (YYYY-MM-DDTHH:mm) to SQL Server format (YYYY-MM-DDTHH:mm:ss)
-        const pocetakFormatted = pocetak ? pocetak + ':00' : null;
-        const krajFormatted = kraj ? kraj + ':00' : null;
+        // 5. Normalize historical datetime (AD or BC) for PostgreSQL TIMESTAMP WITH TIME ZONE
+        const pocetakFormatted = normalizeHistoricalTimestamp(pocetak, false);
+        const krajFormatted = normalizeHistoricalTimestamp(kraj, false);
+        if (isHistoricalEndBeforeStart(pocetakFormatted, krajFormatted)) {
+            return res.status(400).json({ error: 'Вријеме краја мора бити послије почетка!' });
+        }
 
         // 6. Insert into database
         request.input('opis', sql.NVarChar, opis);
@@ -2695,12 +2791,12 @@ app.post('/api/dogadjaji/search', async (req, res) => {
 
         if (pocetak) {
             conditions.push("d.pocetak >= @pocetak");
-            request.input('pocetak', sql.DateTime2, pocetak + ':00');
+            request.input('pocetak', sql.DateTime2, normalizeHistoricalTimestamp(pocetak, false));
         }
 
         if (kraj) {
             conditions.push("d.kraj <= @kraj");
-            request.input('kraj', sql.DateTime2, kraj + ':00');
+            request.input('kraj', sql.DateTime2, normalizeHistoricalTimestamp(kraj, true));
         }
 
         if (izvor) {
@@ -2740,8 +2836,8 @@ app.post('/api/dogadjaji/search', async (req, res) => {
         const formattedResults = result.recordset.map(row => ({
             id: row.id,
             opis: row.opis,
-            pocetak: row.pocetak ? new Date(row.pocetak).toLocaleString('sr-RS') : '',
-            kraj: row.kraj ? new Date(row.kraj).toLocaleString('sr-RS') : '',
+            pocetak: formatHistoricalDateSr(row.pocetak),
+            kraj: formatHistoricalDateSr(row.kraj),
             izvor: row.izvor,
             zapis: row.zapis,
             zapis_naziv: row.zapis_naziv || null,
@@ -3757,8 +3853,8 @@ app.get('/api/urednik/dogadjaji/pending', async (req, res) => {
             results: result.recordset.map(row => ({
                 id: row.id,
                 opis: row.opis,
-                pocetak: row.pocetak ? new Date(row.pocetak).toLocaleString('sr-RS') : '',
-                kraj: row.kraj ? new Date(row.kraj).toLocaleString('sr-RS') : '',
+                pocetak: formatHistoricalDateSr(row.pocetak),
+                kraj: formatHistoricalDateSr(row.kraj),
                 koordinate: row.koordinate,
                 izvor: row.izvor,
                 korisnik: row.korisnik,
@@ -4080,12 +4176,12 @@ app.post('/api/urednik/dogadjaji/search', async (req, res) => {
             request.input('opis', sql.NVarChar, `%${opis.trim()}%`);
         }
         if (pocetak && pocetak.trim()) {
-            const pVal = pocetak.trim().length === 16 ? pocetak.trim() + ':00' : pocetak.trim();
+            const pVal = normalizeHistoricalTimestamp(pocetak, false);
             conditions.push('d.pocetak >= @pocetak');
             request.input('pocetak', sql.DateTime2, pVal);
         }
         if (kraj && kraj.trim()) {
-            const kVal = kraj.trim().length === 16 ? kraj.trim() + ':00' : kraj.trim();
+            const kVal = normalizeHistoricalTimestamp(kraj, true);
             conditions.push('d.kraj <= @kraj');
             request.input('kraj', sql.DateTime2, kVal);
         }
@@ -4130,8 +4226,8 @@ app.post('/api/urednik/dogadjaji/search', async (req, res) => {
             opis: row.opis,
             pocetak: row.pocetak,
             kraj: row.kraj,
-            pocetak_fmt: row.pocetak ? new Date(row.pocetak).toLocaleString('sr-RS') : '',
-            kraj_fmt: row.kraj ? new Date(row.kraj).toLocaleString('sr-RS') : '',
+            pocetak_fmt: formatHistoricalDateSr(row.pocetak),
+            kraj_fmt: formatHistoricalDateSr(row.kraj),
             izvor: row.izvor,
             zapis: row.zapis,
             zapis_naziv: row.zapis_naziv || null,
@@ -4221,10 +4317,11 @@ app.put('/api/urednik/dogadjaji/:id', async (req, res) => {
             parsedZapis = parseInt(trimmedZapis, 10);
         }
 
-        let pVal = String(pocetak).trim();
-        if (pVal.length === 16) pVal += ':00';
-        let kVal = kraj && String(kraj).trim() ? String(kraj).trim() : null;
-        if (kVal && kVal.length === 16) kVal += ':00';
+        const pVal = normalizeHistoricalTimestamp(pocetak, false);
+        const kVal = kraj && String(kraj).trim() ? normalizeHistoricalTimestamp(kraj, false) : null;
+        if (isHistoricalEndBeforeStart(pVal, kVal)) {
+            return res.status(400).json({ error: 'Вријеме краја мора бити послије почетка!' });
+        }
 
         const pool = await poolPromise;
         const reqUpdate = pool.request()
@@ -4419,8 +4516,8 @@ app.get('/api/v2/urednik/stavke/pending/:tema_id', async (req, res) => {
             success: true,
             pending: pending.map(row => ({
                 ...row,
-                vrijeme0_fmt: row.vrijeme0 ? new Date(row.vrijeme0).toLocaleString('sr-RS') : '',
-                vrijeme1_fmt: row.vrijeme1 ? new Date(row.vrijeme1).toLocaleString('sr-RS') : ''
+                vrijeme0_fmt: formatHistoricalDateSr(row.vrijeme0),
+                vrijeme1_fmt: formatHistoricalDateSr(row.vrijeme1)
             })),
             existing: existing,
             options: options

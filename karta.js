@@ -405,7 +405,11 @@ $(document).ready(function () {
 
                 function formatDate(dateStr) {
                     if (!dateStr) return '';
-                    var datePart = dateStr.split('T')[0];
+                    if (window.HistoricalDate) {
+                        const formatted = window.HistoricalDate.formatForDisplay(dateStr, false);
+                        if (formatted) return formatted;
+                    }
+                    var datePart = String(dateStr).split('T')[0];
                     var parts = datePart.split('-');
                     return parts[2] + '.' + parts[1] + '.' + parts[0] + '.';
                 }

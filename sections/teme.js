@@ -654,7 +654,10 @@ function handleTemeSearch(e) {
     };
 
     if (searchData.od && searchData.do) {
-        if (new Date(searchData.do) < new Date(searchData.od)) {
+        const cmp = window.HistoricalDate
+            ? window.HistoricalDate.compare(searchData.do, searchData.od)
+            : (new Date(searchData.do) - new Date(searchData.od));
+        if (cmp !== null && cmp < 0) {
             $('#do').css('border-color', 'red');
             $('#teme_alert_area').text('Вријеме краја мора бити послије почетка!').show();
             return;
@@ -1105,37 +1108,17 @@ function renderInsertRow(rowIndex) {
 
     $('#teme_insert_rows_container').append(rowHtml);
 
-    // Initialize Flatpickr for the new row
-    if (typeof flatpickr !== 'undefined') {
+    // Initialize Flatpickr (with BC/AD era support) for the new row
+    if (typeof window.initHistoricalFlatpickr === 'function') {
         const rowSelector = `.teme_insert_row[data-row-index="${rowIndex}"]`;
-        const fpConfig = {
-            enableTime: true,
-            dateFormat: "Y-m-d H:i",
-            locale: SerbianCyrillic,
-            time_24hr: true,
-            allowInput: true,
-            disableMobile: true,
-            parseDate: (dateStr) => {
-                const regex = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/;
-                if (!regex.test(dateStr)) return null;
-                const d = new Date(dateStr.replace(' ', 'T'));
-                return isNaN(d.getTime()) ? null : d;
+        window.initHistoricalFlatpickr(
+            `${rowSelector} input[data-field="pocetak"], ${rowSelector} input[data-field="kraj"]`,
+            {
+                locale: SerbianCyrillic,
+                strict: true,
+                validateOnBlur: true
             }
-        };
-
-        const fpPocetak = flatpickr(`${rowSelector} input[data-field="pocetak"]`, fpConfig);
-        const fpKraj = flatpickr(`${rowSelector} input[data-field="kraj"]`, fpConfig);
-
-        // Add visual alarm (red border) on blur if input is invalid
-        $(`${rowSelector} input[data-field="pocetak"], ${rowSelector} input[data-field="kraj"]`).on('blur', function () {
-            const val = $(this).val();
-            const regex = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/;
-            if (val && !regex.test(val)) {
-                $(this).css('border-color', 'red');
-            } else {
-                $(this).css('border-color', '');
-            }
-        });
+        );
     }
 
     // Populate zapis dropdown
@@ -1268,36 +1251,16 @@ function bindPopupToLayer(layer, rowIndex) {
 
     // On popup open, sync values from data
     layer.on('popupopen', function () {
-        // Initialize Flatpickr for popup inputs
-        if (typeof flatpickr !== 'undefined') {
-            const fpConfig = {
-                enableTime: true,
-                dateFormat: "Y-m-d H:i",
-                locale: SerbianCyrillic,
-                time_24hr: true,
-                allowInput: true,
-                disableMobile: true,
-                parseDate: (dateStr) => {
-                    const regex = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/;
-                    if (!regex.test(dateStr)) return null;
-                    const d = new Date(dateStr.replace(' ', 'T'));
-                    return isNaN(d.getTime()) ? null : d;
+        // Initialize Flatpickr (with BC/AD era support) for popup inputs
+        if (typeof window.initHistoricalFlatpickr === 'function') {
+            window.initHistoricalFlatpickr(
+                $(popupContent).find('.popup-input[data-field="pocetak"], .popup-input[data-field="kraj"]'),
+                {
+                    locale: SerbianCyrillic,
+                    strict: true,
+                    validateOnBlur: true
                 }
-            };
-
-            const fpPocetak = flatpickr($(popupContent).find('.popup-input[data-field="pocetak"]'), fpConfig);
-            const fpKraj = flatpickr($(popupContent).find('.popup-input[data-field="kraj"]'), fpConfig);
-
-            // Add visual alarm on blur
-            $(popupContent).find('.popup-input[data-field="pocetak"], .popup-input[data-field="kraj"]').on('blur', function () {
-                const val = $(this).val();
-                const regex = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/;
-                if (val && !regex.test(val)) {
-                    $(this).css('border-color', 'red');
-                } else {
-                    $(this).css('border-color', '');
-                }
-            });
+            );
         }
         if (window.temeInsertRows[rowIndex]) {
             const data = window.temeInsertRows[rowIndex].data;
@@ -1549,15 +1512,14 @@ function validateInsertRow(rowIndex) {
         if (!errorMsg) errorMsg = "Унесите вријеме почетка.";
     }
 
-    // Helper to parse "YYYY-MM-DD HH:mm" or standard ISO
+    // Helper to parse historical date ("YYYY-MM-DD HH:mm [п.н.е.]" or ISO)
     const parseDate = (dateStr) => {
         if (!dateStr) return null;
-        // Try standard Date constructor first (ISO 8601)
+        if (window.HistoricalDate) {
+            return window.HistoricalDate.parseAny(dateStr);
+        }
         let d = new Date(dateStr);
         if (!isNaN(d.getTime())) return d;
-
-        // Try parsing "YYYY-MM-DD HH:mm" manually if Date() fails (e.g. cross-browser safety)
-        // Example: "2025-01-15 12:30"
         const parts = dateStr.match(/^(\d{4})-(\d{2})-(\d{2})\s(\d{2}):(\d{2})$/);
         if (parts) {
             return new Date(parts[1], parts[2] - 1, parts[3], parts[4], parts[5]);
@@ -1776,15 +1738,23 @@ function initTemeSection() {
             return;
         }
 
-        inputs.flatpickr({
-            enableTime: true,
-            dateFormat: "Y-m-d H:i",
-            time_24hr: true,
-            locale: SerbianCyrillic,
-            disableMobile: true, // Force custom picker even on touch devices
-            allowInput: true,
-            onReady: function () { console.log("Flatpickr READY and mounted"); }
-        });
+        if (typeof window.initHistoricalFlatpickr === 'function') {
+            window.initHistoricalFlatpickr(inputs, {
+                locale: SerbianCyrillic,
+                strict: false,
+                onReady: function () { console.log("Flatpickr READY and mounted"); }
+            });
+        } else {
+            inputs.flatpickr({
+                enableTime: true,
+                dateFormat: "Y-m-d H:i",
+                time_24hr: true,
+                locale: SerbianCyrillic,
+                disableMobile: true, // Force custom picker even on touch devices
+                allowInput: true,
+                onReady: function () { console.log("Flatpickr READY and mounted"); }
+            });
+        }
         console.log(`Flatpickr initialized on ${inputs.length} inputs in teme.js`);
     }
 
@@ -2156,6 +2126,9 @@ function calculatePlaybackRange() {
 }
 
 function formatDateForDisplay(date) {
+    if (window.HistoricalDate) {
+        return window.HistoricalDate.formatForPlayback(date);
+    }
     return date.getDate() + '.' + (date.getMonth() + 1) + '.' + date.getFullYear() + '.';
 }
 

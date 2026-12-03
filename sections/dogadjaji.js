@@ -40,9 +40,22 @@ function initializeDogadjaji() {
     bindDogadjajCharCounter('#dogadjaji_unos_opis', '#dogadjaji_unos_opis_counter', 500);
     bindDogadjajCharCounter('#dogadjaji_unos_izvor', '#dogadjaji_unos_izvor_counter', 500);
 
-    // Initialize Flatpickr for datetime inputs
-    if (typeof flatpickr !== 'undefined') {
-        // Search fields - forgiving (guessing enabled)
+    // Initialize Flatpickr (with BC/AD era support) for datetime inputs
+    if (typeof window.initHistoricalFlatpickr === 'function') {
+        // Search fields - forgiving
+        window.initHistoricalFlatpickr("#dogadjaji_trazi_pocetak, #dogadjaji_trazi_kraj", {
+            locale: typeof window.SerbianCyrillic !== 'undefined' ? window.SerbianCyrillic : "sr",
+            strict: false
+        });
+
+        // Entry fields - strict validation + blur alarm
+        window.initHistoricalFlatpickr("#dogadjaji_unos_pocetak, #dogadjaji_unos_kraj", {
+            locale: typeof window.SerbianCyrillic !== 'undefined' ? window.SerbianCyrillic : "sr",
+            strict: true,
+            validateOnBlur: true
+        });
+    } else if (typeof flatpickr !== 'undefined') {
+        // Fallback if historical-date.js is not loaded
         flatpickr("#dogadjaji_trazi_pocetak, #dogadjaji_trazi_kraj", {
             enableTime: true,
             dateFormat: "Y-m-d H:i",
@@ -50,32 +63,12 @@ function initializeDogadjaji() {
             time_24hr: true,
             allowInput: true
         });
-
-        // Entry fields - strict validation
-        const strictConfig = {
+        flatpickr("#dogadjaji_unos_pocetak, #dogadjaji_unos_kraj", {
             enableTime: true,
             dateFormat: "Y-m-d H:i",
             locale: "sr",
             time_24hr: true,
-            allowInput: true,
-            parseDate: (dateStr) => {
-                const regex = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/;
-                if (!regex.test(dateStr)) return null;
-                const d = new Date(dateStr.replace(' ', 'T'));
-                return isNaN(d.getTime()) ? null : d;
-            }
-        };
-        flatpickr("#dogadjaji_unos_pocetak, #dogadjaji_unos_kraj", strictConfig);
-
-        // Add visual alarm on blur for entry fields
-        $('#dogadjaji_unos_pocetak, #dogadjaji_unos_kraj').on('blur', function () {
-            const val = $(this).val();
-            const regex = /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/;
-            if (val && !regex.test(val)) {
-                $(this).css('border-color', 'red');
-            } else {
-                $(this).css('border-color', '');
-            }
+            allowInput: true
         });
     } else {
         console.error("Flatpickr not loaded!");
@@ -409,7 +402,10 @@ function handleDogadjajiInsert() {
     }
 
     if (formData.pocetak && formData.kraj) {
-        if (new Date(formData.kraj) < new Date(formData.pocetak)) {
+        const cmp = window.HistoricalDate
+            ? window.HistoricalDate.compare(formData.kraj, formData.pocetak)
+            : (new Date(formData.kraj) - new Date(formData.pocetak));
+        if (cmp !== null && cmp < 0) {
             $('#dogadjaji_unos_kraj').css('border-color', 'red');
             errorMessage = 'Вријеме краја мора бити послије почетка!';
             isValid = false;
@@ -521,7 +517,10 @@ function handleDogadjajiSearch() {
     $('#dogadjaji_trazi_kraj').css('border-color', '');
 
     if (searchData.pocetak && searchData.kraj) {
-        if (new Date(searchData.kraj) < new Date(searchData.pocetak)) {
+        const cmp = window.HistoricalDate
+            ? window.HistoricalDate.compare(searchData.kraj, searchData.pocetak)
+            : (new Date(searchData.kraj) - new Date(searchData.pocetak));
+        if (cmp !== null && cmp < 0) {
             $('#dogadjaji_trazi_kraj').css('border-color', 'red');
             errorDiv.text('Вријеме краја мора бити послије почетка!').show();
             return;
@@ -838,6 +837,12 @@ window.viewDogadjaj = viewDogadjaj;
 function parseSerbianDate(dateStr) {
     if (!dateStr) return null;
 
+    // Delegate to HistoricalDate if available (handles both AD and BC "п.н.е." formats)
+    if (window.HistoricalDate) {
+        const parsed = window.HistoricalDate.parseAny(dateStr);
+        if (parsed) return parsed;
+    }
+
     // Match format: "14. 12. 1991. 18:23:00" or "22. 6. 431. 13:22:00"
     const match = String(dateStr).match(/(\d{1,2})\.\s*(\d{1,2})\.\s*(-?\d{1,4})\.\s*(\d{1,2}):(\d{2})(?::(\d{2}))?/);
     if (!match) {
@@ -859,9 +864,14 @@ window.parseSerbianDate = parseSerbianDate;
 function formatDateTime(dateTimeStr) {
     if (!dateTimeStr) return 'Није наведено';
 
-    // If it's already in Serbian format (supports 1-4 digit and BC years), return as-is
-    if (typeof dateTimeStr === 'string' && dateTimeStr.trim().match(/^\d{1,2}\.\s*\d{1,2}\.\s*-?\d{1,4}\.(\s*\d{1,2}:\d{2}(:\d{2})?)?$/)) {
+    // If it's already in Serbian format (supports 1-4 digit and BC "п.н.е." years), return as-is
+    if (typeof dateTimeStr === 'string' && dateTimeStr.trim().match(/^\d{1,2}\.\s*\d{1,2}\.\s*-?\d{1,4}\.(\s*(п\.?\s*н\.?\s*е\.?|BC))?(\s*\d{1,2}:\d{2}(:\d{2})?)?$/i)) {
         return dateTimeStr.trim();
+    }
+
+    if (window.HistoricalDate) {
+        const formatted = window.HistoricalDate.formatForDisplay(dateTimeStr, true);
+        if (formatted) return formatted;
     }
 
     const date = new Date(dateTimeStr);
