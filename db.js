@@ -192,7 +192,8 @@ async function ensureTableXBboxSchema(client) {
                 ADD COLUMN IF NOT EXISTS min_lat DOUBLE PRECISION,
                 ADD COLUMN IF NOT EXISTS max_lat DOUBLE PRECISION,
                 ADD COLUMN IF NOT EXISTS min_lng DOUBLE PRECISION,
-                ADD COLUMN IF NOT EXISTS max_lng DOUBLE PRECISION
+                ADD COLUMN IF NOT EXISTS max_lng DOUBLE PRECISION,
+                ADD COLUMN IF NOT EXISTS broj INTEGER NOT NULL DEFAULT 1
         `);
 
         // Backfill missing bbox values in batches
@@ -392,6 +393,7 @@ const poolPromise = (async () => {
         await client.query(`
             ALTER TABLE teme ADD COLUMN IF NOT EXISTS vaznost SMALLINT NOT NULL DEFAULT 0;
             ALTER TABLE teme ADD COLUMN IF NOT EXISTS aktuelnost SMALLINT NOT NULL DEFAULT 0;
+            ALTER TABLE teme ADD COLUMN IF NOT EXISTS koristi_broj BOOLEAN NOT NULL DEFAULT FALSE;
         `);
         await client.query(`
             SELECT setval(pg_get_serial_sequence('teme', 'id'), COALESCE((SELECT MAX(id) FROM teme), 1), true);

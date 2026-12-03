@@ -713,6 +713,7 @@ function resetNovaTemaForm() {
 
     $('#nt_naziv').val('');
     $('#nt_opis').val('');
+    $('#nt_koristi_broj').prop('checked', false);
     $('#nt_status_bar').hide();
     $('#nt_has_data_notice').hide();
     $('#nt_btn_delete').hide();
@@ -767,6 +768,7 @@ function loadThemeForEdit(temaId) {
 
             $('#nt_naziv').val(t.naziv || '');
             $('#nt_opis').val(t.opis || '');
+            $('#nt_koristi_broj').prop('checked', !!t.koristi_broj);
             $('#nt_btn_save').text('сачувај измјене');
 
             updateNtStatusBar();
@@ -1080,6 +1082,12 @@ function refreshAllThemeListsAfterChange(affectedTemaId) {
             refreshSelect('#uz_zapis_tema');
             refreshSelect('#uz_edit_zapis_tema');
 
+            data.themes.forEach(t => {
+                if (window.temeMetadata && window.temeMetadata[t.id]) {
+                    window.temeMetadata[t.id].koristi_broj = Boolean(t.koristi_broj);
+                }
+            });
+
             // Update explanation immediately if user currently has this theme selected in Teme tab
             if (affectedTemaId && window.lastSelectedTeme && String(window.lastSelectedTeme) === String(affectedTemaId)) {
                 const found = data.themes.find(t => String(t.id) === String(affectedTemaId));
@@ -1115,9 +1123,11 @@ async function saveNovaTema() {
     }
 
     const isNew = window.ntState.mode === 'new';
+    const koristiBroj = $('#nt_koristi_broj').is(':checked');
     const payload = {
         naziv,
         opis,
+        koristi_broj: koristiBroj,
         razred: nonEmptyRazred.map(x => x.text.trim()),
         vrsta: nonEmptyVrsta.map(x => x.text.trim()),
         podvrsta: nonEmptyPodvrsta.map(x => x.text.trim())
@@ -3159,6 +3169,12 @@ function openStavkaEditForm(id, tabela) {
                     <label class="mb-0">Извор:</label>
                     <input type="text" class="form-control form-control-sm" id="edit_izvor" value="${data.izv || ''}">
                 </div>
+                ${(data.koristi_broj || (Number(data.broj) > 1)) ? `
+                <div class="form-group mb-1">
+                    <label class="mb-0">Број:</label>
+                    <input type="number" min="1" step="1" class="form-control form-control-sm" id="edit_broj" value="${Number(data.broj) >= 1 ? Number(data.broj) : 1}">
+                </div>
+                ` : ''}
                 <div class="form-group mb-2">
                     <label class="mb-0">Запис:</label>
                     <select class="form-control form-control-sm" id="edit_zapis">
@@ -3355,6 +3371,9 @@ function updateStavka(id, tabela) {
         izvor: $('#edit_izvor').val(),
         zapis: $('#edit_zapis').val()
     };
+    if ($('#edit_broj').length > 0) {
+        data.broj = parseInt($('#edit_broj').val(), 10) || 1;
+    }
 
     $('#edit_stavka_msg').css('color', 'orange').text('Чувам...');
 

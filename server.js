@@ -63,11 +63,32 @@ const SEARCH_CACHE_MAX_ENTRIES = 150;
 const THEME_COUNT_CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
 const searchResultsCache = new Map();
 const themeCountCache = new Map();
+const themeKoristiBrojCache = new Map();
 const activeSearchesByIp = new Map();
+
+function parsePositiveBroj(value) {
+    const n = parseInt(value, 10);
+    return Number.isFinite(n) && n >= 1 ? n : 1;
+}
+
+async function getThemeKoristiBroj(poolInstance, temaId) {
+    const key = String(temaId);
+    const cached = themeKoristiBrojCache.get(key);
+    if (cached && cached.expiresAt > Date.now()) {
+        return cached.value;
+    }
+    const res = await poolInstance.request()
+        .input('id', sql.Int, parseInt(key, 10))
+        .query('SELECT COALESCE(koristi_broj, FALSE) AS koristi_broj FROM teme WHERE id = @id');
+    const value = Boolean(res.recordset[0]?.koristi_broj);
+    themeKoristiBrojCache.set(key, { value, expiresAt: Date.now() + THEME_COUNT_CACHE_TTL_MS });
+    return value;
+}
 
 function invalidateThemeSearchCaches(temaId) {
     const key = String(temaId);
     themeCountCache.delete(key);
+    themeKoristiBrojCache.delete(key);
     for (const cacheKey of searchResultsCache.keys()) {
         if (cacheKey.includes(`"tabela":"${key}"`)) {
             searchResultsCache.delete(cacheKey);
@@ -968,9 +989,12 @@ app.get('/api/points/:id', async (req, res) => {
 
     try {
         const pool = await poolPromise;
-        const result = await pool.request()
-            .input('uid', sql.Int, id)
-            .query(`select vrsta, podvrsta, razred, vrijeme0, vrijeme1, opis, izvor, tp, tv, dodao_vrijeme, izmjenio_vrijeme, zapis from ${tableName} WHERE id = @uid`);
+        const [result, koristiBroj] = await Promise.all([
+            pool.request()
+                .input('uid', sql.Int, id)
+                .query(`select vrsta, podvrsta, razred, vrijeme0, vrijeme1, opis, izvor, tp, tv, dodao_vrijeme, izmjenio_vrijeme, zapis, COALESCE(broj, 1) AS broj from ${tableName} WHERE id = @uid`),
+            getThemeKoristiBroj(pool, table)
+        ]);
 
         if (result.recordset.length === 0) {
             return res.status(404).json({ error: "Point not found" });
@@ -1002,7 +1026,9 @@ app.get('/api/points/:id', async (req, res) => {
             dodao_vrijeme: row.dodao_vrijeme,
             izmjenio_vrijeme: row.izmjenio_vrijeme,
             zapis: row.zapis,
-            zapis_naziv: zapisNaziv
+            zapis_naziv: zapisNaziv,
+            broj: parsePositiveBroj(row.broj),
+            koristi_broj: koristiBroj
         });
     } catch (err) {
         res.status(500).send(err.message);
@@ -1076,6 +1102,7 @@ app.post('/api/search', async (req, res) => {
     activeSearchesByIp.set(clientIp, currentInFlight + 1);
     try {
         const pool = await poolPromise;
+        const koristiBroj = await getThemeKoristiBroj(pool, tabela);
 
         // Build base filter conditions & parameter binder
         const baseConditions = [];
@@ -1166,7 +1193,8 @@ app.post('/api/search', async (req, res) => {
                 p: row.podvrsta,
                 r: row.razred,
                 v0: row.vrijeme0,
-                v1: row.vrijeme1
+                v1: row.vrijeme1,
+                b: parsePositiveBroj(row.broj)
             }
         }));
 
@@ -1177,7 +1205,7 @@ app.post('/api/search', async (req, res) => {
             const limit = isIdLookup ? 1 : SEARCH_SHOW_ALL_LIMIT;
             const reqQuery = bindBaseParams(pool.request());
             const result = await reqQuery.query(
-                `SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke FROM ${tableName}${baseWhere} LIMIT ${limit + 1}`
+                `SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke, COALESCE(broj, 1) AS broj FROM ${tableName}${baseWhere} LIMIT ${limit + 1}`
             );
             const truncated = !isIdLookup && result.recordset.length > limit;
             const rows = truncated ? result.recordset.slice(0, limit) : result.recordset;
@@ -1187,6 +1215,7 @@ app.post('/api/search', async (req, res) => {
                 mode: "features",
                 viewportMode: false,
                 showAll: allowShowAll,
+                koristiBroj,
                 totalCount: rows.length,
                 bboxCount: rows.length,
                 truncated,
@@ -1235,6 +1264,7 @@ app.post('/api/search', async (req, res) => {
                     type: "FeatureCollection",
                     mode: "features",
                     viewportMode,
+                    koristiBroj,
                     totalCount,
                     bboxCount: 0,
                     bounds: overallBounds,
@@ -1246,12 +1276,13 @@ app.post('/api/search', async (req, res) => {
                     ? bindBboxParams(bindBaseParams(pool.request()), bbox)
                     : bindBaseParams(pool.request());
                 const featRes = await featReq.query(
-                    `SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke FROM ${tableName}${bboxWhere} LIMIT ${SEARCH_DIRECT_LIMIT}`
+                    `SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke, COALESCE(broj, 1) AS broj FROM ${tableName}${bboxWhere} LIMIT ${SEARCH_DIRECT_LIMIT}`
                 );
                 payload = {
                     type: "FeatureCollection",
                     mode: "features",
                     viewportMode,
+                    koristiBroj,
                     totalCount,
                     bboxCount: featRes.recordset.length,
                     bounds: overallBounds,
@@ -1283,7 +1314,8 @@ app.post('/api/search', async (req, res) => {
                 const clusterWhere = bboxWhere + " AND min_lat IS NOT NULL AND max_lat IS NOT NULL AND min_lng IS NOT NULL AND max_lng IS NOT NULL";
                 const clusterRes = await clusterReq.query(`
                     SELECT
-                        COUNT(*)::int AS count,
+                        COUNT(*)::int AS items,
+                        SUM(COALESCE(broj, 1))::bigint AS weight_sum,
                         AVG((min_lat + max_lat) / 2.0) AS lat,
                         AVG((min_lng + max_lng) / 2.0) AS lng,
                         MIN(min_lat) AS south,
@@ -1296,20 +1328,26 @@ app.post('/api/search', async (req, res) => {
                         FLOOR(((min_lng + max_lng) / 2.0) / @gridDeg)
                 `);
 
-                const clusters = clusterRes.recordset.map(r => ({
-                    count: parseInt(r.count, 10) || 0,
-                    lat: Number(r.lat),
-                    lng: Number(r.lng),
-                    south: Number(r.south),
-                    north: Number(r.north),
-                    west: Number(r.west),
-                    east: Number(r.east)
-                }));
+                const clusters = clusterRes.recordset.map(r => {
+                    const items = parseInt(r.items, 10) || 0;
+                    const weightSum = Number(r.weight_sum) || items;
+                    return {
+                        count: koristiBroj ? weightSum : items,
+                        items,
+                        lat: Number(r.lat),
+                        lng: Number(r.lng),
+                        south: Number(r.south),
+                        north: Number(r.north),
+                        west: Number(r.west),
+                        east: Number(r.east)
+                    };
+                });
 
                 payload = {
                     type: "FeatureCollection",
                     mode: "clusters",
                     viewportMode: true,
+                    koristiBroj,
                     totalCount,
                     bboxCount,
                     bounds: overallBounds,
@@ -1923,7 +1961,7 @@ app.post('/api/comments/:id/downvote', async (req, res) => {
 app.get('/api/v2/themes', async (req, res) => {
     try {
         const pool = await poolPromise;
-        const result = await pool.request().query('SELECT id, naziv, opis, zakljucano, COALESCE(vaznost, 0) AS vaznost, COALESCE(aktuelnost, 0) AS aktuelnost FROM teme ORDER BY id');
+        const result = await pool.request().query('SELECT id, naziv, opis, zakljucano, COALESCE(vaznost, 0) AS vaznost, COALESCE(aktuelnost, 0) AS aktuelnost, COALESCE(koristi_broj, FALSE) AS koristi_broj FROM teme ORDER BY id');
         console.log('Themes fetched:', result.recordset);
         res.json({ themes: result.recordset });
     } catch (err) {
@@ -2098,6 +2136,7 @@ app.post('/api/teme/insert', async (req, res) => {
             // stanje defaults to '0'
 
             const bbox = computeBboxFromCoords(coords);
+            const broj = parsePositiveBroj(row.broj);
 
             request.input('stanje', sql.NVarChar, stanje);
             request.input('odobrio', sql.Int, mozeUcitati ? userId : null);
@@ -2107,13 +2146,14 @@ app.post('/api/teme/insert', async (req, res) => {
             request.input('max_lat', sql.Float, bbox ? bbox.max_lat : null);
             request.input('min_lng', sql.Float, bbox ? bbox.min_lng : null);
             request.input('max_lng', sql.Float, bbox ? bbox.max_lng : null);
+            request.input('broj', sql.Int, broj);
 
             // Note: We use query with specific parameter for WKT injection
             const query = `
                 INSERT INTO ${tableName} 
-                (vrsta, podvrsta, razred, prostorno, tp, vrijeme0, vrijeme1, tv, opis, izvor, dodao, dodao_vrijeme, odobrio, odobrio_vrijeme, zapis, stanje, tacke, tacke0, min_lat, max_lat, min_lng, max_lng)
+                (vrsta, podvrsta, razred, prostorno, tp, vrijeme0, vrijeme1, tv, opis, izvor, dodao, dodao_vrijeme, odobrio, odobrio_vrijeme, zapis, stanje, tacke, tacke0, min_lat, max_lat, min_lng, max_lng, broj)
                 VALUES 
-                (@vrsta, @podvrsta, @razred, ST_GeomFromText('${wkt}', 4326), @tp, @vrijeme0, @vrijeme1, @tv, @opis, @izvor, @dodao, GETUTCDATE(), @odobrio, ${mozeUcitati ? 'GETUTCDATE()' : 'NULL'}, @zapis, @stanje, @tacke, @tacke0, @min_lat, @max_lat, @min_lng, @max_lng)
+                (@vrsta, @podvrsta, @razred, ST_GeomFromText('${wkt}', 4326), @tp, @vrijeme0, @vrijeme1, @tv, @opis, @izvor, @dodao, GETUTCDATE(), @odobrio, ${mozeUcitati ? 'GETUTCDATE()' : 'NULL'}, @zapis, @stanje, @tacke, @tacke0, @min_lat, @max_lat, @min_lng, @max_lng, @broj)
             `;
             await request.query(query);
         }
@@ -2217,6 +2257,10 @@ app.put('/api/urednik/stavke/:tabela/:id', async (req, res) => {
             updateReq.input('min_lng', sql.Float, bbox.min_lng);
             updateReq.input('max_lng', sql.Float, bbox.max_lng);
             extraSet += ', min_lat = @min_lat, max_lat = @max_lat, min_lng = @min_lng, max_lng = @max_lng';
+        }
+        if (req.body.broj !== undefined && req.body.broj !== null && String(req.body.broj).trim() !== '') {
+            updateReq.input('broj', sql.Int, parsePositiveBroj(req.body.broj));
+            extraSet += ', broj = @broj';
         }
 
         await updateReq.query(`
@@ -4320,6 +4364,7 @@ app.get('/api/v2/urednik/stavke/pending/:tema_id', async (req, res) => {
         const pendingResult = await pool.request().query(`
             SELECT t.ID, t.vrsta, t.podvrsta, t.razred, t.vrijeme0, t.vrijeme1, 
                    t.tacke, t.tacke0, t.opis, t.izvor, t.dodao, t.dodao_vrijeme, t.tv, t.tp, t.zapis,
+                   COALESCE(t.broj, 1) AS broj,
                    k.korisnik, z.naziv as zapis_naziv
             FROM ${tableName} t
             LEFT JOIN korisnik k ON t.dodao = k.id
@@ -4349,6 +4394,7 @@ app.get('/api/v2/urednik/stavke/pending/:tema_id', async (req, res) => {
             request.input('max', sql.DateTime2, maxDate);
             const existingResult = await request.query(`
                 SELECT t.ID, t.vrsta, t.podvrsta, t.razred, t.vrijeme0, t.vrijeme1, t.tacke0, t.tacke, t.opis, t.izvor, t.dodao_vrijeme, t.izmjenio_vrijeme, t.tp, t.tv, t.zapis,
+                       COALESCE(t.broj, 1) AS broj,
                        z.naziv as zapis_naziv
                 FROM ${tableName} t
                 LEFT JOIN zapisi z ON t.zapis = z.id
@@ -5701,7 +5747,7 @@ app.get('/api/urednik/teme/:id', async (req, res) => {
         const pool = await poolPromise;
         const themeRes = await pool.request()
             .input('id', sql.Int, temaId)
-            .query('SELECT id, naziv, opis, zakljucano FROM teme WHERE id = @id');
+            .query('SELECT id, naziv, opis, zakljucano, COALESCE(koristi_broj, FALSE) AS koristi_broj FROM teme WHERE id = @id');
 
         if (themeRes.recordset.length === 0) {
             return res.status(404).json({ error: 'Тема није пронађена' });
@@ -5744,7 +5790,8 @@ app.get('/api/urednik/teme/:id', async (req, res) => {
                 id: theme.id,
                 naziv: theme.naziv,
                 opis: theme.opis || '',
-                zakljucano: theme.zakljucano === 1 || theme.zakljucano === true
+                zakljucano: theme.zakljucano === 1 || theme.zakljucano === true,
+                koristi_broj: Boolean(theme.koristi_broj)
             },
             options,
             stavkiCount,
@@ -5770,6 +5817,7 @@ app.post('/api/urednik/teme', async (req, res) => {
 
         const naziv = String(req.body.naziv || '').trim();
         const opis = String(req.body.opis || '').trim();
+        const koristiBroj = req.body.koristi_broj === true || req.body.koristi_broj === 'true' || req.body.koristi_broj === 1;
         const razred = sanitizeThemeOptionList(req.body.razred);
         const vrsta = sanitizeThemeOptionList(req.body.vrsta);
         const podvrsta = sanitizeThemeOptionList(req.body.podvrsta);
@@ -5806,11 +5854,12 @@ app.post('/api/urednik/teme', async (req, res) => {
             .input('naziv', sql.NVarChar, naziv)
             .input('opis', sql.Text, opis)
             .input('zakljucano', sql.Bit, true)
-            .query('INSERT INTO teme (naziv, opis, zakljucano) VALUES (@naziv, @opis, @zakljucano) RETURNING id');
+            .input('koristi_broj', sql.Bit, koristiBroj)
+            .query('INSERT INTO teme (naziv, opis, zakljucano, koristi_broj) VALUES (@naziv, @opis, @zakljucano, @koristi_broj) RETURNING id');
 
         const newId = insertRes.recordset[0].id;
 
-        // Create theme table with identical schema to existing table_X tables (including bbox columns & index)
+        // Create theme table with identical schema to existing table_X tables (including bbox columns, broj & index)
         await new sql.Request(transaction).query(`
             CREATE TABLE "table_${newId}" (
                 "id" SERIAL PRIMARY KEY,
@@ -5838,7 +5887,8 @@ app.post('/api/urednik/teme', async (req, res) => {
                 "min_lat" DOUBLE PRECISION,
                 "max_lat" DOUBLE PRECISION,
                 "min_lng" DOUBLE PRECISION,
-                "max_lng" DOUBLE PRECISION
+                "max_lng" DOUBLE PRECISION,
+                "broj" INTEGER NOT NULL DEFAULT 1
             )
         `);
         await new sql.Request(transaction).query(`
@@ -5898,6 +5948,7 @@ app.put('/api/urednik/teme/:id', async (req, res) => {
 
         const naziv = String(req.body.naziv || '').trim();
         const opis = String(req.body.opis || '').trim();
+        const koristiBroj = req.body.koristi_broj === true || req.body.koristi_broj === 'true' || req.body.koristi_broj === 1;
         const razred = sanitizeThemeOptionList(req.body.razred);
         const vrsta = sanitizeThemeOptionList(req.body.vrsta);
         const podvrsta = sanitizeThemeOptionList(req.body.podvrsta);
@@ -5963,7 +6014,8 @@ app.put('/api/urednik/teme/:id', async (req, res) => {
             .input('id', sql.Int, temaId)
             .input('naziv', sql.NVarChar, naziv)
             .input('opis', sql.Text, opis)
-            .query('UPDATE teme SET naziv = @naziv, opis = @opis WHERE id = @id');
+            .input('koristi_broj', sql.Bit, req.body.koristi_broj === true || req.body.koristi_broj === 'true' || req.body.koristi_broj === 1)
+            .query('UPDATE teme SET naziv = @naziv, opis = @opis, koristi_broj = @koristi_broj WHERE id = @id');
 
         await new sql.Request(transaction)
             .input('tema_id', sql.Int, temaId)
@@ -6018,6 +6070,8 @@ app.put('/api/urednik/teme/:id', async (req, res) => {
                 }
             }
         }
+
+        invalidateThemeSearchCaches(temaId);
 
         res.json({ success: true, id: temaId });
     } catch (err) {

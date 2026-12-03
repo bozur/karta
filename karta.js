@@ -423,6 +423,7 @@ $(document).ready(function () {
                 }
 
                 htmlContent += '<div style="margin-bottom: 5px;"><b>просторно:</b> ' + pros + ' &nbsp;&nbsp;<b>временски:</b> ' + vrem + '</div>' +
+                    ((data.koristi_broj || Number(data.broj) > 1) ? '<div style="margin-bottom: 5px;"><b>број:</b> ' + (Number(data.broj) || 1).toLocaleString('sr-RS') + '</div>' : '') +
                     '<div style="margin-bottom: 5px;"><b>вријеме:</b> ' + formatDate(data.vri0) + ' - ' + formatDate(data.vri1) + ' (' + vrem + ')</div>' +
                     '<div style="margin-bottom: 5px; background-color: #f0f0f0;"><b>опис:</b> ' + data.opi + '</div>' +
                     '<div style="margin-bottom: 5px;"><b>извор:</b> ' + window.formatIzvorLinks(data.izv) + '</div>' +
@@ -1000,11 +1001,40 @@ $(document).ready(function () {
         }
     });
 
-    window.createIcon = function (r, tabela) {
-        return new LeafIcon({
-            iconUrl: 'ikone/' + tabela + '/' + r + '.png'
+    window.formatCompactBroj = function (n) {
+        var val = Number(n) || 0;
+        if (val >= 1000000) return (val / 1000000).toFixed(1).replace(/\.0$/, '') + 'M';
+        if (val >= 10000) return Math.round(val / 1000) + 'k';
+        if (val >= 1000) return (val / 1000).toFixed(1).replace(/\.0$/, '') + 'k';
+        return String(val);
+    };
+
+    window.createIcon = function (r, tabela, broj) {
+        var n = parseInt(broj, 10) || 1;
+        var iconUrl = 'ikone/' + tabela + '/' + r + '.png';
+        if (n <= 1) {
+            return new LeafIcon({
+                iconUrl: iconUrl
+            });
+        }
+        var scale = Math.min(1.85, 1 + 0.14 * Math.log10(n));
+        var w = Math.round(32 * scale);
+        var h = Math.round(37 * scale);
+        var haloSize = Math.round(w * 1.15);
+        var label = window.formatCompactBroj(n);
+        var exact = n.toLocaleString('sr-RS');
+        return L.divIcon({
+            className: 'karta-weighted-icon',
+            html: '<div title="' + exact + '" style="position:relative; width:' + w + 'px; height:' + h + 'px; display:flex; align-items:center; justify-content:center;">' +
+                '<span style="position:absolute; width:' + haloSize + 'px; height:' + haloSize + 'px; border-radius:50%; background:rgba(217,83,79,0.22); border:1px solid rgba(217,83,79,0.45); pointer-events:none;"></span>' +
+                '<img src="' + iconUrl + '" style="position:relative; width:' + w + 'px; height:' + h + 'px; display:block;" />' +
+                '<span style="position:absolute; right:-6px; bottom:-4px; background:#222; color:#fff; font-size:10px; font-weight:700; line-height:1; padding:2px 4px; border-radius:8px; border:1px solid #fff; white-space:nowrap; box-shadow:0 1px 3px rgba(0,0,0,0.4);">' + label + '</span>' +
+                '</div>',
+            iconSize: [w, h],
+            iconAnchor: [Math.round(w / 2), h],
+            popupAnchor: [0, -Math.round(h * 0.8)]
         });
-    }
+    };
 
     function pretrazi() {
         $("#form_trazi").submit(function (e) {

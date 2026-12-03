@@ -575,7 +575,7 @@ const pool = new Pool({
 5. **Rate limiters & anti-scraping:**
    - `apiLimiter` — 400 requests/hour per IP on `/api/search`, `/api/zapisi`, `/api/dogadjaji/search`, `/api/misljenja/search`, `/api/points`, `/api/comments`
    - `searchLimiter` — 60 searches/viewport refreshes per minute per IP on `/api/search`
-   - Universal bbox + server-side clustering in `/api/search`: queries matching > 1,500 items return aggregated grid clusters (`mode: 'clusters'`) instead of raw items until the user zooms into a viewport (`bbox`) containing ≤ 1,500 items (powered by `min_lat, max_lat, min_lng, max_lng` columns and partial indexes `idx_table_X_bbox_approved` across all `table_X` tables). Only authenticated owners/theme editors can enable `showAll` („све“), verified server-side.
+   - Universal bbox + server-side clustering in `/api/search`: queries matching > 1,500 items return aggregated grid clusters (`mode: 'clusters'`) instead of raw items until the user zooms into a viewport (`bbox`) containing ≤ 1,500 items (powered by `min_lat, max_lat, min_lng, max_lng` columns and partial indexes `idx_table_X_bbox_approved` across all `table_X` tables). Themes with `teme.koristi_broj = true` also use the universal `broj` column (`INTEGER NOT NULL DEFAULT 1`) for weighted cluster sums (`SUM(broj)`) and logarithmically scaled razred icons with count badges. Only authenticated owners/theme editors can enable `showAll` („све“), verified server-side.
    - `uploadLimiter` — 5 uploads per day
    - `authLimiter` — brute-force protection on login/register endpoints
 

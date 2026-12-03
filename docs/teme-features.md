@@ -55,6 +55,7 @@ The teme tab allows users to select a theme/category, then search for map marker
 | max_lat | DOUBLE PRECISION | Maximum latitude of feature bounding box (auto-populated) |
 | min_lng | DOUBLE PRECISION | Minimum longitude of feature bounding box (auto-populated) |
 | max_lng | DOUBLE PRECISION | Maximum longitude of feature bounding box (auto-populated) |
+| broj | INTEGER | Weight/count per item (NOT NULL DEFAULT 1; used when `teme.koristi_broj = true`) |
 | vrijeme0 | TIMESTAMP | Start time |
 | vrijeme1 | TIMESTAMP | End time |
 | opis | VARCHAR(255) | Description |
@@ -134,7 +135,7 @@ The teme tab allows users to select a theme/category, then search for map marker
   - Located next to „скупи“ (`#gr_cluster_checkbox`) in the Teme tab.
   - Visible **only** to the owner (all themes) or an editor assigned to the selected theme; unchecked by default.
   - Strictly verified on the server (`perms.canModerateTema(tabela)`); unauthorized `showAll` requests are ignored.
-- **Icons:** Uses `window.createIcon` to generate theme-specific markers (`ikone/{tema}/{razred}.png`).
+- **Icons & Magnitude (`koristi_broj`):** Uses `window.createIcon(r, tabela, broj)` to generate theme-specific markers (`ikone/{tema}/{razred}.png`). When a theme has `koristi_broj = true` (configured in Уредник → нова тема), items with `broj > 1` render with a logarithmically scaled razred icon, halo, and compact count badge, while both server-side and client-side clusters sum `broj` (`SUM(broj)`). Input forms („ново“ row + map popup) and point details display the `број` field only for themes with `koristi_broj = true`.
 - **Events:** Automatically triggers `searchDogadjajiForTeme(od, do)` to find overlapping events.
 
 ---

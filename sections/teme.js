@@ -136,11 +136,20 @@ function createServerClusterIcon(count) {
     } else if (count >= 10) {
         sizeClass = 'marker-cluster-medium';
     }
+    const label = typeof window.formatCompactBroj === 'function' ? window.formatCompactBroj(count) : String(count);
+    const exact = Number(count || 0).toLocaleString('sr-RS');
     return L.divIcon({
-        html: `<div><span>${count}</span></div>`,
+        html: `<div title="${exact}"><span>${label}</span></div>`,
         className: `marker-cluster ${sizeClass}`,
         iconSize: L.point(40, 40)
     });
+}
+
+function isThemeKoristiBroj(temaId, responseData) {
+    if (responseData && typeof responseData.koristiBroj === 'boolean') {
+        return responseData.koristiBroj;
+    }
+    return Boolean(window.temeMetadata && window.temeMetadata[temaId] && window.temeMetadata[temaId].koristi_broj);
 }
 
 function renderTemeSearchResponse(data, searchData, options) {
@@ -205,16 +214,27 @@ function renderTemeSearchResponse(data, searchData, options) {
 
     // Standard GeoJSON features mode
     const groupingEnabled = $('#gr_cluster_checkbox').is(':checked');
+    const koristiBroj = isThemeKoristiBroj(searchData.tabela, data);
     const sortedData = sortGeoJSONFeatures(data);
 
     if (groupingEnabled) {
-        window.temeClusterLayer = L.markerClusterGroup();
+        const clusterOptions = koristiBroj ? {
+            iconCreateFunction: function (cluster) {
+                let total = 0;
+                cluster.getAllChildMarkers().forEach(m => {
+                    const b = m && m.feature && m.feature.properties ? (parseInt(m.feature.properties.b, 10) || 1) : 1;
+                    total += b;
+                });
+                return createServerClusterIcon(total);
+            }
+        } : {};
+        window.temeClusterLayer = L.markerClusterGroup(clusterOptions);
 
         const geoJsonLayer = L.geoJSON(sortedData, {
             pointToLayer: function (feature, latlng) {
                 return L.marker(latlng, {
                     icon: typeof window.createIcon === 'function'
-                        ? window.createIcon(feature.properties.r, searchData.tabela)
+                        ? window.createIcon(feature.properties.r, searchData.tabela, koristiBroj ? feature.properties.b : 1)
                         : new L.Icon.Default()
                 });
             },
@@ -229,7 +249,7 @@ function renderTemeSearchResponse(data, searchData, options) {
             pointToLayer: function (feature, latlng) {
                 return L.marker(latlng, {
                     icon: typeof window.createIcon === 'function'
-                        ? window.createIcon(feature.properties.r, searchData.tabela)
+                        ? window.createIcon(feature.properties.r, searchData.tabela, koristiBroj ? feature.properties.b : 1)
                         : new L.Icon.Default()
                 });
             },
@@ -571,7 +591,7 @@ function loadThemesDropdown() {
 
                     select.append($('<option></option>').val(id).text(label));
                     // Store metadata
-                    window.temeMetadata[id] = { naziv: naziv, opis: opis, zakljucano: zakljucano, vaznost: vaznost, aktuelnost: aktuelnost };
+                    window.temeMetadata[id] = { naziv: naziv, opis: opis, zakljucano: zakljucano, vaznost: vaznost, aktuelnost: aktuelnost, koristi_broj: Boolean(theme.koristi_broj) };
                 }
             });
 
@@ -1047,11 +1067,13 @@ function renderInsertRow(rowIndex) {
     const razredOptions = $('#razred').html();
     const vrstaOptions = $('#vrsta').html();
     const podvrstaOptions = $('#podvrsta').html();
+    const koristiBroj = isThemeKoristiBroj(window.tabela || window.lastSelectedTeme);
 
     // Create the row HTML
     const rowHtml = `
         <div class="teme_insert_row" data-row-index="${rowIndex}">
             <input type="text" class="form-control" placeholder="опис" data-field="opis" style="min-width: 150px;">
+            ${koristiBroj ? '<input type="number" min="1" step="1" class="form-control" placeholder="број" data-field="broj" value="1" style="min-width: 85px; max-width: 95px;">' : ''}
             <select class="form-control" data-field="razred" style="min-width: 120px;">
                 ${razredOptions}
             </select>
@@ -1169,6 +1191,7 @@ function bindPopupToLayer(layer, rowIndex) {
     const razredOptions = $('#razred').html();
     const vrstaOptions = $('#vrsta').html();
     const podvrstaOptions = $('#podvrsta').html();
+    const koristiBroj = isThemeKoristiBroj(window.tabela || window.lastSelectedTeme);
 
     // Try to get Zapis options from the sidebar row if available
     const zapisOptions = $(`.teme_insert_row[data-row-index="${rowIndex}"] select[data-field="zapis"]`).html() || '<option value="">запис</option>';
@@ -1183,6 +1206,9 @@ function bindPopupToLayer(layer, rowIndex) {
             <div class="form-group mb-1" style="margin-bottom: 4px !important; line-height: 1 !important;">
                 <input type="text" class="form-control form-control-sm popup-input" style="height: 30px !important; font-size: 13px !important; padding: 2px 5px !important; line-height: normal !important; box-sizing: border-box !important;" data-field="opis" placeholder="опис">
             </div>
+            ${koristiBroj ? `<div class="form-group mb-1" style="margin-bottom: 4px !important; line-height: 1 !important;">
+                <input type="number" min="1" step="1" class="form-control form-control-sm popup-input" style="height: 30px !important; font-size: 13px !important; padding: 2px 5px !important; line-height: normal !important; box-sizing: border-box !important;" data-field="broj" placeholder="број" value="1">
+            </div>` : ''}
             <div class="form-group mb-1" style="margin-bottom: 4px !important; line-height: 1 !important;">
                 <select class="form-control form-control-sm popup-input" style="height: 30px !important; font-size: 13px !important; padding: 2px 5px !important; line-height: normal !important; box-sizing: border-box !important;" data-field="razred">${razredOptions}</select>
             </div>
@@ -1278,6 +1304,7 @@ function bindPopupToLayer(layer, rowIndex) {
             $(popupContent).find('.popup-input').each(function () {
                 const field = $(this).data('field');
                 if (data[field]) $(this).val(data[field]);
+                else if (field === 'broj') $(this).val('1');
                 else $(this).val('');
             });
 
@@ -2292,6 +2319,7 @@ function updatePlaybackStep() {
 
     // Display
     const tabelaId = window.temeState.searchData ? window.temeState.searchData.tabela : null;
+    const koristiBroj = isThemeKoristiBroj(tabelaId, window.temeState.searchResults);
 
     if (window.temeClusterLayer) {
         // Using clustering
@@ -2305,7 +2333,7 @@ function updatePlaybackStep() {
                 pointToLayer: function (feature, latlng) {
                     return L.marker(latlng, {
                         icon: typeof window.createIcon === 'function' && tabelaId
-                            ? window.createIcon(feature.properties.r, tabelaId)
+                            ? window.createIcon(feature.properties.r, tabelaId, koristiBroj ? feature.properties.b : 1)
                             : new L.Icon.Default()
                     });
                 },
@@ -2442,6 +2470,7 @@ function stopPlayback() {
     // Restore all markers
     if (window.temeState && window.temeState.searchResults) {
         const tabelaId = window.temeState.searchData ? window.temeState.searchData.tabela : null;
+        const koristiBroj = isThemeKoristiBroj(tabelaId, window.temeState.searchResults);
 
         if (window.temeClusterLayer) {
             window.temeClusterLayer.clearLayers();
@@ -2449,7 +2478,7 @@ function stopPlayback() {
                 pointToLayer: function (feature, latlng) {
                     return L.marker(latlng, {
                         icon: typeof window.createIcon === 'function' && tabelaId
-                            ? window.createIcon(feature.properties.r, tabelaId)
+                            ? window.createIcon(feature.properties.r, tabelaId, koristiBroj ? feature.properties.b : 1)
                             : new L.Icon.Default()
                     });
                 },
