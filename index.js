@@ -19,10 +19,8 @@ $(document).ready(function () {
             return;
         }
         if (window.kartaPwa.canPromptInstall()) {
-            $pwaTriggerLabel.text('Инсталирај апликацију');
             $pwaInstallWrap.show();
         } else {
-            $pwaTriggerLabel.text('Мобилна апликација');
             $pwaInstallWrap.hide();
         }
     }

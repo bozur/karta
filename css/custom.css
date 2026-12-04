@@ -1004,27 +1004,32 @@ div {
 .pwa-trigger-btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 8px;
-  padding: 7px 16px;
-  background-color: rgba(0, 0, 0, 0.25);
-  border: 1px solid rgba(245, 166, 21, 0.75);
-  border-radius: 20px;
-  color: #ffffff;
-  font-size: 0.9rem;
+  padding: 8px 20px;
+  background-color: rgba(20, 24, 31, 0.78);
+  backdrop-filter: blur(4px);
+  border: 1.5px solid rgba(245, 166, 21, 0.9);
+  border-radius: 22px;
+  color: #fff6e0;
+  font-size: 0.93rem;
+  font-weight: 500;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.45);
   cursor: pointer;
-  transition: all 0.2s ease-in-out;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .pwa-trigger-btn:hover,
 .pwa-trigger-btn:focus {
   background-color: rgba(245, 166, 21, 0.2);
-  border-color: #f5a615;
-  color: #f5a615;
+  border-color: #ffd57a;
+  color: #ffd57a;
+  box-shadow: 0 4px 14px rgba(245, 166, 21, 0.25);
   outline: none;
 }
 
 .pwa-trigger-btn i {
-  font-size: 1rem;
+  font-size: 1.05rem;
   color: #f5a615;
 }
 
