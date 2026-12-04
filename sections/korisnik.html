@@ -161,6 +161,31 @@
                             <label class="custom-control-label" for="edit_obavjestenja_misljenja" style="color: #000;">потврдите
                                 ако желите да примате обавјештења о унетом мишљењу на ваш унос</label>
                         </div>
+                        <div id="push_notifications_panel" class="mt-2 p-2 border rounded" style="background: #f8f9fa; border-color: #dee2e6 !important;">
+                            <div class="d-flex align-items-center justify-content-between flex-wrap mb-1">
+                                <label for="edit_kanal_obavjestenja" class="mb-1 font-weight-bold" style="color: #222; font-size: 0.85rem;">
+                                    <i class="bi bi-bell mr-1"></i>Начин пријема обавјештења:
+                                </label>
+                                <small id="push_devices_badge" class="text-muted" style="font-size: 0.78rem;"></small>
+                            </div>
+                            <select class="form-control form-control-sm" id="edit_kanal_obavjestenja" name="kanal_obavjestenja">
+                                <option value="email">Само е-пошта</option>
+                                <option value="push">„Пуш“ обавјештења на уређају (резерва е-пошта)</option>
+                                <option value="oba">И „пуш“ обавјештења и е-пошта</option>
+                            </select>
+                            <div id="push_device_status" class="small text-muted mt-2" style="line-height: 1.35;">
+                                Провјера подршке за „пуш“ обавјештења...
+                            </div>
+                            <div class="mt-2 d-flex flex-wrap align-items-center" style="gap: 6px;">
+                                <button type="button" id="btn_toggle_push" class="btn btn-sm btn-outline-warning" style="color: #333; display: none;">
+                                    Укључи „пуш“ на овом уређају
+                                </button>
+                                <button type="button" id="btn_test_push" class="btn btn-sm btn-outline-secondary" style="display: none;">
+                                    Пробно обавјештење
+                                </button>
+                            </div>
+                            <div id="push_action_feedback" class="small mt-1" style="display: none;"></div>
+                        </div>
                     </div>
                 </div>
                 <div class="form-row">

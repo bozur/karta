@@ -4,16 +4,61 @@ $(document).ready(function () {
     const currentYear = new Date().getFullYear();
     $('#current-year').text(currentYear);
 
-    // Mobile PWA Info Modal
+    // Mobile PWA Info Modal & Install Prompt
     const $pwaOverlay = $('#pwa-info-overlay');
+    const $pwaTriggerWrap = $('#pwa-trigger-wrap');
+    const $pwaTriggerLabel = $('#pwa-trigger-label');
+    const $pwaInstallWrap = $('#pwa-install-action-wrap');
+    const $pwaInstallBtn = $('#pwa-install-now-btn');
+
+    function syncPwaInstallUi() {
+        if (!window.kartaPwa) return;
+        if (window.kartaPwa.isStandalone()) {
+            $pwaTriggerWrap.hide();
+            $pwaInstallWrap.hide();
+            return;
+        }
+        if (window.kartaPwa.canPromptInstall()) {
+            $pwaTriggerLabel.text('Инсталирај апликацију');
+            $pwaInstallWrap.show();
+        } else {
+            $pwaTriggerLabel.text('Мобилна апликација');
+            $pwaInstallWrap.hide();
+        }
+    }
+
     function openPwaModal() {
+        syncPwaInstallUi();
         $pwaOverlay.addClass('show');
     }
     function closePwaModal() {
         $pwaOverlay.removeClass('show');
     }
+
     $('#pwa-info-trigger').on('click', openPwaModal);
     $('#pwa-info-close, #pwa-info-close-btn').on('click', closePwaModal);
+    $pwaInstallBtn.on('click', async function () {
+        if (!window.kartaPwa) return;
+        $pwaInstallBtn.prop('disabled', true);
+        try {
+            const result = await window.kartaPwa.promptInstall();
+            if (result && result.outcome === 'accepted') {
+                closePwaModal();
+            }
+        } finally {
+            $pwaInstallBtn.prop('disabled', false);
+            syncPwaInstallUi();
+        }
+    });
+
+    window.addEventListener('karta:pwa-install-available', syncPwaInstallUi);
+    window.addEventListener('karta:pwa-install-consumed', syncPwaInstallUi);
+    window.addEventListener('karta:pwa-installed', function () {
+        closePwaModal();
+        syncPwaInstallUi();
+    });
+    syncPwaInstallUi();
+
     $pwaOverlay.on('click', function (e) {
         if (e.target === this) {
             closePwaModal();

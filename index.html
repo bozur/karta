@@ -11,6 +11,12 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" /> <!--for IE compatibility-->
 
   <link rel="shortcut icon" href="slike/icon.ico">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <meta name="theme-color" content="#14181f">
+  <link rel="apple-touch-icon" href="/slike/pwa/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Карта">
 
   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css"
     integrity="sha384-MCw98/SFnGE8fJT3GXwEOngsV7Zt27NXFoaoApmYm81iuXoPkFOJwJ8ERdknLPMO" crossorigin="anonymous">
@@ -129,10 +135,10 @@
 
         </div>
 
-        <div class="pwa-trigger-wrap mt-3">
+        <div class="pwa-trigger-wrap mt-3" id="pwa-trigger-wrap">
           <button type="button" id="pwa-info-trigger" class="pwa-trigger-btn">
             <i class="bi bi-phone"></i>
-            <span>Мобилна апликација <span class="pwa-badge">ускоро</span></span>
+            <span id="pwa-trigger-label">Мобилна апликација</span>
           </button>
         </div>
 
@@ -155,19 +161,25 @@
       </button>
       <div class="pwa-info-header">
         <i class="bi bi-phone pwa-info-icon"></i>
-        <h5 id="pwa-info-title" class="pwa-info-title">Мобилна апликација (PWA) — ускоро</h5>
+        <h5 id="pwa-info-title" class="pwa-info-title">Мобилна апликација (PWA)</h5>
       </div>
       <p class="pwa-info-intro">
-        Припремамо мобилну верзију платформе <strong style="color: gold;">КАРТА.СРБ</strong> као прогресивну веб апликацију (PWA).
-        Радиће као класична апликација на телефону, без потребе за преузимањем са <em>Google Play</em> или <em>App Store</em> продавница — заузима минимално простора и увијек је ажурна.
+        Платформу <strong style="color: gold;">КАРТА.СРБ</strong> можете инсталирати на телефон или рачунар као прогресивну веб апликацију (PWA).
+        Ради као класична апликација преко цијелог екрана, без преузимања са <em>Google Play</em> или <em>App Store</em> продавница — заузима минимално простора и увијек је ажурна.
       </p>
+
+      <div id="pwa-install-action-wrap" class="text-center my-3" style="display: none;">
+        <button type="button" id="pwa-install-now-btn" class="btn btn-warning font-weight-bold px-4">
+          <i class="bi bi-download mr-1"></i> Инсталирај апликацију
+        </button>
+      </div>
 
       <div class="pwa-platform-box">
         <div class="pwa-platform-title">
           <i class="bi bi-phone-fill"></i> Android (Chrome / Edge / Samsung Internet)
         </div>
         <p class="mb-0">
-          Када мобилна верзија буде активна, моћи ћете је инсталирати једним додиром на дугме <strong>„Инсталирај апликацију“</strong> или путем менија прегледача (<i class="bi bi-three-dots-vertical"></i> &rarr; <em>Инсталирај апликацију</em> / <em>Додај на почетни екран</em>).
+          Инсталирајте једним додиром на дугме <strong>„Инсталирај апликацију“</strong> изнад (када га прегледач понуди) или путем менија прегледача (<i class="bi bi-three-dots-vertical"></i> &rarr; <em>Инсталирај апликацију</em> / <em>Додај на почетни екран</em>).
         </p>
       </div>
 
@@ -186,8 +198,8 @@
       </div>
 
       <p class="pwa-info-note">
-        <i class="bi bi-info-circle"></i>
-        Мобилна PWA верзија је тренутно у припреми. До тада платформу већ можете користити на телефону директно путем веб прегледача.
+        <i class="bi bi-bell"></i>
+        Након пријаве, у дијелу <strong>Корисник</strong> можете изабрати да ли желите да примате „пуш“ обавјештења на уређају, обавјештења е-поштом или оба. На iPhone/iPad уређајима „пуш“ обавјештења раде након додавања апликације на почетни екран.
       </p>
 
       <div class="text-center mt-3">
@@ -196,7 +208,8 @@
     </div>
   </div>
 
-  <script src="index.js?v=2"></script>
+  <script src="js/pwa.js?v=1"></script>
+  <script src="index.js?v=3"></script>
 </body>
 
 </html>

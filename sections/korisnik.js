@@ -100,12 +100,16 @@ function populateEditForm(user) {
         $('#avatar_picker_collapse').addClass('show');
     }
     syncSelectedAvatar(user.slika_url || '');
-    // Set notifications checkboxes
+    // Set notifications checkboxes & channel
     $('#edit_obavjestenja').prop('checked', user.obavjestenja == 1);
     const misljenjaNotif = (user.obavjestenja_misljenja === undefined || user.obavjestenja_misljenja === null)
         ? true
         : (user.obavjestenja_misljenja == 1 || user.obavjestenja_misljenja === true);
     $('#edit_obavjestenja_misljenja').prop('checked', misljenjaNotif);
+    $('#edit_kanal_obavjestenja').val(user.kanal_obavjestenja || 'email');
+    if (typeof refreshPushUiState === 'function') {
+        refreshPushUiState(user.push_devices_count);
+    }
 
     // Password fields remain empty
     $('#edit_lozinka').val('');
@@ -296,6 +300,9 @@ function initKorisnikSection() {
 
     // Load user's contributed themes for download
     loadUserContributedThemes();
+
+    // Initialize Web Push & notification channel controls
+    initPushNotificationControls();
 
     $('#edit_obavjestenja').off('change').on('change', function () {
         // Alert messages removed per user request
@@ -558,7 +565,8 @@ function initKorisnikSection() {
                     lozinka: lozinka,
                     nova_lozinka: nova_lozinka || null,
                     obavjestenja: obavjestenja,
-                    obavjestenja_misljenja: obavjestenja_misljenja
+                    obavjestenja_misljenja: obavjestenja_misljenja,
+                    kanal_obavjestenja: $('#edit_kanal_obavjestenja').val() || 'email'
                 };
 
                 // Submit to server
@@ -643,6 +651,170 @@ function loadUserContributedThemes() {
     }).fail(function () {
         console.error('Failed to load contributed themes');
         listContainer.empty().append('<div class="text-danger small">Грешка при учитавању листа тема.</div>');
+    });
+}
+
+// --- Web Push & Notification Channel Controls ---
+function showPushFeedback(message, isError) {
+    const $fb = $('#push_action_feedback');
+    $fb.css('color', isError ? '#c0392b' : '#2e7d32').text(message).show();
+    clearTimeout(window._pushFeedbackTimer);
+    window._pushFeedbackTimer = setTimeout(function () {
+        $fb.fadeOut(300);
+    }, 5000);
+}
+
+async function refreshPushUiState(knownDeviceCount) {
+    const $status = $('#push_device_status');
+    const $toggleBtn = $('#btn_toggle_push');
+    const $testBtn = $('#btn_test_push');
+    const $badge = $('#push_devices_badge');
+
+    if (typeof knownDeviceCount === 'number') {
+        $badge.text(knownDeviceCount > 0 ? `Активних уређаја: ${knownDeviceCount}` : '');
+    }
+
+    if (!window.kartaPwa || !window.kartaPwa.isPushSupported()) {
+        $status.text('Овај прегледач не подржава „пуш“ обавјештења.');
+        $toggleBtn.hide();
+        $testBtn.hide();
+        return;
+    }
+
+    if (window.kartaPwa.isIos() && !window.kartaPwa.isStandalone()) {
+        $status.text('На iPhone/iPad уређају прво додајте Карта.СРБ на почетни екран (Safari → Подијели → Додај на почетни екран), па овдје укључите „пуш“ обавјештења.');
+        $toggleBtn.hide();
+        $testBtn.hide();
+        return;
+    }
+
+    const permission = window.kartaPwa.getNotificationPermission();
+    if (permission === 'denied') {
+        $status.text('„Пуш“ обавјештења су блокирана у подешавањима прегледача. Дозволите их у подешавањима сајта да бисте их укључили.');
+        $toggleBtn.hide();
+        $testBtn.hide();
+        return;
+    }
+
+    try {
+        const config = await window.kartaPwa.fetchPushConfig();
+        if (!config.enabled) {
+            $status.text('„Пуш“ обавјештења тренутно нису активна на серверу.');
+            $toggleBtn.hide();
+            $testBtn.hide();
+            return;
+        }
+
+        const sub = await window.kartaPwa.getCurrentPushSubscription();
+        if (sub) {
+            $status.html('<span style="color: #2e7d32;"><i class="bi bi-check-circle-fill mr-1"></i>„Пуш“ обавјештења су укључена на овом уређају.</span>');
+            $toggleBtn
+                .data('subscribed', true)
+                .removeClass('btn-outline-warning')
+                .addClass('btn-outline-danger')
+                .css('color', '')
+                .text('Искључи на овом уређају')
+                .show();
+            $testBtn.show();
+        } else {
+            $status.text('„Пуш“ обавјештења нису укључена на овом уређају.');
+            $toggleBtn
+                .data('subscribed', false)
+                .removeClass('btn-outline-danger')
+                .addClass('btn-outline-warning')
+                .css('color', '#333')
+                .text('Укључи „пуш“ на овом уређају')
+                .show();
+            $testBtn.hide();
+        }
+    } catch (err) {
+        console.warn('Push UI refresh error:', err);
+        $status.text('Није могуће провјерити статус „пуш“ обавјештења.');
+    }
+}
+
+function initPushNotificationControls() {
+    refreshPushUiState(window.korisnikUserData?.user?.push_devices_count);
+
+    $('#edit_kanal_obavjestenja').off('change').on('change', function () {
+        const selectedChannel = $(this).val();
+        $.ajax({
+            url: '/api/push/channel',
+            method: 'PUT',
+            contentType: 'application/json',
+            data: JSON.stringify({ kanal_obavjestenja: selectedChannel }),
+            success: function (resp) {
+                if (window.korisnikUserData && window.korisnikUserData.user) {
+                    window.korisnikUserData.user.kanal_obavjestenja = resp.kanal_obavjestenja;
+                }
+                showPushFeedback('Начин пријема обавјештења је сачуван.', false);
+            },
+            error: function (xhr) {
+                const msg = (xhr.responseJSON && xhr.responseJSON.error) || 'Грешка при чувању подешавања.';
+                showPushFeedback(msg, true);
+            }
+        });
+    });
+
+    $('#btn_toggle_push').off('click').on('click', async function () {
+        if (!window.kartaPwa) return;
+        const $btn = $(this);
+        const isSubscribed = Boolean($btn.data('subscribed'));
+        $btn.prop('disabled', true);
+
+        try {
+            if (isSubscribed) {
+                const res = await window.kartaPwa.unsubscribePush();
+                if (window.korisnikUserData && window.korisnikUserData.user) {
+                    window.korisnikUserData.user.push_devices_count = res.subscriptionCount || 0;
+                }
+                await refreshPushUiState(res.subscriptionCount || 0);
+                showPushFeedback('„Пуш“ обавјештења су искључена на овом уређају.', false);
+            } else {
+                const res = await window.kartaPwa.subscribePush();
+                if (window.korisnikUserData && window.korisnikUserData.user) {
+                    window.korisnikUserData.user.push_devices_count = res.subscriptionCount || 1;
+                }
+                // If user was on email-only, switch channel to push automatically for convenience
+                if ($('#edit_kanal_obavjestenja').val() === 'email') {
+                    $('#edit_kanal_obavjestenja').val('push');
+                    $.ajax({
+                        url: '/api/push/channel',
+                        method: 'PUT',
+                        contentType: 'application/json',
+                        data: JSON.stringify({ kanal_obavjestenja: 'push' }),
+                        success: function () {
+                            if (window.korisnikUserData && window.korisnikUserData.user) {
+                                window.korisnikUserData.user.kanal_obavjestenja = 'push';
+                            }
+                        }
+                    });
+                    showPushFeedback('„Пуш“ обавјештења су укључена и изабрана као начин пријема.', false);
+                } else {
+                    showPushFeedback('„Пуш“ обавјештења су укључена на овом уређају.', false);
+                }
+                await refreshPushUiState(res.subscriptionCount || 1);
+            }
+        } catch (err) {
+            showPushFeedback(err.message || 'Грешка при промјени „пуш“ обавјештења.', true);
+            await refreshPushUiState();
+        } finally {
+            $btn.prop('disabled', false);
+        }
+    });
+
+    $('#btn_test_push').off('click').on('click', async function () {
+        if (!window.kartaPwa) return;
+        const $btn = $(this);
+        $btn.prop('disabled', true);
+        try {
+            await window.kartaPwa.sendTestPush();
+            showPushFeedback('Пробно „пуш“ обавјештење је послато!', false);
+        } catch (err) {
+            showPushFeedback(err.message || 'Слање пробног обавјештења није успјело.', true);
+        } finally {
+            $btn.prop('disabled', false);
+        }
     });
 }
 

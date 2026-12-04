@@ -26,6 +26,12 @@ services:
         sync: false # Mapbox public token (streets & satellite-streets)
       - key: MAPBOX_TOKEN_CLEAN
         sync: false # Mapbox public token (custom clean terrain & satellite)
+      - key: VAPID_PUBLIC_KEY
+        sync: false # Web Push VAPID public key
+      - key: VAPID_PRIVATE_KEY
+        sync: false # Web Push VAPID private key
+      - key: VAPID_SUBJECT
+        value: mailto:kontakt@karta.srb
     disk:
       name: karta-uploads
       mountPath: /opt/render/project/src/uploads

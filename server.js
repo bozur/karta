@@ -14,6 +14,7 @@ const zlib = require('zlib');
 const archiver = require('archiver');
 const FormData = require('form-data');
 const axios = require('axios');
+const webpush = require('web-push');
 
 // Dynamic import for file-type (ESM module)
 let FileType;
@@ -1478,6 +1479,257 @@ app.post('/api/search', async (req, res) => {
 });
 
 
+// ============================================
+// Web Push (VAPID) Configuration & Helpers
+// ============================================
+const VAPID_PUBLIC_KEY = (process.env.VAPID_PUBLIC_KEY || '').trim();
+const VAPID_PRIVATE_KEY = (process.env.VAPID_PRIVATE_KEY || '').trim();
+const VAPID_SUBJECT = (process.env.VAPID_SUBJECT || 'mailto:kontakt@karta.srb').trim();
+const isWebPushConfigured = Boolean(VAPID_PUBLIC_KEY && VAPID_PRIVATE_KEY);
+
+if (isWebPushConfigured) {
+    try {
+        webpush.setVapidDetails(VAPID_SUBJECT, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY);
+        console.log('✓ Web Push (VAPID) configured');
+    } catch (vapidErr) {
+        console.error('Failed to configure Web Push VAPID details:', vapidErr.message);
+    }
+} else {
+    console.warn('Web Push (VAPID) keys not set in environment; push delivery disabled.');
+}
+
+function normalizeNotificationChannel(value) {
+    const v = String(value || '').trim().toLowerCase();
+    if (v === 'push' || v === 'oba' || v === 'email') return v;
+    return 'email';
+}
+
+async function ensurePushNotificationSchema() {
+    try {
+        const pool = await poolPromise;
+        await pool.request().query(`
+            ALTER TABLE korisnik ADD COLUMN IF NOT EXISTS kanal_obavjestenja VARCHAR(16) NOT NULL DEFAULT 'email'
+        `);
+        await pool.request().query(`
+            CREATE TABLE IF NOT EXISTS push_subscriptions (
+                id SERIAL PRIMARY KEY,
+                user_id INTEGER NOT NULL REFERENCES korisnik(id) ON DELETE CASCADE,
+                endpoint TEXT NOT NULL UNIQUE,
+                p256dh TEXT NOT NULL,
+                auth TEXT NOT NULL,
+                user_agent VARCHAR(255),
+                created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+                last_used_at TIMESTAMPTZ
+            )
+        `);
+        await pool.request().query(`
+            CREATE INDEX IF NOT EXISTS idx_push_subscriptions_user_id ON push_subscriptions(user_id)
+        `);
+        console.log('Push notification schema ensured');
+    } catch (err) {
+        console.error('Error ensuring push notification schema:', err);
+    }
+}
+
+async function getUserPushSubscriptionCount(pool, userId) {
+    try {
+        const res = await pool.request()
+            .input('userId', sql.Int, userId)
+            .query('SELECT COUNT(*)::int AS cnt FROM push_subscriptions WHERE user_id = @userId');
+        return Number(res.recordset[0]?.cnt || 0);
+    } catch (err) {
+        return 0;
+    }
+}
+
+async function sendPushToUser(pool, userId, payload) {
+    if (!isWebPushConfigured || !userId) {
+        return { attempted: 0, delivered: 0 };
+    }
+    try {
+        const subsRes = await pool.request()
+            .input('userId', sql.Int, userId)
+            .query('SELECT id, endpoint, p256dh, auth FROM push_subscriptions WHERE user_id = @userId');
+
+        const subs = subsRes.recordset || [];
+        if (subs.length === 0) {
+            return { attempted: 0, delivered: 0 };
+        }
+
+        const jsonPayload = JSON.stringify({
+            title: payload.title || 'Карта.СРБ',
+            body: payload.body || '',
+            url: payload.url || '/karta.html',
+            tag: payload.tag || 'karta-general',
+            renotify: Boolean(payload.renotify),
+            icon: '/slike/pwa/icon-192.png',
+            badge: '/slike/pwa/icon-192.png'
+        });
+
+        let delivered = 0;
+        for (const sub of subs) {
+            const pushSub = {
+                endpoint: sub.endpoint,
+                keys: {
+                    p256dh: sub.p256dh,
+                    auth: sub.auth
+                }
+            };
+            try {
+                await webpush.sendNotification(pushSub, jsonPayload, { TTL: 86400 });
+                delivered++;
+                pool.request()
+                    .input('subId', sql.Int, sub.id)
+                    .query('UPDATE push_subscriptions SET last_used_at = NOW() WHERE id = @subId')
+                    .catch(() => {});
+            } catch (pushErr) {
+                const statusCode = pushErr.statusCode;
+                if (statusCode === 404 || statusCode === 410) {
+                    // Subscription expired or revoked -> clean up
+                    await pool.request()
+                        .input('subId', sql.Int, sub.id)
+                        .query('DELETE FROM push_subscriptions WHERE id = @subId')
+                        .catch(() => {});
+                } else {
+                    console.warn(`Web Push delivery error (user=${userId}, status=${statusCode}):`, pushErr.message);
+                }
+            }
+        }
+        return { attempted: subs.length, delivered };
+    } catch (err) {
+        console.error('Error in sendPushToUser:', err);
+        return { attempted: 0, delivered: 0 };
+    }
+}
+
+// Push Notification API endpoints
+app.get('/api/push/config', (req, res) => {
+    res.json({
+        enabled: isWebPushConfigured,
+        publicKey: isWebPushConfigured ? VAPID_PUBLIC_KEY : null
+    });
+});
+
+app.get('/api/push/status', async (req, res) => {
+    try {
+        const pool = await poolPromise;
+        const userId = req.session.user.id;
+        const count = await getUserPushSubscriptionCount(pool, userId);
+        const channelRes = await pool.request()
+            .input('id', sql.Int, userId)
+            .query("SELECT COALESCE(kanal_obavjestenja, 'email') AS kanal_obavjestenja FROM korisnik WHERE id = @id");
+        res.json({
+            enabled: isWebPushConfigured,
+            subscriptionCount: count,
+            kanal_obavjestenja: normalizeNotificationChannel(channelRes.recordset[0]?.kanal_obavjestenja)
+        });
+    } catch (err) {
+        console.error('Error fetching push status:', err);
+        res.status(500).json({ error: 'Грешка при провјери статуса „пуш“ обавјештења' });
+    }
+});
+
+app.put('/api/push/channel', async (req, res) => {
+    try {
+        const channel = normalizeNotificationChannel(req.body?.kanal_obavjestenja);
+        const pool = await poolPromise;
+        await pool.request()
+            .input('id', sql.Int, req.session.user.id)
+            .input('channel', sql.NVarChar, channel)
+            .query('UPDATE korisnik SET kanal_obavjestenja = @channel WHERE id = @id');
+        res.json({ success: true, kanal_obavjestenja: channel });
+    } catch (err) {
+        console.error('Error updating notification channel:', err);
+        res.status(500).json({ error: 'Грешка при чувању начина пријема обавјештења' });
+    }
+});
+
+app.post('/api/push/subscribe', async (req, res) => {
+    if (!isWebPushConfigured) {
+        return res.status(503).json({ error: '„Пуш“ обавјештења нису конфигурисана на серверу' });
+    }
+    const sub = req.body?.subscription;
+    const endpoint = sub?.endpoint;
+    const p256dh = sub?.keys?.p256dh;
+    const auth = sub?.keys?.auth;
+    const userAgent = String(req.body?.userAgent || req.headers['user-agent'] || '').slice(0, 250);
+
+    if (!endpoint || !p256dh || !auth) {
+        return res.status(400).json({ error: 'Неисправни подаци за „пуш“ претплату' });
+    }
+
+    try {
+        const pool = await poolPromise;
+        const userId = req.session.user.id;
+        await pool.request()
+            .input('userId', sql.Int, userId)
+            .input('endpoint', sql.NVarChar, endpoint)
+            .input('p256dh', sql.NVarChar, p256dh)
+            .input('auth', sql.NVarChar, auth)
+            .input('userAgent', sql.NVarChar, userAgent)
+            .query(`
+                INSERT INTO push_subscriptions (user_id, endpoint, p256dh, auth, user_agent, created_at, last_used_at)
+                VALUES (@userId, @endpoint, @p256dh, @auth, @userAgent, NOW(), NOW())
+                ON CONFLICT (endpoint) DO UPDATE SET
+                    user_id = EXCLUDED.user_id,
+                    p256dh = EXCLUDED.p256dh,
+                    auth = EXCLUDED.auth,
+                    user_agent = EXCLUDED.user_agent,
+                    last_used_at = NOW()
+            `);
+
+        const count = await getUserPushSubscriptionCount(pool, userId);
+        res.json({ success: true, subscriptionCount: count });
+    } catch (err) {
+        console.error('Error saving push subscription:', err);
+        res.status(500).json({ error: 'Грешка при чувању „пуш“ претплате' });
+    }
+});
+
+app.post('/api/push/unsubscribe', async (req, res) => {
+    const endpoint = req.body?.endpoint;
+    if (!endpoint) {
+        return res.status(400).json({ error: 'Недостаје endpoint претплате' });
+    }
+    try {
+        const pool = await poolPromise;
+        const userId = req.session.user.id;
+        await pool.request()
+            .input('userId', sql.Int, userId)
+            .input('endpoint', sql.NVarChar, endpoint)
+            .query('DELETE FROM push_subscriptions WHERE user_id = @userId AND endpoint = @endpoint');
+        const count = await getUserPushSubscriptionCount(pool, userId);
+        res.json({ success: true, subscriptionCount: count });
+    } catch (err) {
+        console.error('Error removing push subscription:', err);
+        res.status(500).json({ error: 'Грешка при уклањању „пуш“ претплате' });
+    }
+});
+
+app.post('/api/push/test', async (req, res) => {
+    if (!isWebPushConfigured) {
+        return res.status(503).json({ error: '„Пуш“ обавјештења нису конфигурисана на серверу' });
+    }
+    try {
+        const pool = await poolPromise;
+        const userId = req.session.user.id;
+        const result = await sendPushToUser(pool, userId, {
+            title: 'Карта.СРБ — Пробно обавјештење',
+            body: '„Пуш“ обавјештења на овом уређају раде исправно!',
+            url: '/karta.html',
+            tag: 'karta-test',
+            renotify: true
+        });
+        if (result.delivered === 0) {
+            return res.status(400).json({ error: 'Нема активног уређаја за пријем „пуш“ обавјештења.' });
+        }
+        res.json({ success: true, delivered: result.delivered });
+    } catch (err) {
+        console.error('Error sending test push:', err);
+        res.status(500).json({ error: 'Грешка при слању пробног „пуш“ обавјештења' });
+    }
+});
+
 // Comment email notification helpers (direct recipient only + 20-min cooldown)
 const COMMENT_EMAIL_COOLDOWN_MS = 20 * 60 * 1000;
 const commentEmailCooldown = new Map();
@@ -1616,10 +1868,15 @@ async function sendCommentNotificationEmail({ pool, parent, table, targetId, tar
 
         const recipientRes = await pool.request()
             .input('recipientId', sql.Int, recipientId)
-            .query('SELECT eposta, COALESCE(obavjestenja_misljenja, 1) AS obavjestenja_misljenja FROM korisnik WHERE id = @recipientId');
+            .query("SELECT eposta, COALESCE(obavjestenja_misljenja, 1) AS obavjestenja_misljenja, COALESCE(kanal_obavjestenja, 'email') AS kanal_obavjestenja FROM korisnik WHERE id = @recipientId");
 
         const recipient = recipientRes.recordset[0];
-        if (!recipient || !recipient.eposta || Number(recipient.obavjestenja_misljenja) !== 1) {
+        if (!recipient || Number(recipient.obavjestenja_misljenja) !== 1) {
+            return;
+        }
+
+        const channel = normalizeNotificationChannel(recipient.kanal_obavjestenja);
+        if (channel === 'email' && !recipient.eposta) {
             return;
         }
 
@@ -1631,21 +1888,39 @@ async function sendCommentNotificationEmail({ pool, parent, table, targetId, tar
             }
         }
 
-        const safeCommenter = escapeEmailHtml(commenterName || 'Корисник');
-        const safeTarget = escapeEmailHtml(notificationTargetLabel);
+        let pushDelivered = 0;
+        if (channel === 'push' || channel === 'oba') {
+            const pushResult = await sendPushToUser(pool, recipientId, {
+                title: 'Ново мишљење — Карта.СРБ',
+                body: `Корисник „${commenterName || 'Корисник'}“ је дао мишљење у вези ${notificationTargetLabel}.`,
+                url: '/karta.html',
+                tag: `comment-${table}-${targetId}`,
+                renotify: true
+            });
+            pushDelivered = pushResult.delivered;
+        }
 
-        await sendEmail({
-            to: recipient.eposta,
-            subject: 'Ново мишљење на ваш унос — karta.srb',
-            html: `
+        const shouldSendEmail =
+            Boolean(recipient.eposta) &&
+            (channel === 'email' || channel === 'oba' || (channel === 'push' && pushDelivered === 0));
+
+        if (shouldSendEmail) {
+            const safeCommenter = escapeEmailHtml(commenterName || 'Корисник');
+            const safeTarget = escapeEmailHtml(notificationTargetLabel);
+
+            await sendEmail({
+                to: recipient.eposta,
+                subject: 'Ново мишљење на ваш унос — karta.srb',
+                html: `
                 <p>Поштовани,</p>
                 <p>Корисник <strong>„${safeCommenter}“</strong> је дао мишљење у вези ${safeTarget} које сте унели на странама <a href="https://karta.srb">karta.srb</a>.</p>
                 <p>Поштујте свачије мишљење и будите благонаклони у опхођењу.</p>
                 <p style="font-size: 12px; color: #666; margin-top: 20px;">
-                    Ова обавјештења можете у сваком тренутку искључити на страни „Корисник“ на <a href="https://karta.srb">karta.srb</a>.
+                    Ова обавјештења можете у сваком тренутку искључити или пребацити на „пуш“ обавјештења на страни „Корисник“ на <a href="https://karta.srb">karta.srb</a>.
                 </p>
             `
-        });
+            });
+        }
     } catch (err) {
         console.error('Error sending comment notification email:', err);
     }
@@ -2939,7 +3214,7 @@ app.get('/api/user-info', async (req, res) => {
         // 1. Fetch user profile
         const userResult = await pool.request()
             .input('id', sql.Int, userId)
-            .query('SELECT id, ime, prezime, korisnik, eposta, slika_url, pristup0, pristup1, brojac_pristupa, obavjestenja, COALESCE(obavjestenja_misljenja, 1) AS obavjestenja_misljenja FROM korisnik WHERE id = @id');
+            .query("SELECT id, ime, prezime, korisnik, eposta, slika_url, pristup0, pristup1, brojac_pristupa, obavjestenja, COALESCE(obavjestenja_misljenja, 1) AS obavjestenja_misljenja, COALESCE(kanal_obavjestenja, 'email') AS kanal_obavjestenja FROM korisnik WHERE id = @id");
 
         if (userResult.recordset.length === 0) {
             return res.status(404).json({ error: 'User not found' });
@@ -3000,6 +3275,8 @@ app.get('/api/user-info', async (req, res) => {
             teme: 0 // No specific tracking for new themes yet
         };
 
+        const pushDevicesCount = await getUserPushSubscriptionCount(pool, userId);
+
         res.json({
             user: {
                 id: user.id,
@@ -3012,7 +3289,9 @@ app.get('/api/user-info', async (req, res) => {
                 pristup1: user.pristup1,
                 brojac_pristupa: user.brojac_pristupa,
                 obavjestenja: user.obavjestenja,
-                obavjestenja_misljenja: user.obavjestenja_misljenja
+                obavjestenja_misljenja: user.obavjestenja_misljenja,
+                kanal_obavjestenja: normalizeNotificationChannel(user.kanal_obavjestenja),
+                push_devices_count: pushDevicesCount
             },
             stats: {
                 total: currentTotal,
@@ -3091,7 +3370,7 @@ app.put('/api/user/update', async (req, res) => {
         return res.status(401).json({ error: 'Not authenticated' });
     }
 
-    const { ime, prezime, korisnik, eposta, slika_url, lozinka, nova_lozinka, obavjestenja, obavjestenja_misljenja } = req.body;
+    const { ime, prezime, korisnik, eposta, slika_url, lozinka, nova_lozinka, obavjestenja, obavjestenja_misljenja, kanal_obavjestenja } = req.body;
 
     // Validate mandatory fields
     if (!eposta || !lozinka) {
@@ -3189,6 +3468,11 @@ app.put('/api/user/update', async (req, res) => {
         if (obavjestenja_misljenja !== null && obavjestenja_misljenja !== undefined) {
             updateFields.push('obavjestenja_misljenja = @obavjestenja_misljenja');
             request.input('obavjestenja_misljenja', sql.Int, obavjestenja_misljenja ? 1 : 0);
+        }
+
+        if (kanal_obavjestenja !== null && kanal_obavjestenja !== undefined) {
+            updateFields.push('kanal_obavjestenja = @kanal_obavjestenja');
+            request.input('kanal_obavjestenja', sql.NVarChar, normalizeNotificationChannel(kanal_obavjestenja));
         }
 
         // Execute update if there are fields to update
@@ -4623,29 +4907,63 @@ app.post('/api/novosti', async (req, res) => {
 
         // Send notifications to subscribers only when requested
         let emailSentCount = 0;
+        let pushSentCount = 0;
         if (shouldSendEmail) {
             try {
                 console.log('Fetching subscribers for news notification...');
                 const subscribersResult = await pool.request()
-                    .query("SELECT eposta FROM korisnik WHERE obavjestenja IS TRUE");
-                const subscribers = subscribersResult.recordset.map(r => r.eposta).filter(e => e);
+                    .query("SELECT id, eposta, COALESCE(kanal_obavjestenja, 'email') AS kanal_obavjestenja FROM korisnik WHERE obavjestenja IS TRUE");
+                const subscriberRows = subscribersResult.recordset || [];
 
-                console.log(`Found ${subscribers.length} subscribers.`);
+                console.log(`Found ${subscriberRows.length} subscribers.`);
 
-                if (subscribers.length > 0) {
-                    const subject = safeVaznost === 2
-                        ? 'Важна новост на странама Карта.СРБ'
-                        : 'Новости на странама Карта.СРБ';
+                const subject = safeVaznost === 2
+                    ? 'Важна новост на странама Карта.СРБ'
+                    : 'Новости на странама Карта.СРБ';
+                const pushTitle = safeVaznost === 2
+                    ? 'Важна новост — Карта.СРБ'
+                    : 'Новост — Карта.СРБ';
+                const plainNewsBody = String(opis || '').replace(/<[^>]*>/g, '').trim();
+                const pushBody = plainNewsBody.length > 180
+                    ? plainNewsBody.slice(0, 177) + '...'
+                    : plainNewsBody;
+
+                const emailRecipients = [];
+                for (const row of subscriberRows) {
+                    const channel = normalizeNotificationChannel(row.kanal_obavjestenja);
+                    let deliveredViaPush = 0;
+                    if (channel === 'push' || channel === 'oba') {
+                        const pushRes = await sendPushToUser(pool, row.id, {
+                            title: pushTitle,
+                            body: pushBody || 'Објављена је нова вијест на Карта.СРБ.',
+                            url: '/karta.html',
+                            tag: 'karta-novosti',
+                            renotify: true
+                        });
+                        deliveredViaPush = pushRes.delivered;
+                        if (deliveredViaPush > 0) {
+                            pushSentCount++;
+                        }
+                    }
+
+                    if (row.eposta && (channel === 'email' || channel === 'oba' || (channel === 'push' && deliveredViaPush === 0))) {
+                        emailRecipients.push(row.eposta);
+                    }
+                }
+
+                if (emailRecipients.length > 0) {
                     const data = await sendEmail({
                         to: 'kontakt@1.xn--80aa2azak.xn--90a3ac', // Primary recipient (self)
-                        bcc: subscribers,
+                        bcc: emailRecipients,
                         subject: subject,
                         html: `На странама Карта.СРБ је објављена новост: '${opis}'.
 <br><br>
-Ако желите да се одјавите са примања ових порука то можете да учините у дијелу "корисник" измјеном поља за обавјештавање!`
+Ако желите да се одјавите са примања ових порука или да пређете на „пуш“ обавјештења, то можете да учините у дијелу "корисник"!`
                     });
-                    emailSentCount = subscribers.length;
-                    console.log('News notifications sent successfully:', data);
+                    emailSentCount = emailRecipients.length;
+                    console.log('News notifications sent successfully (email:', emailSentCount, ', push:', pushSentCount, '):', data);
+                } else if (pushSentCount > 0) {
+                    console.log('News notifications sent via Web Push only to', pushSentCount, 'users.');
                 }
             } catch (emailErr) {
                 console.error('Error sending news notifications:', emailErr);
@@ -6741,12 +7059,25 @@ app.use('/uploads/zapisi', (req, res, next) => {
 });
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
+// Serve PWA Service Worker without caching & Manifest with standard MIME type
+app.get('/sw.js', (req, res) => {
+    res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+    res.setHeader('Content-Type', 'application/javascript; charset=utf-8');
+    res.sendFile(path.join(__dirname, 'sw.js'));
+});
+
+app.get('/manifest.webmanifest', (req, res) => {
+    res.setHeader('Content-Type', 'application/manifest+json; charset=utf-8');
+    res.sendFile(path.join(__dirname, 'manifest.webmanifest'));
+});
+
 // Serve static files (MUST be after API routes to avoid conflicts)
 app.use(express.static(path.join(__dirname, '.')));
 
 app.listen(port, () => {
     console.log(`Server running on http://localhost:${port}`);
     ensureCommentNotificationSchema();
+    ensurePushNotificationSchema();
 });
 
 // --- Monthly Digest Logic ---
