@@ -5,6 +5,7 @@ $(document).ready(function () {
     console.log('Opste section loaded');
     ucitajNovosti();
     ucitajStatistiku();
+    ucitajIzborPodrske();
 });
 
 async function ucitajNovosti() {
@@ -100,6 +101,106 @@ async function ucitajStatistiku() {
     }
 }
 
+async function ucitajIzborPodrske() {
+    const kontejner = document.getElementById('opste_podrska_lista');
+    if (!kontejner) return;
+
+    const grupe = [
+        {
+            kljuc: 'zaduzbinar',
+            naslov: 'Задужбинари',
+            opis: 'већа или дугорочна подршка',
+            ikona: 'bi-award-fill',
+            bojaIkone: '#b83b28'
+        },
+        {
+            kljuc: 'dobrotvor',
+            naslov: 'Добротвори',
+            opis: 'стална месечна подршка',
+            ikona: 'bi-heart-fill',
+            bojaIkone: '#e08e00'
+        },
+        {
+            kljuc: 'prijatelj',
+            naslov: 'Пријатељи карте',
+            opis: 'једнократна подршка',
+            ikona: 'bi-star-fill',
+            bojaIkone: '#3b7a9e'
+        }
+    ];
+
+    let dobrotvori = [];
+    try {
+        const response = await fetch('/api/opste/podrska');
+        if (response.ok) {
+            const data = await response.json();
+            if (data && data.success && Array.isArray(data.dobrotvori)) {
+                dobrotvori = data.dobrotvori;
+            }
+        }
+    } catch (err) {
+        console.error('Error loading izbor podrske:', err);
+    }
+
+    kontejner.innerHTML = '';
+
+    grupe.forEach(g => {
+        const clanovi = dobrotvori.filter(d => d.nivo === g.kljuc);
+
+        const grupaDiv = document.createElement('div');
+        grupaDiv.className = 'opste-podrska-grupa ' + g.kljuc;
+
+        const naslovDiv = document.createElement('div');
+        naslovDiv.className = 'opste-podrska-naslov';
+
+        const icon = document.createElement('i');
+        icon.className = 'bi ' + g.ikona;
+        icon.style.color = g.bojaIkone;
+        naslovDiv.appendChild(icon);
+
+        const naslovSpan = document.createElement('span');
+        naslovSpan.textContent = g.naslov;
+        naslovDiv.appendChild(naslovSpan);
+
+        const opisSpan = document.createElement('span');
+        opisSpan.className = 'opste-podrska-opis';
+        opisSpan.textContent = '— ' + g.opis;
+        naslovDiv.appendChild(opisSpan);
+
+        grupaDiv.appendChild(naslovDiv);
+
+        if (clanovi.length === 0) {
+            const praznoDiv = document.createElement('div');
+            praznoDiv.className = 'opste-podrska-prazno';
+            praznoDiv.textContent = 'Још нема објављених — будите међу првима.';
+            grupaDiv.appendChild(praznoDiv);
+        } else {
+            const ul = document.createElement('ul');
+            ul.className = 'opste-podrska-imena';
+
+            clanovi.forEach(c => {
+                const li = document.createElement('li');
+                const imeStrong = document.createElement('strong');
+                imeStrong.textContent = c.ime;
+                li.appendChild(imeStrong);
+
+                if (c.napomena) {
+                    const napSpan = document.createElement('span');
+                    napSpan.className = 'opste-podrska-napomena-stavka';
+                    napSpan.textContent = '(' + c.napomena + ')';
+                    li.appendChild(napSpan);
+                }
+                ul.appendChild(li);
+            });
+
+            grupaDiv.appendChild(ul);
+        }
+
+        kontejner.appendChild(grupaDiv);
+    });
+}
+
 // Ensure the functions are checking on global scope if needed
 window.ucitajNovosti = ucitajNovosti;
 window.ucitajStatistiku = ucitajStatistiku;
+window.ucitajIzborPodrske = ucitajIzborPodrske;

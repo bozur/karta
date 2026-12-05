@@ -2,25 +2,23 @@
 
 This document describes all features and behaviors of the "podrska" (support) tab for supporting the project (`карта.срб`) through data entry, document uploads, social media sharing, and financial contributions.
 
-**Last Updated:** 2026-11-22  
-**Files:** `sections/podrska.html`, `sections/podrska.js`, `karta.html`, `karta.js`, `server.js`, `database/create_podrska_uplate_tables.sql`
+**Last Updated:** 2026-12-05  
+**Files:** `sections/podrska.html`, `sections/podrska.js`, `sections/urednik.js`, `karta.html`, `karta.js`, `server.js`, `database/create_podrska_uplate_tables.sql`
 
 ---
 
 ## Overview
 
-The `podrska` tab uses an accordion-style layout matching the `opste` tab. The introductory paragraph is always visible, followed by four collapsible sections (`унос података`, `унос записа`, `друштвене мреже`, and `новчана подршка`).
+The `podrska` tab uses an accordion-style layout matching the `opste` tab, with three collapsible sections (`унос података`, `друштвене мреже`, and `новчана подршка`).
 
 ---
 
 ## 1. Accordion Structure
 
-- **Introductory paragraph**: Always visible below the `"Подршка"` title.
-- **Collapsible sections** (all collapsed by default, toggled via Bootstrap 4 `data-toggle="collapse"` with `bi-arrows-expand` icon):
-  1. `унос података` (`#podrska_unos_podataka_sadrzaj`)
-  2. `унос записа` (`#podrska_unos_zapisa_sadrzaj`)
-  3. `друштвене мреже` (`#podrska_drustvene_mreze_sadrzaj`)
-  4. `новчана подршка` (`#podrska_novcana_sadrzaj`) — includes a live inline status badge (`#podrska_novcana_status`) right next to the expand icon showing current month progress (e.g., `3.200 РСД / 5.500 РСД (58%)`), colored orange when below technical costs and green when covered.
+- **Collapsible sections** (toggled via Bootstrap 4 `data-toggle="collapse"` with `bi-arrows-expand` icon):
+  1. `унос података` (`#podrska_unos_podataka_sadrzaj`) — covers items, events, records/documents, and opinions/ratings.
+  2. `друштвене мреже` (`#podrska_drustvene_mreze_sadrzaj`)
+  3. `новчана подршка` (`#podrska_novcana_sadrzaj`) — expanded by default; contains domestic/international payment options and a brief overview of what financial support enables.
 
 ---
 
@@ -62,24 +60,26 @@ All payment details are centralized in `PODRSKA_CONFIG` at the top of `sections/
 
 ---
 
-## 4. 12-Month Transparency Chart
+## 4. Purpose of Support Block (`Шта омогућава ваша подршка`)
 
-- Fetches live data from `GET /api/podrska/uplate` (with local fallback if unavailable).
-- Displays a legend (`покривени трошкови`, `испод трошкова`, `технички мјесечни трошкови: ... (хостинг+база+домен)`) and the note: *"Уплате мање од 1.000 РСД ће бити приказане збирно на крају месеца."*
-- Renders **12 stacked horizontal bars** for the past 12 months (current month highlighted at the top), scaled from `0 РСД` to `max(monthlyTechnicalCosts, maxMonthlyIncome)`, with a vertical dashed red reference line indicating monthly technical costs.
+- Public monthly income charts and live progress badges are intentionally omitted so visitors focus on the value and ongoing development of `карта.срб` rather than raw hosting bills.
+- Below the payment card, `.podrska-namena-kartica` lists four areas funded by donations: system operation (hosting, database, domain, backups), content maintenance (verification, approvals, corrections, user support), further development, and independence (ad-free operation).
 
 ---
 
-## 5. Database Tables & API Endpoints
+## 5. Private Donation Tracking (Owner Only)
 
 ### PostgreSQL Tables
 Auto-created on first request by `ensurePodrskaTables(pool)` in `server.js` (SQL also saved in `database/create_podrska_uplate_tables.sql`):
-- `podrska_podesavanja (kljuc VARCHAR(100) PRIMARY KEY, vrednost VARCHAR(255), azurirano TIMESTAMP)` — stores `mesecni_troskovi` (default `'5500'`).
+- `podrska_podesavanja (kljuc VARCHAR(100) PRIMARY KEY, vrednost VARCHAR(255), azurirano TIMESTAMP)` — stores `mesecni_troskovi` and `troskovi_odrzavanja`.
 - `uplate_mesecne (godina INTEGER, mesec INTEGER, iznos INTEGER, azurirano TIMESTAMP, PRIMARY KEY (godina, mesec))` — stores monthly donation totals in RSD.
+- `podrska_dobrotvori (id SERIAL PRIMARY KEY, ime VARCHAR(150), nivo VARCHAR(30), napomena VARCHAR(255), kreirano TIMESTAMP)` — stores opt-in supporters (`zaduzbinar`, `dobrotvor`, `prijatelj`) displayed in `опште → избор подршке` without monetary amounts.
 
 ### API Endpoints (`server.js`)
-- `GET /api/podrska/uplate` — Public endpoint returning `{ success, mesecniTroskovi, meseci }` for the past 12 months.
-- `POST /api/urednik/uplate` — Editor-only endpoint (managed from `Уредник → уплате`) to update `mesecniTroskovi` and monthly RSD totals.
+- `GET /api/urednik/uplate` (owner-only) — Returns `{ success, mesecniTroskovi, troskoviOdrzavanja, meseci }` for private tracking in `Уредник → уплате`.
+- `POST /api/urednik/uplate` (owner-only) — Updates `mesecniTroskovi`, `troskoviOdrzavanja`, and monthly RSD totals.
+- `GET /api/opste/podrska` (public) — Returns `{ success, dobrotvori }` (names, tiers, optional notes; no amounts) for `опште → избор подршке`.
+- `POST /api/urednik/dobrotvori` & `DELETE /api/urednik/dobrotvori/:id` (owner-only) — Add/remove opt-in supporters from `Уредник → уплате`.
 
 ---
 
@@ -89,3 +89,4 @@ Auto-created on first request by `ensurePodrskaTables(pool)` in `server.js` (SQL
 |------|---------|-------------|
 | 2025-12-04 | Initial documentation created | AI Assistant |
 | 2026-11-22 | Documented accordion layout, NBS IPS QR & Ko-fi/SWIFT payment tabs, 12-month chart, DB/API, and social media map image/video export | AI Assistant |
+| 2026-12-05 | Removed public 12-month income chart and header status badge; added "Шта омогућава ваша подршка" block; restricted `GET /api/urednik/uplate` to owner-only for private tracking | AI Assistant |

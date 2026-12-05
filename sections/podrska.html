@@ -9,24 +9,6 @@
         color: #d98a00;
     }
 
-    .podrska-novcana-status {
-        font-size: 0.82rem;
-        font-weight: 600;
-        margin-left: 6px;
-    }
-
-    .podrska-novcana-status.ispod {
-        color: #dc3545;
-    }
-
-    .podrska-novcana-status.pokriveno {
-        color: #d98a00;
-    }
-
-    .podrska-novcana-status.odrzavanje {
-        color: #0d6efd;
-    }
-
     .podrska-placanje-kartica {
         background: #f8f9fa;
         border: 1px solid #dee2e6;
@@ -333,199 +315,45 @@
         text-align: left;
     }
 
-    .podrska-grafikon-okvir {
+    .podrska-namena-kartica {
+        background: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-left: 3px solid #f5a615;
+        border-radius: 5px;
+        padding: 9px 11px;
         margin-top: 10px;
         text-align: left;
     }
 
-    .podrska-tekuci-rezime {
-        background: #f8f9fa;
-        border: 1px solid #dee2e6;
-        border-radius: 5px;
-        padding: 8px 10px;
-        margin-bottom: 10px;
+    .podrska-namena-naslov {
+        font-weight: 600;
         font-size: 0.85rem;
-        text-align: left;
-    }
-
-    .podrska-legenda {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
-        font-size: 0.76rem;
-        color: #555;
-        margin-bottom: 8px;
-        align-items: center;
-        text-align: left;
-    }
-
-    .podrska-legenda-stavka {
-        display: inline-flex;
-        align-items: center;
-        gap: 4px;
-    }
-
-    .podrska-legenda-boja {
-        display: inline-block;
-        width: 10px;
-        height: 10px;
-        border-radius: 2px;
-    }
-
-    .podrska-legenda-linija {
-        display: inline-block;
-        width: 0;
-        height: 12px;
-        border-left: 2px dashed #dc3545;
-    }
-
-    .podrska-legenda-linija-odrzavanje {
-        display: inline-block;
-        width: 0;
-        height: 12px;
-        border-left: 2px dashed #0d6efd;
-    }
-
-    .podrska-grafikon-redovi {
-        position: relative;
-        text-align: left;
-    }
-
-    .podrska-mesec-red {
-        display: flex;
-        align-items: center;
-        margin-bottom: 5px;
-        font-size: 0.8rem;
-        text-align: left;
-    }
-
-    .podrska-mesec-red.tekuci {
-        background: rgba(245, 166, 21, 0.12);
-        border-radius: 4px;
-        padding: 2px 3px;
-        margin-left: -3px;
-        margin-right: -3px;
-    }
-
-    .podrska-mesec-oznaka {
-        width: 64px;
-        flex-shrink: 0;
-        color: #333;
-        font-size: 0.78rem;
-        text-align: left;
-    }
-
-    .podrska-mesec-red.tekuci .podrska-mesec-oznaka {
-        font-weight: 700;
-        color: #000;
-    }
-
-    .podrska-traka-okvir {
-        position: relative;
-        flex: 1;
-        height: 14px;
-        background: #e9ecef;
-        border-radius: 3px;
-        overflow: visible;
-        margin: 0 8px;
-    }
-
-    .podrska-traka-ispuna {
-        height: 100%;
-        border-radius: 3px;
-        transition: width 0.35s ease;
-    }
-
-    .podrska-traka-ispuna.pokriveno {
-        background: #f5a615;
-    }
-
-    .podrska-traka-ispuna.odrzavanje {
-        background: #0d6efd;
-    }
-
-    .podrska-traka-ispuna.ispod {
-        background: #dc3545;
-    }
-
-    .podrska-troskovi-linija {
-        position: absolute;
-        top: -3px;
-        bottom: -3px;
-        width: 0;
-        border-left: 2px dashed #dc3545;
-        z-index: 2;
-        pointer-events: none;
-    }
-
-    .podrska-odrzavanje-linija {
-        position: absolute;
-        top: -3px;
-        bottom: -3px;
-        width: 0;
-        border-left: 2px dashed #0d6efd;
-        z-index: 2;
-        pointer-events: none;
-    }
-
-    .podrska-skala-odrzavanje {
-        position: absolute;
-        top: 0;
-        transform: translateX(-50%);
-        color: #0d6efd;
-        font-weight: 600;
-        white-space: nowrap;
-    }
-
-    .podrska-mesec-iznos {
-        width: 72px;
-        flex-shrink: 0;
-        text-align: right;
-        font-size: 0.78rem;
         color: #222;
-        white-space: nowrap;
+        margin-bottom: 6px;
     }
 
-    .podrska-mesec-red.tekuci .podrska-mesec-iznos {
-        font-weight: 700;
-    }
-
-    .podrska-skala-red {
+    .podrska-namena-lista {
+        list-style: none;
+        padding: 0;
+        margin: 0;
         display: flex;
-        align-items: center;
-        margin-top: 4px;
-        font-size: 0.72rem;
-        color: #666;
-        text-align: left;
+        flex-direction: column;
+        gap: 6px;
+        font-size: 0.81rem;
+        line-height: 1.45;
+        color: #333;
     }
 
-    .podrska-skala-traka {
-        position: relative;
-        flex: 1;
-        height: 16px;
-        margin: 0 8px;
+    .podrska-namena-lista li {
+        display: flex;
+        align-items: flex-start;
+        gap: 7px;
     }
 
-    .podrska-skala-nula {
-        position: absolute;
-        left: 0;
-        top: 0;
-    }
-
-    .podrska-skala-troskovi {
-        position: absolute;
-        top: 0;
-        transform: translateX(-50%);
-        color: #dc3545;
-        font-weight: 600;
-        white-space: nowrap;
-    }
-
-    .podrska-skala-maks {
-        position: absolute;
-        right: 0;
-        top: 0;
-        white-space: nowrap;
+    .podrska-namena-lista i {
+        color: #d98a00;
+        margin-top: 2px;
+        flex-shrink: 0;
     }
 
     .podrska-unos-lista {
@@ -790,7 +618,6 @@
     <!-- Новчана подршка -->
     <div id="podrska_novcana" class="mt-2 podrska-header sekcija-fiksni-deo" data-toggle="collapse" data-target="#podrska_novcana_sadrzaj">
         <strong>новчана подршка</strong> <span class="bi bi-arrows-expand ml-2"></span>
-        <span id="podrska_novcana_status" class="podrska-novcana-status"></span>
     </div>
     <div id="podrska_novcana_sadrzaj" class="collapse show sekcija-lista-scroll" data-parent="#podrska_accordion">
         <div style="margin-top: 10px; line-height: 1.6;">
@@ -809,7 +636,7 @@
                     <div id="podrska_desktop_qr" class="podrska-qr-okvir">
                         <div class="podrska-qr-levo">
                             <div style="font-weight: 600; font-size: 0.86rem;">
-                                НБС IPS QR код за уплату
+                                НБС IPS QR за једнократну уплату
                             </div>
                             <div class="podrska-iznos-red">
                                 <input type="number" id="podrska_iznos_input" class="form-control form-control-sm"
@@ -891,6 +718,13 @@
                         <span id="podrska_prikazi_qr_btn" class="podrska-toggle-link">
                             Прикажи QR код
                         </span>
+                    </div>
+
+                    <div style="font-size: 0.81rem; color: #333; line-height: 1.5; background: #fff8eb; border: 1px solid #f2dca6; border-radius: 5px; padding: 8px 10px; margin-top: 10px; text-align: left;">
+                        Посебно нам значи ако у својој м-банкинг апликацији поставите <u>месечни трајни налог</u>
+                        <strong>на било који износ</strong> — стабилна подршка нам омогућава да планирамо дугорочни
+                        развој, а по жељи можете бити наведени и као <strong>Добротвор</strong> у делу „опште → избор
+                        подршке“.
                     </div>
                 </div>
 
@@ -979,28 +813,16 @@
                 </div>
             </div>
 
-            <!-- Преглед за протеклих 12 месеци -->
-            <div class="podrska-grafikon-okvir">
-                <div class="podrska-legenda">
-                    <span class="podrska-legenda-stavka">
-                        <span class="podrska-legenda-linija"></span>
-                        <span id="podrska_legenda_troskovi">технички мјесечни трошкови: 5.500 РСД
-                            (хостинг+база+домен)</span>
-                    </span>
-                    <span class="podrska-legenda-stavka">
-                        <span class="podrska-legenda-linija-odrzavanje"></span>
-                        <span id="podrska_legenda_odrzavanje">основно одржавање: 30.000 РСД (одобравање, провјере, измјене, е-пошта)</span>
-                    </span>
-                </div>
-
-                <div id="podrska_grafikon_12m" class="podrska-grafikon-redovi">
-                    <!-- 12 месеци се генерише динамички -->
-                </div>
-
-                <div style="font-size: 0.76rem; color: #555; margin-top: 8px; text-align: left;">
-                    Уплате мање од 1.000 РСД ће бити приказане збирно на крају месеца.
-                    Сва средства изнад наведених трошкова биће наменски коришћена за даље унапређење и развој страна.
-                </div>
+            <!-- Шта омогућава подршка -->
+            <div class="podrska-namena-kartica">
+                <div class="podrska-namena-naslov">Шта омогућава ваша подршка</div>
+                <ul class="podrska-namena-lista">
+                    <li><i class="bi bi-shield-lock"></i> <span><strong>Заштита система и података</strong> — сигурност, заштита од напада и редовне резервне копије да прикупљени подаци трајно опстану.</span></li>
+                    <li><i class="bi bi-hdd-network"></i> <span><strong>Рад система</strong> — хостинг, база података и домен.</span></li>
+                    <li><i class="bi bi-check2-circle"></i> <span><strong>Одржавање садржаја</strong> — провјера, одобравање уноса, исправке и рад са корисницима.</span></li>
+                    <li><i class="bi bi-stars"></i> <span><strong>Даљи развој</strong> — нове функције, теме и стално унапређење карте.</span></li>
+                    <li><i class="bi bi-compass"></i> <span><strong>Независност</strong> — рад без реклама и утицаја спонзора.</span></li>
+                </ul>
             </div>
         </div>
     </div>

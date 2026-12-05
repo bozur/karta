@@ -3448,11 +3448,17 @@ var UPLATE_MESECI_NAZIVI = [
 function initUplateAdmin() {
     $('#urednik_uplate_podaci').off('show.bs.collapse shown.bs.collapse').on('show.bs.collapse', function () {
         loadUplateAdmin();
+        loadDobrotvoriAdmin();
     });
 
     const btnSacuvaj = document.getElementById('btn_sacuvaj_uplate');
     if (btnSacuvaj) {
         btnSacuvaj.onclick = saveUplateAdmin;
+    }
+
+    const btnDodajDobrotvora = document.getElementById('btn_dodaj_dobrotvora');
+    if (btnDodajDobrotvora) {
+        btnDodajDobrotvora.onclick = addDobrotvorAdmin;
     }
 }
 
@@ -3477,7 +3483,7 @@ async function loadUplateAdmin() {
     }
 
     try {
-        const response = await fetch('/api/podrska/uplate');
+        const response = await fetch('/api/urednik/uplate');
         const data = await response.json();
 
         if (!response.ok || !data.success) {
@@ -3579,6 +3585,130 @@ async function saveUplateAdmin() {
         showAlert(alertsDiv, 'Грешка на серверу при чувању података.', 'danger');
     } finally {
         if (btnSacuvaj) btnSacuvaj.disabled = false;
+    }
+}
+
+var DOBROTVORI_NIVO_NAZIVI = {
+    zaduzbinar: 'Задужбинар',
+    dobrotvor: 'Добротвор',
+    prijatelj: 'Пријатељ карте'
+};
+
+async function loadDobrotvoriAdmin() {
+    const tbody = document.getElementById('dobrotvori_lista_body');
+    const alertsDiv = document.getElementById('dobrotvori_alerts');
+    if (!tbody) return;
+
+    if (alertsDiv) {
+        alertsDiv.innerText = '';
+        alertsDiv.style.display = 'none';
+    }
+
+    try {
+        const response = await fetch('/api/opste/podrska');
+        const data = await response.json();
+        if (!response.ok || !data.success) {
+            throw new Error(data.error || 'Грешка при учитавању списка подршке.');
+        }
+
+        const lista = data.dobrotvori || [];
+        tbody.innerHTML = '';
+
+        if (lista.length === 0) {
+            tbody.innerHTML = '<tr><td colspan="3" style="padding: 6px; color: #777; font-style: italic;">Списак је тренутно празан.</td></tr>';
+            return;
+        }
+
+        lista.forEach(item => {
+            const tr = document.createElement('tr');
+            tr.style.borderBottom = '1px solid #eee';
+
+            const napomenaHtml = item.napomena
+                ? ` <span style="color: #666; font-size: 0.76rem;">(${escapeUrednikHtml(item.napomena)})</span>`
+                : '';
+
+            tr.innerHTML = `
+                <td style="padding: 5px; text-align: left;"><strong>${escapeUrednikHtml(item.ime)}</strong>${napomenaHtml}</td>
+                <td style="padding: 5px; text-align: left; white-space: nowrap;">${escapeUrednikHtml(DOBROTVORI_NIVO_NAZIVI[item.nivo] || item.nivo)}</td>
+                <td style="padding: 4px 5px; text-align: right;">
+                    <button type="button" class="btn btn-outline-danger btn-sm dobrotvor-obrisi-btn" data-id="${item.id}" title="Уклони са списка" style="padding: 1px 6px; font-size: 0.75rem;">
+                        <i class="bi bi-trash"></i>
+                    </button>
+                </td>
+            `;
+            tbody.appendChild(tr);
+        });
+
+        tbody.querySelectorAll('.dobrotvor-obrisi-btn').forEach(btn => {
+            btn.onclick = function () {
+                deleteDobrotvorAdmin(parseInt(this.getAttribute('data-id'), 10));
+            };
+        });
+    } catch (err) {
+        console.error('Error loading dobrotvori admin:', err);
+        tbody.innerHTML = '<tr><td colspan="3" style="padding: 6px; color: #dc3545;">Грешка при учитавању списка.</td></tr>';
+    }
+}
+
+async function addDobrotvorAdmin() {
+    const imeInput = document.getElementById('dobrotvor_ime_input');
+    const nivoSelect = document.getElementById('dobrotvor_nivo_select');
+    const napomenaInput = document.getElementById('dobrotvor_napomena_input');
+    const alertsDiv = document.getElementById('dobrotvori_alerts');
+    const btn = document.getElementById('btn_dodaj_dobrotvora');
+
+    const ime = imeInput ? imeInput.value.trim() : '';
+    const nivo = nivoSelect ? nivoSelect.value : 'prijatelj';
+    const napomena = napomenaInput ? napomenaInput.value.trim() : '';
+
+    if (!ime) {
+        showAlert(alertsDiv, 'Унесите име, надимак или назив организације.', 'danger');
+        if (imeInput) imeInput.focus();
+        return;
+    }
+
+    if (btn) btn.disabled = true;
+
+    try {
+        const response = await fetch('/api/urednik/dobrotvori', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ ime, nivo, napomena })
+        });
+        const data = await response.json();
+
+        if (response.ok && data.success) {
+            if (imeInput) imeInput.value = '';
+            if (napomenaInput) napomenaInput.value = '';
+            await loadDobrotvoriAdmin();
+            showAlert(alertsDiv, 'Додато на јавни списак подршке.', 'success');
+        } else {
+            showAlert(alertsDiv, data.error || 'Грешка при додавању.', 'danger');
+        }
+    } catch (err) {
+        console.error('Error adding dobrotvor:', err);
+        showAlert(alertsDiv, 'Грешка на серверу при додавању.', 'danger');
+    } finally {
+        if (btn) btn.disabled = false;
+    }
+}
+
+async function deleteDobrotvorAdmin(id) {
+    if (!id || !confirm('Уклонити овај унос са јавног списка подршке?')) return;
+    const alertsDiv = document.getElementById('dobrotvori_alerts');
+
+    try {
+        const response = await fetch('/api/urednik/dobrotvori/' + id, { method: 'DELETE' });
+        const data = await response.json();
+        if (response.ok && data.success) {
+            await loadDobrotvoriAdmin();
+            showAlert(alertsDiv, 'Унос је уклоњен са списка.', 'success');
+        } else {
+            showAlert(alertsDiv, data.error || 'Грешка при уклањању.', 'danger');
+        }
+    } catch (err) {
+        console.error('Error deleting dobrotvor:', err);
+        showAlert(alertsDiv, 'Грешка на серверу при уклањању.', 'danger');
     }
 }
 

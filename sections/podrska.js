@@ -17,44 +17,10 @@ var PODRSKA_CONFIG = {
         swift: 'RZBSRSBG',
         banka: 'Raiffeisen banka a.d. Beograd',
         svrha: 'podrska za razvoj karta.srb'
-    },
-
-    // Месечни трошкови у РСД (резервне вредности ако сервер није доступан)
-    mesecniTroskovi: 5500,
-    troskoviOdrzavanja: 30000,
-
-    // Тестни подаци за протеклих 12 месеци (индекс 0 = текући месец, индекс 11 = пре 11 месеци)
-    mesecniPrihodi: [
-        3200, // текући месец
-        6200,
-        4800,
-        5500,
-        7400,
-        3900,
-        5900,
-        4100,
-        2600,
-        6800,
-        5200,
-        4500
-    ]
+    }
 };
 
-var PODRSKA_MESECI_KRATKO = [
-    'јан', 'феб', 'мар', 'апр', 'мај', 'јун',
-    'јул', 'авг', 'сеп', 'окт', 'нов', 'дец'
-];
-
-var PODRSKA_MESECI_PUNO = [
-    'јануар', 'фебруар', 'март', 'април', 'мај', 'јун',
-    'јул', 'август', 'септембар', 'октобар', 'новембар', 'децембар'
-];
-
 var podrskaTrenutniQrDataUrl = '';
-
-function formatRsd(iznos) {
-    return Number(iznos || 0).toLocaleString('sr-RS');
-}
 
 function isMobileDevice() {
     return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ||
@@ -416,171 +382,10 @@ function pripremiTaboveIInostranstvo() {
     }
 }
 
-function prikaziGrafikon12Meseci(podaciSaServera) {
-    var kontejner = document.getElementById('podrska_grafikon_12m');
-    var statusEl = document.getElementById('podrska_novcana_status');
-    var legendaTroskoviEl = document.getElementById('podrska_legenda_troskovi');
-    var legendaOdrzavanjeEl = document.getElementById('podrska_legenda_odrzavanje');
-    if (!kontejner) return;
-
-    var troskovi = (podaciSaServera && typeof podaciSaServera.mesecniTroskovi === 'number')
-        ? podaciSaServera.mesecniTroskovi
-        : PODRSKA_CONFIG.mesecniTroskovi;
-
-    var troskoviOdrzavanja = (podaciSaServera && typeof podaciSaServera.troskoviOdrzavanja === 'number')
-        ? podaciSaServera.troskoviOdrzavanja
-        : PODRSKA_CONFIG.troskoviOdrzavanja;
-
-    var meseciPodaci = [];
-
-    if (podaciSaServera && Array.isArray(podaciSaServera.meseci) && podaciSaServera.meseci.length > 0) {
-        for (var m = 0; m < podaciSaServera.meseci.length; m++) {
-            var item = podaciSaServera.meseci[m];
-            var mesecIdx = (parseInt(item.mesec, 10) || 1) - 1;
-            meseciPodaci.push({
-                oznaka: PODRSKA_MESECI_KRATKO[mesecIdx] + ' ' + item.godina,
-                puniNaziv: PODRSKA_MESECI_PUNO[mesecIdx] + ' ' + item.godina,
-                iznos: Number(item.iznos) || 0,
-                jeTekuci: m === 0
-            });
-        }
-    } else {
-        var prihodi = PODRSKA_CONFIG.mesecniPrihodi.slice(0, 12);
-        while (prihodi.length < 12) {
-            prihodi.push(0);
-        }
-        var danas = new Date();
-        for (var i = 0; i < 12; i++) {
-            var d = new Date(danas.getFullYear(), danas.getMonth() - i, 1);
-            meseciPodaci.push({
-                oznaka: PODRSKA_MESECI_KRATKO[d.getMonth()] + ' ' + d.getFullYear(),
-                puniNaziv: PODRSKA_MESECI_PUNO[d.getMonth()] + ' ' + d.getFullYear(),
-                iznos: Number(prihodi[i]) || 0,
-                jeTekuci: i === 0
-            });
-        }
-    }
-
-    // Распон скале: од 0 РСД до максимума између прихода, техничких трошкова и трошкова одржавања
-    var maksPrihod = 0;
-    for (var j = 0; j < meseciPodaci.length; j++) {
-        if (meseciPodaci[j].iznos > maksPrihod) {
-            maksPrihod = meseciPodaci[j].iznos;
-        }
-    }
-    var maksSkala = Math.max(troskovi, troskoviOdrzavanja, maksPrihod, 1);
-    var pozicijaTroskova = troskovi > 0 ? (troskovi / maksSkala) * 100 : 0;
-    var pozicijaOdrzavanja = troskoviOdrzavanja > 0 ? (troskoviOdrzavanja / maksSkala) * 100 : 0;
-
-    if (legendaTroskoviEl) {
-        legendaTroskoviEl.textContent = 'технички мјесечни трошкови: ' + formatRsd(troskovi) + ' РСД (хостинг+база+домен)';
-    }
-    if (legendaOdrzavanjeEl) {
-        legendaOdrzavanjeEl.textContent = 'основно одржавање: ' + formatRsd(troskoviOdrzavanja) + ' РСД (одобравање, провјере, измјене, е-пошта)';
-    }
-
-    // Статус за текући месец одмах поред иконице за отварање "новчана подршка"
-    if (statusEl && meseciPodaci.length > 0) {
-        var tekuci = meseciPodaci[0];
-        var statusKlasa = 'ispod';
-        var ciljniIznos = troskovi;
-
-        if (troskoviOdrzavanja > 0 && tekuci.iznos >= troskoviOdrzavanja) {
-            statusKlasa = 'odrzavanje';
-            ciljniIznos = troskoviOdrzavanja;
-        } else if (tekuci.iznos >= troskovi) {
-            statusKlasa = 'pokriveno';
-            ciljniIznos = troskoviOdrzavanja > troskovi ? troskoviOdrzavanja : troskovi;
-        }
-
-        var procenat = ciljniIznos > 0 ? Math.round((tekuci.iznos / ciljniIznos) * 100) : 100;
-
-        statusEl.className = 'podrska-novcana-status ' + statusKlasa;
-        statusEl.textContent = formatRsd(tekuci.iznos) + ' РСД / ' + formatRsd(ciljniIznos) +
-            ' РСД (' + procenat + '%)';
-    }
-
-    var html = '';
-    for (var k = 0; k < meseciPodaci.length; k++) {
-        var stavka = meseciPodaci[k];
-        var sirinaProcenat = Math.min(100, (stavka.iznos / maksSkala) * 100);
-        var klasaBoje = 'ispod';
-        if (troskoviOdrzavanja > 0 && stavka.iznos >= troskoviOdrzavanja) {
-            klasaBoje = 'odrzavanje';
-        } else if (stavka.iznos >= troskovi) {
-            klasaBoje = 'pokriveno';
-        }
-        var klasaReda = stavka.jeTekuci ? 'podrska-mesec-red tekuci' : 'podrska-mesec-red';
-        var razlika = stavka.iznos - troskovi;
-        var tooltipTekst = stavka.puniNaziv + ': ' + formatRsd(stavka.iznos) + ' РСД (' +
-            (razlika >= 0
-                ? '+' + formatRsd(razlika) + ' РСД изнад техничких трошкова'
-                : formatRsd(Math.abs(razlika)) + ' РСД до покрића техничких трошкова') + ')';
-
-        html +=
-            '<div class="' + klasaReda + '" title="' + tooltipTekst + '">' +
-                '<span class="podrska-mesec-oznaka">' + stavka.oznaka + '</span>' +
-                '<div class="podrska-traka-okvir">' +
-                    '<div class="podrska-traka-ispuna ' + klasaBoje + '" style="width: ' + sirinaProcenat.toFixed(2) + '%;"></div>' +
-                    (troskovi > 0
-                        ? '<div class="podrska-troskovi-linija" style="left: ' + pozicijaTroskova.toFixed(2) + '%;" ' +
-                          'title="Месечни технички трошкови: ' + formatRsd(troskovi) + ' РСД"></div>'
-                        : '') +
-                    (troskoviOdrzavanja > 0
-                        ? '<div class="podrska-odrzavanje-linija" style="left: ' + pozicijaOdrzavanja.toFixed(2) + '%;" ' +
-                          'title="Основно одржавање: ' + formatRsd(troskoviOdrzavanja) + ' РСД (одобравање, провјере, измјене, е-пошта)"></div>'
-                        : '') +
-                '</div>' +
-                '<span class="podrska-mesec-iznos">' + formatRsd(stavka.iznos) + ' РСД</span>' +
-            '</div>';
-    }
-
-    // Доња скала: 0 РСД, ознака техничких трошкова, ознака одржавања (само кад има довољно простора да се не преклапају) и максимум
-    var prikaziOznakuTroskova = troskovi > 0 && pozicijaTroskova >= 24 && pozicijaTroskova <= 68;
-    var prikaziOznakuOdrzavanja = troskoviOdrzavanja > 0 && pozicijaOdrzavanja >= 24 && pozicijaOdrzavanja <= 68 &&
-        (!prikaziOznakuTroskova || Math.abs(pozicijaOdrzavanja - pozicijaTroskova) >= 22);
-
-    html +=
-        '<div class="podrska-skala-red">' +
-            '<span class="podrska-mesec-oznaka"></span>' +
-            '<div class="podrska-skala-traka">' +
-                '<span class="podrska-skala-nula">0 РСД</span>' +
-                (prikaziOznakuTroskova
-                    ? '<span class="podrska-skala-troskovi" style="left: ' + pozicijaTroskova.toFixed(2) + '%;">' +
-                      formatRsd(troskovi) + '</span>'
-                    : '') +
-                (prikaziOznakuOdrzavanja
-                    ? '<span class="podrska-skala-odrzavanje" style="left: ' + pozicijaOdrzavanja.toFixed(2) + '%;">' +
-                      formatRsd(troskoviOdrzavanja) + '</span>'
-                    : '') +
-                '<span class="podrska-skala-maks">' + formatRsd(maksSkala) + ' РСД</span>' +
-            '</div>' +
-            '<span class="podrska-mesec-iznos"></span>' +
-        '</div>';
-
-    kontejner.innerHTML = html;
-}
-
-async function ucitajPodatkeUplata() {
-    try {
-        var response = await fetch('/api/podrska/uplate');
-        if (!response.ok) throw new Error('HTTP ' + response.status);
-        var data = await response.json();
-        if (data && data.success) {
-            prikaziGrafikon12Meseci(data);
-            return;
-        }
-    } catch (err) {
-        console.warn('Није могуће учитати податке о уплатама са сервера, користе се локални подаци:', err);
-    }
-    prikaziGrafikon12Meseci(null);
-}
-
 function initPodrskaSection() {
     console.log('Podrska section initialized');
     pripremiPlacanje();
     pripremiDrustveneMreze();
-    ucitajPodatkeUplata();
 }
 
 // ============================================

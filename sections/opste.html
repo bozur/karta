@@ -30,6 +30,85 @@
     #opste_novosti_sadrzaj table tr.novost-jako-vazna td:first-child {
         border-left: 3px solid #f5a615;
     }
+
+    .opste-podrska-uvod {
+        font-size: 0.82rem;
+        color: #444;
+        line-height: 1.5;
+        margin-bottom: 10px;
+        text-align: left;
+    }
+
+    .opste-podrska-grupa {
+        background: #f3f8fb;
+        border: 1px solid #d5e3ec;
+        border-left: 3px solid #3b7a9e;
+        border-radius: 5px;
+        padding: 7px 10px;
+        margin-bottom: 8px;
+        text-align: left;
+    }
+
+    .opste-podrska-grupa.dobrotvor {
+        border-color: #f0dfb8;
+        border-left-color: #e08e00;
+        background: #fffaf0;
+    }
+
+    .opste-podrska-grupa.zaduzbinar {
+        border-color: #ecc9c3;
+        border-left-color: #b83b28;
+        background: #fdf4f2;
+    }
+
+    .opste-podrska-naslov {
+        font-weight: 600;
+        font-size: 0.85rem;
+        color: #222;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 5px;
+        margin-bottom: 4px;
+    }
+
+    .opste-podrska-opis {
+        font-size: 0.76rem;
+        font-weight: 400;
+        color: #666;
+    }
+
+    .opste-podrska-imena {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        font-size: 0.83rem;
+        color: #222;
+    }
+
+    .opste-podrska-imena li {
+        padding: 2px 0;
+    }
+
+    .opste-podrska-napomena-stavka {
+        color: #666;
+        font-size: 0.76rem;
+        margin-left: 5px;
+    }
+
+    .opste-podrska-prazno {
+        font-size: 0.78rem;
+        color: #777;
+        font-style: italic;
+    }
+
+    .opste-podrska-dno {
+        font-size: 0.76rem;
+        color: #666;
+        line-height: 1.45;
+        margin-top: 8px;
+        text-align: left;
+    }
 </style>
 
 <div class="sekcija-fiksni-vrh">
@@ -82,8 +161,17 @@
             </div>
             <div id="opste_podrska_sadrzaj" class="collapse" data-parent="#opste_accordion">
                 <div style="margin-top: 10px;">
-                    <!-- Content to be added later -->
-                    Нема података.
+                    <div class="opste-podrska-uvod">
+                        Захвалност свима који подржавају рад <strong>карта.срб</strong>. На списку су наведени само
+                        они који су изразили жељу да буду објављени (именом, надимком или називом организације).
+                    </div>
+                    <div id="opste_podrska_lista">
+                        <!-- Dynamic content will be loaded here -->
+                    </div>
+                    <div class="opste-podrska-dno">
+                        Ако сте подржали пројекат и желите да будете наведени, јавите нам се е-поштом са именом или
+                        надимком који желите да стоји.
+                    </div>
                 </div>
             </div>
 

@@ -17,3 +17,11 @@ CREATE TABLE IF NOT EXISTS uplate_mesecne (
     azurirano TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (godina, mesec)
 );
+
+CREATE TABLE IF NOT EXISTS podrska_dobrotvori (
+    id SERIAL PRIMARY KEY,
+    ime VARCHAR(150) NOT NULL,
+    nivo VARCHAR(30) NOT NULL CHECK (nivo IN ('zaduzbinar', 'dobrotvor', 'prijatelj')),
+    napomena VARCHAR(255),
+    kreirano TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

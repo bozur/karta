@@ -6773,6 +6773,15 @@ async function ensurePodrskaTables(pool) {
             PRIMARY KEY (godina, mesec)
         )
     `);
+    await pool.request().query(`
+        CREATE TABLE IF NOT EXISTS podrska_dobrotvori (
+            id SERIAL PRIMARY KEY,
+            ime VARCHAR(150) NOT NULL,
+            nivo VARCHAR(30) NOT NULL CHECK (nivo IN ('zaduzbinar', 'dobrotvor', 'prijatelj')),
+            napomena VARCHAR(255),
+            kreirano TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+        )
+    `);
     podrskaTablesInitialized = true;
 }
 
@@ -6818,9 +6827,12 @@ app.get('/api/podrska/promo-slike', async (req, res) => {
     }
 });
 
-// GET /api/podrska/uplate - Fetch monthly technical costs and last 12 months of donations
-app.get('/api/podrska/uplate', async (req, res) => {
+// GET /api/urednik/uplate - Fetch monthly technical costs and last 12 months of donations (owner only)
+app.get('/api/urednik/uplate', async (req, res) => {
     try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
         const pool = await poolPromise;
         await ensurePodrskaTables(pool);
 
@@ -6957,6 +6969,98 @@ app.post('/api/urednik/uplate', async (req, res) => {
     } catch (err) {
         console.error('Error saving podrska uplate:', err);
         res.status(500).json({ error: 'Грешка при чувању података о уплатама.' });
+    }
+});
+
+// GET /api/opste/podrska - Public list of opt-in supporters grouped by tier (no monetary amounts)
+app.get('/api/opste/podrska', async (req, res) => {
+    try {
+        const pool = await poolPromise;
+        await ensurePodrskaTables(pool);
+
+        const result = await pool.request().query(`
+            SELECT id, ime, nivo, napomena, kreirano
+            FROM podrska_dobrotvori
+            ORDER BY id ASC
+        `);
+
+        res.json({
+            success: true,
+            dobrotvori: result.recordset || []
+        });
+    } catch (err) {
+        console.error('Error fetching podrska dobrotvori:', err);
+        res.status(500).json({ error: 'Грешка при учитавању списка подршке.' });
+    }
+});
+
+// POST /api/urednik/dobrotvori - Add an opt-in supporter to public list (owner only)
+app.post('/api/urednik/dobrotvori', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const ime = String((req.body && req.body.ime) || '').trim();
+        const nivo = String((req.body && req.body.nivo) || '').trim();
+        const napomena = String((req.body && req.body.napomena) || '').trim();
+
+        if (!ime || ime.length > 150) {
+            return res.status(400).json({ error: 'Унесите име, надимак или назив организације (до 150 знакова).' });
+        }
+
+        if (!['zaduzbinar', 'dobrotvor', 'prijatelj'].includes(nivo)) {
+            return res.status(400).json({ error: 'Неисправан ниво подршке.' });
+        }
+
+        if (napomena.length > 255) {
+            return res.status(400).json({ error: 'Напомена може имати највише 255 знакова.' });
+        }
+
+        const pool = await poolPromise;
+        await ensurePodrskaTables(pool);
+
+        const insertRes = await pool.request()
+            .input('ime', sql.VarChar, ime)
+            .input('nivo', sql.VarChar, nivo)
+            .input('napomena', sql.VarChar, napomena || null)
+            .query(`
+                INSERT INTO podrska_dobrotvori (ime, nivo, napomena)
+                VALUES (@ime, @nivo, @napomena)
+                RETURNING id, ime, nivo, napomena, kreirano
+            `);
+
+        res.json({
+            success: true,
+            dobrotvor: insertRes.recordset[0]
+        });
+    } catch (err) {
+        console.error('Error adding podrska dobrotvor:', err);
+        res.status(500).json({ error: 'Грешка при додавању на списак подршке.' });
+    }
+});
+
+// DELETE /api/urednik/dobrotvori/:id - Remove a supporter from public list (owner only)
+app.delete('/api/urednik/dobrotvori/:id', async (req, res) => {
+    try {
+        const _ownerPerms = await requireOwner(req, res);
+        if (!_ownerPerms) return;
+
+        const id = parseInt(req.params.id, 10);
+        if (isNaN(id) || id <= 0) {
+            return res.status(400).json({ error: 'Неисправан ID.' });
+        }
+
+        const pool = await poolPromise;
+        await ensurePodrskaTables(pool);
+
+        await pool.request()
+            .input('id', sql.Int, id)
+            .query('DELETE FROM podrska_dobrotvori WHERE id = @id');
+
+        res.json({ success: true });
+    } catch (err) {
+        console.error('Error deleting podrska dobrotvor:', err);
+        res.status(500).json({ error: 'Грешка при уклањању са списка подршке.' });
     }
 });
 

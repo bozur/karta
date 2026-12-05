@@ -1105,6 +1105,44 @@
                     <button id="btn_sacuvaj_uplate" class="btn btn-white border border-dark ml-auto">сачувај</button>
                 </div>
             </div>
+
+            <!-- Јавни списак подршке (Избор подршке у опште) -->
+            <div style="margin-top: 16px; padding-top: 12px; border-top: 1px solid #dee2e6;">
+                <div style="font-weight: 600; font-size: 0.88rem; margin-bottom: 6px;">
+                    Избор подршке (јавни списак у „опште“)
+                </div>
+                <div id="dobrotvori_alerts" style="color: orange; margin-bottom: 8px; display: none;"></div>
+
+                <div style="display: flex; flex-direction: column; gap: 6px; margin-bottom: 10px;">
+                    <input type="text" id="dobrotvor_ime_input" class="form-control form-control-sm" maxlength="150"
+                        placeholder="Име, надимак или назив организације" style="font-size: 0.84rem;">
+                    <div style="display: flex; gap: 6px;">
+                        <select id="dobrotvor_nivo_select" class="form-control form-control-sm" style="font-size: 0.84rem; flex: 1;">
+                            <option value="zaduzbinar">Задужбинар (већа / дугорочна)</option>
+                            <option value="dobrotvor">Добротвор (месечна)</option>
+                            <option value="prijatelj" selected>Пријатељ карте (једнократна)</option>
+                        </select>
+                        <input type="text" id="dobrotvor_napomena_input" class="form-control form-control-sm" maxlength="255"
+                            placeholder="Напомена (опционо, нпр. 2026.)" style="font-size: 0.84rem; flex: 1;">
+                    </div>
+                    <div class="d-flex">
+                        <button type="button" id="btn_dodaj_dobrotvora" class="btn btn-white border border-dark btn-sm ml-auto">додај на списак</button>
+                    </div>
+                </div>
+
+                <table style="width: 100%; border-collapse: collapse; font-size: 0.82rem;">
+                    <thead>
+                        <tr style="border-bottom: 1px solid #ddd; background-color: #f9f9f9;">
+                            <th style="padding: 4px 5px; text-align: left;">име / надимак</th>
+                            <th style="padding: 4px 5px; text-align: left;">ниво</th>
+                            <th style="padding: 4px 5px; text-align: right; width: 42px;"></th>
+                        </tr>
+                    </thead>
+                    <tbody id="dobrotvori_lista_body">
+                        <tr><td colspan="3" style="padding: 6px; color: #777;">Учитавање...</td></tr>
+                    </tbody>
+                </table>
+            </div>
         </div>
     </div>
 
