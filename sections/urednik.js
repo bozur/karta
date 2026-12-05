@@ -2923,7 +2923,7 @@ async function updateUserStatus() {
 // Stavke Search and Edit functionality
 // ============================================
 
-let urednikAllThemesCache = [];
+var urednikAllThemesCache = [];
 
 function filterUrednikStavkeThemeDropdown() {
     const select = $('#stavka_tabela');
