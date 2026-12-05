@@ -1194,6 +1194,174 @@ async function napraviVideoZaTikTok(dugme) {
     }
 }
 
+var podrskaPromoLightboxState = {
+    open: false,
+    pushedHistory: false
+};
+
+function ensurePromoLightbox() {
+    var existing = document.getElementById('podrska_promo_lightbox');
+    if (existing) return existing;
+
+    if (!document.getElementById('podrska_promo_lightbox_style')) {
+        var style = document.createElement('style');
+        style.id = 'podrska_promo_lightbox_style';
+        style.textContent = [
+            '.podrska-promo-lightbox {',
+            '  position: fixed; inset: 0; z-index: 10050;',
+            '  background: rgba(10, 14, 20, 0.92);',
+            '  display: none; flex-direction: column; align-items: center; justify-content: center;',
+            '  padding: 56px 16px 24px 16px; box-sizing: border-box;',
+            '}',
+            '.podrska-promo-lightbox.open { display: flex; }',
+            '.podrska-promo-lightbox-close {',
+            '  position: fixed; top: 14px; right: 14px; z-index: 10052;',
+            '  width: 42px; height: 42px; border-radius: 50%;',
+            '  border: 1px solid rgba(255, 255, 255, 0.35);',
+            '  background: rgba(20, 24, 31, 0.85); color: #fff;',
+            '  font-size: 1.25rem; display: flex; align-items: center; justify-content: center;',
+            '  cursor: pointer;',
+            '}',
+            '.podrska-promo-lightbox-close:hover { background: rgba(245, 166, 21, 0.25); border-color: #f5a615; color: #ffd57a; }',
+            '.podrska-promo-lightbox-media {',
+            '  max-width: 100%; max-height: calc(100vh - 150px);',
+            '  display: flex; align-items: center; justify-content: center;',
+            '}',
+            '.podrska-promo-lightbox-media img, .podrska-promo-lightbox-media video {',
+            '  max-width: 100%; max-height: calc(100vh - 150px);',
+            '  border-radius: 8px; box-shadow: 0 8px 30px rgba(0,0,0,0.6); object-fit: contain;',
+            '}',
+            '.podrska-promo-lightbox-bar {',
+            '  margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px;',
+            '  color: #f1f1f1; text-align: center;',
+            '}',
+            '.podrska-promo-lightbox-title { font-size: 0.92rem; font-weight: 600; color: #fff; }',
+            '.podrska-promo-lightbox-dl {',
+            '  display: inline-flex; align-items: center; gap: 6px;',
+            '  padding: 6px 14px; border-radius: 18px;',
+            '  background: rgba(245, 166, 21, 0.18); border: 1px solid #f5a615; color: #ffd57a;',
+            '  font-size: 0.85rem; text-decoration: none; cursor: pointer;',
+            '}',
+            '.podrska-promo-lightbox-dl:hover { background: rgba(245, 166, 21, 0.32); color: #fff; text-decoration: none; }'
+        ].join('\n');
+        document.head.appendChild(style);
+    }
+
+    var overlay = document.createElement('div');
+    overlay.id = 'podrska_promo_lightbox';
+    overlay.className = 'podrska-promo-lightbox';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-label', 'Преглед слике');
+
+    overlay.innerHTML =
+        '<button type="button" class="podrska-promo-lightbox-close" id="podrska_promo_lightbox_close" aria-label="Затвори">' +
+            '<i class="bi bi-x-lg"></i>' +
+        '</button>' +
+        '<div class="podrska-promo-lightbox-media" id="podrska_promo_lightbox_media"></div>' +
+        '<div class="podrska-promo-lightbox-bar">' +
+            '<span class="podrska-promo-lightbox-title" id="podrska_promo_lightbox_title"></span>' +
+            '<a class="podrska-promo-lightbox-dl" id="podrska_promo_lightbox_dl" href="#" download>' +
+                '<i class="bi bi-download"></i> Преузми' +
+            '</a>' +
+        '</div>';
+
+    document.body.appendChild(overlay);
+
+    var closeBtn = document.getElementById('podrska_promo_lightbox_close');
+    if (closeBtn) {
+        closeBtn.addEventListener('click', function () {
+            closePromoLightbox(false);
+        });
+    }
+
+    overlay.addEventListener('click', function (e) {
+        if (e.target === overlay) {
+            closePromoLightbox(false);
+        }
+    });
+
+    if (!window._podrskaPromoLightboxGlobalListeners) {
+        window._podrskaPromoLightboxGlobalListeners = true;
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && podrskaPromoLightboxState.open) {
+                closePromoLightbox(false);
+            }
+        });
+        window.addEventListener('popstate', function () {
+            if (podrskaPromoLightboxState.open) {
+                podrskaPromoLightboxState.pushedHistory = false;
+                closePromoLightbox(true);
+            }
+        });
+    }
+
+    return overlay;
+}
+
+function openPromoLightbox(file) {
+    var overlay = ensurePromoLightbox();
+    var mediaEl = document.getElementById('podrska_promo_lightbox_media');
+    var titleEl = document.getElementById('podrska_promo_lightbox_title');
+    var dlEl = document.getElementById('podrska_promo_lightbox_dl');
+
+    if (mediaEl) {
+        mediaEl.innerHTML = '';
+        if (file.isVideo) {
+            var vid = document.createElement('video');
+            vid.src = file.url;
+            vid.controls = true;
+            vid.playsInline = true;
+            vid.autoplay = true;
+            mediaEl.appendChild(vid);
+        } else {
+            var img = document.createElement('img');
+            img.src = file.url;
+            img.alt = file.title || file.filename || '';
+            mediaEl.appendChild(img);
+        }
+    }
+
+    if (titleEl) {
+        titleEl.textContent = file.title || file.filename || '';
+    }
+    if (dlEl) {
+        dlEl.href = file.url;
+        dlEl.setAttribute('download', file.filename || 'karta-srb');
+    }
+
+    overlay.classList.add('open');
+    podrskaPromoLightboxState.open = true;
+
+    try {
+        window.history.pushState({ podrskaPromoLightbox: true }, '');
+        podrskaPromoLightboxState.pushedHistory = true;
+    } catch (err) {
+        podrskaPromoLightboxState.pushedHistory = false;
+    }
+}
+
+function closePromoLightbox(fromPopstate) {
+    var overlay = document.getElementById('podrska_promo_lightbox');
+    if (overlay) {
+        overlay.classList.remove('open');
+        var mediaEl = document.getElementById('podrska_promo_lightbox_media');
+        if (mediaEl) {
+            mediaEl.innerHTML = '';
+        }
+    }
+    podrskaPromoLightboxState.open = false;
+
+    if (!fromPopstate && podrskaPromoLightboxState.pushedHistory) {
+        podrskaPromoLightboxState.pushedHistory = false;
+        try {
+            window.history.back();
+        } catch (err) {
+            // ignore
+        }
+    }
+}
+
 function ucitajPromoSlike() {
     var listaEl = document.getElementById('podrska_promo_lista');
     if (!listaEl) return;
@@ -1222,9 +1390,11 @@ function ucitajPromoSlike() {
                 var pregledLink = document.createElement('a');
                 pregledLink.className = 'podrska-promo-pregled';
                 pregledLink.href = file.url;
-                pregledLink.target = '_blank';
-                pregledLink.rel = 'noopener noreferrer';
                 pregledLink.title = 'Отвори у пуној величини';
+                pregledLink.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    openPromoLightbox(file);
+                });
 
                 if (file.isVideo) {
                     var vidBox = document.createElement('div');
