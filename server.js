@@ -5133,9 +5133,17 @@ app.get('/api/novosti', async (req, res) => {
     }
 });
 
-// GET /api/opste/stats (General statistics for Opste tab)
+// GET /api/opste/stats (General statistics for Opste tab, cached 3 min to avoid repeated DB load)
+const OPSTE_STATS_CACHE_TTL_MS = 3 * 60 * 1000;
+let opsteStatsCache = { data: null, expiresAt: 0 };
+
 app.get('/api/opste/stats', async (req, res) => {
     try {
+        const now = Date.now();
+        if (opsteStatsCache.data && now < opsteStatsCache.expiresAt) {
+            return res.json(opsteStatsCache.data);
+        }
+
         const pool = await poolPromise;
 
         // 1. Basic counts
@@ -5162,19 +5170,52 @@ app.get('/api/opste/stats', async (req, res) => {
         }
 
         // 3. Top 5 contributors
-        // Formula: (brojac_stavki * 10) + brojac_dogadjaja + brojac_zapisa
+        // Formula: (brojac_stavki * 10) + (brojac_dogadjaja * 5) + (brojac_zapisa * 5) + comment_points
+        // comment_points: +1 per upvote from another user (cu.user_id <> c.creator), capped at 5 per comment
         const topContributors = await pool.request().query(`
-            SELECT TOP 5 
-                korisnik, 
-                brojac_stavki, 
-                brojac_dogadjaja, 
-                brojac_zapisa,
-                (ISNULL(brojac_stavki, 0) * 10 + ISNULL(brojac_dogadjaja, 0) + ISNULL(brojac_zapisa, 0)) as points
-            FROM korisnik
-            ORDER BY points DESC
+            WITH comment_points AS (
+                SELECT
+                    c.creator AS user_id,
+                    SUM(LEAST(c.cnt, 5))::int AS misljenja_poeni
+                FROM (
+                    SELECT
+                        cm.id,
+                        cm.creator,
+                        COUNT(cu.id) AS cnt
+                    FROM comments cm
+                    INNER JOIN comment_upvotes cu
+                        ON cu.comment_id = cm.id
+                       AND cu.user_id <> cm.creator
+                    WHERE cm.creator IS NOT NULL
+                    GROUP BY cm.id, cm.creator
+                ) c
+                GROUP BY c.creator
+            )
+            SELECT
+                k.korisnik,
+                COALESCE(k.brojac_stavki, 0) AS brojac_stavki,
+                COALESCE(k.brojac_dogadjaja, 0) AS brojac_dogadjaja,
+                COALESCE(k.brojac_zapisa, 0) AS brojac_zapisa,
+                COALESCE(cp.misljenja_poeni, 0) AS misljenja_poeni,
+                (
+                    COALESCE(k.brojac_stavki, 0) * 10
+                    + COALESCE(k.brojac_dogadjaja, 0) * 5
+                    + COALESCE(k.brojac_zapisa, 0) * 5
+                    + COALESCE(cp.misljenja_poeni, 0)
+                ) AS points
+            FROM korisnik k
+            LEFT JOIN comment_points cp ON cp.user_id = k.id
+            WHERE (
+                COALESCE(k.brojac_stavki, 0) * 10
+                + COALESCE(k.brojac_dogadjaja, 0) * 5
+                + COALESCE(k.brojac_zapisa, 0) * 5
+                + COALESCE(cp.misljenja_poeni, 0)
+            ) > 0
+            ORDER BY points DESC, k.id ASC
+            LIMIT 5
         `);
 
-        res.json({
+        const payload = {
             pregled: {
                 novosti: novostiCount.recordset[0].count,
                 tema: temeCount.recordset[0].count,
@@ -5185,12 +5226,16 @@ app.get('/api/opste/stats', async (req, res) => {
             },
             izbor: topContributors.recordset.map(u => ({
                 username: u.korisnik,
-                stavki: u.brojac_stavki || 0,
-                dogadjaja: u.brojac_dogadjaja || 0,
-                zapisa: u.brojac_zapisa || 0,
-                points: u.points
+                stavki: parseInt(u.brojac_stavki, 10) || 0,
+                dogadjaja: parseInt(u.brojac_dogadjaja, 10) || 0,
+                zapisa: parseInt(u.brojac_zapisa, 10) || 0,
+                misljenja_poeni: parseInt(u.misljenja_poeni, 10) || 0,
+                points: parseInt(u.points, 10) || 0
             }))
-        });
+        };
+
+        opsteStatsCache = { data: payload, expiresAt: now + OPSTE_STATS_CACHE_TTL_MS };
+        res.json(payload);
 
     } catch (err) {
         console.error('Error fetching opste stats:', err);

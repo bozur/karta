@@ -84,16 +84,19 @@ async function ucitajStatistiku() {
         const lista = document.getElementById('opste_izbor_lista');
         if (lista) {
             lista.innerHTML = '';
-            data.izbor.forEach((u, index) => {
-                const div = document.createElement('div');
-                div.style.marginBottom = '5px';
-                // User requirement format: (total points for best contributor) followed by username
-                // (stavki:) with number of objects
-                // (događaja:) with number of records in dogadjaji
-                // (zapisa:) with number of records in zapisi
-                div.innerHTML = `${index + 1}. <strong>${u.points}</strong> ${u.username} (ставки: ${u.stavki}, догађаја: ${u.dogadjaja}, записа: ${u.zapisa})`;
-                lista.appendChild(div);
-            });
+            if (!data.izbor || data.izbor.length === 0) {
+                lista.innerHTML = '<div class="opste-podrska-prazno">Тренутно нема евидентираних бодова.</div>';
+            } else {
+                data.izbor.forEach((u, index) => {
+                    const div = document.createElement('div');
+                    div.style.marginBottom = '5px';
+                    const misljenjaPart = (u.misljenja_poeni && u.misljenja_poeni > 0)
+                        ? `, мишљења: ${u.misljenja_poeni}`
+                        : '';
+                    div.innerHTML = `${index + 1}. <strong>${u.points}</strong> ${u.username} (ставки: ${u.stavki}, догађаја: ${u.dogadjaja}, записа: ${u.zapisa}${misljenjaPart})`;
+                    lista.appendChild(div);
+                });
+            }
         }
 
     } catch (err) {
