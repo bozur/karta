@@ -32,6 +32,57 @@ function initUputstvoSection() {
                 window.openIntroVideoLightbox();
             }
         });
+
+    initUputstvoPwaInstall();
+}
+
+function refreshUputstvoPwaInstallUi() {
+    var $panel = $('#uputstvo_pwa_install_panel');
+    if (!$panel.length || !window.kartaPwa) return;
+
+    if (window.kartaPwa.isStandalone()) {
+        $panel.hide();
+        return;
+    }
+
+    var $desc = $('#uputstvo_pwa_desc');
+    var $btnWrap = $('#uputstvo_pwa_btn_wrap');
+
+    $panel.show();
+
+    if (window.kartaPwa.canPromptInstall()) {
+        $desc.html('Додајте <strong>Карта.СРБ</strong> на почетни екран за бржи приступ преко цијелог екрана.');
+        $btnWrap.show();
+    } else if (window.kartaPwa.isIos()) {
+        $desc.html('На iPhone/iPad уређају отворите сајт у <strong>Safari</strong> прегледачу, додирните <strong>Подијели (Share)</strong> и изаберите <strong>„Додај на почетни екран“</strong>.');
+        $btnWrap.hide();
+    } else {
+        $desc.html('Додајте <strong>Карта.СРБ</strong> на почетни екран путем менија прегледача (<strong>⋮</strong> &rarr; <em>Инсталирај апликацију</em> / <em>Додај на почетни екран</em>).');
+        $btnWrap.hide();
+    }
+}
+
+function initUputstvoPwaInstall() {
+    refreshUputstvoPwaInstallUi();
+
+    if (!window._uputstvoPwaListenersBound) {
+        window._uputstvoPwaListenersBound = true;
+        window.addEventListener('karta:pwa-install-available', refreshUputstvoPwaInstallUi);
+        window.addEventListener('karta:pwa-install-consumed', refreshUputstvoPwaInstallUi);
+        window.addEventListener('karta:pwa-installed', refreshUputstvoPwaInstallUi);
+    }
+
+    $('#btn_uputstvo_install_pwa').off('click.uputstvoPwa').on('click.uputstvoPwa', async function () {
+        if (!window.kartaPwa) return;
+        var $btn = $(this);
+        $btn.prop('disabled', true);
+        try {
+            await window.kartaPwa.promptInstall();
+        } finally {
+            $btn.prop('disabled', false);
+            refreshUputstvoPwaInstallUi();
+        }
+    });
 }
 
 // This code is executed when uputstvo section is loaded for the first time
