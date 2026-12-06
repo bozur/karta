@@ -405,6 +405,7 @@ function postaviMrezeStatus(poruka, jeGreska) {
     if (!el) return;
     el.style.color = jeGreska ? '#dc3545' : '#28a745';
     el.textContent = poruka || '';
+    el.style.display = poruka ? 'block' : 'none';
 }
 
 function ucitajSvgKaoSliku(svgEl) {
