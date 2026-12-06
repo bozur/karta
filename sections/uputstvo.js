@@ -47,17 +47,21 @@ function refreshUputstvoPwaInstallUi() {
 
     var $desc = $('#uputstvo_pwa_desc');
     var $btnWrap = $('#uputstvo_pwa_btn_wrap');
+    var isMobileUa = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent || '') || window.kartaPwa.isIos();
 
     $panel.show();
 
-    if (window.kartaPwa.canPromptInstall()) {
-        $desc.html('Додајте <strong>Карта.СРБ</strong> на почетни екран за бржи приступ преко цијелог екрана.');
+    if (!isMobileUa) {
+        $desc.html('За инсталацију мобилне апликације отворите <strong>карта.срб</strong> на телефону, или се одјавите и на почетној страни кликните на <strong>„Мобилна апликација“</strong> за детаљно упутство.');
+        $btnWrap.hide();
+    } else if (window.kartaPwa.canPromptInstall()) {
+        $desc.html('Додајте <strong>Карта.СРБ</strong> на почетни екран телефона за бржи приступ преко цијелог екрана.');
         $btnWrap.show();
     } else if (window.kartaPwa.isIos()) {
         $desc.html('На iPhone/iPad уређају отворите сајт у <strong>Safari</strong> прегледачу, додирните <strong>Подијели (Share)</strong> и изаберите <strong>„Додај на почетни екран“</strong>.');
         $btnWrap.hide();
     } else {
-        $desc.html('Додајте <strong>Карта.СРБ</strong> на почетни екран путем менија прегледача (<strong>⋮</strong> &rarr; <em>Инсталирај апликацију</em> / <em>Додај на почетни екран</em>).');
+        $desc.html('Додајте <strong>Карта.СРБ</strong> на почетни екран путем менија прегледача (<strong>⋮</strong> &rarr; <em>Инсталирај апликацију</em> / <em>Додај на почетни екран</em>), или се одјавите и на почетној страни кликните на <strong>„Мобилна апликација“</strong>.');
         $btnWrap.hide();
     }
 }
