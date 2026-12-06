@@ -506,9 +506,10 @@ app.use(session({
     secret: process.env.SESSION_SECRET || 'secret_key_change_this',
     resave: false,
     saveUninitialized: false,
+    rolling: true, // Refresh session cookie expiry on active usage (keeps logged-in users signed in)
     cookie: {
         secure: process.env.NODE_ENV === 'production', // Set to true if using HTTPS
-        maxAge: 24 * 60 * 60 * 1000, // 24 hours (can be extended with remember me)
+        maxAge: 24 * 60 * 60 * 1000, // 24 hours (extended to 30 days on Remember Me / Google Sign-In)
         sameSite: 'lax' // Protection against CSRF
     }
 }));
@@ -7173,6 +7174,14 @@ app.get('/sw.js', (req, res) => {
 app.get('/manifest.webmanifest', (req, res) => {
     res.setHeader('Content-Type', 'application/manifest+json; charset=utf-8');
     res.sendFile(path.join(__dirname, 'manifest.webmanifest'));
+});
+
+// Redirect already-authenticated users straight to the map (essential for PWA launch & "Zapamti me")
+app.get(['/', '/index.html'], (req, res, next) => {
+    if (req.session && req.session.user && req.query.noredirect !== '1') {
+        return res.redirect('/karta.html');
+    }
+    next();
 });
 
 // Serve static files (MUST be after API routes to avoid conflicts)
