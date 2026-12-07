@@ -231,12 +231,33 @@ function showError(fieldId) {
     $(`#${fieldId}`).css('border-color', 'red');
 }
 
-// State for avatar picker tabs & catalog
+// State for avatar picker tabs, category filter & catalog
 if (typeof window.korisnikAvatarTab === 'undefined') {
     window.korisnikAvatarTab = 'kolekcija';
 }
+if (typeof window.korisnikAvatarCat === 'undefined') {
+    window.korisnikAvatarCat = 'sve';
+}
 if (typeof window.presetAvatarsData === 'undefined') {
     window.presetAvatarsData = null;
+}
+
+const AVATAR_CATEGORY_ORDER = ['nosnje', 'vladari', 'ustanici', 'zanimanja', 'licnosti', 'kape', 'zastave'];
+const AVATAR_CATEGORY_LABELS = {
+    sve: 'Све',
+    nosnje: 'Ношње',
+    vladari: 'Владари',
+    ustanici: 'Устаници',
+    zanimanja: 'Занимања',
+    licnosti: 'Личности',
+    kape: 'Капе',
+    zastave: 'Заставе'
+};
+
+function normalizeAvatarCategory(cat) {
+    if (cat === 'zavicajni') return 'nosnje';
+    if (cat === 'istorijski') return 'vladari';
+    return AVATAR_CATEGORY_LABELS[cat] ? cat : 'nosnje';
 }
 
 // Highlight matching preset avatar in the grid
@@ -317,9 +338,44 @@ function renderPresetAvatars(data) {
     const currentUrl = $('#edit_slika_url').val().trim();
 
     const effectiveRing = progress.ringType || ((progress.goldRing || progress.is_owner) ? 'gold' : null);
+    const catBar = $('#avatar_cat_bar');
 
     if (window.korisnikAvatarTab === 'kolekcija') {
+        // Count items per category and render filter pills
+        const catCounts = {};
         collection.forEach(function (item) {
+            const c = normalizeAvatarCategory(item.kategorija);
+            catCounts[c] = (catCounts[c] || 0) + 1;
+        });
+        const activeCats = AVATAR_CATEGORY_ORDER.filter(c => catCounts[c] > 0);
+
+        if (activeCats.length > 1) {
+            if (window.korisnikAvatarCat !== 'sve' && !catCounts[window.korisnikAvatarCat]) {
+                window.korisnikAvatarCat = 'sve';
+            }
+            catBar.empty();
+            const makePill = (key, label, count) => {
+                const btn = $('<button type="button" class="avatar-cat-pill">')
+                    .text(`${label} (${count})`)
+                    .toggleClass('active', window.korisnikAvatarCat === key)
+                    .on('click', function () {
+                        window.korisnikAvatarCat = key;
+                        renderPresetAvatars(data);
+                    });
+                catBar.append(btn);
+            };
+            makePill('sve', AVATAR_CATEGORY_LABELS.sve, collection.length);
+            activeCats.forEach(c => makePill(c, AVATAR_CATEGORY_LABELS[c], catCounts[c]));
+            catBar.css('display', 'flex');
+        } else {
+            catBar.hide();
+        }
+
+        const filteredCollection = (window.korisnikAvatarCat === 'sve')
+            ? collection
+            : collection.filter(item => normalizeAvatarCategory(item.kategorija) === window.korisnikAvatarCat);
+
+        filteredCollection.forEach(function (item) {
             const wrap = $('<div>').addClass('avatar-option-wrap');
             if (!item.unlocked) wrap.addClass('locked');
 
@@ -374,6 +430,7 @@ function renderPresetAvatars(data) {
             tierNote.html(`<i class="bi bi-info-circle" style="color: #d98a00;"></i> Кликните на било који лик да видите напредак (<strong>${progress.points || 0} / ${progress.tier1Points || 150}</strong> бодова или подршка пројекту).`).show();
         }
     } else {
+        catBar.hide();
         tierNote.hide();
         if (basicList.length === 0) {
             grid.append('<div class="text-muted small" style="grid-column: 1 / -1;">Нема понуђених сличица.</div>');

@@ -2,55 +2,98 @@
   "style": "knjiski_gvas",
   "tier1Points": 150,
   "tier2Points": 500,
+  "tier3Points": 1000,
   "avatars": [
     {
       "id": "licanin",
       "naziv": "Личанин",
-      "kategorija": "zavicajni",
+      "kategorija": "nosnje",
       "opis": "Народна ношња Лике и Крајине",
       "url": "/slike/avatari/kolekcija/licanin.png"
     },
     {
       "id": "hercegovac",
       "naziv": "Херцеговац",
-      "kategorija": "zavicajni",
+      "kategorija": "nosnje",
       "opis": "Динарска народна ношња Херцеговине и Далмације",
       "url": "/slike/avatari/kolekcija/hercegovac.png"
     },
     {
       "id": "hercegovka",
       "naziv": "Херцеговка",
-      "kategorija": "zavicajni",
+      "kategorija": "nosnje",
       "opis": "Народна ношња Херцеговине и Босне",
       "url": "/slike/avatari/kolekcija/hercegovka.png"
     },
     {
       "id": "crnogorac",
       "naziv": "Црногорац",
-      "kategorija": "zavicajni",
+      "kategorija": "nosnje",
       "opis": "Црногорска народна ношња",
       "url": "/slike/avatari/kolekcija/crnogorac.png"
     },
     {
       "id": "sumadinac",
       "naziv": "Шумадинац",
-      "kategorija": "zavicajni",
+      "kategorija": "nosnje",
       "opis": "Шумадијска народна ношња",
       "url": "/slike/avatari/kolekcija/sumadinac.png"
     },
     {
       "id": "sumadinka",
       "naziv": "Шумадинка",
-      "kategorija": "zavicajni",
+      "kategorija": "nosnje",
       "opis": "Шумадијска народна ношња",
       "url": "/slike/avatari/kolekcija/sumadinka.png"
     },
     {
+      "id": "car",
+      "naziv": "Цар",
+      "kategorija": "vladari",
+      "opis": "Средњовековни српски цар",
+      "url": "/slike/avatari/kolekcija/car.png"
+    },
+    {
       "id": "carica",
       "naziv": "Царица",
-      "kategorija": "istorijski",
+      "kategorija": "vladari",
       "opis": "Средњовековна српска царица",
       "url": "/slike/avatari/kolekcija/carica.png"
+    },
+    {
+      "id": "cetnik",
+      "naziv": "Четник",
+      "kategorija": "ustanici",
+      "opis": "Српски устаник и четник са шубаром и кокардом",
+      "url": "/slike/avatari/kolekcija/cetnik.png"
+    },
+    {
+      "id": "komita",
+      "naziv": "Комита",
+      "kategorija": "ustanici",
+      "opis": "Српски комита из Старе Србије и Македоније",
+      "url": "/slike/avatari/kolekcija/komita.png"
+    },
+    {
+      "id": "uskok",
+      "naziv": "Ускок",
+      "kategorija": "ustanici",
+      "opis": "Приморски и далматински ускок",
+      "url": "/slike/avatari/kolekcija/uskok.png"
+    },
+    {
+      "id": "hajduk",
+      "naziv": "Хајдук",
+      "kategorija": "ustanici",
+      "opis": "Народни хајдук са шубаром и токама",
+      "url": "/slike/avatari/kolekcija/hajduk.png"
+    },
+    {
+      "id": "guslar",
+      "naziv": "Гуслар",
+      "kategorija": "zanimanja",
+      "opis": "Народни гуслар са гуслама",
+      "url": "/slike/avatari/kolekcija/guslar.png"
     }
   ]
 }
