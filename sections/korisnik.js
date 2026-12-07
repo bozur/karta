@@ -53,6 +53,24 @@ function displayUserData(data) {
     } else {
         $('#user-profile-img').hide();
     }
+    const userRing = user.avatar_ring || (user.avatar_gold_ring ? 'gold' : null);
+    $('#user-profile-img')
+        .toggleClass('avatar-gold-ring', userRing === 'gold')
+        .toggleClass('avatar-silver-ring', userRing === 'silver');
+
+    // Display contributor points & support tier
+    $('#user-points-count').text(user.points != null ? user.points : 0);
+    const supportNames = {
+        prijatelj: 'Пријатељ карте (Ниво 1)',
+        dobrotvor: 'Добротвор (Ниво 2 — сребрни оквир)',
+        zaduzbinar: 'Задужбинар (Ниво 3 — златни оквир)'
+    };
+    if (user.nivo_podrske && supportNames[user.nivo_podrske]) {
+        $('#user-support-label').text(supportNames[user.nivo_podrske]);
+        $('#user-support-row').show();
+    } else {
+        $('#user-support-row').hide();
+    }
 
     // Display statistics - Pregled
     $('#first-visit').text(formatDate(user.pristup0));
@@ -93,7 +111,7 @@ function populateEditForm(user) {
             $('#edit_slika_label').text(filename);
         }
         $('#clear_slika_btn').show();
-        $('#avatar_picker_collapse').removeClass('show');
+        $('#avatar_picker_collapse').addClass('show');
     } else {
         $('#edit_slika_label').text('Слика (max 100KB)');
         $('#clear_slika_btn').hide();
@@ -209,6 +227,14 @@ function showError(fieldId) {
     $(`#${fieldId}`).css('border-color', 'red');
 }
 
+// State for avatar picker tabs & catalog
+if (typeof window.korisnikAvatarTab === 'undefined') {
+    window.korisnikAvatarTab = 'kolekcija';
+}
+if (typeof window.presetAvatarsData === 'undefined') {
+    window.presetAvatarsData = null;
+}
+
 // Highlight matching preset avatar in the grid
 function syncSelectedAvatar(url) {
     $('#avatar_picker_grid .avatar-option').removeClass('selected');
@@ -221,53 +247,180 @@ function syncSelectedAvatar(url) {
     }
 }
 
-// Render preset avatars into the picker grid
-function renderPresetAvatars(avatars) {
-    const grid = $('#avatar_picker_grid');
-    grid.empty();
+function showLockedAvatarInfo(item, progress) {
+    const box = $('#avatar_locked_info');
+    if (!box.length) return;
+    const pts = (progress && progress.points) ? progress.points : 0;
+    const needed = (progress && progress.tier1Points) ? progress.tier1Points : 150;
+    const remaining = Math.max(0, needed - pts);
+    const pct = Math.min(100, Math.round((pts / needed) * 100));
 
-    if (!avatars || avatars.length === 0) {
-        grid.append('<div class="text-muted small" style="grid-column: 1 / -1;">Нема понуђених сличица.</div>');
-        return;
-    }
+    box.html(`
+        <div style="display: flex; align-items: center; gap: 10px;">
+            <img src="${item.url}" alt="${item.naziv}" style="width: 54px; height: 54px; border-radius: 50%; object-fit: cover; border: 2px solid #f5a615; flex-shrink: 0;">
+            <div style="flex: 1; min-width: 0;">
+                <div style="font-weight: 600; color: #222;">${item.naziv} <span style="font-weight: 400; color: #666;">— ${item.opis || 'посебна колекција'}</span></div>
+                <div style="font-size: 0.75rem; color: #444; margin-top: 2px;">
+                    Откључава се са <strong>${needed} бодова</strong> сарадника или подршком пројекту.
+                    Имате <strong>${pts} / ${needed}</strong> бодова${remaining > 0 ? ` (недостаје још ${remaining})` : ''}.
+                </div>
+                <div class="avatar-progress-bar-bg">
+                    <div class="avatar-progress-bar-fill" style="width: ${pct}%;"></div>
+                </div>
+                <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 5px;">
+                    <button type="button" class="btn btn-sm btn-warning" id="btn_avatar_go_podrska" style="font-size: 0.74rem; padding: 2px 8px; font-weight: 600;">
+                        <i class="bi bi-heart-fill"></i> Подржи пројекат
+                    </button>
+                    <button type="button" class="btn btn-sm btn-outline-secondary" id="btn_avatar_go_opste" style="font-size: 0.74rem; padding: 2px 8px;">
+                        <i class="bi bi-lightbulb"></i> Како до бодова
+                    </button>
+                </div>
+            </div>
+        </div>
+    `).show();
 
-    const currentUrl = $('#edit_slika_url').val().trim();
-    avatars.forEach(function (url, idx) {
-        const img = $('<img>')
-            .attr('src', url)
-            .attr('alt', 'Аватар ' + (idx + 1))
-            .attr('data-url', url)
-            .addClass('avatar-option');
-
-        if (currentUrl === url) {
-            img.addClass('selected');
-        }
-
-        img.on('click', function () {
-            $('#edit_slika_url').val(url);
-            $('#edit_slika_file').val('');
-            $('#edit_slika_label').text('Понуђена сличица');
-            $('#user-profile-img').attr('src', url).show();
-            $('#clear_slika_btn').show();
-            syncSelectedAvatar(url);
-            $('#form_error').hide();
-        });
-
-        grid.append(img);
+    $('#btn_avatar_go_podrska').off('click').on('click', function () {
+        $('.nav-item.izbor[title2="podrska"]').trigger('click');
+    });
+    $('#btn_avatar_go_opste').off('click').on('click', function () {
+        $('.nav-item.izbor[title2="opste"]').trigger('click');
     });
 }
 
-// Load preset avatars from server (cached on window)
-function loadPresetAvatars() {
-    if (Array.isArray(window.presetAvatarsList)) {
-        renderPresetAvatars(window.presetAvatarsList);
+// Render preset avatars into the picker grid based on active tab
+function renderPresetAvatars(data) {
+    const grid = $('#avatar_picker_grid');
+    const tierNote = $('#avatar_tier_note');
+    grid.empty();
+    $('#avatar_locked_info').hide();
+
+    const basicList = (data && Array.isArray(data.avatars)) ? data.avatars : [];
+    const collection = (data && Array.isArray(data.collection)) ? data.collection : [];
+    const progress = (data && data.userProgress) ? data.userProgress : { points: 0, unlockedTier: 0, goldRing: false, tier1Points: 150, tier2Points: 500 };
+
+    // Update tab labels with counts
+    $('#avatar_tab_kolekcija').html(`<i class="bi bi-stars" style="color: #d98a00;"></i> Колекција (${collection.length})`);
+    $('#avatar_tab_osnovni').text(`Основни (${basicList.length})`);
+
+    // Fallback to basic if collection is empty
+    if (window.korisnikAvatarTab === 'kolekcija' && collection.length === 0) {
+        window.korisnikAvatarTab = 'osnovni';
+    }
+
+    $('#avatar_tab_kolekcija').toggleClass('active', window.korisnikAvatarTab === 'kolekcija');
+    $('#avatar_tab_osnovni').toggleClass('active', window.korisnikAvatarTab === 'osnovni');
+
+    const currentUrl = $('#edit_slika_url').val().trim();
+
+    const effectiveRing = progress.ringType || ((progress.goldRing || progress.is_owner) ? 'gold' : null);
+
+    if (window.korisnikAvatarTab === 'kolekcija') {
+        collection.forEach(function (item) {
+            const wrap = $('<div>').addClass('avatar-option-wrap');
+            if (!item.unlocked) wrap.addClass('locked');
+
+            const img = $('<img>')
+                .attr('src', item.url)
+                .attr('alt', item.naziv)
+                .attr('title', item.unlocked ? `${item.naziv} — ${item.opis}` : `${item.naziv} (закључано — кликните за детаље)`)
+                .attr('data-url', item.url)
+                .addClass('avatar-option');
+
+            if (effectiveRing === 'gold') {
+                img.addClass('avatar-gold-ring');
+            } else if (effectiveRing === 'silver') {
+                img.addClass('avatar-silver-ring');
+            }
+            if (currentUrl === item.url) {
+                img.addClass('selected');
+            }
+
+            img.on('click', function () {
+                if (!item.unlocked) {
+                    showLockedAvatarInfo(item, progress);
+                    return;
+                }
+                $('#avatar_locked_info').hide();
+                $('#edit_slika_url').val(item.url);
+                $('#edit_slika_file').val('');
+                $('#edit_slika_label').text(item.naziv);
+                $('#user-profile-img').attr('src', item.url).show();
+                $('#clear_slika_btn').show();
+                syncSelectedAvatar(item.url);
+                $('#form_error').hide();
+            });
+
+            wrap.append(img);
+            if (!item.unlocked) {
+                wrap.append('<span class="avatar-lock-badge"><i class="bi bi-lock-fill"></i></span>');
+            }
+            grid.append(wrap);
+        });
+
+        // Show subtle Tier 2 (Silver) / Tier 3 (Gold) status note
+        if (effectiveRing === 'gold') {
+            tierNote.html('<i class="bi bi-award-fill" style="color: #d98a00;"></i> <strong>Златни оквир (Ниво 3)</strong> је активан око вашег аватара — важи за било који лик који изаберете.').show();
+        } else if (effectiveRing === 'silver') {
+            const rem3 = Math.max(0, (progress.tier3Points || 1000) - (progress.points || 0));
+            tierNote.html(`<i class="bi bi-award-fill" style="color: #7c8798;"></i> <strong>Сребрни оквир (Ниво 2)</strong> је активан! За <strong>златни оквир</strong>: још ${rem3} бодова (до ${progress.tier3Points || 1000}) или статус Задужбинар.`).show();
+        } else if (progress.unlockedTier >= 1) {
+            const rem2 = Math.max(0, (progress.tier2Points || 500) - (progress.points || 0));
+            tierNote.html(`<i class="bi bi-award" style="color: #7c8798;"></i> Колекција је откључана! За <strong>сребрни оквир</strong>: још ${rem2} бодова (до ${progress.tier2Points || 500}) или статус Добротвор; за <strong>златни</strong>: ${progress.tier3Points || 1000} бодова или Задужбинар.`).show();
+        } else {
+            tierNote.html(`<i class="bi bi-info-circle" style="color: #d98a00;"></i> Кликните на било који лик да видите напредак (<strong>${progress.points || 0} / ${progress.tier1Points || 150}</strong> бодова или подршка пројекту).`).show();
+        }
+    } else {
+        tierNote.hide();
+        if (basicList.length === 0) {
+            grid.append('<div class="text-muted small" style="grid-column: 1 / -1;">Нема понуђених сличица.</div>');
+            return;
+        }
+        basicList.forEach(function (url, idx) {
+            const img = $('<img>')
+                .attr('src', url)
+                .attr('alt', 'Аватар ' + (idx + 1))
+                .attr('data-url', url)
+                .addClass('avatar-option');
+
+            if (currentUrl === url) {
+                img.addClass('selected');
+            }
+
+            img.on('click', function () {
+                $('#avatar_locked_info').hide();
+                $('#edit_slika_url').val(url);
+                $('#edit_slika_file').val('');
+                $('#edit_slika_label').text('Понуђена сличица');
+                $('#user-profile-img').attr('src', url).show();
+                $('#clear_slika_btn').show();
+                syncSelectedAvatar(url);
+                $('#form_error').hide();
+            });
+
+            grid.append(img);
+        });
+    }
+}
+
+// Load preset avatars + collection eligibility from server
+function loadPresetAvatars(forceRefresh) {
+    $('#avatar_tab_kolekcija').off('click').on('click', function () {
+        window.korisnikAvatarTab = 'kolekcija';
+        if (window.presetAvatarsData) renderPresetAvatars(window.presetAvatarsData);
+    });
+    $('#avatar_tab_osnovni').off('click').on('click', function () {
+        window.korisnikAvatarTab = 'osnovni';
+        if (window.presetAvatarsData) renderPresetAvatars(window.presetAvatarsData);
+    });
+
+    if (!forceRefresh && window.presetAvatarsData) {
+        renderPresetAvatars(window.presetAvatarsData);
         return;
     }
 
     $.get('/api/avatars', function (data) {
-        const list = (data && Array.isArray(data.avatars)) ? data.avatars : [];
-        window.presetAvatarsList = list;
-        renderPresetAvatars(list);
+        window.presetAvatarsData = data || { avatars: [], collection: [], userProgress: {} };
+        renderPresetAvatars(window.presetAvatarsData);
     }).fail(function () {
         console.error('Failed to load preset avatars');
     });
@@ -277,8 +430,22 @@ function loadPresetAvatars() {
 function initKorisnikSection() {
     console.log('Korisnik section initialized');
 
-    // Load preset avatars into picker
-    loadPresetAvatars();
+    // Load preset avatars into picker (always refresh eligibility)
+    loadPresetAvatars(true);
+
+    // If opened from Podrska -> "Погледај колекцију у профилу", scroll right to the avatar collection
+    if (window.scrollToAvatarsOnOpen) {
+        window.scrollToAvatarsOnOpen = false;
+        window.korisnikAvatarTab = 'kolekcija';
+        $('#korisnik_izmjeni_podaci').addClass('show');
+        $('#avatar_picker_collapse').addClass('show');
+        setTimeout(function () {
+            const el = document.getElementById('avatar_picker_collapse');
+            if (el && typeof el.scrollIntoView === 'function') {
+                el.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+        }, 180);
+    }
 
     // Clear profile picture handler
     $('#clear_slika_btn').off('click').on('click', function () {

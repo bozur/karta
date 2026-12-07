@@ -479,6 +479,45 @@
         color: #666;
         line-height: 1.45;
     }
+
+    .podrska-avatari-kartica {
+        background: #fffaf0;
+        border: 1px solid #f0dfb8;
+        border-left: 3px solid #d98a00;
+        border-radius: 5px;
+        padding: 9px 11px;
+        margin-top: 10px;
+        text-align: left;
+    }
+
+    .podrska-avatari-red {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin: 6px 0 7px 0;
+    }
+
+    .podrska-avatari-red img {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 1px solid #dedede;
+        background: transparent;
+    }
+
+    .podrska-svrha-napomena {
+        font-size: 0.75rem;
+        color: #444;
+        background: #eef6fb;
+        border: 1px solid #cfe2ef;
+        border-radius: 4px;
+        padding: 5px 8px;
+        margin-top: 8px;
+        text-align: left;
+        line-height: 1.4;
+    }
 </style>
 
 
@@ -716,6 +755,8 @@
                         </span>
                     </div>
 
+                    <div id="podrska_svrha_auto_napomena" class="podrska-svrha-napomena" style="display: none;"></div>
+
                     <div style="font-size: 0.81rem; color: #333; line-height: 1.5; background: #fff8eb; border: 1px solid #f2dca6; border-radius: 5px; padding: 8px 10px; margin-top: 10px; text-align: left;">
                         Посебно нам значи ако у својој м-банкинг апликацији поставите <u>месечни трајни налог</u>
                         <strong>на било који износ</strong> — стабилна подршка нам омогућава да планирамо дугорочни
@@ -747,6 +788,7 @@
                             Само за међународне уплате до ~400 € (картица / PayPal). Не подржава уплате у домаћем
                             промету.
                         </div>
+                        <div id="podrska_kofi_user_napomena" class="podrska-svrha-napomena" style="display: none; margin-top: 7px;"></div>
                     </div>
 
                     <!-- Секундарна опција: Непосредан банковни трансфер за веће износе -->
@@ -806,6 +848,29 @@
                             </span>
                         </div>
                     </div>
+                </div>
+            </div>
+
+            <!-- Знак захвалности: посебна колекција аватара -->
+            <div class="podrska-avatari-kartica">
+                <div class="podrska-namena-naslov" style="margin-bottom: 3px;">
+                    <i class="bi bi-stars" style="color: #d98a00;"></i> Знак захвалности: завичајни и историјски аватари
+                </div>
+                <div class="podrska-avatari-red" id="podrska_avatari_pregled">
+                    <img src="/slike/avatari/kolekcija/licanin.png" alt="Личанин" title="Личанин — Пријатељ карте">
+                    <img src="/slike/avatari/kolekcija/hercegovka.png" alt="Херцеговка" title="Херцеговка — Пријатељ карте">
+                    <img src="/slike/avatari/kolekcija/crnogorac.png" alt="Црногорац" title="Црногорац — Пријатељ карте">
+                    <img src="/slike/avatari/kolekcija/sumadinac.png" alt="Шумадинац" title="Шумадинац — Пријатељ карте">
+                    <img src="/slike/avatari/kolekcija/sumadinka.png" alt="Шумадинка" title="Шумадинка — сребрни оквир (Добротвор)" class="avatar-silver-ring">
+                    <img src="/slike/avatari/kolekcija/carica.png" alt="Царица" title="Царица — златни оквир (Задужбинар)" class="avatar-gold-ring">
+                </div>
+                <div style="font-size: 0.79rem; color: #333; line-height: 1.45;">
+                    <strong>Пријатељи карте</strong> откључавају целу посебну колекцију аватара, <strong>Добротвори</strong> добијају сјајни сребрни оквир, а <strong>Задужбинари</strong> златни оквир око било ког изабраног лика (могуће је откључати и бодовима сарадника).
+                </div>
+                <div style="margin-top: 5px;">
+                    <span id="podrska_otvori_avatare_link" class="podrska-toggle-link" style="margin-top: 0; font-size: 0.79rem;">
+                        Погледај колекцију у профилу &rarr;
+                    </span>
                 </div>
             </div>
 

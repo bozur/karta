@@ -2951,6 +2951,7 @@ async function showUserDetails(userId) {
             $('#u_detail_owner_badge').toggle(isOwner);
             $('#u_detail_moze_ucitati').prop('checked', u.moze_ucitati == 1 || u.moze_ucitati == true);
             $('#u_detail_blokiran').prop('checked', u.blokiran == 1 || u.blokiran == true).prop('disabled', isOwner);
+            $('#u_detail_nivo_podrske').val(u.nivo_podrske || '');
             $('#u_detail_napomena').val(u.napomena || '');
 
             // Render per-theme permissions matrix
@@ -2975,6 +2976,7 @@ async function updateUserStatus() {
     const userId = $('#btn_update_user').data('userid');
     const moze_ucitati = $('#u_detail_moze_ucitati').is(':checked');
     const blokiran = $('#u_detail_blokiran').is(':checked');
+    const nivo_podrske = $('#u_detail_nivo_podrske').val() || null;
     const napomena = $('#u_detail_napomena').val().trim();
     const alerts = $('#user_update_alerts');
 
@@ -2993,7 +2995,7 @@ async function updateUserStatus() {
         const response = await fetch('/api/urednik/users/update', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ id: userId, moze_ucitati, blokiran, napomena, tema_prava })
+            body: JSON.stringify({ id: userId, moze_ucitati, blokiran, nivo_podrske, napomena, tema_prava })
         });
 
         const data = await response.json();

@@ -1198,3 +1198,23 @@ div {
     padding: 18px 16px 16px 16px;
   }
 }
+
+/* Silver frame + light silver glow background for Tier 2 (500+ points or Dobrotvor) avatars */
+.avatar-silver-ring {
+  border: 2px solid #94a0b2 !important;
+  box-shadow: 0 0 0 1px rgba(203, 213, 225, 0.75), 0 1px 5px rgba(130, 145, 165, 0.5);
+}
+
+img.avatar-silver-ring {
+  background: radial-gradient(circle, #fafcff 38%, #cfdbe9 100%) !important;
+}
+
+/* Golden frame + light gold glow background for Tier 3 (1000+ points, Zaduzbinar, or Owner) avatars */
+.avatar-gold-ring {
+  border: 2px solid #d98a00 !important;
+  box-shadow: 0 0 0 1px rgba(255, 200, 61, 0.6), 0 1px 6px rgba(217, 138, 0, 0.45);
+}
+
+img.avatar-gold-ring {
+  background: radial-gradient(circle, #fffdf2 38%, #f4d684 100%) !important;
+}

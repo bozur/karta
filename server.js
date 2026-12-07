@@ -877,6 +877,7 @@ app.get('/api/comments', async (req, res) => {
 
     try {
         const pool = await poolPromise;
+        await ensureKorisnikPodrskaColumn(pool);
         const userId = req.session.user ? req.session.user.id : 0;
 
         let query = `
@@ -888,7 +889,12 @@ app.get('/api/comments', async (req, res) => {
                 k.korisnik,
                 k.eposta,
                 k.ime,
-                k.prezime
+                k.prezime,
+                k.nivo_podrske,
+                k.urednik,
+                COALESCE(k.brojac_stavki, 0) AS author_stavki,
+                COALESCE(k.brojac_dogadjaja, 0) AS author_dogadjaja,
+                COALESCE(k.brojac_zapisa, 0) AS author_zapisa
             FROM comments c
             LEFT JOIN korisnik k ON c.creator = k.id
             LEFT JOIN comment_upvotes cu ON c.id = cu.comment_id AND cu.user_id = @userId
@@ -911,7 +917,7 @@ app.get('/api/comments', async (req, res) => {
 
         const result = await request.query(query);
 
-        // Process results to handle dynamic fullname/username
+        // Process results to handle dynamic fullname/username, latest avatar, and tier ring
         const processedResults = result.recordset.map(row => {
             let displayName = row.fullname; // Default to stored fullname
 
@@ -924,9 +930,21 @@ app.get('/api/comments', async (req, res) => {
                 displayName = row.eposta.split('@')[0];
             }
 
+            const basePoints = (parseInt(row.author_stavki, 10) || 0) * 10
+                + (parseInt(row.author_dogadjaja, 10) || 0) * 5
+                + (parseInt(row.author_zapisa, 10) || 0) * 5;
+            let avatarRing = null;
+            if (isOwnerValue(row.urednik) || basePoints >= AVATAR_TIER3_POINTS || row.nivo_podrske === 'zaduzbinar') {
+                avatarRing = 'gold';
+            } else if (basePoints >= AVATAR_TIER2_POINTS || row.nivo_podrske === 'dobrotvor') {
+                avatarRing = 'silver';
+            }
+
             return {
                 ...row,
-                fullname: displayName
+                fullname: displayName,
+                profile_picture_url: row.author_picture_url || row.profile_picture_url,
+                avatar_ring: avatarRing
             };
         });
 
@@ -3162,6 +3180,8 @@ app.get('/api/check-auth', async (req, res) => {
                 req.session.user.slika_url = result.recordset[0].slika_url;
                 req.session.user.vidio_uvod = Boolean(result.recordset[0].vidio_uvod);
             }
+            const eligibility = await getUserAvatarEligibility(pool, req.session.user.id);
+            req.session.user.avatar_ring = eligibility.ringType;
         } catch (err) {
             console.error('Error fetching latest user details in check-auth:', err);
         }
@@ -3277,6 +3297,7 @@ app.get('/api/user-info', async (req, res) => {
         };
 
         const pushDevicesCount = await getUserPushSubscriptionCount(pool, userId);
+        const avatarEligibility = await getUserAvatarEligibility(pool, userId);
 
         res.json({
             user: {
@@ -3292,7 +3313,12 @@ app.get('/api/user-info', async (req, res) => {
                 obavjestenja: user.obavjestenja,
                 obavjestenja_misljenja: user.obavjestenja_misljenja,
                 kanal_obavjestenja: normalizeNotificationChannel(user.kanal_obavjestenja),
-                push_devices_count: pushDevicesCount
+                push_devices_count: pushDevicesCount,
+                points: avatarEligibility.points,
+                nivo_podrske: avatarEligibility.nivo_podrske,
+                unlocked_tier: avatarEligibility.unlockedTier,
+                avatar_ring: avatarEligibility.ringType,
+                avatar_gold_ring: avatarEligibility.ringType === 'gold'
             },
             stats: {
                 total: currentTotal,
@@ -3450,8 +3476,22 @@ app.put('/api/user/update', async (req, res) => {
         }
 
         if (slika_url !== null && slika_url !== undefined) {
+            const trimmedSlika = String(slika_url || '').trim();
+            if (trimmedSlika.startsWith('/slike/avatari/kolekcija/')) {
+                const catalog = loadAvatarCollectionCatalog();
+                const validItem = catalog.avatars.find(a => a.url === trimmedSlika);
+                if (!validItem) {
+                    return res.status(400).json({ error: 'Изабрани аватар не постоји у колекцији' });
+                }
+                const eligibility = await getUserAvatarEligibility(pool, req.session.user.id);
+                if (eligibility.unlockedTier < 1) {
+                    return res.status(403).json({
+                        error: `Овај аватар се откључава са ${AVATAR_TIER1_POINTS} бодова сарадника или подршком пројекту`
+                    });
+                }
+            }
             updateFields.push('slika_url = @slika_url');
-            request.input('slika_url', sql.NVarChar, slika_url || null);
+            request.input('slika_url', sql.NVarChar, trimmedSlika || null);
         }
 
         // Handle new password if provided
@@ -5172,6 +5212,7 @@ app.get('/api/opste/stats', async (req, res) => {
         // 3. Top 5 contributors
         // Formula: (brojac_stavki * 10) + (brojac_dogadjaja * 5) + (brojac_zapisa * 5) + comment_points
         // comment_points: +1 per upvote from another user (cu.user_id <> c.creator), capped at 5 per comment
+        await ensureKorisnikPodrskaColumn(pool);
         const topContributors = await pool.request().query(`
             WITH comment_points AS (
                 SELECT
@@ -5193,6 +5234,9 @@ app.get('/api/opste/stats', async (req, res) => {
             )
             SELECT
                 k.korisnik,
+                k.slika_url,
+                k.nivo_podrske,
+                k.urednik,
                 COALESCE(k.brojac_stavki, 0) AS brojac_stavki,
                 COALESCE(k.brojac_dogadjaja, 0) AS brojac_dogadjaja,
                 COALESCE(k.brojac_zapisa, 0) AS brojac_zapisa,
@@ -5224,14 +5268,28 @@ app.get('/api/opste/stats', async (req, res) => {
                 zapisa: zapisiCount.recordset[0].count,
                 korisnika: korisnikCount.recordset[0].count
             },
-            izbor: topContributors.recordset.map(u => ({
-                username: u.korisnik,
-                stavki: parseInt(u.brojac_stavki, 10) || 0,
-                dogadjaja: parseInt(u.brojac_dogadjaja, 10) || 0,
-                zapisa: parseInt(u.brojac_zapisa, 10) || 0,
-                misljenja_poeni: parseInt(u.misljenja_poeni, 10) || 0,
-                points: parseInt(u.points, 10) || 0
-            }))
+            izbor: topContributors.recordset.map(u => {
+                const pts = parseInt(u.points, 10) || 0;
+                const nivo = u.nivo_podrske || null;
+                let avatarRing = null;
+                if (isOwnerValue(u.urednik) || pts >= AVATAR_TIER3_POINTS || nivo === 'zaduzbinar') {
+                    avatarRing = 'gold';
+                } else if (pts >= AVATAR_TIER2_POINTS || nivo === 'dobrotvor') {
+                    avatarRing = 'silver';
+                }
+                return {
+                    username: u.korisnik,
+                    slika_url: u.slika_url || null,
+                    nivo_podrske: nivo,
+                    avatar_ring: avatarRing,
+                    gold_ring: avatarRing === 'gold',
+                    stavki: parseInt(u.brojac_stavki, 10) || 0,
+                    dogadjaja: parseInt(u.brojac_dogadjaja, 10) || 0,
+                    zapisa: parseInt(u.brojac_zapisa, 10) || 0,
+                    misljenja_poeni: parseInt(u.misljenja_poeni, 10) || 0,
+                    points: pts
+                };
+            })
         };
 
         opsteStatsCache = { data: payload, expiresAt: now + OPSTE_STATS_CACHE_TTL_MS };
@@ -5368,6 +5426,7 @@ app.get('/api/urednik/users/:id', async (req, res) => {
         const { id } = req.params;
         const pool = await poolPromise;
         await ensurePermissionSchema(pool);
+        await ensureKorisnikPodrskaColumn(pool);
 
         // Fetch user data, per-theme permissions, and list of all themes in parallel
         const [userResult, pravaResult, temeResult] = await Promise.all([
@@ -5377,7 +5436,7 @@ app.get('/api/urednik/users/:id', async (req, res) => {
                     SELECT k.id, k.ime, k.prezime, k.korisnik, k.eposta, k.slika_url, k.pristup0, k.pristup1,
                            k.brojac_pristupa, k.brojac_stavki, k.brojac_zapisa, k.brojac_dogadjaja,
                            (SELECT COUNT(*) FROM comments c WHERE c.creator = k.id) AS brojac_misljenja,
-                           k.moze_ucitati, k.urednik, k.blokiran, k.napomena
+                           k.moze_ucitati, k.urednik, k.blokiran, k.napomena, k.nivo_podrske
                     FROM korisnik k
                     WHERE k.id = @id
                 `),
@@ -5418,15 +5477,20 @@ app.post('/api/urednik/users/update', async (req, res) => {
         const perms = await requireOwner(req, res);
         if (!perms) return;
 
-        const { id, moze_ucitati, blokiran, napomena, tema_prava } = req.body;
+        const { id, moze_ucitati, blokiran, napomena, tema_prava, nivo_podrske } = req.body;
         const targetId = parseInt(id, 10);
 
         if (!Number.isInteger(targetId) || targetId <= 0) {
             return res.status(400).json({ error: 'Недостаје ID корисника' });
         }
 
+        const normalizedNivoPodrske = (nivo_podrske && VALID_PODRSKA_NIVOI.has(String(nivo_podrske).trim()))
+            ? String(nivo_podrske).trim()
+            : null;
+
         const pool = await poolPromise;
         await ensurePermissionSchema(pool);
+        await ensureKorisnikPodrskaColumn(pool);
 
         // Protect owner account from being blocked
         const targetCheck = await pool.request()
@@ -5447,13 +5511,18 @@ app.post('/api/urednik/users/update', async (req, res) => {
             .input('moze_ucitati', sql.Bit, moze_ucitati ? 1 : 0)
             .input('blokiran', sql.Bit, targetIsOwner ? 0 : (blokiran ? 1 : 0))
             .input('napomena', sql.NVarChar, napomena || null)
+            .input('nivo_podrske', sql.NVarChar, normalizedNivoPodrske)
             .query(`
                 UPDATE korisnik 
                 SET moze_ucitati = @moze_ucitati, 
                     blokiran = @blokiran, 
-                    napomena = @napomena 
+                    napomena = @napomena,
+                    nivo_podrske = @nivo_podrske
                 WHERE id = @id
             `);
+
+        // Invalidate opste stats cache so updated gold ring reflects immediately
+        opsteStatsCache = { data: null, expiresAt: 0 };
 
         // Update per-theme permissions if provided (replace cleanly)
         if (Array.isArray(tema_prava)) {
@@ -7243,23 +7312,178 @@ app.post('/api/upload-profile-picture', (req, res) => {
     });
 });
 
-// GET /api/avatars - List built-in preset avatars from slike/avatari
-app.get('/api/avatars', (req, res) => {
-    const avatarsDir = path.join(__dirname, 'slike', 'avatari');
-    if (!fs.existsSync(avatarsDir)) {
-        return res.json({ avatars: [] });
+// Special historical & regional avatar collection helpers
+const AVATAR_TIER1_POINTS = 150;
+const AVATAR_TIER2_POINTS = 500;
+const AVATAR_TIER3_POINTS = 1000;
+const VALID_PODRSKA_NIVOI = new Set(['prijatelj', 'dobrotvor', 'zaduzbinar']);
+let korisnikPodrskaColumnEnsured = false;
+
+async function ensureKorisnikPodrskaColumn(pool) {
+    if (korisnikPodrskaColumnEnsured) return;
+    try {
+        await pool.request().query('ALTER TABLE korisnik ADD COLUMN IF NOT EXISTS nivo_podrske VARCHAR(30)');
+    } catch (err) {
+        console.warn('Could not auto-add korisnik.nivo_podrske column:', err.message);
+    }
+    korisnikPodrskaColumnEnsured = true;
+}
+
+function loadAvatarCollectionCatalog() {
+    const catalogPath = path.join(__dirname, 'slike', 'avatari', 'kolekcija', 'catalog.json');
+    if (!fs.existsSync(catalogPath)) {
+        return { tier1Points: AVATAR_TIER1_POINTS, tier2Points: AVATAR_TIER2_POINTS, avatars: [] };
     }
     try {
-        const allowedExts = /\.(svg|png|jpe?g|gif|webp)$/i;
-        const files = fs.readdirSync(avatarsDir)
-            .filter(f => allowedExts.test(f))
-            .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+        const raw = fs.readFileSync(catalogPath, 'utf8');
+        const parsed = JSON.parse(raw);
+        const list = Array.isArray(parsed.avatars) ? parsed.avatars : [];
+        const existing = list.filter(item => {
+            if (!item || !item.url) return false;
+            const rel = item.url.replace(/^\/+/, '');
+            return fs.existsSync(path.join(__dirname, rel));
+        });
+        return {
+            tier1Points: Number(parsed.tier1Points) || AVATAR_TIER1_POINTS,
+            tier2Points: Number(parsed.tier2Points) || AVATAR_TIER2_POINTS,
+            avatars: existing
+        };
+    } catch (err) {
+        console.error('Error reading avatar collection catalog:', err);
+        return { tier1Points: AVATAR_TIER1_POINTS, tier2Points: AVATAR_TIER2_POINTS, avatars: [] };
+    }
+}
+
+async function getUserAvatarEligibility(pool, userId) {
+    const fallback = {
+        points: 0,
+        nivo_podrske: null,
+        is_owner: false,
+        unlockedTier: 0,
+        ringType: null,
+        goldRing: false,
+        tier1Points: AVATAR_TIER1_POINTS,
+        tier2Points: AVATAR_TIER2_POINTS,
+        tier3Points: AVATAR_TIER3_POINTS
+    };
+    if (!userId) return fallback;
+
+    await ensureKorisnikPodrskaColumn(pool);
+    const res = await pool.request()
+        .input('uid', sql.Int, userId)
+        .query(`
+            WITH cp AS (
+                SELECT COALESCE(SUM(LEAST(c.cnt, 5)), 0)::int AS misljenja_poeni
+                FROM (
+                    SELECT cm.id, COUNT(cu.id) AS cnt
+                    FROM comments cm
+                    INNER JOIN comment_upvotes cu
+                        ON cu.comment_id = cm.id
+                       AND cu.user_id <> cm.creator
+                    WHERE cm.creator = @uid
+                    GROUP BY cm.id
+                ) c
+            )
+            SELECT
+                k.urednik,
+                k.nivo_podrske,
+                (
+                    COALESCE(k.brojac_stavki, 0) * 10
+                    + COALESCE(k.brojac_dogadjaja, 0) * 5
+                    + COALESCE(k.brojac_zapisa, 0) * 5
+                    + COALESCE((SELECT misljenja_poeni FROM cp), 0)
+                ) AS points
+            FROM korisnik k
+            WHERE k.id = @uid
+        `);
+
+    if (!res.recordset || res.recordset.length === 0) return fallback;
+    const row = res.recordset[0];
+    const points = parseInt(row.points, 10) || 0;
+    const isOwner = isOwnerValue(row.urednik);
+    const nivo = (row.nivo_podrske && VALID_PODRSKA_NIVOI.has(String(row.nivo_podrske).trim()))
+        ? String(row.nivo_podrske).trim()
+        : null;
+
+    let unlockedTier = 0;
+    let ringType = null;
+    if (isOwner || points >= AVATAR_TIER3_POINTS || nivo === 'zaduzbinar') {
+        unlockedTier = 3;
+        ringType = 'gold';
+    } else if (points >= AVATAR_TIER2_POINTS || nivo === 'dobrotvor') {
+        unlockedTier = 2;
+        ringType = 'silver';
+    } else if (points >= AVATAR_TIER1_POINTS || nivo === 'prijatelj') {
+        unlockedTier = 1;
+    }
+
+    return {
+        points,
+        nivo_podrske: nivo,
+        is_owner: isOwner,
+        unlockedTier,
+        ringType,
+        goldRing: ringType === 'gold',
+        tier1Points: AVATAR_TIER1_POINTS,
+        tier2Points: AVATAR_TIER2_POINTS,
+        tier3Points: AVATAR_TIER3_POINTS
+    };
+}
+
+// GET /api/avatars - List built-in preset avatars + special historical/regional collection
+app.get('/api/avatars', async (req, res) => {
+    const avatarsDir = path.join(__dirname, 'slike', 'avatari');
+    let basicAvatars = [];
+    if (fs.existsSync(avatarsDir)) {
+        try {
+            const allowedExts = /\.(svg|png|jpe?g|gif|webp)$/i;
+            const files = fs.readdirSync(avatarsDir)
+                .filter(f => allowedExts.test(f))
+                .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }));
+            basicAvatars = files.map(f => '/slike/avatari/' + f);
+        } catch (err) {
+            console.error('Error reading avatars directory:', err);
+            return res.status(500).json({ error: 'Грешка при учитавању аватара' });
+        }
+    }
+
+    try {
+        const catalog = loadAvatarCollectionCatalog();
+        let eligibility = {
+            points: 0,
+            nivo_podrske: null,
+            is_owner: false,
+            unlockedTier: 0,
+            goldRing: false,
+            tier1Points: catalog.tier1Points,
+            tier2Points: catalog.tier2Points
+        };
+        if (req.session && req.session.user && req.session.user.id) {
+            const pool = await poolPromise;
+            eligibility = await getUserAvatarEligibility(pool, req.session.user.id);
+        }
+
+        const collection = catalog.avatars.map(item => ({
+            id: item.id,
+            naziv: item.naziv,
+            kategorija: item.kategorija,
+            opis: item.opis || '',
+            url: item.url,
+            unlocked: eligibility.unlockedTier >= 1
+        }));
+
+        res.set('Cache-Control', 'no-store');
         res.json({
-            avatars: files.map(f => '/slike/avatari/' + f)
+            avatars: basicAvatars,
+            collection,
+            userProgress: {
+                loggedIn: Boolean(req.session && req.session.user),
+                ...eligibility
+            }
         });
     } catch (err) {
-        console.error('Error reading avatars directory:', err);
-        res.status(500).json({ error: 'Грешка при учитавању аватара' });
+        console.error('Error building avatar catalog response:', err);
+        res.json({ avatars: basicAvatars, collection: [], userProgress: { loggedIn: false, unlockedTier: 0 } });
     }
 });
 

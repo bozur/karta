@@ -337,6 +337,7 @@
 
         createCommentModel: function (commentJSON) {
             var commentModel = this.applyInternalMappings(commentJSON);
+            commentModel.avatar_ring = (commentJSON && commentJSON.avatar_ring) ? commentJSON.avatar_ring : null;
             commentModel.childs = [];
             commentModel.hasAttachments = function () {
                 return commentModel.attachments.length > 0;
@@ -1468,10 +1469,16 @@
             }
         },
 
-        createProfilePictureElement: function (src, userId) {
+        createProfilePictureElement: function (src, userId, avatarRing) {
             if (src) {
+                var bgImg = 'url(' + src + ')';
+                if (avatarRing === 'gold') {
+                    bgImg += ', radial-gradient(circle, #fffdf2 38%, #f4d684 100%)';
+                } else if (avatarRing === 'silver') {
+                    bgImg += ', radial-gradient(circle, #fafcff 38%, #cfdbe9 100%)';
+                }
                 var profilePicture = $('<div/>').css({
-                    'background-image': 'url(' + src + ')'
+                    'background-image': bgImg
                 });
             } else {
                 var profilePicture = $('<i/>', {
@@ -1481,6 +1488,11 @@
             profilePicture.addClass('profile-picture');
             profilePicture.attr('data-user-id', userId);
             if (this.options.roundProfilePictures) profilePicture.addClass('round');
+            if (avatarRing === 'gold') {
+                profilePicture.addClass('avatar-gold-ring');
+            } else if (avatarRing === 'silver') {
+                profilePicture.addClass('avatar-silver-ring');
+            }
             return profilePicture;
         },
 
@@ -1502,19 +1514,22 @@
             if (isMain) commentingField.addClass('main');
 
             // Comment was modified, use existing data
+            var avatarRing = null;
             if (existingCommentId) {
                 profilePictureURL = this.commentsById[existingCommentId].profilePictureURL;
                 userId = this.commentsById[existingCommentId].creator;
                 attachments = this.commentsById[existingCommentId].attachments;
+                avatarRing = this.commentsById[existingCommentId].avatar_ring || null;
 
                 // New comment was created
             } else {
                 profilePictureURL = this.options.profilePictureURL;
                 userId = this.options.creator;
                 attachments = [];
+                avatarRing = window.currentUserAvatarRing || null;
             }
 
-            var profilePicture = this.createProfilePictureElement(profilePictureURL, userId);
+            var profilePicture = this.createProfilePictureElement(profilePictureURL, userId, avatarRing);
 
             // New comment
             var textareaWrapper = $('<div/>', {
@@ -1912,7 +1927,7 @@
             });
 
             // Profile picture
-            var profilePicture = this.createProfilePictureElement(commentModel.profilePictureURL, commentModel.creator);
+            var profilePicture = this.createProfilePictureElement(commentModel.profilePictureURL, commentModel.creator, commentModel.avatar_ring || (commentModel.createdByCurrentUser ? window.currentUserAvatarRing : null));
 
             // Time
             var time = $('<time/>', {

@@ -123,6 +123,7 @@ $(document).ready(function () {
             if (data.user) {
                 window.currentUserId = data.user.id;
                 window.currentUserProfilePic = data.user.slika_url; // Global storage
+                window.currentUserAvatarRing = data.user.avatar_ring || null;
                 window.currentUserIntroSeen = Boolean(data.user.vidio_uvod);
 
                 // Прикажи слој добродошлице само при првом уласку када су видеи спремни

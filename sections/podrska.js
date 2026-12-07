@@ -21,6 +21,43 @@ var PODRSKA_CONFIG = {
 };
 
 var podrskaTrenutniQrDataUrl = '';
+var podrskaKorisnikOznaka = '';
+
+function transliterateZaIps(tekst) {
+    var mapa = {
+        'А': 'A', 'Б': 'B', 'В': 'V', 'Г': 'G', 'Д': 'D', 'Ђ': 'Dj', 'Е': 'E', 'Ж': 'Z', 'З': 'Z', 'И': 'I',
+        'Ј': 'J', 'К': 'K', 'Л': 'L', 'Љ': 'Lj', 'М': 'M', 'Н': 'N', 'Њ': 'Nj', 'О': 'O', 'П': 'P', 'Р': 'R',
+        'С': 'S', 'Т': 'T', 'Ћ': 'C', 'У': 'U', 'Ф': 'F', 'Х': 'H', 'Ц': 'C', 'Ч': 'C', 'Џ': 'Dz', 'Ш': 'S',
+        'а': 'a', 'б': 'b', 'в': 'v', 'г': 'g', 'д': 'd', 'ђ': 'dj', 'е': 'e', 'ж': 'z', 'з': 'z', 'и': 'i',
+        'ј': 'j', 'к': 'k', 'л': 'l', 'љ': 'lj', 'м': 'm', 'н': 'n', 'њ': 'nj', 'о': 'o', 'п': 'p', 'р': 'r',
+        'с': 's', 'т': 't', 'ћ': 'c', 'у': 'u', 'ф': 'f', 'х': 'h', 'ц': 'c', 'ч': 'c', 'џ': 'dz', 'ш': 's',
+        'Č': 'C', 'č': 'c', 'Ć': 'C', 'ć': 'c', 'Ž': 'Z', 'ž': 'z', 'Š': 'S', 'š': 's', 'Đ': 'Dj', 'đ': 'dj'
+    };
+    var out = '';
+    var str = String(tekst || '');
+    for (var i = 0; i < str.length; i++) {
+        var ch = str.charAt(i);
+        out += (mapa[ch] !== undefined) ? mapa[ch] : ch;
+    }
+    return out.replace(/[^A-Za-z0-9 ._\-#]/g, '').replace(/\s+/g, ' ').trim();
+}
+
+function dobijAktivnuSvrhuPrikaz() {
+    if (podrskaKorisnikOznaka) {
+        return 'подршка карта.срб - ' + podrskaKorisnikOznaka;
+    }
+    return PODRSKA_CONFIG.svrhaPrikaz;
+}
+
+function dobijAktivnuSvrhuLatinica() {
+    if (podrskaKorisnikOznaka) {
+        var asciiOznaka = transliterateZaIps(podrskaKorisnikOznaka).slice(0, 16);
+        if (asciiOznaka) {
+            return ('podrska karta.srb - ' + asciiOznaka).slice(0, 35);
+        }
+    }
+    return PODRSKA_CONFIG.svrhaLatinica || PODRSKA_CONFIG.svrhaPrikaz;
+}
 
 function isMobileDevice() {
     return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) ||
@@ -54,7 +91,7 @@ function kreirajIpsQrString(iznosRsd) {
     }
 
     delovi.push('SF:' + PODRSKA_CONFIG.sifraPlacanja);
-    delovi.push('S:' + (PODRSKA_CONFIG.svrhaLatinica || PODRSKA_CONFIG.svrhaPrikaz));
+    delovi.push('S:' + dobijAktivnuSvrhuLatinica());
 
     return delovi.join('|');
 }
@@ -155,7 +192,7 @@ function pripremiPlacanje() {
     if (primalacEl) primalacEl.textContent = PODRSKA_CONFIG.primalac;
     if (racunEl) racunEl.textContent = PODRSKA_CONFIG.racunPrikaz;
     if (sifraEl) sifraEl.textContent = PODRSKA_CONFIG.sifraPlacanja;
-    if (svrhaEl) svrhaEl.textContent = PODRSKA_CONFIG.svrhaPrikaz;
+    if (svrhaEl) svrhaEl.textContent = dobijAktivnuSvrhuPrikaz();
 
     var desktopDiv = document.getElementById('podrska_desktop_qr');
     var mobileDiv = document.getElementById('podrska_mobile_placanje');
@@ -250,7 +287,7 @@ function pripremiPlacanje() {
     var kopirajSvrhuBtn = document.getElementById('podrska_kopiraj_svrhu');
     if (kopirajSvrhuBtn) {
         kopirajSvrhuBtn.onclick = function () {
-            kopirajUTekst(PODRSKA_CONFIG.svrhaLatinica, kopirajSvrhuBtn);
+            kopirajUTekst(dobijAktivnuSvrhuLatinica(), kopirajSvrhuBtn);
         };
     }
 
@@ -377,15 +414,91 @@ function pripremiTaboveIInostranstvo() {
     var btnInoSvrha = document.getElementById('podrska_kopiraj_ino_svrhu');
     if (btnInoSvrha) {
         btnInoSvrha.onclick = function () {
-            kopirajUTekst(ino.svrha || '', btnInoSvrha);
+            kopirajUTekst(dobijAktivnuSvrhuLatinica(), btnInoSvrha);
         };
     }
+}
+
+function primeniPersonalizacijuUplate(oznaka) {
+    podrskaKorisnikOznaka = oznaka || '';
+    var svrhaEl = document.getElementById('podrska_svrha_tekst');
+    if (svrhaEl) svrhaEl.textContent = dobijAktivnuSvrhuPrikaz();
+
+    var inoSvrha = document.getElementById('podrska_ino_svrha');
+    if (inoSvrha) inoSvrha.textContent = dobijAktivnuSvrhuLatinica();
+
+    var autoNapomena = document.getElementById('podrska_svrha_auto_napomena');
+    if (autoNapomena) {
+        if (podrskaKorisnikOznaka) {
+            autoNapomena.innerHTML =
+                '<i class="bi bi-person-check" style="color: #2b7a78;"></i> ' +
+                'У сврху уплате и IPS QR код аутоматски је уписано ваше име: <strong>' +
+                $('<div>').text(podrskaKorisnikOznaka).html() +
+                '</strong> (ради откључавања аватара).';
+            autoNapomena.style.display = 'block';
+        } else {
+            autoNapomena.innerHTML =
+                '<i class="bi bi-info-circle" style="color: #3b7a9e;"></i> ' +
+                'Ако желите да вам након уплате откључамо посебну колекцију аватара, пријавите се пре уплате или у сврху уплате додајте своје корисничко име.';
+            autoNapomena.style.display = 'block';
+        }
+    }
+
+    var kofiNapomena = document.getElementById('podrska_kofi_user_napomena');
+    if (kofiNapomena) {
+        if (podrskaKorisnikOznaka) {
+            kofiNapomena.innerHTML =
+                '<i class="bi bi-person-check" style="color: #2b7a78;"></i> ' +
+                'У пољу за поруку на Ko-fi наведите своје корисничко име: <strong>' +
+                $('<div>').text(podrskaKorisnikOznaka).html() +
+                '</strong> да бисмо вам откључали аватаре.';
+            kofiNapomena.style.display = 'block';
+        } else {
+            kofiNapomena.style.display = 'none';
+        }
+    }
+
+    // Regenerate IPS QR with updated purpose
+    var inp = document.getElementById('podrska_iznos_input');
+    var mobInp = document.getElementById('podrska_mobile_iznos_input');
+    var trenutniIznos = (inp && inp.value) || (mobInp && mobInp.value) || '';
+    generisiIpsQr(trenutniIznos);
+}
+
+function osveziPersonalizacijuUplate() {
+    if (window.korisnikUserData && window.korisnikUserData.user) {
+        var u = window.korisnikUserData.user;
+        primeniPersonalizacijuUplate(u.username || (u.id ? ('#' + u.id) : ''));
+        return;
+    }
+    fetch('/api/user-info')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+            if (data && data.user) {
+                var u = data.user;
+                primeniPersonalizacijuUplate(u.username || (u.id ? ('#' + u.id) : ''));
+            } else {
+                primeniPersonalizacijuUplate('');
+            }
+        })
+        .catch(function () {
+            primeniPersonalizacijuUplate('');
+        });
 }
 
 function initPodrskaSection() {
     console.log('Podrska section initialized');
     pripremiPlacanje();
+    osveziPersonalizacijuUplate();
     pripremiDrustveneMreze();
+
+    var avatariLink = document.getElementById('podrska_otvori_avatare_link');
+    if (avatariLink) {
+        avatariLink.onclick = function () {
+            window.scrollToAvatarsOnOpen = true;
+            $('.nav-item.izbor[title2="korisnik"]').trigger('click');
+        };
+    }
 }
 
 // ============================================

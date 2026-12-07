@@ -1,0 +1,56 @@
+{
+  "style": "knjiski_gvas",
+  "tier1Points": 150,
+  "tier2Points": 500,
+  "avatars": [
+    {
+      "id": "licanin",
+      "naziv": "Личанин",
+      "kategorija": "zavicajni",
+      "opis": "Народна ношња Лике и Крајине",
+      "url": "/slike/avatari/kolekcija/licanin.png"
+    },
+    {
+      "id": "hercegovac",
+      "naziv": "Херцеговац",
+      "kategorija": "zavicajni",
+      "opis": "Динарска народна ношња Херцеговине и Далмације",
+      "url": "/slike/avatari/kolekcija/hercegovac.png"
+    },
+    {
+      "id": "hercegovka",
+      "naziv": "Херцеговка",
+      "kategorija": "zavicajni",
+      "opis": "Народна ношња Херцеговине и Босне",
+      "url": "/slike/avatari/kolekcija/hercegovka.png"
+    },
+    {
+      "id": "crnogorac",
+      "naziv": "Црногорац",
+      "kategorija": "zavicajni",
+      "opis": "Црногорска народна ношња",
+      "url": "/slike/avatari/kolekcija/crnogorac.png"
+    },
+    {
+      "id": "sumadinac",
+      "naziv": "Шумадинац",
+      "kategorija": "zavicajni",
+      "opis": "Шумадијска народна ношња",
+      "url": "/slike/avatari/kolekcija/sumadinac.png"
+    },
+    {
+      "id": "sumadinka",
+      "naziv": "Шумадинка",
+      "kategorija": "zavicajni",
+      "opis": "Шумадијска народна ношња",
+      "url": "/slike/avatari/kolekcija/sumadinka.png"
+    },
+    {
+      "id": "carica",
+      "naziv": "Царица",
+      "kategorija": "istorijski",
+      "opis": "Средњовековна српска царица",
+      "url": "/slike/avatari/kolekcija/carica.png"
+    }
+  ]
+}
