@@ -47,6 +47,20 @@
       "url": "/slike/avatari/kolekcija/sumadinka.png"
     },
     {
+      "id": "vojvodjanin",
+      "naziv": "Војвођанин",
+      "kategorija": "nosnje",
+      "opis": "Паорска народна ношња Војводине",
+      "url": "/slike/avatari/kolekcija/vojvodjanin.png"
+    },
+    {
+      "id": "kosovka",
+      "naziv": "Косовка",
+      "kategorija": "nosnje",
+      "opis": "Народна ношња Косова и Метохије",
+      "url": "/slike/avatari/kolekcija/kosovka.png"
+    },
+    {
       "id": "car",
       "naziv": "Цар",
       "kategorija": "vladari",
@@ -59,6 +73,13 @@
       "kategorija": "vladari",
       "opis": "Средњовековна српска царица",
       "url": "/slike/avatari/kolekcija/carica.png"
+    },
+    {
+      "id": "vitez",
+      "naziv": "Витез",
+      "kategorija": "vladari",
+      "opis": "Средњовековни српски витез",
+      "url": "/slike/avatari/kolekcija/vitez.png"
     },
     {
       "id": "cetnik",
@@ -94,6 +115,20 @@
       "kategorija": "zanimanja",
       "opis": "Народни гуслар са гуслама",
       "url": "/slike/avatari/kolekcija/guslar.png"
+    },
+    {
+      "id": "frulas",
+      "naziv": "Фрулаш",
+      "kategorija": "zanimanja",
+      "opis": "Народни фрулаш са шајкачом и фрулом",
+      "url": "/slike/avatari/kolekcija/frulas.png"
+    },
+    {
+      "id": "buzdovan",
+      "naziv": "Буздован",
+      "kategorija": "oruzje",
+      "opis": "Епски шестоперац — средњовековни буздован",
+      "url": "/slike/avatari/kolekcija/buzdovan.png"
     }
   ]
 }
