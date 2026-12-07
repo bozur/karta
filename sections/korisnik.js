@@ -58,6 +58,10 @@ function displayUserData(data) {
         .toggleClass('avatar-gold-ring', userRing === 'gold')
         .toggleClass('avatar-silver-ring', userRing === 'silver');
 
+    // Keep global comment-widget avatar & ring in sync immediately (no full reload needed)
+    window.currentUserProfilePic = user.slika_url || '';
+    window.currentUserAvatarRing = userRing;
+
     // Display contributor points & support tier
     $('#user-points-count').text(user.points != null ? user.points : 0);
     const supportNames = {

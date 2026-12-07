@@ -547,7 +547,12 @@ const userPermissionsCache = new Map();
 let permissionSchemaReadyPromise = null;
 
 function isOwnerValue(val) {
-    return val === 1 || val === '1' || val === true || val === 'vlasnik';
+    if (val === 1 || val === true) return true;
+    if (typeof val === 'string') {
+        const v = val.trim().toLowerCase();
+        return v === '1' || v === 'vlasnik' || v === 'true';
+    }
+    return false;
 }
 
 function ensurePermissionSchema(pool) {
