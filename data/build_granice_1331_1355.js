@@ -173,11 +173,28 @@ const POLY_OTTOMAN_1346 = stitch([
     [26.15, 39.45]
 ]);
 
-// 13. Holy Roman Empire (Свето римско царство — њемачке земље: Аустрија, Штајерска, Корушка, Крањска, Фурланија, 1331–1355)
+// 13. Full Holy Roman Empire (Свето римско царство, 1331–1355):
+// Germany, Bohemia/Moravia, Silesia, Austria, Slovenia, Switzerland, Low Countries, Burgundy/Savoy, Northern Italy (Lombardy & Tuscany)
 const POLY_HRE_1331 = stitch([
-    [12.15, 45.45], [12.15, 48.80], [15.50, 48.95], [17.05, 48.20],
-    [16.55, 47.65], [16.15, 46.95], [15.65, 46.15], [15.25, 45.45],
-    [14.55, 45.25], [14.15, 45.55], [13.55, 45.65], [12.55, 45.65],
+    // Shared eastern border with Hungary (from Istria/Venice up to Bratislava)
+    [12.15, 45.45], [12.55, 45.65], [13.55, 45.65], [14.15, 45.55],
+    [14.55, 45.25], [15.25, 45.45], [15.65, 46.15], [16.15, 46.95],
+    [16.55, 47.65], [17.05, 48.20],
+    // Moravia & Silesia (border with Hungary/Slovakia & Poland)
+    [17.65, 48.85], [18.45, 49.55], [18.85, 50.15], [18.25, 50.95],
+    [17.55, 51.65], [16.15, 52.35], [15.65, 53.15], [16.85, 54.15],
+    [17.50, 54.85],
+    // Baltic Sea & North Sea outer envelope (trimmed by Natural Earth 50m land)
+    [14.50, 54.60], [11.00, 54.70], [9.60, 54.50], [8.10, 54.30],
+    [6.50, 53.70], [4.50, 53.20], [3.20, 51.40],
+    // Western border with France (Flanders, Hainaut, Lorraine, Franche-Comté, Savoy/Provence)
+    [3.80, 50.50], [4.75, 49.75], [5.45, 49.10], [5.65, 48.10],
+    [5.40, 47.20], [5.15, 46.20], [4.85, 45.10], [4.70, 44.10],
+    [4.60, 43.30],
+    // Ligurian & Tyrrhenian coast envelope (Provence -> Genoa -> Tuscany)
+    [6.50, 43.10], [8.80, 44.10], [10.10, 43.60], [10.60, 42.65],
+    // Southern border with Papal States (Tuscany -> Emilia -> Po delta, below Venice)
+    [11.65, 42.75], [12.15, 43.45], [12.40, 44.15], [12.35, 44.95],
     [12.15, 45.45]
 ]);
 
@@ -326,13 +343,13 @@ const DEFINITIONS = [
     },
     {
         period: 'both',
-        opis: 'Свето римско царство — њемачке земље (1331–1355)',
+        opis: 'Свето римско царство (1331–1355)',
         razred: 'царевина',
         vrsta: 'Немачка',
         podvrsta: 'самостална',
         vrijeme0: '1331-09-08 00:00',
         vrijeme1: '1355-12-20 23:59',
-        izvor: 'Историјски атлас Средње Европе (1331–1355); обална линија Natural Earth 50m',
+        izvor: 'Историјски атлас Европе (1331–1355); обална линија Natural Earth 50m',
         geom: POLY_HRE_1331
     },
     {
@@ -371,11 +388,11 @@ async function main() {
                 `INSERT INTO tmp_land (geom)
                  SELECT ST_Intersection(
                      ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326)),
-                     ST_MakeEnvelope(11.5, 35.8, 33.8, 50.0, 4326)
+                     ST_MakeEnvelope(2.5, 35.8, 33.8, 56.5, 4326)
                  )
                  WHERE ST_Intersects(
                      ST_SetSRID(ST_GeomFromGeoJSON($1), 4326),
-                     ST_MakeEnvelope(11.5, 35.8, 33.8, 50.0, 4326)
+                     ST_MakeEnvelope(2.5, 35.8, 33.8, 56.5, 4326)
                  )`,
                 [JSON.stringify(f.geometry)]
             );
