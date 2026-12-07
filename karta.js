@@ -368,6 +368,12 @@ $(document).ready(function () {
                     options.vrsta || [],
                     options.podvrsta || []
                 ];
+                if (data && data.colors) {
+                    if (typeof window.themeOptionColorsCache === 'undefined') {
+                        window.themeOptionColorsCache = {};
+                    }
+                    window.themeOptionColorsCache[String(themeId)] = data.colors;
+                }
             })
             .catch(function (err) {
                 console.error('Error loading theme options:', err);
@@ -637,7 +643,11 @@ $(document).ready(function () {
                     }
 
                     if (data && data.features && data.features.length > 0) {
+                        var isBorder = typeof window.isBorderTheme === 'function' && window.isBorderTheme(cleanTabela);
                         window.addedGeoJSON = L.geoJSON(data, {
+                            style: isBorder ? function (feature) {
+                                return window.getBorderFeatureStyle(feature, cleanTabela);
+                            } : undefined,
                             pointToLayer: function (feature, latlng) {
                                 return L.marker(latlng, { icon: window.createIcon(feature.properties.r, cleanTabela) });
                             },
@@ -923,6 +933,14 @@ $(document).ready(function () {
         // Use global window.tabela if available to ensure sync with teme.js, otherwise fallback to local closure
         var currentTabela = (typeof window.tabela !== 'undefined' && window.tabela !== null) ? window.tabela : tabela;
         var popupHtml = null;
+
+        // Specialized hover tooltip, highlight, and rich popup for border theme polygons only
+        if (typeof window.isBorderTheme === 'function' &&
+            window.isBorderTheme(currentTabela) &&
+            typeof window.attachBorderInteractions === 'function' &&
+            window.attachBorderInteractions(feature, layer, currentTabela)) {
+            return;
+        }
 
         // does this feature have a property named popupContent?
         if (feature.properties && feature.properties.v) {

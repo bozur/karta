@@ -22,7 +22,7 @@
   <link rel="stylesheet" type="text/css"
     href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css">
   <link rel="stylesheet" type="text/css" href="css/jquery-comments.css">
-  <link rel="stylesheet" href="css/custom.css?v=12">
+  <link rel="stylesheet" href="css/custom.css?v=13">
   <link rel="stylesheet" href="leaflet-sidebar-master/src/L.Control.Sidebar.css" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
@@ -41,6 +41,8 @@
   <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
   <script src="https://npmcdn.com/flatpickr/dist/l10n/sr.js"></script>
   <script src="js/historical-date.js?v=1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@turf/turf@6/turf.min.js"></script>
+  <script src="js/borders.js?v=3"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
 
 </head>
@@ -114,9 +116,18 @@
         <i class="bi bi-x" id="playback_close" style="cursor: pointer; float: right;"></i>
       </div>
       <div class="dogadjaj_content"
-        style="display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 20px; padding: 10px;">
-        <p id="playback_time_window" style="font-weight: bold; margin: 0;">-</p>
-        <div id="playback_controls" style="font-size: 1.5rem; display: flex; gap: 10px;">
+        style="display: flex; flex-direction: row; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 12px;">
+        <p id="playback_time_window" style="font-weight: bold; margin: 0; min-width: 95px; white-space: nowrap; text-align: center; flex-shrink: 0;">-</p>
+        <input type="range" id="playback_scrubber" min="0" max="100" value="0"
+          style="flex: 1 1 140px; min-width: 90px; cursor: pointer;" title="Премотај кроз вријеме">
+        <select id="playback_speed_select" class="form-control form-control-sm"
+          style="width: auto; height: 28px; font-size: 0.85rem; padding: 2px 6px; flex-shrink: 0;" title="Брзина корака">
+          <option value="500">0.5s</option>
+          <option value="1000">1s</option>
+          <option value="2000">2s</option>
+          <option value="3000" selected>3s</option>
+        </select>
+        <div id="playback_controls" style="font-size: 1.5rem; display: flex; align-items: center; gap: 8px; flex-shrink: 0;">
           <i class="bi bi-pause-btn-fill" id="playback_pause_btn" style="cursor: pointer; color: #6c757d;"
             title="заустави"></i>
           <i class="bi bi-stop-btn-fill" id="playback_stop_btn" style="cursor: pointer; color: #6c757d;"

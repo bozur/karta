@@ -215,9 +215,13 @@ function renderTemeSearchResponse(data, searchData, options) {
     // Standard GeoJSON features mode
     const groupingEnabled = $('#gr_cluster_checkbox').is(':checked');
     const koristiBroj = isThemeKoristiBroj(searchData.tabela, data);
-    const sortedData = sortGeoJSONFeatures(data);
+    const isBorder = typeof window.isBorderTheme === 'function' && window.isBorderTheme(searchData.tabela);
+    const sortedData = sortGeoJSONFeatures(data, searchData.tabela);
+    const borderStyleFn = isBorder ? function (feature) {
+        return window.getBorderFeatureStyle(feature, searchData.tabela);
+    } : undefined;
 
-    if (groupingEnabled) {
+    if (groupingEnabled && !isBorder) {
         const clusterOptions = koristiBroj ? {
             iconCreateFunction: function (cluster) {
                 let total = 0;
@@ -246,6 +250,7 @@ function renderTemeSearchResponse(data, searchData, options) {
         window.addedGeoJSON = window.temeClusterLayer;
     } else {
         window.addedGeoJSON = L.geoJSON(sortedData, {
+            style: borderStyleFn,
             pointToLayer: function (feature, latlng) {
                 return L.marker(latlng, {
                     icon: typeof window.createIcon === 'function'
@@ -408,9 +413,9 @@ function getPolygonArea(geometry) {
     return 0;
 }
 
-// Sort GeoJSON features: Polygons first (largest to smallest so smaller polygons render on top),
-// then Lines, then Points (top)
-function sortGeoJSONFeatures(data) {
+// Sort GeoJSON features: Polygons first (for border theme: sovereign bottom -> vassal -> inside top,
+// then largest to smallest so smaller polygons render on top), then Lines, then Points (top)
+function sortGeoJSONFeatures(data, tabelaId) {
     if (!data || !data.features || !Array.isArray(data.features)) return data;
 
     const order = {
@@ -421,6 +426,9 @@ function sortGeoJSONFeatures(data) {
         'Point': 3,
         'MultiPoint': 3
     };
+
+    const activeTabela = tabelaId || window.tabela || window.lastSelectedTeme;
+    const isBorder = typeof window.isBorderTheme === 'function' && window.isBorderTheme(activeTabela);
 
     // Precompute polygon areas once so the sort comparator stays O(1)
     const polygonAreas = new Map();
@@ -439,6 +447,10 @@ function sortGeoJSONFeatures(data) {
         if (orderDiff !== 0) return orderDiff;
 
         if (order[typeA] === 1) {
+            if (isBorder && typeof window.getBorderStatusRank === 'function') {
+                const rankDiff = window.getBorderStatusRank(a, activeTabela) - window.getBorderStatusRank(b, activeTabela);
+                if (rankDiff !== 0) return rankDiff;
+            }
             return (polygonAreas.get(b) || 0) - (polygonAreas.get(a) || 0);
         }
         return 0;
@@ -466,6 +478,7 @@ function loadTemeContent(valueSelected, isRestoring = false) {
     if (valueSelected == "0") {
         // Hide drawing tool and clear content
         $('#teme_alat_container').hide();
+        $('#teme_avoid_overlap_container').hide();
         $('#teme_alat_checkbox').prop('checked', false);
         if (typeof karta !== 'undefined' && typeof drawnItems !== 'undefined' && typeof drawnControl !== 'undefined') {
             if (karta.hasLayer(drawnItems)) {
@@ -506,6 +519,12 @@ function loadTemeContent(valueSelected, isRestoring = false) {
             })
             .then(data => {
                 const options = data.options;
+                if (data.colors) {
+                    if (typeof window.themeOptionColorsCache === 'undefined') {
+                        window.themeOptionColorsCache = {};
+                    }
+                    window.themeOptionColorsCache[String(valueSelected)] = data.colors;
+                }
 
                 // Clear existing options
                 $('#razred').find('option:not(:first)').remove();
@@ -783,6 +802,11 @@ function handleTemeSearch(e) {
 
             // Show the алат checkbox after successful search
             $('#teme_alat_container').show();
+            if (typeof window.isBorderTheme === 'function' && window.isBorderTheme(searchData.tabela)) {
+                $('#teme_avoid_overlap_container').show();
+            } else {
+                $('#teme_avoid_overlap_container').hide();
+            }
 
             // Novo section should only expand if alat is checked (Requirement changed)
             if ($('#teme_alat_checkbox').is(':checked')) {
@@ -926,6 +950,12 @@ function initializeDrawingToolCheckbox() {
     if (hasResults) {
         // Show container if we have results
         $('#teme_alat_container').show();
+        const activeTemaForAlat = (window.temeState && window.temeState.searchData && window.temeState.searchData.tabela) || window.lastSelectedTeme;
+        if (typeof window.isBorderTheme === 'function' && window.isBorderTheme(activeTemaForAlat)) {
+            $('#teme_avoid_overlap_container').show();
+        } else {
+            $('#teme_avoid_overlap_container').hide();
+        }
 
         // Synchronize checkbox state with current drawing control state
         const isDrawingControlVisible = (typeof karta !== 'undefined' && karta._controlContainer && karta._controlContainer.querySelector('.leaflet-draw') !== null);
@@ -942,6 +972,7 @@ function initializeDrawingToolCheckbox() {
 
         // Hide container
         $('#teme_alat_container').hide();
+        $('#teme_avoid_overlap_container').hide();
 
         // Uncheck
         $('#teme_alat_checkbox').prop('checked', false);
@@ -990,12 +1021,14 @@ function initializeDrawingToolCheckbox() {
     karta.off('draw:created.teme').on('draw:created.teme', function (e) {
         console.log('Teme draw created event received');
 
-        const layer = e.layer;
+        let layer = e.layer;
         const layerType = e.layerType;
 
-        // Check zoom level - must be at least 13
+        // Check zoom level - must be at least 13 for point themes, or 4 for border polygons
+        const activeTemaId = (window.temeState && window.temeState.searchData && window.temeState.searchData.tabela) || window.tabela || window.lastSelectedTeme;
+        const isBorder = typeof window.isBorderTheme === 'function' && window.isBorderTheme(activeTemaId);
         const currentZoom = karta.getZoom();
-        const minZoom = 13;
+        const minZoom = isBorder ? 4 : 13;
 
         if (currentZoom < minZoom) {
             // Show error in the novo alert area
@@ -1029,10 +1062,77 @@ function initializeDrawingToolCheckbox() {
             };
         } else if (layerType === 'polygon') {
             const latLngs = layer.getLatLngs()[0];
+            const ring = latLngs.map(ll => [ll.lng, ll.lat]);
             geometry = {
                 type: 'Polygon',
-                coordinates: [latLngs.map(ll => [ll.lng, ll.lat])]
+                coordinates: [ring]
             };
+            if (typeof window.normalizePolygonGeometry === 'function') {
+                geometry = window.normalizePolygonGeometry(geometry);
+            }
+
+            // Border theme: optional automatic overlap clipping against existing sovereign borders
+            if (isBorder && $('#teme_avoid_overlap_checkbox').is(':checked') && typeof window.clipBorderOverlaps === 'function') {
+                const existingFeatures = (window.temeState && window.temeState.searchResults && Array.isArray(window.temeState.searchResults.features))
+                    ? window.temeState.searchResults.features
+                    : [];
+                const pendingGeoms = Array.isArray(window.temeInsertRows)
+                    ? window.temeInsertRows.map(r => r.geometry).filter(Boolean)
+                    : [];
+
+                const clipRes = window.clipBorderOverlaps(geometry, existingFeatures, pendingGeoms, activeTemaId);
+                if (clipRes.empty) {
+                    $('#teme_novo_alert_area')
+                        .text('Нацртани полигон се у потпуности преклапа са постојећом границом (искључите „избјегни преклапање“ ако уносите област у саставу).')
+                        .show();
+                    if (typeof drawnItems !== 'undefined') {
+                        drawnItems.removeLayer(layer);
+                    }
+                    karta.removeLayer(layer);
+                    return;
+                }
+                if (clipRes.clipped && clipRes.geometry) {
+                    geometry = clipRes.geometry;
+                    try {
+                        const stripClosing = (ring) => {
+                            if (!Array.isArray(ring) || ring.length < 2) return ring;
+                            const first = ring[0];
+                            const last = ring[ring.length - 1];
+                            if (first && last && first[0] === last[0] && first[1] === last[1]) {
+                                return ring.slice(0, -1);
+                            }
+                            return ring;
+                        };
+                        let leafletCoords;
+                        if (geometry.type === 'MultiPolygon') {
+                            leafletCoords = geometry.coordinates.map(poly =>
+                                poly.map(ring => stripClosing(ring).map(pt => [pt[1], pt[0]]))
+                            );
+                        } else {
+                            leafletCoords = geometry.coordinates.map(ring =>
+                                stripClosing(ring).map(pt => [pt[1], pt[0]])
+                            );
+                        }
+                        // Create a fresh L.polygon so Leaflet.Draw's Edit.Poly handler initializes cleanly
+                        const freshLayer = L.polygon(leafletCoords, Object.assign({}, layer.options));
+                        if (karta.hasLayer(layer)) {
+                            karta.removeLayer(layer);
+                        }
+                        layer = freshLayer;
+                    } catch (clipErr) {
+                        console.warn('Could not rebuild Leaflet layer with clipped geometry:', clipErr);
+                    }
+                    $('#teme_novo_alert_area')
+                        .css('color', '#2e7d32')
+                        .text(`Граница је аутоматски приљубљена без преклапања (усклађено са ${clipRes.clippedAgainstCount} сусједних граница).`)
+                        .show();
+                    setTimeout(function () {
+                        $('#teme_novo_alert_area').fadeOut(function () {
+                            $(this).css('color', 'orange').text('');
+                        });
+                    }, 4000);
+                }
+            }
         }
 
         // Create new insert row (Data only)
@@ -1586,9 +1686,10 @@ function handlePredloziSubmit() {
     // Clear previous alerts
     $('#teme_novo_alert_area').hide().text('');
 
-    // Check if theme is locked
+    // Check if theme is locked (owner and editors for this theme can still insert)
     const currentThemeId = window.tabela || window.lastSelectedTeme;
-    if (currentThemeId && window.temeMetadata[currentThemeId] && window.temeMetadata[currentThemeId].zakljucano) {
+    if (currentThemeId && window.temeMetadata[currentThemeId] && window.temeMetadata[currentThemeId].zakljucano &&
+        !canCurrentUserShowAll(currentThemeId)) {
         $('#teme_novo_alert_area').text("Тема је тренутно закључана!").show();
         return;
     }
@@ -1945,11 +2046,71 @@ function initTemeSection() {
                             coordinates: [latLng.lng, latLng.lat]
                         };
                     } else if (layer instanceof L.Polygon) {
-                        const latLngs = layer.getLatLngs()[0];
-                        geometry = {
-                            type: 'Polygon',
-                            coordinates: [latLngs.map(ll => [ll.lng, ll.lat])]
-                        };
+                        geometry = layer.toGeoJSON().geometry;
+                        if (typeof window.normalizePolygonGeometry === 'function') {
+                            geometry = window.normalizePolygonGeometry(geometry);
+                        }
+
+                        // Re-apply overlap clipping on edit save when border theme + avoid-overlap are active
+                        const editTemaId = (window.temeState && window.temeState.searchData && window.temeState.searchData.tabela) || window.tabela || window.lastSelectedTeme;
+                        const isBorderEdit = typeof window.isBorderTheme === 'function' && window.isBorderTheme(editTemaId);
+                        if (isBorderEdit && $('#teme_avoid_overlap_checkbox').is(':checked') && typeof window.clipBorderOverlaps === 'function') {
+                            const existingFeatures = (window.temeState && window.temeState.searchResults && Array.isArray(window.temeState.searchResults.features))
+                                ? window.temeState.searchResults.features
+                                : [];
+                            const otherPendingGeoms = window.temeInsertRows
+                                .filter((_, idx) => idx !== foundIndex)
+                                .map(r => r.geometry)
+                                .filter(Boolean);
+
+                            const clipRes = window.clipBorderOverlaps(geometry, existingFeatures, otherPendingGeoms, editTemaId);
+                            if (clipRes.empty) {
+                                $('#teme_novo_alert_area')
+                                    .css('color', 'orange')
+                                    .text('Измјењени полигон се у потпуности преклапа са постојећом границом (искључите „избјегни преклапање“ ако уносите област у саставу).')
+                                    .show();
+                            } else if (clipRes.clipped && clipRes.geometry) {
+                                geometry = clipRes.geometry;
+                                try {
+                                    const stripClosing = (ring) => {
+                                        if (!Array.isArray(ring) || ring.length < 2) return ring;
+                                        const first = ring[0];
+                                        const last = ring[ring.length - 1];
+                                        if (first && last && first[0] === last[0] && first[1] === last[1]) {
+                                            return ring.slice(0, -1);
+                                        }
+                                        return ring;
+                                    };
+                                    const leafletCoords = geometry.type === 'MultiPolygon'
+                                        ? geometry.coordinates.map(poly => poly.map(ring => stripClosing(ring).map(pt => [pt[1], pt[0]])))
+                                        : geometry.coordinates.map(ring => stripClosing(ring).map(pt => [pt[1], pt[0]]));
+
+                                    const freshLayer = L.polygon(leafletCoords, Object.assign({}, layer.options));
+                                    if (typeof drawnItems !== 'undefined') {
+                                        drawnItems.removeLayer(layer);
+                                        drawnItems.addLayer(freshLayer);
+                                    }
+                                    if (karta.hasLayer(layer)) {
+                                        karta.removeLayer(layer);
+                                    }
+                                    layer = freshLayer;
+                                    foundRow.layer = freshLayer;
+                                    bindPopupToLayer(freshLayer, foundIndex);
+                                } catch (clipErr) {
+                                    console.warn('Could not rebuild edited layer after clipping:', clipErr);
+                                }
+
+                                $('#teme_novo_alert_area')
+                                    .css('color', '#2e7d32')
+                                    .text(`Измјењена граница је приљубљена без преклапања (усклађено са ${clipRes.clippedAgainstCount} сусједних граница).`)
+                                    .show();
+                                setTimeout(function () {
+                                    $('#teme_novo_alert_area').fadeOut(function () {
+                                        $(this).css('color', 'orange').text('');
+                                    });
+                                }, 4000);
+                            }
+                        }
                     } else if (layer instanceof L.Polyline) {
                         const latLngs = layer.getLatLngs();
                         geometry = {
@@ -2057,6 +2218,57 @@ function initPlaybackUI() {
     $(document).off('click', '#playback_stop_btn').on('click', '#playback_stop_btn', function () {
         stopPlayback();
     });
+
+    // Scrubber (manual time seeking)
+    $(document).off('input', '#playback_scrubber').on('input', '#playback_scrubber', function () {
+        if (!window.playbackState || !window.playbackState.isRunning) return;
+        const step = parseInt($(this).val(), 10);
+        if (Number.isFinite(step) && step >= 0 && step < window.playbackState.totalSteps) {
+            window.playbackState.currentStep = step;
+            updatePlaybackStep();
+        }
+    });
+
+    // Speed selector
+    $(document).off('change', '#playback_speed_select').on('change', '#playback_speed_select', function () {
+        if (!window.playbackState) return;
+        const ms = parseInt($(this).val(), 10) || 3000;
+        window.playbackState.stepMs = ms;
+        if (window.playbackState.isRunning && !window.playbackState.isPaused) {
+            startPlaybackTimer();
+        }
+    });
+}
+
+function parsePlaybackTimestamp(val) {
+    if (!val && val !== 0) return null;
+    if (window.HistoricalDate && typeof window.HistoricalDate.parseAny === 'function') {
+        const d = window.HistoricalDate.parseAny(val);
+        return d && !isNaN(d.getTime()) ? d.getTime() : null;
+    }
+    const d = new Date(val).getTime();
+    return isNaN(d) ? null : d;
+}
+
+function startPlaybackTimer() {
+    if (window.playbackState.intervalId) {
+        clearInterval(window.playbackState.intervalId);
+        window.playbackState.intervalId = null;
+    }
+    const delayMs = window.playbackState.stepMs || parseInt($('#playback_speed_select').val(), 10) || 3000;
+    window.playbackState.intervalId = setInterval(function () {
+        window.playbackState.currentStep++;
+        if (window.playbackState.currentStep >= window.playbackState.totalSteps) {
+            stopPlayback();
+        } else {
+            try {
+                updatePlaybackStep();
+            } catch (e) {
+                console.error('Error in playback loop:', e);
+                stopPlayback();
+            }
+        }
+    }, delayMs);
 }
 
 function calculatePlaybackRange() {
@@ -2088,15 +2300,15 @@ function calculatePlaybackRange() {
         const v1 = f.properties.v1; // vrijeme1
 
         if (v0) {
-            const d = new Date(v0).getTime();
-            if (!isNaN(d)) {
+            const d = parsePlaybackTimestamp(v0);
+            if (d !== null) {
                 if (minTime === null || d < minTime) minTime = d;
                 if (maxTime === null || d > maxTime) maxTime = d;
             }
         }
         if (v1) {
-            const d = new Date(v1).getTime();
-            if (!isNaN(d)) {
+            const d = parsePlaybackTimestamp(v1);
+            if (d !== null) {
                 if (minTime === null || d < minTime) minTime = d;
                 if (maxTime === null || d > maxTime) maxTime = d;
             }
@@ -2200,6 +2412,18 @@ function runPlayback() {
     const selectedSteps = parseInt($('#playback_steps_select').val()) || 100;
     window.playbackState.totalSteps = selectedSteps;
 
+    // Configure scrubber and default speed (1s for borders, 3s for other themes)
+    const activeTabelaId = window.temeState.searchData ? window.temeState.searchData.tabela : null;
+    const isBorder = typeof window.isBorderTheme === 'function' && window.isBorderTheme(activeTabelaId);
+    const defaultMs = isBorder ? 1000 : 3000;
+    if ($('#playback_speed_select').length) {
+        $('#playback_speed_select').val(String(defaultMs));
+    }
+    window.playbackState.stepMs = defaultMs;
+    if ($('#playback_scrubber').length) {
+        $('#playback_scrubber').attr('min', 0).attr('max', Math.max(0, selectedSteps - 1)).val(0);
+    }
+
     // Reset Pause icon to Pause state (in case it was Play)
     $('#playback_pause_btn').removeClass('bi-play-btn-fill').addClass('bi-pause-btn-fill').attr('title', 'заустави');
 
@@ -2239,20 +2463,7 @@ function runPlayback() {
             throw e; // Re-throw to trigger stopPlayback
         }
 
-        window.playbackState.intervalId = setInterval(function () {
-            window.playbackState.currentStep++;
-            if (window.playbackState.currentStep >= window.playbackState.totalSteps) {
-                // End of show
-                stopPlayback();
-            } else {
-                try {
-                    updatePlaybackStep();
-                } catch (e) {
-                    console.error('Error in playback loop:', e);
-                    stopPlayback();
-                }
-            }
-        }, 3000); // 3 seconds per step
+        startPlaybackTimer();
 
         console.log('Interval started');
 
@@ -2267,13 +2478,31 @@ function updatePlaybackStep() {
     // Check state validity
     if (!window.playbackState.isRunning) return;
 
+    const tabelaId = window.temeState && window.temeState.searchData ? window.temeState.searchData.tabela : null;
+    const isBorder = typeof window.isBorderTheme === 'function' && window.isBorderTheme(tabelaId);
+
     const start = window.playbackState.minDate + (window.playbackState.currentStep * window.playbackState.stepSizeDays);
     const end = start + window.playbackState.stepSizeDays;
+    const totalSpan = window.playbackState.maxDate - window.playbackState.minDate;
+    const snapshotTime = window.playbackState.totalSteps > 1
+        ? window.playbackState.minDate + (window.playbackState.currentStep / (window.playbackState.totalSteps - 1)) * totalSpan
+        : window.playbackState.minDate;
+    const isLastStep = window.playbackState.currentStep >= (window.playbackState.totalSteps - 1);
+
+    // Sync scrubber position
+    if ($('#playback_scrubber').length) {
+        $('#playback_scrubber').val(window.playbackState.currentStep);
+    }
 
     // Update layer text
-    const startStr = formatDateForDisplay(new Date(start));
-    const endStr = formatDateForDisplay(new Date(end));
-    const infoText = `${startStr} - ${endStr}`;
+    let infoText;
+    if (isBorder) {
+        infoText = formatDateForDisplay(new Date(snapshotTime));
+    } else {
+        const startStr = formatDateForDisplay(new Date(start));
+        const endStr = formatDateForDisplay(new Date(end));
+        infoText = `${startStr} - ${endStr}`;
+    }
 
     const layer = $('#playback_time_window');
     if (layer.length) {
@@ -2282,26 +2511,31 @@ function updatePlaybackStep() {
         console.warn('Playback info layer text element not found!');
     }
 
-    // Update markers on map
+    // Update markers/polygons on map
     if (!window.temeState || !window.temeState.searchResults || !window.temeState.searchResults.features) return;
 
-    // Filter features
-    const matchingFeatures = window.temeState.searchResults.features.filter(f => isFeatureInWindow(f, start, end));
+    // Filter features:
+    // - Border theme uses point-in-time snapshot (vrijeme0 <= t < vrijeme1) so consecutive border versions NEVER overlap
+    // - All other themes keep the exact [start, end] window overlap behavior
+    const matchingFeatures = isBorder
+        ? window.temeState.searchResults.features.filter(f => isFeatureActiveAtPoint(f, snapshotTime, isLastStep))
+        : window.temeState.searchResults.features.filter(f => isFeatureInWindow(f, start, end));
 
-    // console.log(`Step ${window.playbackState.currentStep}: showing ${matchingFeatures.length} features for range ${infoText}`);
+    const sortedMatching = isBorder
+        ? sortGeoJSONFeatures({ type: "FeatureCollection", features: matchingFeatures.slice() }, tabelaId).features
+        : matchingFeatures;
 
     // Display
-    const tabelaId = window.temeState.searchData ? window.temeState.searchData.tabela : null;
     const koristiBroj = isThemeKoristiBroj(tabelaId, window.temeState.searchResults);
 
     if (window.temeClusterLayer) {
         // Using clustering
         window.temeClusterLayer.clearLayers();
 
-        if (matchingFeatures.length > 0) {
+        if (sortedMatching.length > 0) {
             const geoJsonLayer = L.geoJSON({
                 type: "FeatureCollection",
-                features: matchingFeatures
+                features: sortedMatching
             }, {
                 pointToLayer: function (feature, latlng) {
                     return L.marker(latlng, {
@@ -2318,10 +2552,10 @@ function updatePlaybackStep() {
     } else if (window.addedGeoJSON) {
         // Standard Layer
         window.addedGeoJSON.clearLayers();
-        if (matchingFeatures.length > 0) {
+        if (sortedMatching.length > 0) {
             window.addedGeoJSON.addData({
                 type: "FeatureCollection",
-                features: matchingFeatures
+                features: sortedMatching
             });
         }
     }
@@ -2392,18 +2626,37 @@ function updatePlaybackStep() {
     }
 }
 
+function isFeatureActiveAtPoint(feature, timestamp, isLastStep) {
+    const v0 = parsePlaybackTimestamp(feature.properties.v0);
+    const v1 = parsePlaybackTimestamp(feature.properties.v1);
+
+    if (v0 === null && v1 === null) return false;
+
+    const featStart = v0 !== null ? v0 : v1;
+    const featEnd = v1 !== null ? v1 : v0;
+
+    if (featStart === featEnd) {
+        const halfStep = (window.playbackState.stepSizeDays || 0) * 0.5;
+        return Math.abs(timestamp - featStart) <= halfStep;
+    }
+
+    return isLastStep
+        ? (timestamp >= featStart && timestamp <= featEnd)
+        : (timestamp >= featStart && timestamp < featEnd);
+}
+
 function isFeatureInWindow(feature, start, end) {
     // If the "vrijme0" or "vrijeme1" of particular object are inside one of the calculated time windows
     // "vrijme0" or "vrijeme1" ... equal or higher of time when specific time window starts and less than end
 
-    const v0 = feature.properties.v0 ? new Date(feature.properties.v0).getTime() : null;
-    const v1 = feature.properties.v1 ? new Date(feature.properties.v1).getTime() : null;
+    const v0 = parsePlaybackTimestamp(feature.properties.v0);
+    const v1 = parsePlaybackTimestamp(feature.properties.v1);
 
-    if (!v0 && !v1) return false;
+    if (v0 === null && v1 === null) return false;
 
     // Determine the feature's full span
-    const featStart = v0 || v1;
-    const featEnd = v1 || v0;
+    const featStart = v0 !== null ? v0 : v1;
+    const featEnd = v1 !== null ? v1 : v0;
 
     // Requirement: Object should be visible throughout all time windows until playback stops
     // This means we show it if there is ANY overlap between the feature span and the current window
@@ -2475,15 +2728,8 @@ function togglePausePlayback() {
         window.playbackState.isPaused = false;
         btn.removeClass('bi-play-btn-fill').addClass('bi-pause-btn-fill').attr('title', 'заустави');
 
-        // Restart interval
-        window.playbackState.intervalId = setInterval(function () {
-            window.playbackState.currentStep++;
-            if (window.playbackState.currentStep >= window.playbackState.totalSteps) {
-                stopPlayback();
-            } else {
-                updatePlaybackStep();
-            }
-        }, 3000);
+        // Restart interval using selected speed
+        startPlaybackTimer();
 
     } else {
         // PAUSE

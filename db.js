@@ -396,6 +396,79 @@ const poolPromise = (async () => {
             ALTER TABLE teme ADD COLUMN IF NOT EXISTS koristi_broj BOOLEAN NOT NULL DEFAULT FALSE;
         `);
         await client.query(`
+            ALTER TABLE teme_opcije ADD COLUMN IF NOT EXISTS boja VARCHAR(20);
+        `);
+
+        // Migrate Theme 6 ("границе") options if still using legacy color podvrsta and table_6 is empty
+        const theme6Check = await client.query(`SELECT id FROM teme WHERE id = 6`);
+        if (theme6Check.rows.length > 0) {
+            const legacyPodvrstaCheck = await client.query(`
+                SELECT 1 FROM teme_opcije
+                WHERE tema_id = 6 AND tip = 'podvrsta' AND vrednost = 'плава'
+                LIMIT 1
+            `);
+            const table6CountRes = await client.query(`SELECT COUNT(*)::int AS cnt FROM table_6`);
+            const table6Count = table6CountRes.rows[0]?.cnt || 0;
+
+            if (legacyPodvrstaCheck.rows.length > 0 && table6Count === 0) {
+                await client.query(`DELETE FROM teme_opcije WHERE tema_id = 6`);
+
+                const theme6Razred = [
+                    'царевина', 'краљевина', 'кнежевина', 'деспотовина',
+                    'војводство', 'бановина', 'република', 'област'
+                ];
+                for (let i = 0; i < theme6Razred.length; i++) {
+                    await client.query(
+                        `INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost) VALUES (6, 'razred', $1, $2)`,
+                        [i, theme6Razred[i]]
+                    );
+                }
+
+                const theme6Vrsta = [
+                    ['Србска', '#7B1FA2'],
+                    ['Римска', '#B71C1C'],
+                    ['Турска', '#1B5E20'],
+                    ['Бугарска', '#558B2F'],
+                    ['Угарска', '#E65100'],
+                    ['Аустријска', '#F9A825'],
+                    ['Млетачка', '#00838F'],
+                    ['Немачка', '#455A64'],
+                    ['Руска', '#1565C0'],
+                    ['Француска', '#283593'],
+                    ['Грчка', '#0288D1'],
+                    ['Румунија', '#AD1457'],
+                    ['Остало', '#6D4C41']
+                ];
+                for (let i = 0; i < theme6Vrsta.length; i++) {
+                    await client.query(
+                        `INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost, boja) VALUES (6, 'vrsta', $1, $2, $3)`,
+                        [i, theme6Vrsta[i][0], theme6Vrsta[i][1]]
+                    );
+                }
+
+                const theme6Podvrsta = ['самостална', 'вазална', 'у саставу'];
+                for (let i = 0; i < theme6Podvrsta.length; i++) {
+                    await client.query(
+                        `INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost) VALUES (6, 'podvrsta', $1, $2)`,
+                        [i, theme6Podvrsta[i]]
+                    );
+                }
+
+                await client.query(`
+                    UPDATE teme
+                    SET zakljucano = TRUE,
+                        opis = CASE
+                            WHEN opis IS NULL OR TRIM(opis) = '' THEN
+                                'Историјске границе држава и области кроз вријеме. Корисници могу доставити историјске карте преко секције Записи, а уредници уносе и усклађују полигоне без преклапања.'
+                            ELSE opis
+                        END
+                    WHERE id = 6
+                `);
+                console.log('✓ Theme 6 ("границе") options, colors, and lock status initialized');
+            }
+        }
+
+        await client.query(`
             SELECT setval(pg_get_serial_sequence('teme', 'id'), COALESCE((SELECT MAX(id) FROM teme), 1), true);
             SELECT setval(pg_get_serial_sequence('teme_opcije', 'id'), COALESCE((SELECT MAX(id) FROM teme_opcije), 1), true);
         `);

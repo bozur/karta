@@ -1266,15 +1266,31 @@ app.post('/api/search', async (req, res) => {
         // Filter to only show approved objects
         baseConditions.push("stanje = '1'");
 
-        if (od) {
-            baseConditions.push("vrijeme0 >= @od");
-            const odVal = normalizeHistoricalTimestamp(od, false);
-            baseParams.push(['od', sql.DateTime2, odVal]);
-        }
-        if (doDate) {
-            baseConditions.push("vrijeme1 <= @do");
-            const doVal = normalizeHistoricalTimestamp(doDate, true);
-            baseParams.push(['do', sql.DateTime2, doVal]);
+        const isBorderTheme = String(tabela) === '6';
+
+        if (isBorderTheme) {
+            // Interval overlap for historical borders: include polities active during any part of [od, do]
+            if (od) {
+                baseConditions.push("(vrijeme1 IS NULL OR vrijeme1 >= @od)");
+                const odVal = normalizeHistoricalTimestamp(od, false);
+                baseParams.push(['od', sql.DateTime2, odVal]);
+            }
+            if (doDate) {
+                baseConditions.push("(vrijeme0 IS NULL OR vrijeme0 <= @do)");
+                const doVal = normalizeHistoricalTimestamp(doDate, true);
+                baseParams.push(['do', sql.DateTime2, doVal]);
+            }
+        } else {
+            if (od) {
+                baseConditions.push("vrijeme0 >= @od");
+                const odVal = normalizeHistoricalTimestamp(od, false);
+                baseParams.push(['od', sql.DateTime2, odVal]);
+            }
+            if (doDate) {
+                baseConditions.push("vrijeme1 <= @do");
+                const doVal = normalizeHistoricalTimestamp(doDate, true);
+                baseParams.push(['do', sql.DateTime2, doVal]);
+            }
         }
 
         const bindBaseParams = (reqObj) => {
@@ -1300,13 +1316,12 @@ app.post('/api/search', async (req, res) => {
             return "(min_lat IS NOT NULL AND max_lat >= @south AND min_lat <= @north AND (max_lng >= @west OR min_lng <= @east))";
         };
 
-        const mapRowsToFeatures = (rows) => rows.map(row => ({
-            type: "Feature",
-            geometry: {
-                type: row.tacke0,
-                coordinates: JSON.parse(row.tacke)
-            },
-            properties: {
+        const selectCols = isBorderTheme
+            ? 'id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke, opis, COALESCE(broj, 1) AS broj'
+            : 'id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke, COALESCE(broj, 1) AS broj';
+
+        const mapRowsToFeatures = (rows) => rows.map(row => {
+            const props = {
                 id: row.id,
                 v: row.vrsta,
                 p: row.podvrsta,
@@ -1314,8 +1329,19 @@ app.post('/api/search', async (req, res) => {
                 v0: row.vrijeme0,
                 v1: row.vrijeme1,
                 b: parsePositiveBroj(row.broj)
+            };
+            if (isBorderTheme && row.opis) {
+                props.o = row.opis;
             }
-        }));
+            return {
+                type: "Feature",
+                geometry: {
+                    type: row.tacke0,
+                    coordinates: JSON.parse(row.tacke)
+                },
+                properties: props
+            };
+        });
 
         const baseWhere = " WHERE " + baseConditions.join(" AND ");
         let payload;
@@ -1324,7 +1350,7 @@ app.post('/api/search', async (req, res) => {
             const limit = isIdLookup ? 1 : SEARCH_SHOW_ALL_LIMIT;
             const reqQuery = bindBaseParams(pool.request());
             const result = await reqQuery.query(
-                `SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke, COALESCE(broj, 1) AS broj FROM ${tableName}${baseWhere} LIMIT ${limit + 1}`
+                `SELECT ${selectCols} FROM ${tableName}${baseWhere} LIMIT ${limit + 1}`
             );
             const truncated = !isIdLookup && result.recordset.length > limit;
             const rows = truncated ? result.recordset.slice(0, limit) : result.recordset;
@@ -1395,7 +1421,7 @@ app.post('/api/search', async (req, res) => {
                     ? bindBboxParams(bindBaseParams(pool.request()), bbox)
                     : bindBaseParams(pool.request());
                 const featRes = await featReq.query(
-                    `SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, tacke0, tacke, COALESCE(broj, 1) AS broj FROM ${tableName}${bboxWhere} LIMIT ${SEARCH_DIRECT_LIMIT}`
+                    `SELECT ${selectCols} FROM ${tableName}${bboxWhere} LIMIT ${SEARCH_DIRECT_LIMIT}`
                 );
                 payload = {
                     type: "FeatureCollection",
@@ -2384,13 +2410,18 @@ app.get('/api/v2/theme-options/:tema_id', async (req, res) => {
             return res.status(404).json({ error: 'Theme not found' });
         }
 
-        // Fetch all options for this theme
+        // Fetch all options for this theme (including optional color per option)
         const result = await pool.request()
             .input('tema_id', sql.Int, tema_id)
-            .query('SELECT tip, redosled, vrednost FROM teme_opcije WHERE tema_id = @tema_id ORDER BY tip, redosled');
+            .query('SELECT tip, redosled, vrednost, boja FROM teme_opcije WHERE tema_id = @tema_id ORDER BY tip, redosled');
 
-        // Group options by type
+        // Group options and colors by type
         const options = {
+            razred: [],
+            vrsta: [],
+            podvrsta: []
+        };
+        const colors = {
             razred: [],
             vrsta: [],
             podvrsta: []
@@ -2399,6 +2430,7 @@ app.get('/api/v2/theme-options/:tema_id', async (req, res) => {
         result.recordset.forEach(row => {
             if (options[row.tip]) {
                 options[row.tip].push(row.vrednost);
+                colors[row.tip].push(row.boja || null);
             }
         });
 
@@ -2406,7 +2438,7 @@ app.get('/api/v2/theme-options/:tema_id', async (req, res) => {
         const requiresCriteria = false;
 
         console.log(`Theme options fetched for tema_id ${tema_id}:`, options);
-        res.json({ options, requiresCriteria });
+        res.json({ options, colors, requiresCriteria });
 
     } catch (err) {
         console.error('Error fetching theme options:', err);
@@ -2437,19 +2469,21 @@ app.post('/api/teme/insert', async (req, res) => {
 
         const pool = await poolPromise;
 
-        // Check if theme is locked
+        // Fetch cached user permissions (includes blocked check and per-theme/global auto-approve)
+        const perms = await getUserPermissions(userId, pool);
+        if (!perms || perms.isBlocked) {
+            return res.status(403).json({ error: 'Ваш налог је блокиран' });
+        }
+
+        // Check if theme is locked (owner and editors assigned to this theme can still insert)
         const lockCheck = await pool.request()
             .input('temaId', sql.Int, temaId)
             .query('SELECT zakljucano FROM teme WHERE id = @temaId');
 
         if (lockCheck.recordset.length > 0 && (lockCheck.recordset[0].zakljucano === 1 || lockCheck.recordset[0].zakljucano === true)) {
-            return res.status(403).json({ error: 'Тема је тренутно закључана!' });
-        }
-
-        // Fetch cached user permissions (includes blocked check and per-theme/global auto-approve)
-        const perms = await getUserPermissions(userId, pool);
-        if (!perms || perms.isBlocked) {
-            return res.status(403).json({ error: 'Ваш налог је блокиран' });
+            if (!perms.canModerateTema(temaId)) {
+                return res.status(403).json({ error: 'Тема је тренутно закључана!' });
+            }
         }
 
         const mozeUcitati = perms.canAutoApproveTema(temaId);
@@ -6623,18 +6657,40 @@ app.put('/api/urednik/teme/:id', async (req, res) => {
             .input('koristi_broj', sql.Bit, req.body.koristi_broj === true || req.body.koristi_broj === 'true' || req.body.koristi_broj === 1)
             .query('UPDATE teme SET naziv = @naziv, opis = @opis, koristi_broj = @koristi_broj WHERE id = @id');
 
+        // Preserve existing option colors before replacing teme_opcije rows
+        const existingColorsRes = await new sql.Request(transaction)
+            .input('tema_id', sql.Int, temaId)
+            .query('SELECT tip, redosled, vrednost, boja FROM teme_opcije WHERE tema_id = @tema_id');
+        const colorByName = new Map();
+        const colorByIdx = new Map();
+        existingColorsRes.recordset.forEach(r => {
+            if (r.boja) {
+                colorByName.set(`${r.tip}:${r.vrednost}`, r.boja);
+                colorByIdx.set(`${r.tip}:${r.redosled}`, r.boja);
+            }
+        });
+        const explicitColors = {
+            razred: Array.isArray(req.body.razred_boje) ? req.body.razred_boje : null,
+            vrsta: Array.isArray(req.body.vrsta_boje) ? req.body.vrsta_boje : null,
+            podvrsta: Array.isArray(req.body.podvrsta_boje) ? req.body.podvrsta_boje : null
+        };
+
         await new sql.Request(transaction)
             .input('tema_id', sql.Int, temaId)
             .query('DELETE FROM teme_opcije WHERE tema_id = @tema_id');
 
         const insertOptions = async (tip, list) => {
             for (let i = 0; i < list.length; i++) {
+                const rawExplicit = explicitColors[tip] && explicitColors[tip][i] ? String(explicitColors[tip][i]).trim() : '';
+                const validExplicit = /^#[0-9a-fA-F]{3,8}$/.test(rawExplicit) ? rawExplicit : null;
+                const preserved = validExplicit || colorByName.get(`${tip}:${list[i]}`) || colorByIdx.get(`${tip}:${i}`) || null;
                 await new sql.Request(transaction)
                     .input('tema_id', sql.Int, temaId)
                     .input('tip', sql.NVarChar, tip)
                     .input('redosled', sql.Int, i)
                     .input('vrednost', sql.NVarChar, list[i])
-                    .query('INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost) VALUES (@tema_id, @tip, @redosled, @vrednost)');
+                    .input('boja', sql.NVarChar, preserved)
+                    .query('INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost, boja) VALUES (@tema_id, @tip, @redosled, @vrednost, @boja)');
             }
         };
 

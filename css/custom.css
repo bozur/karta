@@ -506,9 +506,11 @@ div {
 
 /* Playback layer specific styles */
 #playback_info_layer {
-  height: 40px !important;
-  min-height: 40px !important;
-  max-height: 40px !important;
+  width: min(640px, 96vw);
+  height: auto !important;
+  min-height: 44px !important;
+  max-height: none !important;
+  overflow: visible !important;
 }
 
 #playback_info_layer .dogadjaj_header {
@@ -516,8 +518,8 @@ div {
 }
 
 #playback_info_layer .dogadjaj_content {
-  padding: 5px 10px !important;
-  height: 40px;
+  padding: 6px 12px !important;
+  height: auto !important;
 }
 
 /* Hover effects for all playback icons */
