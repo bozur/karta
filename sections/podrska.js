@@ -51,9 +51,21 @@ function dobijAktivnuSvrhuPrikaz() {
 
 function dobijAktivnuSvrhuLatinica() {
     if (podrskaKorisnikOznaka) {
-        var asciiOznaka = transliterateZaIps(podrskaKorisnikOznaka).slice(0, 16);
+        var asciiOznaka = transliterateZaIps(podrskaKorisnikOznaka);
         if (asciiOznaka) {
-            return ('podrska karta.srb - ' + asciiOznaka).slice(0, 35);
+            var prefix = 'podrska karta.srb ';
+            var maxLen = 35 - prefix.length; // 17 chars for "name #ID"
+            if (asciiOznaka.length > maxLen) {
+                var hashIdx = asciiOznaka.lastIndexOf(' #');
+                if (hashIdx > 0) {
+                    var idPart = asciiOznaka.slice(hashIdx); // e.g. " #123"
+                    var namePart = asciiOznaka.slice(0, Math.max(1, maxLen - idPart.length)).trim();
+                    asciiOznaka = namePart + idPart;
+                } else {
+                    asciiOznaka = asciiOznaka.slice(0, maxLen).trim();
+                }
+            }
+            return (prefix + asciiOznaka).slice(0, 35);
         }
     }
     return PODRSKA_CONFIG.svrhaLatinica || PODRSKA_CONFIG.svrhaPrikaz;
@@ -466,17 +478,23 @@ function primeniPersonalizacijuUplate(oznaka) {
 }
 
 function osveziPersonalizacijuUplate() {
+    var formatOznaka = function (u) {
+        if (!u) return '';
+        var name = String(u.username || '').trim();
+        var idPart = u.id ? ('#' + u.id) : '';
+        if (name && idPart) return name + ' ' + idPart;
+        return name || idPart;
+    };
+
     if (window.korisnikUserData && window.korisnikUserData.user) {
-        var u = window.korisnikUserData.user;
-        primeniPersonalizacijuUplate(u.username || (u.id ? ('#' + u.id) : ''));
+        primeniPersonalizacijuUplate(formatOznaka(window.korisnikUserData.user));
         return;
     }
     fetch('/api/user-info')
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (data) {
             if (data && data.user) {
-                var u = data.user;
-                primeniPersonalizacijuUplate(u.username || (u.id ? ('#' + u.id) : ''));
+                primeniPersonalizacijuUplate(formatOznaka(data.user));
             } else {
                 primeniPersonalizacijuUplate('');
             }

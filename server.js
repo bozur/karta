@@ -3336,21 +3336,21 @@ app.get('/api/user-info', async (req, res) => {
     }
 });
 
-// POST /api/user/check-username - Check if username is available
+// POST /api/user/check-username - Check if username is available (case-insensitive & trimmed)
 app.post('/api/user/check-username', async (req, res) => {
-    const { username } = req.body;
+    const cleanUsername = String(req.body && req.body.username || '').trim();
 
-    if (!username) {
+    if (!cleanUsername) {
         return res.status(400).json({ error: 'Username is required' });
     }
 
     try {
         const pool = await poolPromise;
-        // Check if username exists, excluding current user if logged in
-        let query = 'SELECT id FROM korisnik WHERE korisnik = @username';
+        // Check if username exists (ignoring leading/trailing spaces and letter case)
+        let query = 'SELECT id FROM korisnik WHERE LOWER(TRIM(korisnik)) = LOWER(@username)';
 
         const request = pool.request()
-            .input('username', sql.NVarChar, username);
+            .input('username', sql.NVarChar, cleanUsername);
 
         if (req.session.user) {
             query += ' AND id != @id';
@@ -3451,18 +3451,21 @@ app.put('/api/user/update', async (req, res) => {
         }
 
         if (korisnik !== null && korisnik !== undefined) {
-            // Check if username is already taken by another user
-            const usernameCheck = await pool.request()
-                .input('korisnik', sql.NVarChar, korisnik)
-                .input('id', sql.Int, req.session.user.id)
-                .query('SELECT id FROM korisnik WHERE korisnik = @korisnik AND id != @id');
+            const cleanKorisnik = String(korisnik).trim();
+            if (cleanKorisnik) {
+                // Check if username is already taken by another user (trimmed & case-insensitive)
+                const usernameCheck = await pool.request()
+                    .input('korisnik', sql.NVarChar, cleanKorisnik)
+                    .input('id', sql.Int, req.session.user.id)
+                    .query('SELECT id FROM korisnik WHERE LOWER(TRIM(korisnik)) = LOWER(@korisnik) AND id != @id');
 
-            if (usernameCheck.recordset.length > 0) {
-                return res.status(409).json({ error: 'Корисничко име је већ у употреби' });
+                if (usernameCheck.recordset.length > 0) {
+                    return res.status(409).json({ error: 'Корисничко име је већ у употреби' });
+                }
             }
 
             updateFields.push('korisnik = @korisnik');
-            request.input('korisnik', sql.NVarChar, korisnik || null);
+            request.input('korisnik', sql.NVarChar, cleanKorisnik || null);
         }
 
         if (eposta) {
