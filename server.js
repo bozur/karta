@@ -5247,37 +5247,105 @@ app.get('/api/opste/stats', async (req, res) => {
 // Urednik (Editor) API Routes - User Management
 // ============================================
 
-// GET /api/urednik/users/search - Search users by username or email
+// GET /api/urednik/users/search - List and search users with filters, sorting, and pagination
 app.get('/api/urednik/users/search', async (req, res) => {
     try {
         const perms = await requireOwner(req, res);
         if (!perms) return;
 
-        const { q } = req.query;
-        if (!q || q.length < 2) {
-            return res.json({ success: true, results: [] });
-        }
+        const q = String(req.query.q || '').trim();
+        const filter = String(req.query.filter || 'all').trim().toLowerCase();
+        const sort = String(req.query.sort || 'last_login').trim().toLowerCase();
+        const page = Math.max(1, parseInt(req.query.page, 10) || 1);
+        const limit = Math.min(100, Math.max(1, parseInt(req.query.limit, 10) || 25));
+        const offset = (page - 1) * limit;
 
         const pool = await poolPromise;
         await ensurePermissionSchema(pool);
-        const result = await pool.request()
-            .input('search', sql.NVarChar, `%${q}%`)
-            .query(`
+
+        const conditions = [];
+        const baseInputs = {};
+
+        if (q.length > 0) {
+            conditions.push(`(
+                COALESCE(k.korisnik, '') LIKE @search
+                OR COALESCE(k.eposta, '') LIKE @search
+                OR COALESCE(k.ime, '') LIKE @search
+                OR COALESCE(k.prezime, '') LIKE @search
+            )`);
+            baseInputs.search = `%${q}%`;
+        }
+
+        if (filter === 'urednici') {
+            conditions.push(`(
+                LOWER(COALESCE(CAST(k.urednik AS TEXT), '')) IN ('1', 'true', 't', 'vlasnik')
+                OR EXISTS (SELECT 1 FROM korisnik_tema_prava p WHERE p.korisnik_id = k.id AND p.nivo = 'urednik')
+            )`);
+        } else if (filter === 'direktan') {
+            conditions.push(`(
+                k.moze_ucitati IS TRUE
+                OR EXISTS (SELECT 1 FROM korisnik_tema_prava p WHERE p.korisnik_id = k.id AND p.nivo = 'direktan_unos')
+            )`);
+        } else if (filter === 'blokirani') {
+            conditions.push('k.blokiran IS TRUE');
+        }
+
+        const whereClause = conditions.length > 0 ? `WHERE ${conditions.join(' AND ')}` : '';
+
+        let orderByClause = 'ORDER BY k.pristup1 DESC NULLS LAST, k.id DESC';
+        if (sort === 'newest') {
+            orderByClause = 'ORDER BY k.pristup0 DESC NULLS LAST, k.id DESC';
+        } else if (sort === 'most_active') {
+            orderByClause = 'ORDER BY (COALESCE(k.brojac_stavki, 0) + COALESCE(k.brojac_dogadjaja, 0) + COALESCE(k.brojac_zapisa, 0)) DESC, COALESCE(k.brojac_pristupa, 0) DESC, k.id DESC';
+        } else if (sort === 'logins') {
+            orderByClause = 'ORDER BY COALESCE(k.brojac_pristupa, 0) DESC, k.pristup1 DESC NULLS LAST, k.id DESC';
+        } else if (sort === 'name') {
+            orderByClause = "ORDER BY LOWER(COALESCE(k.korisnik, '')) ASC, k.id ASC";
+        }
+
+        const countReq = pool.request();
+        const dataReq = pool.request();
+        if (baseInputs.search !== undefined) {
+            countReq.input('search', sql.NVarChar, baseInputs.search);
+            dataReq.input('search', sql.NVarChar, baseInputs.search);
+        }
+        dataReq.input('limit', sql.Int, limit);
+        dataReq.input('offset', sql.Int, offset);
+
+        const [countResult, dataResult] = await Promise.all([
+            countReq.query(`SELECT COUNT(*) AS total FROM korisnik k ${whereClause}`),
+            dataReq.query(`
                 SELECT k.id, k.korisnik, k.eposta, k.urednik, k.moze_ucitati, k.blokiran,
+                       k.pristup0, k.pristup1,
+                       COALESCE(k.brojac_pristupa, 0) AS brojac_pristupa,
+                       (COALESCE(k.brojac_stavki, 0) + COALESCE(k.brojac_dogadjaja, 0) + COALESCE(k.brojac_zapisa, 0)) AS brojac_doprinosa,
                        (SELECT COUNT(*) FROM korisnik_tema_prava p WHERE p.korisnik_id = k.id AND p.nivo = 'urednik') AS urednik_tema_cnt,
                        (SELECT COUNT(*) FROM korisnik_tema_prava p WHERE p.korisnik_id = k.id AND p.nivo = 'direktan_unos') AS direktan_tema_cnt
                 FROM korisnik k
-                WHERE k.korisnik LIKE @search OR k.eposta LIKE @search
-                ORDER BY k.id
-            `);
+                ${whereClause}
+                ${orderByClause}
+                LIMIT @limit OFFSET @offset
+            `)
+        ]);
+
+        const total = parseInt(countResult.recordset?.[0]?.total, 10) || 0;
+        const totalPages = Math.max(1, Math.ceil(total / limit));
 
         res.set('Cache-Control', 'no-store');
         res.json({
             success: true,
-            results: (result.recordset || []).map(r => ({
+            total,
+            page,
+            limit,
+            totalPages,
+            results: (dataResult.recordset || []).map(r => ({
                 id: r.id,
                 korisnik: r.korisnik,
                 eposta: r.eposta,
+                pristup0: r.pristup0 || null,
+                pristup1: r.pristup1 || null,
+                brojac_pristupa: parseInt(r.brojac_pristupa, 10) || 0,
+                brojac_doprinosa: parseInt(r.brojac_doprinosa, 10) || 0,
                 is_owner: isOwnerValue(r.urednik),
                 moze_ucitati: r.moze_ucitati === 1 || r.moze_ucitati === true,
                 blokiran: r.blokiran === 1 || r.blokiran === true,

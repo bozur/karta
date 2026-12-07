@@ -2682,52 +2682,104 @@ $(document).ready(function () {
 // User Management functionality
 // ============================================
 
+var userListState = {
+    page: 1,
+    limit: 25,
+    totalPages: 1,
+    loadedOnce: false,
+    needsRefresh: false
+};
+
 function initUserManagement() {
+    // Auto-load users when section is expanded
+    $('#urednik_pretraga_korisnika_podaci').off('show.bs.collapse.users').on('show.bs.collapse.users', function () {
+        if (!userListState.loadedOnce || userListState.needsRefresh) {
+            searchUsers(userListState.loadedOnce ? userListState.page : 1);
+        }
+    });
+
     // Search button click
-    $('#btn_user_search').on('click', function () {
-        searchUsers();
+    $('#btn_user_search').off('click.users').on('click.users', function () {
+        searchUsers(1);
     });
 
     // Search on Enter key
-    $('#user_search_input').on('keypress', function (e) {
+    $('#user_search_input').off('keypress.users').on('keypress.users', function (e) {
         if (e.which === 13) {
-            searchUsers();
+            searchUsers(1);
+        }
+    });
+
+    // Filter & sort changes
+    $('#user_filter_select, #user_sort_select').off('change.users').on('change.users', function () {
+        searchUsers(1);
+    });
+
+    // Pagination buttons
+    $('#btn_users_prev').off('click.users').on('click.users', function () {
+        if (userListState.page > 1) {
+            searchUsers(userListState.page - 1);
+        }
+    });
+
+    $('#btn_users_next').off('click.users').on('click.users', function () {
+        if (userListState.page < userListState.totalPages) {
+            searchUsers(userListState.page + 1);
         }
     });
 
     // Back to search list button
-    $('#btn_back_to_user_search').on('click', function () {
+    $('#btn_back_to_user_search').off('click.users').on('click.users', function () {
         $('#user_detail_panel').hide();
-        $('#user_search_results').show();
+        if (userListState.needsRefresh) {
+            searchUsers(userListState.page);
+        } else {
+            $('#user_search_results').show();
+        }
     });
 
     // Update user button
-    $('#btn_update_user').on('click', function () {
+    $('#btn_update_user').off('click.users').on('click.users', function () {
         updateUserStatus();
     });
 }
 
-function searchUsers() {
-    const query = $('#user_search_input').val().trim();
-    if (query.length < 2) {
-        return;
-    }
+function searchUsers(page = 1) {
+    const query = ($('#user_search_input').val() || '').trim();
+    const filter = $('#user_filter_select').val() || 'all';
+    const sort = $('#user_sort_select').val() || 'last_login';
 
     const loadingDiv = $('#user_management_loading');
     const resultsDiv = $('#user_search_results');
     const detailPanel = $('#user_detail_panel');
-    const tbody = $('#user_search_body');
 
     loadingDiv.show();
     resultsDiv.hide();
     detailPanel.hide();
 
-    fetch(`/api/urednik/users/search?q=${encodeURIComponent(query)}`)
+    const params = new URLSearchParams({
+        q: query,
+        filter: filter,
+        sort: sort,
+        page: String(page),
+        limit: String(userListState.limit)
+    });
+
+    fetch(`/api/urednik/users/search?${params.toString()}`, { cache: 'no-store' })
         .then(response => response.json())
         .then(data => {
             loadingDiv.hide();
             if (data.success) {
-                renderUserResults(data.results);
+                userListState.page = data.page || 1;
+                userListState.totalPages = data.totalPages || 1;
+                userListState.loadedOnce = true;
+                userListState.needsRefresh = false;
+                renderUserResults(data.results || [], {
+                    total: data.total || 0,
+                    page: userListState.page,
+                    limit: data.limit || userListState.limit,
+                    totalPages: userListState.totalPages
+                });
             } else {
                 console.error('User search error:', data.error);
             }
@@ -2738,14 +2790,27 @@ function searchUsers() {
         });
 }
 
-function renderUserResults(results) {
+function renderUserResults(results, meta) {
     const resultsDiv = $('#user_search_results');
+    const summaryDiv = $('#user_search_summary');
+    const paginationDiv = $('#user_search_pagination');
     const tbody = $('#user_search_body');
     tbody.empty();
 
-    if (results.length === 0) {
-        tbody.append('<tr><td colspan="3" style="text-align: center; padding: 10px;">Корисник није пронађен</td></tr>');
+    const total = meta ? meta.total : results.length;
+    const page = meta ? meta.page : 1;
+    const limit = meta ? meta.limit : 25;
+    const totalPages = meta ? meta.totalPages : 1;
+
+    if (total === 0 || results.length === 0) {
+        summaryDiv.text('Укупно: 0 корисника');
+        tbody.append('<tr><td colspan="3" style="text-align: center; padding: 10px; color: #666;">Корисник није пронађен</td></tr>');
+        paginationDiv.hide();
     } else {
+        const fromIdx = (page - 1) * limit + 1;
+        const toIdx = Math.min(total, fromIdx + results.length - 1);
+        summaryDiv.text(`Приказано ${fromIdx}–${toIdx} од ${total}`);
+
         results.forEach(user => {
             const badges = [];
             if (user.is_owner) {
@@ -2764,16 +2829,41 @@ function renderUserResults(results) {
                 }
             }
             const badgesHtml = badges.length > 0 ? `<div style="margin-top:2px;display:flex;flex-wrap:wrap;gap:3px;">${badges.join('')}</div>` : '';
-            const row = $(`
-                <tr style="border-bottom: 1px solid #eee; cursor: pointer;">
-                    <td style="padding: 5px;">${user.id}</td>
-                    <td style="padding: 5px;">${user.korisnik}${badgesHtml}</td>
-                    <td style="padding: 5px;">${user.eposta}</td>
-                </tr>
-            `);
+
+            const metaParts = [];
+            if (user.pristup1) {
+                metaParts.push(new Date(user.pristup1).toLocaleDateString('sr-RS'));
+            }
+            if (user.brojac_doprinosa > 0) {
+                metaParts.push(`уноса: ${user.brojac_doprinosa}`);
+            } else if (user.brojac_pristupa > 0) {
+                metaParts.push(`пријава: ${user.brojac_pristupa}`);
+            }
+            const metaLine = metaParts.length > 0
+                ? `<div style="font-size:0.72rem;color:#777;margin-top:2px;">${metaParts.join(' · ')}</div>`
+                : '';
+
+            const row = $('<tr style="border-bottom: 1px solid #eee; cursor: pointer;"></tr>');
+            const tdId = $('<td style="padding: 5px; vertical-align: top;"></td>').text(user.id);
+            const tdUser = $('<td style="padding: 5px; vertical-align: top; word-break: break-word;"></td>');
+            tdUser.append($('<div></div>').text(user.korisnik || '—'));
+            if (badgesHtml) tdUser.append(badgesHtml);
+            if (metaLine) tdUser.append(metaLine);
+            const tdEmail = $('<td style="padding: 5px; vertical-align: top; word-break: break-all; font-size: 0.78rem; color: #555;"></td>').text(user.eposta || '');
+
+            row.append(tdId, tdUser, tdEmail);
             row.on('click', () => showUserDetails(user.id));
             tbody.append(row);
         });
+
+        if (totalPages > 1) {
+            $('#user_pagination_info').text(`Страна ${page} / ${totalPages}`);
+            $('#btn_users_prev').prop('disabled', page <= 1);
+            $('#btn_users_next').prop('disabled', page >= totalPages);
+            paginationDiv.css('display', 'flex');
+        } else {
+            paginationDiv.hide();
+        }
     }
 
     resultsDiv.show();
@@ -2908,6 +2998,7 @@ async function updateUserStatus() {
 
         const data = await response.json();
         if (data.success) {
+            userListState.needsRefresh = true;
             alerts.css('color', 'green').text('Сачувано!');
             setTimeout(() => alerts.text(''), 3000);
         } else {

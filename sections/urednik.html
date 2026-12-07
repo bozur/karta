@@ -360,35 +360,57 @@
         </div>
     </div>
 
-    <!-- Pretraga Korisnika -->
+    <!-- Korisnici (pregled i pretraga) -->
     <div id="urednik_pretraga_korisnika" class="mt-2 urednik-owner-only" style="display: flex; align-items: center; gap: 10px;">
-        <span><strong>претрага корисника</strong><span class="bi bi-arrows-expand ml-2" data-toggle="collapse"
+        <span><strong>корисници</strong><span class="bi bi-arrows-expand ml-2" data-toggle="collapse"
                 data-target="#urednik_pretraga_korisnika_podaci"></span></span>
     </div>
     <div id="urednik_pretraga_korisnika_podaci" class="collapse urednik-owner-only" data-parent="#urednik_content">
         <div style="margin-top: 10px;">
             <div class="input-group mb-2">
-                <input type="text" id="user_search_input" class="form-control" placeholder="корисничко име или е-пошта"
-                    style="font-size: 0.9rem;">
+                <input type="text" id="user_search_input" class="form-control" placeholder="име, корисничко име или е-пошта"
+                    style="font-size: 0.88rem;">
                 <div class="input-group-append">
-                    <button id="btn_user_search" class="btn btn-white border border-dark">тражи</button>
+                    <button id="btn_user_search" class="btn btn-white border border-dark" style="font-size: 0.88rem;">тражи</button>
                 </div>
             </div>
 
+            <div style="display: flex; gap: 6px; margin-bottom: 8px;">
+                <select id="user_filter_select" class="form-control form-control-sm" style="font-size: 0.82rem; flex: 1;" title="Филтер по улози">
+                    <option value="all">Сви корисници</option>
+                    <option value="urednici">Уредници</option>
+                    <option value="direktan">Директан унос</option>
+                    <option value="blokirani">Блокирани</option>
+                </select>
+                <select id="user_sort_select" class="form-control form-control-sm" style="font-size: 0.82rem; flex: 1;" title="Сортирање">
+                    <option value="last_login">Последња пријава</option>
+                    <option value="newest">Најновији</option>
+                    <option value="most_active">Највише уноса</option>
+                    <option value="logins">Највише пријава</option>
+                    <option value="name">По имену (А–Ш)</option>
+                </select>
+            </div>
+
             <!-- User Search Results Table -->
-            <div id="user_search_results" style="display: none; margin-top: 10px;">
-                <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+            <div id="user_search_results" style="display: none; margin-top: 6px;">
+                <div id="user_search_summary" style="font-size: 0.78rem; color: #666; margin-bottom: 5px;"></div>
+                <table style="width: 100%; border-collapse: collapse; font-size: 0.85rem; table-layout: fixed;">
                     <thead>
                         <tr style="border-bottom: 1px solid #ddd; background-color: #f9f9f9;">
-                            <th style="padding: 5px; text-align: left; width: 50px;">ID</th>
+                            <th style="padding: 5px; text-align: left; width: 42px;">ID</th>
                             <th style="padding: 5px; text-align: left;">корисник</th>
-                            <th style="padding: 5px; text-align: left;">е-пошта</th>
+                            <th style="padding: 5px; text-align: left; width: 42%;">е-пошта</th>
                         </tr>
                     </thead>
                     <tbody id="user_search_body">
                         <!-- Search results will be populated here -->
                     </tbody>
                 </table>
+                <div id="user_search_pagination" style="display: none; justify-content: space-between; align-items: center; margin-top: 8px; padding-top: 6px; border-top: 1px solid #eee; font-size: 0.8rem;">
+                    <button id="btn_users_prev" class="btn btn-sm btn-white border border-secondary" style="font-size: 0.78rem; padding: 2px 8px;">&lsaquo; претходна</button>
+                    <span id="user_pagination_info" style="color: #555;"></span>
+                    <button id="btn_users_next" class="btn btn-sm btn-white border border-secondary" style="font-size: 0.78rem; padding: 2px 8px;">следећа &rsaquo;</button>
+                </div>
             </div>
 
             <!-- User Detail Panel (initially hidden) -->
