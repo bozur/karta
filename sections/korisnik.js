@@ -242,7 +242,7 @@ if (typeof window.presetAvatarsData === 'undefined') {
     window.presetAvatarsData = null;
 }
 
-const AVATAR_CATEGORY_ORDER = ['nosnje', 'vladari', 'ustanici', 'zanimanja', 'licnosti', 'kape', 'zastave'];
+const AVATAR_CATEGORY_ORDER = ['nosnje', 'vladari', 'ustanici', 'zanimanja', 'licnosti', 'kape', 'zastave', 'oruzje'];
 const AVATAR_CATEGORY_LABELS = {
     sve: 'Све',
     nosnje: 'Ношње',
@@ -251,7 +251,8 @@ const AVATAR_CATEGORY_LABELS = {
     zanimanja: 'Занимања',
     licnosti: 'Личности',
     kape: 'Капе',
-    zastave: 'Заставе'
+    zastave: 'Заставе',
+    oruzje: 'Оружје'
 };
 
 function normalizeAvatarCategory(cat) {

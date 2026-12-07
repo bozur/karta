@@ -141,37 +141,52 @@
         }
 
         if (statusRank === 1) {
-            // "вазална"
+            // "вазална" — crisp inner dashed line + lighter fill (outer boundary is drawn solid by renderBorderOuterOutlines)
             return {
                 color: color,
-                weight: 2.2,
+                weight: 2.0,
                 opacity: 0.92,
-                dashArray: '8, 5',
+                dashArray: '6, 5',
                 fillColor: color,
-                fillOpacity: 0.14
+                fillOpacity: 0.11
             };
         }
 
-        // "самостална" (sovereign state)
+        // "самостална" (sovereign core) — no inner stroke so shared borders with vassals show pure dashed lines;
+        // the solid outer boundary of the whole realm is drawn by renderBorderOuterOutlines
         return {
+            stroke: false,
             color: color,
-            weight: 2.5,
-            opacity: 0.92,
+            weight: 0,
+            opacity: 0,
             dashArray: null,
             fillColor: color,
-            fillOpacity: 0.18
+            fillOpacity: 0.20
         };
     }
 
     function getBorderHoverStyle(feature, tabela) {
         const base = getBorderFeatureStyle(feature, tabela);
+        const statusRank = getBorderStatusRank(feature, tabela);
+        if (statusRank === 0) {
+            return {
+                stroke: false,
+                color: base.color,
+                weight: 0,
+                opacity: 0,
+                dashArray: null,
+                fillColor: base.fillColor,
+                fillOpacity: 0.34
+            };
+        }
         return {
+            stroke: true,
             color: base.color,
-            weight: base.weight + 1.3,
+            weight: base.weight + 1.1,
             opacity: 1,
             dashArray: base.dashArray,
             fillColor: base.fillColor,
-            fillOpacity: Math.min(0.36, base.fillOpacity + 0.16)
+            fillOpacity: Math.min(0.32, base.fillOpacity + 0.16)
         };
     }
 
@@ -259,13 +274,41 @@
         }
 
         layer.on('mouseover', function () {
-            if (typeof layer.setStyle === 'function') {
+            const rank = getBorderStatusRank(feature, t);
+            const hoveredVrsta = String((feature.properties && feature.properties.v !== undefined && feature.properties.v !== null) ? feature.properties.v : '');
+
+            if (rank === 0 && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
+                // Hovering sovereign state highlights the whole realm (sovereign core + its vassals of the same vrsta)
+                global.addedGeoJSON.eachLayer(function (l) {
+                    const lf = l && l.feature;
+                    if (!lf || !lf.properties) return;
+                    const lVrsta = String(lf.properties.v !== undefined && lf.properties.v !== null ? lf.properties.v : '');
+                    const lRank = getBorderStatusRank(lf, t);
+                    if (lVrsta === hoveredVrsta && lRank <= 1 && typeof l.setStyle === 'function') {
+                        l.setStyle(getBorderHoverStyle(lf, t));
+                    }
+                });
+            } else if (typeof layer.setStyle === 'function') {
+                // Hovering a vassal or inner subdivision highlights only that entity
                 layer.setStyle(getBorderHoverStyle(feature, t));
             }
         });
 
         layer.on('mouseout', function () {
-            if (typeof layer.setStyle === 'function') {
+            const rank = getBorderStatusRank(feature, t);
+            const hoveredVrsta = String((feature.properties && feature.properties.v !== undefined && feature.properties.v !== null) ? feature.properties.v : '');
+
+            if (rank === 0 && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
+                global.addedGeoJSON.eachLayer(function (l) {
+                    const lf = l && l.feature;
+                    if (!lf || !lf.properties) return;
+                    const lVrsta = String(lf.properties.v !== undefined && lf.properties.v !== null ? lf.properties.v : '');
+                    const lRank = getBorderStatusRank(lf, t);
+                    if (lVrsta === hoveredVrsta && lRank <= 1 && typeof l.setStyle === 'function') {
+                        l.setStyle(getBorderFeatureStyle(lf, t));
+                    }
+                });
+            } else if (typeof layer.setStyle === 'function') {
                 layer.setStyle(getBorderFeatureStyle(feature, t));
             }
         });
@@ -401,6 +444,171 @@
         };
     }
 
+    let borderLegendControl = null;
+    let borderOuterOutlineLayer = null;
+
+    function clearBorderOuterOutlines(map) {
+        if (borderOuterOutlineLayer && map) {
+            try {
+                if (map.hasLayer(borderOuterOutlineLayer)) {
+                    map.removeLayer(borderOuterOutlineLayer);
+                }
+            } catch (e) { }
+        }
+        borderOuterOutlineLayer = null;
+    }
+
+    /**
+     * Draw a single crisp, solid outer border around each sovereign polity group
+     * (merging "самостална" + its touching "вазална" and "у саставу" polygons of the same vrsta via turf.union).
+     * Non-interactive overlay so clicks/hover still hit the individual underlying polygons.
+     */
+    function renderBorderOuterOutlines(map, features, tabela) {
+        clearBorderOuterOutlines(map);
+        if (!map || !isBorderTheme(tabela) || !Array.isArray(features) || features.length === 0) {
+            return;
+        }
+        if (typeof global.turf === 'undefined' || typeof global.turf.union !== 'function') {
+            return;
+        }
+
+        const t = String(tabela);
+        const byVrsta = new Map();
+        features.forEach(f => {
+            if (!f || !f.geometry) return;
+            if (f.geometry.type !== 'Polygon' && f.geometry.type !== 'MultiPolygon') return;
+            const vKey = String((f.properties && f.properties.v !== undefined && f.properties.v !== null) ? f.properties.v : '');
+            if (!byVrsta.has(vKey)) {
+                byVrsta.set(vKey, {
+                    color: getBorderColor(f, t),
+                    items: []
+                });
+            }
+            byVrsta.get(vKey).items.push({
+                type: 'Feature',
+                properties: {},
+                geometry: normalizePolygonGeometry(f.geometry)
+            });
+        });
+
+        const group = L.layerGroup();
+
+        byVrsta.forEach(({ color, items }) => {
+            if (items.length === 0) return;
+            let merged = items[0];
+            for (let i = 1; i < items.length; i++) {
+                try {
+                    const u = global.turf.union(merged, items[i]);
+                    if (u && u.geometry) {
+                        merged = u;
+                    }
+                } catch (e) {
+                    // Fallback: draw individual item outline if union fails on self-touching geometry
+                    L.geoJSON(items[i], {
+                        interactive: false,
+                        style: {
+                            color: color,
+                            weight: 2.8,
+                            opacity: 0.95,
+                            fill: false,
+                            dashArray: null
+                        }
+                    }).addTo(group);
+                }
+            }
+
+            L.geoJSON(merged, {
+                interactive: false,
+                style: {
+                    color: color,
+                    weight: 2.8,
+                    opacity: 0.95,
+                    fill: false,
+                    dashArray: null
+                }
+            }).addTo(group);
+        });
+
+        group.addTo(map);
+        borderOuterOutlineLayer = group;
+    }
+
+    function removeBorderLegend(map) {
+        if (borderLegendControl && map) {
+            try {
+                map.removeControl(borderLegendControl);
+            } catch (e) { }
+        }
+        borderLegendControl = null;
+    }
+
+    function updateBorderLegend(map, features, tabela) {
+        if (!map || !isBorderTheme(tabela) || !Array.isArray(features) || features.length === 0) {
+            removeBorderLegend(map);
+            return;
+        }
+
+        const t = String(tabela);
+        // Collect unique polities (vrsta) currently displayed
+        const seenVrsta = new Map();
+        features.forEach(f => {
+            if (!f || !f.properties) return;
+            const vCode = f.properties.v;
+            if (vCode === undefined || vCode === null || vCode === '') return;
+            const key = String(vCode);
+            if (!seenVrsta.has(key)) {
+                const label = getOptionLabel(t, 1, vCode) || key;
+                const color = getBorderColor(f, t);
+                seenVrsta.set(key, { label, color });
+            }
+        });
+
+        let html = '<div style="font-size:0.78rem; line-height:1.45; color:#222;">';
+        html += '<div style="font-weight:700; margin-bottom:4px; border-bottom:1px solid rgba(0,0,0,0.12); padding-bottom:2px;">Легенда граница</div>';
+        html += '<div style="display:flex; align-items:center; gap:6px; margin-bottom:2px;">'
+            + '<svg width="24" height="8"><line x1="0" y1="4" x2="24" y2="4" stroke="#444" stroke-width="2.8"/></svg>'
+            + '<span>спољна граница државе</span></div>';
+        html += '<div style="display:flex; align-items:center; gap:6px; margin-bottom:2px;">'
+            + '<svg width="24" height="8"><line x1="0" y1="4" x2="24" y2="4" stroke="#444" stroke-width="1.8" stroke-dasharray="6,4"/></svg>'
+            + '<span>вазална држава</span></div>';
+        html += '<div style="display:flex; align-items:center; gap:6px; margin-bottom:4px;">'
+            + '<svg width="24" height="8"><line x1="0" y1="4" x2="24" y2="4" stroke="#444" stroke-width="1.6" stroke-dasharray="2,3"/></svg>'
+            + '<span>област у саставу</span></div>';
+
+        if (seenVrsta.size > 0) {
+            html += '<div style="border-top:1px solid rgba(0,0,0,0.12); padding-top:4px; margin-top:3px; display:flex; flex-direction:column; gap:2px;">';
+            seenVrsta.forEach(({ label, color }) => {
+                html += `<div style="display:flex; align-items:center; gap:6px;">`
+                    + `<span style="display:inline-block; width:11px; height:11px; border-radius:2px; background:${color}; opacity:0.8; border:1px solid rgba(0,0,0,0.25); flex-shrink:0;"></span>`
+                    + `<span>${escapeHtml(label)}</span></div>`;
+            });
+            html += '</div>';
+        }
+        html += '</div>';
+
+        if (!borderLegendControl) {
+            borderLegendControl = L.control({ position: 'bottomleft' });
+            borderLegendControl.onAdd = function () {
+                const div = L.DomUtil.create('div', 'border-legend-control');
+                div.style.background = 'rgba(255, 255, 255, 0.92)';
+                div.style.padding = '7px 10px';
+                div.style.borderRadius = '6px';
+                div.style.boxShadow = '0 1px 6px rgba(0,0,0,0.22)';
+                div.style.maxWidth = '210px';
+                div.style.pointerEvents = 'auto';
+                L.DomEvent.disableClickPropagation(div);
+                div.innerHTML = html;
+                return div;
+            };
+            borderLegendControl.addTo(map);
+        } else {
+            const container = borderLegendControl.getContainer();
+            if (container) {
+                container.innerHTML = html;
+            }
+        }
+    }
+
     global.isBorderTheme = isBorderTheme;
     global.getBorderColor = getBorderColor;
     global.getBorderStatusRank = getBorderStatusRank;
@@ -410,4 +618,8 @@
     global.attachBorderInteractions = attachBorderInteractions;
     global.normalizePolygonGeometry = normalizePolygonGeometry;
     global.clipBorderOverlaps = clipBorderOverlaps;
+    global.updateBorderLegend = updateBorderLegend;
+    global.removeBorderLegend = removeBorderLegend;
+    global.renderBorderOuterOutlines = renderBorderOuterOutlines;
+    global.clearBorderOuterOutlines = clearBorderOuterOutlines;
 })(window);

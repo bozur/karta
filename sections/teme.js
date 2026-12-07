@@ -127,6 +127,13 @@ function clearTemeMapLayersOnly() {
         karta.removeLayer(window.temeServerClusterLayer);
         window.temeServerClusterLayer = null;
     }
+    if (typeof window.removeBorderLegend === 'function' && typeof karta !== 'undefined' && karta) {
+        window.removeBorderLegend(karta);
+    }
+    if (typeof window.clearBorderOuterOutlines === 'function' && typeof karta !== 'undefined' && karta) {
+        window.clearBorderOuterOutlines(karta);
+    }
+    window.currentVisibleBorderFeatures = null;
 }
 
 function createServerClusterIcon(count) {
@@ -248,6 +255,46 @@ function renderTemeSearchResponse(data, searchData, options) {
         window.temeClusterLayer.addLayer(geoJsonLayer);
         karta.addLayer(window.temeClusterLayer);
         window.addedGeoJSON = window.temeClusterLayer;
+    } else if (isBorder) {
+        // For border theme: never stack different centuries on top of each other.
+        // Fit bounds to overall search results, then immediately display a single clean time snapshot + timeline scrubber.
+        window.addedGeoJSON = L.geoJSON(null, {
+            style: borderStyleFn,
+            pointToLayer: function (feature, latlng) {
+                return L.marker(latlng, {
+                    icon: typeof window.createIcon === 'function'
+                        ? window.createIcon(feature.properties.r, searchData.tabela, koristiBroj ? feature.properties.b : 1)
+                        : new L.Icon.Default()
+                });
+            },
+            onEachFeature: typeof window.onEachFeature === 'function' ? window.onEachFeature : function () { }
+        }).addTo(karta);
+
+        if (opts.fitToBounds && sortedData && Array.isArray(sortedData.features) && sortedData.features.length > 0) {
+            try {
+                const tempLayer = L.geoJSON(sortedData);
+                const bounds = tempLayer.getBounds();
+                if (bounds && bounds.isValid()) {
+                    karta.fitBounds(bounds);
+                }
+            } catch (err) {
+                console.log('Could not fit border bounds:', err);
+            }
+        }
+
+        if (typeof initBorderTimelinePreview === 'function') {
+            initBorderTimelinePreview(sortedData, searchData);
+        } else {
+            window.addedGeoJSON.addData(sortedData);
+            window.currentVisibleBorderFeatures = sortedData.features || [];
+            if (typeof window.renderBorderOuterOutlines === 'function') {
+                window.renderBorderOuterOutlines(karta, sortedData.features || [], searchData.tabela);
+            }
+            if (typeof window.updateBorderLegend === 'function') {
+                window.updateBorderLegend(karta, sortedData.features || [], searchData.tabela);
+            }
+        }
+        return;
     } else {
         window.addedGeoJSON = L.geoJSON(sortedData, {
             style: borderStyleFn,
@@ -1071,11 +1118,13 @@ function initializeDrawingToolCheckbox() {
                 geometry = window.normalizePolygonGeometry(geometry);
             }
 
-            // Border theme: optional automatic overlap clipping against existing sovereign borders
+            // Border theme: optional automatic overlap clipping against currently visible borders (same time slice!)
             if (isBorder && $('#teme_avoid_overlap_checkbox').is(':checked') && typeof window.clipBorderOverlaps === 'function') {
-                const existingFeatures = (window.temeState && window.temeState.searchResults && Array.isArray(window.temeState.searchResults.features))
-                    ? window.temeState.searchResults.features
-                    : [];
+                const existingFeatures = Array.isArray(window.currentVisibleBorderFeatures)
+                    ? window.currentVisibleBorderFeatures
+                    : ((window.temeState && window.temeState.searchResults && Array.isArray(window.temeState.searchResults.features))
+                        ? window.temeState.searchResults.features
+                        : []);
                 const pendingGeoms = Array.isArray(window.temeInsertRows)
                     ? window.temeInsertRows.map(r => r.geometry).filter(Boolean)
                     : [];
@@ -2055,9 +2104,11 @@ function initTemeSection() {
                         const editTemaId = (window.temeState && window.temeState.searchData && window.temeState.searchData.tabela) || window.tabela || window.lastSelectedTeme;
                         const isBorderEdit = typeof window.isBorderTheme === 'function' && window.isBorderTheme(editTemaId);
                         if (isBorderEdit && $('#teme_avoid_overlap_checkbox').is(':checked') && typeof window.clipBorderOverlaps === 'function') {
-                            const existingFeatures = (window.temeState && window.temeState.searchResults && Array.isArray(window.temeState.searchResults.features))
-                                ? window.temeState.searchResults.features
-                                : [];
+                            const existingFeatures = Array.isArray(window.currentVisibleBorderFeatures)
+                                ? window.currentVisibleBorderFeatures
+                                : ((window.temeState && window.temeState.searchResults && Array.isArray(window.temeState.searchResults.features))
+                                    ? window.temeState.searchResults.features
+                                    : []);
                             const otherPendingGeoms = window.temeInsertRows
                                 .filter((_, idx) => idx !== foundIndex)
                                 .map(r => r.geometry)
@@ -2558,6 +2609,15 @@ function updatePlaybackStep() {
                 features: sortedMatching
             });
         }
+        if (isBorder) {
+            window.currentVisibleBorderFeatures = sortedMatching;
+            if (typeof window.renderBorderOuterOutlines === 'function') {
+                window.renderBorderOuterOutlines(karta, sortedMatching, tabelaId);
+            }
+            if (typeof window.updateBorderLegend === 'function') {
+                window.updateBorderLegend(karta, sortedMatching, tabelaId);
+            }
+        }
     }
 
     // Check for događaji in current time window
@@ -2664,6 +2724,101 @@ function isFeatureInWindow(feature, start, end) {
     return (featStart < end) && (featEnd >= start);
 }
 
+/**
+ * Immediately display a single clean time slice for the border theme ("границе")
+ * and open the bottom timeline scrubber in paused mode so different centuries
+ * never stack on top of each other after clicking "тражи".
+ */
+function initBorderTimelinePreview(sortedData, searchData) {
+    const features = (sortedData && Array.isArray(sortedData.features)) ? sortedData.features : [];
+    const tabelaId = searchData ? searchData.tabela : (window.tabela || window.lastSelectedTeme);
+
+    if (typeof window.temeState === 'undefined') window.temeState = {};
+    window.temeState.searchResults = sortedData;
+    window.temeState.searchData = searchData;
+
+    if (features.length === 0) {
+        window.currentVisibleBorderFeatures = [];
+        $('#playback_info_layer').hide();
+        return;
+    }
+
+    let minTime = null;
+    let maxTime = null;
+    features.forEach(f => {
+        const v0 = parsePlaybackTimestamp(f.properties && f.properties.v0);
+        const v1 = parsePlaybackTimestamp(f.properties && f.properties.v1);
+        if (v0 !== null) {
+            if (minTime === null || v0 < minTime) minTime = v0;
+            if (maxTime === null || v0 > maxTime) maxTime = v0;
+        }
+        if (v1 !== null) {
+            if (minTime === null || v1 < minTime) minTime = v1;
+            if (maxTime === null || v1 > maxTime) maxTime = v1;
+        }
+    });
+
+    // Fallback if no valid time range exists
+    if (minTime === null || maxTime === null || minTime >= maxTime) {
+        window.addedGeoJSON.clearLayers();
+        window.addedGeoJSON.addData(sortedData);
+        window.currentVisibleBorderFeatures = features;
+        if (typeof window.renderBorderOuterOutlines === 'function') {
+            window.renderBorderOuterOutlines(karta, features, tabelaId);
+        }
+        if (typeof window.updateBorderLegend === 'function') {
+            window.updateBorderLegend(karta, features, tabelaId);
+        }
+        return;
+    }
+
+    // Stop any existing timer without restoring stacked polygons
+    if (window.playbackState.intervalId) {
+        clearInterval(window.playbackState.intervalId);
+        window.playbackState.intervalId = null;
+    }
+
+    const spanYears = Math.max(1, (maxTime - minTime) / (365.25 * 24 * 3600 * 1000));
+    const steps = Math.min(200, Math.max(20, Math.round(spanYears)));
+
+    // If user typed a specific "od" date in the search form, jump the initial slider position to that date
+    let initialStep = 0;
+    if (searchData && searchData.od) {
+        const odTs = parsePlaybackTimestamp(searchData.od);
+        if (odTs !== null && odTs >= minTime && odTs <= maxTime) {
+            initialStep = Math.round(((odTs - minTime) / (maxTime - minTime)) * (steps - 1));
+        }
+    }
+
+    window.playbackState.minDate = minTime;
+    window.playbackState.maxDate = maxTime;
+    window.playbackState.totalSteps = steps;
+    window.playbackState.stepSizeDays = (maxTime - minTime) / steps;
+    window.playbackState.currentStep = initialStep;
+    window.playbackState.isRunning = true;
+    window.playbackState.isPaused = true; // Paused so user can scrub or press Play
+    window.playbackState.stepMs = 1000;
+    window.playbackState.currentDogadjajId = null;
+
+    // Show Play icon (since paused/ready) and configure scrubber
+    $('#playback_pause_btn').removeClass('bi-pause-btn-fill').addClass('bi-play-btn-fill').attr('title', 'покрени');
+    if ($('#playback_speed_select').length) {
+        $('#playback_speed_select').val('1000');
+    }
+    if ($('#playback_scrubber').length) {
+        $('#playback_scrubber').attr('min', 0).attr('max', Math.max(0, steps - 1)).val(initialStep);
+    }
+
+    $('#playback_info_layer').css({
+        'display': 'block',
+        'z-index': 2000,
+        'top': 'auto',
+        'bottom': '0'
+    }).show();
+
+    updatePlaybackStep();
+}
+
 function stopPlayback() {
     console.log('--- stopPlayback called ---');
     if (window.playbackState.intervalId) {
@@ -2689,13 +2844,13 @@ function stopPlayback() {
     // Restore UI: Open teme tab content
     $('#section-content').addClass('in');
 
-    // Restore Sidebar if it was closed? 
-    // User requested: "right-side layer visible". This usually means the 'teme' content panel.
-    // If we want to be safe, we might show the sidebar too if it was previously open, but requirements say "right-side layer visible".
-
-    // Restore all markers
+    // Restore all markers for non-border themes; for border theme keep the clean single-year slice
     if (window.temeState && window.temeState.searchResults) {
         const tabelaId = window.temeState.searchData ? window.temeState.searchData.tabela : null;
+        const isBorder = typeof window.isBorderTheme === 'function' && window.isBorderTheme(tabelaId);
+        if (isBorder) {
+            return;
+        }
         const koristiBroj = isThemeKoristiBroj(tabelaId, window.temeState.searchResults);
 
         if (window.temeClusterLayer) {
