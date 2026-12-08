@@ -54,6 +54,13 @@
       "url": "/slike/avatari/kolekcija/vojvodjanin.png"
     },
     {
+      "id": "vojvodjanka",
+      "naziv": "Војвођанка",
+      "kategorija": "nosnje",
+      "opis": "Свечана народна ношња Војводине са златном капом",
+      "url": "/slike/avatari/kolekcija/vojvodjanka.png"
+    },
+    {
       "id": "kosovka",
       "naziv": "Косовка",
       "kategorija": "nosnje",
@@ -73,6 +80,20 @@
       "kategorija": "vladari",
       "opis": "Средњовековна српска царица",
       "url": "/slike/avatari/kolekcija/carica.png"
+    },
+    {
+      "id": "knez",
+      "naziv": "Кнез",
+      "kategorija": "vladari",
+      "opis": "Средњовековни српски кнез и деспот",
+      "url": "/slike/avatari/kolekcija/knez.png"
+    },
+    {
+      "id": "kneginja",
+      "naziv": "Кнегиња",
+      "kategorija": "vladari",
+      "opis": "Средњовековна српска кнегиња",
+      "url": "/slike/avatari/kolekcija/kneginja.png"
     },
     {
       "id": "vitez",
@@ -124,11 +145,53 @@
       "url": "/slike/avatari/kolekcija/frulas.png"
     },
     {
+      "id": "pastir",
+      "naziv": "Пастир",
+      "kategorija": "zanimanja",
+      "opis": "Планински пастир у белом гуњу и шубари",
+      "url": "/slike/avatari/kolekcija/pastir.png"
+    },
+    {
+      "id": "kovac",
+      "naziv": "Ковач",
+      "kategorija": "zanimanja",
+      "opis": "Народни ковач са чекићем и кожном кецељом",
+      "url": "/slike/avatari/kolekcija/kovac.png"
+    },
+    {
+      "id": "patrijarh",
+      "naziv": "Патријарх",
+      "kategorija": "duhovnost",
+      "opis": "Српски патријарх са белом панакамилавком",
+      "url": "/slike/avatari/kolekcija/patrijarh.png"
+    },
+    {
+      "id": "monah",
+      "naziv": "Монах-летописац",
+      "kategorija": "duhovnost",
+      "opis": "Средњовековни монах са пергаментом и пером",
+      "url": "/slike/avatari/kolekcija/monah.png"
+    },
+    {
       "id": "buzdovan",
       "naziv": "Буздован",
       "kategorija": "oruzje",
       "opis": "Епски шестоперац — средњовековни буздован",
       "url": "/slike/avatari/kolekcija/buzdovan.png"
+    },
+    {
+      "id": "stit_mac",
+      "naziv": "Штит и мач",
+      "kategorija": "oruzje",
+      "opis": "Средњовековни српски штит и витешки мач",
+      "url": "/slike/avatari/kolekcija/stit_mac.png"
+    },
+    {
+      "id": "sablja",
+      "naziv": "Сабља",
+      "kategorija": "oruzje",
+      "opis": "Историјска парадна и ратничка сабља",
+      "url": "/slike/avatari/kolekcija/sablja.png"
     }
   ]
 }

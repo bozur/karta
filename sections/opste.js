@@ -100,23 +100,40 @@ async function ucitajStatistiku() {
                     rankSpan.textContent = `${index + 1}.`;
                     div.appendChild(rankSpan);
 
-                    const avatarImg = document.createElement('img');
-                    avatarImg.src = u.slika_url || '/slike/avatari/avatar-01.svg';
-                    avatarImg.alt = u.username || '';
-                    avatarImg.style.width = '30px';
-                    avatarImg.style.height = '30px';
-                    avatarImg.style.borderRadius = '50%';
-                    avatarImg.style.objectFit = 'cover';
-                    avatarImg.style.flexShrink = '0';
-                    avatarImg.style.border = '1px solid #ddd';
-                    if (u.avatar_ring === 'gold' || u.gold_ring) {
-                        avatarImg.classList.add('avatar-gold-ring');
-                        avatarImg.title = 'Златни оквир (1000+ бодова, Задужбинар или Власник)';
-                    } else if (u.avatar_ring === 'silver') {
-                        avatarImg.classList.add('avatar-silver-ring');
-                        avatarImg.title = 'Сребрни оквир (500+ бодова или Добротвор)';
+                    let avatarEl;
+                    if (u.slika_url) {
+                        avatarEl = document.createElement('img');
+                        avatarEl.src = u.slika_url;
+                        avatarEl.alt = u.username || '';
+                        avatarEl.style.width = '30px';
+                        avatarEl.style.height = '30px';
+                        avatarEl.style.borderRadius = '50%';
+                        avatarEl.style.objectFit = 'cover';
+                        avatarEl.style.flexShrink = '0';
+                        avatarEl.style.border = '1px solid #ddd';
+                    } else {
+                        avatarEl = document.createElement('span');
+                        avatarEl.style.width = '30px';
+                        avatarEl.style.height = '30px';
+                        avatarEl.style.borderRadius = '50%';
+                        avatarEl.style.flexShrink = '0';
+                        avatarEl.style.display = 'inline-flex';
+                        avatarEl.style.alignItems = 'center';
+                        avatarEl.style.justifyContent = 'center';
+                        avatarEl.style.background = '#e9ecef';
+                        avatarEl.style.color = '#6c757d';
+                        avatarEl.style.border = '1px solid #d6dce2';
+                        avatarEl.style.fontSize = '1rem';
+                        avatarEl.innerHTML = '<i class="bi bi-person-fill"></i>';
                     }
-                    div.appendChild(avatarImg);
+                    if (u.avatar_ring === 'gold' || u.gold_ring) {
+                        avatarEl.classList.add('avatar-gold-ring');
+                        avatarEl.title = 'Златни оквир (1000+ бодова, Задужбинар или Власник)';
+                    } else if (u.avatar_ring === 'silver') {
+                        avatarEl.classList.add('avatar-silver-ring');
+                        avatarEl.title = 'Сребрни оквир (500+ бодова или Добротвор)';
+                    }
+                    div.appendChild(avatarEl);
 
                     const textSpan = document.createElement('span');
                     textSpan.style.lineHeight = '1.3';

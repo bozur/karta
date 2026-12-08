@@ -242,12 +242,13 @@ if (typeof window.presetAvatarsData === 'undefined') {
     window.presetAvatarsData = null;
 }
 
-const AVATAR_CATEGORY_ORDER = ['nosnje', 'vladari', 'ustanici', 'zanimanja', 'licnosti', 'kape', 'zastave', 'oruzje'];
+const AVATAR_CATEGORY_ORDER = ['nosnje', 'vladari', 'ustanici', 'duhovnost', 'zanimanja', 'licnosti', 'kape', 'zastave', 'oruzje'];
 const AVATAR_CATEGORY_LABELS = {
     sve: 'Све',
     nosnje: 'Ношње',
     vladari: 'Владари',
     ustanici: 'Устаници',
+    duhovnost: 'Духовност',
     zanimanja: 'Занимања',
     licnosti: 'Личности',
     kape: 'Капе',
