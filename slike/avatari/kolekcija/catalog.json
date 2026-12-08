@@ -4,194 +4,42 @@
   "tier2Points": 500,
   "tier3Points": 1000,
   "avatars": [
-    {
-      "id": "licanin",
-      "naziv": "Личанин",
-      "kategorija": "nosnje",
-      "opis": "Народна ношња Лике и Крајине",
-      "url": "/slike/avatari/kolekcija/licanin.png"
-    },
-    {
-      "id": "hercegovac",
-      "naziv": "Херцеговац",
-      "kategorija": "nosnje",
-      "opis": "Динарска народна ношња Херцеговине и Далмације",
-      "url": "/slike/avatari/kolekcija/hercegovac.png"
-    },
-    {
-      "id": "hercegovka",
-      "naziv": "Херцеговка",
-      "kategorija": "nosnje",
-      "opis": "Народна ношња Херцеговине и Босне",
-      "url": "/slike/avatari/kolekcija/hercegovka.png"
-    },
-    {
-      "id": "crnogorac",
-      "naziv": "Црногорац",
-      "kategorija": "nosnje",
-      "opis": "Црногорска народна ношња",
-      "url": "/slike/avatari/kolekcija/crnogorac.png"
-    },
-    {
-      "id": "sumadinac",
-      "naziv": "Шумадинац",
-      "kategorija": "nosnje",
-      "opis": "Шумадијска народна ношња",
-      "url": "/slike/avatari/kolekcija/sumadinac.png"
-    },
-    {
-      "id": "sumadinka",
-      "naziv": "Шумадинка",
-      "kategorija": "nosnje",
-      "opis": "Шумадијска народна ношња",
-      "url": "/slike/avatari/kolekcija/sumadinka.png"
-    },
-    {
-      "id": "vojvodjanin",
-      "naziv": "Војвођанин",
-      "kategorija": "nosnje",
-      "opis": "Паорска народна ношња Војводине",
-      "url": "/slike/avatari/kolekcija/vojvodjanin.png"
-    },
-    {
-      "id": "vojvodjanka",
-      "naziv": "Војвођанка",
-      "kategorija": "nosnje",
-      "opis": "Свечана народна ношња Војводине са златном капом",
-      "url": "/slike/avatari/kolekcija/vojvodjanka.png"
-    },
-    {
-      "id": "kosovka",
-      "naziv": "Косовка",
-      "kategorija": "nosnje",
-      "opis": "Народна ношња Косова и Метохије",
-      "url": "/slike/avatari/kolekcija/kosovka.png"
-    },
-    {
-      "id": "car",
-      "naziv": "Цар",
-      "kategorija": "vladari",
-      "opis": "Средњовековни српски цар",
-      "url": "/slike/avatari/kolekcija/car.png"
-    },
-    {
-      "id": "carica",
-      "naziv": "Царица",
-      "kategorija": "vladari",
-      "opis": "Средњовековна српска царица",
-      "url": "/slike/avatari/kolekcija/carica.png"
-    },
-    {
-      "id": "knez",
-      "naziv": "Кнез",
-      "kategorija": "vladari",
-      "opis": "Средњовековни српски кнез и деспот",
-      "url": "/slike/avatari/kolekcija/knez.png"
-    },
-    {
-      "id": "kneginja",
-      "naziv": "Кнегиња",
-      "kategorija": "vladari",
-      "opis": "Средњовековна српска кнегиња",
-      "url": "/slike/avatari/kolekcija/kneginja.png"
-    },
-    {
-      "id": "vitez",
-      "naziv": "Витез",
-      "kategorija": "vladari",
-      "opis": "Средњовековни српски витез",
-      "url": "/slike/avatari/kolekcija/vitez.png"
-    },
-    {
-      "id": "cetnik",
-      "naziv": "Четник",
-      "kategorija": "ustanici",
-      "opis": "Српски устаник и четник са шубаром и кокардом",
-      "url": "/slike/avatari/kolekcija/cetnik.png"
-    },
-    {
-      "id": "komita",
-      "naziv": "Комита",
-      "kategorija": "ustanici",
-      "opis": "Српски комита из Старе Србије и Македоније",
-      "url": "/slike/avatari/kolekcija/komita.png"
-    },
-    {
-      "id": "uskok",
-      "naziv": "Ускок",
-      "kategorija": "ustanici",
-      "opis": "Приморски и далматински ускок",
-      "url": "/slike/avatari/kolekcija/uskok.png"
-    },
-    {
-      "id": "hajduk",
-      "naziv": "Хајдук",
-      "kategorija": "ustanici",
-      "opis": "Народни хајдук са шубаром и токама",
-      "url": "/slike/avatari/kolekcija/hajduk.png"
-    },
-    {
-      "id": "guslar",
-      "naziv": "Гуслар",
-      "kategorija": "zanimanja",
-      "opis": "Народни гуслар са гуслама",
-      "url": "/slike/avatari/kolekcija/guslar.png"
-    },
-    {
-      "id": "frulas",
-      "naziv": "Фрулаш",
-      "kategorija": "zanimanja",
-      "opis": "Народни фрулаш са шајкачом и фрулом",
-      "url": "/slike/avatari/kolekcija/frulas.png"
-    },
-    {
-      "id": "pastir",
-      "naziv": "Пастир",
-      "kategorija": "zanimanja",
-      "opis": "Планински пастир у белом гуњу и шубари",
-      "url": "/slike/avatari/kolekcija/pastir.png"
-    },
-    {
-      "id": "kovac",
-      "naziv": "Ковач",
-      "kategorija": "zanimanja",
-      "opis": "Народни ковач са чекићем и кожном кецељом",
-      "url": "/slike/avatari/kolekcija/kovac.png"
-    },
-    {
-      "id": "patrijarh",
-      "naziv": "Патријарх",
-      "kategorija": "duhovnost",
-      "opis": "Српски патријарх са белом панакамилавком",
-      "url": "/slike/avatari/kolekcija/patrijarh.png"
-    },
-    {
-      "id": "monah",
-      "naziv": "Монах-летописац",
-      "kategorija": "duhovnost",
-      "opis": "Средњовековни монах са пергаментом и пером",
-      "url": "/slike/avatari/kolekcija/monah.png"
-    },
-    {
-      "id": "buzdovan",
-      "naziv": "Буздован",
-      "kategorija": "oruzje",
-      "opis": "Епски шестоперац — средњовековни буздован",
-      "url": "/slike/avatari/kolekcija/buzdovan.png"
-    },
-    {
-      "id": "stit_mac",
-      "naziv": "Штит и мач",
-      "kategorija": "oruzje",
-      "opis": "Средњовековни српски штит и витешки мач",
-      "url": "/slike/avatari/kolekcija/stit_mac.png"
-    },
-    {
-      "id": "sablja",
-      "naziv": "Сабља",
-      "kategorija": "oruzje",
-      "opis": "Историјска парадна и ратничка сабља",
-      "url": "/slike/avatari/kolekcija/sablja.png"
-    }
+    { "id": "licanin", "naziv": "Личанин", "kategorija": "nosnje", "opis": "Народна ношња Лике и Крајине", "url": "/slike/avatari/kolekcija/licanin.png" },
+    { "id": "licanka", "naziv": "Личанка", "kategorija": "nosnje", "opis": "Народна ношња Лике и Крајине", "url": "/slike/avatari/kolekcija/licanka.png" },
+    { "id": "hercegovac", "naziv": "Херцеговац", "kategorija": "nosnje", "opis": "Динарска народна ношња Херцеговине и Далмације", "url": "/slike/avatari/kolekcija/hercegovac.png" },
+    { "id": "hercegovka", "naziv": "Херцеговка", "kategorija": "nosnje", "opis": "Народна ношња Херцеговине и Босне", "url": "/slike/avatari/kolekcija/hercegovka.png" },
+    { "id": "crnogorac", "naziv": "Црногорац", "kategorija": "nosnje", "opis": "Црногорска народна ношња", "url": "/slike/avatari/kolekcija/crnogorac.png" },
+    { "id": "crnogorka", "naziv": "Црногорка", "kategorija": "nosnje", "opis": "Црногорска народна ношња са капицом", "url": "/slike/avatari/kolekcija/crnogorka.png" },
+    { "id": "sumadinac", "naziv": "Шумадинац", "kategorija": "nosnje", "opis": "Шумадијска народна ношња", "url": "/slike/avatari/kolekcija/sumadinac.png" },
+    { "id": "sumadinka", "naziv": "Шумадинка", "kategorija": "nosnje", "opis": "Шумадијска народна ношња", "url": "/slike/avatari/kolekcija/sumadinka.png" },
+    { "id": "vojvodjanin", "naziv": "Војвођанин", "kategorija": "nosnje", "opis": "Паорска народна ношња Војводине", "url": "/slike/avatari/kolekcija/vojvodjanin.png" },
+    { "id": "vojvodjanka", "naziv": "Војвођанка", "kategorija": "nosnje", "opis": "Свечана народна ношња Војводине са златном капом", "url": "/slike/avatari/kolekcija/vojvodjanka.png" },
+    { "id": "kosovac", "naziv": "Косовац", "kategorija": "nosnje", "opis": "Народна ношња Косова и Метохије", "url": "/slike/avatari/kolekcija/kosovac.png" },
+    { "id": "kosovka", "naziv": "Косовка", "kategorija": "nosnje", "opis": "Народна ношња Косова и Метохије", "url": "/slike/avatari/kolekcija/kosovka.png" },
+    { "id": "car", "naziv": "Цар", "kategorija": "vladari", "opis": "Средњовековни српски цар", "url": "/slike/avatari/kolekcija/car.png" },
+    { "id": "carica", "naziv": "Царица", "kategorija": "vladari", "opis": "Средњовековна српска царица", "url": "/slike/avatari/kolekcija/carica.png" },
+    { "id": "knez", "naziv": "Кнез", "kategorija": "vladari", "opis": "Средњовековни српски кнез и деспот", "url": "/slike/avatari/kolekcija/knez.png" },
+    { "id": "kneginja", "naziv": "Кнегиња", "kategorija": "vladari", "opis": "Средњовековна српска кнегиња", "url": "/slike/avatari/kolekcija/kneginja.png" },
+    { "id": "vitez", "naziv": "Витез", "kategorija": "vladari", "opis": "Средњовековни српски витез", "url": "/slike/avatari/kolekcija/vitez.png" },
+    { "id": "cetnik", "naziv": "Четник", "kategorija": "ustanici", "opis": "Српски устаник и четник са шубаром и кокардом", "url": "/slike/avatari/kolekcija/cetnik.png" },
+    { "id": "komita", "naziv": "Комита", "kategorija": "ustanici", "opis": "Српски комита из Старе Србије и Македоније", "url": "/slike/avatari/kolekcija/komita.png" },
+    { "id": "uskok", "naziv": "Ускок", "kategorija": "ustanici", "opis": "Приморски и далматински ускок", "url": "/slike/avatari/kolekcija/uskok.png" },
+    { "id": "hajduk", "naziv": "Хајдук", "kategorija": "ustanici", "opis": "Народни хајдук са шубаром и токама", "url": "/slike/avatari/kolekcija/hajduk.png" },
+    { "id": "patrijarh", "naziv": "Патријарх", "kategorija": "duhovnost", "opis": "Српски патријарх са белом панакамилавком", "url": "/slike/avatari/kolekcija/patrijarh.png" },
+    { "id": "vladika", "naziv": "Владика", "kategorija": "duhovnost", "opis": "Православни владика са златном митром", "url": "/slike/avatari/kolekcija/vladika.png" },
+    { "id": "monah", "naziv": "Монах-летописац", "kategorija": "duhovnost", "opis": "Средњовековни монах са пергаментом и пером", "url": "/slike/avatari/kolekcija/monah.png" },
+    { "id": "monahinja", "naziv": "Монахиња", "kategorija": "duhovnost", "opis": "Православна монахиња са књигом", "url": "/slike/avatari/kolekcija/monahinja.png" },
+    { "id": "pustinjak", "naziv": "Пустињак", "kategorija": "duhovnost", "opis": "Стари испосник и пустињак", "url": "/slike/avatari/kolekcija/pustinjak.png" },
+    { "id": "guslar", "naziv": "Гуслар", "kategorija": "zanimanja", "opis": "Народни гуслар са гуслама", "url": "/slike/avatari/kolekcija/guslar.png" },
+    { "id": "frulas", "naziv": "Фрулаш", "kategorija": "zanimanja", "opis": "Народни фрулаш са шајкачом и фрулом", "url": "/slike/avatari/kolekcija/frulas.png" },
+    { "id": "pastir", "naziv": "Пастир", "kategorija": "zanimanja", "opis": "Планински пастир у белом гуњу и шубари", "url": "/slike/avatari/kolekcija/pastir.png" },
+    { "id": "kovac", "naziv": "Ковач", "kategorija": "zanimanja", "opis": "Народни ковач са чекићем и кожном кецељом", "url": "/slike/avatari/kolekcija/kovac.png" },
+    { "id": "vezilja", "naziv": "Везиља", "kategorija": "zanimanja", "opis": "Народна везиља са венцем божура и жита", "url": "/slike/avatari/kolekcija/vezilja.png" },
+    { "id": "kartograf", "naziv": "Картограф", "kategorija": "zanimanja", "opis": "Стари картограф и путописац са компасом", "url": "/slike/avatari/kolekcija/kartograf.png" },
+    { "id": "zastava_nemanjici", "naziv": "Застава Немањића", "kategorija": "zastave", "opis": "Средњовековна застава са црвеним двоглавим орлом", "url": "/slike/avatari/kolekcija/zastava_nemanjici.png" },
+    { "id": "buzdovan", "naziv": "Буздован", "kategorija": "oruzje", "opis": "Епски шестоперац — средњовековни буздован", "url": "/slike/avatari/kolekcija/buzdovan.png" },
+    { "id": "stit_mac", "naziv": "Штит и мач", "kategorija": "oruzje", "opis": "Средњовековни српски штит и витешки мач", "url": "/slike/avatari/kolekcija/stit_mac.png" },
+    { "id": "sablja", "naziv": "Сабља", "kategorija": "oruzje", "opis": "Историјска парадна и ратничка сабља", "url": "/slike/avatari/kolekcija/sablja.png" },
+    { "id": "jatagan", "naziv": "Јатаган", "kategorija": "oruzje", "opis": "Историјски балкански јатаган са сребрним балчаком", "url": "/slike/avatari/kolekcija/jatagan.png" }
   ]
 }
