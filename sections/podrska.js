@@ -481,14 +481,12 @@ function primeniPersonalizacijuUplate(oznaka) {
     if (autoNapomena) {
         if (podrskaKorisnikOznaka) {
             autoNapomena.innerHTML =
-                '<i class="bi bi-person-check" style="color: #2b7a78;"></i> ' +
                 'У сврху уплате и IPS QR код аутоматски је уписано ваше име: <strong>' +
                 $('<div>').text(podrskaKorisnikOznaka).html() +
                 '</strong> (ради откључавања аватара).';
             autoNapomena.style.display = 'block';
         } else {
             autoNapomena.innerHTML =
-                '<i class="bi bi-info-circle" style="color: #3b7a9e;"></i> ' +
                 'Ако желите да вам након уплате откључамо посебну колекцију аватара, пријавите се пре уплате или у сврху уплате додајте своје корисничко име.';
             autoNapomena.style.display = 'block';
         }
@@ -498,7 +496,6 @@ function primeniPersonalizacijuUplate(oznaka) {
     if (kofiNapomena) {
         if (podrskaKorisnikOznaka) {
             kofiNapomena.innerHTML =
-                '<i class="bi bi-person-check" style="color: #2b7a78;"></i> ' +
                 'У пољу за поруку на Ko-fi наведите своје корисничко име: <strong>' +
                 $('<div>').text(podrskaKorisnikOznaka).html() +
                 '</strong> да бисмо вам откључали аватаре.';
