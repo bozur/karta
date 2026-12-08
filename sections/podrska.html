@@ -694,46 +694,12 @@
                         </div>
                     </div>
 
-                    <!-- Мобилни приказ: подаци за копирање + преузимање IPS QR кода -->
+                    <!-- Мобилни приказ: преузимање IPS QR кода + подаци за копирање на клик -->
                     <div id="podrska_mobile_placanje" style="display: none;">
                         <div style="font-weight: 600; font-size: 0.88rem; margin-bottom: 6px; text-align: left;">
-                            Подаци за уплату (м-банкинг)
+                            Уплата преко м-банкинга
                         </div>
-                        <div class="podrska-podaci-red">
-                            <span class="podrska-podaci-oznaka">Прималац:</span>
-                            <span class="podrska-podaci-vrednost">
-                                <span id="podrska_primalac_tekst"></span>
-                                <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
-                                    id="podrska_kopiraj_primalac" title="Копирај примаоца">
-                                    <i class="bi bi-clipboard"></i>
-                                </button>
-                            </span>
-                        </div>
-                        <div class="podrska-podaci-red">
-                            <span class="podrska-podaci-oznaka">Број рачуна:</span>
-                            <span class="podrska-podaci-vrednost">
-                                <span id="podrska_racun_tekst"></span>
-                                <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
-                                    id="podrska_kopiraj_racun" title="Копирај број рачуна">
-                                    <i class="bi bi-clipboard"></i> Копирај
-                                </button>
-                            </span>
-                        </div>
-                        <div class="podrska-podaci-red">
-                            <span class="podrska-podaci-oznaka">Шифра плаћања:</span>
-                            <span class="podrska-podaci-vrednost" id="podrska_sifra_tekst"></span>
-                        </div>
-                        <div class="podrska-podaci-red">
-                            <span class="podrska-podaci-oznaka">Сврха уплате:</span>
-                            <span class="podrska-podaci-vrednost">
-                                <span id="podrska_svrha_tekst"></span>
-                                <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
-                                    id="podrska_kopiraj_svrhu" title="Копирај сврху уплате">
-                                    <i class="bi bi-clipboard"></i>
-                                </button>
-                            </span>
-                        </div>
-                        <div style="margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center;">
+                        <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center;">
                             <input type="number" id="podrska_mobile_iznos_input" class="form-control form-control-sm"
                                 min="1" step="1" placeholder="Износ (РСД)"
                                 style="width: 115px; font-size: 0.8rem; padding: 3px 8px; height: auto;">
@@ -748,11 +714,54 @@
                         </div>
                         <div style="font-size: 0.76rem; color: #666; margin-top: 5px; text-align: left;">
                             Савет: У м-банкинг апликацији изаберите <em>IPS Скенирај &rarr; Учитај из галерије</em> и
-                            изаберите преузету слику, или копирајте број рачуна.
+                            изаберите преузету слику, или прикажите податке за ручни унос.
                         </div>
-                        <span id="podrska_prikazi_qr_btn" class="podrska-toggle-link">
-                            Прикажи QR код
-                        </span>
+
+                        <div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+                            <span id="podrska_mobile_prikazi_detalje_btn" class="podrska-toggle-link" style="margin-top: 0;">
+                                Прикажи податке за ручну уплату
+                            </span>
+                            <span id="podrska_prikazi_qr_btn" class="podrska-toggle-link" style="margin-top: 0;">
+                                Прикажи QR код
+                            </span>
+                        </div>
+
+                        <div id="podrska_mobile_detalji" style="display: none; margin-top: 8px; padding-top: 6px; border-top: 1px solid #dee2e6;">
+                            <div class="podrska-podaci-red">
+                                <span class="podrska-podaci-oznaka">Прималац:</span>
+                                <span class="podrska-podaci-vrednost">
+                                    <span id="podrska_primalac_tekst"></span>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
+                                        id="podrska_kopiraj_primalac" title="Копирај примаоца">
+                                        <i class="bi bi-clipboard"></i>
+                                    </button>
+                                </span>
+                            </div>
+                            <div class="podrska-podaci-red">
+                                <span class="podrska-podaci-oznaka">Број рачуна:</span>
+                                <span class="podrska-podaci-vrednost">
+                                    <span id="podrska_racun_tekst"></span>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
+                                        id="podrska_kopiraj_racun" title="Копирај број рачуна">
+                                        <i class="bi bi-clipboard"></i> Копирај
+                                    </button>
+                                </span>
+                            </div>
+                            <div class="podrska-podaci-red">
+                                <span class="podrska-podaci-oznaka">Шифра плаћања:</span>
+                                <span class="podrska-podaci-vrednost" id="podrska_sifra_tekst"></span>
+                            </div>
+                            <div class="podrska-podaci-red">
+                                <span class="podrska-podaci-oznaka">Сврха уплате:</span>
+                                <span class="podrska-podaci-vrednost">
+                                    <span id="podrska_svrha_tekst"></span>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
+                                        id="podrska_kopiraj_svrhu" title="Копирај сврху уплате">
+                                        <i class="bi bi-clipboard"></i>
+                                    </button>
+                                </span>
+                            </div>
+                        </div>
                     </div>
 
                     <div id="podrska_svrha_auto_napomena" class="podrska-svrha-napomena" style="display: none;"></div>

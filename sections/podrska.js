@@ -1,9 +1,9 @@
 // Podrska (Support) section functionality
 
 var PODRSKA_CONFIG = {
-    // Подаци за НБС IPS QR код и уплатницу
-    primalac: 'Божур Вујичић',
-    primalacLatinica: 'Bozur Vujicic',             // За IPS QR код (латиница без квачица)
+    // Подаци за НБС IPS QR код и уплатницу (име примаоца се декодира тек при приказу/плаћању)
+    primalacKod: [1041, 1086, 1078, 1091, 1088, 32, 1042, 1091, 1112, 1080, 1095, 1080, 1115],
+    primalacLatinicaKod: [66, 111, 122, 117, 114, 32, 86, 117, 106, 105, 99, 105, 99],
     racunPrikaz: '265-0000007648006-78',           // Динарски текући рачун (18 цифара за IPS се аутоматски генерише)
     sifraPlacanja: '289',
     svrhaPrikaz: 'подршка за развој карта.срб',    // Приказ на екрану
@@ -12,13 +12,20 @@ var PODRSKA_CONFIG = {
     // Подаци за уплате из иностранства
     inostranstvo: {
         kofiUrl: 'https://ko-fi.com/kartasrb',
-        primalac: 'Bozur Vujicic',
         iban: 'RS35265050000013318032',
         swift: 'RZBSRSBG',
         banka: 'Raiffeisen banka a.d. Beograd',
         svrha: 'podrska za razvoj karta.srb'
     }
 };
+
+function dobijPrimaocaPrikaz() {
+    return String.fromCharCode.apply(null, PODRSKA_CONFIG.primalacKod);
+}
+
+function dobijPrimaocaLatinica() {
+    return String.fromCharCode.apply(null, PODRSKA_CONFIG.primalacLatinicaKod);
+}
 
 var podrskaTrenutniQrDataUrl = '';
 var podrskaKorisnikOznaka = '';
@@ -93,7 +100,7 @@ function kreirajIpsQrString(iznosRsd) {
         'V:01',
         'C:1',
         'R:' + formatirajIpsRacun(PODRSKA_CONFIG.racunPrikaz),
-        'N:' + (PODRSKA_CONFIG.primalacLatinica || PODRSKA_CONFIG.primalac)
+        'N:' + dobijPrimaocaLatinica()
     ];
 
     var num = parseFloat(iznosRsd);
@@ -114,8 +121,10 @@ function generisiIpsQr(iznosRsd) {
 
     var num = parseFloat(iznosRsd);
     var imaIznos = !isNaN(num) && num > 0;
-    // За замућени преглед користимо примерак износа како би позадински QR изгледао реално, али га не шаљемо за преузимање
-    var ipsTekst = kreirajIpsQrString(imaIznos ? num : 1000);
+    // За замућени преглед користимо неутралан примерак (без личних података) док корисник не унесе износ
+    var ipsTekst = imaIznos
+        ? kreirajIpsQrString(num)
+        : 'K:PR|V:01|C:1|R:000000000000000000|N:karta.srb|I:RSD1000,00|SF:289|S:podrska';
 
     if (typeof window.qrcode !== 'function') {
         kontejner.innerHTML = '<div style="font-size: 0.8rem; color: #666; padding: 12px;">QR библиотека се учитава...</div>';
@@ -195,19 +204,23 @@ function fallbackKopiranje(tekst, callback) {
     document.body.removeChild(textarea);
 }
 
-function pripremiPlacanje() {
+function popuniDomacePodatke() {
     var primalacEl = document.getElementById('podrska_primalac_tekst');
     var racunEl = document.getElementById('podrska_racun_tekst');
     var sifraEl = document.getElementById('podrska_sifra_tekst');
     var svrhaEl = document.getElementById('podrska_svrha_tekst');
 
-    if (primalacEl) primalacEl.textContent = PODRSKA_CONFIG.primalac;
+    if (primalacEl) primalacEl.textContent = dobijPrimaocaPrikaz();
     if (racunEl) racunEl.textContent = PODRSKA_CONFIG.racunPrikaz;
     if (sifraEl) sifraEl.textContent = PODRSKA_CONFIG.sifraPlacanja;
     if (svrhaEl) svrhaEl.textContent = dobijAktivnuSvrhuPrikaz();
+}
 
+function pripremiPlacanje() {
     var desktopDiv = document.getElementById('podrska_desktop_qr');
     var mobileDiv = document.getElementById('podrska_mobile_placanje');
+    var mobileDetalji = document.getElementById('podrska_mobile_detalji');
+    var mobileDetaljiBtn = document.getElementById('podrska_mobile_prikazi_detalje_btn');
 
     if (desktopDiv && mobileDiv) {
         if (isMobileDevice()) {
@@ -217,6 +230,19 @@ function pripremiPlacanje() {
             desktopDiv.style.display = 'flex';
             mobileDiv.style.display = 'none';
         }
+    }
+
+    if (mobileDetaljiBtn && mobileDetalji) {
+        mobileDetaljiBtn.onclick = function () {
+            var jeOtvoren = mobileDetalji.style.display !== 'none';
+            if (!jeOtvoren) {
+                popuniDomacePodatke();
+            }
+            mobileDetalji.style.display = jeOtvoren ? 'none' : 'block';
+            mobileDetaljiBtn.textContent = jeOtvoren
+                ? 'Прикажи податке за ручну уплату'
+                : 'Сакриј податке за ручну уплату';
+        };
     }
 
     generisiIpsQr('');
@@ -265,9 +291,16 @@ function pripremiPlacanje() {
     var prikaziPodatkeBtn = document.getElementById('podrska_prikazi_podatke_btn');
     if (prikaziPodatkeBtn) {
         prikaziPodatkeBtn.onclick = function () {
+            popuniDomacePodatke();
             if (desktopDiv && mobileDiv) {
                 desktopDiv.style.display = 'none';
                 mobileDiv.style.display = 'block';
+            }
+            if (mobileDetalji) {
+                mobileDetalji.style.display = 'block';
+            }
+            if (mobileDetaljiBtn) {
+                mobileDetaljiBtn.textContent = 'Сакриј податке за ручну уплату';
             }
         };
     }
@@ -285,7 +318,7 @@ function pripremiPlacanje() {
     var kopirajPrimalacBtn = document.getElementById('podrska_kopiraj_primalac');
     if (kopirajPrimalacBtn) {
         kopirajPrimalacBtn.onclick = function () {
-            kopirajUTekst(PODRSKA_CONFIG.primalacLatinica, kopirajPrimalacBtn);
+            kopirajUTekst(dobijPrimaocaLatinica(), kopirajPrimalacBtn);
         };
     }
 
@@ -369,11 +402,37 @@ function pripremiTaboveIInostranstvo() {
         }
     }
 
+    function popuniInoPodatke() {
+        var inoPrimalac = document.getElementById('podrska_ino_primalac');
+        var inoIban = document.getElementById('podrska_ino_iban');
+        var inoSwift = document.getElementById('podrska_ino_swift');
+        var inoBanka = document.getElementById('podrska_ino_banka');
+        var inoBankaRed = document.getElementById('podrska_ino_banka_red');
+        var inoSvrha = document.getElementById('podrska_ino_svrha');
+
+        if (inoPrimalac) inoPrimalac.textContent = dobijPrimaocaLatinica();
+        if (inoIban) inoIban.textContent = ino.iban || '';
+        if (inoSwift) inoSwift.textContent = ino.swift || '';
+        if (inoSvrha) inoSvrha.textContent = ino.svrha || '';
+
+        if (inoBanka && inoBankaRed) {
+            if (ino.banka && ino.banka.trim() !== '') {
+                inoBanka.textContent = ino.banka;
+                inoBankaRed.style.display = 'flex';
+            } else {
+                inoBankaRed.style.display = 'none';
+            }
+        }
+    }
+
     var prikaziSwiftBtn = document.getElementById('podrska_prikazi_swift_btn');
     var swiftBlok = document.getElementById('podrska_ino_swift_blok');
     if (prikaziSwiftBtn && swiftBlok) {
         prikaziSwiftBtn.onclick = function () {
             var jeOtvoren = swiftBlok.style.display !== 'none';
+            if (!jeOtvoren) {
+                popuniInoPodatke();
+            }
             swiftBlok.style.display = jeOtvoren ? 'none' : 'block';
             prikaziSwiftBtn.textContent = jeOtvoren
                 ? 'Непосредан банковни трансфер (IBAN / SWIFT) — преко 400 €'
@@ -381,31 +440,10 @@ function pripremiTaboveIInostranstvo() {
         };
     }
 
-    var inoPrimalac = document.getElementById('podrska_ino_primalac');
-    var inoIban = document.getElementById('podrska_ino_iban');
-    var inoSwift = document.getElementById('podrska_ino_swift');
-    var inoBanka = document.getElementById('podrska_ino_banka');
-    var inoBankaRed = document.getElementById('podrska_ino_banka_red');
-    var inoSvrha = document.getElementById('podrska_ino_svrha');
-
-    if (inoPrimalac) inoPrimalac.textContent = ino.primalac || '';
-    if (inoIban) inoIban.textContent = ino.iban || '';
-    if (inoSwift) inoSwift.textContent = ino.swift || '';
-    if (inoSvrha) inoSvrha.textContent = ino.svrha || '';
-
-    if (inoBanka && inoBankaRed) {
-        if (ino.banka && ino.banka.trim() !== '') {
-            inoBanka.textContent = ino.banka;
-            inoBankaRed.style.display = 'flex';
-        } else {
-            inoBankaRed.style.display = 'none';
-        }
-    }
-
     var btnInoPrimalac = document.getElementById('podrska_kopiraj_ino_primalac');
     if (btnInoPrimalac) {
         btnInoPrimalac.onclick = function () {
-            kopirajUTekst(ino.primalac || '', btnInoPrimalac);
+            kopirajUTekst(dobijPrimaocaLatinica(), btnInoPrimalac);
         };
     }
 
