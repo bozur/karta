@@ -542,8 +542,27 @@ function postaviMrezeStatus(poruka, jeGreska) {
 function ucitajSvgKaoSliku(svgEl) {
     return new Promise(function (resolve) {
         try {
+            // Clone SVG and strip Leaflet's CSS transform (translate3d) because
+            // snimiKartuKaoCanvas already positions the image using getBoundingClientRect().
+            // Keeping style="transform: translate3d(...)" inside the serialized SVG causes
+            // a double offset whenever the map has been panned/centered.
+            var clone = svgEl.cloneNode(true);
+            clone.style.transform = '';
+            clone.style.webkitTransform = '';
+            clone.style.left = '';
+            clone.style.top = '';
+            clone.style.position = '';
+
+            var rect = svgEl.getBoundingClientRect();
+            if (!clone.getAttribute('width') && rect.width > 0) {
+                clone.setAttribute('width', String(Math.round(rect.width)));
+            }
+            if (!clone.getAttribute('height') && rect.height > 0) {
+                clone.setAttribute('height', String(Math.round(rect.height)));
+            }
+
             var serializer = new XMLSerializer();
-            var svgStr = serializer.serializeToString(svgEl);
+            var svgStr = serializer.serializeToString(clone);
             if (svgStr.indexOf('xmlns=') === -1) {
                 svgStr = svgStr.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"');
             }
