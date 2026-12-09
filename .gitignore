@@ -34,3 +34,6 @@ scraper/danska/
 scraper/francuska/
 scraper/turska/
 uploads/
+
+# Reference slike za generisanje avatara (ne idu na produkciju)
+priprema/reference avatari/

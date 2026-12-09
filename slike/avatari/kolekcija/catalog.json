@@ -36,6 +36,7 @@
     { "id": "kovac", "naziv": "Ковач", "kategorija": "zanimanja", "opis": "Народни ковач са чекићем и кожном кецељом", "url": "/slike/avatari/kolekcija/kovac.png" },
     { "id": "vezilja", "naziv": "Везиља", "kategorija": "zanimanja", "opis": "Народна везиља са венцем божура и жита", "url": "/slike/avatari/kolekcija/vezilja.png" },
     { "id": "kartograf", "naziv": "Картограф", "kategorija": "zanimanja", "opis": "Стари картограф и путописац са компасом", "url": "/slike/avatari/kolekcija/kartograf.png" },
+    { "id": "kapa_sajkaca", "naziv": "Шајкача са кокардом", "kategorija": "kape", "opis": "Српска шајкача са краљевском кокардом и храстовим венцем", "url": "/slike/avatari/kolekcija/kapa_sajkaca.png" },
     { "id": "zastava_nemanjici", "naziv": "Застава Немањића", "kategorija": "zastave", "opis": "Средњовековна застава са црвеним двоглавим орлом", "url": "/slike/avatari/kolekcija/zastava_nemanjici.png" },
     { "id": "buzdovan", "naziv": "Буздован", "kategorija": "oruzje", "opis": "Епски шестоперац — средњовековни буздован", "url": "/slike/avatari/kolekcija/buzdovan.png" },
     { "id": "stit_mac", "naziv": "Штит и мач", "kategorija": "oruzje", "opis": "Средњовековни српски штит и витешки мач", "url": "/slike/avatari/kolekcija/stit_mac.png" },
