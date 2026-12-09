@@ -387,6 +387,8 @@ function renderPresetAvatars(data) {
                 .attr('alt', item.naziv)
                 .attr('title', item.unlocked ? `${item.naziv} — ${item.opis}` : `${item.naziv} (закључано — кликните за детаље)`)
                 .attr('data-url', item.url)
+                .attr('loading', 'lazy')
+                .attr('decoding', 'async')
                 .addClass('avatar-option');
 
             if (effectiveRing === 'gold') {

@@ -3518,8 +3518,9 @@ app.put('/api/user/update', async (req, res) => {
         }
 
         if (slika_url !== null && slika_url !== undefined) {
-            const trimmedSlika = String(slika_url || '').trim();
+            let trimmedSlika = String(slika_url || '').trim();
             if (trimmedSlika.startsWith('/slike/avatari/kolekcija/')) {
+                trimmedSlika = trimmedSlika.replace(/\.png$/i, '.webp');
                 const catalog = loadAvatarCollectionCatalog();
                 const validItem = catalog.avatars.find(a => a.url === trimmedSlika);
                 if (!validItem) {
@@ -7550,6 +7551,18 @@ app.get('/api/avatars', async (req, res) => {
         res.json({ avatars: basicAvatars, collection: [], userProgress: { loggedIn: false, unlockedTier: 0 } });
     }
 });
+
+// Serve avatar collection with 7-day cache + seamless .png -> .webp fallback for existing user profiles
+app.use('/slike/avatari/kolekcija', (req, res, next) => {
+    if (req.path.endsWith('.png')) {
+        const webpPath = path.join(__dirname, 'slike', 'avatari', 'kolekcija', req.path.replace(/\.png$/i, '.webp'));
+        if (fs.existsSync(webpPath)) {
+            res.set('Cache-Control', 'public, max-age=604800');
+            return res.sendFile(webpPath);
+        }
+    }
+    next();
+}, express.static(path.join(__dirname, 'slike', 'avatari', 'kolekcija'), { maxAge: '7d' }));
 
 // Serve uploaded/custom theme icons from persistent uploads/ikone first (falls back to static ikone/)
 app.use('/ikone', express.static(path.join(__dirname, 'uploads', 'ikone'), { maxAge: 0 }));
