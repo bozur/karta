@@ -2322,6 +2322,30 @@ function startPlaybackTimer() {
     }, delayMs);
 }
 
+function clampBorderTimeRange(minTime, maxTime, searchData) {
+    if (minTime === null || maxTime === null || !searchData) {
+        return { minTime, maxTime };
+    }
+    let clampedMin = minTime;
+    let clampedMax = maxTime;
+    if (searchData.od) {
+        const odTs = parsePlaybackTimestamp(searchData.od);
+        if (odTs !== null && odTs > clampedMin) {
+            clampedMin = odTs;
+        }
+    }
+    if (searchData.do) {
+        const doTs = parsePlaybackTimestamp(searchData.do);
+        if (doTs !== null && doTs < clampedMax) {
+            clampedMax = doTs;
+        }
+    }
+    if (clampedMin > clampedMax) {
+        return { minTime, maxTime };
+    }
+    return { minTime: clampedMin, maxTime: clampedMax };
+}
+
 function calculatePlaybackRange() {
     if (!window.temeState || !window.temeState.searchResults || !window.temeState.searchResults.features) {
         // No search results - show empty state labels
@@ -2367,6 +2391,13 @@ function calculatePlaybackRange() {
     });
 
     if (minTime !== null && maxTime !== null) {
+        const activeTabelaId = window.temeState && window.temeState.searchData ? window.temeState.searchData.tabela : null;
+        if (typeof window.isBorderTheme === 'function' && window.isBorderTheme(activeTabelaId)) {
+            const clamped = clampBorderTimeRange(minTime, maxTime, window.temeState.searchData);
+            minTime = clamped.minTime;
+            maxTime = clamped.maxTime;
+        }
+
         // We have valid time data - show controls
         $('#playback_alert_row').hide();
         $('#playback_controls_container').show();
@@ -2757,6 +2788,12 @@ function initBorderTimelinePreview(sortedData, searchData) {
             if (maxTime === null || v1 > maxTime) maxTime = v1;
         }
     });
+
+    if (minTime !== null && maxTime !== null) {
+        const clamped = clampBorderTimeRange(minTime, maxTime, searchData);
+        minTime = clamped.minTime;
+        maxTime = clamped.maxTime;
+    }
 
     // Fallback if no valid time range exists
     if (minTime === null || maxTime === null || minTime >= maxTime) {
