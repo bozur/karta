@@ -23,7 +23,10 @@ const modules = [
     require('./bitke_deo12_ww2'),
     require('./bitke_deo13_antika_srednji_krajina'),
     require('./bitke_deo14_19vek_balkanski_ww1'),
-    require('./bitke_deo15_ww2')
+    require('./bitke_deo15_ww2'),
+    require('./bitke_deo16_starije_ustanci'),
+    require('./bitke_deo17_balkanski_ww1'),
+    require('./bitke_deo18_ww2')
 ];
 
 const VALID_RAZRED = new Set(['победа', 'пораз', 'неодлучено']);
