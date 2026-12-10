@@ -1,0 +1,5717 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Ресавска пећина (Србија) – једна од најстаријих и најпознатијих уређених пећина у Србији, стара око 80 милиона година, дужине 4,5 km.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ресавска_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6294,
+          44.0725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Стопића пећина (Златибор, Србија) – речна пећина позната по импресивним бигреним кадама и подземном водопаду Извор живота.",
+        "izvor": "https://sr.wikipedia.org/wiki/Стопића_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8539,
+          43.7022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Потпећка пећина (Ужице, Србија) – позната по највећем пећинском улазу на Балкану у облику потковице, висине око 50 метара.",
+        "izvor": "https://sr.wikipedia.org/wiki/Потпећка_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9333,
+          43.7953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Церемошња (Кучево, Србија) – пећина на обронцима Хомољских планина са монументалном двораном Арена и богатим пећинским накитом.",
+        "izvor": "https://sr.wikipedia.org/wiki/Церемошња_(пећина)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6461,
+          44.405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Рајкова пећина (Мајданпек, Србија) – проточна пећина дужине преко 2,3 km са белим кристалима калцита и Јежевом двораном.",
+        "izvor": "https://sr.wikipedia.org/wiki/Рајкова_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2753,
+          44.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Рисовача (Аранђеловац, Србија) – палеолитско налазиште и уређена пећина у подножју Венчаца са остацима праисторијске фауне.",
+        "izvor": "https://sr.wikipedia.org/wiki/Рисовача"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5736,
+          44.3183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Лазарева (Злотска) пећина (Бор, Србија) – најдужа истражена пећина у Србији (преко 16 km канала), станиште бројних колонија слепих мишева.",
+        "izvor": "https://sr.wikipedia.org/wiki/Лазарева_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9617,
+          44.0314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Равништарка (Кучево, Србија) – речна пећина на Хомољу позната по великој дворани Црни дворац и пећинском потоку Понорац.",
+        "izvor": "https://sr.wikipedia.org/wiki/Равништарка"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7414,
+          44.4269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Мермерна (Гадимска) пећина (Липљан, Србија) – ретка пећина формирана у карстификованом мермеру са богатим арагонитским кристалима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Мермерна_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1194,
+          42.4783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Липска пећина (Цетиње, Црна Гора) – прва валоризована пећина у Црној Гори са преко 2,5 km ходника и спектакуларним дворанама.",
+        "izvor": "https://sr.wikipedia.org/wiki/Липска_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.8878,
+          42.3683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Ђаловића пећина (Бијело Поље, Црна Гора) – једна од најлепших и најдужих пећина на Балкану (преко 17 km) са бројним подземним језерима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ђаловића_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9142,
+          43.0636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Пећина Вјетреница (Попово поље, БиХ) – највећа и најпознатија пећина у БиХ, УНЕСКО баштина и светски центар подземног биодиверзитета.",
+        "izvor": "https://sr.wikipedia.org/wiki/Вјетреница"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9839,
+          42.8458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Пећина Орловача (Пале, БиХ) – уређена пећина на Романији позната по фосилним остацима пећинског медведа старим 16.000 година.",
+        "izvor": "https://sr.wikipedia.org/wiki/Орловача_(пећина)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.5836,
+          43.8806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Бијамбаре (Илијаш, БиХ) – комплекс крашких пећина у заштићеном пејзажу са импресивном Музичком двораном.",
+        "izvor": "https://sr.wikipedia.org/wiki/Бијамбаре"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4975,
+          44.0875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Постојнска јама (Словенија) – једна од највећих и најпосећенијих крашких пећина света (24 km), са подземном железницом и човечијом рибицом.",
+        "izvor": "https://sr.wikipedia.org/wiki/Постојнска_јама"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2039,
+          45.7831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Шкоцјанске јаме (Словенија) – УНЕСКО светска баштина са једним од највећих подземних речних кањона на свету (река Река).",
+        "izvor": "https://sr.wikipedia.org/wiki/Шкоцјанске_јаме"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.9894,
+          45.6631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Церовачке пећине (Грачац, Хрватска) – највећи спелеолошки комплекс у Хрватској са три пећине на јужном Велебиту.",
+        "izvor": "https://sr.wikipedia.org/wiki/Церовачке_пећине"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8628,
+          44.2747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Модра шпиља (Бишево, Хрватска) – чувена морска пећина на Јадрану у којој сунчева светлост кроз подводни отвор боји воду у интензивно плаво.",
+        "izvor": "https://sr.wikipedia.org/wiki/Модра_шпиља"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0222,
+          42.9806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Лукина јама (Северни Велебит, Хрватска) – најдубља јама у Динаридима (1.431 m), једна од најдубљих вертикалних јама на свету.",
+        "izvor": "https://sr.wikipedia.org/wiki/Лукина_јама"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0258,
+          44.7664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Деветашка пећина (Ловеч, Бугарска) – огромна крашка пећина са седам великих природних отвора на таваници кроз које продире дневна светлост.",
+        "izvor": "https://en.wikipedia.org/wiki/Devetashka_Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.8856,
+          43.2333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Пећина Магура (Видин, Бугарска) – чувена по праисторијским цртежима из неолита и бронзаног доба, као и огромним пећинским дворанама.",
+        "izvor": "https://sr.wikipedia.org/wiki/Магура_(пећина)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.5964,
+          43.7272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Ђавоље грло (Родопи, Бугарска) – понорска пећина у Триградској клисури са једним од највиших подземних водопада у Европи (42 m).",
+        "izvor": "https://en.wikipedia.org/wiki/Devil%27s_Throat_Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3794,
+          41.6156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Пећине Дирос (Пелопонез, Грчка) – спектакуларна морска крашка пећина кроз коју се пролази чамцима кроз подземне водене канале.",
+        "izvor": "https://en.wikipedia.org/wiki/Diros_Caves"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3853,
+          36.6383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Пећина Петралона (Халкидики, Грчка) – позната по богатом накиту и фосилном налазу праисторијске лобање архаичног човека.",
+        "izvor": "https://sr.wikipedia.org/wiki/Пећина_Петралона"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1642,
+          40.3694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Пећина Пешна (Македонски Брод, С. Македонија) – пећина са огромним улазним сводом и крашким врелом које избија након обилних киша.",
+        "izvor": "https://sr.wikipedia.org/wiki/Пешна"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2278,
+          41.5194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Ледена пећина Скаришоара (Апусени, Румунија) – садржи један од највећих подземних ледника на свету, стар преко 3.500 година.",
+        "izvor": "https://en.wikipedia.org/wiki/Sc%C4%83ri%C8%99oara_Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8167,
+          46.5489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Водопад Тупавица (Стара планина, Србија) – један од најлепших водопада Србије, висине око 15 m, преко црвених пешчарских стена код Дојкинаца.",
+        "izvor": "https://sr.wikipedia.org/wiki/Тупавица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7792,
+          43.2572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Велики Бук / Лисине (Деспотовац, Србија) – бигрени водопад висине преко 20 m у подножју Бељанице, споменик природе.",
+        "izvor": "https://sr.wikipedia.org/wiki/Велики_Бук"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6378,
+          44.1008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Гостиљски водопад (Златибор, Србија) – атрактивни водопад висине 20 m са низом мањих слапова и бигрених каскада до реке Катушнице.",
+        "izvor": "https://sr.wikipedia.org/wiki/Гостиљски_водопад"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8392,
+          43.6556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Водопад Прскало (Кучајске планине, Србија) – необична бигрена купа висока 15 m са које се у танком млазу слива вода усред густе шуме.",
+        "izvor": "https://sr.wikipedia.org/wiki/Прскало"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6714,
+          43.9631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Водопад Калуђерски скокови (Стара планина, Србија) – највиши каскадни водопад у Србији (232 m), испод самог врха Миџор.",
+        "izvor": "https://sr.wikipedia.org/wiki/Калуђерски_скокови"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7433,
+          43.3094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Водопад Бигар (Стара планина, Србија) – бигрени водопад висине 35 m са малим бигреним језерцима изнад њега, поред пута Пирот–Књажевац.",
+        "izvor": "https://sr.wikipedia.org/wiki/Бигар_(водопад)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7072,
+          43.31
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Водопад Рипаљка (Сокобања, Србија) – први заштићени споменик природе у Србији (1948), периодични водопад на реци Градашници на Озрену.",
+        "izvor": "https://sr.wikipedia.org/wiki/Рипаљка"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8639,
+          43.6431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Слапови Сопотнице (Пријепоље, Србија) – комплекс бигрених водопада и извора на падинама Јадовника, висине до 25 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Сопотница_(Пријепоље)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8058,
+          43.2553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Водопад Јеловарник (Копаоник, Србија) – тростепени водопад висине 71 m у густој буково-смрчевој шуми Националног парка Копаоник.",
+        "izvor": "https://sr.wikipedia.org/wiki/Јеловарник"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6978,
+          43.3039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Водопад Кравица (Љубушки, БиХ) – импозантни бигрени амфитеатар на реци Требижат, широк преко 120 m и висок око 25 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Кравица_(водопад)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6083,
+          43.1561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Штрбачки бук (Национални парк Уна, БиХ) – највиши и најспектакуларнији водопад на реци Уни (24,5 m), на граници БиХ и Хрватске.",
+        "izvor": "https://sr.wikipedia.org/wiki/Штрбачки_бук"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0069,
+          44.6564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Пливски водопад (Јајце, БиХ) – јединствен водопад висине 21 m у самом центру града, где се река Плива обрушава у Врбас.",
+        "izvor": "https://sr.wikipedia.org/wiki/Водопад_у_Јајцу"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.27,
+          44.3378
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Водопад Скакавац (Перућица, БиХ) – водопад висине 75 m усред прашуме Перућица у Националном парку Сутјеска.",
+        "izvor": "https://sr.wikipedia.org/wiki/Скакавац_(Перућица)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.7031,
+          43.3144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Водопад Скакавац (Сарајево, БиХ) – споменик природе висине 98 m, један од највиших сталних водопада у Босни и Херцеговини.",
+        "izvor": "https://sr.wikipedia.org/wiki/Скакавац_(Сарајево)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4494,
+          43.9492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Мартин Брод – Миланчев бук (Уна, БиХ) – највећи комплекс бигрених слапова на Уни, дуг око 800 m са укупним падом од 54 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Мартин_Брод"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1406,
+          44.4872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Водопад Нијагара на Цијевни (Подгорица, Црна Гора) – живописни слапови на реци Цијевни на ободу Зетске равнице.",
+        "izvor": "https://sr.wikipedia.org/wiki/Цијевна"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3164,
+          42.3822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Велики слап (Плитвичка језера, Хрватска) – највиши водопад у Хрватској (78 m), на ушћу потока Плитвица у Корану.",
+        "izvor": "https://sr.wikipedia.org/wiki/Плитвичка_језера"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6111,
+          44.9019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Скрадински бук (Национални парк Крка, Хрватска) – највећа бигрена баријера у Европи са 17 степеница и укупним падом од 45,7 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Скрадински_бук"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9639,
+          43.8056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Слап Савица (Бохињ, Словенија) – чувени двокраки крашки водопад висине 78 m у Триглавском националном парку, извориште Саве Бохињке.",
+        "izvor": "https://sr.wikipedia.org/wiki/Савица_(водопад)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8025,
+          46.2906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Слап Бока (Бовец, Словенија) – најмоћнији водопад у Словенији, висине 106 m и ширине 18 m, који избија директно из крашке стене Канина.",
+        "izvor": "https://en.wikipedia.org/wiki/Boka_Waterfall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.505,
+          46.3189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Смоларски водопад (Беласица, С. Македонија) – највиши стални водопад у Северној Македонији (39,5 m), уређен дрвеним стазама.",
+        "izvor": "https://sr.wikipedia.org/wiki/Смоларски_водопад"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8453,
+          41.3672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Корапски водопад / Пројфел (Кораб, С. Македонија) – највиши водопад на Балкану у пролеће (преко 130 m), на планини Кораб.",
+        "izvor": "https://sr.wikipedia.org/wiki/Корапски_водопад"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5778,
+          41.7667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Рајско прскало (Стара планина, Бугарска) – највиши стални водопад на Балканском полуострву (124,5 m), испод врха Ботев.",
+        "izvor": "https://sr.wikipedia.org/wiki/Рајско_прскало"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9225,
+          42.7056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Крушунски водопади (Ловеч, Бугарска) – највећи бигрени каскадни комплекс у Бугарској са тиркизним базенима и уређеним мостићима.",
+        "izvor": "https://en.wikipedia.org/wiki/Krushuna_Waterfalls"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.0339,
+          43.2456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Водопади Едесе / Каранос (Грчка) – највећи водопад у Грчкој (70 m), усред парка у граду Едеса (Воден).",
+        "izvor": "https://sr.wikipedia.org/wiki/Едеса"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.0542,
+          40.8028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Водопад Бигар (Караш-Северин, Румунија) – чувени бигрени водопад у Националном парку Кеиле Нереј–Беушница, на 45. паралели.",
+        "izvor": "https://en.wikipedia.org/wiki/Big%C4%83r_Waterfall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9589,
+          45.0033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Кањон реке Таре (Црна Гора) – најдубљи кањон у Европи (до 1.333 m) и други у свету, део НП Дурмитор и УНЕСКО баштине.",
+        "izvor": "https://sr.wikipedia.org/wiki/Кањон_Таре"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.295,
+          43.1506
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Кањон Увца (Србија) – специјални резерват природе чувен по укљештеним меандрима и највећој колонији белоглавог супа на Балкану.",
+        "izvor": "https://sr.wikipedia.org/wiki/Увац"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9564,
+          43.3561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Ђердапска клисура (Србија / Румунија) – највећа пробојница и најдужа клисура у Европи (око 100 km), са Казанским теснацом Дунава.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ђердапска_клисура"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.275,
+          44.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Овчарско-кабларска клисура (Србија) – живописна клисура Западне Мораве са израженим меандрима и десет средњовековних манастира.",
+        "izvor": "https://sr.wikipedia.org/wiki/Овчарско-кабларска_клисура"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2008,
+          43.9039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Сићевачка клисура (Ниш, Србија) – пробојница Нишаве дуга 17 km са стрмим кречњачким литицама и ретком реликтном флором (Наталијина рамонда).",
+        "izvor": "https://sr.wikipedia.org/wiki/Сићевачка_клисура"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1044,
+          43.3372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Лазарев кањон (Бор, Србија) – најдубљи и најнепроходнији кањон источне Србије (дубина до 500 m, ширина на местима мања од 4 m).",
+        "izvor": "https://sr.wikipedia.org/wiki/Лазарев_кањон"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9575,
+          44.0272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Јелашничка клисура (Нишка Бања, Србија) – специјални резерват природе са природним каменим прозорцем, водопадом Рипаљка и алпинистичким смеровима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Јелашничка_клисура"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.0706,
+          43.2856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Кањон реке Јерме (Пирот / Димитровград, Србија) – спектакуларна клисура са теснацима Одоровско и Влашко ждрело.",
+        "izvor": "https://sr.wikipedia.org/wiki/Кањон_Јерме"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6331,
+          42.9875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Руговска клисура (Пећ, Србија) – импозантан кањон Пећке Бистрице на Проклетијама, дуг 25 km и дубок до 1.000 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Руговска_клисура"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1753,
+          42.6625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Кањон Мораче / Платије (Црна Гора) – драматични кањон са готово вертикалним литицама дубоким до 1.000 m кроз који пролази магистрални пут.",
+        "izvor": "https://sr.wikipedia.org/wiki/Кањон_Мораче"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3653,
+          42.6636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Кањон Невидио (Шавник, Црна Гора) – последњи освојени кањон у Европи (1965), узак на местима свега пола метра, на реци Комарници.",
+        "izvor": "https://sr.wikipedia.org/wiki/Невидио"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0481,
+          42.9869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Кањон Неретве (Јабланица–Мостар, БиХ) – импресивни кречњачки кањон смарагдне реке Неретве између Чврснице и Прења.",
+        "izvor": "https://sr.wikipedia.org/wiki/Неретва"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.7819,
+          43.5625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Тјентиште / клисура Сутјеске (БиХ) – дубока клисура између планина Зеленгора, Маглић и Волујак у НП Сутјеска.",
+        "izvor": "https://sr.wikipedia.org/wiki/Сутјеска"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6989,
+          43.3469
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Кањон Цетине (Омиш, Хрватска) – дубока крашка клисура урезана у кречњачки масив Омишке Динаре непосредно пред ушће у Јадран.",
+        "izvor": "https://sr.wikipedia.org/wiki/Цетина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7167,
+          43.4461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Велика Пакленица (Велебит, Хрватска) – монументални кањон дуг 14 km са литицама високим до 400 m, најпознатије пењалиште у Хрватској.",
+        "izvor": "https://sr.wikipedia.org/wiki/Пакленица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4689,
+          44.3164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Клисура Винтгар (Блед, Словенија) – сликовита клисура реке Радовне дуга 1,6 km, уређена дрвеним галеријама и мостовима до слапа Шум.",
+        "izvor": "https://sr.wikipedia.org/wiki/Винтгар"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0842,
+          46.3917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Кањон Матка (Скопље, С. Македонија) – импресивни кањон реке Треске са средњовековним манастирима, пећином Врело и ендемичним врстама.",
+        "izvor": "https://sr.wikipedia.org/wiki/Матка_(кањон)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2969,
+          41.9519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Кањон Викос (Загори, Грчка) – уписан у Гинисову књигу рекорда као најдубљи кањон на свету у односу на своју ширину (дубина преко 900 m).",
+        "izvor": "https://sr.wikipedia.org/wiki/Кањон_Викос"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7167,
+          39.9667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Клисура Самарија (Крит, Грчка) – једна од најдужих клисура у Европи (16 km), са чувеним теснацем Гвоздена врата широким свега 3 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Самарија_(клисура)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.9619,
+          35.3081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Кањон Осума (Скрапар, Албанија) – највећи кањон у Албанији, дуг 26 km са зидовима високим до 80 m и бројним слаповима.",
+        "izvor": "https://en.wikipedia.org/wiki/Osum_Canyon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2333,
+          40.4833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Триградска клисура (Родопи, Бугарска) – уска мермерна клисура дуга 7 km са вертикалним стенама високим до 350 m.",
+        "izvor": "https://en.wikipedia.org/wiki/Trigrad_Gorge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3792,
+          41.6131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Клисура Биказ (Источни Карпати, Румунија) – драматичан планински кланац са серпентинама између вертикалних кречњачких литица високих преко 300 m.",
+        "izvor": "https://en.wikipedia.org/wiki/Bicaz_Gorge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8167,
+          46.8117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Крупајско врело (Жагубица, Србија) – еколошка оаза и крашко врело са смарагдним језерцетом и термалним извором у подножју Бељанице.",
+        "izvor": "https://sr.wikipedia.org/wiki/Крупајско_врело"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6094,
+          44.1836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Врело Млаве (Жагубица, Србија) – једно од најдубљих истражених крашких врела у Европи (роњено до 84 m дубине), споменик природе.",
+        "izvor": "https://sr.wikipedia.org/wiki/Врело_Млаве"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7836,
+          44.1917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Река Врело / Година (Перућац, Србија) – једна од најкраћих река у Европи (тачно 365 m), са снажним крашким врелом и водопадом у Дрину.",
+        "izvor": "https://sr.wikipedia.org/wiki/Врело_(река)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.35,
+          43.9675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Гејзир у Сијаринској бањи (Медвеђа, Србија) – јединствен природни термални гејзир у континенталној Европи чији водени стуб достиже 8 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Сијаринска_Бања"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6033,
+          42.7789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Врело Грзе (Параћин, Србија) – снажно крашко врело реке Грзе на Јужном Кучају окружено двама бистрим језерцима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Грза"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1544,
+          43.6539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Врело Буне (Благај, БиХ) – једно од најснажнијих крашких врела у Европи (просечно 43 m³/s), избија испод 200 m високе литице.",
+        "izvor": "https://sr.wikipedia.org/wiki/Врело_Буне"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9036,
+          43.2569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Врело Босне (Илиџа, Сарајево, БиХ) – споменик природе са бројним крашким изворима у подножју Игмана, испресецаним језерцима и дрвеним мостићима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Врело_Босне"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.2694,
+          43.8186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Извори Пливе (Шипово, БиХ) – три снажна крашка врела бистре планинске воде у подножју планине Виторог.",
+        "izvor": "https://sr.wikipedia.org/wiki/Плива"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1103,
+          44.2347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Око Скакавице / Савино око (Гусање, Црна Гора) – кристално плаво крашко врело у долини Ропојане на Проклетијама, дубоко око 8 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Проклетије"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8358,
+          42.5214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Али-пашини извори (Гусиње, Црна Гора) – највеће стално крашко извориште у Црној Гори у подножју Проклетија, са бројним врелима на широком платоу.",
+        "izvor": "https://sr.wikipedia.org/wiki/Али-пашини_извори"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8114,
+          42.5517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Врело Цетине / Главаш (Хрватска) – дубоко тиркизно крашко врело облика „земљиног ока“ у подножју Динаре (истражено преко 115 m дубине).",
+        "izvor": "https://sr.wikipedia.org/wiki/Цетина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4381,
+          43.9767
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Плаво око / Syri i Kaltër (Саранда, Албанија) – спектакуларно крашко врело интензивно плаве боје дубље од 50 m, споменик природе.",
+        "izvor": "https://sr.wikipedia.org/wiki/Плаво_око_(Албанија)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1922,
+          39.9236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Извори Црног Дрима (Свети Наум, С. Македонија) – 45 подводних и обалских крашких извора бистре воде који напајају Охридско језеро.",
+        "izvor": "https://sr.wikipedia.org/wiki/Свети_Наум"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7414,
+          40.9136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Зеленци (Крањска Гора, Словенија) – природни резерват и смарагдно крашко језерце-извориште Саве Долинке са сталним подводним врелима.",
+        "izvor": "https://en.wikipedia.org/wiki/Zelenci"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7364,
+          46.4936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Специјални резерват природе Засавица (Србија) – очувано мочварно и барско подручје у Мачви, станиште дабра, умбре и аутохтоних раса.",
+        "izvor": "https://sr.wikipedia.org/wiki/Засавица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5269,
+          44.9597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Царска бара (Зрењанин, Србија) – чувени орнитолошки резерват и Рамсарско подручје у Банату са преко 240 врста птица.",
+        "izvor": "https://sr.wikipedia.org/wiki/Царска_бара"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4,
+          45.2667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Обедска бара (Срем, Србија) – једно од најстаријих заштићених природних добара на свету (1874), мртваја Саве богата птичјим светом.",
+        "izvor": "https://sr.wikipedia.org/wiki/Обедска_бара"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20,
+          44.7333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Власинско језеро (Србија) – највише и највеће вештачко-тресавско језеро Србије (1.213 m), чувено по плутајућим тресетним острвима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Власинско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3417,
+          42.7031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Црно језеро (Дурмитор, Црна Гора) – највеће и најпознатије глацијално језеро („горско око“) на Дурмитору, у подножју Међеда.",
+        "izvor": "https://sr.wikipedia.org/wiki/Црно_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0906,
+          43.1444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Биоградско језеро (Бјеласица, Црна Гора) – глацијално језеро на 1.094 m надморске висине окружено једном од последњих прашума Европе.",
+        "izvor": "https://sr.wikipedia.org/wiki/Биоградско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6011,
+          42.8978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Скадарско језеро (Црна Гора / Албанија) – највеће језеро на Балканском полуострву, национални парк и станиште кудравог пеликана.",
+        "izvor": "https://sr.wikipedia.org/wiki/Скадарско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3167,
+          42.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Трновачко језеро (Волујак / Маглић, Црна Гора) – глацијално језеро срцоликог облика на 1.517 m висине, окружено амфитеатром стеновитих врхова.",
+        "izvor": "https://sr.wikipedia.org/wiki/Трновачко_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.7258,
+          43.2511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Хутово блато (Чапљина, БиХ) – један од најбогатијих мочварних резервата Европе и кључно зимовалиште птица селица у долини Неретве.",
+        "izvor": "https://sr.wikipedia.org/wiki/Хутово_блато"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.75,
+          43.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Пливска језера (Јајце, БиХ) – Велико и Мало Пливско језеро раздвојена бигреним баријерама са историјским млинчићима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Пливска_језера"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2064,
+          44.3458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Плитвичка језера (Хрватска) – УНЕСКО светска баштина, систем од 16 каскадних тиркизних језера спојених бигреним слаповима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Плитвичка_језера"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6167,
+          44.8806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Копачки рит (Барања, Хрватска) – једно од највећих очуваних плавних мочварних подручја у Европи на ушћу Драве у Дунав.",
+        "izvor": "https://sr.wikipedia.org/wiki/Копачки_рит"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.8,
+          45.6333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Црвено језеро (Имотски, Хрватска) – крашка вртача са вертикалним црвеним литицама дубока преко 500 m, једно од најдубљих крашких језера света.",
+        "izvor": "https://sr.wikipedia.org/wiki/Црвено_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2117,
+          43.4556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Бледско језеро (Словенија) – глацијално-тектонско језеро у Јулијским Алпима са јединим природним острвом у Словенији.",
+        "izvor": "https://sr.wikipedia.org/wiki/Бледско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0939,
+          46.3636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Бохињско језеро (Словенија) – највеће стално природно језеро у Словенији, смештено у срцу Триглавског националног парка.",
+        "izvor": "https://sr.wikipedia.org/wiki/Бохињско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8606,
+          46.2836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Церкнишко језеро (Словенија) – једно од највећих периодичних крашких језера у Европи које се сваке године пуни и повлачи кроз поноре.",
+        "izvor": "https://sr.wikipedia.org/wiki/Церкнишко_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.375,
+          45.7583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Охридско језеро (С. Македонија / Албанија) – једно од најстаријих и најдубљих језера Европе (288 m), УНЕСКО баштина са преко 200 ендемичних врста.",
+        "izvor": "https://sr.wikipedia.org/wiki/Охридско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7333,
+          41.0333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Преспанско језеро (С. Македонија / Грчка / Албанија) – тектонско језеро на 853 m висине, подземно повезано са Охридским језером.",
+        "izvor": "https://sr.wikipedia.org/wiki/Преспанско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0167,
+          40.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Седам рилских језера (Рила, Бугарска) – најпознатија група глацијалних језера у Бугарској, смештена између 2.100 и 2.535 m висине.",
+        "izvor": "https://sr.wikipedia.org/wiki/Седам_рилских_језера"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3189,
+          42.2036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Језеро Сребарна (Силистра, Бугарска) – УНЕСКО резерват биосфере уз Дунав, значајно гнездилиште кудравог пеликана.",
+        "izvor": "https://sr.wikipedia.org/wiki/Сребарна"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0667,
+          44.1167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Делта Дунава (Румунија) – најочуванија речна делта у Европи и УНЕСКО светска баштина са преко 300 врста птица.",
+        "izvor": "https://sr.wikipedia.org/wiki/Делта_Дунава"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3,
+          45.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Ђавоља варош (Куршумлија, Србија) – јединствен геоморфолошки феномен са 202 земљане фигуре са каменим капама на планини Радан.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ђавоља_варош"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.4031,
+          42.9922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Вратњанске капије (Неготин, Србија) – три природна камена моста (прерасти) у кањону реке Вратне, међу највишима у Европи (до 34 m).",
+        "izvor": "https://sr.wikipedia.org/wiki/Вратњанске_капије"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3339,
+          44.3831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Прераст Шупља стена / Ваља прераст (Мајданпек, Србија) – импозантан природни камени мост висок 44,8 m преко реке Прераст.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ваља_прераст"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8644,
+          44.3669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Прераст Самар (Зајечар / Злот, Србија) – природни камени лук у крашком пределу источне Србије, споменик природе.",
+        "izvor": "https://sr.wikipedia.org/wiki/Прераст_Самар"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2564,
+          44.0886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Пешчане пирамиде код Миљевине (Фоча, БиХ) – ретке ерозивне земљано-пешчане фигуре старе преко 200 година, сличне Ђавољој вароши.",
+        "izvor": "https://sr.wikipedia.org/wiki/Пјешчане_пирамиде_код_Фоче"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.7056,
+          43.4706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Камени град Куклица (Кратово, С. Македонија) – преко 120 природних камених стубова („камене лутке“) насталих ерозијом вулканских стена.",
+        "izvor": "https://sr.wikipedia.org/wiki/Куклица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1386,
+          42.1047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Маркове куле (Прилеп, С. Македонија) – импресивни гранитни стеновити облици и монолити настали милионском денудацијом.",
+        "izvor": "https://sr.wikipedia.org/wiki/Маркове_куле"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5356,
+          41.3608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Белоградчишке стене (Бугарска) – спектакуларне црвене пешчарске стене високе до 200 m, необичних облика на западном Балкану.",
+        "izvor": "https://sr.wikipedia.org/wiki/Белоградчишке_стене"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6778,
+          43.6231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Чудни мостови / Еркјуприја (Родопи, Бугарска) – два огромна природна мермерна лука (већи висок 45 m) настала урушавањем древне пећине.",
+        "izvor": "https://en.wikipedia.org/wiki/Wonderful_Bridges"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.5814,
+          41.8189
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Побити камани / Камена шума (Варна, Бугарска) – природни феномен стотина шупљих кречњачких стубова високих до 7 m усред пешчаног поља.",
+        "izvor": "https://en.wikipedia.org/wiki/Pobiti_Kamani"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7061,
+          43.2264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Метеори (Тесалија, Грчка) – УНЕСКО светска баштина, монументални конгломератни стеновити стубови високи до 400 m са манастирима на врховима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Метеори"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6306,
+          39.7217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Сфинга и Бабеле (Бучеџи, Румунија) – чувене стеновите формације на 2.216 m висине у Карпатима, исклесане ветром и ерозијом.",
+        "izvor": "https://en.wikipedia.org/wiki/Sphinx_(Romania)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.47,
+          45.4056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Бањска стена (Тара, Србија) – најпознатији видиковац у Србији на 1.065 m висине са спектакуларним погледом на кањон Дрине и Перућац.",
+        "izvor": "https://sr.wikipedia.org/wiki/Бањска_стена"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4036,
+          43.9497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Видиковац Молитва (Увац, Србија) – чувени видиковац на 1.247 m висине са кога се пружа панорама укљештених меандара Увца.",
+        "izvor": "https://sr.wikipedia.org/wiki/Увац"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9597,
+          43.3608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Плоче и Велики Штрбац (Ђердап, Србија) – најлепши видиковци изнад Казанског теснаца Дунава на Мирочу (768 m).",
+        "izvor": "https://sr.wikipedia.org/wiki/Велики_Штрбац"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2483,
+          44.6025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Миџор (Стара планина, Србија / Бугарска) – највиши врх Старе планине у Србији (2.169 m), са широким видицима дуж балканског гребена.",
+        "izvor": "https://sr.wikipedia.org/wiki/Миџор"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6817,
+          43.3939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Ртањ – врх Шиљак (Србија) – препознатљиви пирамидални кречњачки врх висине 1.565 m са кога се за ведра дана види пола Србије.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ртањ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8939,
+          43.7764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Ђеравица (Проклетије, Србија) – највиши врх Проклетија у Србији (2.656 m), окружен глацијалним језерима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ђеравица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1356,
+          42.5333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "opis": "Боботов кук (Дурмитор, Црна Гора) – најпознатији и највиши врх Дурмитора (2.523 m), симбол црногорског планинарства.",
+        "izvor": "https://sr.wikipedia.org/wiki/Боботов_кук"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0342,
+          43.1278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Језерски врх (Ловћен, Црна Гора) – врх висине 1.657 m са Његошевим маузолејем и погледом на Боку Которску и Јадран.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ловћен"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.8386,
+          42.3997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Маглић (БиХ / Црна Гора) – највиши врх Босне и Херцеговине (2.386 m) изнад прашуме Перућица и Трновачког језера.",
+        "izvor": "https://sr.wikipedia.org/wiki/Маглић"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.7333,
+          43.2811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Триглав (Јулијски Алпи, Словенија) – највиши врх Словеније (2.864 m), национални симбол у срцу Триглавског националног парка.",
+        "izvor": "https://sr.wikipedia.org/wiki/Триглав"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8367,
+          46.3789
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Свети Јуре и видиковац Небеска шетница (Биоково, Хрватска) – други највиши врх Хрватске (1.762 m) са стакленим видиковцем изнад Макарске.",
+        "izvor": "https://sr.wikipedia.org/wiki/Биоково"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0542,
+          43.2839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Мусала (Рила, Бугарска) – највиши врх Бугарске и читавог Балканског полуострва (2.925 m), окружен глацијалним језерима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Мусала"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5853,
+          42.1792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "opis": "Вихрен (Пирин, Бугарска) – мермерни врх висине 2.914 m, трећи највиши врх Балкана, у Националном парку Пирин.",
+        "izvor": "https://sr.wikipedia.org/wiki/Вихрен"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.4006,
+          41.7667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Олимп – врх Митикас (Грчка) – највиши врх Грчке и други на Балкану (2.917 m), митско пребивалиште античких богова.",
+        "izvor": "https://sr.wikipedia.org/wiki/Олимп"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3586,
+          40.0856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Голем Кораб (С. Македонија / Албанија) – највиши врх Северне Македоније и Албаније (2.764 m), у Националном парку Маврово.",
+        "izvor": "https://sr.wikipedia.org/wiki/Кораб"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5467,
+          41.7906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Маја Језерце (Проклетије, Албанија) – највиши врх читавих Динарида (2.694 m), окружен алпским цирковима и језерима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Језерски_врх_(Проклетије)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8128,
+          42.4414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Молдовеану (Фагараш, Румунија) – највиши врх Румуније и Јужних Карпата (2.544 m).",
+        "izvor": "https://sr.wikipedia.org/wiki/Молдовеану"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7364,
+          45.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Прашума Винатовача (Кучај, Србија) – једина прашума у Србији у којој дрвеће није сечено преко 350 година, са буквама висине преко 40 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Винатовача"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7583,
+          44.0706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Резерват Црвени поток и станиште Панчићеве оморике (Тара, Србија) – строго заштићени резерват ретке ендемичне и реликтне врсте смрче.",
+        "izvor": "https://sr.wikipedia.org/wiki/Панчићева_оморика"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.42,
+          43.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Делиблатска пешчара (Банат, Србија) – највећа европска континентална пешчара („европска Сахара“), специјални резерват природе.",
+        "izvor": "https://sr.wikipedia.org/wiki/Делиблатска_пешчара"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1,
+          44.95
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Прашума Перућица (НП Сутјеска, БиХ) – једна од последњих и највећих очуваних прашума у Европи (1.434 ha), са стаблима старим преко 300 година.",
+        "izvor": "https://sr.wikipedia.org/wiki/Перућица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.7056,
+          43.3194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "opis": "Прашума Јањ (Шипово, БиХ) – УНЕСКО светска баштина (древне букове шуме Карпата и других региона Европе), строги природни резерват.",
+        "izvor": "https://sr.wikipedia.org/wiki/Прашума_Јањ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2789,
+          44.1489
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Прашума Биоградска гора (Бјеласица, Црна Гора) – једна од три последње европске прашуме, заштићена још 1878. као Књажев забран.",
+        "izvor": "https://sr.wikipedia.org/wiki/Биоградска_гора"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.605,
+          42.895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "opis": "Хајдучки и Рожански кукови (Северни Велебит, Хрватска) – строги резерват дивљег краша и древних букових шума под заштитом УНЕСКО-а.",
+        "izvor": "https://sr.wikipedia.org/wiki/Хајдучки_и_Рожански_кукови"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0167,
+          44.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Лоњско поље (Хрватска) – највеће заштићено мочварно и плавно шумско подручје у сливу Саве, парк природе и станиште белих рода.",
+        "izvor": "https://sr.wikipedia.org/wiki/Лоњско_поље"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8167,
+          45.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "opis": "Прашума Крокар (Кочевски Рог, Словенија) – УНЕСКО заштићена динарска букова прашума у потпуно природном стању.",
+        "izvor": "https://en.wikipedia.org/wiki/Krokar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9114,
+          45.6611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "opis": "Резерват Џендема (Централни Балкан, Бугарска) – строги резерват дивљих кањона, водопада и УНЕСКО букових шума на Старој планини.",
+        "izvor": "https://en.wikipedia.org/wiki/Dzhendema"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9,
+          42.7333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "opis": "Древне шуме Кеиле Нереј–Беушница (Банат, Румунија) – УНЕСКО заштићене прашумске букове састојине и крашка долина реке Нере.",
+        "izvor": "https://en.wikipedia.org/wiki/Cheile_Nerei-Beu%C8%99ni%C8%9Ba_National_Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8333,
+          44.9167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Хаџи-Проданова пећина (Ивањица, Србија) – споменик природе и значајно палеолитско налазиште, место збега у Хаџи-Продановој буни 1814.",
+        "izvor": "https://sr.wikipedia.org/wiki/Хаџи-Проданова_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2403,
+          43.6286
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Петничка пећина (Ваљево, Србија) – двоспратна речна пећина са великом двораном и археолошким траговима из неолита.",
+        "izvor": "https://sr.wikipedia.org/wiki/Петничка_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9361,
+          44.245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Боговинска пећина (Бољевац, Србија) – једна од најдужих пећина у Србији (око 6 km), смештена на југоисточном ободу Кучаја.",
+        "izvor": "https://sr.wikipedia.org/wiki/Боговинска_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9236,
+          43.8964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Пећина Верњикица (Злот, Србија) – спелеолошки бисер у Лазаревом кањону са огромном двораном Колосеум и високим сталагмитима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Верњикица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9667,
+          44.0358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Преконошка пећина (Сврљиг, Србија) – једна од првих туристички уређиваних пећина у Србији крајем 19. века, богата фосилним налазима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Преконошка_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1047,
+          43.3683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Сесалачка пећина (Сокобања, Србија) – осветљена речна пећина дуга око 500 m са богатим пећинским накитом и излетиштем испред улаза.",
+        "izvor": "https://sr.wikipedia.org/wiki/Сесалачка_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9817,
+          43.6947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Дубочка пећина (Кучево, Србија) – речна пећина дуга преко 2,2 km са монументалним улазом широким 25 m на падинама Хомоља.",
+        "izvor": "https://sr.wikipedia.org/wiki/Дубочка_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.7667,
+          44.5444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Ушачки пећински систем (Увац, Србија) – сложен систем пећина (Ушачка, Ледена, Бездана) дуг преко 6 km у кањону Увца.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ушачки_пећински_систем"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9617,
+          43.3694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Ледена пећина (Увац, Србија) – пећина доступна само чамцем са Увачког језера, чувена по раскошним бигреним кадама и стубовима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ледена_пећина_(Увац)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9569,
+          43.3639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Дабарска пећина (Сански Мост, БиХ) – пространа пећина изнад извора реке Дабар са подземним језером и траговима праисторијских насеља.",
+        "izvor": "https://sr.wikipedia.org/wiki/Дабарска_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6417,
+          44.7167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Хрустовачка пећина (Сански Мост, БиХ) – споменик природе са великим пећинским дворанама и археолошким налазима вучедолске културе.",
+        "izvor": "https://sr.wikipedia.org/wiki/Хрустовачка_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7042,
+          44.6611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Пећина Говјештица (Рогатица, БиХ) – најдужа истражена пећина у БиХ (преко 9,8 km канала) у кањону реке Праче.",
+        "izvor": "https://sr.wikipedia.org/wiki/Говјештица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.8878,
+          43.7683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Павлова пећина (Требиње, БиХ) – пећина код Петровог поља са природним „каменим крстионицама“ и вишевековном традицијом посета.",
+        "izvor": "https://sr.wikipedia.org/wiki/Павлова_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3056,
+          42.6819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Новакова пећина (Романија, БиХ) – пећина у стрмој литици Романије на 1.515 m висине, везана за предање о Старини Новаку.",
+        "izvor": "https://sr.wikipedia.org/wiki/Новакова_пећина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6989,
+          43.9136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Плава шпиља (Луштица, Црна Гора) – најпознатија морска пећина на црногорском приморју, са два улаза и интензивно плавим одсјајем воде.",
+        "izvor": "https://sr.wikipedia.org/wiki/Плава_шпиља_(Црна_Гора)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.5972,
+          42.3756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Црвена стијена (Петровићи, Никшић, Црна Гора) – монументална поткапина и једно од најзначајнијих праисторијских налазишта у Европи.",
+        "izvor": "https://sr.wikipedia.org/wiki/Црвена_стијена"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6361,
+          42.7792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Бараћеве шпиље (Раковица, Хрватска) – уређене крашке пећине у близини Плитвица са фосилним остацима плеистоценске фауне.",
+        "izvor": "https://sr.wikipedia.org/wiki/Бараћеве_шпиље"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7219,
+          44.9853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Шпиља Локварка (Локве, Горски котар, Хрватска) – једна од најдубљих уређених туристичких пећина у Хрватској са шест спратова.",
+        "izvor": "https://hr.wikipedia.org/wiki/Lokvarka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7567,
+          45.3564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Шпиља Бисерујка (Крк, Хрватска) – живописна острвска пећина богата сталактитима, сталагмитима и ендемичним рачићем.",
+        "izvor": "https://hr.wikipedia.org/wiki/Biserujka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6114,
+          45.1869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Шпиља Ветерница (Медведница, Хрватска) – четврта најдужа пећина у Хрватској (преко 7 km), станиште 18 врста слепих мишева.",
+        "izvor": "https://hr.wikipedia.org/wiki/Veternica"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8758,
+          45.8422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Манита пећ (Пакленица, Хрватска) – једина туристички уређена пећина у НП Пакленица са двораном високом 32 m на 570 m надморске висине.",
+        "izvor": "https://hr.wikipedia.org/wiki/Manita_pe%C4%87"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4833,
+          44.3167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Одисејева шпиља (Мљет, Хрватска) – крашка јама-тунел на јужној обали Мљета спојена са морем, окружена тиркизном водом.",
+        "izvor": "https://hr.wikipedia.org/wiki/Odisejeva_%C5%A1pilja"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5608,
+          42.7336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Крижна јама (Лошка долина, Словенија) – светски позната водена крашка пећина са низом од 22 смарагдна подземна језера.",
+        "izvor": "https://en.wikipedia.org/wiki/Cross_Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4686,
+          45.7447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Јама Виленица (Сежана, Словенија) – најстарија туристичка пећина у Европи (посете забележене још 1633. године).",
+        "izvor": "https://en.wikipedia.org/wiki/Vilenica_Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.9497,
+          45.6625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Пећина Врело (Кањон Матка, С. Македонија) – једна од најдубљих подводних крашких пећина у Европи (роњено преко 230 m дубине).",
+        "izvor": "https://sr.wikipedia.org/wiki/Врело_(пећина)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2947,
+          41.9333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Слатински извор (Македонски Брод, С. Македонија) – најдужа истражена пећина у Северној Македонији (око 4 km) са подземном реком.",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BB%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8_%D0%98%D0%B7%D0%B2%D0%BE%D1%80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2133,
+          41.5844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Пећина Проходна / Очи Бога (Карлуково, Бугарска) – чувена по два огромна симетрична отвора у таваници у облику очију.",
+        "izvor": "https://en.wikipedia.org/wiki/Prohodna"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.0731,
+          43.1758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Саева дупка (Ловеч, Бугарска) – једна од најлепших уређених пећина Бугарске са пет раскошно украшених дворана и одличном акустиком.",
+        "izvor": "https://en.wikipedia.org/wiki/Saeva_Dupka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.1864,
+          43.0472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Јагодинска пећина (Родопи, Бугарска) – најдужа пећина Родопа (10 km) у Бујновској клисури, позната по пећинским бисерима.",
+        "izvor": "https://en.wikipedia.org/wiki/Yagodinska_Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.3289,
+          41.6292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Пећина Мелисани (Кефалонија, Грчка) – спектакуларно подземно језеро са урушеном таваницом где сунчеви зраци обасјавају кристално плаву воду.",
+        "izvor": "https://sr.wikipedia.org/wiki/Мелисани"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6236,
+          38.2572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Медвеђа пећина / Peștera Urșilor (Апусени, Румунија) – богата фосилним скелетима пећинског медведа и импозантним сталагмитима.",
+        "izvor": "https://en.wikipedia.org/wiki/Bears%27_Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.5694,
+          46.5539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "0",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Пећина Пелумбас (Тирана, Албанија) – Црна пећина дуга 360 m изнад кањона реке Ерзен, са налазима пећинског медведа и неолита.",
+        "izvor": "https://en.wikipedia.org/wiki/P%C3%ABllumbas_Cave"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9708,
+          41.2583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Пиљски водопад (Стара планина, Србија) – један од највиших водопада у Србији (64 m), смештен у дивљој буковој шуми изнад Топлог Дола.",
+        "izvor": "https://sr.wikipedia.org/wiki/Пиљски_водопад"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8017,
+          43.2597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Водопад Копрен (Стара планина, Србија) – каскадни водопад висине 103,5 m на више од 1.800 m надморске висине.",
+        "izvor": "https://sr.wikipedia.org/wiki/Копрен_(водопад)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8111,
+          43.2856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Водопад Бледерија (Кладово, Србија) – двостепени водопад висине 7 m са тиркизним језерцетом и термалним изворима на Мирочу.",
+        "izvor": "https://sr.wikipedia.org/wiki/Бледерија"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.4044,
+          44.5042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Водопад Скакало (Дивчибаре, Србија) – каскадни водопад висине 30 m на реци Манастирици на планини Маљен.",
+        "izvor": "https://sr.wikipedia.org/wiki/Скакало_(водопад)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9983,
+          44.1136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Таорска врела (Ваљево, Србија) – живописни комплекс бигрених тераса, слапова и старих воденица у подножју Повлена.",
+        "izvor": "https://sr.wikipedia.org/wiki/Таорска_врела"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8306,
+          44.075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Слапови Белог Изворца (Мајданпек, Србија) – бигрене каде, мали водопади и природна пећина у долини Белог Изворца.",
+        "izvor": "https://sr.wikipedia.org/wiki/Бели_Изворац"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9767,
+          44.4422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Водопад на Пањици (Ариље, Србија) – бигрени водопад висине око 10 m у уском, маховином обраслом кањону реке Пањице.",
+        "izvor": "https://sr.wikipedia.org/wiki/Пањица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1167,
+          43.7333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Водопад Коћуша (Љубушки, БиХ) – ширине око 50 m и висине 5 m на реци Младе (Требижат), окружен старим млиницама.",
+        "izvor": "https://sr.wikipedia.org/wiki/Коћуша"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4675,
+          43.2519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Водопад Блихин скок (Сански Мост, БиХ) – споменик природе висине 56 m где се река Блиха обрушава са стрме стене.",
+        "izvor": "https://sr.wikipedia.org/wiki/Блихин_скок"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5356,
+          44.7872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Водопад Проваље (Столац, БиХ) – каскадни водопад на бистрој реци Брегави са старим млиницама у Херцеговини.",
+        "izvor": "https://bs.wikipedia.org/wiki/Bregava"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9589,
+          43.0819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Водопад Шиштица (Борачко језеро, БиХ) – водопад висине 30 m којим се река Шиштица, отока Борачког језера, улива у Неретву.",
+        "izvor": "https://bs.wikipedia.org/wiki/Bora%C4%8Dko_jezero"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0278,
+          43.5419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Водопад Грља (Вусање, Проклетије, Црна Гора) – снажан водопад висине 25 m где се река Грља обрушава у дубоки кањон.",
+        "izvor": "https://sr.wikipedia.org/wiki/Проклетије"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.835,
+          42.5333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Водопад Светигора (Манастир Морача, Црна Гора) – живописни водопад висине око 40 m непосредно испод манастира Морача.",
+        "izvor": "https://sr.wikipedia.org/wiki/Манастир_Морача"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3767,
+          42.7717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Рошки слап (НП Крка, Хрватска) – широки низ бигрених каскада познатих као „Огрлице“ и главни слап висине 22,5 m.",
+        "izvor": "https://hr.wikipedia.org/wiki/Ro%C5%A1ki_slap"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9756,
+          43.9044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Манојловачки слап (НП Крка, Хрватска) – највиши и по многима најлепши слап на реци Крки, укупне висине 59,6 m.",
+        "izvor": "https://hr.wikipedia.org/wiki/Manojlovac"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0003,
+          44.0119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Растоке (Слуњ, Хрватска) – бајковито воденичарско насеље на бројним бигреним слаповима где се река Слуњчица улива у Корану.",
+        "izvor": "https://sr.wikipedia.org/wiki/Растоке"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5883,
+          45.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Водопад Губавица (Задварје, Цетина, Хрватска) – Велика (49 m) и Мала Губавица у кањону реке Цетине.",
+        "izvor": "https://hr.wikipedia.org/wiki/Gubavica"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8639,
+          43.4422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Слап Перичник (Мојстрана, Словенија) – двоструки водопад (52 m и 16 m) у Триглавском националном парку иза чијег млаза може да се прође.",
+        "izvor": "https://en.wikipedia.org/wiki/Peri%C4%8Dnik_Falls"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8936,
+          46.4389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Слап Козјак (Кобарид, Словенија) – магични водопад висине 15 m скривен у полуотвореној крашкој пећини са смарагдним базеном.",
+        "izvor": "https://en.wikipedia.org/wiki/Kozjak_Waterfall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5917,
+          46.2597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Слап Ринка (Логарска долина, Словенија) – један од највиших слободно падајућих водопада у Словенији (90 m), извор Савиње.",
+        "izvor": "https://en.wikipedia.org/wiki/Rinka_Falls"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6428,
+          46.3694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Колешински водопад (Беласица, С. Македонија) – живописни водопад висине 19 m на реци Баба, уређен дрвеним мостићима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Колешински_водопад"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8069,
+          41.3853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Водопад Дуф (Ростуше, Маврово, С. Македонија) – водопад висине 23 m у уском кањону Ростушке реке у НП Маврово.",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%94%D1%83%D1%84_(%D0%B2%D0%BE%D0%B4%D0%BE%D0%BF%D0%B0%D0%B4)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6003,
+          41.6108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Водопад Скакавица (Рила, Бугарска) – највиши водопад планине Рила (70 m), окружен вековном боровом шумом.",
+        "izvor": "https://en.wikipedia.org/wiki/Skakavitsa_Waterfall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3078,
+          42.2442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Хотнишки водопад / Каја Бунар (Велико Трново, Бугарска) – водопад висине 30 m са смарагдним језерцетом и еко-стазом кроз кањон.",
+        "izvor": "https://en.wikipedia.org/wiki/Hotnitsa_Waterfall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.515,
+          43.1497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Водопади Полилимнио (Месинија, Пелопонез, Грчка) – скривена клисура са 15 смарагдних језерца и слапова (Кади 25 m).",
+        "izvor": "https://en.wikipedia.org/wiki/Polylimnio_Waterfalls"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8492,
+          36.9817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "1",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Водопад Грунас (Тет, Проклетије, Албанија) – природни споменик висине 30 m који се обрушава са стрмих кречњачких литица долине Тет.",
+        "izvor": "https://en.wikipedia.org/wiki/Grunas_Waterfall"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7764,
+          42.3833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Клисура реке Градац (Ваљево, Србија) – заштићено природно добро једне од најчистијих река Европе са бројним вировима и пећинама.",
+        "izvor": "https://sr.wikipedia.org/wiki/Градац_(река)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8936,
+          44.2344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Клисура реке Милешевке (Пријепоље, Србија) – специјални резерват природе са литицама до 300 m, станиште Панчићеве оморике и супа.",
+        "izvor": "https://sr.wikipedia.org/wiki/Клисура_реке_Милешевке"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7136,
+          43.3728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Клисура реке Трешњице (Љубовија, Србија) – специјални резерват природе дуг 6 km, природно гнездилиште белоглавог супа.",
+        "izvor": "https://sr.wikipedia.org/wiki/Клисура_реке_Трешњице"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5128,
+          44.1225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Горњачка клисура (Петровац на Млави, Србија) – „Врата Хомоља“, пробојница реке Млаве између Јежевца и Вукана са манастиром Горњак.",
+        "izvor": "https://sr.wikipedia.org/wiki/Горњачка_клисура"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.545,
+          44.2683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Клисура реке Ресаве (Деспотовац, Србија) – кречњачка клисура дуга 25 km са бујним шумама између Бељанице и Кучаја.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ресава"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6228,
+          44.0886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Ибарска клисура / Долина јоргована (Краљево–Рашка, Србија) – живописна пробојница Ибра са средњовековним градом Магличем.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ибарска_клисура"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6186,
+          43.5419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Кањон Бољетинске реке (НП Ђердап, Србија) – геолошки профил са шареним слојевима седиментних стена старим 150 милиона година.",
+        "izvor": "https://sr.wikipedia.org/wiki/Бољетинска_река"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.025,
+          44.5417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Кањон Ракитнице (Бјелашница / Височица, БиХ) – један од најдубљих и најдивљијих кањона у Европи, дуг 26 km и дубок до 800 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ракитница_(река)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0833,
+          43.6167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Кањон Врбаса / Тијесно (Бања Лука, БиХ) – импресивни кречњачки теснац реке Врбас, чувен по рафтингу и пењалиштима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Врбас"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1639,
+          44.675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Кањон Дрине (Вишеград–Перућац, БиХ / Србија) – трећи најдубљи кањон на свету (до 1.000 m), дуг 24 km са стрмим шумовитим литицама.",
+        "izvor": "https://sr.wikipedia.org/wiki/Дрина"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.25,
+          43.95
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "3",
+        "podvrsta": "2",
+        "opis": "Кањон Цврцке (Котор Варош, БиХ) – дивљи крашки кањон са тиркизним вировима, бигреним слаповима и пећином Капитула.",
+        "izvor": "https://sr.wikipedia.org/wiki/Цврцка"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5083,
+          44.5083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Кањон Мртвице (Колашин, Црна Гора) – један од најлепших кањона Црне Горе са Даниловим мостом, Капијом жеља и стазом уклесаном у стену.",
+        "izvor": "https://sr.wikipedia.org/wiki/Мртвица_(река)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3589,
+          42.7336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Кањон Пиве (Плужине, Црна Гора) – дубоки кречњачки кањон Пиве са смарагдним Пивским језером и бројним тунелима у стени.",
+        "izvor": "https://sr.wikipedia.org/wiki/Пива_(река)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.8439,
+          43.1794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "opis": "Кањон Сушице (Дурмитор, Црна Гора) – импресивна глацијално-флувијална долина дуга 14 km са периодичним Сушичким језером.",
+        "izvor": "https://sr.wikipedia.org/wiki/Сушица_(Дурмитор)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.995,
+          43.225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Кањон Цијевне (Тузи, Црна Гора) – дубоки крашки кањон бистре планинске реке са смарагдним вировима дуж границе са Албанијом.",
+        "izvor": "https://sr.wikipedia.org/wiki/Цијевна"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4525,
+          42.4044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Кањон Зрмање (Обровац, Хрватска) – 200 m дубок крашки кањон бистре смарагдне реке са бројним бигреним слаповима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Зрмања"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7294,
+          44.2122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Кањон Крупе и Кудин мост (Велебит, Хрватска) – скривени бисер са 19 бигрених слапова и старим каменим Кудиним мостом.",
+        "izvor": "https://hr.wikipedia.org/wiki/Krupa_(rijeka)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8622,
+          44.1917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Вражји пролаз и Зелени вир (Скрад, Горски котар, Хрватска) – уски кањон широк свега 2 m са пешачким мостићима и 70 m високим слапом.",
+        "izvor": "https://hr.wikipedia.org/wiki/Zeleni_vir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8922,
+          45.425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Толминска корита (Толмин, Словенија) – најнижа и најјужнија улазна тачка Триглавског НП са дивљим теснацима река Толминке и Задлашчице.",
+        "izvor": "https://en.wikipedia.org/wiki/Tolmin_Gorges"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7397,
+          46.1986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Велика корита Соче (Трента, Словенија) – 750 m дуг и свега пар метара широк кречњачки теснац кроз који хучи тиркизна Соча.",
+        "izvor": "https://en.wikipedia.org/wiki/So%C4%8Da"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6422,
+          46.3361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Демиркапијска клисура (С. Македонија) – монументална пробојница Вардара дуга 19 km, важан орнитолошки резерват грабљивица.",
+        "izvor": "https://sr.wikipedia.org/wiki/Демиркапијска_клисура"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2667,
+          41.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Кањон Радике (Маврово, С. Македонија) – живописна планинска клисура бистре реке Радике између Бистре и Кораба.",
+        "izvor": "https://sr.wikipedia.org/wiki/Радика"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6167,
+          41.6167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Искарска клисура (Стара планина, Бугарска) – величанствена 70 km дуга пробојница реке Искар кроз Балкан са Лакатнишким стенама.",
+        "izvor": "https://en.wikipedia.org/wiki/Iskar_Gorge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.3833,
+          43.0833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Пролаз Вратцата (Враца, Бугарска) – највише вертикалне кречњачке литице на Балкану (преко 400 m), чувено алпинистичко стениште.",
+        "izvor": "https://en.wikipedia.org/wiki/Vratsata"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5264,
+          43.1967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Долина Темпе (Тесалија, Грчка) – историјска и природна клисура реке Пиниос између планина Олимп и Оса, дуга 10 km.",
+        "izvor": "https://sr.wikipedia.org/wiki/Темпе"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.5833,
+          39.8833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Долина Валбоне (Проклетије, Албанија) – спектакуларна алпска глацијална долина и кањон бистре реке Валбоне.",
+        "izvor": "https://en.wikipedia.org/wiki/Valbona_Valley_National_Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8942,
+          42.4533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "2",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Клисура Турде / Cheile Turzii (Трансилванија, Румунија) – природни резерват дуг 2,9 km са 300 m високим литицама и преко 60 пећина.",
+        "izvor": "https://en.wikipedia.org/wiki/Cheile_Turzii"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6869,
+          46.5644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Врело Црног Тимока / Пећура (Криви Вир, Србија) – снажно крашко врело на источној падини Кучаја, извориште Црног Тимока.",
+        "izvor": "https://sr.wikipedia.org/wiki/Црни_Тимок"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8414,
+          43.8736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Врело реке Рашке (Сопоћани, Србија) – снажно крашко врело бистре планинске воде у подножју Пештерске висоравни.",
+        "izvor": "https://sr.wikipedia.org/wiki/Рашка_(река)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3822,
+          43.1169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Врањска Бања – термални извори (Србија) – најтоплији природни термоминерални извори у Европи (температура воде до 96 °C).",
+        "izvor": "https://sr.wikipedia.org/wiki/Врањска_Бања"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.9992,
+          42.5567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Извор реке Градац (Богутовац / Ваљево, Србија) – снажно крашко врело са кристално чистом водом у клисури Градца.",
+        "izvor": "https://sr.wikipedia.org/wiki/Градац_(река)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9036,
+          44.1981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Врело Бунице (Мостар, БиХ) – импозантно крашко врело дубине преко 70 m у подножју високих кречњачких литица.",
+        "izvor": "https://bs.wikipedia.org/wiki/Bunica_(rijeka)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.8939,
+          43.2261
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Извори Сане (Пецка / Рибник, БиХ) – три снажна крашка врела питке воде у заштићеном подручју западне Крајине.",
+        "izvor": "https://sr.wikipedia.org/wiki/Сана_(река)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9061,
+          44.3164
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Врело Крушнице (Босанска Крупа, БиХ) – моћно крашко врело дубоко преко 100 m чија смарагдна вода после 6 km утиче у Уну.",
+        "izvor": "https://bs.wikipedia.org/wiki/Kru%C5%A1nica"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1783,
+          44.8764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Врело Требишњице (Билећа, БиХ) – некада највећа понорница у Европи, извориште данас потопљено Билећким језером са околним крашким врелима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Требишњица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.2347,
+          42.9897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Глава Зете (Даниловград, Црна Гора) – снажно крашко врело где подземне воде Никшићког поља избијају и стварају реку Зету.",
+        "izvor": "https://sr.wikipedia.org/wiki/Зета_(река)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0053,
+          42.6714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Извор Купе (НП Рисњак, Хрватска) – један од најјачих и најдубљих крашких извора у Хрватској (преко 154 m дубине), тиркизно језерце.",
+        "izvor": "https://hr.wikipedia.org/wiki/Kupa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6922,
+          45.4919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Врело Уне (Доња Суваја, Хрватска) – најдубљи крашки извор у Хрватској (истражен до 248 m дубине), споменик природе.",
+        "izvor": "https://sr.wikipedia.org/wiki/Врело_Уне"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1011,
+          44.4025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Мајерово врило (Извор Гацке, Лика, Хрватска) – бистро крашко врело са старим дрвеним воденицама и мостићима.",
+        "izvor": "https://hr.wikipedia.org/wiki/Gacka"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3578,
+          44.8153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Извор Омбле (Дубровник, Хрватска) – једна од најкраћих река на свету (30 m), снажно крашко врело подземних вода Требишњице.",
+        "izvor": "https://hr.wikipedia.org/wiki/Ombla"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1369,
+          42.6756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Извор Соче (Трента, Словенија) – сликовито крашко врело у пећинском отвору високо у Јулијским Алпима.",
+        "izvor": "https://en.wikipedia.org/wiki/So%C4%8Da"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7261,
+          46.4119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Вевчански извори (Струга, С. Македонија) – споменик природе на планини Јабланици са низом бистрих крашких врела и пећинских извора.",
+        "izvor": "https://sr.wikipedia.org/wiki/Вевчански_извори"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5917,
+          41.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Извор Вардара (Вруток, Гостивар, С. Македонија) – снажно крашко врело у подножју Шар-планине одакле почиње највећа македонска река.",
+        "izvor": "https://sr.wikipedia.org/wiki/Вруток"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8364,
+          41.7667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Рупите – термални извори (Петрич, Бугарска) – лековити термални извори (74 °C) у кратеру угашеног вулкана Кожух.",
+        "izvor": "https://en.wikipedia.org/wiki/Rupite"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2614,
+          41.4589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "3",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Извори Воидоматиса (Викос, Грчка) – крашки извори једне од најчистијих и најхладнијих река у Европи у НП Викос–Аос.",
+        "izvor": "https://en.wikipedia.org/wiki/Voidomatis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6656,
+          39.9617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Палићко и Лудашко језеро (Суботица, Србија) – природна еолска језера у Бачкој; Лудашко језеро је Рамсарско подручје и резерват птица.",
+        "izvor": "https://sr.wikipedia.org/wiki/Лудашко_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7564,
+          46.0989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Слано Копово (Нови Бечеј, Србија) – јединствена слатина и палеомеандар Тисе, значајно одмориште ждралова и шабљарки.",
+        "izvor": "https://sr.wikipedia.org/wiki/Слано_Копово"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2056,
+          45.625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Лабудово окно (Бела Црква, Србија) – Рамсарско мочварно подручје уз Дунав, најзначајније гнездилиште и зимовалиште птица мочварица у Србији.",
+        "izvor": "https://sr.wikipedia.org/wiki/Лабудово_окно"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3,
+          44.8167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Горње Подунавље (Апатин / Сомбор, Србија) – пространи ритско-мочварни резерват биосфере („европски Амазон“) дуж Дунава.",
+        "izvor": "https://sr.wikipedia.org/wiki/Горње_Подунавље"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.95,
+          45.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Семетешко језеро (Копаоник, Србија) – природно крашко језеро познато по плутајућим острвима од тресета и трске која се померају на ветру.",
+        "izvor": "https://sr.wikipedia.org/wiki/Семетешко_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7208,
+          43.2939
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Језеро Русанда (Меленци, Србија) – највеће слано природно језеро у Србији са лековитим пелоидним блатом.",
+        "izvor": "https://sr.wikipedia.org/wiki/Русанда"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2917,
+          45.5167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Борачко језеро (Коњиц, БиХ) – највеће природно планинско (глацијално) језеро у БиХ, смештено у подножју Прења.",
+        "izvor": "https://sr.wikipedia.org/wiki/Борачко_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0289,
+          43.5494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Прокошко језеро (Враница, БиХ) – споменик природе на 1.636 m висине, глацијално језеро и станиште ендемичног рајзеровог тритона.",
+        "izvor": "https://sr.wikipedia.org/wiki/Прокошко_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.7544,
+          43.9572
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Шаторско језеро (Шатор планина, БиХ) – бистро глацијално језеро на 1.488 m висине испод стрмих стена планине Шатор.",
+        "izvor": "https://sr.wikipedia.org/wiki/Шаторско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6019,
+          44.1706
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Блидињско језеро (Парк природе Блидиње, БиХ) – највеће планинско језеро у БиХ на 1.184 m између Чврснице и Врана.",
+        "izvor": "https://sr.wikipedia.org/wiki/Блидиње"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4939,
+          43.6083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Орловачко језеро (Зеленгора, БиХ) – једно од најлепших „горских очију“ Зеленгоре на 1.438 m висине у НП Сутјеска.",
+        "izvor": "https://sr.wikipedia.org/wiki/Орловачко_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.5919,
+          43.3778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Плавско језеро (Плав, Црна Гора) – највеће глацијално језеро у Црној Гори између Проклетија и Виситора, извориште реке Лим.",
+        "izvor": "https://sr.wikipedia.org/wiki/Плавско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.925,
+          42.5964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Хридско језеро (Проклетије, Црна Гора) – „Језеро среће“ на 1.970 m надморске висине окружено густом четинарском шумом.",
+        "izvor": "https://sr.wikipedia.org/wiki/Хридско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0358,
+          42.5719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Капетаново језеро (Лукавица, Црна Гора) – живописно глацијално језеро на 1.678 m висине окружено високим ливадама и литицама.",
+        "izvor": "https://sr.wikipedia.org/wiki/Капетаново_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2289,
+          42.815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Змиње језеро (Дурмитор, Црна Гора) – скривено смарагдно глацијално језеро усред густе смрчеве шуме у НП Дурмитор.",
+        "izvor": "https://sr.wikipedia.org/wiki/Змиње_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0703,
+          43.1561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Улцињска солана (Црна Гора) – парк природе и једно од најважнијих станишта фламингоса и птица селица на Јадрану.",
+        "izvor": "https://sr.wikipedia.org/wiki/Улцињска_солана"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2981,
+          41.9256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Модро језеро (Имотски, Хрватска) – дубока крашка вртача са уређеним серпентинама до тиркизне воде која понекад потпуно пресуши.",
+        "izvor": "https://sr.wikipedia.org/wiki/Модро_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2144,
+          43.4481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Вранско језеро (Далмација, Хрватска) – највеће природно језеро у Хрватској и парк природе уз саму јадранску обалу.",
+        "izvor": "https://sr.wikipedia.org/wiki/Вранско_језеро_(Далмација)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.575,
+          43.8917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Мљетска језера – Велико и Мало језеро (НП Мљет, Хрватска) – два слана крашка језера спојена са морем, са острвом Свете Марије.",
+        "izvor": "https://sr.wikipedia.org/wiki/Национални_парк_Мљет"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3583,
+          42.7833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Баћинска језера (Плоче, Хрватска) – систем од седам међусобно повезаних крашких слатководних језера у близини делте Неретве.",
+        "izvor": "https://hr.wikipedia.org/wiki/Ba%C4%87inska_jezera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3742,
+          43.0764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Долина Триглавских језера (Словенија) – бајковита алпска долина са седам глацијалних језера у срцу Триглавског националног парка.",
+        "izvor": "https://en.wikipedia.org/wiki/Triglav_Lakes_Valley"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7889,
+          46.3389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Крнско језеро (Јулијски Алпи, Словенија) – највеће високопланинско језеро у Словенији на 1.391 m висине испод врха Крн.",
+        "izvor": "https://en.wikipedia.org/wiki/Lake_Krn"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.6819,
+          46.2833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Дојранско језеро (С. Македонија / Грчка) – најмање од три тектонска језера С. Македоније, споменик природе богат рибом и птицама.",
+        "izvor": "https://sr.wikipedia.org/wiki/Дојранско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.7417,
+          41.2167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Пелистерске очи – Големо и Мало језеро (Баба, С. Македонија) – два глацијална језера на преко 2.180 m висине у НП Пелистер.",
+        "izvor": "https://sr.wikipedia.org/wiki/Пелистерске_очи"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2019,
+          40.9717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Боговињско језеро (Шар-планина, С. Македонија) – највеће глацијално језеро на Шар-планини (1.936 m висине).",
+        "izvor": "https://sr.wikipedia.org/wiki/Боговињско_језеро"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7931,
+          41.9519
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "opis": "Попово језеро (Пирин, Бугарска) – највеће и најдубље глацијално језеро на планини Пирин (2.234 m висине, дубина 29,5 m).",
+        "izvor": "https://en.wikipedia.org/wiki/Popovo_Lake"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.505,
+          41.7097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Језеро Керкини (Сер, Грчка) – национални парк и Рамсарско мочварно подручје, једно од најбољих места за посматрање птица у Европи.",
+        "izvor": "https://en.wikipedia.org/wiki/Lake_Kerkini"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1333,
+          41.2167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Лагуна Караваста (Дивјака, Албанија) – највећа лагуна у Албанији и кључно гнездилиште кудравог пеликана на Јадрану.",
+        "izvor": "https://en.wikipedia.org/wiki/Karavasta_Lagoon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4833,
+          40.9167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Језеро Балеа (Фагараш, Румунија) – глацијално језеро на 2.034 m висине дуж чувеног планинског пута Трансфагарашан.",
+        "izvor": "https://en.wikipedia.org/wiki/B%C3%A2lea_Lake"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.6167,
+          45.6033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Језеро Света Ана (Харгита, Румунија) – једино вулканско кратерско језеро у југоисточној и централној Европи (946 m висине).",
+        "izvor": "https://en.wikipedia.org/wiki/Lake_Sf%C3%A2nta_Ana"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.8875,
+          46.1264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "4",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Црвено језеро / Lacul Roșu (Карпати, Румунија) – природно урвинско језеро из 1837. из чије воде и данас вире очувана стабла четинара.",
+        "izvor": "https://en.wikipedia.org/wiki/Red_Lake_(Romania)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7917,
+          46.7917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Прераст на реци Замни / Рајски прераст (Неготин, Србија) – природни камени мост висок 18 m са пећинским тунелом дугим 155 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Замна"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.3683,
+          44.3036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Прераст у Доброселици / Точковића пећина (Златибор, Србија) – природни камени мост висок 15 m и дуг 48 m кроз који тече поток.",
+        "izvor": "https://sr.wikipedia.org/wiki/Прераст_у_Доброселици"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7278,
+          43.6283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Борачки крш (Кнић, Србија) – импозантни еруптивни вулкански масив са оштрим каменим шиљцима усред Шумадије, споменик природе.",
+        "izvor": "https://sr.wikipedia.org/wiki/Борачки_крш"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6036,
+          43.9631
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Острвица (Рудник, Србија) – стрма вулканска купа висине 758 m од андезита са остацима средњовековног утврђења, споменик природе.",
+        "izvor": "https://sr.wikipedia.org/wiki/Острвица_(Рудник)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4608,
+          44.17
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Вражји камен / Просечник (Трговиште, Србија) – три високе еруптивне камене купе изнад клисуре Пчиње са црквицом из 14. века на врху.",
+        "izvor": "https://sr.wikipedia.org/wiki/Вражји_камен"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.84,
+          42.3717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Хајдучка врата (Чврсница, БиХ) – чувени природни камени прстен пречника око 5 m на 2.000 m висине изнад кањона Диве Грабовице.",
+        "izvor": "https://sr.wikipedia.org/wiki/Хајдучка_врата"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5617,
+          43.6228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "opis": "Пруташ – „Шарeни пасови“ (Дурмитор, Црна Гора) – јединствена геолошка формација вертикалних кречњачких плоча и шарених слојева на 2.393 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Пруташ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0131,
+          43.1336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Бијеле и Самарске стијене (Велика Капела, Хрватска) – строги резерват бизарних белих крашких торњева, кукова и природних мостова.",
+        "izvor": "https://hr.wikipedia.org/wiki/Bijele_i_Samarske_stijene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9617,
+          45.2219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Тулове греде (Велебит, Хрватска) – импресивни 1 km дуг гребен белих кречњачких кукова и торњева у Парку природе Велебит.",
+        "izvor": "https://hr.wikipedia.org/wiki/Tulove_grede"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6567,
+          44.2611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Раков Шкоцјан – Мали и Велики природни мост (Словенија) – крашка долина настала урушавањем таванице џиновске пећине са два монументална моста.",
+        "izvor": "https://en.wikipedia.org/wiki/Rakov_%C5%A0kocjan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2944,
+          45.7928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Присојниково окно и Ајдовска деклица (Вршич, Словенија) – џиновски природни камени прозор (80×40 m) и лик девојке у стени Присојника.",
+        "izvor": "https://en.wikipedia.org/wiki/Prisojnik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7689,
+          46.4256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "5",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Цоцев камен (Кратово, С. Македонија) – монументални вулкански стеновити масив са пећинама и траговима праисторијског светилишта.",
+        "izvor": "https://mk.wikipedia.org/wiki/%D0%A6%D0%BE%D1%86%D0%B5%D0%B2_%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.0542,
+          42.0886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "8",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Блатни вулкани у Берки (Бузау, Румунија) – јединствени геолошки резерват „месечевог пејзажа“ где природни гас избацује хладно блато.",
+        "izvor": "https://en.wikipedia.org/wiki/Berca_Mud_Volcanoes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7128,
+          45.3592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Видиковац Црњесково (Тара, Србија) – уређени видиковац на 980 m висине са погледом на клисуру Раче и Бајину Башту.",
+        "izvor": "https://sr.wikipedia.org/wiki/Тара_(планина)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4408,
+          43.9225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Видиковац на Каблару (Овчар Бања, Србија) – врх Каблара (889 m) са стакленим видиковцем и панорамом меандара Западне Мораве.",
+        "izvor": "https://sr.wikipedia.org/wiki/Каблар"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1847,
+          43.9136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Трем (Сува планина, Србија) – највиши врх Суве планине (1.810 m) са спектакуларном северном литицом високом преко 1.000 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Трем_(врх)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.1725,
+          43.1828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Панчићев врх (Копаоник, Србија) – највиши врх Копаоника (2.017 m) са маузолејем Јосифа Панчића и широким видицима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Панчићев_врх"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8225,
+          43.2689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Јанков камен (Голија, Србија) – највиши врх Голије (1.833 m) у оквиру УНЕСКО резервата биосфере Голија–Студеница.",
+        "izvor": "https://sr.wikipedia.org/wiki/Јанков_камен"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2767,
+          43.3372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Стол (Бор, Србија) – препознатљиви кречњачки врх (1.156 m) са равним платоом и стрмим стенама у карпатској Србији.",
+        "izvor": "https://sr.wikipedia.org/wiki/Стол_(планина)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.14,
+          44.1764
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Видиковац Ћуревац (Дурмитор, Црна Гора) – највиши видиковац изнад кањона Таре (1.625 m) са погледом на 1.100 m дубок амбис.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ћуревац"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.075,
+          43.1864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Видиковац Павлова страна (Ријека Црнојевића, Црна Гора) – чувени панорамски поглед на потковичасти меандар Ријеке Црнојевића.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ријека_Црнојевића"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0642,
+          42.3458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Зла Колата (Проклетије, Црна Гора / Албанија) – највиши врх Црне Горе (2.534 m) у срцу дивљих Проклетија.",
+        "izvor": "https://sr.wikipedia.org/wiki/Зла_Колата"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8878,
+          42.485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Кучки Ком (Комови, Црна Гора) – импозантни стеновити врх Комова висине 2.487 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Комови"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6428,
+          42.6819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "2",
+        "podvrsta": "1",
+        "opis": "Зубачки кабао (Орјен, Црна Гора / БиХ) – највиши врх приморских Динарида (1.894 m) са погледом на Боку и Јадран.",
+        "izvor": "https://sr.wikipedia.org/wiki/Орјен"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.5458,
+          42.5694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Плочно (Чврсница, БиХ) – највиши врх Херцеговине (2.228 m) изнад кањона Неретве и Парка природе Блидиње.",
+        "izvor": "https://sr.wikipedia.org/wiki/Чврсница"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5644,
+          43.5994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "3",
+        "podvrsta": "2",
+        "opis": "Зелена глава (Прењ, БиХ) – највиши врх „херцеговачких Хималаја“ (2.155 m), окружен алпским долинама и стеновитим гребенима.",
+        "izvor": "https://sr.wikipedia.org/wiki/Прењ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9039,
+          43.5333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Црвене стијене (Романија, БиХ) – спектакуларни видиковац на 1.423 m висине са уређеном виа фератом „Соколов пут“.",
+        "izvor": "https://sr.wikipedia.org/wiki/Романија"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6989,
+          43.9225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Сињал / Динара (Хрватска) – највиши врх Хрватске (1.831 m) на масиву Динаре са широким погледом на Далмацију и Босну.",
+        "izvor": "https://sr.wikipedia.org/wiki/Динара"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3833,
+          44.0622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Видова гора (Брач, Хрватска) – највиши врх свих јадранских острва (778 m) са панорамом Златног рата и средњедалматинских острва.",
+        "izvor": "https://sr.wikipedia.org/wiki/Видова_гора"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6203,
+          43.2797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Мангарт и Мангартско седло (Словенија / Италија) – врх висине 2.679 m са највишим асфалтним планинским путем у Словенији (2.055 m).",
+        "izvor": "https://en.wikipedia.org/wiki/Mangart"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.655,
+          46.4394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Титов врх (Шар-планина, С. Македонија) – највиши врх Шар-планине (2.747 m) и други по висини у Северној Македонији.",
+        "izvor": "https://sr.wikipedia.org/wiki/Титов_врх"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7981,
+          41.9922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Пелистер (Баба планина, С. Македонија) – врх висине 2.601 m са погледом на Преспанско језеро и Пелагонију.",
+        "izvor": "https://sr.wikipedia.org/wiki/Пелистер"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1839,
+          41.0033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Врх Ботев (Стара планина, Бугарска) – највиши врх Старе планине (2.376 m) изнад водопада Рајско прскало.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ботев_(врх)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.9167,
+          42.7175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "6",
+        "vrsta": "1",
+        "podvrsta": "1",
+        "opis": "Парнас – врх Лијакура (Грчка) – легендарни врх висине 2.457 m изнад античког светилишта Делфи.",
+        "izvor": "https://sr.wikipedia.org/wiki/Парнас"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6228,
+          38.5356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Прашума Фељешана (Мајданпек, Србија) – строги резерват чисте букове прашуме са стаблима старијим од 300 година и високим преко 40 m.",
+        "izvor": "https://sr.wikipedia.org/wiki/Фељешана"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.8833,
+          44.3333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Национални парк Фрушка гора – Папратски до (Србија) – острвска планина Паноније са очуваним липовим и буковим шумама.",
+        "izvor": "https://sr.wikipedia.org/wiki/Фрушка_гора"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7167,
+          45.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Резерват биосфере Голија–Студеница (Србија) – први УНЕСКО резерват биосфере у Србији са нетакнутим планинским шумама и тресавама.",
+        "izvor": "https://sr.wikipedia.org/wiki/Голија"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3,
+          43.35
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Прашума Лом (Клековача, БиХ) – строги природни резерват мешовите прашуме букве, јеле и смрче површине 298 ha.",
+        "izvor": "https://sr.wikipedia.org/wiki/Прашума_Лом"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4667,
+          44.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Прашума Равна вала (Бјелашница / Игман, БиХ) – очувана динарска прашума букве и јеле на ободу Сарајева.",
+        "izvor": "https://bs.wikipedia.org/wiki/Ravna_vala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.2833,
+          43.7333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "opis": "Прашума Црна Пода (Кањон Таре, Црна Гора) – строги резерват црног бора старости преко 400 година и висине до 45 m у УНЕСКО зони.",
+        "izvor": "https://sr.wikipedia.org/wiki/Црна_Пода"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.45,
+          42.9667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "1",
+        "podvrsta": "2",
+        "opis": "Прашума Чоркова увала (Плитвичка језера, Хрватска) – нетакнута прашума букве и јеле површине 84 ha са стаблима преко 50 m висине.",
+        "izvor": "https://hr.wikipedia.org/wiki/%C4%8Corkova_uvala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.545,
+          44.8967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Прашума Прашник (Стара Градишка, Хрватска) – посебни резерват прашумског храста лужњака старог преко 300 година.",
+        "izvor": "https://hr.wikipedia.org/wiki/Pra%C5%A1nik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3167,
+          45.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "2",
+        "podvrsta": "2",
+        "opis": "Прашума Рајхенавски Рог (Кочевје, Словенија) – један од најочуванијих динарских прашумских резервата букве и јеле у Словенији.",
+        "izvor": "https://en.wikipedia.org/wiki/Rajhenavski_Rog"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.015,
+          45.6617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Шуме молике у НП Пелистер (С. Македонија) – најстарији национални парк на Балкану (1948), чувен по ендемичном петоигличном бору молика.",
+        "izvor": "https://sr.wikipedia.org/wiki/Национални_парк_Пелистер"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1917,
+          41.0167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "opis": "Прашума реке Гаши (Тропоја, Албанија) – УНЕСКО светска баштина древних букових шума у дивљим албанским Проклетијама.",
+        "izvor": "https://en.wikipedia.org/wiki/Gashi_River"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0833,
+          42.4833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "7",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "opis": "Шума Дадија–Лефкими–Суфли (Еврос, Грчка) – национални парк и једно од најзначајнијих уточишта лешинара и орлова у Европи.",
+        "izvor": "https://en.wikipedia.org/wiki/Dadia-Lefkimi-Soufli_Forest_National_Park"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2167,
+          41.1333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "8",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Радан планина – Ивање / „Ивањско чудо“ (код Бојника и Лебана, Србија) – позната деоница пута („магнетно брдо“) где угашена возила и просута вода делују као да се крећу узбрдо.",
+        "izvor": "https://sr.wikipedia.org/wiki/Ивање_(Бојник)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5852,
+          42.9925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "8",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Магнетно поље Ливетра (подножје Олимпа, Грчка) – чувена деоница пута Лептокарија–Карија где стају туристички аутобуси како би посетиоци посматрали привидно кретање возила и воде узбрдо.",
+        "izvor": "https://en.wikipedia.org/wiki/List_of_gravity_hills"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.5168,
+          40.0351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "8",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Магнетно брдо на Пентелију (код Атине, Грчка) – позната планинска деоница на прилазу Пентелију где возила у леру и предмети на путу остављају утисак кретања узбрдо.",
+        "izvor": "https://en.wikipedia.org/wiki/List_of_gravity_hills"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.8686,
+          38.0742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "8",
+        "vrsta": "3",
+        "podvrsta": "0",
+        "opis": "Магнетно брдо Будешти–Кавник / превој Нетеда (Марамуреш, Румунија) – позната деоница пута DJ109F (Panta magnetică) где паркирана возила и предмети делују као да се крећу уз нагиб.",
+        "izvor": "https://en.wikipedia.org/wiki/List_of_gravity_hills"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.903,
+          47.674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "8",
+        "vrsta": "3",
+        "podvrsta": "1",
+        "opis": "Магнетно брдо код Дабраве (Стара Загора, Бугарска) – локално позната деоница пута на којој возила у леру остављају утисак кретања узбрдо.",
+        "izvor": "https://en.wikipedia.org/wiki/List_of_gravity_hills"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.5889,
+          42.4567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "8",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "opis": "Вечне ватре – Фокул Виу / Focul Viu (Лопатари, Бузау, Румунија) – природни гасни феномен у УНЕСКО геопарку где природни гас из пукотина у земљи непрекидно гори на површини.",
+        "izvor": "https://en.wikipedia.org/wiki/Focul_Viu_(Lop%C4%83tari)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5623,
+          45.5351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "razred": "8",
+        "vrsta": "2",
+        "podvrsta": "0",
+        "opis": "Дувало / Солфатара у Коселу (Охрид, С. Македонија) – једина активна поствулканска солфатара на Балкану, споменик природе из кога непрекидно избијају сумпорни гасови и угљен-диоксид.",
+        "izvor": "https://sr.wikipedia.org/wiki/Дувало_(Косел)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.835,
+          41.1686
+        ]
+      }
+    }
+  ]
+}
