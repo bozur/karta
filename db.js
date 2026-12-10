@@ -399,6 +399,59 @@ const poolPromise = (async () => {
             ALTER TABLE teme_opcije ADD COLUMN IF NOT EXISTS boja VARCHAR(20);
         `);
 
+        // Ensure Theme 5 ("страдања Срба") options, koristi_broj, opis, and unlock status are configured
+        const theme5Check = await client.query(`SELECT id, koristi_broj FROM teme WHERE id = 5`);
+        if (theme5Check.rows.length > 0) {
+            await client.query(`
+                UPDATE teme_opcije
+                SET vrednost = 'мушкарац'
+                WHERE tema_id = 5 AND tip = 'vrsta' AND redosled = 0 AND vrednost = 'човјек'
+            `);
+
+            const theme5ExtraOptions = [
+                ['razred', 11, 'од Аустроугара'],
+                ['razred', 12, 'од Англосаксонаца'],
+                ['razred', 13, 'није одређено'],
+                ['vrsta', 5, 'више / мешовито'],
+                ['vrsta', 6, 'није одређено'],
+                ['podvrsta', 5, 'нестанак / отмица'],
+                ['podvrsta', 6, 'више облика'],
+                ['podvrsta', 7, 'није одређено']
+            ];
+            for (const [tip, redosled, vrednost] of theme5ExtraOptions) {
+                await client.query(
+                    `INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost)
+                     SELECT 5, CAST($1 AS VARCHAR), CAST($2 AS INTEGER), CAST($3 AS VARCHAR)
+                     WHERE NOT EXISTS (
+                         SELECT 1 FROM teme_opcije
+                         WHERE tema_id = 5 AND tip = CAST($1 AS VARCHAR)
+                           AND (redosled = CAST($2 AS INTEGER) OR vrednost = CAST($3 AS VARCHAR))
+                     )`,
+                    [tip, redosled, vrednost]
+                );
+            }
+
+            // One-time activation: enable koristi_broj, set detailed opis, and unlock Theme 5
+            if (!theme5Check.rows[0].koristi_broj) {
+                const theme5Opis =
+                    'Ова тема обухвата страдања Срба у ратовима, међународним, међуетничким, међуверским и идеолошким сукобима и прогонима (саобраћајне несреће, обичан криминал и природне непогоде не спадају у ову тему).\n' +
+                    'За појединачну жртву поље „број“ оставите на 1, а за заједничке гробнице, стратишта и масовне догађаје унесите укупан број страдалих (и изаберите врсту „више / мешовито“ ако су страдали заједно мушкарци, жене и дјеца). Занимања (нпр. свештено лице, учитељ) наводите у опису.\n' +
+                    'Ради избјегавања двоструког бројања, ако за неко мјесто већ постоји збирни унос, појединачне жртве из исте гробнице не додајте као засебне тачке без умањења збирног броја (поименични списак можете навести у опису или приложити као запис).\n' +
+                    'Сами логори се уносе у тему „логори за Србе“, док овдје иду конкретна стратишта, гробнице, мјеста погубљења или прогона и појединачне жртве.';
+                await client.query(
+                    `UPDATE teme
+                     SET koristi_broj = TRUE,
+                         zakljucano = FALSE,
+                         opis = $1
+                     WHERE id = 5 AND koristi_broj = FALSE`,
+                    [theme5Opis]
+                );
+                console.log('✓ Theme 5 ("страдања Срба") options updated, koristi_broj enabled, and theme unlocked');
+            } else {
+                console.log('✓ Theme 5 ("страдања Срба") options verified');
+            }
+        }
+
         // Migrate Theme 6 ("границе") options if still using legacy color podvrsta and table_6 is empty
         const theme6Check = await client.query(`SELECT id FROM teme WHERE id = 6`);
         if (theme6Check.rows.length > 0) {

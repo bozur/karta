@@ -91,9 +91,21 @@ function updateTemeResultsCount(data) {
         countEl.hide().text('');
         return;
     }
+    const koristiBroj = isThemeKoristiBroj(window.tabela || window.lastSelectedTeme, data);
+    const fmt = (n) => Number(n || 0).toLocaleString('sr-RS');
+
     if (data.mode === 'clusters') {
         const bboxCount = Number(data.bboxCount ?? data.totalCount ?? 0);
         const totalCount = Number(data.totalCount ?? bboxCount);
+        if (koristiBroj && typeof data.totalWeight === 'number') {
+            const bboxWeight = Number(data.bboxWeight ?? data.totalWeight ?? 0);
+            if (bboxCount < totalCount) {
+                countEl.text(`у погледу: ${fmt(bboxCount)} (${fmt(bboxWeight)}) / ${fmt(totalCount)} (${fmt(data.totalWeight)})`).show();
+            } else {
+                countEl.text(`уноса: ${fmt(totalCount)} (укупно: ${fmt(data.totalWeight)})`).show();
+            }
+            return;
+        }
         if (bboxCount < totalCount) {
             countEl.text(`у погледу: ${bboxCount} (кластери) / ${totalCount}`).show();
         } else {
@@ -106,6 +118,19 @@ function updateTemeResultsCount(data) {
         return;
     }
     const count = data.features.length;
+    if (koristiBroj) {
+        const bboxWeight = typeof data.bboxWeight === 'number'
+            ? data.bboxWeight
+            : data.features.reduce((acc, f) => acc + (parseInt(f && f.properties ? f.properties.b : 1, 10) || 1), 0);
+        const totalWeight = typeof data.totalWeight === 'number' ? data.totalWeight : bboxWeight;
+        if (data.viewportMode && typeof data.totalCount === 'number') {
+            countEl.text(`у погледу: ${fmt(count)} (${fmt(bboxWeight)}) / ${fmt(data.totalCount)} (${fmt(totalWeight)})`).show();
+            return;
+        }
+        const suffix = data.truncated ? '+' : '';
+        countEl.text(`приказано: ${fmt(count)}${suffix} (укупно: ${fmt(bboxWeight)})`).show();
+        return;
+    }
     if (data.viewportMode && typeof data.totalCount === 'number') {
         countEl.text(`у погледу: ${count} / ${data.totalCount}`).show();
         return;

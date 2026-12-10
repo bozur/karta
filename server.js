@@ -1287,7 +1287,7 @@ app.post('/api/search', async (req, res) => {
                 baseParams.push(['od', sql.DateTime2, odVal]);
             }
             if (doDate) {
-                baseConditions.push("vrijeme1 <= @do");
+                baseConditions.push("COALESCE(vrijeme1, vrijeme0) <= @do");
                 const doVal = normalizeHistoricalTimestamp(doDate, true);
                 baseParams.push(['do', sql.DateTime2, doVal]);
             }
@@ -1354,6 +1354,9 @@ app.post('/api/search', async (req, res) => {
             );
             const truncated = !isIdLookup && result.recordset.length > limit;
             const rows = truncated ? result.recordset.slice(0, limit) : result.recordset;
+            const totalWeight = koristiBroj
+                ? rows.reduce((acc, r) => acc + parsePositiveBroj(r.broj), 0)
+                : rows.length;
 
             payload = {
                 type: "FeatureCollection",
@@ -1363,36 +1366,42 @@ app.post('/api/search', async (req, res) => {
                 koristiBroj,
                 totalCount: rows.length,
                 bboxCount: rows.length,
+                totalWeight,
+                bboxWeight: totalWeight,
                 truncated,
                 features: mapRowsToFeatures(rows)
             };
         } else {
-            // Compute totalCount (and overall bounds on initial search without bbox)
+            // Compute totalCount + totalWeight (and overall bounds on initial search without bbox)
             const totalReq = bindBaseParams(pool.request());
             const totalSql = bbox
-                ? `SELECT COUNT(*)::int AS cnt FROM ${tableName}${baseWhere}`
-                : `SELECT COUNT(*)::int AS cnt, MIN(min_lat) AS south, MAX(max_lat) AS north, MIN(min_lng) AS west, MAX(max_lng) AS east FROM ${tableName}${baseWhere}`;
+                ? `SELECT COUNT(*)::int AS cnt, COALESCE(SUM(COALESCE(broj, 1)), 0)::bigint AS weight_sum FROM ${tableName}${baseWhere}`
+                : `SELECT COUNT(*)::int AS cnt, COALESCE(SUM(COALESCE(broj, 1)), 0)::bigint AS weight_sum, MIN(min_lat) AS south, MAX(max_lat) AS north, MIN(min_lng) AS west, MAX(max_lng) AS east FROM ${tableName}${baseWhere}`;
 
             const bboxWhere = bbox ? (baseWhere + " AND " + buildBboxCondition(bbox)) : baseWhere;
 
             let totalRow;
             let bboxCount;
+            let bboxWeight;
 
             if (bbox) {
                 const bboxCountReq = bindBboxParams(bindBaseParams(pool.request()), bbox);
                 const [totalRes, bboxRes] = await Promise.all([
                     totalReq.query(totalSql),
-                    bboxCountReq.query(`SELECT COUNT(*)::int AS cnt FROM ${tableName}${bboxWhere}`)
+                    bboxCountReq.query(`SELECT COUNT(*)::int AS cnt, COALESCE(SUM(COALESCE(broj, 1)), 0)::bigint AS weight_sum FROM ${tableName}${bboxWhere}`)
                 ]);
-                totalRow = totalRes.recordset[0] || { cnt: 0 };
+                totalRow = totalRes.recordset[0] || { cnt: 0, weight_sum: 0 };
                 bboxCount = parseInt(bboxRes.recordset[0]?.cnt, 10) || 0;
+                bboxWeight = Number(bboxRes.recordset[0]?.weight_sum) || 0;
             } else {
                 const totalRes = await totalReq.query(totalSql);
-                totalRow = totalRes.recordset[0] || { cnt: 0 };
+                totalRow = totalRes.recordset[0] || { cnt: 0, weight_sum: 0 };
                 bboxCount = parseInt(totalRow.cnt, 10) || 0;
+                bboxWeight = Number(totalRow.weight_sum) || 0;
             }
 
             const totalCount = parseInt(totalRow.cnt, 10) || 0;
+            const totalWeight = Number(totalRow.weight_sum) || 0;
             const overallBounds = (!bbox && totalRow.south !== null && totalRow.south !== undefined && totalRow.north !== null)
                 ? {
                     south: Number(totalRow.south),
@@ -1412,6 +1421,8 @@ app.post('/api/search', async (req, res) => {
                     koristiBroj,
                     totalCount,
                     bboxCount: 0,
+                    totalWeight,
+                    bboxWeight: 0,
                     bounds: overallBounds,
                     truncated: false,
                     features: []
@@ -1423,6 +1434,9 @@ app.post('/api/search', async (req, res) => {
                 const featRes = await featReq.query(
                     `SELECT ${selectCols} FROM ${tableName}${bboxWhere} LIMIT ${SEARCH_DIRECT_LIMIT}`
                 );
+                const actualBboxWeight = koristiBroj
+                    ? featRes.recordset.reduce((acc, r) => acc + parsePositiveBroj(r.broj), 0)
+                    : featRes.recordset.length;
                 payload = {
                     type: "FeatureCollection",
                     mode: "features",
@@ -1430,6 +1444,8 @@ app.post('/api/search', async (req, res) => {
                     koristiBroj,
                     totalCount,
                     bboxCount: featRes.recordset.length,
+                    totalWeight,
+                    bboxWeight: actualBboxWeight,
                     bounds: overallBounds,
                     truncated: false,
                     features: mapRowsToFeatures(featRes.recordset)
@@ -1495,6 +1511,8 @@ app.post('/api/search', async (req, res) => {
                     koristiBroj,
                     totalCount,
                     bboxCount,
+                    totalWeight,
+                    bboxWeight,
                     bounds: overallBounds,
                     truncated: false,
                     features: [],
