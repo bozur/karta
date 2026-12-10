@@ -2509,20 +2509,39 @@ function runPlayback() {
     // Clear any previous alerts
     $('#playback_alert_row').hide();
 
+    // Read step count or daily mode from dropdown
+    const rawStepVal = String($('#playback_steps_select').val() || '100');
+    const isDaily = rawStepVal === 'daily';
+    const MS_PER_DAY = 86400000;
+
+    let selectedSteps;
+    let dailyStart = null;
+    if (isDaily) {
+        dailyStart = Math.floor(window.playbackState.minDate / MS_PER_DAY) * MS_PER_DAY;
+        const dailyEnd = Math.floor(window.playbackState.maxDate / MS_PER_DAY) * MS_PER_DAY + MS_PER_DAY;
+        selectedSteps = Math.max(1, Math.round((dailyEnd - dailyStart) / MS_PER_DAY));
+        if (selectedSteps > 2000) {
+            $('#playback_alert_msg').text('За корак „1 дан“ сузите временски опсег на највише 2.000 дана (~5 година). Тренутно: ' + selectedSteps + ' дана.');
+            $('#playback_alert_row').show();
+            return;
+        }
+    } else {
+        selectedSteps = parseInt(rawStepVal, 10) || 100;
+    }
+
     // Prepare state
     window.playbackState.isRunning = true;
     window.playbackState.isPaused = false;
     window.playbackState.currentStep = 0;
     window.playbackState.currentDogadjajId = null;
-
-    // Read step count from dropdown
-    const selectedSteps = parseInt($('#playback_steps_select').val()) || 100;
+    window.playbackState.isDaily = isDaily;
+    window.playbackState.dailyStart = dailyStart;
     window.playbackState.totalSteps = selectedSteps;
 
-    // Configure scrubber and default speed (1s for borders, 3s for other themes)
+    // Configure scrubber and default speed (1s for borders/daily, 3s for other themes)
     const activeTabelaId = window.temeState.searchData ? window.temeState.searchData.tabela : null;
     const isBorder = typeof window.isBorderTheme === 'function' && window.isBorderTheme(activeTabelaId);
-    const defaultMs = isBorder ? 1000 : 3000;
+    const defaultMs = (isBorder || isDaily) ? 1000 : 3000;
     if ($('#playback_speed_select').length) {
         $('#playback_speed_select').val(String(defaultMs));
     }
@@ -2534,9 +2553,9 @@ function runPlayback() {
     // Reset Pause icon to Pause state (in case it was Play)
     $('#playback_pause_btn').removeClass('bi-play-btn-fill').addClass('bi-pause-btn-fill').attr('title', 'заустави');
 
-    // Calculate step size: (max - min) / totalSteps
+    // Calculate step size
     const diff = window.playbackState.maxDate - window.playbackState.minDate;
-    window.playbackState.stepSizeDays = diff / window.playbackState.totalSteps;
+    window.playbackState.stepSizeDays = isDaily ? MS_PER_DAY : (diff / window.playbackState.totalSteps);
 
     console.log('Starting playback: Steps', window.playbackState.totalSteps, 'Step Size', window.playbackState.stepSizeDays);
 
@@ -2588,12 +2607,19 @@ function updatePlaybackStep() {
     const tabelaId = window.temeState && window.temeState.searchData ? window.temeState.searchData.tabela : null;
     const isBorder = typeof window.isBorderTheme === 'function' && window.isBorderTheme(tabelaId);
 
-    const start = window.playbackState.minDate + (window.playbackState.currentStep * window.playbackState.stepSizeDays);
-    const end = start + window.playbackState.stepSizeDays;
+    const isDaily = Boolean(window.playbackState.isDaily);
+    const start = isDaily
+        ? window.playbackState.dailyStart + (window.playbackState.currentStep * window.playbackState.stepSizeDays)
+        : window.playbackState.minDate + (window.playbackState.currentStep * window.playbackState.stepSizeDays);
+    const end = isDaily
+        ? (start + window.playbackState.stepSizeDays - 1)
+        : (start + window.playbackState.stepSizeDays);
     const totalSpan = window.playbackState.maxDate - window.playbackState.minDate;
-    const snapshotTime = window.playbackState.totalSteps > 1
-        ? window.playbackState.minDate + (window.playbackState.currentStep / (window.playbackState.totalSteps - 1)) * totalSpan
-        : window.playbackState.minDate;
+    const snapshotTime = isDaily
+        ? (start + 43200000)
+        : (window.playbackState.totalSteps > 1
+            ? window.playbackState.minDate + (window.playbackState.currentStep / (window.playbackState.totalSteps - 1)) * totalSpan
+            : window.playbackState.minDate);
     const isLastStep = window.playbackState.currentStep >= (window.playbackState.totalSteps - 1);
 
     // Sync scrubber position
@@ -2605,6 +2631,8 @@ function updatePlaybackStep() {
     let infoText;
     if (isBorder) {
         infoText = formatDateForDisplay(new Date(snapshotTime));
+    } else if (isDaily) {
+        infoText = formatDateForDisplay(new Date(start));
     } else {
         const startStr = formatDateForDisplay(new Date(start));
         const endStr = formatDateForDisplay(new Date(end));

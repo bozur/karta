@@ -988,24 +988,38 @@ $(document).ready(function () {
 
     window.createIcon = function (r, tabela, broj) {
         var n = parseInt(broj, 10) || 1;
+        var cleanT = String(tabela || '').replace(/^Table_/i, '').trim();
         var iconUrl = 'ikone/' + tabela + '/' + r + '.png';
         if (n <= 1) {
             return new LeafIcon({
                 iconUrl: iconUrl
             });
         }
-        var scale = Math.min(1.85, 1 + 0.14 * Math.log10(n));
+        var scale;
+        var showHalo = true;
+        if (cleanT === '14') {
+            // Wider dynamic range for battles (from ~50 to 250,000 fighters) so small skirmishes stay compact
+            // while major army battles stand out clearly on the map
+            var logN = Math.log10(Math.max(10, n));
+            var t = Math.max(0, Math.min(1, (logN - 2) / 3.4));
+            scale = 0.68 + 0.92 * Math.pow(t, 1.35);
+            showHalo = n >= 10000;
+        } else {
+            scale = Math.min(1.85, 1 + 0.14 * Math.log10(n));
+        }
         var w = Math.round(32 * scale);
         var h = Math.round(37 * scale);
         var haloSize = Math.round(w * 1.15);
         var label = window.formatCompactBroj(n);
         var exact = n.toLocaleString('sr-RS');
+        var badgeFont = cleanT === '14' ? '9px' : '10px';
+        var badgePad = cleanT === '14' ? '1px 3px' : '2px 4px';
         return L.divIcon({
             className: 'karta-weighted-icon',
             html: '<div title="' + exact + '" style="position:relative; width:' + w + 'px; height:' + h + 'px; display:flex; align-items:center; justify-content:center;">' +
-                '<span style="position:absolute; width:' + haloSize + 'px; height:' + haloSize + 'px; border-radius:50%; background:rgba(217,83,79,0.22); border:1px solid rgba(217,83,79,0.45); pointer-events:none;"></span>' +
+                (showHalo ? '<span style="position:absolute; width:' + haloSize + 'px; height:' + haloSize + 'px; border-radius:50%; background:rgba(217,83,79,0.20); border:1px solid rgba(217,83,79,0.42); pointer-events:none;"></span>' : '') +
                 '<img src="' + iconUrl + '" style="position:relative; width:' + w + 'px; height:' + h + 'px; display:block;" />' +
-                '<span style="position:absolute; right:-6px; bottom:-4px; background:#222; color:#fff; font-size:10px; font-weight:700; line-height:1; padding:2px 4px; border-radius:8px; border:1px solid #fff; white-space:nowrap; box-shadow:0 1px 3px rgba(0,0,0,0.4);">' + label + '</span>' +
+                '<span style="position:absolute; right:-5px; bottom:-3px; background:#222; color:#fff; font-size:' + badgeFont + '; font-weight:700; line-height:1; padding:' + badgePad + '; border-radius:7px; border:1px solid #fff; white-space:nowrap; box-shadow:0 1px 3px rgba(0,0,0,0.4);">' + label + '</span>' +
                 '</div>',
             iconSize: [w, h],
             iconAnchor: [Math.round(w / 2), h],
