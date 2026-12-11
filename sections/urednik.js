@@ -2790,6 +2790,18 @@ function searchUsers(page = 1) {
         });
 }
 
+function formatUserLoginDateTime(dateValue) {
+    if (!dateValue) return '-';
+    const d = new Date(dateValue);
+    if (Number.isNaN(d.getTime())) return '-';
+    const day = String(d.getDate()).padStart(2, '0');
+    const month = String(d.getMonth() + 1).padStart(2, '0');
+    const year = d.getFullYear();
+    const hours = String(d.getHours()).padStart(2, '0');
+    const minutes = String(d.getMinutes()).padStart(2, '0');
+    return `${day}.${month}.${year}. ${hours}:${minutes}`;
+}
+
 function renderUserResults(results, meta) {
     const resultsDiv = $('#user_search_results');
     const summaryDiv = $('#user_search_summary');
@@ -2832,7 +2844,7 @@ function renderUserResults(results, meta) {
 
             const metaParts = [];
             if (user.pristup1) {
-                metaParts.push(new Date(user.pristup1).toLocaleDateString('sr-RS'));
+                metaParts.push(formatUserLoginDateTime(user.pristup1));
             }
             if (user.brojac_doprinosa > 0) {
                 metaParts.push(`уноса: ${user.brojac_doprinosa}`);
@@ -2939,8 +2951,8 @@ async function showUserDetails(userId) {
             $('#u_detail_img').attr('src', u.slika_url || 'slike/user-icon.png');
 
             // Populate stats
-            $('#u_detail_p0').text(u.pristup0 ? new Date(u.pristup0).toLocaleDateString('sr-RS') : '-');
-            $('#u_detail_p1').text(u.pristup1 ? new Date(u.pristup1).toLocaleDateString('sr-RS') : '-');
+            $('#u_detail_p0').text(formatUserLoginDateTime(u.pristup0));
+            $('#u_detail_p1').text(formatUserLoginDateTime(u.pristup1));
             $('#u_detail_count').text(u.brojac_pristupa || 0);
             $('#u_detail_stavki').text(u.brojac_stavki || 0);
             $('#u_detail_dogadjaja').text(u.brojac_dogadjaja || 0);
