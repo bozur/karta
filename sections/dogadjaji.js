@@ -759,7 +759,9 @@ function openDogadjajDetails(id) {
 
 window.openDogadjajDetails = openDogadjajDetails;
 
-function viewDogadjaj(id) {
+function viewDogadjaj(id, options) {
+    const opts = options || {};
+    const shouldPan = opts.panTo !== false;
     console.log('Viewing dogadjaj with ID:', id);
 
     fetch('/api/dogadjaji/search', {
@@ -815,8 +817,10 @@ function viewDogadjaj(id) {
                         // Sync with window variable for playback access
                         window.currentDogadjajiMarker = currentDogadjajiMarker;
 
-                        // Pan to marker without changing zoom
-                        karta.panTo([lat, lng]);
+                        // Pan to marker without changing zoom (skipped during playback)
+                        if (shouldPan) {
+                            karta.panTo([lat, lng]);
+                        }
                     } else {
                         console.error('Could not parse coordinates:', dogadjaj.koordinate);
                     }

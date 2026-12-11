@@ -2280,6 +2280,22 @@ function initPlaybackUI() {
         startPlayback();
     });
 
+    // Toggle događaji visibility during playback
+    $('#playback_show_dogadjaji_checkbox').off('change').on('change', function () {
+        if (!$(this).is(':checked') && window.playbackState && window.playbackState.currentDogadjajId !== null) {
+            window.playbackState.currentDogadjajId = null;
+            if (typeof window.closeDogadjajLayer === 'function') {
+                window.closeDogadjajLayer();
+            } else {
+                $('#dogadjaj_layer').removeClass('show');
+            }
+            if (typeof window.currentDogadjajiMarker !== 'undefined' && window.currentDogadjajiMarker !== null) {
+                karta.removeLayer(window.currentDogadjajiMarker);
+                window.currentDogadjajiMarker = null;
+            }
+        }
+    });
+
     // Close layer button
     $(document).off('click', '#playback_close').on('click', '#playback_close', function () {
         stopPlayback();
@@ -2704,8 +2720,22 @@ function updatePlaybackStep() {
         }
     }
 
-    // Check for događaji in current time window
-    if (window.temeState && window.temeState.dogadjajiResults && window.temeState.dogadjajiResults.length > 0) {
+    // Check for događaji in current time window (only when enabled in playback controls)
+    const showPlaybackDogadjaji = $('#playback_show_dogadjaji_checkbox').is(':checked');
+    if (!showPlaybackDogadjaji) {
+        if (window.playbackState.currentDogadjajId !== null) {
+            window.playbackState.currentDogadjajId = null;
+            if (typeof window.closeDogadjajLayer === 'function') {
+                window.closeDogadjajLayer();
+            } else {
+                $('#dogadjaj_layer').removeClass('show');
+            }
+            if (typeof window.currentDogadjajiMarker !== 'undefined' && window.currentDogadjajiMarker !== null) {
+                karta.removeLayer(window.currentDogadjajiMarker);
+                window.currentDogadjajiMarker = null;
+            }
+        }
+    } else if (window.temeState && window.temeState.dogadjajiResults && window.temeState.dogadjajiResults.length > 0) {
         let matchingDogadjaj = null;
 
         for (const dogadjaj of window.temeState.dogadjajiResults) {
@@ -2739,13 +2769,13 @@ function updatePlaybackStep() {
         }
 
         if (matchingDogadjaj && matchingDogadjaj.id !== window.playbackState.currentDogadjajId) {
-            // New događaj in window - show it
+            // New događaj in window - show it without panning the map
             console.log('Showing događaj:', matchingDogadjaj.id, matchingDogadjaj.opis);
             window.playbackState.currentDogadjajId = matchingDogadjaj.id;
 
-            // Call the global viewDogadjaj function
+            // Call the global viewDogadjaj function without re-centering the map
             if (typeof window.viewDogadjaj === 'function') {
-                window.viewDogadjaj(matchingDogadjaj.id);
+                window.viewDogadjaj(matchingDogadjaj.id, { panTo: false });
             } else {
                 console.error('window.viewDogadjaj function not found');
             }
