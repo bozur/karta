@@ -25,6 +25,7 @@
     { "id": "komita", "naziv": "Комита", "kategorija": "ustanici", "opis": "Српски комита из Старе Србије и Македоније", "url": "/slike/avatari/kolekcija/komita.webp" },
     { "id": "uskok", "naziv": "Ускок", "kategorija": "ustanici", "opis": "Приморски и далматински ускок", "url": "/slike/avatari/kolekcija/uskok.webp" },
     { "id": "hajduk", "naziv": "Хајдук", "kategorija": "ustanici", "opis": "Народни хајдук са шубаром и токама", "url": "/slike/avatari/kolekcija/hajduk.webp" },
+    { "id": "perjanik", "naziv": "Перјаник", "kategorija": "ustanici", "opis": "Црногорски перјаник у свечаној одори са перјаницом", "url": "/slike/avatari/kolekcija/perjanik.webp" },
     { "id": "patrijarh", "naziv": "Патријарх", "kategorija": "duhovnost", "opis": "Српски патријарх са белом панакамилавком", "url": "/slike/avatari/kolekcija/patrijarh.webp" },
     { "id": "vladika", "naziv": "Владика", "kategorija": "duhovnost", "opis": "Православни владика са златном митром", "url": "/slike/avatari/kolekcija/vladika.webp" },
     { "id": "monah", "naziv": "Монах-летописац", "kategorija": "duhovnost", "opis": "Средњовековни монах са пергаментом и пером", "url": "/slike/avatari/kolekcija/monah.webp" },
@@ -36,6 +37,7 @@
     { "id": "kovac", "naziv": "Ковач", "kategorija": "zanimanja", "opis": "Народни ковач са чекићем и кожном кецељом", "url": "/slike/avatari/kolekcija/kovac.webp" },
     { "id": "vezilja", "naziv": "Везиља", "kategorija": "zanimanja", "opis": "Народна везиља са венцем божура и жита", "url": "/slike/avatari/kolekcija/vezilja.webp" },
     { "id": "kartograf", "naziv": "Картограф", "kategorija": "zanimanja", "opis": "Стари картограф и путописац са компасом", "url": "/slike/avatari/kolekcija/kartograf.webp" },
+    { "id": "pero", "naziv": "Перо и мастионица", "kategorija": "zanimanja", "opis": "Гушчје перо, мастионица и свитак летописца", "url": "/slike/avatari/kolekcija/pero.webp" },
     { "id": "licnost_karadjordje", "naziv": "Карађорђе Петровић", "kategorija": "licnosti", "opis": "Вожд Првог српског устанка", "url": "/slike/avatari/kolekcija/licnost_karadjordje.webp" },
     { "id": "licnost_knez_milos", "naziv": "Кнез Милош Обреновић", "kategorija": "licnosti", "opis": "Вођа Другог српског устанка и кнез Србије", "url": "/slike/avatari/kolekcija/licnost_knez_milos.webp" },
     { "id": "licnost_hajduk_veljko", "naziv": "Хајдук Вељко Петровић", "kategorija": "licnosti", "opis": "Устанички војвода и бранилац Неготина", "url": "/slike/avatari/kolekcija/licnost_hajduk_veljko.webp" },
@@ -51,6 +53,11 @@
     { "id": "licnost_nadezda_petrovic", "naziv": "Надежда Петровић", "kategorija": "licnosti", "opis": "Сликарка и добровољна болничарка у ратовима", "url": "/slike/avatari/kolekcija/licnost_nadezda_petrovic.webp" },
     { "id": "licnost_desanka_maksimovic", "naziv": "Десанка Максимовић", "kategorija": "licnosti", "opis": "Велика српска песникиња", "url": "/slike/avatari/kolekcija/licnost_desanka_maksimovic.webp" },
     { "id": "kapa_sajkaca", "naziv": "Шајкача са кокардом", "kategorija": "kape", "opis": "Српска шајкача са краљевском кокардом и храстовим венцем", "url": "/slike/avatari/kolekcija/kapa_sajkaca.webp" },
+    { "id": "kapa_licka", "naziv": "Личка капа", "kategorija": "kape", "opis": "Традиционална црвена личка капа са црним ресама", "url": "/slike/avatari/kolekcija/kapa_licka.webp" },
+    { "id": "kapa_subara_ravna", "naziv": "Шубара (равна)", "kategorija": "kape", "opis": "Традиционална српска шубара са равним врхом", "url": "/slike/avatari/kolekcija/kapa_subara_ravna.webp" },
+    { "id": "kapa_subara_preklop", "naziv": "Шубара (преклопљена)", "kategorija": "kape", "opis": "Висока народна шубара са преклопљеним врхом", "url": "/slike/avatari/kolekcija/kapa_subara_preklop.webp" },
+    { "id": "kapa_fes", "naziv": "Црвени фес", "kategorija": "kape", "opis": "Српски црвени фес са црном свиленом кићанком", "url": "/slike/avatari/kolekcija/kapa_fes.webp" },
+    { "id": "kapa_kece", "naziv": "Бело кече", "kategorija": "kape", "opis": "Стара српска бела ваљана вунена капа", "url": "/slike/avatari/kolekcija/kapa_kece.webp" },
     { "id": "kokarda_kralja_petra_1", "naziv": "Кокарда краља Петра I", "kategorija": "kokarde", "opis": "Историјска кокарда са краљевским монограмом П I", "url": "/slike/avatari/kolekcija/kokarda_kralja_petra_1.webp" },
     { "id": "kokarda_kralja_aleksandra_1", "naziv": "Кокарда краља Александра I", "kategorija": "kokarde", "opis": "Историјска кокарда са краљевским монограмом А I", "url": "/slike/avatari/kolekcija/kokarda_kralja_aleksandra_1.webp" },
     { "id": "kokarda_kralja_petra_2", "naziv": "Кокарда краља Петра II", "kategorija": "kokarde", "opis": "Историјска кокарда са краљевским монограмом П II", "url": "/slike/avatari/kolekcija/kokarda_kralja_petra_2.webp" },
@@ -68,6 +75,12 @@
     { "id": "sablja", "naziv": "Сабља", "kategorija": "oruzje", "opis": "Историјска парадна и ратничка сабља", "url": "/slike/avatari/kolekcija/sablja.webp" },
     { "id": "jatagan", "naziv": "Јатаган", "kategorija": "oruzje", "opis": "Историјски балкански јатаган са сребрним балчаком", "url": "/slike/avatari/kolekcija/jatagan.webp" },
     { "id": "luk_strela", "naziv": "Лук и стрела", "kategorija": "oruzje", "opis": "Средњовековни српски лук и стрела", "url": "/slike/avatari/kolekcija/luk_strela.webp" },
-    { "id": "koplje", "naziv": "Витешко копље", "kategorija": "oruzje", "opis": "Средњовековно копље са заставицом", "url": "/slike/avatari/kolekcija/koplje.webp" }
+    { "id": "koplje", "naziv": "Витешко копље", "kategorija": "oruzje", "opis": "Средњовековно копље са заставицом", "url": "/slike/avatari/kolekcija/koplje.webp" },
+    { "id": "konj_vranac", "naziv": "Вранац", "kategorija": "zivotinje", "opis": "Епски црни коњ који се пропиње", "url": "/slike/avatari/kolekcija/konj_vranac.webp" },
+    { "id": "konj_belac", "naziv": "Белац", "kategorija": "zivotinje", "opis": "Племенити бели коњ који се пропиње", "url": "/slike/avatari/kolekcija/konj_belac.webp" },
+    { "id": "konj_zelenko", "naziv": "Зеленко", "kategorija": "zivotinje", "opis": "Епски сиво-јабучасти коњ који се пропиње", "url": "/slike/avatari/kolekcija/konj_zelenko.webp" },
+    { "id": "ptica_soko", "naziv": "Сиви соко", "kategorija": "zivotinje", "opis": "Сиви соко из српских епских песама", "url": "/slike/avatari/kolekcija/ptica_soko.webp" },
+    { "id": "ptica_orao", "naziv": "Сури орао", "kategorija": "zivotinje", "opis": "Планински сури орао раширених крила", "url": "/slike/avatari/kolekcija/ptica_orao.webp" },
+    { "id": "ptica_golub", "naziv": "Бели голуб", "kategorija": "zivotinje", "opis": "Бели голуб мира са маслиновом гранчицом", "url": "/slike/avatari/kolekcija/ptica_golub.webp" }
   ]
 }

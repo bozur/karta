@@ -423,6 +423,11 @@ const poolPromise = (async () => {
                 SET vrednost = 'мушкарац'
                 WHERE tema_id = 5 AND tip = 'vrsta' AND redosled = 0 AND vrednost = 'човјек'
             `);
+            await client.query(`
+                UPDATE teme_opcije
+                SET vrednost = 'од муслимана'
+                WHERE tema_id = 5 AND tip = 'razred' AND redosled = 6 AND vrednost = 'од босанских муслимана'
+            `);
 
             const theme5ExtraOptions = [
                 ['razred', 11, 'од Аустроугара'],
