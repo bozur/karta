@@ -119,6 +119,56 @@
             applyBaseLayer();
         });
 
+    var smallPolygonHelpers = [];
+
+    function clearSmallPolygonHelpers() {
+        for (var i = 0; i < smallPolygonHelpers.length; i++) {
+            var h = smallPolygonHelpers[i];
+            map.off('zoomend', h.update);
+            if (h.marker && map.hasLayer(h.marker)) {
+                map.removeLayer(h.marker);
+            }
+        }
+        smallPolygonHelpers = [];
+    }
+
+    function attachSmallPolygonHelper(layer, temaId, razredIdx, broj, koristiBroj, popupHtml) {
+        if (Number(temaId) === 6 || typeof layer.getBounds !== 'function') return;
+        var helper = { marker: null, update: null };
+        var SMALL_POLY_PX = 36;
+        helper.update = function () {
+            if (!map.hasLayer(layer)) {
+                if (helper.marker && map.hasLayer(helper.marker)) {
+                    map.removeLayer(helper.marker);
+                }
+                return;
+            }
+            var bounds = layer.getBounds();
+            if (!bounds || !bounds.isValid()) return;
+            var nw = map.latLngToContainerPoint(bounds.getNorthWest());
+            var se = map.latLngToContainerPoint(bounds.getSouthEast());
+            var maxDimPx = Math.max(Math.abs(se.x - nw.x), Math.abs(se.y - nw.y));
+            if (maxDimPx < SMALL_POLY_PX) {
+                if (!helper.marker) {
+                    helper.marker = L.marker(bounds.getCenter(), {
+                        icon: makeIcon(temaId, razredIdx, broj, koristiBroj)
+                    });
+                    if (popupHtml) {
+                        helper.marker.bindPopup(popupHtml);
+                    }
+                }
+                if (!map.hasLayer(helper.marker)) {
+                    helper.marker.addTo(map);
+                }
+            } else if (helper.marker && map.hasLayer(helper.marker)) {
+                map.removeLayer(helper.marker);
+            }
+        };
+        map.on('zoomend', helper.update);
+        smallPolygonHelpers.push(helper);
+        setTimeout(helper.update, 0);
+    }
+
     var toggleBtn = document.getElementById('pregled_toggle_layer');
     var layerLabel = document.getElementById('pregled_layer_label');
     if (toggleBtn) {
@@ -382,6 +432,7 @@
             var boundsAcc = L.latLngBounds([]);
 
             // Update shapes (borders/polygons/lines)
+            clearSmallPolygonHelpers();
             if (activeShapeLayer) {
                 map.removeLayer(activeShapeLayer);
                 activeShapeLayer = null;
@@ -410,7 +461,13 @@
                         };
                     },
                     onEachFeature: function (feature, layer) {
-                        layer.bindPopup(buildFeaturePopup(feature));
+                        var popupHtml = buildFeaturePopup(feature);
+                        layer.bindPopup(popupHtml);
+                        var gType = feature && feature.geometry && feature.geometry.type;
+                        if (!isBorder && (gType === 'Polygon' || gType === 'MultiPolygon')) {
+                            var p = feature.properties || {};
+                            attachSmallPolygonHelper(layer, data.temaId, p.r, p.b, data.koristiBroj, popupHtml);
+                        }
                     }
                 }).addTo(map);
                 if (isBorder && typeof window.renderBorderOuterOutlines === 'function') {
