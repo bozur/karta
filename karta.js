@@ -440,6 +440,14 @@ $(document).ready(function () {
                     '<div style="margin-bottom: 5px;"><b>извор:</b> ' + window.formatIzvorLinks(data.izv) + '</div>' +
                     '<div style="margin-bottom: 5px;"><b>запис:</b> ' + (data.zapis ? '<a href="/api/zapisi/' + data.zapis + '" target="_blank" style="color: darkorange;">' + (data.zapis_naziv || data.zapis) + '</a>' : '') + '</div>' +
                     '<div style="margin-bottom: 5px;"><b>унето:</b> ' + formatDate(data.dodao_vrijeme) + ' &nbsp;&nbsp;<b>измјењено:</b> ' + formatDate(data.izmjenio_vrijeme) + '</div>' +
+                    '<div style="margin: 8px 0 6px 0; display: flex; flex-direction: column; gap: 4px;">' +
+                    '<div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">' +
+                    '<button type="button" id="btn_share_point_link" class="btn btn-sm btn-outline-warning" style="color: #8a5600; border-color: #f5a615; font-weight: 600;">' +
+                    '<i class="bi bi-share-fill"></i> Подијели као јавну везу</button>' +
+                    '<span id="share_point_status" style="font-size: 0.78rem; color: #28a745; display: none;"></span>' +
+                    '</div>' +
+                    '<div style="font-size: 0.74rem; color: #666;">Везу за групни приказ направите у „Подршка &rarr; друштвене мреже“.</div>' +
+                    '</div>' +
                     '<hr style="border-top: 1px solid #ccc; margin-top: 10px;">' +
                     '<div id="teme_comments_container"></div>';
 
@@ -447,6 +455,37 @@ $(document).ready(function () {
                 if (!sidebar.isVisible()) { sidebar.show(); }
                 idpointinfo = String(idpoint);
                 idpointtable = activeTabela;
+
+                $('#btn_share_point_link').off('click').on('click', function () {
+                    var $btn = $(this);
+                    var $st = $('#share_point_status');
+                    $btn.prop('disabled', true);
+                    fetch('/api/share-link?tema=' + encodeURIComponent(activeTabela) + '&id=' + encodeURIComponent(idpoint))
+                        .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || 'Грешка'); return j; }); })
+                        .then(function (resData) {
+                            var linkToCopy = resData.displayUrl || resData.punycodeUrl;
+                            if (navigator.clipboard && navigator.clipboard.writeText) {
+                                return navigator.clipboard.writeText(linkToCopy).then(function () { return linkToCopy; });
+                            }
+                            var ta = document.createElement('textarea');
+                            ta.value = linkToCopy;
+                            document.body.appendChild(ta);
+                            ta.select();
+                            document.execCommand('copy');
+                            document.body.removeChild(ta);
+                            return linkToCopy;
+                        })
+                        .then(function () {
+                            $st.css('color', '#28a745').text('Јавна веза копирана (детаљи и мишљења видљиви без пријаве)!').show();
+                            setTimeout(function () { $st.fadeOut(300); }, 4000);
+                        })
+                        .catch(function (err) {
+                            $st.css('color', '#dc3545').text(err.message || 'Није могуће креирати јавну везу.').show();
+                        })
+                        .finally(function () {
+                            $btn.prop('disabled', false);
+                        });
+                });
 
                 // Initialize comments plugin
                 const userProfilePic = window.currentUserProfilePic || 'slike/user-icon.png';

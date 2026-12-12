@@ -621,6 +621,69 @@
                     style="display: none; font-size: 0.8rem; margin-top: 6px; color: #28a745; font-weight: 600;">
                 </div>
 
+                <!-- Интерактивна јавна веза тренутног приказа карте -->
+                <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #dee2e6;">
+                    <div style="font-weight: 600; font-size: 0.84rem; margin-bottom: 4px;">
+                        Јавна веза за групни приказ карте
+                    </div>
+                    <div style="font-size: 0.75rem; color: #555; margin-bottom: 7px; line-height: 1.4;">
+                        Направите јавну везу коју други могу одмах отворити без пријаве да виде тренутни распоред ставки на карти (пун опис и претрага остају за пријављене кориснике).
+                    </div>
+
+                    <!-- Уредничке додатне опције (приказују се само уреднику/власнику) -->
+                    <div id="podrska_urednik_prikaz_opcije" style="display: none; background: #fff; border: 1px solid #e2e5ea; border-radius: 5px; padding: 8px; margin-bottom: 8px;">
+                        <div style="font-size: 0.76rem; font-weight: 600; color: #8a5600; margin-bottom: 5px;">
+                            Уредничке опције приказа
+                        </div>
+                        <input type="text" id="podrska_javni_naslov" class="form-control form-control-sm mb-1" maxlength="180"
+                            placeholder="Наслов приказа (нпр. Српски топоними у Албанији)" style="font-size: 0.8rem;">
+                        <textarea id="podrska_javni_opis" class="form-control form-control-sm mb-1" rows="2" maxlength="600"
+                            placeholder="Кратак уводни опис за посјетиоце (опционо)" style="font-size: 0.8rem;"></textarea>
+                        <input type="text" id="podrska_javni_slug" class="form-control form-control-sm mb-1" maxlength="60"
+                            placeholder="Прилагођена адреса, латиница (нпр. toponimi-albanija — опционо)" style="font-size: 0.8rem;">
+                        <div class="form-check" style="font-size: 0.78rem; margin-top: 4px;">
+                            <input class="form-check-input" type="checkbox" id="podrska_javni_pun_opis">
+                            <label class="form-check-label" for="podrska_javni_pun_opis">
+                                Прикажи пун опис и изворе (укључити нпр. за емисије)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-check mb-2" style="font-size: 0.78rem;">
+                        <input class="form-check-input" type="checkbox" id="podrska_javni_autoplay">
+                        <label class="form-check-label" for="podrska_javni_autoplay">
+                            Аутоматски покрени филм кроз вријеме при отварању везе
+                        </label>
+                    </div>
+
+                    <button type="button" class="btn btn-sm btn-warning font-weight-bold btn-block" id="podrska_btn_javni_link"
+                        style="color: #14181f; font-size: 0.82rem;">
+                        <i class="bi bi-link-45deg"></i> Направи јавну везу за тренутни приказ
+                    </button>
+
+                    <div id="podrska_javni_link_rezultat" style="display: none; margin-top: 7px;">
+                        <div class="input-group input-group-sm">
+                            <input type="text" id="podrska_javni_link_input" class="form-control" readonly style="font-size: 0.78rem; background: #fff;">
+                            <div class="input-group-append">
+                                <button type="button" class="btn btn-outline-secondary" id="podrska_javni_link_kopiraj" title="Копирај линк">
+                                    <i class="bi bi-clipboard"></i>
+                                </button>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-warning" id="podrska_javni_link_otvori"
+                                    style="color: #8a5600;" title="Отвори преглед">
+                                    <i class="bi bi-box-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="podrska_urednik_prikazi_lista_wrap" style="display: none; margin-top: 8px;">
+                        <div style="font-size: 0.76rem; font-weight: 600; color: #444; margin-bottom: 4px;">
+                            Сачувани јавни прикази:
+                        </div>
+                        <div id="podrska_urednik_prikazi_lista" style="max-height: 150px; overflow-y: auto; font-size: 0.76rem;"></div>
+                    </div>
+                </div>
+
                 <div class="podrska-deljenje-red">
                     <button type="button" class="podrska-deljenje-btn" id="podrska_deli_viber" title="Подели на Viber">
                         <i class="bi bi-chat-dots" style="color: #7360f2;"></i> Viber

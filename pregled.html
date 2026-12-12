@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>{{OG_TITLE}}</title>
+  <meta name="description" content="{{OG_DESCRIPTION}}">
+
+  <!-- Open Graph / Facebook / Viber / WhatsApp / Telegram -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="КАРТА.СРБ">
+  <meta property="og:locale" content="sr_RS">
+  <meta property="og:title" content="{{OG_TITLE}}">
+  <meta property="og:description" content="{{OG_DESCRIPTION}}">
+  <meta property="og:url" content="{{OG_URL}}">
+  <meta property="og:image" content="{{OG_IMAGE}}">
+  <meta property="og:image:secure_url" content="{{OG_IMAGE}}">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{OG_TITLE}}">
+  <meta name="twitter:description" content="{{OG_DESCRIPTION}}">
+  <meta name="twitter:image" content="{{OG_IMAGE}}">
+
+  <link rel="shortcut icon" href="/slike/icon.ico">
+  <meta name="theme-color" content="#14181f">
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"
+    integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A=="
+    crossorigin="" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css">
+
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: #14181f;
+      color: #222;
+      overflow: hidden;
+    }
+
+    .pregled-topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 54px;
+      background: #14181f;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 14px;
+      z-index: 1200;
+      border-bottom: 1px solid rgba(245, 166, 21, 0.35);
+      gap: 10px;
+    }
+
+    .pregled-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .pregled-brand img {
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+    }
+
+    .pregled-brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .pregled-brand-name {
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #f5a615;
+      letter-spacing: 0.4px;
+      line-height: 1.1;
+    }
+
+    .pregled-brand-sub {
+      font-size: 0.74rem;
+      color: #cfd6e0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 42vw;
+    }
+
+    .pregled-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .pregled-btn-secondary {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 0.82rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: background 0.15s;
+    }
+
+    .pregled-btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .pregled-btn-cta {
+      background: #f5a615;
+      color: #14181f;
+      border: none;
+      border-radius: 6px;
+      padding: 7px 13px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.15s, transform 0.1s;
+      white-space: nowrap;
+    }
+
+    .pregled-btn-cta:hover {
+      background: #ffb938;
+      color: #14181f;
+      text-decoration: none;
+    }
+
+    #pregled_map {
+      position: fixed;
+      top: 54px;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1;
+    }
+
+    .pregled-panel {
+      position: fixed;
+      top: 66px;
+      left: 12px;
+      bottom: 12px;
+      width: 390px;
+      max-width: calc(100vw - 24px);
+      background: rgba(255, 255, 255, 0.97);
+      border-radius: 10px;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+      z-index: 1000;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: transform 0.22s ease, opacity 0.2s ease;
+    }
+
+    .pregled-panel.collapsed {
+      transform: translateX(-110%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .pregled-panel-header {
+      background: #1c222d;
+      color: #fff;
+      padding: 12px 14px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 2px solid #f5a615;
+    }
+
+    .pregled-panel-title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.3;
+    }
+
+    .pregled-panel-meta {
+      font-size: 0.78rem;
+      color: #d5dce6;
+      margin-top: 3px;
+    }
+
+    .pregled-panel-close {
+      background: transparent;
+      border: none;
+      color: #cfd6e0;
+      font-size: 1.2rem;
+      cursor: pointer;
+      padding: 0 4px;
+      line-height: 1;
+    }
+
+    .pregled-panel-close:hover { color: #fff; }
+
+    .pregled-panel-body {
+      padding: 14px;
+      overflow-y: auto;
+      flex: 1;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .pregled-panel-footer {
+      padding: 11px 14px;
+      background: #f6f7f9;
+      border-top: 1px solid #e2e5ea;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .pregled-panel-footer-hint {
+      font-size: 0.76rem;
+      color: #555;
+      text-align: center;
+    }
+
+    .pregled-panel-footer .pregled-btn-cta {
+      width: 100%;
+      justify-content: center;
+      padding: 9px 12px;
+      font-size: 0.88rem;
+    }
+
+    .pregled-reopen-btn {
+      position: fixed;
+      top: 66px;
+      left: 12px;
+      z-index: 950;
+      background: #1c222d;
+      color: #fff;
+      border: 1px solid #f5a615;
+      border-radius: 8px;
+      padding: 8px 13px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+      display: none;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .pregled-reopen-btn.visible {
+      display: inline-flex;
+    }
+
+    .pregled-badge {
+      display: inline-block;
+      background: #fff3cd;
+      color: #7c5200;
+      border: 1px solid #ffe08a;
+      border-radius: 999px;
+      padding: 2px 9px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      margin-right: 5px;
+      margin-bottom: 5px;
+    }
+
+    .pregled-field {
+      margin-bottom: 8px;
+    }
+
+    .pregled-field-label {
+      font-weight: 700;
+      color: #333;
+    }
+
+    .pregled-opis-box {
+      background: #f4f5f7;
+      border-left: 3px solid #f5a615;
+      padding: 9px 11px;
+      border-radius: 4px;
+      margin: 10px 0;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .pregled-comments-section {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid #dee2e6;
+    }
+
+    .pregled-comments-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin: 0 0 10px 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      color: #1c222d;
+    }
+
+    .pregled-comment-item {
+      display: flex;
+      gap: 9px;
+      padding: 8px 0;
+      border-bottom: 1px solid #eef0f3;
+    }
+
+    .pregled-comment-item.reply {
+      margin-left: 26px;
+      padding-left: 10px;
+      border-left: 2px solid #e2e6eb;
+    }
+
+    .pregled-comment-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 2px solid #dee2e6;
+    }
+
+    .pregled-comment-avatar.ring-gold { border-color: #f5a615; }
+    .pregled-comment-avatar.ring-silver { border-color: #adb5bd; }
+
+    .pregled-comment-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .pregled-comment-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 6px;
+      font-size: 0.8rem;
+    }
+
+    .pregled-comment-author {
+      font-weight: 700;
+      color: #1c222d;
+    }
+
+    .pregled-comment-date {
+      color: #777;
+      font-size: 0.72rem;
+      white-space: nowrap;
+    }
+
+    .pregled-comment-text {
+      font-size: 0.84rem;
+      color: #2b2b2b;
+      margin-top: 2px;
+      white-space: pre-wrap;
+      word-break: break-word;
+    }
+
+    .pregled-comment-votes {
+      margin-top: 4px;
+      font-size: 0.74rem;
+      color: #666;
+      display: flex;
+      gap: 10px;
+    }
+
+    .pregled-empty-comments {
+      font-size: 0.82rem;
+      color: #666;
+      font-style: italic;
+    }
+
+    .pregled-loading {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      color: #666;
+      font-size: 0.9rem;
+    }
+
+    .pregled-popup-cta {
+      display: inline-block;
+      margin-top: 7px;
+      padding: 5px 10px;
+      background: #f5a615;
+      color: #14181f !important;
+      font-weight: 700;
+      font-size: 0.78rem;
+      border-radius: 5px;
+      text-decoration: none !important;
+    }
+
+    .leaflet-top.leaflet-left {
+      top: 12px;
+      left: auto;
+      right: 12px;
+    }
+
+    .pregled-film-bar {
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1050;
+      background: rgba(20, 24, 31, 0.94);
+      color: #fff;
+      border: 1px solid rgba(245, 166, 21, 0.55);
+      border-radius: 999px;
+      padding: 7px 14px;
+      display: none;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.38);
+      max-width: calc(100vw - 24px);
+    }
+
+    .pregled-film-bar.visible {
+      display: flex;
+    }
+
+    .pregled-film-btn {
+      background: #f5a615;
+      color: #14181f;
+      border: none;
+      border-radius: 999px;
+      padding: 5px 12px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+    }
+
+    .pregled-film-btn:hover { background: #ffb938; }
+
+    .pregled-film-reset {
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 4px 9px;
+      font-size: 0.75rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .pregled-film-reset:hover { background: rgba(255, 255, 255, 0.22); }
+
+    .pregled-film-slider {
+      width: 170px;
+      accent-color: #f5a615;
+      cursor: pointer;
+    }
+
+    .pregled-film-year {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #f5a615;
+      min-width: 78px;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .pregled-film-count {
+      font-size: 0.74rem;
+      color: #cfd6e0;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 720px) {
+      .pregled-film-bar {
+        bottom: 64px;
+        padding: 6px 10px;
+        gap: 7px;
+      }
+      .pregled-film-slider {
+        width: 95px;
+      }
+      .pregled-film-count {
+        display: none;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .pregled-brand-sub { display: none; }
+      .pregled-btn-cta span.cta-full { display: none; }
+      .pregled-btn-cta span.cta-short { display: inline; }
+      .pregled-panel {
+        top: auto;
+        left: 8px;
+        right: 8px;
+        bottom: 8px;
+        width: auto;
+        max-width: none;
+        max-height: 52vh;
+      }
+      .pregled-panel.collapsed {
+        transform: translateY(115%);
+      }
+      .pregled-reopen-btn {
+        top: auto;
+        bottom: 12px;
+        left: 12px;
+      }
+    }
+
+    @media (min-width: 721px) {
+      .pregled-btn-cta span.cta-short { display: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="pregled-topbar">
+    <a href="/" class="pregled-brand">
+      <img src="/slike/icon.png" alt="КАРТА.СРБ">
+      <div class="pregled-brand-text">
+        <span class="pregled-brand-name">КАРТА.СРБ</span>
+        <span class="pregled-brand-sub" id="pregled_top_sub">Кроз простор и вријеме</span>
+      </div>
+    </a>
+    <div class="pregled-actions">
+      <button type="button" class="pregled-btn-secondary" id="pregled_toggle_layer" title="Промјена подлоге">
+        <i class="bi bi-layers"></i> <span id="pregled_layer_label">Сателит</span>
+      </button>
+      <a href="/" class="pregled-btn-cta">
+        <i class="bi bi-box-arrow-in-right"></i>
+        <span class="cta-full">Пријави се (Google у 1 клик)</span>
+        <span class="cta-short">Пријава</span>
+      </a>
+    </div>
+  </header>
+
+  <div id="pregled_map"></div>
+
+  <div class="pregled-film-bar" id="pregled_film_bar">
+    <button type="button" class="pregled-film-btn" id="pregled_film_play_btn">
+      <i class="bi bi-play-fill"></i> <span id="pregled_film_play_label">Филм</span>
+    </button>
+    <input type="range" class="pregled-film-slider" id="pregled_film_slider" min="0" max="100" value="100">
+    <span class="pregled-film-year" id="pregled_film_year">Све</span>
+    <span class="pregled-film-count" id="pregled_film_count"></span>
+    <button type="button" class="pregled-film-reset" id="pregled_film_reset_btn" title="Прикажи све ставке">Све</button>
+  </div>
+
+  <button type="button" class="pregled-reopen-btn" id="pregled_reopen_btn">
+    <i class="bi bi-card-text"></i> <span id="pregled_reopen_label">Прикажи детаље</span>
+  </button>
+
+  <aside class="pregled-panel" id="pregled_panel">
+    <div class="pregled-panel-header">
+      <div>
+        <h1 class="pregled-panel-title" id="pregled_title">Учитавање...</h1>
+        <div class="pregled-panel-meta" id="pregled_meta"></div>
+      </div>
+      <button type="button" class="pregled-panel-close" id="pregled_close_btn" aria-label="Сакриј панел" title="Сакриј панел">
+        <i class="bi bi-x-lg"></i>
+      </button>
+    </div>
+
+    <div class="pregled-panel-body" id="pregled_body">
+      <div class="pregled-loading">Учитавање података са карте...</div>
+    </div>
+
+    <div class="pregled-panel-footer">
+      <div class="pregled-panel-footer-hint" id="pregled_footer_hint">
+        Пријавите се да истражите хиљаде других тачака, претражујете теме и додајете своје записе.
+      </div>
+      <a href="/" class="pregled-btn-cta">
+        <i class="bi bi-compass"></i> Отвори цијелу КАРТА.СРБ (бесплатна пријава)
+      </a>
+    </div>
+  </aside>
+
+  <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"
+    integrity="sha512-XQoYMqMTK8LvdxXYG3nZ448hOEQiglfqkJs1NOQV44cWnUrBc8PkAOcXy20w0vlaXaVUearIOBhiXZ5V3ynxwA=="
+    crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"></script>
+  <script src="/js/historical-date.js?v=1"></script>
+  <script src="/js/pregled.js?v=2"></script>
+</body>
+
+</html>

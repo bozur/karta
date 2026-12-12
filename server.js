@@ -15,6 +15,7 @@ const archiver = require('archiver');
 const FormData = require('form-data');
 const axios = require('axios');
 const webpush = require('web-push');
+const crypto = require('crypto');
 
 // Dynamic import for file-type (ESM module)
 let FileType;
@@ -55,6 +56,21 @@ const searchLimiter = rateLimit({
     standardHeaders: true,
     legacyHeaders: false,
 });
+
+// Rate limiter for public share previews (guests without login)
+const publicPreviewLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000, // 15 minutes
+    max: 60, // 60 public preview requests per 15 min per IP
+    message: { error: 'Превише захтјева за јавни преглед. Сачекајте мало.' },
+    standardHeaders: true,
+    legacyHeaders: false,
+});
+
+const PUBLIC_PREVIEW_CACHE_TTL_MS = 10 * 60 * 1000; // 10 minutes
+const PUBLIC_POINT_CACHE_MAX = 500;
+const PUBLIC_SET_CACHE_MAX = 200;
+const publicPointCache = new Map();
+const publicSetCache = new Map();
 
 // Search safety limits & lightweight in-memory caches
 const SEARCH_DIRECT_LIMIT = 1500;
@@ -528,7 +544,7 @@ const PUBLIC_API_PATHS = new Set([
 
 app.use('/api', (req, res, next) => {
     const fullPath = '/api' + req.path;
-    if (PUBLIC_API_PATHS.has(fullPath)) {
+    if (PUBLIC_API_PATHS.has(fullPath) || fullPath.startsWith('/api/public/')) {
         return next();
     }
     if (!req.session || !req.session.user) {
@@ -5885,7 +5901,7 @@ app.get('/api/urednik/backup/database', async (req, res) => {
             await writeChunk(`${prefix}${JSON.stringify(tbl)}:[`);
 
             const rowsRes = await pool.query(`SELECT * FROM "${tbl}"`);
-            const rows = rowsRes.rows || [];
+            const rows = rowsRes.recordset || [];
             for (let j = 0; j < rows.length; j++) {
                 const rowPrefix = j > 0 ? ',' : '';
                 await writeChunk(`${rowPrefix}${JSON.stringify(rows[j])}`);
@@ -7596,6 +7612,689 @@ app.use('/uploads/zapisi', (req, res, next) => {
 });
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
+// =========================================================================
+// PUBLIC SHARE PREVIEWS (/p/:temaId/:itemId/:sig and /s/:slug)
+// =========================================================================
+
+async function ensureJavniPrikaziSchema() {
+    try {
+        const pool = await poolPromise;
+        await pool.query(`
+            CREATE TABLE IF NOT EXISTS javni_prikazi (
+                id SERIAL PRIMARY KEY,
+                slug VARCHAR(80) UNIQUE NOT NULL,
+                naslov VARCHAR(200) NOT NULL,
+                opis TEXT DEFAULT '',
+                tema_id INTEGER NOT NULL,
+                pun_opis BOOLEAN DEFAULT FALSE,
+                aktivan BOOLEAN DEFAULT TRUE,
+                snapshot_json TEXT NOT NULL,
+                broj_stavki INTEGER DEFAULT 0,
+                kreirao_id INTEGER,
+                is_curated BOOLEAN DEFAULT FALSE,
+                kreiran TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+                azuriran TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+            )
+        `);
+        await pool.query(`CREATE INDEX IF NOT EXISTS idx_javni_prikazi_slug ON javni_prikazi (slug)`);
+        await pool.query(`CREATE INDEX IF NOT EXISTS idx_javni_prikazi_kreirao ON javni_prikazi (kreirao_id, kreiran)`);
+    } catch (err) {
+        console.error('Error ensuring javni_prikazi schema:', err.message);
+    }
+}
+
+function getShareSecret() {
+    return process.env.SHARE_LINK_SECRET || process.env.SESSION_SECRET || 'karta_srb_share_secret_v1';
+}
+
+function signPublicPoint(temaId, itemId) {
+    return crypto
+        .createHmac('sha256', getShareSecret())
+        .update(`${String(temaId)}:${String(itemId)}`)
+        .digest('hex')
+        .slice(0, 10);
+}
+
+function verifyPublicPoint(temaId, itemId, sig) {
+    if (!sig || typeof sig !== 'string' || !/^[a-f0-9]{10}$/i.test(sig)) return false;
+    const expected = signPublicPoint(temaId, itemId);
+    try {
+        return crypto.timingSafeEqual(Buffer.from(expected, 'utf8'), Buffer.from(sig.toLowerCase(), 'utf8'));
+    } catch (e) {
+        return false;
+    }
+}
+
+function escapeHtmlAttr(str) {
+    return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;');
+}
+
+function trimCacheMap(map, maxEntries) {
+    if (map.size <= maxEntries) return;
+    const now = Date.now();
+    for (const [k, v] of map.entries()) {
+        if (!v || v.expiresAt <= now) {
+            map.delete(k);
+        }
+    }
+    while (map.size > maxEntries) {
+        const firstKey = map.keys().next().value;
+        if (firstKey === undefined) break;
+        map.delete(firstKey);
+    }
+}
+
+function renderPregledHtml({ title, description, url, image }) {
+    const templatePath = path.join(__dirname, 'pregled.html');
+    const html = fs.readFileSync(templatePath, 'utf8');
+    const safeTitle = escapeHtmlAttr(title || 'КАРТА.СРБ — Кроз простор и вријеме');
+    const safeDesc = escapeHtmlAttr(description || 'Изнад митова и легенди — интерактивна историјска и географска карта.');
+    const safeUrl = escapeHtmlAttr(url || 'https://www.xn--80aa2azak.xn--90a3ac/');
+    const safeImage = escapeHtmlAttr(image || 'https://www.xn--80aa2azak.xn--90a3ac/slike/og-preview.jpg');
+
+    return html
+        .replace(/\{\{OG_TITLE\}\}/g, safeTitle)
+        .replace(/\{\{OG_DESCRIPTION\}\}/g, safeDesc)
+        .replace(/\{\{OG_URL\}\}/g, safeUrl)
+        .replace(/\{\{OG_IMAGE\}\}/g, safeImage);
+}
+
+async function fetchThemeOptionsMap(pool, temaId) {
+    const optRes = await pool.request()
+        .input('tema_id', sql.Int, Number(temaId))
+        .query('SELECT tip, redosled, vrednost, boja FROM teme_opcije WHERE tema_id = @tema_id ORDER BY tip, redosled');
+    const options = { razred: [], vrsta: [], podvrsta: [] };
+    const colors = { razred: [], vrsta: [], podvrsta: [] };
+    for (const r of optRes.recordset) {
+        if (options[r.tip]) {
+            options[r.tip].push(r.vrednost);
+            colors[r.tip].push(r.boja || null);
+        }
+    }
+    return { options, colors };
+}
+
+async function loadPublicPointData(temaId, itemId) {
+    const cacheKey = `${temaId}:${itemId}`;
+    const cached = publicPointCache.get(cacheKey);
+    if (cached && cached.expiresAt > Date.now()) {
+        return cached.payload;
+    }
+
+    const pool = await poolPromise;
+    const temaRes = await pool.request()
+        .input('tid', sql.Int, Number(temaId))
+        .query('SELECT id, naziv, COALESCE(koristi_broj, FALSE) AS koristi_broj FROM teme WHERE id = @tid');
+
+    if (temaRes.recordset.length === 0) return null;
+    const temaRow = temaRes.recordset[0];
+    const tableName = `Table_${Number(temaId)}`;
+
+    const pointRes = await pool.request()
+        .input('uid', sql.Int, Number(itemId))
+        .query(`SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, opis, izvor, tp, tv, tacke0, tacke, dodao_vrijeme, izmjenio_vrijeme, zapis, COALESCE(broj, 1) AS broj, stanje FROM ${tableName} WHERE id = @uid AND stanje = '1'`);
+
+    if (pointRes.recordset.length === 0) return null;
+    const row = pointRes.recordset[0];
+
+    const [{ options, colors }, zapisRes, commentsRes] = await Promise.all([
+        fetchThemeOptionsMap(pool, temaId),
+        row.zapis
+            ? pool.request().input('zid', sql.Int, Number(row.zapis)).query('SELECT naziv FROM zapisi WHERE id = @zid')
+            : Promise.resolve({ recordset: [] }),
+        pool.request()
+            .input('target_type', sql.NVarChar, String(temaId))
+            .input('target_id', sql.Int, Number(itemId))
+            .query(`
+                SELECT c.id, c.parent, c.created, c.content, c.fullname, c.profile_picture_url,
+                       COALESCE(c.upvote_count, 0) AS upvote_count,
+                       COALESCE(c.downvote_count, 0) AS downvote_count,
+                       k.slika_url AS author_picture_url, k.korisnik, k.ime, k.prezime,
+                       k.nivo_podrske, k.urednik,
+                       COALESCE(k.brojac_stavki, 0) AS author_stavki,
+                       COALESCE(k.brojac_dogadjaja, 0) AS author_dogadjaja,
+                       COALESCE(k.brojac_zapisa, 0) AS author_zapisa
+                FROM comments c
+                LEFT JOIN korisnik k ON c.creator = k.id
+                WHERE c.target_type = @target_type AND c.target_id = @target_id
+                ORDER BY c.created ASC
+                LIMIT 100
+            `)
+    ]);
+
+    const razIdx = Number(row.razred);
+    const vrsIdx = Number(row.vrsta);
+    const podIdx = Number(row.podvrsta);
+
+    let geometry = null;
+    try {
+        geometry = {
+            type: row.tacke0,
+            coordinates: JSON.parse(row.tacke)
+        };
+    } catch (e) {
+        geometry = null;
+    }
+
+    const publicComments = (commentsRes.recordset || []).map(c => {
+        let displayName = c.fullname || 'Корисник';
+        if (c.korisnik) displayName = c.korisnik;
+        else if (c.ime) displayName = c.ime + (c.prezime ? ' ' + c.prezime : '');
+
+        const basePoints = (parseInt(c.author_stavki, 10) || 0) * 10
+            + (parseInt(c.author_dogadjaja, 10) || 0) * 5
+            + (parseInt(c.author_zapisa, 10) || 0) * 5;
+        let avatarRing = null;
+        if (isOwnerValue(c.urednik) || basePoints >= AVATAR_TIER3_POINTS || c.nivo_podrske === 'zaduzbinar') {
+            avatarRing = 'gold';
+        } else if (basePoints >= AVATAR_TIER2_POINTS || c.nivo_podrske === 'dobrotvor') {
+            avatarRing = 'silver';
+        }
+
+        return {
+            id: c.id,
+            parent: c.parent || null,
+            created: c.created,
+            content: c.content || '',
+            fullname: displayName,
+            profile_picture_url: c.author_picture_url || c.profile_picture_url || '/slike/user-icon.png',
+            avatar_ring: avatarRing,
+            upvote_count: parseInt(c.upvote_count, 10) || 0,
+            downvote_count: parseInt(c.downvote_count, 10) || 0
+        };
+    });
+
+    const payload = {
+        mode: 'point',
+        temaId: Number(temaId),
+        temaNaziv: temaRow.naziv || '',
+        koristiBroj: Boolean(temaRow.koristi_broj),
+        id: Number(row.id),
+        razredIdx: Number.isFinite(razIdx) ? razIdx : 0,
+        razred: (options.razred[razIdx] !== undefined ? options.razred[razIdx] : String(row.razred || '')),
+        vrsta: (options.vrsta[vrsIdx] !== undefined ? options.vrsta[vrsIdx] : String(row.vrsta || '')),
+        podvrsta: (options.podvrsta[podIdx] !== undefined ? options.podvrsta[podIdx] : String(row.podvrsta || '')),
+        boja: (colors.razred[razIdx] || colors.vrsta[vrsIdx] || null),
+        vrijeme0: row.vrijeme0,
+        vrijeme1: row.vrijeme1,
+        opis: row.opis || '',
+        izvor: row.izvor || '',
+        prostorno: row.tp,
+        vremenski: row.tv,
+        broj: parsePositiveBroj(row.broj),
+        dodao_vrijeme: row.dodao_vrijeme,
+        izmjenio_vrijeme: row.izmjenio_vrijeme,
+        zapis: row.zapis || null,
+        zapisNaziv: zapisRes.recordset.length > 0 ? zapisRes.recordset[0].naziv : null,
+        geometry,
+        comments: publicComments
+    };
+
+    publicPointCache.set(cacheKey, {
+        expiresAt: Date.now() + PUBLIC_PREVIEW_CACHE_TTL_MS,
+        payload
+    });
+    trimCacheMap(publicPointCache, PUBLIC_POINT_CACHE_MAX);
+
+    return payload;
+}
+
+async function loadPublicSetData(slug) {
+    const cleanSlug = String(slug || '').trim().toLowerCase();
+    const cached = publicSetCache.get(cleanSlug);
+    if (cached && cached.expiresAt > Date.now()) {
+        return cached.payload;
+    }
+
+    const pool = await poolPromise;
+    const resSet = await pool.request()
+        .input('slug', sql.NVarChar, cleanSlug)
+        .query(`
+            SELECT jp.id, jp.slug, jp.naslov, jp.opis, jp.tema_id, jp.pun_opis, jp.snapshot_json,
+                   jp.broj_stavki, jp.is_curated, jp.kreiran,
+                   t.naziv AS tema_naziv, COALESCE(t.koristi_broj, FALSE) AS koristi_broj
+            FROM javni_prikazi jp
+            LEFT JOIN teme t ON jp.tema_id = t.id
+            WHERE jp.slug = @slug AND jp.aktivan = TRUE
+            LIMIT 1
+        `);
+
+    if (resSet.recordset.length === 0) return null;
+    const row = resSet.recordset[0];
+
+    let snapshot = { features: [], options: { razred: [], vrsta: [], podvrsta: [] }, colors: { razred: [], vrsta: [], podvrsta: [] } };
+    try {
+        snapshot = JSON.parse(row.snapshot_json);
+    } catch (e) {
+        return null;
+    }
+
+    const payload = {
+        mode: 'set',
+        slug: row.slug,
+        naslov: row.naslov || row.tema_naziv || 'КАРТА.СРБ',
+        opis: row.opis || '',
+        temaId: Number(row.tema_id),
+        temaNaziv: row.tema_naziv || '',
+        koristiBroj: Boolean(row.koristi_broj),
+        punOpis: Boolean(row.pun_opis),
+        isCurated: Boolean(row.is_curated),
+        brojStavki: Number(row.broj_stavki) || (Array.isArray(snapshot.features) ? snapshot.features.length : 0),
+        options: snapshot.options || { razred: [], vrsta: [], podvrsta: [] },
+        colors: snapshot.colors || { razred: [], vrsta: [], podvrsta: [] },
+        features: Array.isArray(snapshot.features) ? snapshot.features : []
+    };
+
+    publicSetCache.set(cleanSlug, {
+        expiresAt: Date.now() + PUBLIC_PREVIEW_CACHE_TTL_MS,
+        payload
+    });
+    trimCacheMap(publicSetCache, PUBLIC_SET_CACHE_MAX);
+
+    return payload;
+}
+
+// Generate signed single-point share link (any logged-in user)
+app.get('/api/share-link', async (req, res) => {
+    if (!req.session || !req.session.user) {
+        return res.status(401).json({ error: 'Потребна је пријава.' });
+    }
+    const tema = String(req.query.tema || '').replace(/^Table_/i, '').trim();
+    const id = String(req.query.id || '').trim();
+    if (!/^\d+$/.test(tema) || !/^\d+$/.test(id)) {
+        return res.status(400).json({ error: 'Неисправни параметри.' });
+    }
+
+    try {
+        const pool = await poolPromise;
+        const temaCheck = await pool.request().input('tid', sql.Int, Number(tema)).query('SELECT id FROM teme WHERE id = @tid');
+        if (temaCheck.recordset.length === 0) {
+            return res.status(404).json({ error: 'Тема није пронађена.' });
+        }
+        const rowCheck = await pool.request()
+            .input('uid', sql.Int, Number(id))
+            .query(`SELECT id FROM Table_${Number(tema)} WHERE id = @uid AND stanje = '1'`);
+        if (rowCheck.recordset.length === 0) {
+            return res.status(404).json({ error: 'Ставка није пронађена или није одобрена.' });
+        }
+
+        const sig = signPublicPoint(tema, id);
+        const relPath = `/p/${tema}/${id}/${sig}`;
+        const reqHost = req.get('host') || '';
+        const isLocal = /^(localhost|127\.0\.0\.1)(:\d+)?$/i.test(reqHost);
+        res.json({
+            path: relPath,
+            punycodeUrl: isLocal ? `http://${reqHost}${relPath}` : `https://www.xn--80aa2azak.xn--90a3ac${relPath}`,
+            displayUrl: isLocal ? `http://${reqHost}${relPath}` : `https://карта.срб${relPath}`
+        });
+    } catch (err) {
+        console.error('Error generating share link:', err);
+        res.status(500).json({ error: 'Грешка при генерисању линка.' });
+    }
+});
+
+// Create public share set (any logged-in user: auto-titled, teaser-only, max 5/day; editors: custom title/opis/slug/punOpis)
+app.post('/api/share-set', async (req, res) => {
+    if (!req.session || !req.session.user) {
+        return res.status(401).json({ error: 'Потребна је пријава.' });
+    }
+    const userId = req.session.user.id;
+    const rawTema = String(req.body.temaId || '').replace(/^Table_/i, '').trim();
+    if (!/^\d+$/.test(rawTema)) {
+        return res.status(400).json({ error: 'Изаберите тему прије дијељења приказа.' });
+    }
+    const temaId = Number(rawTema);
+
+    const rawIds = Array.isArray(req.body.ids) ? req.body.ids : [];
+    const cleanIds = [];
+    const seen = new Set();
+    for (const val of rawIds) {
+        const n = parseInt(val, 10);
+        if (Number.isInteger(n) && n > 0 && !seen.has(n)) {
+            seen.add(n);
+            cleanIds.push(n);
+            if (cleanIds.length >= SEARCH_DIRECT_LIMIT) break;
+        }
+    }
+    if (cleanIds.length === 0) {
+        return res.status(400).json({ error: 'На карти нема приказаних ставки за дијељење.' });
+    }
+
+    try {
+        const pool = await poolPromise;
+        const perms = await getUserPermissions(userId, pool);
+        if (!perms || perms.isBlocked) {
+            return res.status(403).json({ error: 'Ваш налог је блокиран.' });
+        }
+        const isEditor = Boolean(perms.canAccessUrednikTab);
+
+        if (!isEditor) {
+            const limitRes = await pool.request()
+                .input('uid', sql.Int, userId)
+                .query(`SELECT COUNT(*)::int AS cnt FROM javni_prikazi WHERE kreirao_id = @uid AND kreiran > NOW() - INTERVAL '24 hours'`);
+            const dailyCount = parseInt(limitRes.recordset[0]?.cnt, 10) || 0;
+            if (dailyCount >= 5) {
+                return res.status(429).json({ error: 'Можете креирати највише 5 јавних приказа дневно.' });
+            }
+        }
+
+        const temaRes = await pool.request()
+            .input('tid', sql.Int, temaId)
+            .query('SELECT id, naziv, COALESCE(koristi_broj, FALSE) AS koristi_broj FROM teme WHERE id = @tid');
+        if (temaRes.recordset.length === 0) {
+            return res.status(404).json({ error: 'Тема није пронађена.' });
+        }
+        const temaNaziv = temaRes.recordset[0].naziv || `Тема #${temaId}`;
+
+        // Fetch only approved rows matching the requested IDs (never trust client-supplied text/geometry)
+        const idListSql = cleanIds.join(',');
+        const [rowsRes, optData] = await Promise.all([
+            pool.query(`
+                SELECT id, vrsta, podvrsta, razred, vrijeme0, vrijeme1, opis, izvor, tacke0, tacke, COALESCE(broj, 1) AS broj
+                FROM Table_${temaId}
+                WHERE stanje = '1' AND id IN (${idListSql})
+                LIMIT ${SEARCH_DIRECT_LIMIT}
+            `),
+            fetchThemeOptionsMap(pool, temaId)
+        ]);
+
+        const rows = rowsRes.recordset || [];
+        if (rows.length === 0) {
+            return res.status(404).json({ error: 'Ниједна одобрена ставка није пронађена за овај приказ.' });
+        }
+
+        const punOpis = isEditor ? Boolean(req.body.punOpis) : false;
+
+        let naslov;
+        let opis = '';
+        let slug = '';
+
+        if (isEditor) {
+            const customNaslov = String(req.body.naslov || '').trim().slice(0, 180);
+            naslov = customNaslov || `${temaNaziv} (${rows.length})`;
+            opis = String(req.body.opis || '').trim().slice(0, 600);
+            const rawSlug = String(req.body.slug || '').trim().toLowerCase()
+                .replace(/[^a-z0-9-]+/g, '-')
+                .replace(/^-+|-+$/g, '')
+                .slice(0, 60);
+            if (rawSlug.length >= 3) {
+                slug = rawSlug;
+            }
+        } else {
+            // Safe auto-generated title from theme name + optional sanitized filter summary (no arbitrary user promo text)
+            const filterHint = String(req.body.filterHint || '').replace(/https?:\/\/\S+/gi, '').replace(/[<>]/g, '').trim().slice(0, 70);
+            naslov = filterHint ? `${temaNaziv} — ${filterHint}` : temaNaziv;
+            opis = '';
+        }
+
+        if (!slug) {
+            slug = crypto.randomBytes(5).toString('hex').slice(0, 8);
+        }
+
+        const features = [];
+        for (const row of rows) {
+            let coords;
+            try {
+                coords = JSON.parse(row.tacke);
+            } catch (e) {
+                continue;
+            }
+            const rawOpis = String(row.opis || '').trim();
+            const shortOpis = rawOpis.length > 130 ? (rawOpis.slice(0, 130).trim() + '…') : rawOpis;
+            const props = {
+                id: Number(row.id),
+                r: Number(row.razred) || 0,
+                v: Number(row.vrsta) || 0,
+                p: Number(row.podvrsta) || 0,
+                v0: row.vrijeme0,
+                v1: row.vrijeme1,
+                b: parsePositiveBroj(row.broj),
+                o: punOpis ? rawOpis : shortOpis
+            };
+            if (punOpis && row.izvor) {
+                props.izv = String(row.izvor);
+            }
+            features.push({
+                type: 'Feature',
+                geometry: {
+                    type: row.tacke0,
+                    coordinates: coords
+                },
+                properties: props
+            });
+        }
+
+        const snapshotJson = JSON.stringify({
+            options: optData.options,
+            colors: optData.colors,
+            features
+        });
+
+        // If editor reused an existing custom slug they own (or any slug as editor), update it; otherwise insert new
+        const existingSlug = await pool.request()
+            .input('slug', sql.NVarChar, slug)
+            .query('SELECT id FROM javni_prikazi WHERE slug = @slug');
+
+        if (existingSlug.recordset.length > 0) {
+            if (isEditor && req.body.slug) {
+                await pool.request()
+                    .input('slug', sql.NVarChar, slug)
+                    .input('naslov', sql.NVarChar, naslov)
+                    .input('opis', sql.NVarChar, opis)
+                    .input('tema_id', sql.Int, temaId)
+                    .input('pun_opis', sql.Bit, punOpis)
+                    .input('snapshot_json', sql.NVarChar, snapshotJson)
+                    .input('broj_stavki', sql.Int, features.length)
+                    .query(`
+                        UPDATE javni_prikazi
+                        SET naslov = @naslov, opis = @opis, tema_id = @tema_id, pun_opis = @pun_opis,
+                            snapshot_json = @snapshot_json, broj_stavki = @broj_stavki, aktivan = TRUE, azuriran = NOW()
+                        WHERE slug = @slug
+                    `);
+                publicSetCache.delete(slug);
+            } else {
+                slug = slug.slice(0, 50) + '-' + crypto.randomBytes(2).toString('hex');
+                await pool.request()
+                    .input('slug', sql.NVarChar, slug)
+                    .input('naslov', sql.NVarChar, naslov)
+                    .input('opis', sql.NVarChar, opis)
+                    .input('tema_id', sql.Int, temaId)
+                    .input('pun_opis', sql.Bit, punOpis)
+                    .input('snapshot_json', sql.NVarChar, snapshotJson)
+                    .input('broj_stavki', sql.Int, features.length)
+                    .input('kreirao_id', sql.Int, userId)
+                    .input('is_curated', sql.Bit, isEditor)
+                    .query(`
+                        INSERT INTO javni_prikazi (slug, naslov, opis, tema_id, pun_opis, aktivan, snapshot_json, broj_stavki, kreirao_id, is_curated)
+                        VALUES (@slug, @naslov, @opis, @tema_id, @pun_opis, TRUE, @snapshot_json, @broj_stavki, @kreirao_id, @is_curated)
+                    `);
+            }
+        } else {
+            await pool.request()
+                .input('slug', sql.NVarChar, slug)
+                .input('naslov', sql.NVarChar, naslov)
+                .input('opis', sql.NVarChar, opis)
+                .input('tema_id', sql.Int, temaId)
+                .input('pun_opis', sql.Bit, punOpis)
+                .input('snapshot_json', sql.NVarChar, snapshotJson)
+                .input('broj_stavki', sql.Int, features.length)
+                .input('kreirao_id', sql.Int, userId)
+                .input('is_curated', sql.Bit, isEditor)
+                .query(`
+                    INSERT INTO javni_prikazi (slug, naslov, opis, tema_id, pun_opis, aktivan, snapshot_json, broj_stavki, kreirao_id, is_curated)
+                    VALUES (@slug, @naslov, @opis, @tema_id, @pun_opis, TRUE, @snapshot_json, @broj_stavki, @kreirao_id, @is_curated)
+                `);
+        }
+
+        const relPath = `/s/${slug}`;
+        const reqHost = req.get('host') || '';
+        const isLocal = /^(localhost|127\.0\.0\.1)(:\d+)?$/i.test(reqHost);
+        res.json({
+            slug,
+            naslov,
+            brojStavki: features.length,
+            path: relPath,
+            punycodeUrl: isLocal ? `http://${reqHost}${relPath}` : `https://www.xn--80aa2azak.xn--90a3ac${relPath}`,
+            displayUrl: isLocal ? `http://${reqHost}${relPath}` : `https://карта.срб${relPath}`
+        });
+    } catch (err) {
+        console.error('Error creating public share set:', err);
+        res.status(500).json({ error: 'Грешка при креирању јавног приказа.' });
+    }
+});
+
+// Editor management of public share sets
+app.get('/api/urednik/javni-prikazi', async (req, res) => {
+    const perms = await requireEditorAccess(req, res);
+    if (!perms) return;
+    try {
+        const pool = await poolPromise;
+        const result = await pool.query(`
+            SELECT jp.id, jp.slug, jp.naslov, jp.opis, jp.tema_id, jp.pun_opis, jp.aktivan,
+                   jp.broj_stavki, jp.is_curated, jp.kreiran, jp.azuriran,
+                   t.naziv AS tema_naziv, k.korisnik AS kreirao_korisnik
+            FROM javni_prikazi jp
+            LEFT JOIN teme t ON jp.tema_id = t.id
+            LEFT JOIN korisnik k ON jp.kreirao_id = k.id
+            ORDER BY jp.azuriran DESC
+            LIMIT 100
+        `);
+        res.json({ prikazi: result.recordset || [] });
+    } catch (err) {
+        console.error('Error listing javni_prikazi:', err);
+        res.status(500).json({ error: 'Грешка при учитавању јавних приказа.' });
+    }
+});
+
+app.delete('/api/urednik/javni-prikazi/:id', async (req, res) => {
+    const perms = await requireEditorAccess(req, res);
+    if (!perms) return;
+    const id = parseInt(req.params.id, 10);
+    if (!Number.isInteger(id) || id <= 0) {
+        return res.status(400).json({ error: 'Неисправан ID.' });
+    }
+    try {
+        const pool = await poolPromise;
+        const delRes = await pool.request()
+            .input('id', sql.Int, id)
+            .query('DELETE FROM javni_prikazi WHERE id = @id RETURNING slug');
+        if (delRes.recordset.length > 0 && delRes.recordset[0].slug) {
+            publicSetCache.delete(String(delRes.recordset[0].slug).toLowerCase());
+        }
+        res.json({ success: true });
+    } catch (err) {
+        console.error('Error deleting javni_prikaz:', err);
+        res.status(500).json({ error: 'Грешка при брисању приказа.' });
+    }
+});
+
+// Public API: Mapbox token for public preview map
+app.get('/api/public/mapbox', publicPreviewLimiter, (req, res) => {
+    res.json({
+        tokenDefault: process.env.MAPBOX_TOKEN_DEFAULT || ''
+    });
+});
+
+// Public API: single point (signed)
+app.get('/api/public/point/:temaId/:itemId/:sig', publicPreviewLimiter, async (req, res) => {
+    const { temaId, itemId, sig } = req.params;
+    if (!/^\d+$/.test(temaId) || !/^\d+$/.test(itemId) || !verifyPublicPoint(temaId, itemId, sig)) {
+        return res.status(403).json({ error: 'Неисправан линк.' });
+    }
+    try {
+        const data = await loadPublicPointData(temaId, itemId);
+        if (!data) {
+            return res.status(404).json({ error: 'Ставка није пронађена.' });
+        }
+        res.json(data);
+    } catch (err) {
+        console.error('Error in /api/public/point:', err);
+        res.status(500).json({ error: 'Грешка при учитавању ставке.' });
+    }
+});
+
+// Public API: shared set
+app.get('/api/public/set/:slug', publicPreviewLimiter, async (req, res) => {
+    const slug = String(req.params.slug || '').trim().toLowerCase();
+    if (!/^[a-z0-9-]{3,80}$/.test(slug)) {
+        return res.status(404).json({ error: 'Приказ није пронађен.' });
+    }
+    try {
+        const data = await loadPublicSetData(slug);
+        if (!data) {
+            return res.status(404).json({ error: 'Приказ није пронађен или је угашен.' });
+        }
+        res.json(data);
+    } catch (err) {
+        console.error('Error in /api/public/set:', err);
+        res.status(500).json({ error: 'Грешка при учитавању приказа.' });
+    }
+});
+
+// Public HTML route: single point with dynamic OG tags
+app.get('/p/:temaId/:itemId/:sig', publicPreviewLimiter, async (req, res) => {
+    const { temaId, itemId, sig } = req.params;
+    if (!/^\d+$/.test(temaId) || !/^\d+$/.test(itemId) || !verifyPublicPoint(temaId, itemId, sig)) {
+        return res.redirect('/');
+    }
+    try {
+        const data = await loadPublicPointData(temaId, itemId);
+        if (!data) {
+            return res.redirect('/');
+        }
+        const labelParts = [data.vrsta, data.podvrsta].filter(Boolean).join(' — ');
+        const ogTitle = `${labelParts || data.temaNaziv} | КАРТА.СРБ`;
+        const plainOpis = String(data.opis || '').replace(/\s+/g, ' ').trim();
+        const ogDesc = plainOpis
+            ? (plainOpis.length > 165 ? plainOpis.slice(0, 165).trim() + '…' : plainOpis)
+            : `${data.temaNaziv} — погледај локацију на интерактивној историјској карти КАРТА.СРБ.`;
+        const html = renderPregledHtml({
+            title: ogTitle,
+            description: ogDesc,
+            url: `https://www.xn--80aa2azak.xn--90a3ac/p/${temaId}/${itemId}/${sig}`
+        });
+        res.setHeader('Content-Type', 'text/html; charset=utf-8');
+        res.send(html);
+    } catch (err) {
+        console.error('Error rendering /p/:', err);
+        res.redirect('/');
+    }
+});
+
+// Public HTML route: shared set with dynamic OG tags
+app.get('/s/:slug', publicPreviewLimiter, async (req, res) => {
+    const slug = String(req.params.slug || '').trim().toLowerCase();
+    if (!/^[a-z0-9-]{3,80}$/.test(slug)) {
+        return res.redirect('/');
+    }
+    try {
+        const data = await loadPublicSetData(slug);
+        if (!data) {
+            return res.redirect('/');
+        }
+        const ogTitle = `${data.naslov} (${data.brojStavki}) | КАРТА.СРБ`;
+        const plainOpis = String(data.opis || '').replace(/\s+/g, ' ').trim();
+        const ogDesc = plainOpis
+            ? (plainOpis.length > 165 ? plainOpis.slice(0, 165).trim() + '…' : plainOpis)
+            : `Интерактивни приказ ${data.brojStavki} локација из теме „${data.temaNaziv}“ на КАРТА.СРБ.`;
+        const html = renderPregledHtml({
+            title: ogTitle,
+            description: ogDesc,
+            url: `https://www.xn--80aa2azak.xn--90a3ac/s/${slug}`
+        });
+        res.setHeader('Content-Type', 'text/html; charset=utf-8');
+        res.send(html);
+    } catch (err) {
+        console.error('Error rendering /s/:', err);
+        res.redirect('/');
+    }
+});
+
 // Serve PWA Service Worker without caching & Manifest with standard MIME type
 app.get('/sw.js', (req, res) => {
     res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
@@ -7623,6 +8322,7 @@ app.listen(port, () => {
     console.log(`Server running on http://localhost:${port}`);
     ensureCommentNotificationSchema();
     ensurePushNotificationSchema();
+    ensureJavniPrikaziSchema();
 });
 
 // --- Monthly Digest Logic ---

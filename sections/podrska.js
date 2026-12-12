@@ -1457,27 +1457,194 @@ function pripremiDrustveneMreze() {
         btnVideo.onclick = function () { napraviVideoZaTikTok(btnVideo); };
     }
 
-    var urlZaDeljenje = 'https://карта.срб';
-    var tekstZaDeljenje = 'карта.срб — карта кроз векове, изнад митова и легенди: ' + urlZaDeljenje;
+    var aktivniJavniUrlDisplay = 'https://карта.срб';
+    var aktivniJavniUrlPunycode = 'https://www.xn--80aa2azak.xn--90a3ac';
+    var aktivniJavniNaslov = 'карта.срб — карта кроз векове, изнад митова и легенди';
+
+    function jeKorisnikUrednik() {
+        return Boolean(window.currentUserIsOwner) ||
+            (Array.isArray(window.currentUserEditorTemaIds) && window.currentUserEditorTemaIds.length > 0);
+    }
+
+    function ucitajUrednikJavnePrikaze() {
+        var wrap = document.getElementById('podrska_urednik_prikazi_lista_wrap');
+        var lista = document.getElementById('podrska_urednik_prikazi_lista');
+        if (!wrap || !lista || !jeKorisnikUrednik()) return;
+
+        fetch('/api/urednik/javni-prikazi')
+            .then(function (r) { if (!r.ok) throw new Error('err'); return r.json(); })
+            .then(function (data) {
+                var items = Array.isArray(data.prikazi) ? data.prikazi : [];
+                if (items.length === 0) {
+                    wrap.style.display = 'none';
+                    return;
+                }
+                wrap.style.display = 'block';
+                lista.innerHTML = '';
+                items.slice(0, 15).forEach(function (it) {
+                    var row = document.createElement('div');
+                    row.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 6px;background:#fff;border:1px solid #e5e7eb;border-radius:4px;margin-bottom:4px;';
+                    var info = document.createElement('div');
+                    info.style.cssText = 'min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;';
+                    info.innerHTML = '<strong>' + (it.naslov || it.slug).replace(/</g, '&lt;') + '</strong> <span style="color:#666;">(' + (it.broj_stavki || 0) + ')</span><br>' +
+                        '<a href="/s/' + encodeURIComponent(it.slug) + '" target="_blank" style="color:#c87800;">/s/' + it.slug.replace(/</g, '&lt;') + '</a>';
+                    var actions = document.createElement('div');
+                    actions.style.cssText = 'display:flex;gap:4px;flex-shrink:0;';
+
+                    var copyBtn = document.createElement('button');
+                    copyBtn.type = 'button';
+                    copyBtn.className = 'btn btn-xs btn-outline-secondary';
+                    copyBtn.style.cssText = 'padding:1px 6px;font-size:0.72rem;';
+                    copyBtn.innerHTML = '<i class="bi bi-clipboard"></i>';
+                    copyBtn.title = 'Копирај линк';
+                    copyBtn.onclick = function () {
+                        kopirajUTekst('https://карта.срб/s/' + it.slug, copyBtn);
+                    };
+
+                    var delBtn = document.createElement('button');
+                    delBtn.type = 'button';
+                    delBtn.className = 'btn btn-xs btn-outline-danger';
+                    delBtn.style.cssText = 'padding:1px 6px;font-size:0.72rem;';
+                    delBtn.innerHTML = '<i class="bi bi-trash"></i>';
+                    delBtn.title = 'Обриши приказ';
+                    delBtn.onclick = function () {
+                        if (!confirm('Обрисати јавни приказ „' + (it.naslov || it.slug) + '“?')) return;
+                        fetch('/api/urednik/javni-prikazi/' + encodeURIComponent(it.id), { method: 'DELETE' })
+                            .then(function () { ucitajUrednikJavnePrikaze(); });
+                    };
+
+                    actions.appendChild(copyBtn);
+                    actions.appendChild(delBtn);
+                    row.appendChild(info);
+                    row.appendChild(actions);
+                    lista.appendChild(row);
+                });
+            })
+            .catch(function () { wrap.style.display = 'none'; });
+    }
+
+    var urednikOpcijeBox = document.getElementById('podrska_urednik_prikaz_opcije');
+    if (urednikOpcijeBox) {
+        if (jeKorisnikUrednik()) {
+            urednikOpcijeBox.style.display = 'block';
+            ucitajUrednikJavnePrikaze();
+        } else {
+            urednikOpcijeBox.style.display = 'none';
+        }
+    }
+
+    var btnJavniLink = document.getElementById('podrska_btn_javni_link');
+    if (btnJavniLink) {
+        btnJavniLink.onclick = function () {
+            var temaId = String(window.lastSelectedTeme || '').trim();
+            if (!temaId || temaId === '0') {
+                postaviMrezeStatus('Прво изаберите тему и покрените претрагу на карти.', true);
+                return;
+            }
+            var features = [];
+            if (window.temeState && window.temeState.searchResults && Array.isArray(window.temeState.searchResults.features) && window.temeState.searchResults.features.length > 0) {
+                features = window.temeState.searchResults.features;
+            } else if (Array.isArray(window.currentVisibleBorderFeatures) && window.currentVisibleBorderFeatures.length > 0) {
+                features = window.currentVisibleBorderFeatures;
+            }
+            var ids = [];
+            for (var i = 0; i < features.length; i++) {
+                var fid = features[i] && features[i].properties && features[i].properties.id;
+                if (fid !== undefined && fid !== null) ids.push(fid);
+            }
+            if (ids.length === 0) {
+                postaviMrezeStatus('На карти тренутно нема приказаних ставки. Покрените претрагу у дијелу Теме.', true);
+                return;
+            }
+
+            var payload = {
+                temaId: temaId,
+                ids: ids
+            };
+
+            if (jeKorisnikUrednik()) {
+                var nEl = document.getElementById('podrska_javni_naslov');
+                var oEl = document.getElementById('podrska_javni_opis');
+                var sEl = document.getElementById('podrska_javni_slug');
+                var pEl = document.getElementById('podrska_javni_pun_opis');
+                if (nEl && nEl.value.trim()) payload.naslov = nEl.value.trim();
+                if (oEl && oEl.value.trim()) payload.opis = oEl.value.trim();
+                if (sEl && sEl.value.trim()) payload.slug = sEl.value.trim();
+                if (pEl) payload.punOpis = Boolean(pEl.checked);
+            } else if (natpisInput && natpisInput.value.trim()) {
+                payload.filterHint = natpisInput.value.trim();
+            }
+
+            btnJavniLink.disabled = true;
+            postaviMrezeStatus('Креирање јавне везе...', false);
+
+            fetch('/api/share-set', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            })
+                .then(function (r) { return r.json().then(function (j) { if (!r.ok) throw new Error(j.error || 'Грешка'); return j; }); })
+                .then(function (resData) {
+                    var autoplayEl = document.getElementById('podrska_javni_autoplay');
+                    var autoplaySuffix = (autoplayEl && autoplayEl.checked) ? '?autoplay=1' : '';
+
+                    aktivniJavniUrlDisplay = (resData.displayUrl || ('https://карта.срб' + resData.path)) + autoplaySuffix;
+                    aktivniJavniUrlPunycode = (resData.punycodeUrl || ('https://www.xn--80aa2azak.xn--90a3ac' + resData.path)) + autoplaySuffix;
+                    aktivniJavniNaslov = (resData.naslov || dohvatiNazivAktivneTeme() || 'КАРТА.СРБ') + ' (' + resData.brojStavki + ' ставки)';
+
+                    var rezBox = document.getElementById('podrska_javni_link_rezultat');
+                    var rezInp = document.getElementById('podrska_javni_link_input');
+                    var rezOpen = document.getElementById('podrska_javni_link_otvori');
+                    if (rezInp) rezInp.value = aktivniJavniUrlDisplay;
+                    if (rezOpen) rezOpen.href = resData.path + autoplaySuffix;
+                    if (rezBox) rezBox.style.display = 'block';
+
+                    kopirajUTekst(aktivniJavniUrlDisplay, document.getElementById('podrska_javni_link_kopiraj'));
+                    postaviMrezeStatus('Јавна веза за ' + resData.brojStavki + ' ставки је спремна и копирана! Дугмад испод сада дијеле овај приказ.', false);
+
+                    if (jeKorisnikUrednik()) {
+                        ucitajUrednikJavnePrikaze();
+                    }
+                })
+                .catch(function (err) {
+                    postaviMrezeStatus(err.message || 'Није могуће креирати јавну везу.', true);
+                })
+                .finally(function () {
+                    btnJavniLink.disabled = false;
+                });
+        };
+    }
+
+    var btnKopirajJavni = document.getElementById('podrska_javni_link_kopiraj');
+    if (btnKopirajJavni) {
+        btnKopirajJavni.onclick = function () {
+            var rezInp = document.getElementById('podrska_javni_link_input');
+            if (rezInp && rezInp.value) {
+                kopirajUTekst(rezInp.value, btnKopirajJavni);
+            }
+        };
+    }
 
     var btnViber = document.getElementById('podrska_deli_viber');
     if (btnViber) {
         btnViber.onclick = function () {
-            window.open('viber://forward?text=' + encodeURIComponent(tekstZaDeljenje), '_blank');
+            var tekst = aktivniJavniNaslov + ': ' + aktivniJavniUrlDisplay;
+            window.open('viber://forward?text=' + encodeURIComponent(tekst), '_blank');
         };
     }
 
     var btnWa = document.getElementById('podrska_deli_wa');
     if (btnWa) {
         btnWa.onclick = function () {
-            window.open('https://wa.me/?text=' + encodeURIComponent(tekstZaDeljenje), '_blank', 'noopener,noreferrer');
+            var tekst = aktivniJavniNaslov + ': ' + aktivniJavniUrlDisplay;
+            window.open('https://wa.me/?text=' + encodeURIComponent(tekst), '_blank', 'noopener,noreferrer');
         };
     }
 
     var btnFbShare = document.getElementById('podrska_deli_fb');
     if (btnFbShare) {
         btnFbShare.onclick = function () {
-            window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://xn--80aa2azak.xn--90a3ac'), '_blank', 'noopener,noreferrer');
+            window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(aktivniJavniUrlPunycode), '_blank', 'noopener,noreferrer');
         };
     }
 
@@ -1486,13 +1653,13 @@ function pripremiDrustveneMreze() {
         btnShareLink.onclick = function () {
             if (navigator.share) {
                 navigator.share({
-                    title: 'карта.срб',
-                    text: 'карта кроз векове, изнад митова и легенди',
-                    url: urlZaDeljenje
+                    title: aktivniJavniNaslov,
+                    text: 'Погледај овај приказ на КАРТА.СРБ',
+                    url: aktivniJavniUrlDisplay
                 }).catch(function () {});
             } else {
-                kopirajUTekst(urlZaDeljenje, btnShareLink);
-                postaviMrezeStatus('Линк ' + urlZaDeljenje + ' је копиран!', false);
+                kopirajUTekst(aktivniJavniUrlDisplay, btnShareLink);
+                postaviMrezeStatus('Линк ' + aktivniJavniUrlDisplay + ' је копиран!', false);
             }
         };
     }
