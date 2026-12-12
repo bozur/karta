@@ -1486,7 +1486,7 @@ function pripremiDrustveneMreze() {
                     row.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 6px;background:#fff;border:1px solid #e5e7eb;border-radius:4px;margin-bottom:4px;';
                     var info = document.createElement('div');
                     info.style.cssText = 'min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;';
-                    info.innerHTML = '<strong>' + (it.naslov || it.slug).replace(/</g, '&lt;') + '</strong> <span style="color:#666;">(' + (it.broj_stavki || 0) + ')</span><br>' +
+                    info.innerHTML = '<strong>' + (it.naslov || it.slug).replace(/</g, '&lt;') + '</strong> <span style="color:#666;">(' + (it.broj_stavki || 0) + ' · <i class="bi bi-eye"></i> ' + (it.pregleda || 0) + ')</span><br>' +
                         '<a href="/s/' + encodeURIComponent(it.slug) + '" target="_blank" style="color:#c87800;">/s/' + it.slug.replace(/</g, '&lt;') + '</a>';
                     var actions = document.createElement('div');
                     actions.style.cssText = 'display:flex;gap:4px;flex-shrink:0;';

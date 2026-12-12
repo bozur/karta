@@ -1180,4 +1180,125 @@
         </div>
     </div>
 
+    <!-- Sistem i analitika (samo za vlasnika) -->
+    <div id="urednik_sistem_analitika" class="mt-2 urednik-owner-only" style="display: flex; align-items: center; gap: 10px;">
+        <span><strong>систем и аналитика</strong><span class="bi bi-arrows-expand ml-2" data-toggle="collapse"
+                data-target="#urednik_sistem_analitika_podaci" style="cursor: pointer;"></span></span>
+    </div>
+    <div id="urednik_sistem_analitika_podaci" class="collapse urednik-owner-only" data-parent="#urednik_content">
+        <div style="margin-top: 10px; text-align: left; font-size: 0.82rem;">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px;">
+                <span id="sys_analytics_updated" style="color: #666; font-size: 0.76rem;">—</span>
+                <button type="button" id="btn_sys_analytics_refresh" class="btn btn-white border border-dark btn-sm"
+                    style="padding: 2px 8px; font-size: 0.76rem;">
+                    <i class="bi bi-arrow-clockwise"></i> освежи
+                </button>
+            </div>
+
+            <div id="sys_analytics_error" style="display: none; color: #721c24; background: #f8d7da; border: 1px solid #f5c6cb; border-radius: 4px; padding: 6px 8px; margin-bottom: 8px;"></div>
+
+            <div id="sys_analytics_loading" style="display: none; text-align: center; padding: 14px;">
+                <div class="spinner-border text-secondary spinner-border-sm" role="status"></div>
+            </div>
+
+            <div id="sys_analytics_body" style="display: none;">
+                <!-- 1. Resursi i server -->
+                <div class="nt-section-box">
+                    <div style="font-weight: 700; margin-bottom: 6px; color: #222;">Ресурси и сервер</div>
+
+                    <div style="margin-bottom: 6px;">
+                        <div style="display: flex; justify-content: space-between; font-size: 0.78rem;">
+                            <span>Node меморија (RAM)</span>
+                            <span id="sys_ram_label">—</span>
+                        </div>
+                        <div class="progress" style="height: 7px; margin-top: 2px;">
+                            <div id="sys_ram_bar" class="progress-bar bg-info" role="progressbar" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 8px;">
+                        <div style="display: flex; justify-content: space-between; font-size: 0.78rem;">
+                            <span>Диск (uploads / 15 GB)</span>
+                            <span id="sys_disk_label">—</span>
+                        </div>
+                        <div class="progress" style="height: 7px; margin-top: 2px;">
+                            <div id="sys_disk_bar" class="progress-bar bg-info" role="progressbar" style="width: 0%;"></div>
+                        </div>
+                    </div>
+
+                    <table style="width: 100%; border-collapse: collapse; font-size: 0.78rem;">
+                        <tbody>
+                            <tr style="border-top: 1px solid #ececec;">
+                                <td style="padding: 3px 2px; color: #555;">Рад сервера (uptime)</td>
+                                <td id="sys_uptime_val" style="padding: 3px 2px; text-align: right; font-weight: 600;">—</td>
+                            </tr>
+                            <tr style="border-top: 1px solid #ececec;">
+                                <td style="padding: 3px 2px; color: #555;">PostgreSQL база / конекције</td>
+                                <td id="sys_db_val" style="padding: 3px 2px; text-align: right; font-weight: 600;">—</td>
+                            </tr>
+                            <tr style="border-top: 1px solid #ececec;">
+                                <td style="padding: 3px 2px; color: #555;">Активне сесије</td>
+                                <td id="sys_sessions_val" style="padding: 3px 2px; text-align: right; font-weight: 600;">—</td>
+                            </tr>
+                            <tr style="border-top: 1px solid #ececec;">
+                                <td style="padding: 3px 2px; color: #555;">Push претплате</td>
+                                <td id="sys_push_val" style="padding: 3px 2px; text-align: right; font-weight: 600;">—</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div style="margin-top: 6px; padding-top: 6px; border-top: 1px dashed #ddd;">
+                        <div style="font-weight: 600; font-size: 0.76rem; color: #555; margin-bottom: 4px;">Највеће табеле у бази</div>
+                        <div id="sys_top_tables" style="font-size: 0.75rem; color: #333;">—</div>
+                    </div>
+                </div>
+
+                <!-- 2. Aktivnost zajednice -->
+                <div class="nt-section-box">
+                    <div style="font-weight: 700; margin-bottom: 6px; color: #222;">Активност заједнице</div>
+                    <div id="sys_users_summary" style="font-size: 0.77rem; color: #444; margin-bottom: 6px; background: #fff; border: 1px solid #e9ecef; border-radius: 4px; padding: 5px 7px;">—</div>
+
+                    <table style="width: 100%; border-collapse: collapse; font-size: 0.78rem;">
+                        <thead>
+                            <tr style="border-bottom: 1px solid #ddd; color: #555;">
+                                <th style="padding: 3px 2px; text-align: left;">категорија</th>
+                                <th style="padding: 3px 2px; text-align: right; width: 65px;">7 дана</th>
+                                <th style="padding: 3px 2px; text-align: right; width: 65px;">30 дана</th>
+                            </tr>
+                        </thead>
+                        <tbody id="sys_activity_tbody"></tbody>
+                    </table>
+
+                    <div style="margin-top: 6px; padding-top: 6px; border-top: 1px dashed #ddd;">
+                        <div style="font-weight: 600; font-size: 0.76rem; color: #555; margin-bottom: 4px;">Најактивније теме (30 дана)</div>
+                        <div id="sys_top_themes" style="font-size: 0.76rem; color: #333;">—</div>
+                    </div>
+                </div>
+
+                <!-- 3. Javni prikazi -->
+                <div class="nt-section-box">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
+                        <span style="font-weight: 700; color: #222;">Јавни прикази (/s/...)</span>
+                        <span id="sys_public_summary" style="font-size: 0.76rem; color: #555;">—</span>
+                    </div>
+                    <div id="sys_public_top_list" style="font-size: 0.76rem; color: #333;">—</div>
+                </div>
+
+                <!-- 4. Poslednje greske i spori zahtevi -->
+                <div class="nt-section-box">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 5px;">
+                        <span style="font-weight: 700; color: #222;">Последње грешке (од рестарта)</span>
+                        <span id="sys_errors_count" class="badge badge-secondary">0</span>
+                    </div>
+                    <div id="sys_errors_list" style="max-height: 170px; overflow-y: auto; font-size: 0.74rem;">—</div>
+
+                    <div id="sys_slow_wrap" style="display: none; margin-top: 8px; padding-top: 6px; border-top: 1px dashed #ddd;">
+                        <div style="font-weight: 600; font-size: 0.75rem; color: #856404; margin-bottom: 4px;">Спорији API захтеви (&gt; 1.5s)</div>
+                        <div id="sys_slow_list" style="max-height: 120px; overflow-y: auto; font-size: 0.73rem;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
 </div>

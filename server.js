@@ -510,6 +510,68 @@ app.use(cors({
     credentials: true
 }));
 app.use(morgan('dev'));
+
+// Lightweight in-memory server error & slow-request ring buffers (Owner System Analytics)
+const SERVER_STARTED_AT = new Date();
+const RECENT_ERRORS_MAX = 25;
+const RECENT_SLOW_MAX = 15;
+const SLOW_REQUEST_THRESHOLD_MS = 1500;
+const recentServerErrors = [];
+const recentSlowRequests = [];
+
+function recordServerError({ method = 'SYS', path: errPath = '-', status = 500, message = '' }) {
+    recentServerErrors.unshift({
+        timestamp: new Date().toISOString(),
+        method: String(method || 'SYS').slice(0, 12),
+        path: String(errPath || '-').slice(0, 180),
+        status: Number(status) || 500,
+        message: String(message || '').slice(0, 260)
+    });
+    if (recentServerErrors.length > RECENT_ERRORS_MAX) {
+        recentServerErrors.length = RECENT_ERRORS_MAX;
+    }
+}
+
+app.use((req, res, next) => {
+    const startMs = Date.now();
+    const origJson = res.json.bind(res);
+    res.json = function (body) {
+        if (res.statusCode >= 500 && body && typeof body === 'object') {
+            res.locals._lastErrorMsg = body.error || body.message || '';
+        }
+        return origJson(body);
+    };
+    res.on('finish', () => {
+        const durationMs = Date.now() - startMs;
+        const reqPath = (req.originalUrl || req.url || '').split('?')[0];
+        if (res.statusCode >= 500) {
+            recordServerError({
+                method: req.method,
+                path: reqPath,
+                status: res.statusCode,
+                message: res.locals._lastErrorMsg || `HTTP ${res.statusCode}`
+            });
+        }
+        if (
+            durationMs >= SLOW_REQUEST_THRESHOLD_MS &&
+            reqPath.startsWith('/api/') &&
+            !reqPath.startsWith('/api/urednik/backup/')
+        ) {
+            recentSlowRequests.unshift({
+                timestamp: new Date().toISOString(),
+                method: req.method,
+                path: reqPath.slice(0, 180),
+                status: res.statusCode,
+                durationMs
+            });
+            if (recentSlowRequests.length > RECENT_SLOW_MAX) {
+                recentSlowRequests.length = RECENT_SLOW_MAX;
+            }
+        }
+    });
+    next();
+});
+
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
@@ -746,6 +808,12 @@ async function sendEmail({ to, subject, html, bcc }) {
     } catch (error) {
         const errorData = error.response ? error.response.data : error.message;
         console.error('Resend API error details:', JSON.stringify(errorData, null, 2));
+        recordServerError({
+            method: 'RESEND',
+            path: 'https://api.resend.com/emails',
+            status: error.response ? error.response.status : 500,
+            message: typeof errorData === 'string' ? errorData : JSON.stringify(errorData)
+        });
         throw error;
     }
 }
@@ -5858,6 +5926,258 @@ app.get('/api/urednik/summary-counts', async (req, res) => {
     }
 });
 
+// GET /api/urednik/system-analytics - Owner-only system health, resources, activity trends & recent errors
+let systemAnalyticsCache = { data: null, expiresAt: 0 };
+const SYSTEM_ANALYTICS_CACHE_TTL_MS = 60 * 1000;
+
+app.get('/api/urednik/system-analytics', async (req, res) => {
+    try {
+        const perms = await requireOwner(req, res);
+        if (!perms) return;
+
+        const forceRefresh = req.query.refresh === '1';
+        const now = Date.now();
+        if (!forceRefresh && systemAnalyticsCache.data && now < systemAnalyticsCache.expiresAt) {
+            res.set('Cache-Control', 'no-store');
+            return res.json({
+                ...systemAnalyticsCache.data,
+                fromCache: true,
+                recentErrors: recentServerErrors.slice(0, RECENT_ERRORS_MAX),
+                recentSlowRequests: recentSlowRequests.slice(0, RECENT_SLOW_MAX)
+            });
+        }
+
+        const pool = await poolPromise;
+
+        // Safe query helper so an optional/missing table never breaks the dashboard
+        const safeQuery = async (sqlText, fallbackRows = []) => {
+            try {
+                const r = await pool.query(sqlText);
+                return r.rows || fallbackRows;
+            } catch (e) {
+                return fallbackRows;
+            }
+        };
+
+        const [
+            dbSizeRows,
+            topTablesRows,
+            pgConnRows,
+            sessionRows,
+            pushRows,
+            userStatsRows,
+            dogadjajiStatsRows,
+            zapisiStatsRows,
+            commentsStatsRows,
+            kontaktStatsRows,
+            themesRows,
+            publicSummaryRows,
+            publicTopRows
+        ] = await Promise.all([
+            safeQuery(`SELECT pg_database_size(current_database())::bigint AS db_size_bytes`),
+            safeQuery(`
+                SELECT
+                    relname AS table_name,
+                    pg_total_relation_size(relid)::bigint AS total_bytes,
+                    COALESCE(n_live_tup, 0)::bigint AS approx_rows
+                FROM pg_stat_user_tables
+                ORDER BY pg_total_relation_size(relid) DESC
+                LIMIT 6
+            `),
+            safeQuery(`SELECT COUNT(*)::int AS active_connections FROM pg_stat_activity WHERE datname = current_database()`),
+            safeQuery(`SELECT COUNT(*)::int AS active_sessions FROM "session" WHERE expire > NOW()`),
+            safeQuery(`SELECT COUNT(*)::int AS total_subs, COUNT(DISTINCT user_id)::int AS unique_users FROM push_subscriptions`),
+            safeQuery(`
+                SELECT
+                    COUNT(*)::int AS total_users,
+                    COUNT(*) FILTER (WHERE google_id IS NOT NULL AND google_id <> '')::int AS google_users,
+                    COUNT(*) FILTER (WHERE pristup0 >= NOW() - INTERVAL '7 days')::int AS new_7d,
+                    COUNT(*) FILTER (WHERE pristup0 >= NOW() - INTERVAL '30 days')::int AS new_30d,
+                    COUNT(*) FILTER (WHERE pristup0 >= NOW() - INTERVAL '30 days' AND google_id IS NOT NULL AND google_id <> '')::int AS new_google_30d,
+                    COUNT(*) FILTER (WHERE pristup1 >= NOW() - INTERVAL '24 hours')::int AS active_24h,
+                    COUNT(*) FILTER (WHERE pristup1 >= NOW() - INTERVAL '7 days')::int AS active_7d,
+                    COUNT(*) FILTER (WHERE pristup1 >= NOW() - INTERVAL '30 days')::int AS active_30d
+                FROM korisnik
+            `),
+            safeQuery(`
+                SELECT
+                    COUNT(*) FILTER (WHERE unos >= NOW() - INTERVAL '7 days')::int AS new_7d,
+                    COUNT(*) FILTER (WHERE unos >= NOW() - INTERVAL '30 days')::int AS new_30d
+                FROM dogadjaji
+            `),
+            safeQuery(`
+                SELECT
+                    COUNT(*) FILTER (WHERE created_at >= NOW() - INTERVAL '7 days')::int AS new_7d,
+                    COUNT(*) FILTER (WHERE created_at >= NOW() - INTERVAL '30 days')::int AS new_30d
+                FROM zapisi
+            `),
+            safeQuery(`
+                SELECT
+                    COUNT(*) FILTER (WHERE created >= NOW() - INTERVAL '7 days')::int AS new_7d,
+                    COUNT(*) FILTER (WHERE created >= NOW() - INTERVAL '30 days')::int AS new_30d
+                FROM comments
+            `),
+            safeQuery(`
+                SELECT
+                    COUNT(*) FILTER (WHERE poslato_u >= NOW() - INTERVAL '7 days')::int AS new_7d,
+                    COUNT(*) FILTER (WHERE poslato_u >= NOW() - INTERVAL '30 days')::int AS new_30d
+                FROM kontakt_poruke
+            `),
+            safeQuery(`SELECT id, naziv FROM teme ORDER BY id ASC`),
+            safeQuery(`
+                SELECT
+                    COUNT(*) FILTER (WHERE aktivan = TRUE)::int AS active_sets,
+                    COALESCE(SUM(COALESCE(pregleda, 0)), 0)::bigint AS total_views
+                FROM javni_prikazi
+            `),
+            safeQuery(`
+                SELECT
+                    jp.slug,
+                    jp.naslov,
+                    jp.broj_stavki,
+                    COALESCE(jp.pregleda, 0)::int AS pregleda,
+                    jp.poslednji_pregled,
+                    t.naziv AS tema_naziv
+                FROM javni_prikazi jp
+                LEFT JOIN teme t ON jp.tema_id = t.id
+                WHERE jp.aktivan = TRUE
+                ORDER BY COALESCE(jp.pregleda, 0) DESC, jp.azuriran DESC
+                LIMIT 6
+            `)
+        ]);
+
+        // Aggregate stavke activity (7d & 30d) + top growing themes in last 30d
+        let stavke7d = 0;
+        let stavke30d = 0;
+        const themeGrowth = [];
+        for (const t of themesRows) {
+            const tableName = `table_${t.id}`;
+            try {
+                const r = await pool.query(`
+                    SELECT
+                        COUNT(*) FILTER (WHERE dodao_vrijeme >= NOW() - INTERVAL '7 days')::int AS c7,
+                        COUNT(*) FILTER (WHERE dodao_vrijeme >= NOW() - INTERVAL '30 days')::int AS c30,
+                        COUNT(*) FILTER (WHERE stanje = '1')::int AS total_approved
+                    FROM "${tableName}"
+                `);
+                const row = r.rows[0] || {};
+                const c7 = parseInt(row.c7, 10) || 0;
+                const c30 = parseInt(row.c30, 10) || 0;
+                const totalApproved = parseInt(row.total_approved, 10) || 0;
+                stavke7d += c7;
+                stavke30d += c30;
+                if (c30 > 0) {
+                    themeGrowth.push({ id: t.id, naziv: t.naziv, new30d: c30, new7d: c7, totalApproved });
+                }
+            } catch (e) {
+                // Table may not exist yet
+            }
+        }
+        themeGrowth.sort((a, b) => b.new30d - a.new30d || b.totalApproved - a.totalApproved);
+
+        // Disk usage for uploads/ (Render 15 GB persistent disk)
+        const uploadsRoot = path.join(__dirname, 'uploads');
+        const allUploads = collectUploadFiles(uploadsRoot, null);
+        const diskLimitBytes = 15 * 1024 * 1024 * 1024;
+        const mem = process.memoryUsage();
+        const ramLimitBytes = 512 * 1024 * 1024; // Render Starter plan = 512 MB
+
+        const uRow = userStatsRows[0] || {};
+        const dRow = dogadjajiStatsRows[0] || {};
+        const zRow = zapisiStatsRows[0] || {};
+        const cRow = commentsStatsRows[0] || {};
+        const kRow = kontaktStatsRows[0] || {};
+        const pRow = pushRows[0] || {};
+        const pubRow = publicSummaryRows[0] || {};
+
+        const payload = {
+            success: true,
+            generatedAt: new Date().toISOString(),
+            fromCache: false,
+            server: {
+                uptimeSeconds: Math.floor(process.uptime()),
+                startedAt: SERVER_STARTED_AT.toISOString(),
+                nodeVersion: process.version,
+                nodeEnv: process.env.NODE_ENV || 'development',
+                memory: {
+                    rssBytes: mem.rss,
+                    heapUsedBytes: mem.heapUsed,
+                    heapTotalBytes: mem.heapTotal,
+                    limitBytes: ramLimitBytes
+                },
+                pgPool: {
+                    totalCount: typeof pool.totalCount === 'number' ? pool.totalCount : null,
+                    idleCount: typeof pool.idleCount === 'number' ? pool.idleCount : null,
+                    waitingCount: typeof pool.waitingCount === 'number' ? pool.waitingCount : null,
+                    activeDbConnections: parseInt(pgConnRows[0]?.active_connections, 10) || 0
+                }
+            },
+            storage: {
+                uploadsFileCount: allUploads.files.length,
+                uploadsSizeBytes: allUploads.totalSize,
+                uploadsLimitBytes: diskLimitBytes,
+                dbSizeBytes: parseInt(dbSizeRows[0]?.db_size_bytes, 10) || 0,
+                topTables: topTablesRows.map(r => ({
+                    tableName: r.table_name,
+                    totalBytes: parseInt(r.total_bytes, 10) || 0,
+                    approxRows: parseInt(r.approx_rows, 10) || 0
+                }))
+            },
+            sessions: {
+                activeSessions: parseInt(sessionRows[0]?.active_sessions, 10) || 0,
+                pushSubscriptions: parseInt(pRow.total_subs, 10) || 0,
+                pushUsers: parseInt(pRow.unique_users, 10) || 0
+            },
+            activity: {
+                users: {
+                    total: parseInt(uRow.total_users, 10) || 0,
+                    googleTotal: parseInt(uRow.google_users, 10) || 0,
+                    new7d: parseInt(uRow.new_7d, 10) || 0,
+                    new30d: parseInt(uRow.new_30d, 10) || 0,
+                    newGoogle30d: parseInt(uRow.new_google_30d, 10) || 0,
+                    active24h: parseInt(uRow.active_24h, 10) || 0,
+                    active7d: parseInt(uRow.active_7d, 10) || 0,
+                    active30d: parseInt(uRow.active_30d, 10) || 0
+                },
+                content: {
+                    stavke7d,
+                    stavke30d,
+                    dogadjaji7d: parseInt(dRow.new_7d, 10) || 0,
+                    dogadjaji30d: parseInt(dRow.new_30d, 10) || 0,
+                    zapisi7d: parseInt(zRow.new_7d, 10) || 0,
+                    zapisi30d: parseInt(zRow.new_30d, 10) || 0,
+                    comments7d: parseInt(cRow.new_7d, 10) || 0,
+                    comments30d: parseInt(cRow.new_30d, 10) || 0,
+                    kontakt7d: parseInt(kRow.new_7d, 10) || 0,
+                    kontakt30d: parseInt(kRow.new_30d, 10) || 0
+                },
+                topGrowingThemes: themeGrowth.slice(0, 5)
+            },
+            publicShares: {
+                activeSets: parseInt(pubRow.active_sets, 10) || 0,
+                totalViews: parseInt(pubRow.total_views, 10) || 0,
+                topSets: publicTopRows.map(r => ({
+                    slug: r.slug,
+                    naslov: r.naslov,
+                    temaNaziv: r.tema_naziv || '',
+                    brojStavki: parseInt(r.broj_stavki, 10) || 0,
+                    pregleda: parseInt(r.pregleda, 10) || 0,
+                    poslednjiPregled: r.poslednji_pregled || null
+                }))
+            },
+            recentErrors: recentServerErrors.slice(0, RECENT_ERRORS_MAX),
+            recentSlowRequests: recentSlowRequests.slice(0, RECENT_SLOW_MAX)
+        };
+
+        systemAnalyticsCache = { data: payload, expiresAt: now + SYSTEM_ANALYTICS_CACHE_TTL_MS };
+        res.set('Cache-Control', 'no-store');
+        res.json(payload);
+    } catch (err) {
+        console.error('Error fetching system analytics:', err);
+        res.status(500).json({ error: 'Грешка при учитавању системске аналитике.' });
+    }
+});
+
 // GET /api/urednik/backup/database - Stream compressed JSON backup (.json.gz) of all public tables
 app.get('/api/urednik/backup/database', async (req, res) => {
     try {
@@ -7638,8 +7958,49 @@ async function ensureJavniPrikaziSchema() {
         `);
         await pool.query(`CREATE INDEX IF NOT EXISTS idx_javni_prikazi_slug ON javni_prikazi (slug)`);
         await pool.query(`CREATE INDEX IF NOT EXISTS idx_javni_prikazi_kreirao ON javni_prikazi (kreirao_id, kreiran)`);
+        await pool.query(`ALTER TABLE javni_prikazi ADD COLUMN IF NOT EXISTS pregleda INTEGER DEFAULT 0`);
+        await pool.query(`ALTER TABLE javni_prikazi ADD COLUMN IF NOT EXISTS poslednji_pregled TIMESTAMP WITH TIME ZONE`);
     } catch (err) {
         console.error('Error ensuring javni_prikazi schema:', err.message);
+    }
+}
+
+const publicSetViewThrottle = new Map();
+const PUBLIC_VIEW_BOT_RE = /facebookexternalhit|whatsapp|viber|telegrambot|twitterbot|linkedinbot|slackbot|discordbot|googlebot|bingbot|yandex|crawler|spider|headless/i;
+
+function trackPublicSetView(slug, req) {
+    try {
+        const ua = String(req.get('user-agent') || '');
+        if (!ua || PUBLIC_VIEW_BOT_RE.test(ua)) return;
+
+        const ip = String(req.ip || req.headers['x-forwarded-for'] || 'unknown').split(',')[0].trim();
+        const key = `${ip}:${slug}`;
+        const now = Date.now();
+        const lastSeen = publicSetViewThrottle.get(key);
+        if (lastSeen && (now - lastSeen) < 5 * 60 * 1000) return;
+
+        publicSetViewThrottle.set(key, now);
+        if (publicSetViewThrottle.size > 2000) {
+            const cutoff = now - 5 * 60 * 1000;
+            for (const [k, ts] of publicSetViewThrottle.entries()) {
+                if (ts < cutoff) publicSetViewThrottle.delete(k);
+            }
+            while (publicSetViewThrottle.size > 2000) {
+                const firstKey = publicSetViewThrottle.keys().next().value;
+                if (firstKey === undefined) break;
+                publicSetViewThrottle.delete(firstKey);
+            }
+        }
+
+        pool.query(
+            `UPDATE javni_prikazi
+             SET pregleda = COALESCE(pregleda, 0) + 1,
+                 poslednji_pregled = NOW()
+             WHERE slug = $1 AND aktivan = TRUE`,
+            [slug]
+        ).catch(() => {});
+    } catch (e) {
+        // Non-critical analytics
     }
 }
 
@@ -8157,6 +8518,7 @@ app.get('/api/urednik/javni-prikazi', async (req, res) => {
         const result = await pool.query(`
             SELECT jp.id, jp.slug, jp.naslov, jp.opis, jp.tema_id, jp.pun_opis, jp.aktivan,
                    jp.broj_stavki, jp.is_curated, jp.kreiran, jp.azuriran,
+                   COALESCE(jp.pregleda, 0) AS pregleda, jp.poslednji_pregled,
                    t.naziv AS tema_naziv, k.korisnik AS kreirao_korisnik
             FROM javni_prikazi jp
             LEFT JOIN teme t ON jp.tema_id = t.id
@@ -8229,6 +8591,7 @@ app.get('/api/public/set/:slug', publicPreviewLimiter, async (req, res) => {
         if (!data) {
             return res.status(404).json({ error: 'Приказ није пронађен или је угашен.' });
         }
+        trackPublicSetView(slug, req);
         res.json(data);
     } catch (err) {
         console.error('Error in /api/public/set:', err);

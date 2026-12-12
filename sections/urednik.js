@@ -25,6 +25,7 @@ function initUrednikSection() {
         initThemeLocking();
         initUplateAdmin();
         initUrednikBackup();
+        initSystemAnalytics();
     }
     loadUrednikSummaryCounts();
 
@@ -2674,6 +2675,7 @@ $(document).ready(function () {
         initUrednikDogadjajiSearch();
         initUrednikZapisiSearch();
         initUrednikBackup();
+        initSystemAnalytics();
     }
     loadUrednikSummaryCounts();
 });
@@ -4513,4 +4515,219 @@ function downloadFilesBackup() {
     }
     triggerDirectBackupDownload(`/api/urednik/backup/files?mode=${mode}`);
     setTimeout(() => loadUrednikSummaryCounts(), 3000);
+}
+
+// ============================================
+// System & Analytics Dashboard (Owner Only)
+// ============================================
+function initSystemAnalytics() {
+    $('#urednik_sistem_analitika_podaci')
+        .off('show.bs.collapse.sysAnalytics')
+        .on('show.bs.collapse.sysAnalytics', function () {
+            loadSystemAnalytics(false);
+        });
+
+    $('#btn_sys_analytics_refresh')
+        .off('click.sysAnalytics')
+        .on('click.sysAnalytics', function () {
+            loadSystemAnalytics(true);
+        });
+}
+
+function formatUptimeSerbian(totalSec) {
+    const s = Math.max(0, parseInt(totalSec, 10) || 0);
+    const days = Math.floor(s / 86400);
+    const hours = Math.floor((s % 86400) / 3600);
+    const mins = Math.floor((s % 3600) / 60);
+    if (days > 0) return `${days}д ${hours}ч ${mins}м`;
+    if (hours > 0) return `${hours}ч ${mins}м`;
+    return `${mins}м ${s % 60}с`;
+}
+
+function escapeSysHtml(str) {
+    return String(str == null ? '' : str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+}
+
+function setProgressBarState(barSelector, pct, warnPct, dangerPct) {
+    const clamped = Math.max(0, Math.min(100, pct));
+    const $bar = $(barSelector);
+    $bar.css('width', clamped.toFixed(1) + '%');
+    $bar.removeClass('bg-info bg-warning bg-danger');
+    if (clamped >= dangerPct) {
+        $bar.addClass('bg-danger');
+    } else if (clamped >= warnPct) {
+        $bar.addClass('bg-warning');
+    } else {
+        $bar.addClass('bg-info');
+    }
+}
+
+async function loadSystemAnalytics(forceRefresh) {
+    const $loading = $('#sys_analytics_loading');
+    const $body = $('#sys_analytics_body');
+    const $err = $('#sys_analytics_error');
+    const $btn = $('#btn_sys_analytics_refresh');
+
+    $err.hide().text('');
+    $loading.show();
+    $btn.prop('disabled', true);
+
+    try {
+        const url = forceRefresh ? '/api/urednik/system-analytics?refresh=1' : '/api/urednik/system-analytics';
+        const res = await fetch(url, { cache: 'no-store' });
+        const data = await res.json();
+        if (!res.ok || !data.success) {
+            throw new Error(data.error || 'Грешка при учитавању аналитике.');
+        }
+
+        // Timestamp
+        const genDate = data.generatedAt ? new Date(data.generatedAt) : new Date();
+        const pad = n => String(n).padStart(2, '0');
+        const tsStr = `${pad(genDate.getDate())}.${pad(genDate.getMonth() + 1)}.${genDate.getFullYear()} ${pad(genDate.getHours())}:${pad(genDate.getMinutes())}:${pad(genDate.getSeconds())}`;
+        $('#sys_analytics_updated').text(`Ажурирано: ${tsStr}${data.fromCache ? ' (кеш)' : ''}`);
+
+        // 1. Resources & server
+        const srv = data.server || {};
+        const mem = srv.memory || {};
+        const rss = mem.rssBytes || 0;
+        const ramLimit = mem.limitBytes || (512 * 1024 * 1024);
+        const ramPct = ramLimit > 0 ? (rss / ramLimit) * 100 : 0;
+        $('#sys_ram_label').text(`${formatBytesSerbian(rss)} / ${formatBytesSerbian(ramLimit)} (${ramPct.toFixed(0)}%)`);
+        setProgressBarState('#sys_ram_bar', ramPct, 70, 85);
+
+        const st = data.storage || {};
+        const upBytes = st.uploadsSizeBytes || 0;
+        const upLimit = st.uploadsLimitBytes || (15 * 1024 * 1024 * 1024);
+        const diskPct = upLimit > 0 ? (upBytes / upLimit) * 100 : 0;
+        $('#sys_disk_label').text(`${formatBytesSerbian(upBytes)} (${diskPct.toFixed(1)}%, ${st.uploadsFileCount || 0} фајл.)`);
+        setProgressBarState('#sys_disk_bar', diskPct, 75, 90);
+
+        $('#sys_uptime_val').text(`${formatUptimeSerbian(srv.uptimeSeconds)} (${srv.nodeVersion || ''})`);
+        const pgPool = srv.pgPool || {};
+        const connInfo = pgPool.totalCount != null
+            ? `${pgPool.activeDbConnections || 0} акт. / pool ${pgPool.totalCount} (чека ${pgPool.waitingCount || 0})`
+            : `${pgPool.activeDbConnections || 0} акт.`;
+        $('#sys_db_val').text(`${formatBytesSerbian(st.dbSizeBytes || 0)} · ${connInfo}`);
+
+        const sess = data.sessions || {};
+        $('#sys_sessions_val').text(String(sess.activeSessions || 0));
+        $('#sys_push_val').text(`${sess.pushSubscriptions || 0} уређ. (${sess.pushUsers || 0} корисн.)`);
+
+        const topTables = st.topTables || [];
+        if (topTables.length === 0) {
+            $('#sys_top_tables').html('<span style="color:#777;">Нема података.</span>');
+        } else {
+            $('#sys_top_tables').html(topTables.map(t =>
+                `<div style="display:flex;justify-content:space-between;padding:1px 0;">
+                    <span><code>${escapeSysHtml(t.tableName)}</code> <span style="color:#777;">(~${t.approxRows})</span></span>
+                    <span style="font-weight:600;">${formatBytesSerbian(t.totalBytes)}</span>
+                </div>`
+            ).join(''));
+        }
+
+        // 2. Community activity
+        const act = data.activity || {};
+        const u = act.users || {};
+        const c = act.content || {};
+        $('#sys_users_summary').html(
+            `Укупно корисника: <strong>${u.total || 0}</strong> (Google: ${u.googleTotal || 0})<br>` +
+            `Активни: <strong>${u.active24h || 0}</strong> (24ч) · <strong>${u.active7d || 0}</strong> (7д) · <strong>${u.active30d || 0}</strong> (30д)`
+        );
+
+        const rows = [
+            { label: `Нови корисници (Google 30д: ${u.newGoogle30d || 0})`, v7: u.new7d || 0, v30: u.new30d || 0 },
+            { label: 'Нове ставке (све теме)', v7: c.stavke7d || 0, v30: c.stavke30d || 0 },
+            { label: 'Догађаји', v7: c.dogadjaji7d || 0, v30: c.dogadjaji30d || 0 },
+            { label: 'Записи', v7: c.zapisi7d || 0, v30: c.zapisi30d || 0 },
+            { label: 'Мишљења (коментари)', v7: c.comments7d || 0, v30: c.comments30d || 0 },
+            { label: 'Контакт поруке', v7: c.kontakt7d || 0, v30: c.kontakt30d || 0 }
+        ];
+        $('#sys_activity_tbody').html(rows.map(r =>
+            `<tr style="border-top:1px solid #ececec;">
+                <td style="padding:3px 2px;">${escapeSysHtml(r.label)}</td>
+                <td style="padding:3px 2px;text-align:right;font-weight:600;">+${r.v7}</td>
+                <td style="padding:3px 2px;text-align:right;font-weight:600;">+${r.v30}</td>
+            </tr>`
+        ).join(''));
+
+        const topThemes = act.topGrowingThemes || [];
+        if (topThemes.length === 0) {
+            $('#sys_top_themes').html('<span style="color:#777;">Нема нових ставки у последњих 30 дана.</span>');
+        } else {
+            $('#sys_top_themes').html(topThemes.map(t =>
+                `<div style="display:flex;justify-content:space-between;padding:1px 0;">
+                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-right:6px;">${escapeSysHtml(t.naziv)}</span>
+                    <span style="white-space:nowrap;font-weight:600;color:#28a745;">+${t.new30d} <span style="color:#777;font-weight:400;">(7д: +${t.new7d})</span></span>
+                </div>`
+            ).join(''));
+        }
+
+        // 3. Public share previews
+        const pub = data.publicShares || {};
+        $('#sys_public_summary').html(`активних: <strong>${pub.activeSets || 0}</strong> · прегледа: <strong>${pub.totalViews || 0}</strong>`);
+        const topSets = pub.topSets || [];
+        if (topSets.length === 0) {
+            $('#sys_public_top_list').html('<span style="color:#777;">Још нема активних јавних приказа.</span>');
+        } else {
+            $('#sys_public_top_list').html(topSets.map(s =>
+                `<div style="display:flex;justify-content:space-between;align-items:center;gap:6px;padding:2px 0;border-top:1px solid #ececec;">
+                    <div style="min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">
+                        <a href="/s/${encodeURIComponent(s.slug)}" target="_blank" style="color:#c87800;font-weight:600;">${escapeSysHtml(s.naslov || s.slug)}</a>
+                        <span style="color:#777;">(${s.brojStavki})</span>
+                    </div>
+                    <span style="white-space:nowrap;font-weight:600;" title="Број отварања"><i class="bi bi-eye"></i> ${s.pregleda}</span>
+                </div>`
+            ).join(''));
+        }
+
+        // 4. Recent errors & slow requests
+        const errs = data.recentErrors || [];
+        const $errBadge = $('#sys_errors_count');
+        $errBadge.text(String(errs.length))
+            .removeClass('badge-secondary badge-success badge-danger')
+            .addClass(errs.length > 0 ? 'badge-danger' : 'badge-success');
+
+        if (errs.length === 0) {
+            $('#sys_errors_list').html('<span style="color:#28a745;"><i class="bi bi-check-circle"></i> Нема забележених грешака од последњег рестарта.</span>');
+        } else {
+            $('#sys_errors_list').html(errs.map(e => {
+                const d = e.timestamp ? new Date(e.timestamp) : null;
+                const tStr = d ? `${pad(d.getDate())}.${pad(d.getMonth() + 1)}. ${pad(d.getHours())}:${pad(d.getMinutes())}` : '';
+                return `<div style="padding:3px 5px;margin-bottom:3px;background:#fff5f5;border:1px solid #f5c6cb;border-radius:3px;">
+                    <div style="display:flex;justify-content:space-between;gap:4px;">
+                        <span><strong>${escapeSysHtml(e.method)} ${e.status}</strong> <code>${escapeSysHtml(e.path)}</code></span>
+                        <span style="color:#777;white-space:nowrap;">${tStr}</span>
+                    </div>
+                    <div style="color:#721c24;word-break:break-word;">${escapeSysHtml(e.message)}</div>
+                </div>`;
+            }).join(''));
+        }
+
+        const slows = data.recentSlowRequests || [];
+        if (slows.length > 0) {
+            $('#sys_slow_wrap').show();
+            $('#sys_slow_list').html(slows.map(r => {
+                const d = r.timestamp ? new Date(r.timestamp) : null;
+                const tStr = d ? `${pad(d.getHours())}:${pad(d.getMinutes())}` : '';
+                return `<div style="display:flex;justify-content:space-between;gap:6px;padding:2px 0;border-top:1px solid #ececec;">
+                    <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${escapeSysHtml(r.method)} <code>${escapeSysHtml(r.path)}</code></span>
+                    <span style="white-space:nowrap;color:#856404;font-weight:600;">${r.durationMs}ms (${tStr})</span>
+                </div>`;
+            }).join(''));
+        } else {
+            $('#sys_slow_wrap').hide();
+        }
+
+        $body.show();
+    } catch (err) {
+        console.error('Error loading system analytics:', err);
+        $err.text(err.message || 'Грешка при учитавању аналитике.').show();
+    } finally {
+        $loading.hide();
+        $btn.prop('disabled', false);
+    }
 }
