@@ -13223,6 +13223,4928 @@
           41.3246
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kosutarica_jasenovac",
+        "opis": "Кошутарица — подлогор система Јасеновац (присилни рад и стратиште србских заточеника 1942–1945; више стотина убијених)",
+        "vrijeme0": "1942-05-01",
+        "vrijeme1": "1945-04-20",
+        "tp": "1",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "радни",
+        "broj": 1500,
+        "izvor": "https://www.jusp-jasenovac.hr/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.952,
+          45.269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "draksenic_ndh",
+        "opis": "Драксенић код Босанске Дубице — сабирни пункт и стратиште (преко 200 Срба поклано у цркви у јануару 1942, стотине одведене у Јасеновац)",
+        "vrijeme0": "1942-01-13",
+        "vrijeme1": "1942-08-31",
+        "tp": "1",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 1000,
+        "izvor": "https://sr.wikipedia.org/wiki/Покољ_у_Драксенићу"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8715,
+          45.211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sisak_solana_kristal_ndh",
+        "opis": "Сисак — Солана Рајс и фабрика Кристал (делови дечјег и сабирног логора 1942; више хиљада србске деце и жена са Козаре)",
+        "vrijeme0": "1942-08-03",
+        "vrijeme1": "1943-01-08",
+        "tp": "1",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 3000,
+        "izvor": "https://sr.wikipedia.org/wiki/Логор_Сисак"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.378,
+          45.4835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "varazdin_ndh",
+        "opis": "Вараждин — усташки затвор и сабирни логор (преко 1.000 заточених Срба, Јевреја и антифашиста 1941–1945)",
+        "vrijeme0": "1941-04-15",
+        "vrijeme1": "1945-05-07",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 1500,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_НДХ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3378,
+          46.3057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "pakrac_ndh",
+        "opis": "Пакрац — усташки затвор и сабирни логор (преко 2.000 заточених Срба из западне Славоније 1941–1945, стотине убијених)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-25",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 2500,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_НДХ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1889,
+          45.4369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "daruvar_ndh",
+        "opis": "Дарувар — усташки сабирни логор (преко 1.500 заточених Срба из Билогоре и западне Славоније 1941–1943)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1943-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 1800,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_НДХ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2242,
+          45.5906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "grubisno_polje_ndh",
+        "opis": "Грубишно Поље — сабирни логор (преко 500 ухапшених Срба у априлу 1941. одведено у Даницу и Јадовно — прва масовна хапшења у НДХ)",
+        "vrijeme0": "1941-04-26",
+        "vrijeme1": "1941-05-15",
+        "tp": "1",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 600,
+        "izvor": "https://sr.wikipedia.org/wiki/Грубишно_Поље"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1725,
+          45.7022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "modrica_ndh",
+        "opis": "Модрича — усташки сабирни логор (око 1.000 заточених Срба из Посавине и са Требаве 1941–1944, стотине убијених)",
+        "vrijeme0": "1941-06-01",
+        "vrijeme1": "1944-10-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 1200,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_НДХ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3036,
+          44.9544
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "doboj_ndh",
+        "opis": "Добој — усташки сабирни логор и затвор (преко 2.500 заточених Срба са Озрена и Требаве 1941–1945, стотине стрељаних)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-17",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 2500,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_НДХ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.087,
+          44.7318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "zenica_ndh",
+        "opis": "Зеница — усташка казнионица (преко 3.000 заточених Срба и антифашиста 1941–1945, стотине убијених и пребачених у Јасеновац)",
+        "vrijeme0": "1941-04-20",
+        "vrijeme1": "1945-04-12",
+        "tp": "1",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 3500,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_НДХ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9052,
+          44.2055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "visoko_ndh",
+        "opis": "Високо — усташки сабирни логор (око 1.200 заточених Срба из Високог и Илијаша 1941–1944, стотине убијених)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1944-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 1200,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_НДХ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.178,
+          43.989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "foca_ndh",
+        "opis": "Фоча — усташки затвор и сабирни логор (око 1.500 заточених Срба из горњег Подриња у лето 1941, стотине убијених на мосту на Дрини)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1941-12-05",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 1500,
+        "izvor": "https://sr.wikipedia.org/wiki/Фоча"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.7785,
+          43.5069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "visegrad_ndh",
+        "opis": "Вишеград — усташки сабирни логор (преко 1.500 заточених Срба из Подриња 1941–1942, стотине убијених на мосту и у Старом Броду)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1942-05-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 1800,
+        "izvor": "https://sr.wikipedia.org/wiki/Покољ_у_Старом_Броду_и_Милошевићима"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2925,
+          43.7826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "trebinje_ndh",
+        "opis": "Требиње — усташки затвор (око 800 заточених Срба из источне Херцеговине 1941, већина побијена у Придворачкој јами)",
+        "vrijeme0": "1941-06-01",
+        "vrijeme1": "1941-08-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 900,
+        "izvor": "https://sr.wikipedia.org/wiki/Придворачка_јама"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3436,
+          42.7119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "nevesinje_ndh",
+        "opis": "Невесиње — усташки затвор (више стотина заточених Срба у јуну 1941, побијених у јамама пред Јунски устанак)",
+        "vrijeme0": "1941-05-15",
+        "vrijeme1": "1941-06-24",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 600,
+        "izvor": "https://sr.wikipedia.org/wiki/Јунски_устанак_у_Херцеговини_1941."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1133,
+          43.2586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "gacko_ndh",
+        "opis": "Гацко — усташки затвор (стотине заточених Срба у јуну 1941, већина побијена у Корићкој јами)",
+        "vrijeme0": "1941-05-15",
+        "vrijeme1": "1941-06-24",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 500,
+        "izvor": "https://sr.wikipedia.org/wiki/Корићка_јама"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.5353,
+          43.1672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "ljubinje_ndh",
+        "opis": "Љубиње — усташки затвор (око 400 заточених Срба у јуну 1941, побијених у јами Капавица)",
+        "vrijeme0": "1941-06-01",
+        "vrijeme1": "1941-07-15",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 450,
+        "izvor": "https://sr.wikipedia.org/wiki/Јама_Капавица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0869,
+          42.9511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "konjic_ndh",
+        "opis": "Коњиц — усташки затвор (око 800 заточених Срба из горње Неретве 1941–1942, стотине убијених на мосту и у јамама)",
+        "vrijeme0": "1941-05-15",
+        "vrijeme1": "1942-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 900,
+        "izvor": "https://sr.wikipedia.org/wiki/Коњиц"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9608,
+          43.6514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kupres_ndh",
+        "opis": "Купрес — усташки затвор (преко 1.000 заточених Срба Купрешке висоравни 1941, већина побијена у јамама)",
+        "vrijeme0": "1941-06-01",
+        "vrijeme1": "1941-08-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 1200,
+        "izvor": "https://sr.wikipedia.org/wiki/Купрес"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2764,
+          43.9922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "glamoc_ndh",
+        "opis": "Гламоч — усташки затвор (око 1.000 заточених Срба Гламочког поља у лето 1941, већина побијена у јамама Корићна и Рудине)",
+        "vrijeme0": "1941-06-01",
+        "vrijeme1": "1941-08-15",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 1000,
+        "izvor": "https://sr.wikipedia.org/wiki/Гламоч"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8486,
+          44.0458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "drvar_ndh",
+        "opis": "Дрвар — усташки сабирни затвор (преко 500 заточених Срба у јуну–јулу 1941, побијених у Рисовачкој јами пред устанак 27. јула)",
+        "vrijeme0": "1941-06-01",
+        "vrijeme1": "1941-07-27",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 600,
+        "izvor": "https://sr.wikipedia.org/wiki/Устанак_у_Дрвару"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3808,
+          44.3739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "bosanski_petrovac_ndh",
+        "opis": "Босански Петровац — усташки затвор (око 1.000 заточених Срба у лето 1941, стотине побијених на Крњеуши и у јамама)",
+        "vrijeme0": "1941-06-01",
+        "vrijeme1": "1941-08-15",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 1000,
+        "izvor": "https://sr.wikipedia.org/wiki/Босански_Петровац"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3683,
+          44.5553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sremski_karlovci_ndh",
+        "opis": "Сремски Карловци — усташки сабирни логор (преко 1.000 заточених Срба из Срема 1941–1944, стотине депортованих у Јасеновац)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1944-10-23",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 1200,
+        "izvor": "https://sr.wikipedia.org/wiki/Сремски_Карловци"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9344,
+          45.2033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "ilok_ndh",
+        "opis": "Илок — усташки сабирни логор (око 1.000 заточених Срба из западног Срема 1942, стотине убијених и одведених у Јасеновац)",
+        "vrijeme0": "1942-08-01",
+        "vrijeme1": "1942-10-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 1000,
+        "izvor": "https://sr.wikipedia.org/wiki/Акција_Виктора_Томића"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.3769,
+          45.2222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "irig_ndh",
+        "opis": "Ириг — усташки сабирни затвор (око 1.500 заточених Срба са Фрушке горе 1942, стотине стрељаних у Сремској Митровици)",
+        "vrijeme0": "1942-08-01",
+        "vrijeme1": "1942-10-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 1500,
+        "izvor": "https://sr.wikipedia.org/wiki/Акција_Виктора_Томића"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8578,
+          45.1031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_3a_luckenwalde",
+        "opis": "Лукенвалде — Stalag III A (преко 8.000 заробљених војника Краљевине Југославије, претежно Срба 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-22",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 8000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_III-A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.172,
+          52.088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_3b_furstenberg",
+        "opis": "Фирстенберг на Одри — Stalag III B (око 6.000 заробљених србских војника 1941–1945, стотине умрлих)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-23",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 6000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_III-B"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.668,
+          52.144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_6a_hemer",
+        "opis": "Хемер — Stalag VI A (преко 10.000 заробљених србских и совјетских војника 1941–1945, хиљаде умрлих)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-14",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 10000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_VI-A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.768,
+          51.384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_6c_bathorn",
+        "opis": "Батхорн — Stalag VI C (око 4.000 заробљених србских војника на исушивању тресетишта 1941–1945, стотине умрлих)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-06",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 4000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_VI-C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.019,
+          52.587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_7b_memmingen",
+        "opis": "Меминген — Stalag VII B (око 5.000 заробљених србских војника 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-26",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 5000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_VII-B"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.181,
+          47.983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_9c_bad_sulza",
+        "opis": "Бад Зулца — Stalag IX C (око 6.000 заробљених србских војника 1941–1945, стотине умрлих)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-12",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 6000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_IX-C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.624,
+          51.088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_10b_sandbostel",
+        "opis": "Зандбостел — Stalag X B (преко 8.000 заробљених србских војника 1941–1945, стотине умрлих)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-29",
+        "tp": "1",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 8000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_X-B"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.13,
+          53.409
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_11a_altengrabow",
+        "opis": "Алтенграбов — Stalag XI A (преко 10.000 заробљених србских војника 1941–1945, стотине умрлих)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-05-03",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 10000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_XI-A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.164,
+          52.192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_12a_limburg",
+        "opis": "Лимбург на Лани — Stalag XII A (око 6.000 заробљених србских војника 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-03-26",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 6000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_XII-A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.064,
+          50.383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_13b_weiden",
+        "opis": "Вајден — Stalag XIII B (око 6.000 заробљених србских војника 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-22",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 6000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_XIII-B"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.156,
+          49.676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "oflag_4c_colditz",
+        "opis": "Колдиц — Oflag IV C (замак за „непоправљиве“ савезничке официре; десетине заробљених србских официра 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-16",
+        "tp": "1",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "https://en.wikipedia.org/wiki/Oflag_IV-C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.8075,
+          51.131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "oflag_9az_rotenburg",
+        "opis": "Ротенбург на Фулди — Oflag IX A/Z (око 800 заробљених србских официра 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-01",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "сабирни",
+        "broj": 800,
+        "izvor": "https://en.wikipedia.org/wiki/Oflag_IX-A/Z"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.727,
+          50.996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "mo_i_rana_norveska",
+        "opis": "Мо и Рана / Mo i Rana — Норвешка (око 450 заточених Срба на градњи поларне пруге 1942–1945, преко 120 умрлих)",
+        "vrijeme0": "1942-07-01",
+        "vrijeme1": "1945-05-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "радни",
+        "broj": 450,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_Норвешкој"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1428,
+          66.3128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kirkenes_norveska",
+        "opis": "Киркенес / Kirkenes — крајњи север Норвешке (око 300 заточених Срба 1942–1944, преко 100 умрлих)",
+        "vrijeme0": "1942-08-01",
+        "vrijeme1": "1944-10-25",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "радни",
+        "broj": 300,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_Норвешкој"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.0458,
+          69.7271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "tromso_norveska",
+        "opis": "Тромсе / Tromsø — северна Норвешка (око 250 заточених Срба 1942–1945, десетине умрлих)",
+        "vrijeme0": "1942-08-01",
+        "vrijeme1": "1945-05-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "радни",
+        "broj": 250,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_Норвешкој"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9553,
+          69.6492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "namsos_norveska",
+        "opis": "Намсос / Namsos — Норвешка (око 200 заточених Срба 1942–1945, десетине умрлих)",
+        "vrijeme0": "1942-07-01",
+        "vrijeme1": "1945-05-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "радни",
+        "broj": 200,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_Норвешкој"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4953,
+          64.4662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "cacak_nemacki_ww2",
+        "opis": "Чачак — немачки затвор и сабирни логор (преко 2.000 заточених Срба 1941–1944, стотине стрељаних на Стратишту и у Краљеву)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1944-12-03",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 2000,
+        "izvor": "https://sr.wikipedia.org/wiki/Чачак"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3497,
+          43.8914
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "uzice_nemacki_ww2",
+        "opis": "Ужице — немачки затвор и логор у касарни (преко 1.500 заточених Срба 1941–1944, стотине стрељаних)",
+        "vrijeme0": "1941-11-29",
+        "vrijeme1": "1944-09-24",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 1800,
+        "izvor": "https://sr.wikipedia.org/wiki/Ужице"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8488,
+          43.8586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "valjevo_nemacki_ww2",
+        "opis": "Ваљево — немачки сабирни логор на Крушику (преко 2.500 заточених Срба 1941–1944, стотине стрељаних)",
+        "vrijeme0": "1941-09-01",
+        "vrijeme1": "1944-09-18",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 2500,
+        "izvor": "https://sr.wikipedia.org/wiki/Ваљево"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8982,
+          44.2751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "zajecar_nemacki_ww2",
+        "opis": "Зајечар — немачки затвор и логор (преко 1.500 заточених Срба из Тимочке Крајине 1941–1944, стотине стрељаних на Краљевици)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1944-10-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 1500,
+        "izvor": "https://sr.wikipedia.org/wiki/Зајечар"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.2738,
+          43.9036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "smederevo_nemacki_ww2",
+        "opis": "Смедерево — немачки затвор и сабирни логор (преко 1.200 заточених Срба из Подунавља 1941–1944, стотине стрељаних)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1944-10-16",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 1500,
+        "izvor": "https://sr.wikipedia.org/wiki/Смедерево"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9276,
+          44.6644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "chieti_italija",
+        "opis": "Кјети / Chieti — Италија (око 1.500 заточених Југословена, претежно Срба и Црногораца 1942–1943)",
+        "vrijeme0": "1942-05-01",
+        "vrijeme1": "1943-09-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "талијански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 1500,
+        "izvor": "https://en.wikipedia.org/wiki/Chieti"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1678,
+          42.351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "lipari_italija",
+        "opis": "Липари — острво код Сицилије (италијански политички логор; око 800 заточених Југословена, већином Срба и Црногораца 1941–1943)",
+        "vrijeme0": "1941-08-01",
+        "vrijeme1": "1943-08-01",
+        "tp": "0",
+        "tv": "0",
+        "razred": "талијански",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 800,
+        "izvor": "https://en.wikipedia.org/wiki/Lipari"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.954,
+          38.4675
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "ponza_italija",
+        "opis": "Понца / Ponza — острво у Тиренском мору (италијански логор; око 600 заточених Црногораца и Срба 1942–1943)",
+        "vrijeme0": "1942-01-01",
+        "vrijeme1": "1943-09-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "талијански",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 600,
+        "izvor": "https://en.wikipedia.org/wiki/Ponza"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.9615,
+          40.899
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "vodice_dalmacija_it",
+        "opis": "Водице — Далмација (италијански сабирни логор 1942–1943; око 1.000 заточених цивила из Далмације и Книнске Крајине)",
+        "vrijeme0": "1942-05-01",
+        "vrijeme1": "1943-09-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "талијански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 1000,
+        "izvor": "https://sr.wikipedia.org/wiki/Водице_(Хрватска)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7786,
+          43.7608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "svilara_pancevo_kom",
+        "opis": "Свилара — Панчево (послератни логор ОЗНЕ 1944–1948; неколико хиљада заточених грађана, укључујући Србе политичке противнике)",
+        "vrijeme0": "1944-10-15",
+        "vrijeme1": "1948-03-31",
+        "tp": "1",
+        "tv": "0",
+        "razred": "комунистички",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 2500,
+        "izvor": "https://sr.wikipedia.org/wiki/Панчево"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6318,
+          44.8722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kotor_zatvor_kom",
+        "opis": "Котор — послератни затвор ОЗНЕ/УДБЕ (преко 1.000 политичких затвореника Срба из Боке и Црне Горе 1944–1954)",
+        "vrijeme0": "1944-11-21",
+        "vrijeme1": "1954-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "комунистички",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 1200,
+        "izvor": "https://sr.wikipedia.org/wiki/Котор"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.7712,
+          42.4247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "cetinje_kom_1945",
+        "opis": "Цетиње — Богданов крај (послератни затвор ОЗНЕ; преко 1.500 политичких затвореника из Црне Горе 1944–1954)",
+        "vrijeme0": "1944-11-13",
+        "vrijeme1": "1954-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "комунистички",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 1500,
+        "izvor": "https://sr.wikipedia.org/wiki/Цетиње"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.922,
+          42.391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "mostar_celovina_kom",
+        "opis": "Мостар — Ћеловина (послератни политички затвор 1945–1954; преко 1.500 политичких затвореника из Херцеговине, укључујући Србе)",
+        "vrijeme0": "1945-02-14",
+        "vrijeme1": "1954-12-31",
+        "tp": "1",
+        "tv": "0",
+        "razred": "комунистички",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 1500,
+        "izvor": "https://sr.wikipedia.org/wiki/Мостар"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.8075,
+          43.3465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "knicanin_kom",
+        "opis": "Книћанин / Рудолфсгнад (послератни радни логор 1945–1948; масовни логор за Подунавске Швабе, али и део политички неподобних Срба)",
+        "vrijeme0": "1945-10-10",
+        "vrijeme1": "1948-03-15",
+        "tp": "1",
+        "tv": "1",
+        "razred": "комунистички",
+        "vrsta": "цивилни",
+        "podvrsta": "радни",
+        "broj": 1000,
+        "izvor": "https://sr.wikipedia.org/wiki/Книћанин"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3208,
+          45.1886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sarajevo_marsal_tito",
+        "opis": "Сарајево — бивша касарна „Маршал Тито“ (преко 300 заточених србских цивила и војника 1992–1995, више убијених)",
+        "vrijeme0": "1992-06-05",
+        "vrijeme1": "1995-12-31",
+        "tp": "1",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 350,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3965,
+          43.8548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sarajevo_pofalici_1992",
+        "opis": "Сарајево — Пофалићи (приватни затвори и сабирни пунктови након напада у мају 1992; преко 150 заточених Срба, десетине убијених)",
+        "vrijeme0": "1992-05-16",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 200,
+        "izvor": "https://sr.wikipedia.org/wiki/Пофалићи"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.387,
+          43.8615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sarajevo_ramiz_salcin",
+        "opis": "Сарајево — касарна „Рамиз Салчин“ (Мојмило; преко 250 заточених србских цивила 1992–1995, више убијених)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "1",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 300,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3525,
+          43.838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sarajevo_butmir_igman",
+        "opis": "Бутмир и Игман код Сарајева (радни логори за копање ровова и тунела; преко 200 заточених србских цивила 1992–1995)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "радни",
+        "broj": 250,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.32,
+          43.8165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sarajevo_vratnik_kasarna",
+        "opis": "Сарајево — Вратник (касарна Јајце и подруми; око 150 заточених србских цивила 1992–1994, више убијених)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1994-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.436,
+          43.861
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sarajevo_kosevo_podrumi",
+        "opis": "Сарајево — Кошево и Циглане (приватни затвори и подруми; око 150 заточених србских цивила 1992–1994)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1994-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.409,
+          43.871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "bradina_konjic_1992",
+        "opis": "Брадина код Коњица — сабирни логор у школи и магацину (преко 300 заробљених србских цивила у мају 1992, 48 убијених у селу)",
+        "vrijeme0": "1992-05-25",
+        "vrijeme1": "1992-06-15",
+        "tp": "1",
+        "tv": "1",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "за истребљење",
+        "broj": 350,
+        "izvor": "https://sr.wikipedia.org/wiki/Злочин_у_Брадини"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0195,
+          43.7435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "buturovic_polje_1992",
+        "opis": "Бутуровић Поље код Коњица — затвор (око 100 заточених србских цивила из долине Неретвице 1992–1993)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.835,
+          43.719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "mostar_celovina_1992",
+        "opis": "Мостар — затвор Ћеловина (логор ХВО/АРБиХ; преко 300 заточених србских цивила и заробљеника 1992–1994, више убијених)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1994-12-31",
+        "tp": "1",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 350,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.8075,
+          43.3465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "mostar_santiceva_1992",
+        "opis": "Мостар — Шантићева улица и подруми (око 150 заточених србских цивила 1992–1993, десетине убијених и несталих)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.8095,
+          43.349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "mostar_potoci_1992",
+        "opis": "Потоци код Мостара — ОШ (логор АРБиХ; око 100 заточених Срба и Хрвата 1992–1993)",
+        "vrijeme0": "1992-06-01",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.878,
+          43.4105
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stolac_kostana_bolnica_1992",
+        "opis": "Столац — Коштана болница (логор ХВО; преко 150 заточених Срба 1992–1993, више убијених и мучених)",
+        "vrijeme0": "1992-06-01",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 180,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9597,
+          43.0842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "posusje_hvo_1992",
+        "opis": "Посушје — затвор ХВО (око 100 заточених Срба са Купреса и из долине Неретве 1992–1993)",
+        "vrijeme0": "1992-04-05",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3269,
+          43.4717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "siroki_brijeg_hvo_1992",
+        "opis": "Широки Бријег — затвор ХВО (око 100 заточених Срба из Мостара и Херцеговине 1992–1993)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5942,
+          43.3828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "grude_hvo_1992",
+        "opis": "Груде — затвор ХВО (око 100 заточених Срба из Херцеговине 1992–1993, више пребачених у Лору и Дретељ)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4144,
+          43.3719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kupres_hvo_1992",
+        "opis": "Купрес — затвор ХВО у ОШ (преко 150 заробљених србских цивила и бораца у априлу 1992, преко 50 убијених у Доњем Маловану и Купресу)",
+        "vrijeme0": "1992-04-03",
+        "vrijeme1": "1992-04-10",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "за истребљење",
+        "broj": 200,
+        "izvor": "https://sr.wikipedia.org/wiki/Битка_за_Купрес_(1992)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2764,
+          43.9922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "domaljevac_hvo_1992",
+        "opis": "Домаљевац код Шамца — логор ХВО (око 150 заточених Срба из Посавине 1992–1994, више убијених)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1994-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.5861,
+          45.0608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "srebrenik_1992",
+        "opis": "Сребреник — затвор и ОШ (око 200 заточених србских цивила са Мајевице и Требаве 1992–1995, више убијених)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 200,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4883,
+          44.7083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "gracanica_1992",
+        "opis": "Грачаница — затвор и ОШ (око 200 заточених србских цивила са Озрена и Требаве 1992–1995, више убијених)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 200,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.31,
+          44.7031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "gradacac_1992",
+        "opis": "Градачац — затвор у кули и школи (око 180 заточених србских цивила 1992–1995, више убијених)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 200,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4278,
+          44.8786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "zivinice_1992",
+        "opis": "Живинице — затвор и ОШ (око 150 заточених србских цивила 1992–1995, више убијених)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6497,
+          44.4494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kalesija_1992",
+        "opis": "Калесија — затвор и подруми (око 120 заточених србских цивила са Мајевице 1992–1995, више убијених)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.8753,
+          44.4414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "olovo_1992",
+        "opis": "Олово — затвор (око 100 заточених србских цивила из Олова и околине 1992–1995)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.5806,
+          44.1278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "jajce_1992",
+        "opis": "Јајце — затвор ХВО/АРБиХ (око 150 заточених србских цивила 1992, десетине убијених)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1992-10-29",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2706,
+          44.3422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "novi_travnik_1992",
+        "opis": "Нови Травник — затвор (око 120 заточених србских цивила 1992–1994)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1994-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6581,
+          44.1714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "vitez_1992",
+        "opis": "Витез — затвор ХВО (око 100 заточених србских цивила 1992–1994)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1994-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.79,
+          44.1542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "busovaca_kaonik_1992",
+        "opis": "Каоник код Бусоваче — логор ХВО (преко 150 заточених Срба и муслимана 1992–1994)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1994-03-31",
+        "tp": "1",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.855,
+          44.115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kiseljak_1992",
+        "opis": "Кисељак — затвор ХВО (око 100 заточених србских цивила 1992–1994)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1994-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0811,
+          43.9417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "fojnica_1992",
+        "opis": "Фојница — затвор АРБиХ (око 80 заточених србских цивила 1992–1994)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1994-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9028,
+          43.9597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kljuc_1995_arbih",
+        "opis": "Кључ — сабирни логор 5. корпуса АРБиХ (око 150 заробљених србских цивила и војника ВРС у јесен 1995, више убијених)",
+        "vrijeme0": "1995-09-15",
+        "vrijeme1": "1996-01-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7767,
+          44.5325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sanski_most_1995_arbih",
+        "opis": "Сански Мост — затвор 5. корпуса АРБиХ (преко 200 заробљених србских цивила и војника у октобру 1995, десетине убијених)",
+        "vrijeme0": "1995-10-10",
+        "vrijeme1": "1996-01-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 250,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.667,
+          44.7667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "bosanska_krupa_1992",
+        "opis": "Босанска Крупа — затвор 5. корпуса АРБиХ (око 150 заточених Срба 1992–1995, више убијених)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1996-01-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1536,
+          44.8825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "velika_kladusa_1992",
+        "opis": "Велика Кладуша — затвор (око 100 заточених Срба 1992–1995)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8058,
+          45.1847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "zagreb_djordjiceva_1991",
+        "opis": "Загреб — затвор у Ђорђићевој улици (преко 200 привођених и мучених србских цивила 1991–1992)",
+        "vrijeme0": "1991-08-01",
+        "vrijeme1": "1993-12-31",
+        "tp": "1",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 250,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.981,
+          45.8115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "rijeka_via_roma_1991",
+        "opis": "Ријека — Окружни затвор Вија Рома (преко 200 заточених србских цивила и заробљеника 1991–1995)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "1",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 250,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4422,
+          45.3271
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "pula_zatvor_1991",
+        "opis": "Пула — Окружни затвор (око 100 заточених припадника ЈНА и србских цивила 1991–1995)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8496,
+          44.8666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "split_bilice_1991",
+        "opis": "Сплит — затвор Билице (преко 400 заточених србских заробљеника и цивила 1991–1996, нарочито након „Олује“)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1996-06-30",
+        "tp": "1",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 450,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4725,
+          43.527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sibenik_okruzni_1991",
+        "opis": "Шибеник — Окружни затвор (преко 250 заточених Срба из Далмације и Книнске Крајине 1991–1995)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 300,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8952,
+          43.735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "dubrovnik_zatvor_1991",
+        "opis": "Дубровник — затвор (око 150 заточених Срба из Дубровника, Херцеговине и Црне Горе 1991–1995)",
+        "vrijeme0": "1991-10-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 180,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0944,
+          42.6507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "metkovic_1992",
+        "opis": "Метковић — војни и полицијски притвор (преко 200 заточених Срба из долине Неретве 1992–1993 пре пребацивања у Лору)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 250,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6483,
+          43.0542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sinj_1991",
+        "opis": "Сињ — касарна и затвор ХВ (око 150 заточених Срба из Цетинске Крајине 1991–1995)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6394,
+          43.7036
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "ogulin_1991",
+        "opis": "Огулин — касарна и полицијски затвор (око 150 заточених Срба из Горског Котара и Лике 1991–1995)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2286,
+          45.2661
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "otocac_1991",
+        "opis": "Оточац — полицијски затвор и касарна (око 120 заточених Срба из Лике 1991–1995, више убијених)",
+        "vrijeme0": "1991-08-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2358,
+          44.8694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "varazdin_1991",
+        "opis": "Вараждин — касарна и затвор (преко 500 заробљених припадника ЈНА и србских цивила након предаје корпуса 1991–1995)",
+        "vrijeme0": "1991-09-22",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "војни",
+        "podvrsta": "сабирни",
+        "broj": 600,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3378,
+          46.3057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "koprivnica_1991",
+        "opis": "Копривница — затвор и касарна (око 150 заточених припадника ЈНА и србских цивила 1991–1992)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1992-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8275,
+          46.1628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "virovitica_1991",
+        "opis": "Вировитица — касарна и затвор (око 150 заточених Срба из Подравине и Билогоре 1991–1992)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1992-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3839,
+          45.8319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "slatina_podravska_1991",
+        "opis": "Подравска Слатина — затвор (око 120 заточених србских цивила из западнославонских села 1991–1992)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1992-06-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.7028,
+          45.7033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "pozega_kpd_1991",
+        "opis": "Пожега — КПД и сабирни логор (преко 300 заточених Срба из западне Славоније 1991–1995, нарочито након „Бљеска“)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 350,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.678,
+          45.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "slavonski_brod_1991",
+        "opis": "Славонски Брод — затвор и хала (преко 250 заточених Срба из Славоније и Посавине 1991–1995)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 300,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0156,
+          45.1603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "vinkovci_1991",
+        "opis": "Винковци — полицијски притвор и подруми (око 150 заточених србских цивила и војника ЈНА 1991–1992, више убијених)",
+        "vrijeme0": "1991-07-01",
+        "vrijeme1": "1992-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 180,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.804,
+          45.2883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "novska_1991",
+        "opis": "Новска — затвор и сабирни пункт (око 150 заточених Срба из западне Славоније 1991–1995, нарочито у „Бљеску“)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1995-08-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 150,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9769,
+          45.3406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kutina_1991",
+        "opis": "Кутина — полицијски затвор (око 100 заточених Срба из Мославине и западне Славоније 1991–1992)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1992-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7819,
+          45.475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "nasice_1991",
+        "opis": "Нашице — касарна и затвор (око 100 заточених припадника ЈНА и србских цивила 1991–1992)",
+        "vrijeme0": "1991-09-20",
+        "vrijeme1": "1992-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0889,
+          45.4886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "djakovo_1991",
+        "opis": "Ђаково — касарна и затвор (око 120 заточених припадника ЈНА и србских цивила 1991–1992)",
+        "vrijeme0": "1991-09-15",
+        "vrijeme1": "1992-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4106,
+          45.3083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "knin_oluja_sabirni_1995",
+        "opis": "Книн — касарна и сабирни логор после „Олује“ (преко 700 заробљених србских цивила и војника СВК у августу 1995)",
+        "vrijeme0": "1995-08-05",
+        "vrijeme1": "1995-10-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 750,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1967,
+          44.0406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "orahovac_vatrogasni_ovk",
+        "opis": "Ораховац — Ватрогасни дом и подруми (затвор ОВК у јулу 1998; преко 85 киднапованих Срба, преко 40 убијених и несталих)",
+        "vrijeme0": "1998-07-17",
+        "vrijeme1": "1998-07-21",
+        "tp": "1",
+        "tv": "1",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "https://sr.wikipedia.org/wiki/Напад_на_Ораховац"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6547,
+          42.3994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "zociste_ovk",
+        "opis": "Зочиште код Ораховца — заробљавање монаха и мештана (око 35 киднапованих Срба и монаха у јулу 1998)",
+        "vrijeme0": "1998-07-17",
+        "vrijeme1": "1998-07-22",
+        "tp": "1",
+        "tv": "1",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "https://sr.wikipedia.org/wiki/Манастир_Зочиште"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.692,
+          42.3765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "klina_ovk_1998",
+        "opis": "Клина — подруми и притвори ОВК (десетине киднапованих Срба из Клине и околине 1998–1999, више убијених)",
+        "vrijeme0": "1998-05-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 50,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.5778,
+          42.6217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "istok_ovk_1999",
+        "opis": "Исток — затвори ОВК у лето 1999 (десетине отетих Срба из Осојана, Истока и околине, више убијених)",
+        "vrijeme0": "1999-06-15",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 50,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4875,
+          42.7808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "vucitrn_ovk_1999",
+        "opis": "Вучитрн — подруми и полицијски притвори ОВК (десетине отетих србских цивила 1998–1999, више убијених)",
+        "vrijeme0": "1998-06-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 50,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9675,
+          42.8231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "pristina_podrumi_ovk_1999",
+        "opis": "Приштина — приватни затвори ОВК (Сунчани брег, Дарданија, Економски факултет; преко 100 отетих Срба у јуну–септембру 1999)",
+        "vrijeme0": "1999-06-12",
+        "vrijeme1": "1999-10-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1655,
+          42.6629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "lipljan_ovk_1999",
+        "opis": "Липљан — притвори ОВК у околини (десетине киднапованих србских цивила 1998–1999, више убијених)",
+        "vrijeme0": "1998-06-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1258,
+          42.5217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stimlje_ovk_1998",
+        "opis": "Штимље — штаб и притвор ОВК (десетине киднапованих Срба и Рома 1998–1999)",
+        "vrijeme0": "1998-06-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0397,
+          42.4331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kacanik_ovk_1999",
+        "opis": "Качаник — затвор ОВК (десетине отетих Срба и лојалних Албанаца 1998–1999)",
+        "vrijeme0": "1998-07-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.2594,
+          42.2319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "vitina_ovk_1999",
+        "opis": "Витина — притвори ОВК у лето 1999 (десетине киднапованих и мучених србских цивила из Косовског Поморавља)",
+        "vrijeme0": "1999-06-15",
+        "vrijeme1": "1999-10-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 45,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.3583,
+          42.3214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kosovska_kamenica_ovk_1999",
+        "opis": "Косовска Каменица — притвори ОВК (десетине отетих Срба из Косовског Поморавља у лето 1999)",
+        "vrijeme0": "1999-06-15",
+        "vrijeme1": "1999-10-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.5753,
+          42.5781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "bajram_curi_albanija_ovk",
+        "opis": "Бајрам Цури — Албанија (логор и база ОВК 1998–1999; преко 30 доведених отетих Срба са Метохије, многи нестали)",
+        "vrijeme0": "1998-06-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 50,
+        "izvor": "https://sr.wikipedia.org/wiki/Трговина_људским_органима_на_Косову_и_Метохији"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0758,
+          42.3578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "piskopeja_albanija_ovk",
+        "opis": "Пишкопеја / Peshkopi — Албанија (логор ОВК 1999; више десетина отетих Срба са КиМ)",
+        "vrijeme0": "1999-04-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "https://sr.wikipedia.org/wiki/Трговина_људским_органима_на_Косову_и_Метохији"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4289,
+          41.685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "fier_albanija_ovk",
+        "opis": "Фиер — Албанија (логор ОВК у централној Албанији 1999; десетине пребачених отетих Срба са КиМ)",
+        "vrijeme0": "1999-04-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "https://sr.wikipedia.org/wiki/Трговина_људским_органима_на_Косову_и_Метохији"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5561,
+          40.7239
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "gusen_mauthausen",
+        "opis": "Гузен / Gusen — подлогор Маутхаузена (хиљаде заточених Југословена, већином Срба 1941–1945; преко 1.500 убијених и умрлих)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-05-05",
+        "tp": "1",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "за истребљење",
+        "broj": 3500,
+        "izvor": "https://en.wikipedia.org/wiki/Gusen_concentration_camp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4775,
+          48.2586
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "ebensee_mauthausen",
+        "opis": "Ебензе / Ebensee — подлогор Маутхаузена (преко 1.200 заточених Југословена и Срба у подземним тунелима 1943–1945, стотине умрлих)",
+        "vrijeme0": "1943-11-18",
+        "vrijeme1": "1945-05-06",
+        "tp": "1",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "политички",
+        "podvrsta": "радни",
+        "broj": 1500,
+        "izvor": "https://en.wikipedia.org/wiki/Ebensee_concentration_camp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.758,
+          47.785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "melk_mauthausen",
+        "opis": "Мелк / Melk — подлогор Маутхаузена (преко 800 заточених Југословена и Срба 1944–1945, стотине умрлих)",
+        "vrijeme0": "1944-04-21",
+        "vrijeme1": "1945-04-15",
+        "tp": "1",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "политички",
+        "podvrsta": "радни",
+        "broj": 1000,
+        "izvor": "https://en.wikipedia.org/wiki/Melk_concentration_camp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.331,
+          48.2275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "wiener_neudorf_mauthausen",
+        "opis": "Винер Нојдорф — подлогор Маутхаузена (око 600 заточених Југословена и Срба 1943–1945, десетине умрлих)",
+        "vrijeme0": "1943-08-02",
+        "vrijeme1": "1945-04-02",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "политички",
+        "podvrsta": "радни",
+        "broj": 700,
+        "izvor": "https://en.wikipedia.org/wiki/Mauthausen_concentration_camp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.316,
+          48.087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "loibl_pass_mauthausen",
+        "opis": "Лојбл-пас / Љубељ — подлогор Маутхаузена (око 1.800 заточеника на пробијању тунела, међу њима више стотина Срба и Словенаца)",
+        "vrijeme0": "1943-06-02",
+        "vrijeme1": "1945-05-07",
+        "tp": "1",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "политички",
+        "podvrsta": "радни",
+        "broj": 600,
+        "izvor": "https://en.wikipedia.org/wiki/Loibl_concentration_camp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.252,
+          46.445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "steyr_mauthausen",
+        "opis": "Штајер / Steyr-Münichholz — подлогор Маутхаузена (око 500 заточених Југословена и Срба 1942–1945)",
+        "vrijeme0": "1942-03-14",
+        "vrijeme1": "1945-05-05",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "политички",
+        "podvrsta": "радни",
+        "broj": 500,
+        "izvor": "https://en.wikipedia.org/wiki/Mauthausen_concentration_camp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.451,
+          48.053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "linz_mauthausen",
+        "opis": "Линц / Linz III — подлогор Маутхаузена (око 600 заточених Југословена и Срба у железари 1944–1945)",
+        "vrijeme0": "1944-05-15",
+        "vrijeme1": "1945-05-05",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "политички",
+        "podvrsta": "радни",
+        "broj": 600,
+        "izvor": "https://en.wikipedia.org/wiki/Mauthausen_concentration_camp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.316,
+          48.282
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "allach_dachau",
+        "opis": "Алах код Минхена / Allach — подлогор Дахауа (више стотина заточених Срба 1943–1945)",
+        "vrijeme0": "1943-02-22",
+        "vrijeme1": "1945-04-30",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "политички",
+        "podvrsta": "радни",
+        "broj": 500,
+        "izvor": "https://en.wikipedia.org/wiki/Allach_concentration_camp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.464,
+          48.198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kaufering_dachau",
+        "opis": "Кауферинг / Kaufering — подлогор Дахауа (више стотина заточених Југословена и Срба 1944–1945, стотине умрлих)",
+        "vrijeme0": "1944-06-18",
+        "vrijeme1": "1945-04-27",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "политички",
+        "podvrsta": "радни",
+        "broj": 500,
+        "izvor": "https://en.wikipedia.org/wiki/Kaufering_concentration_camp_complex"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.861,
+          48.086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "ohrdruf_buchenwald",
+        "opis": "Ордруф / Ohrdruf — подлогор Бухенвалда (више стотина заточених Југословена и Срба 1944–1945, стотине убијених)",
+        "vrijeme0": "1944-11-01",
+        "vrijeme1": "1945-04-04",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "политички",
+        "podvrsta": "радни",
+        "broj": 500,
+        "izvor": "https://en.wikipedia.org/wiki/Ohrdruf_concentration_camp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.733,
+          50.828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_2a_neubrandenburg",
+        "opis": "Нојбранденбург — Stalag II A (преко 5.000 заробљених војника Краљевине Југославије, претежно Срба 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-28",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 5000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_II-A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.261,
+          53.556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_2b_hammerstein",
+        "opis": "Хамерштајн / Czarne — Stalag II B (преко 6.000 заробљених србских војника 1941–1945, стотине умрлих)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-02-26",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 6000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_II-B"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.939,
+          53.683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_2d_stargard",
+        "opis": "Штаргард / Stargard — Stalag II D (око 4.000 заробљених србских војника 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-03-04",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 4000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_II-D"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.05,
+          53.336
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_4a_hohnstein",
+        "opis": "Хонштајн — Stalag IV A (око 5.000 заробљених србских војника 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-05-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 5000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_IV-A"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.108,
+          50.98
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_4c_wistritz",
+        "opis": "Бистрица / Bystřice (Теплице) — Stalag IV C (око 4.000 заробљених србских војника 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-05-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 4000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_IV-C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.797,
+          50.654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_6d_dortmund",
+        "opis": "Дортмунд — Stalag VI D (око 5.000 заробљених србских војника у Рурској области 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-12",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 5000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_VI-D"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.452,
+          51.496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_6f_bocholt",
+        "opis": "Бохолт — Stalag VI F (око 3.500 заробљених србских војника 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-03-28",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 3500,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_VI-F"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.615,
+          51.838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_6g_bonn",
+        "opis": "Бон-Дуиздорф — Stalag VI G (око 4.000 заробљених србских војника 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-03-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 4000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_VI-G"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.044,
+          50.715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_6j_krefeld",
+        "opis": "Крефелд-Фихтенхајн — Stalag VI J (око 3.500 заробљених србских војника 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-03-03",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 3500,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_VI-J"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.533,
+          51.301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_13c_hammelburg",
+        "opis": "Хамелбург — Stalag XIII C (преко 6.000 заробљених србских војника 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-06",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 6000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_XIII-C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9.893,
+          50.1155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stalag_13d_nurnberg",
+        "opis": "Нирнберг-Лангвасер — Stalag XIII D (око 5.000 заробљених србских војника 1941–1945)",
+        "vrijeme0": "1941-05-01",
+        "vrijeme1": "1945-04-16",
+        "tp": "0",
+        "tv": "1",
+        "razred": "њемачки",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 5000,
+        "izvor": "https://en.wikipedia.org/wiki/Stalag_XIII-D"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.121,
+          49.4235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "korgen_finneid_norveska",
+        "opis": "Финејд / Finneid — Норвешка (око 300 заточених Срба 1942–1945, десетине умрлих)",
+        "vrijeme0": "1942-07-01",
+        "vrijeme1": "1945-05-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "радни",
+        "broj": 300,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_Норвешкој"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.442,
+          67.256
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "lonsdal_norveska",
+        "opis": "Ленсдал / Lønsdal — Салтфјелет, Норвешка (око 350 заточених Срба на градњи поларне пруге, десетине умрлих)",
+        "vrijeme0": "1942-07-01",
+        "vrijeme1": "1945-05-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "радни",
+        "broj": 350,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_Норвешкој"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.468,
+          66.743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "bardufoss_norveska",
+        "opis": "Бардуфос / Bardufoss — Норвешка (око 300 заточених Срба на градњи војног аеродрома 1942–1945)",
+        "vrijeme0": "1942-08-01",
+        "vrijeme1": "1945-05-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "општи",
+        "podvrsta": "радни",
+        "broj": 300,
+        "izvor": "https://sr.wikipedia.org/wiki/Логори_у_Норвешкој"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.515,
+          69.064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "trondheim_vollan_norveska",
+        "opis": "Трондхејм — затвор Волан (око 200 заточених Срба и норвешких родољуба 1942–1945)",
+        "vrijeme0": "1942-06-01",
+        "vrijeme1": "1945-05-08",
+        "tp": "1",
+        "tv": "0",
+        "razred": "њемачки",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 200,
+        "izvor": "https://en.wikipedia.org/wiki/Vollan_prison"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.405,
+          63.422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "stein_krems_ww1",
+        "opis": "Штајн на Дунаву / Stein — казнионица (стотине заточених србских родољуба из БиХ и Далмације 1914–1918)",
+        "vrijeme0": "1914-08-01",
+        "vrijeme1": "1918-10-31",
+        "tp": "1",
+        "tv": "0",
+        "razred": "аустроугарски",
+        "vrsta": "политички",
+        "podvrsta": "радни",
+        "broj": 1000,
+        "izvor": "https://sr.wikipedia.org/wiki/Аустроугарски_логори_за_Србе"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.578,
+          48.404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "banjaluka_ww1",
+        "opis": "Бањалука — аустроугарски затвор (преко 1.500 ухапшених Срба 1914–1916; чувени „Велеиздајнички процес“ 1915–1916)",
+        "vrijeme0": "1914-07-28",
+        "vrijeme1": "1918-10-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "аустроугарски",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 1500,
+        "izvor": "https://sr.wikipedia.org/wiki/Бањалучки_велеиздајнички_процес"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.191,
+          44.7722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "tuzla_ww1",
+        "opis": "Тузла — аустроугарски сабирни затвор (преко 2.000 ухапшених Срба из североисточне Босне 1914–1916 пред Добој и Арад)",
+        "vrijeme0": "1914-07-28",
+        "vrijeme1": "1918-10-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "аустроугарски",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 2000,
+        "izvor": "https://sr.wikipedia.org/wiki/Прогон_Срба_у_Босни_и_Херцеговини_(1914—1918)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.675,
+          44.5384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "visegrad_ww1",
+        "opis": "Вишеград — сабирни логор 1914–1915 (преко 2.500 заточених Срба из горњег Подриња пре прогона у Добој)",
+        "vrijeme0": "1914-08-01",
+        "vrijeme1": "1916-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "аустроугарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 2500,
+        "izvor": "https://sr.wikipedia.org/wiki/Добојски_логор"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.2925,
+          43.7826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "subotica_ww1",
+        "opis": "Суботица — аустроугарски затвор (више стотина ухапшених Срба и Буњеваца 1914–1918)",
+        "vrijeme0": "1914-07-28",
+        "vrijeme1": "1918-11-13",
+        "tp": "0",
+        "tv": "0",
+        "razred": "аустроугарски",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 1000,
+        "izvor": "https://sr.wikipedia.org/wiki/Суботица"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.665,
+          46.1005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "custendil_ww1_bugarski",
+        "opis": "Ћустендил — Бугарска (неколико хиљада интернираних Срба из јужне Србије и Македоније 1915–1918, стотине умрлих)",
+        "vrijeme0": "1915-11-01",
+        "vrijeme1": "1918-09-29",
+        "tp": "0",
+        "tv": "0",
+        "razred": "бугарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 3000,
+        "izvor": "https://sr.wikipedia.org/wiki/Бугарска_окупација_Србије_(1915—1918)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.6911,
+          42.2839
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "dupnica_ww1_bugarski",
+        "opis": "Дупница — Бугарска (више хиљада интернираних Срба 1915–1918, стотине умрлих)",
+        "vrijeme0": "1915-11-01",
+        "vrijeme1": "1918-09-29",
+        "tp": "0",
+        "tv": "0",
+        "razred": "бугарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 2500,
+        "izvor": "https://sr.wikipedia.org/wiki/Бугарска_окупација_Србије_(1915—1918)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.1186,
+          42.2667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "lovec_ww1_bugarski",
+        "opis": "Ловеч — Бугарска (неколико хиљада интернираних Срба 1915–1918, стотине умрлих)",
+        "vrijeme0": "1915-11-01",
+        "vrijeme1": "1918-09-29",
+        "tp": "0",
+        "tv": "0",
+        "razred": "бугарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 2500,
+        "izvor": "https://sr.wikipedia.org/wiki/Бугарска_окупација_Србије_(1915—1918)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.7167,
+          43.1333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "ruse_ww1_bugarski",
+        "opis": "Русе — Бугарска (неколико хиљада србских ратних заробљеника и интернираца 1915–1918)",
+        "vrijeme0": "1915-11-01",
+        "vrijeme1": "1918-09-29",
+        "tp": "0",
+        "tv": "0",
+        "razred": "бугарски",
+        "vrsta": "војни",
+        "podvrsta": "радни",
+        "broj": 3000,
+        "izvor": "https://sr.wikipedia.org/wiki/Бугарска_окупација_Србије_(1915—1918)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.9534,
+          43.8356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "burgas_ww1_bugarski",
+        "opis": "Бургас — Бугарска (неколико хиљада интернираних Срба 1915–1918, стотине умрлих)",
+        "vrijeme0": "1915-11-01",
+        "vrijeme1": "1918-09-29",
+        "tp": "0",
+        "tv": "0",
+        "razred": "бугарски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 3000,
+        "izvor": "https://sr.wikipedia.org/wiki/Бугарска_окупација_Србије_(1915—1918)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4626,
+          42.5048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "vraca_ww1_bugarski",
+        "opis": "Враца — Бугарска (више хиљада интернираних Срба из Тимочке Крајине и Моравске 1915–1918)",
+        "vrijeme0": "1915-11-01",
+        "vrijeme1": "1918-09-29",
+        "tp": "0",
+        "tv": "0",
+        "razred": "бугарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 2500,
+        "izvor": "https://sr.wikipedia.org/wiki/Бугарска_окупација_Србије_(1915—1918)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.5625,
+          43.21
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "vidin_ww1_bugarski",
+        "opis": "Видин — Бугарска (неколико хиљада интернираних Срба из источне Србије 1915–1918)",
+        "vrijeme0": "1915-11-01",
+        "vrijeme1": "1918-09-29",
+        "tp": "0",
+        "tv": "0",
+        "razred": "бугарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 2500,
+        "izvor": "https://sr.wikipedia.org/wiki/Бугарска_окупација_Србије_(1915—1918)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.8789,
+          43.9962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "ada_madjarski",
+        "opis": "Ада — маџарски сабирни логор (преко 1.000 заточених Срба из Потисја 1941–1944)",
+        "vrijeme0": "1941-04-13",
+        "vrijeme1": "1944-10-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "маџарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 1000,
+        "izvor": "https://sr.wikipedia.org/wiki/Ада_(град)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1258,
+          45.7989
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "pecuj_madjarski",
+        "opis": "Печуј / Pécs — Мађарска (сабирни логор и затвор за Србе из Барање и Бачке 1941–1944; око 1.500 заточених)",
+        "vrijeme0": "1941-04-15",
+        "vrijeme1": "1944-11-29",
+        "tp": "0",
+        "tv": "0",
+        "razred": "маџарски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 1500,
+        "izvor": "https://sr.wikipedia.org/wiki/Печуј"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.2323,
+          46.0727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "mohac_madjarski",
+        "opis": "Мохач / Mohács — Мађарска (сабирни логор за прогнане Србе из Барање 1941; око 1.200 заточених)",
+        "vrijeme0": "1941-04-20",
+        "vrijeme1": "1941-10-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "маџарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 1200,
+        "izvor": "https://sr.wikipedia.org/wiki/Мохач"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6836,
+          45.9931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "danilovgrad_it_zatvor",
+        "opis": "Даниловград — италијански затвор (преко 1.000 заточених Срба из Бјелопавлића 1941–1943, десетине стрељаних)",
+        "vrijeme0": "1941-07-20",
+        "vrijeme1": "1943-09-09",
+        "tp": "0",
+        "tv": "0",
+        "razred": "талијански",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 1000,
+        "izvor": "https://sr.wikipedia.org/wiki/Даниловград"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.1061,
+          42.5538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "tirana_it_logor",
+        "opis": "Тирана — Албанија (италијански затвор и логор; преко 1.000 заточених Срба из Црне Горе и са КиМ 1941–1943)",
+        "vrijeme0": "1941-08-01",
+        "vrijeme1": "1943-09-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "талијански",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 1200,
+        "izvor": "https://sr.wikipedia.org/wiki/Тирана"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8187,
+          41.3275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "elbasan_it_logor",
+        "opis": "Елбасан — Албанија (италијански логор за интерниране Србе из Црне Горе и Метохије 1941–1943; око 1.000 заточених)",
+        "vrijeme0": "1941-08-01",
+        "vrijeme1": "1943-09-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "талијански",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 1000,
+        "izvor": "https://sr.wikipedia.org/wiki/Елбасан"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0822,
+          41.1125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "berat_it_logor",
+        "opis": "Берат — Албанија (италијански интернациони логор; око 800 заточених Срба из Црне Горе и са КиМ 1941–1943)",
+        "vrijeme0": "1941-08-01",
+        "vrijeme1": "1943-09-08",
+        "tp": "0",
+        "tv": "0",
+        "razred": "талијански",
+        "vrsta": "политички",
+        "podvrsta": "сабирни",
+        "broj": 800,
+        "izvor": "https://sr.wikipedia.org/wiki/Берат"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9522,
+          40.7058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sarajevo_cengic_vila_1992",
+        "opis": "Сарајево — Ченгић Вила (приватни затвори и подруми; око 80 заточених србских цивила 1992–1994, више убијених)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1994-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.3745,
+          43.8495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sarajevo_otoka_1992",
+        "opis": "Сарајево — Отока и Дом полиције (приватни затвори; око 100 заточених србских цивила 1992–1994)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1994-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.362,
+          43.8475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sarajevo_sokolovic_kolonija",
+        "opis": "Соколовић Колонија код Илиџе — затвор (око 100 заточених србских цивила 1992–1995, више убијених)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.316,
+          43.8125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "tarcin_os_1992",
+        "opis": "Тарчин — ОШ „9. мај“ и амбуланта (приватни притвори уз логор Силос; око 100 заточених србских цивила 1992–1995)",
+        "vrijeme0": "1992-05-11",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "https://sr.wikipedia.org/wiki/Логор_Силос"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.101,
+          43.7945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "ostrozac_konjic_1992",
+        "opis": "Острожац код Коњица — затвор (око 60 заточених србских цивила 1992–1993)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 60,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.826,
+          43.6815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "glavaticevo_konjic_1992",
+        "opis": "Главатичево код Коњица — затвор (око 50 заточених србских цивила 1992–1993)",
+        "vrijeme0": "1992-05-20",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 50,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.081,
+          43.516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "mostar_vrapcici_1992",
+        "opis": "Врапчићи код Мостара — сабирни затвор (око 80 заточених србских цивила 1992–1993)",
+        "vrijeme0": "1992-06-01",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.855,
+          43.382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "mostar_blagaj_1992",
+        "opis": "Благај код Мостара — затвор (око 60 заточених србских цивила 1992–1993)",
+        "vrijeme0": "1992-06-01",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 60,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.889,
+          43.257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "capljina_tasovcici_1992",
+        "opis": "Тасовчићи код Чапљине — логор ХВО (око 100 заточених Срба из долине Неретве 1992–1993)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.716,
+          43.118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "brcko_brka_boderiste_1992",
+        "opis": "Брка и Бодериште код Брчког — затвори АРБиХ/ХВО (око 100 заточених србских цивила и војника 1992–1995, 13 војника масакрирано у Бодеришту)",
+        "vrijeme0": "1992-05-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.786,
+          44.828
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "odzak_novi_grad_1992",
+        "opis": "Нови Град код Оџака — логор ХВО (око 200 заточених србских цивила у мају–јулу 1992)",
+        "vrijeme0": "1992-05-08",
+        "vrijeme1": "1992-07-13",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 200,
+        "izvor": "https://sr.wikipedia.org/wiki/Логор_Оџак"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.393,
+          45.052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "sapna_1992",
+        "opis": "Сапна код Зворника — затвор АРБиХ (око 80 заточених србских цивила и војника 1992–1995)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.998,
+          44.502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "teocak_1992",
+        "opis": "Теочак — затвор АРБиХ (око 70 заточених србских војника и цивила са Мајевице 1992–1995)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 70,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.985,
+          44.602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "gorazde_ustipraca_miljeno",
+        "opis": "Устипрача и Миљено код Горажда — затвори (око 100 заточених србских цивила 1992–1993)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.088,
+          43.694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "zenica_muzicka_skola_1992",
+        "opis": "Зеница — Музичка школа (мучилиште 7. муслиманске бригаде; преко 200 заточених Срба и Хрвата 1992–1994, више убијених)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1994-03-31",
+        "tp": "1",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 250,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.908,
+          44.2015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "zepce_1992",
+        "opis": "Жепче — затвор ХВО (око 100 заточених Срба 1992–1994)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1994-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0378,
+          44.4267
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "usora_matuzici_1992",
+        "opis": "Усора и Матузићи — затвори ХВО/АРБиХ (око 100 заточених србских цивила са Озрена и из Добоја 1992–1995)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.021,
+          44.715
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "donji_vakuf_1995",
+        "opis": "Доњи Вакуф — затвор АРБиХ (око 80 заробљених србских цивила и војника у септембру 1995)",
+        "vrijeme0": "1995-09-14",
+        "vrijeme1": "1996-01-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4,
+          44.1436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "gornji_vakuf_1992",
+        "opis": "Горњи Вакуф — затвор (око 80 заточених србских цивила 1992–1994)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1994-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5881,
+          43.9381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "prozor_hvo_1992",
+        "opis": "Прозор — затвор ХВО (око 80 заточених Срба 1992–1993)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6094,
+          43.8222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kresevo_hvo_1992",
+        "opis": "Крешево — затвор ХВО (око 60 заточених србских цивила 1992–1993)",
+        "vrijeme0": "1992-05-15",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 60,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0406,
+          43.8669
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "buzim_1992",
+        "opis": "Бужим — затвор 505. бригаде АРБиХ (око 80 заробљених србских војника и цивила 1992–1995)",
+        "vrijeme0": "1992-08-01",
+        "vrijeme1": "1996-01-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "муслимански",
+        "vrsta": "војни",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0325,
+          45.0536
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "mrkonjic_grad_1995_hv",
+        "opis": "Мркоњић Град — притвори ХВ/ХВО у октобру 1995 (преко 181 убијени Србин пронађен у масовној гробници, десетине заробљених)",
+        "vrijeme0": "1995-10-10",
+        "vrijeme1": "1996-02-04",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "за истребљење",
+        "broj": 250,
+        "izvor": "https://sr.wikipedia.org/wiki/Злочин_у_Мркоњић_Граду"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0828,
+          44.4172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "drvar_1995_hv",
+        "opis": "Дрвар — сабирни пунктови ХВ/ХВО у јесен 1995 (преко 100 заробљених србских цивила и војника, више убијених)",
+        "vrijeme0": "1995-09-14",
+        "vrijeme1": "1996-01-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3808,
+          44.3739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "bosanski_petrovac_1995",
+        "opis": "Босански Петровац — притвори 5. корпуса АРБиХ у септембру 1995 (око 100 заробљених Срба, више убијених)",
+        "vrijeme0": "1995-09-14",
+        "vrijeme1": "1996-01-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "муслимански",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3683,
+          44.5553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "glamoc_1995_hv",
+        "opis": "Гламоч — притвори ХВ/ХВО у лето 1995 (преко 100 заробљених србских цивила и војника, више убијених)",
+        "vrijeme0": "1995-07-29",
+        "vrijeme1": "1996-01-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 120,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8486,
+          44.0458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "zagreb_lucko_1991",
+        "opis": "Лучко код Загреба — база антитерористичке јединице МУП (око 80 привођених и мучених србских цивила и војника 1991–1992)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1992-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8705,
+          45.7645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "split_dracevac_1991",
+        "opis": "Сплит — касарна Драчевац (притвор ХВ; око 100 заточених Срба 1991–1995)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1995-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "војни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4945,
+          43.532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "ploce_1991",
+        "opis": "Плоче — касарна и војни притвор ХВ (око 80 заробљених припадника ЈНА и србских цивила 1991–1993)",
+        "vrijeme0": "1991-09-14",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "војни",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.4342,
+          43.0581
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "imotski_1991",
+        "opis": "Имотски — полицијски притвор (око 60 заточених Срба 1991–1993)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 60,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2139,
+          43.4467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "delnice_1991",
+        "opis": "Делнице — касарна и полицијски притвор (око 80 заробљених војника ЈНА и србских цивила 1991–1992)",
+        "vrijeme0": "1991-11-05",
+        "vrijeme1": "1992-12-31",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "војни",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8008,
+          45.3983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "cakovec_1991",
+        "opis": "Чаковец — полицијски затвор (око 80 заробљених припадника ЈНА 1991)",
+        "vrijeme0": "1991-09-17",
+        "vrijeme1": "1992-06-30",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "војни",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4339,
+          46.3844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "krizevci_1991",
+        "opis": "Крижевци — касарна и затвор (око 100 заробљених припадника ЈНА 1991–1992)",
+        "vrijeme0": "1991-09-17",
+        "vrijeme1": "1992-06-30",
+        "tp": "0",
+        "tv": "1",
+        "razred": "хрватски",
+        "vrsta": "војни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5425,
+          46.0219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "zupanja_1991",
+        "opis": "Жупања — полицијски притвор и хала (око 100 заточених Срба из Посавине 1991–1993)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1993-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 100,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6939,
+          45.0725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "ivanic_grad_1991",
+        "opis": "Иванић-Град — полицијски притвор (око 60 заточених србских цивила 1991–1992)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1992-12-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 60,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3947,
+          45.7081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "pakrac_prekopakra_1991",
+        "opis": "Прекопакра код Пакраца — сабирни притвор (око 80 заточених србских цивила 1991–1992, део пребачен у Пакрачку Пољану)",
+        "vrijeme0": "1991-09-01",
+        "vrijeme1": "1992-04-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "хрватски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 80,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.172,
+          45.4325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "srbica_ovk_1998",
+        "opis": "Србица — штаб и притвор ОВК (десетине киднапованих Срба и полицајаца 1998–1999)",
+        "vrijeme0": "1998-03-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "општи",
+        "podvrsta": "сабирни",
+        "broj": 50,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7886,
+          42.7467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "glogovac_ovk_1998",
+        "opis": "Глоговац — притвори ОВК (десетине киднапованих Срба 1998–1999)",
+        "vrijeme0": "1998-05-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8939,
+          42.6283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "podujevo_ovk_1999",
+        "opis": "Подујево — притвори ОВК у лето 1999 (десетине отетих србских цивила из Лаба)",
+        "vrijeme0": "1999-06-12",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.1931,
+          42.9106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "obilic_ovk_1999",
+        "opis": "Обилић и Белаћевац — притвори ОВК (отети србски рудари 1998. и цивили 1999; преко 30 несталих)",
+        "vrijeme0": "1998-06-22",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "1",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 45,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0778,
+          42.6869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "kosovo_polje_ovk_1999",
+        "opis": "Косово Поље — притвори ОВК у лето 1999 (десетине отетих Срба и Рома)",
+        "vrijeme0": "1999-06-15",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.0961,
+          42.6339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "decani_ovk_1998",
+        "opis": "Дечани — притвори ОВК (десетине киднапованих Срба 1998–1999, део одведен у Глођане и Јабланицу)",
+        "vrijeme0": "1998-04-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 45,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2911,
+          42.5403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "mitrovica_juzna_ovk_1999",
+        "opis": "Јужна Косовска Митровица — притвори ОВК у лето 1999 (десетине отетих Срба и Рома)",
+        "vrijeme0": "1999-06-15",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 50,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.866,
+          42.885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "bela_crkva_ovk_1998",
+        "opis": "Бела Црква код Ораховца — притвор ОВК (десетине отетих Срба у лето 1998)",
+        "vrijeme0": "1998-06-01",
+        "vrijeme1": "1998-08-31",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 35,
+        "izvor": "http://www.zlocininadsrbima.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6185,
+          42.3465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "tirana_ovk_1999",
+        "opis": "Тирана — база и затвор ОВК (десетине отетих Срба са КиМ пребачених у Албанију 1999)",
+        "vrijeme0": "1999-04-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "https://sr.wikipedia.org/wiki/Трговина_људским_органима_на_Косову_и_Метохији"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8187,
+          41.3275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "key": "skadar_ovk_1999",
+        "opis": "Скадар — притвор ОВК 1999 (више десетина отетих Срба са Метохије)",
+        "vrijeme0": "1999-04-01",
+        "vrijeme1": "1999-09-30",
+        "tp": "0",
+        "tv": "0",
+        "razred": "шиптарски",
+        "vrsta": "цивилни",
+        "podvrsta": "сабирни",
+        "broj": 40,
+        "izvor": "https://sr.wikipedia.org/wiki/Трговина_људским_органима_на_Косову_и_Метохији"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5126,
+          42.0693
+        ]
+      }
     }
   ]
 }

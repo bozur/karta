@@ -21,7 +21,16 @@ const modules = [
     require('./logori_deo11_italijanski_bugarski_madjarski_2'),
     require('./logori_deo12_komunisticki_2'),
     require('./logori_deo13_ratovi_1991_1995_hr_mus'),
-    require('./logori_deo14_ovk_1998_1999')
+    require('./logori_deo14_ovk_1998_1999'),
+    require('./logori_deo15_ndh_3'),
+    require('./logori_deo16_nemacki_it_kom_3'),
+    require('./logori_deo17_bih_1992_1995_3'),
+    require('./logori_deo18_hr_1991_1995_3'),
+    require('./logori_deo19_kim_1998_1999_3'),
+    require('./logori_deo20_nemacki_podlogori_4'),
+    require('./logori_deo21_ww1_ww2_balkan_4'),
+    require('./logori_deo22_bih_lokalni_4'),
+    require('./logori_deo23_hr_kim_4')
 ];
 
 const polygonsPath = path.join(__dirname, 'logori_poligoni.json');
