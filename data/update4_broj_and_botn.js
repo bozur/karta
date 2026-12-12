@@ -118,8 +118,8 @@ async function main() {
         );
         console.log('✓ Fixed Botn coordinates:', botnRes.rows);
 
-        // 2. Populate `broj` for all rows in table_4
-        const rowsRes = await client.query('SELECT id, opis, tacke0 FROM table_4 ORDER BY id');
+        // 2. Populate `broj` for all rows in table_4 that don't already have an explicit broj > 1
+        const rowsRes = await client.query('SELECT id, opis, tacke0, broj FROM table_4 WHERE broj IS NULL OR broj <= 1 ORDER BY id');
         const updates = [];
         for (const r of rowsRes.rows) {
             const upper = extractUpperInmates(r.opis);
