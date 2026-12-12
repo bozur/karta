@@ -282,7 +282,9 @@
         document.getElementById('pregled_title').textContent = data.naslov || data.temaNaziv || 'Јавни приказ';
         document.getElementById('pregled_meta').textContent = (data.temaNaziv ? 'Тема: ' + data.temaNaziv + ' • ' : '') +
             'Приказано ставки: ' + (data.brojStavki || 0).toLocaleString('sr-RS');
-        document.getElementById('pregled_top_sub').textContent = data.naslov + ' (' + (data.brojStavki || 0) + ')';
+        var countSuffix = ' (' + (data.brojStavki || 0) + ')';
+        var topTitle = data.naslov || data.temaNaziv || 'Јавни приказ';
+        document.getElementById('pregled_top_sub').textContent = topTitle.endsWith(countSuffix) ? topTitle : (topTitle + countSuffix);
         reopenLabel.textContent = 'О приказу (' + (data.brojStavki || 0) + ')';
 
         var bodyHtml = '';
@@ -477,7 +479,11 @@
 
         // --- Film / Timeline Playback (with optional ?autoplay=1) ---
         function parseHistTimestamp(rawVal) {
-            if (!rawVal) return null;
+            if (!rawVal && rawVal !== 0) return null;
+            if (window.HistoricalDate && typeof window.HistoricalDate.parseAny === 'function') {
+                var parsedAny = window.HistoricalDate.parseAny(rawVal);
+                if (parsedAny && !isNaN(parsedAny.getTime())) return parsedAny.getTime();
+            }
             if (window.HistoricalDate && typeof window.HistoricalDate.parseInput === 'function') {
                 var parsed = window.HistoricalDate.parseInput(rawVal, { strict: false });
                 if (parsed && !isNaN(parsed.getTime())) return parsed.getTime();
@@ -524,14 +530,43 @@
             filmBar.classList.add('visible');
             if (countEl) countEl.textContent = features.length + ' укупно';
 
+            // For point themes, build timeline frames from actual sorted timestamps so the film
+            // never stalls for 10 seconds over empty centuries (e.g. 1 outlier in 1400 and 500 items in 1941-1945)
+            var timelineFrames = null;
+            if (!isIntervalMode) {
+                var sortedStarts = datedItems.map(function (it) { return it.start; }).sort(function (a, b) { return a - b; });
+                var uniqueStarts = [];
+                for (var u = 0; u < sortedStarts.length; u++) {
+                    if (u === 0 || sortedStarts[u] !== sortedStarts[u - 1]) {
+                        uniqueStarts.push(sortedStarts[u]);
+                    }
+                }
+                var maxFrames = 90;
+                if (uniqueStarts.length <= maxFrames) {
+                    timelineFrames = uniqueStarts;
+                } else {
+                    timelineFrames = [];
+                    for (var k = 0; k < maxFrames; k++) {
+                        var idx = Math.round((k / (maxFrames - 1)) * (uniqueStarts.length - 1));
+                        timelineFrames.push(uniqueStarts[idx]);
+                    }
+                }
+            }
+
             var filmTimer = null;
-            var currentStep = 100;
-            var totalSteps = 100;
+            var totalSteps = timelineFrames ? (timelineFrames.length - 1) : 100;
+            var currentStep = totalSteps;
+            if (sliderEl) {
+                sliderEl.max = String(totalSteps);
+                sliderEl.value = String(totalSteps);
+            }
 
             function applyStep(step) {
                 currentStep = Math.max(0, Math.min(totalSteps, Number(step)));
                 if (sliderEl) sliderEl.value = String(currentStep);
-                var currentTs = minTs + ((maxTs - minTs) * (currentStep / totalSteps));
+                var currentTs = timelineFrames
+                    ? timelineFrames[currentStep]
+                    : (minTs + ((maxTs - minTs) * (currentStep / totalSteps)));
                 var visible = [];
                 for (var i = 0; i < datedItems.length; i++) {
                     var it = datedItems[i];
