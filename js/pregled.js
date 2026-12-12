@@ -305,6 +305,17 @@
         var colors = data.colors || { razred: [], vrsta: [], podvrsta: [] };
         var features = Array.isArray(data.features) ? data.features : [];
 
+        // Populate caches used by js/borders.js so border theme (ID 6) renders identically to karta.html
+        window.themeOptionsCache = window.themeOptionsCache || {};
+        window.themeOptionColorsCache = window.themeOptionColorsCache || {};
+        window.themeOptionsCache[String(data.temaId)] = [
+            opts.razred || [],
+            opts.vrsta || [],
+            opts.podvrsta || []
+        ];
+        window.themeOptionColorsCache[String(data.temaId)] = colors;
+        var isBorder = typeof window.isBorderTheme === 'function' && window.isBorderTheme(data.temaId);
+
         var hasPoints = features.some(function (f) { return f.geometry && f.geometry.type === 'Point'; });
         var hasShapes = features.some(function (f) { return f.geometry && f.geometry.type !== 'Point'; });
 
@@ -373,9 +384,21 @@
                 map.removeLayer(activeShapeLayer);
                 activeShapeLayer = null;
             }
+            if (isBorder && typeof window.clearBorderOuterOutlines === 'function') {
+                window.clearBorderOuterOutlines(map);
+            }
             if (shps.length > 0) {
-                activeShapeLayer = L.geoJSON({ type: 'FeatureCollection', features: shps }, {
+                var orderedShps = shps;
+                if (isBorder && typeof window.getBorderStatusRank === 'function') {
+                    orderedShps = shps.slice().sort(function (a, b) {
+                        return window.getBorderStatusRank(a, data.temaId) - window.getBorderStatusRank(b, data.temaId);
+                    });
+                }
+                activeShapeLayer = L.geoJSON({ type: 'FeatureCollection', features: orderedShps }, {
                     style: function (feature) {
+                        if (isBorder && typeof window.getBorderFeatureStyle === 'function') {
+                            return window.getBorderFeatureStyle(feature, data.temaId);
+                        }
                         var p = feature.properties || {};
                         var col = (colors.razred && colors.razred[p.r]) || (colors.vrsta && colors.vrsta[p.v]) || '#d9534f';
                         return {
@@ -388,6 +411,9 @@
                         layer.bindPopup(buildFeaturePopup(feature));
                     }
                 }).addTo(map);
+                if (isBorder && typeof window.renderBorderOuterOutlines === 'function') {
+                    window.renderBorderOuterOutlines(map, orderedShps, data.temaId);
+                }
                 if (shouldFitBounds) {
                     try {
                         var sb = activeShapeLayer.getBounds();

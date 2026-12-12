@@ -49,6 +49,7 @@
     { "id": "licnost_pupin", "naziv": "Михајло Пупин", "kategorija": "licnosti", "opis": "Физичар, проналазач и добротвор", "url": "/slike/avatari/kolekcija/licnost_pupin.webp" },
     { "id": "licnost_milankovic", "naziv": "Милутин Миланковић", "kategorija": "licnosti", "opis": "Математичар, астроном и климатолог", "url": "/slike/avatari/kolekcija/licnost_milankovic.webp" },
     { "id": "licnost_nadezda_petrovic", "naziv": "Надежда Петровић", "kategorija": "licnosti", "opis": "Сликарка и добровољна болничарка у ратовима", "url": "/slike/avatari/kolekcija/licnost_nadezda_petrovic.webp" },
+    { "id": "licnost_desanka_maksimovic", "naziv": "Десанка Максимовић", "kategorija": "licnosti", "opis": "Велика српска песникиња", "url": "/slike/avatari/kolekcija/licnost_desanka_maksimovic.webp" },
     { "id": "kapa_sajkaca", "naziv": "Шајкача са кокардом", "kategorija": "kape", "opis": "Српска шајкача са краљевском кокардом и храстовим венцем", "url": "/slike/avatari/kolekcija/kapa_sajkaca.webp" },
     { "id": "kokarda_kralja_petra_1", "naziv": "Кокарда краља Петра I", "kategorija": "kokarde", "opis": "Историјска кокарда са краљевским монограмом П I", "url": "/slike/avatari/kolekcija/kokarda_kralja_petra_1.webp" },
     { "id": "kokarda_kralja_aleksandra_1", "naziv": "Кокарда краља Александра I", "kategorija": "kokarde", "opis": "Историјска кокарда са краљевским монограмом А I", "url": "/slike/avatari/kolekcija/kokarda_kralja_aleksandra_1.webp" },
@@ -65,6 +66,8 @@
     { "id": "buzdovan", "naziv": "Буздован", "kategorija": "oruzje", "opis": "Епски шестоперац — средњовековни буздован", "url": "/slike/avatari/kolekcija/buzdovan.webp" },
     { "id": "stit_mac", "naziv": "Штит и мач", "kategorija": "oruzje", "opis": "Средњовековни српски штит и витешки мач", "url": "/slike/avatari/kolekcija/stit_mac.webp" },
     { "id": "sablja", "naziv": "Сабља", "kategorija": "oruzje", "opis": "Историјска парадна и ратничка сабља", "url": "/slike/avatari/kolekcija/sablja.webp" },
-    { "id": "jatagan", "naziv": "Јатаган", "kategorija": "oruzje", "opis": "Историјски балкански јатаган са сребрним балчаком", "url": "/slike/avatari/kolekcija/jatagan.webp" }
+    { "id": "jatagan", "naziv": "Јатаган", "kategorija": "oruzje", "opis": "Историјски балкански јатаган са сребрним балчаком", "url": "/slike/avatari/kolekcija/jatagan.webp" },
+    { "id": "luk_strela", "naziv": "Лук и стрела", "kategorija": "oruzje", "opis": "Средњовековни српски лук и стрела", "url": "/slike/avatari/kolekcija/luk_strela.webp" },
+    { "id": "koplje", "naziv": "Витешко копље", "kategorija": "oruzje", "opis": "Средњовековно копље са заставицом", "url": "/slike/avatari/kolekcija/koplje.webp" }
   ]
 }
