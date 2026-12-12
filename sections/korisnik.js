@@ -255,7 +255,7 @@ const AVATAR_CATEGORY_LABELS = {
     kokarde: 'Кокарде',
     zastave: 'Заставе',
     oruzje: 'Оружје',
-    zivotinje: 'Коњи и птице'
+    zivotinje: 'Животиње'
 };
 
 function normalizeAvatarCategory(cat) {
@@ -288,7 +288,7 @@ function showLockedAvatarInfo(item, progress) {
         <div style="display: flex; align-items: center; gap: 10px;">
             <img src="${item.url}" alt="${item.naziv}" style="width: 54px; height: 54px; border-radius: 50%; object-fit: cover; border: 2px solid #f5a615; flex-shrink: 0;">
             <div style="flex: 1; min-width: 0;">
-                <div style="font-weight: 600; color: #222;">${item.naziv} <span style="font-weight: 400; color: #666;">— ${item.opis || 'посебна колекција'}</span></div>
+                <div style="font-weight: 600; color: #222;">${item.naziv} <span style="font-weight: 400; color: #666;">— ${item.opis || 'ризница аватара'}</span></div>
                 <div style="font-size: 0.75rem; color: #444; margin-top: 2px;">
                     Откључава се са <strong>${needed} бодова</strong> сарадника или подршком пројекту.
                     Имате <strong>${pts} / ${needed}</strong> бодова${remaining > 0 ? ` (недостаје још ${remaining})` : ''}.
@@ -328,7 +328,7 @@ function renderPresetAvatars(data) {
     const progress = (data && data.userProgress) ? data.userProgress : { points: 0, unlockedTier: 0, goldRing: false, tier1Points: 150, tier2Points: 500 };
 
     // Update tab labels with counts
-    $('#avatar_tab_kolekcija').html(`<i class="bi bi-stars" style="color: #d98a00;"></i> Колекција (${collection.length})`);
+    $('#avatar_tab_kolekcija').html(`<i class="bi bi-stars" style="color: #d98a00;"></i> Ризница (${collection.length})`);
     $('#avatar_tab_osnovni').text(`Основни (${basicList.length})`);
 
     // Fallback to basic if collection is empty
@@ -431,7 +431,7 @@ function renderPresetAvatars(data) {
             tierNote.html(`<i class="bi bi-award-fill" style="color: #7c8798;"></i> <strong>Сребрни оквир (Ниво 2)</strong> је активан! За <strong>златни оквир</strong>: још ${rem3} бодова (до ${progress.tier3Points || 1000}) или статус Задужбинар.`).show();
         } else if (progress.unlockedTier >= 1) {
             const rem2 = Math.max(0, (progress.tier2Points || 500) - (progress.points || 0));
-            tierNote.html(`<i class="bi bi-award" style="color: #7c8798;"></i> Колекција је откључана! За <strong>сребрни оквир</strong>: још ${rem2} бодова (до ${progress.tier2Points || 500}) или статус Добротвор; за <strong>златни</strong>: ${progress.tier3Points || 1000} бодова или Задужбинар.`).show();
+            tierNote.html(`<i class="bi bi-award" style="color: #7c8798;"></i> Ризница је откључана! За <strong>сребрни оквир</strong>: још ${rem2} бодова (до ${progress.tier2Points || 500}) или статус Добротвор; за <strong>златни</strong>: ${progress.tier3Points || 1000} бодова или Задужбинар.`).show();
         } else {
             tierNote.html(`<i class="bi bi-info-circle" style="color: #d98a00;"></i> Кликните на било који лик да видите напредак (<strong>${progress.points || 0} / ${progress.tier1Points || 150}</strong> бодова или подршка пројекту).`).show();
         }

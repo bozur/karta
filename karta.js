@@ -440,13 +440,14 @@ $(document).ready(function () {
                     '<div style="margin-bottom: 5px;"><b>извор:</b> ' + window.formatIzvorLinks(data.izv) + '</div>' +
                     '<div style="margin-bottom: 5px;"><b>запис:</b> ' + (data.zapis ? '<a href="/api/zapisi/' + data.zapis + '" target="_blank" style="color: darkorange;">' + (data.zapis_naziv || data.zapis) + '</a>' : '') + '</div>' +
                     '<div style="margin-bottom: 5px;"><b>унето:</b> ' + formatDate(data.dodao_vrijeme) + ' &nbsp;&nbsp;<b>измјењено:</b> ' + formatDate(data.izmjenio_vrijeme) + '</div>' +
-                    '<div style="margin: 8px 0 6px 0; display: flex; flex-direction: column; gap: 4px;">' +
-                    '<div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap;">' +
-                    '<button type="button" id="btn_share_point_link" class="btn btn-sm btn-outline-warning" style="color: #8a5600; border-color: #f5a615; font-weight: 600;">' +
-                    '<i class="bi bi-share-fill"></i> Подијели као јавну везу</button>' +
-                    '<span id="share_point_status" style="font-size: 0.78rem; color: #28a745; display: none;"></span>' +
+                    '<div style="margin: 10px 0 8px 0; padding: 8px 10px; background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 6px;">' +
+                    '<button type="button" id="btn_share_point_link" class="btn btn-sm btn-block" style="background: #fff4db; color: #7a4c00; border: 1px solid #e0b861; font-weight: 600; font-size: 0.79rem; padding: 5px 8px; border-radius: 5px;">' +
+                    '<i class="bi bi-share-fill mr-1"></i> Подијели ставку као јавну везу за брзи приступ</button>' +
+                    '<div id="share_point_status" style="font-size: 0.76rem; font-weight: 600; color: #1f7a33; margin-top: 5px; display: none;"></div>' +
+                    '<div style="font-size: 0.74rem; color: #3a3a3a; margin-top: 6px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">' +
+                    'За видео или више ставки: ' +
+                    '<a href="#" id="link_open_podrska_mreze" style="color: #8a5600; font-weight: 600; text-decoration: underline;">Подршка &rarr; друштвене мреже</a>' +
                     '</div>' +
-                    '<div style="font-size: 0.74rem; color: #666;">Везу за групни приказ направите у „Подршка &rarr; друштвене мреже“.</div>' +
                     '</div>' +
                     '<hr style="border-top: 1px solid #ccc; margin-top: 10px;">' +
                     '<div id="teme_comments_container"></div>';
@@ -455,6 +456,17 @@ $(document).ready(function () {
                 if (!sidebar.isVisible()) { sidebar.show(); }
                 idpointinfo = String(idpoint);
                 idpointtable = activeTabela;
+
+                $('#link_open_podrska_mreze').off('click').on('click', function (e) {
+                    e.preventDefault();
+                    $('.izbor[title2="podrska"]').trigger('click');
+                    setTimeout(function () {
+                        var $mreze = $('#podrska_drustvene_mreze_sadrzaj');
+                        if ($mreze.length && !$mreze.hasClass('show')) {
+                            $mreze.collapse('show');
+                        }
+                    }, 350);
+                });
 
                 $('#btn_share_point_link').off('click').on('click', function () {
                     var $btn = $(this);
@@ -1036,6 +1048,14 @@ $(document).ready(function () {
         var cleanT = String(tabela || '').replace(/^Table_/i, '').trim();
         var iconUrl = 'ikone/' + tabela + '/' + r + '.png';
         if (n <= 1) {
+            if (cleanT === '4' || cleanT === '5') {
+                return new LeafIcon({
+                    iconUrl: iconUrl,
+                    iconSize: [19, 22],
+                    iconAnchor: [10, 22],
+                    popupAnchor: [0, -18]
+                });
+            }
             return new LeafIcon({
                 iconUrl: iconUrl
             });
@@ -1050,9 +1070,9 @@ $(document).ready(function () {
         var badgeFont = '10px';
         var badgePad = '2px 4px';
 
-        if (cleanT === '4') {
-            // Steep dynamic range for camps (30 .. 1,000,000 inmates):
-            // 30-100 -> ~21px (compact), 8k -> ~36px, 50k -> ~48px, 500k-800k -> ~66-70px (nearly 2x wider / 4x area vs 8k)
+        if (cleanT === '4' || cleanT === '5') {
+            // Steep dynamic range for camps & casualties (1 .. 1,000,000):
+            // 1 -> 19px, 3-30 -> ~21px (compact), 1.5k -> ~29px, 10k -> ~37px, 100k -> ~52px + halo, 220k -> ~58px + halo
             var logN4 = Math.log10(Math.max(10, n));
             var t4 = Math.max(0, Math.min(1, (logN4 - 1.5) / 4.5));
             scale = 0.65 + 1.60 * Math.pow(t4, 1.9);
