@@ -688,7 +688,11 @@ $(document).ready(function () {
                                 return window.getBorderFeatureStyle(feature, cleanTabela);
                             } : undefined,
                             pointToLayer: function (feature, latlng) {
-                                return L.marker(latlng, { icon: window.createIcon(feature.properties.r, cleanTabela) });
+                                var bVal = (feature.properties && feature.properties.b) || 1;
+                                return L.marker(latlng, {
+                                    icon: window.createIcon(feature.properties.r, cleanTabela, bVal),
+                                    zIndexOffset: bVal > 1 ? Math.min(900, Math.round(Math.log10(bVal) * 140)) : 0
+                                });
                             },
                             onEachFeature: window.onEachFeature
                         }).addTo(karta);
@@ -976,8 +980,10 @@ $(document).ready(function () {
 
                 if (maxDimPx < SMALL_POLY_PX) {
                     if (!helperMarker) {
+                        var polyBroj = (feature.properties && feature.properties.b) || 1;
                         helperMarker = L.marker(bounds.getCenter(), {
-                            icon: window.createIcon(feature.properties.r, currentTabela)
+                            icon: window.createIcon(feature.properties.r, currentTabela, polyBroj),
+                            zIndexOffset: polyBroj > 1 ? Math.min(900, Math.round(Math.log10(polyBroj) * 140)) : 0
                         });
                         if (popupHtml) {
                             helperMarker.bindPopup(popupHtml);
@@ -1036,29 +1042,63 @@ $(document).ready(function () {
         }
         var scale;
         var showHalo = true;
-        if (cleanT === '14') {
+        var haloScale = 1.18;
+        var haloBg = 'rgba(217,83,79,0.20)';
+        var haloBorder = '1px solid rgba(217,83,79,0.45)';
+        var badgeBg = '#222';
+        var badgeBorder = '1px solid #fff';
+        var badgeFont = '10px';
+        var badgePad = '2px 4px';
+
+        if (cleanT === '4') {
+            // Steep dynamic range for camps (30 .. 1,000,000 inmates):
+            // 30-100 -> ~21px (compact), 8k -> ~36px, 50k -> ~48px, 500k-800k -> ~66-70px (nearly 2x wider / 4x area vs 8k)
+            var logN4 = Math.log10(Math.max(10, n));
+            var t4 = Math.max(0, Math.min(1, (logN4 - 1.5) / 4.5));
+            scale = 0.65 + 1.60 * Math.pow(t4, 1.9);
+            showHalo = n >= 20000;
+            if (n >= 100000) {
+                haloScale = 1.38;
+                haloBg = 'rgba(183,28,28,0.26)';
+                haloBorder = '2px solid rgba(183,28,28,0.62)';
+                badgeBg = '#7f0000';
+                badgeBorder = '1.5px solid #ffd54f';
+                badgeFont = '11px';
+                badgePad = '2px 5px';
+            } else if (n >= 20000) {
+                haloScale = 1.24;
+                haloBg = 'rgba(217,83,79,0.20)';
+                haloBorder = '1.5px solid rgba(217,83,79,0.48)';
+                badgeBg = '#a93226';
+                badgeFont = '10px';
+                badgePad = '1px 4px';
+            } else {
+                badgeFont = '9px';
+                badgePad = '1px 3px';
+            }
+        } else if (cleanT === '14') {
             // Wider dynamic range for battles (from ~50 to 250,000 fighters) so small skirmishes stay compact
             // while major army battles stand out clearly on the map
             var logN = Math.log10(Math.max(10, n));
             var t = Math.max(0, Math.min(1, (logN - 2) / 3.4));
             scale = 0.68 + 0.92 * Math.pow(t, 1.35);
             showHalo = n >= 10000;
+            badgeFont = '9px';
+            badgePad = '1px 3px';
         } else {
             scale = Math.min(1.85, 1 + 0.14 * Math.log10(n));
         }
         var w = Math.round(32 * scale);
         var h = Math.round(37 * scale);
-        var haloSize = Math.round(w * 1.15);
+        var haloSize = Math.round(w * haloScale);
         var label = window.formatCompactBroj(n);
         var exact = n.toLocaleString('sr-RS');
-        var badgeFont = cleanT === '14' ? '9px' : '10px';
-        var badgePad = cleanT === '14' ? '1px 3px' : '2px 4px';
         return L.divIcon({
             className: 'karta-weighted-icon',
             html: '<div title="' + exact + '" style="position:relative; width:' + w + 'px; height:' + h + 'px; display:flex; align-items:center; justify-content:center;">' +
-                (showHalo ? '<span style="position:absolute; width:' + haloSize + 'px; height:' + haloSize + 'px; border-radius:50%; background:rgba(217,83,79,0.20); border:1px solid rgba(217,83,79,0.42); pointer-events:none;"></span>' : '') +
+                (showHalo ? '<span style="position:absolute; width:' + haloSize + 'px; height:' + haloSize + 'px; border-radius:50%; background:' + haloBg + '; border:' + haloBorder + '; pointer-events:none;"></span>' : '') +
                 '<img src="' + iconUrl + '" style="position:relative; width:' + w + 'px; height:' + h + 'px; display:block;" />' +
-                '<span style="position:absolute; right:-5px; bottom:-3px; background:#222; color:#fff; font-size:' + badgeFont + '; font-weight:700; line-height:1; padding:' + badgePad + '; border-radius:7px; border:1px solid #fff; white-space:nowrap; box-shadow:0 1px 3px rgba(0,0,0,0.4);">' + label + '</span>' +
+                '<span style="position:absolute; right:-5px; bottom:-3px; background:' + badgeBg + '; color:#fff; font-size:' + badgeFont + '; font-weight:700; line-height:1; padding:' + badgePad + '; border-radius:7px; border:' + badgeBorder + '; white-space:nowrap; box-shadow:0 1px 3px rgba(0,0,0,0.45);">' + label + '</span>' +
                 '</div>',
             iconSize: [w, h],
             iconAnchor: [Math.round(w / 2), h],
@@ -1093,7 +1133,11 @@ $(document).ready(function () {
                     }
                     addedGeoJSON = L.geoJSON(data, {
                         pointToLayer: function (feature, latlng) {
-                            return L.marker(latlng, { icon: window.createIcon(feature.properties.r, tabela) });
+                            var bVal = (feature.properties && feature.properties.b) || 1;
+                            return L.marker(latlng, {
+                                icon: window.createIcon(feature.properties.r, tabela, bVal),
+                                zIndexOffset: bVal > 1 ? Math.min(900, Math.round(Math.log10(bVal) * 140)) : 0
+                            });
                         },
                         onEachFeature: window.onEachFeature
                     }).addTo(karta);

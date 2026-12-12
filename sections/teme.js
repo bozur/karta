@@ -268,10 +268,12 @@ function renderTemeSearchResponse(data, searchData, options) {
 
         const geoJsonLayer = L.geoJSON(sortedData, {
             pointToLayer: function (feature, latlng) {
+                const bVal = koristiBroj ? (feature.properties.b || 1) : 1;
                 return L.marker(latlng, {
                     icon: typeof window.createIcon === 'function'
-                        ? window.createIcon(feature.properties.r, searchData.tabela, koristiBroj ? feature.properties.b : 1)
-                        : new L.Icon.Default()
+                        ? window.createIcon(feature.properties.r, searchData.tabela, bVal)
+                        : new L.Icon.Default(),
+                    zIndexOffset: bVal > 1 ? Math.min(900, Math.round(Math.log10(bVal) * 140)) : 0
                 });
             },
             onEachFeature: typeof window.onEachFeature === 'function' ? window.onEachFeature : function () { }
@@ -286,10 +288,12 @@ function renderTemeSearchResponse(data, searchData, options) {
         window.addedGeoJSON = L.geoJSON(null, {
             style: borderStyleFn,
             pointToLayer: function (feature, latlng) {
+                const bVal = koristiBroj ? (feature.properties.b || 1) : 1;
                 return L.marker(latlng, {
                     icon: typeof window.createIcon === 'function'
-                        ? window.createIcon(feature.properties.r, searchData.tabela, koristiBroj ? feature.properties.b : 1)
-                        : new L.Icon.Default()
+                        ? window.createIcon(feature.properties.r, searchData.tabela, bVal)
+                        : new L.Icon.Default(),
+                    zIndexOffset: bVal > 1 ? Math.min(900, Math.round(Math.log10(bVal) * 140)) : 0
                 });
             },
             onEachFeature: typeof window.onEachFeature === 'function' ? window.onEachFeature : function () { }
@@ -324,10 +328,12 @@ function renderTemeSearchResponse(data, searchData, options) {
         window.addedGeoJSON = L.geoJSON(sortedData, {
             style: borderStyleFn,
             pointToLayer: function (feature, latlng) {
+                const bVal = koristiBroj ? (feature.properties.b || 1) : 1;
                 return L.marker(latlng, {
                     icon: typeof window.createIcon === 'function'
-                        ? window.createIcon(feature.properties.r, searchData.tabela, koristiBroj ? feature.properties.b : 1)
-                        : new L.Icon.Default()
+                        ? window.createIcon(feature.properties.r, searchData.tabela, bVal)
+                        : new L.Icon.Default(),
+                    zIndexOffset: bVal > 1 ? Math.min(900, Math.round(Math.log10(bVal) * 140)) : 0
                 });
             },
             onEachFeature: typeof window.onEachFeature === 'function' ? window.onEachFeature : function () { }

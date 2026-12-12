@@ -308,16 +308,32 @@ const poolPromise = (async () => {
         `);
         console.log('✓ vidio_uvod column verified on korisnik');
 
-        // Ensure "аустроугарски" razred exists for Theme 4 ("логори за Србе")
-        await client.query(`
-            INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost)
-            SELECT 4, 'razred', 7, 'аустроугарски'
-            WHERE NOT EXISTS (
-                SELECT 1 FROM teme_opcije
-                WHERE tema_id = 4 AND tip = 'razred' AND (redosled = 7 OR vrednost = 'аустроугарски')
+        // Ensure extra razred options exist for Theme 4 ("логори за Србе")
+        const theme4ExtraRazred = [
+            [7, 'аустроугарски'],
+            [8, 'маџарски'],
+            [9, 'муслимански']
+        ];
+        for (const [redosled, vrednost] of theme4ExtraRazred) {
+            await client.query(
+                `INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost)
+                 SELECT 4, 'razred', $1::int, $2::varchar
+                 WHERE NOT EXISTS (
+                     SELECT 1 FROM teme_opcije
+                     WHERE tema_id = 4 AND tip = 'razred' AND (redosled = $1::int OR vrednost = $2::varchar)
+                 );`,
+                [redosled, vrednost]
             );
+        }
+        console.log('✓ Theme 4 razred options ("аустроугарски", "маџарски", "муслимански") verified');
+
+        // Enable koristi_broj for Theme 4 ("логори за Србе") so camp size (upper inmate estimate) is shown on the map
+        await client.query(`
+            UPDATE teme
+            SET koristi_broj = TRUE
+            WHERE id = 4 AND COALESCE(koristi_broj, FALSE) = FALSE;
         `);
-        console.log('✓ Theme 4 razred "аустроугарски" verified');
+        console.log('✓ Theme 4 koristi_broj enabled');
 
         // Ensure dogadjaji.izvor and dogadjaji.opis can store up to 500 chars
         await client.query(`
