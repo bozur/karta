@@ -15,7 +15,9 @@ const PARTS = [
     require('./stradanja_deo4_ratovi_1991_1999'),
     require('./stradanja_deo5_osmanski_ww1_2'),
     require('./stradanja_deo6_ww2_2'),
-    require('./stradanja_deo7_ratovi_1991_2004_2')
+    require('./stradanja_deo7_ratovi_1991_2004_2'),
+    require('./stradanja_deo8_vardarska_makedonija'),
+    require('./stradanja_deo9_sire_prostorije_3')
 ];
 
 function normalizeTimestamp(raw, isEnd) {
