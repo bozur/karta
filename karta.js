@@ -459,13 +459,25 @@ $(document).ready(function () {
 
                 $('#link_open_podrska_mreze').off('click').on('click', function (e) {
                     e.preventDefault();
-                    $('.izbor[title2="podrska"]').trigger('click');
-                    setTimeout(function () {
+                    var alreadyOpen = (currentSection === 'podrska' && $('#section-content').hasClass('in'));
+                    var expandMreze = function () {
                         var $mreze = $('#podrska_drustvene_mreze_sadrzaj');
-                        if ($mreze.length && !$mreze.hasClass('show')) {
-                            $mreze.collapse('show');
+                        if ($mreze.length) {
+                            if (!$mreze.hasClass('show')) {
+                                $mreze.collapse('show');
+                            }
+                            var headerEl = document.getElementById('podrska_drustvene_mreze');
+                            if (headerEl && typeof headerEl.scrollIntoView === 'function') {
+                                headerEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                            }
                         }
-                    }, 350);
+                    };
+                    if (alreadyOpen) {
+                        expandMreze();
+                    } else {
+                        $('.izbor[title2="podrska"]').trigger('click');
+                        setTimeout(expandMreze, 350);
+                    }
                 });
 
                 $('#btn_share_point_link').off('click').on('click', function () {

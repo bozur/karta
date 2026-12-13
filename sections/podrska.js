@@ -847,8 +847,8 @@ async function snimiKartuKaoCanvas() {
         ctx.fillText(countText, cx, cy);
     }
 
-    // 5. Иконице маркера
-    var markers = mapEl.querySelectorAll('.leaflet-marker-pane img.leaflet-marker-icon');
+    // 5. Иконице маркера (укључујући и тежинске L.divIcon маркере са бројем)
+    var markers = mapEl.querySelectorAll('.leaflet-marker-pane img.leaflet-marker-icon, .leaflet-marker-pane .leaflet-marker-icon img');
     for (var m = 0; m < markers.length; m++) {
         var marker = markers[m];
         if (!marker.complete || marker.naturalWidth === 0) continue;
@@ -1582,6 +1582,14 @@ function pripremiDrustveneMreze() {
 
             btnJavniLink.disabled = true;
             postaviMrezeStatus('Припремам слику прегледа и јавну везу...', false);
+
+            // If film playback is currently running on the map, restore full map before capturing preview image
+            try {
+                if (window.playbackState && window.playbackState.isRunning && typeof stopPlayback === 'function') {
+                    stopPlayback();
+                    await new Promise(function (resolve) { setTimeout(resolve, 120); });
+                }
+            } catch (pbErr) {}
 
             // Automatically capture 1200x630 JPEG preview of the current map for Viber/FB/Telegram Open Graph
             try {

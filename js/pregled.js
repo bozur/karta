@@ -96,7 +96,7 @@
         activeBaseLayer = nextLayer;
     }
 
-    fetch('/api/public/mapbox')
+    var mapboxReadyPromise = fetch('/api/public/mapbox')
         .then(function (r) { return r.ok ? r.json() : {}; })
         .then(function (cfg) {
             if (cfg && cfg.tokenDefault) {
@@ -730,12 +730,16 @@
         return;
     }
 
-    fetch(apiUrl)
+    var dataPromise = fetch(apiUrl, { cache: 'no-store' })
         .then(function (resp) {
             if (!resp.ok) throw new Error('HTTP ' + resp.status);
             return resp.json();
-        })
-        .then(function (data) {
+        });
+
+    Promise.all([mapboxReadyPromise, dataPromise])
+        .then(function (results) {
+            var data = results[1];
+            map.invalidateSize(false);
             if (data.mode === 'point') {
                 renderPointMode(data);
             } else if (data.mode === 'set') {
@@ -743,6 +747,7 @@
             } else {
                 window.location.replace('/');
             }
+            setTimeout(function () { map.invalidateSize(false); }, 150);
         })
         .catch(function (err) {
             console.error('Pregled load error:', err);
