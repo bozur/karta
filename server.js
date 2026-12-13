@@ -70,7 +70,7 @@ const PUBLIC_PREVIEW_CACHE_TTL_MS = 10 * 60 * 1000; // 10 minutes
 const PUBLIC_OG_IMAGE_CACHE_TTL_MS = 30 * 60 * 1000; // 30 minutes
 const PUBLIC_POINT_CACHE_MAX = 500;
 const PUBLIC_SET_CACHE_MAX = 200;
-const PUBLIC_OG_IMAGE_CACHE_MAX = 150;
+const PUBLIC_OG_IMAGE_CACHE_MAX = 40;
 const publicPointCache = new Map();
 const publicSetCache = new Map();
 const publicOgImageCache = new Map();
@@ -8824,11 +8824,38 @@ app.get(['/', '/index.html'], (req, res, next) => {
 // Serve static files (MUST be after API routes to avoid conflicts)
 app.use(express.static(path.join(__dirname, '.')));
 
+async function cleanupExpiredJavniPrikazi() {
+    try {
+        const pool = await poolPromise;
+        const delRes = await pool.query(`
+            DELETE FROM javni_prikazi
+            WHERE COALESCE(is_curated, FALSE) = FALSE
+              AND kreiran < NOW() - INTERVAL '90 days'
+            RETURNING slug
+        `);
+        const deletedRows = delRes.recordset || [];
+        if (deletedRows.length > 0) {
+            for (const row of deletedRows) {
+                if (row.slug) {
+                    const s = String(row.slug).toLowerCase();
+                    publicSetCache.delete(s);
+                    publicOgImageCache.delete('s:' + s);
+                }
+            }
+            console.log(`✓ Cleaned up ${deletedRows.length} expired non-curated public share set(s) (>90 days)`);
+        }
+    } catch (err) {
+        console.error('Error cleaning up expired javni_prikazi:', err.message);
+    }
+}
+
 app.listen(port, () => {
     console.log(`Server running on http://localhost:${port}`);
     ensureCommentNotificationSchema();
     ensurePushNotificationSchema();
     ensureJavniPrikaziSchema();
+    setTimeout(cleanupExpiredJavniPrikazi, 2 * 60 * 1000);
+    setInterval(cleanupExpiredJavniPrikazi, 24 * 60 * 60 * 1000);
 });
 
 // --- Monthly Digest Logic ---

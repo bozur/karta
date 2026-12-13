@@ -24,7 +24,11 @@ const PARTS = [
     require('./stradanja_deo13_jame_i_stratista_ndh_5'),
     require('./stradanja_deo14_stratista_srbija_cg_5'),
     require('./stradanja_deo15_stratista_1991_2004_5'),
-    require('./stradanja_deo16_banat_i_egejska_makedonija')
+    require('./stradanja_deo16_banat_i_egejska_makedonija'),
+    require('./stradanja_deo17_ndh_detaljno_6'),
+    require('./stradanja_deo18_srbija_vojvodina_cg_6'),
+    require('./stradanja_deo19_osmanski_ww1_komunisti_7'),
+    require('./stradanja_deo20_ratovi_1991_2004_7')
 ];
 
 function normalizeTimestamp(raw, isEnd) {
