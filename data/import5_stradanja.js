@@ -58,12 +58,13 @@ async function main() {
         );
         const userId = uRes.rows.length > 0 ? uRes.rows[0].id : 1;
 
-        const existingRes = await client.query('SELECT id, opis FROM table_5');
-        const existingOpisSet = new Set(existingRes.rows.map(r => String(r.opis || '').trim().toLowerCase()));
+        const existingRes = await client.query('SELECT id, opis, tacke FROM table_5');
+        const existingByOpis = new Map(existingRes.rows.map(r => [String(r.opis || '').trim().toLowerCase(), r]));
 
         if (!dryRun) await client.query('BEGIN');
 
         let insertedCount = 0;
+        let updatedCoordsCount = 0;
         let skippedCount = 0;
         let totalBroj = 0;
 
@@ -78,8 +79,28 @@ async function main() {
                 throw new Error(`Неисправне координате за "${opisNorm.slice(0, 50)}"`);
             }
 
-            if (existingOpisSet.has(opisNorm.toLowerCase())) {
-                skippedCount++;
+            const coords = [item.lng, item.lat];
+            const coordsStr = JSON.stringify(coords);
+            const bbox = computeBboxFromCoords(coords);
+            const existingRow = existingByOpis.get(opisNorm.toLowerCase());
+
+            if (existingRow) {
+                if (existingRow.tacke !== coordsStr) {
+                    if (!dryRun) {
+                        await client.query(
+                            `UPDATE table_5
+                             SET tacke = $1,
+                                 min_lat = $2, max_lat = $3, min_lng = $4, max_lng = $5,
+                                 izmjenio = $6, izmjenio_vrijeme = NOW()
+                             WHERE id = $7`,
+                            [coordsStr, bbox.min_lat, bbox.max_lat, bbox.min_lng, bbox.max_lng, userId, existingRow.id]
+                        );
+                    }
+                    existingRow.tacke = coordsStr;
+                    updatedCoordsCount++;
+                } else {
+                    skippedCount++;
+                }
                 continue;
             }
 
@@ -89,8 +110,6 @@ async function main() {
             const v0 = normalizeTimestamp(item.od, false);
             const v1 = normalizeTimestamp(item.do || item.od, true);
             const broj = Number.isFinite(item.broj) && item.broj > 0 ? Math.round(item.broj) : 1;
-            const coords = [item.lng, item.lat];
-            const bbox = computeBboxFromCoords(coords);
             const izvor = item.izvor ? String(item.izvor).slice(0, 255) : null;
 
             if (!dryRun) {
@@ -107,14 +126,14 @@ async function main() {
                     [
                         vrsta, podvrsta, razred, item.tp || '1', item.tv || '1', v0, v1,
                         opisNorm, izvor, userId,
-                        JSON.stringify(coords),
+                        coordsStr,
                         bbox.min_lat, bbox.max_lat, bbox.min_lng, bbox.max_lng,
                         broj
                     ]
                 );
             }
 
-            existingOpisSet.add(opisNorm.toLowerCase());
+            existingByOpis.set(opisNorm.toLowerCase(), { id: null, opis: opisNorm, tacke: coordsStr });
             insertedCount++;
             totalBroj += broj;
         }
@@ -127,6 +146,7 @@ async function main() {
         }
         console.log(`  Total prepared: ${items.length}`);
         console.log(`  Inserted:       ${insertedCount}`);
+        console.log(`  Updated coords: ${updatedCoordsCount}`);
         console.log(`  Skipped (dups): ${skippedCount}`);
         console.log(`  SUM(broj):      ${totalBroj.toLocaleString('sr-RS')}`);
     } catch (err) {
