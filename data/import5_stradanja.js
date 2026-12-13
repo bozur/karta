@@ -35,7 +35,19 @@ const PARTS = [
     require('./stradanja_deo24_ratovi_1991_2004_9'),
     require('./stradanja_deo25_ndh_sela_i_crkve_10'),
     require('./stradanja_deo26_srbija_balkan_ww1_ww2_10'),
-    require('./stradanja_deo27_ratovi_1991_2004_11')
+    require('./stradanja_deo27_ratovi_1991_2004_11'),
+    require('./stradanja_deo28_ndh_crkve_i_sela_12'),
+    require('./stradanja_deo29_srbija_balkan_istorijski_12'),
+    require('./stradanja_deo30_ratovi_1991_2004_13'),
+    require('./stradanja_deo31_makarsko_zaledje_dalmacija'),
+    require('./stradanja_deo32_albanija'),
+    require('./stradanja_deo33_vojna_stradanja'),
+    require('./stradanja_deo34_vojna_stradanja_2'),
+    require('./stradanja_deo35_civilna_stratista_balkan'),
+    require('./stradanja_deo36_raska_cg_primorje'),
+    require('./stradanja_deo37_ratovi_1991_1995_vojna'),
+    require('./stradanja_deo38_pojedinacne_zrtve'),
+    require('./stradanja_deo39_regionalna_dopuna')
 ];
 
 function normalizeTimestamp(raw, isEnd) {
