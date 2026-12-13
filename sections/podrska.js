@@ -1535,7 +1535,7 @@ function pripremiDrustveneMreze() {
 
     var btnJavniLink = document.getElementById('podrska_btn_javni_link');
     if (btnJavniLink) {
-        btnJavniLink.onclick = function () {
+        btnJavniLink.onclick = async function () {
             var temaId = String(window.lastSelectedTeme || '').trim();
             if (!temaId || temaId === '0') {
                 postaviMrezeStatus('Прво изаберите тему и покрените претрагу на карти.', true);
@@ -1562,21 +1562,43 @@ function pripremiDrustveneMreze() {
                 ids: ids
             };
 
+            var naslovZaSliku = dohvatiNazivAktivneTeme() || 'КАРТА.СРБ';
             if (jeKorisnikUrednik()) {
                 var nEl = document.getElementById('podrska_javni_naslov');
                 var oEl = document.getElementById('podrska_javni_opis');
                 var sEl = document.getElementById('podrska_javni_slug');
                 var pEl = document.getElementById('podrska_javni_pun_opis');
-                if (nEl && nEl.value.trim()) payload.naslov = nEl.value.trim();
+                if (nEl && nEl.value.trim()) {
+                    payload.naslov = nEl.value.trim();
+                    naslovZaSliku = payload.naslov;
+                }
                 if (oEl && oEl.value.trim()) payload.opis = oEl.value.trim();
                 if (sEl && sEl.value.trim()) payload.slug = sEl.value.trim();
                 if (pEl) payload.punOpis = Boolean(pEl.checked);
             } else if (natpisInput && natpisInput.value.trim()) {
                 payload.filterHint = natpisInput.value.trim();
+                naslovZaSliku = payload.filterHint;
             }
 
             btnJavniLink.disabled = true;
-            postaviMrezeStatus('Креирање јавне везе...', false);
+            postaviMrezeStatus('Припремам слику прегледа и јавну везу...', false);
+
+            // Automatically capture 1200x630 JPEG preview of the current map for Viber/FB/Telegram Open Graph
+            try {
+                if (typeof snimiKartuKaoCanvas === 'function' && typeof nacrtajFrejmZaMreze === 'function') {
+                    var snap = await snimiKartuKaoCanvas();
+                    var ogCanvas = document.createElement('canvas');
+                    ogCanvas.width = 1200;
+                    ogCanvas.height = 630;
+                    nacrtajFrejmZaMreze(ogCanvas, snap, naslovZaSliku, 1, 1);
+                    var jpegDataUrl = ogCanvas.toDataURL('image/jpeg', 0.78);
+                    if (jpegDataUrl && jpegDataUrl.indexOf('data:image/jpeg;base64,') === 0 && jpegDataUrl.length <= 620000) {
+                        payload.ogImageBase64 = jpegDataUrl;
+                    }
+                }
+            } catch (imgErr) {
+                console.warn('OG slika nije snimljena (koristi se podrazumevana):', imgErr);
+            }
 
             fetch('/api/share-set', {
                 method: 'POST',

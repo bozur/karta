@@ -67,10 +67,13 @@ const publicPreviewLimiter = rateLimit({
 });
 
 const PUBLIC_PREVIEW_CACHE_TTL_MS = 10 * 60 * 1000; // 10 minutes
+const PUBLIC_OG_IMAGE_CACHE_TTL_MS = 30 * 60 * 1000; // 30 minutes
 const PUBLIC_POINT_CACHE_MAX = 500;
 const PUBLIC_SET_CACHE_MAX = 200;
+const PUBLIC_OG_IMAGE_CACHE_MAX = 150;
 const publicPointCache = new Map();
 const publicSetCache = new Map();
+const publicOgImageCache = new Map();
 
 // Search safety limits & lightweight in-memory caches
 const SEARCH_DIRECT_LIMIT = 1500;
@@ -572,7 +575,7 @@ app.use((req, res, next) => {
     next();
 });
 
-app.use(express.json());
+app.use(express.json({ limit: '1mb' }));
 app.use(express.urlencoded({ extended: true }));
 
 // Session configuration
@@ -7958,6 +7961,7 @@ async function ensureJavniPrikaziSchema() {
         `);
         await pool.query(`CREATE INDEX IF NOT EXISTS idx_javni_prikazi_slug ON javni_prikazi (slug)`);
         await pool.query(`CREATE INDEX IF NOT EXISTS idx_javni_prikazi_kreirao ON javni_prikazi (kreirao_id, kreiran)`);
+        await pool.query(`ALTER TABLE javni_prikazi ADD COLUMN IF NOT EXISTS og_image TEXT`);
         await pool.query(`ALTER TABLE javni_prikazi ADD COLUMN IF NOT EXISTS pregleda INTEGER DEFAULT 0`);
         await pool.query(`ALTER TABLE javni_prikazi ADD COLUMN IF NOT EXISTS poslednji_pregled TIMESTAMP WITH TIME ZONE`);
     } catch (err) {
@@ -8218,6 +8222,7 @@ async function loadPublicSetData(slug) {
         .query(`
             SELECT jp.id, jp.slug, jp.naslov, jp.opis, jp.tema_id, jp.pun_opis, jp.snapshot_json,
                    jp.broj_stavki, jp.is_curated, jp.kreiran,
+                   (jp.og_image IS NOT NULL AND jp.og_image <> '') AS has_og_image,
                    t.naziv AS tema_naziv, COALESCE(t.koristi_broj, FALSE) AS koristi_broj
             FROM javni_prikazi jp
             LEFT JOIN teme t ON jp.tema_id = t.id
@@ -8245,6 +8250,7 @@ async function loadPublicSetData(slug) {
         koristiBroj: Boolean(row.koristi_broj),
         punOpis: Boolean(row.pun_opis),
         isCurated: Boolean(row.is_curated),
+        hasOgImage: Boolean(row.has_og_image),
         brojStavki: Number(row.broj_stavki) || (Array.isArray(snapshot.features) ? snapshot.features.length : 0),
         options: snapshot.options || { razred: [], vrsta: [], podvrsta: [] },
         colors: snapshot.colors || { razred: [], vrsta: [], podvrsta: [] },
@@ -8436,6 +8442,15 @@ app.post('/api/share-set', async (req, res) => {
             features
         });
 
+        // Validate optional 1200x630 JPEG Open Graph preview image captured from the map canvas
+        let cleanOgImage = null;
+        if (typeof req.body.ogImageBase64 === 'string' && req.body.ogImageBase64.length > 0 && req.body.ogImageBase64.length <= 650000) {
+            const mImg = req.body.ogImageBase64.match(/^data:image\/jpeg;base64,([A-Za-z0-9+/=]+)$/);
+            if (mImg) {
+                cleanOgImage = mImg[1];
+            }
+        }
+
         // If editor reused an existing custom slug they own (or any slug as editor), update it; otherwise insert new
         const existingSlug = await pool.request()
             .input('slug', sql.NVarChar, slug)
@@ -8451,13 +8466,17 @@ app.post('/api/share-set', async (req, res) => {
                     .input('pun_opis', sql.Bit, punOpis)
                     .input('snapshot_json', sql.NVarChar, snapshotJson)
                     .input('broj_stavki', sql.Int, features.length)
+                    .input('og_image', sql.NVarChar, cleanOgImage)
                     .query(`
                         UPDATE javni_prikazi
                         SET naslov = @naslov, opis = @opis, tema_id = @tema_id, pun_opis = @pun_opis,
-                            snapshot_json = @snapshot_json, broj_stavki = @broj_stavki, aktivan = TRUE, azuriran = NOW()
+                            snapshot_json = @snapshot_json, broj_stavki = @broj_stavki,
+                            og_image = COALESCE(@og_image, og_image),
+                            aktivan = TRUE, azuriran = NOW()
                         WHERE slug = @slug
                     `);
                 publicSetCache.delete(slug);
+                publicOgImageCache.delete('s:' + slug);
             } else {
                 slug = slug.slice(0, 50) + '-' + crypto.randomBytes(2).toString('hex');
                 await pool.request()
@@ -8470,9 +8489,10 @@ app.post('/api/share-set', async (req, res) => {
                     .input('broj_stavki', sql.Int, features.length)
                     .input('kreirao_id', sql.Int, userId)
                     .input('is_curated', sql.Bit, isEditor)
+                    .input('og_image', sql.NVarChar, cleanOgImage)
                     .query(`
-                        INSERT INTO javni_prikazi (slug, naslov, opis, tema_id, pun_opis, aktivan, snapshot_json, broj_stavki, kreirao_id, is_curated)
-                        VALUES (@slug, @naslov, @opis, @tema_id, @pun_opis, TRUE, @snapshot_json, @broj_stavki, @kreirao_id, @is_curated)
+                        INSERT INTO javni_prikazi (slug, naslov, opis, tema_id, pun_opis, aktivan, snapshot_json, broj_stavki, kreirao_id, is_curated, og_image)
+                        VALUES (@slug, @naslov, @opis, @tema_id, @pun_opis, TRUE, @snapshot_json, @broj_stavki, @kreirao_id, @is_curated, @og_image)
                     `);
             }
         } else {
@@ -8486,9 +8506,10 @@ app.post('/api/share-set', async (req, res) => {
                 .input('broj_stavki', sql.Int, features.length)
                 .input('kreirao_id', sql.Int, userId)
                 .input('is_curated', sql.Bit, isEditor)
+                .input('og_image', sql.NVarChar, cleanOgImage)
                 .query(`
-                    INSERT INTO javni_prikazi (slug, naslov, opis, tema_id, pun_opis, aktivan, snapshot_json, broj_stavki, kreirao_id, is_curated)
-                    VALUES (@slug, @naslov, @opis, @tema_id, @pun_opis, TRUE, @snapshot_json, @broj_stavki, @kreirao_id, @is_curated)
+                    INSERT INTO javni_prikazi (slug, naslov, opis, tema_id, pun_opis, aktivan, snapshot_json, broj_stavki, kreirao_id, is_curated, og_image)
+                    VALUES (@slug, @naslov, @opis, @tema_id, @pun_opis, TRUE, @snapshot_json, @broj_stavki, @kreirao_id, @is_curated, @og_image)
                 `);
         }
 
@@ -8546,7 +8567,9 @@ app.delete('/api/urednik/javni-prikazi/:id', async (req, res) => {
             .input('id', sql.Int, id)
             .query('DELETE FROM javni_prikazi WHERE id = @id RETURNING slug');
         if (delRes.recordset.length > 0 && delRes.recordset[0].slug) {
-            publicSetCache.delete(String(delRes.recordset[0].slug).toLowerCase());
+            const delSlug = String(delRes.recordset[0].slug).toLowerCase();
+            publicSetCache.delete(delSlug);
+            publicOgImageCache.delete('s:' + delSlug);
         }
         res.json({ success: true });
     } catch (err) {
@@ -8599,6 +8622,108 @@ app.get('/api/public/set/:slug', publicPreviewLimiter, async (req, res) => {
     }
 });
 
+function extractGeometryCenter(geometry) {
+    if (!geometry || !geometry.coordinates) return null;
+    const coords = geometry.coordinates;
+    if (geometry.type === 'Point' && typeof coords[0] === 'number' && typeof coords[1] === 'number') {
+        return [coords[0], coords[1]];
+    }
+    const bbox = computeBboxFromCoords(coords);
+    if (bbox && Number.isFinite(bbox.min_lng) && Number.isFinite(bbox.max_lng) && Number.isFinite(bbox.min_lat) && Number.isFinite(bbox.max_lat)) {
+        return [(bbox.min_lng + bbox.max_lng) / 2, (bbox.min_lat + bbox.max_lat) / 2];
+    }
+    return null;
+}
+
+// Public API: Open Graph preview image for a shared set (/s/:slug)
+app.get('/api/public/og-image/s/:slug.jpg', publicPreviewLimiter, async (req, res) => {
+    const slug = String(req.params.slug || '').trim().toLowerCase();
+    const fallbackPath = path.join(__dirname, 'slike', 'og-preview.jpg');
+    if (!/^[a-z0-9-]{3,80}$/.test(slug)) {
+        return res.sendFile(fallbackPath);
+    }
+
+    const cacheKey = 's:' + slug;
+    const cached = publicOgImageCache.get(cacheKey);
+    if (cached && cached.expiresAt > Date.now()) {
+        res.setHeader('Content-Type', cached.contentType || 'image/jpeg');
+        res.setHeader('Cache-Control', 'public, max-age=86400');
+        return res.send(cached.buffer);
+    }
+
+    try {
+        const pool = await poolPromise;
+        const r = await pool.request()
+            .input('slug', sql.NVarChar, slug)
+            .query('SELECT og_image FROM javni_prikazi WHERE slug = @slug AND aktivan = TRUE LIMIT 1');
+        const b64 = r.recordset.length > 0 ? r.recordset[0].og_image : null;
+        if (!b64) {
+            return res.sendFile(fallbackPath);
+        }
+        const buf = Buffer.from(b64, 'base64');
+        publicOgImageCache.set(cacheKey, {
+            expiresAt: Date.now() + PUBLIC_OG_IMAGE_CACHE_TTL_MS,
+            contentType: 'image/jpeg',
+            buffer: buf
+        });
+        trimCacheMap(publicOgImageCache, PUBLIC_OG_IMAGE_CACHE_MAX);
+        res.setHeader('Content-Type', 'image/jpeg');
+        res.setHeader('Cache-Control', 'public, max-age=86400');
+        return res.send(buf);
+    } catch (err) {
+        console.error('Error serving set OG image:', err.message);
+        return res.sendFile(fallbackPath);
+    }
+});
+
+// Public API: Open Graph preview image for a single point (/p/:temaId/:itemId/:sig) via Mapbox Static Images
+app.get('/api/public/og-image/p/:temaId/:itemId/:sig.jpg', publicPreviewLimiter, async (req, res) => {
+    const { temaId, itemId, sig } = req.params;
+    const fallbackPath = path.join(__dirname, 'slike', 'og-preview.jpg');
+    if (!/^\d+$/.test(temaId) || !/^\d+$/.test(itemId) || !verifyPublicPoint(temaId, itemId, sig)) {
+        return res.sendFile(fallbackPath);
+    }
+
+    const token = process.env.MAPBOX_TOKEN_DEFAULT;
+    if (!token) {
+        return res.sendFile(fallbackPath);
+    }
+
+    const cacheKey = `p:${temaId}:${itemId}`;
+    const cached = publicOgImageCache.get(cacheKey);
+    if (cached && cached.expiresAt > Date.now()) {
+        res.setHeader('Content-Type', cached.contentType || 'image/png');
+        res.setHeader('Cache-Control', 'public, max-age=86400');
+        return res.send(cached.buffer);
+    }
+
+    try {
+        const data = await loadPublicPointData(temaId, itemId);
+        const center = data ? extractGeometryCenter(data.geometry) : null;
+        if (!center) {
+            return res.sendFile(fallbackPath);
+        }
+        const lng = Number(center[0]).toFixed(5);
+        const lat = Number(center[1]).toFixed(5);
+        const staticUrl = `https://api.mapbox.com/styles/v1/mapbox/streets-v12/static/pin-l+f5a615(${lng},${lat})/${lng},${lat},10,0/1200x630?access_token=${encodeURIComponent(token)}`;
+        const resp = await axios.get(staticUrl, { responseType: 'arraybuffer', timeout: 6000 });
+        const buf = Buffer.from(resp.data);
+        const contentType = resp.headers['content-type'] || 'image/png';
+        publicOgImageCache.set(cacheKey, {
+            expiresAt: Date.now() + PUBLIC_OG_IMAGE_CACHE_TTL_MS,
+            contentType,
+            buffer: buf
+        });
+        trimCacheMap(publicOgImageCache, PUBLIC_OG_IMAGE_CACHE_MAX);
+        res.setHeader('Content-Type', contentType);
+        res.setHeader('Cache-Control', 'public, max-age=86400');
+        return res.send(buf);
+    } catch (err) {
+        console.error('Error serving point OG image:', err.message);
+        return res.sendFile(fallbackPath);
+    }
+});
+
 // Public HTML route: single point with dynamic OG tags
 app.get('/p/:temaId/:itemId/:sig', publicPreviewLimiter, async (req, res) => {
     const { temaId, itemId, sig } = req.params;
@@ -8616,10 +8741,14 @@ app.get('/p/:temaId/:itemId/:sig', publicPreviewLimiter, async (req, res) => {
         const ogDesc = plainOpis
             ? (plainOpis.length > 165 ? plainOpis.slice(0, 165).trim() + '…' : plainOpis)
             : `${data.temaNaziv} — погледај локацију на интерактивној историјској карти КАРТА.СРБ.`;
+        const ogImage = process.env.MAPBOX_TOKEN_DEFAULT
+            ? `https://www.xn--80aa2azak.xn--90a3ac/api/public/og-image/p/${temaId}/${itemId}/${sig}.jpg`
+            : undefined;
         const html = renderPregledHtml({
             title: ogTitle,
             description: ogDesc,
-            url: `https://www.xn--80aa2azak.xn--90a3ac/p/${temaId}/${itemId}/${sig}`
+            url: `https://www.xn--80aa2azak.xn--90a3ac/p/${temaId}/${itemId}/${sig}`,
+            image: ogImage
         });
         res.setHeader('Content-Type', 'text/html; charset=utf-8');
         res.send(html);
@@ -8640,15 +8769,21 @@ app.get('/s/:slug', publicPreviewLimiter, async (req, res) => {
         if (!data) {
             return res.redirect('/');
         }
-        const ogTitle = `${data.naslov} (${data.brojStavki}) | КАРТА.СРБ`;
+        const countSuffix = ` (${data.brojStavki})`;
+        const cleanTitle = String(data.naslov || data.temaNaziv || 'КАРТА.СРБ').trim();
+        const ogTitle = (cleanTitle.endsWith(countSuffix) ? cleanTitle : `${cleanTitle}${countSuffix}`) + ' | КАРТА.СРБ';
         const plainOpis = String(data.opis || '').replace(/\s+/g, ' ').trim();
         const ogDesc = plainOpis
             ? (plainOpis.length > 165 ? plainOpis.slice(0, 165).trim() + '…' : plainOpis)
             : `Интерактивни приказ ${data.brojStavki} локација из теме „${data.temaNaziv}“ на КАРТА.СРБ.`;
+        const ogImage = data.hasOgImage
+            ? `https://www.xn--80aa2azak.xn--90a3ac/api/public/og-image/s/${encodeURIComponent(slug)}.jpg`
+            : undefined;
         const html = renderPregledHtml({
             title: ogTitle,
             description: ogDesc,
-            url: `https://www.xn--80aa2azak.xn--90a3ac/s/${slug}`
+            url: `https://www.xn--80aa2azak.xn--90a3ac/s/${slug}`,
+            image: ogImage
         });
         res.setHeader('Content-Type', 'text/html; charset=utf-8');
         res.send(html);
