@@ -134,7 +134,7 @@ async function importSrbskeCrkve() {
         await transaction.begin();
 
         if (args.replace) {
-            await new sql.Request(transaction).query('DELETE FROM "table_16"');
+            await new sql.Request(transaction).query('TRUNCATE TABLE "table_16" RESTART IDENTITY');
         }
 
         const nowIso = new Date().toISOString();
