@@ -28,7 +28,11 @@ const PARTS = [
     require('./stradanja_deo17_ndh_detaljno_6'),
     require('./stradanja_deo18_srbija_vojvodina_cg_6'),
     require('./stradanja_deo19_osmanski_ww1_komunisti_7'),
-    require('./stradanja_deo20_ratovi_1991_2004_7')
+    require('./stradanja_deo20_ratovi_1991_2004_7'),
+    require('./stradanja_deo21_ndh_dubinski_8'),
+    require('./stradanja_deo22_srbija_istocna_zapadna_8'),
+    require('./stradanja_deo23_osmanski_balkan_ww1_9'),
+    require('./stradanja_deo24_ratovi_1991_2004_9')
 ];
 
 function normalizeTimestamp(raw, isEnd) {
