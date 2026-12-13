@@ -14,7 +14,9 @@ const { poolPromise, pool, computeBboxFromCoords } = require('../db');
 const EXISTING_UPDATES = [
     {
         id: 2,
-        opis: 'Јасеновац — Циглана (логор 3; централни логор за истребљење — укупно преко 700.000 жртава само по материјалним остацима у заједничким гробницама, не рачунајући пећи и оне које је однела Сава)'
+        opis: 'Јасеновац — Циглана (логор 3; централни логор за истребљење — укупно преко 700.000 жртава само по материјалним остацима у заједничким гробницама, не рачунајући пећи и оне које је однела Сава)',
+        broj: 700000,
+        izvor: 'Налаз Државне комисије антрополога СФРЈ (1964), проф. др Србољуб Живановић — истраживања масовних гробница у Јасеновцу и Доњој Градини; https://sr.wikipedia.org/wiki/Србољуб_Живановић'
     },
     {
         id: 4,
@@ -191,10 +193,12 @@ async function main() {
                     `UPDATE table_4
                      SET opis = $1,
                          vrijeme1 = COALESCE($2::timestamptz, vrijeme1),
-                         izmjenio = $3,
+                         izvor = COALESCE($3, izvor),
+                         broj = COALESCE($4, broj),
+                         izmjenio = $5,
                          izmjenio_vrijeme = NOW()
-                     WHERE id = $4`,
-                    [upd.opis, upd.vrijeme1 || null, userId, upd.id]
+                     WHERE id = $6`,
+                    [upd.opis, upd.vrijeme1 || null, upd.izvor || null, upd.broj || null, userId, upd.id]
                 );
             }
             updatedCount++;

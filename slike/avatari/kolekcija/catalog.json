@@ -58,6 +58,7 @@
     { "id": "kapa_subara_preklop", "naziv": "Шубара (преклопљена)", "kategorija": "kape", "opis": "Висока народна шубара са преклопљеним врхом", "url": "/slike/avatari/kolekcija/kapa_subara_preklop.webp" },
     { "id": "kapa_fes", "naziv": "Црвени фес", "kategorija": "kape", "opis": "Српски црвени фес са црном свиленом кићанком", "url": "/slike/avatari/kolekcija/kapa_fes.webp" },
     { "id": "kapa_kece", "naziv": "Бело кече", "kategorija": "kape", "opis": "Стара српска бела ваљана вунена капа", "url": "/slike/avatari/kolekcija/kapa_kece.webp" },
+    { "id": "kapa_crnogorska", "naziv": "Црногорска капа", "kategorija": "kape", "opis": "Црногорска и херцеговачка капа са златним везом и четири оцила", "url": "/slike/avatari/kolekcija/kapa_crnogorska.webp" },
     { "id": "kokarda_kralja_petra_1", "naziv": "Кокарда краља Петра I", "kategorija": "kokarde", "opis": "Историјска кокарда са краљевским монограмом П I", "url": "/slike/avatari/kolekcija/kokarda_kralja_petra_1.webp" },
     { "id": "kokarda_kralja_aleksandra_1", "naziv": "Кокарда краља Александра I", "kategorija": "kokarde", "opis": "Историјска кокарда са краљевским монограмом А I", "url": "/slike/avatari/kolekcija/kokarda_kralja_aleksandra_1.webp" },
     { "id": "kokarda_kralja_petra_2", "naziv": "Кокарда краља Петра II", "kategorija": "kokarde", "opis": "Историјска кокарда са краљевским монограмом П II", "url": "/slike/avatari/kolekcija/kokarda_kralja_petra_2.webp" },
@@ -70,6 +71,8 @@
     { "id": "kokarda_dinarska", "naziv": "Динарска дивизија", "kategorija": "kokarde", "opis": "Значка Динарске четничке дивизије", "url": "/slike/avatari/kolekcija/kokarda_dinarska.webp" },
     { "id": "kokarda_cetnici", "naziv": "Српски четници — Равна Гора", "kategorija": "kokarde", "opis": "Историјска четничка кокарда Равне Горе", "url": "/slike/avatari/kolekcija/kokarda_cetnici.webp" },
     { "id": "zastava_nemanjici", "naziv": "Застава Немањића", "kategorija": "zastave", "opis": "Средњовековна застава са црвеним двоглавим орлом", "url": "/slike/avatari/kolekcija/zastava_nemanjici.webp" },
+    { "id": "zastava_krstas", "naziv": "Крсташ-барјак", "kategorija": "zastave", "opis": "Историјски српски и црногорски ратни крсташ-барјак", "url": "/slike/avatari/kolekcija/zastava_krstas.webp" },
+    { "id": "zastava_kraljevina_srbija", "naziv": "Застава Краљевине Србије", "kategorija": "zastave", "opis": "Српска тробојка са крунисаним белим двоглавим орлом", "url": "/slike/avatari/kolekcija/zastava_kraljevina_srbija.webp" },
     { "id": "buzdovan", "naziv": "Буздован", "kategorija": "oruzje", "opis": "Епски шестоперац — средњовековни буздован", "url": "/slike/avatari/kolekcija/buzdovan.webp" },
     { "id": "stit_mac", "naziv": "Штит и мач", "kategorija": "oruzje", "opis": "Средњовековни српски штит и витешки мач", "url": "/slike/avatari/kolekcija/stit_mac.webp" },
     { "id": "sablja", "naziv": "Сабља", "kategorija": "oruzje", "opis": "Историјска парадна и ратничка сабља", "url": "/slike/avatari/kolekcija/sablja.webp" },
@@ -81,6 +84,9 @@
     { "id": "konj_zelenko", "naziv": "Зеленко", "kategorija": "zivotinje", "opis": "Епски сиво-јабучасти коњ који се пропиње", "url": "/slike/avatari/kolekcija/konj_zelenko.webp" },
     { "id": "ptica_soko", "naziv": "Сиви соко", "kategorija": "zivotinje", "opis": "Сиви соко из српских епских песама", "url": "/slike/avatari/kolekcija/ptica_soko.webp" },
     { "id": "ptica_orao", "naziv": "Сури орао", "kategorija": "zivotinje", "opis": "Планински сури орао раширених крила", "url": "/slike/avatari/kolekcija/ptica_orao.webp" },
-    { "id": "ptica_golub", "naziv": "Бели голуб", "kategorija": "zivotinje", "opis": "Бели голуб мира са маслиновом гранчицом", "url": "/slike/avatari/kolekcija/ptica_golub.webp" }
+    { "id": "ptica_golub", "naziv": "Бели голуб", "kategorija": "zivotinje", "opis": "Бели голуб мира са маслиновом гранчицом", "url": "/slike/avatari/kolekcija/ptica_golub.webp" },
+    { "id": "zivotinja_vuk", "naziv": "Вук", "kategorija": "zivotinje", "opis": "Сиви вук — древна тотемска животиња Срба", "url": "/slike/avatari/kolekcija/zivotinja_vuk.webp" },
+    { "id": "zivotinja_lav", "naziv": "Лав", "kategorija": "zivotinje", "opis": "Племенити лав из епских песама и српске хералдике", "url": "/slike/avatari/kolekcija/zivotinja_lav.webp" },
+    { "id": "zivotinja_medved", "naziv": "Мрки медвед", "kategorija": "zivotinje", "opis": "Планински мрки медвед — симбол снаге", "url": "/slike/avatari/kolekcija/zivotinja_medved.webp" }
   ]
 }
