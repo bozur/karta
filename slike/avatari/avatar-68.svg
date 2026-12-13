@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <clipPath id="c"><circle cx="64" cy="64" r="64"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <circle cx="64" cy="64" r="64" fill="#FCF3CF"/>
+    <g fill="#834325"><ellipse cx="35" cy="78" rx="6" ry="8"/><ellipse cx="34" cy="91" rx="5.5" ry="7"/><ellipse cx="33" cy="102" rx="4.5" ry="6"/><ellipse cx="93" cy="78" rx="6" ry="8"/><ellipse cx="94" cy="91" rx="5.5" ry="7"/><ellipse cx="95" cy="102" rx="4.5" ry="6"/><rect x="30" y="96" width="8" height="3" rx="1.5" fill="#E74C3C"/><rect x="90" y="96" width="8" height="3" rx="1.5" fill="#E74C3C"/></g>
+    <!-- Shoulders & Shirt -->
+    <path d="M18 128 C20 103 38 94 64 94 C90 94 108 103 110 128 Z" fill="#C0392B"/>
+    <!-- Neck -->
+    <rect x="54" y="81" width="20" height="18" rx="6" fill="#F5CBA7"/>
+    <path d="M54 85 C58 91 70 91 74 85 L74 81 L54 81 Z" fill="#dab595"/>
+    <path d="M52 94 C56 101 72 101 76 94" stroke="#9d2f23" stroke-width="3" fill="none"/>
+    
+    <!-- Ears -->
+    <circle cx="37" cy="61" r="6" fill="#F5CBA7"/>
+    <circle cx="91" cy="61" r="6" fill="#F5CBA7"/>
+    
+    <!-- Head -->
+    <rect x="38" y="30" width="52" height="58" rx="26" fill="#F5CBA7"/>
+    <ellipse cx="46" cy="66" rx="5" ry="3" fill="#EC7063" opacity="0.28"/><ellipse cx="82" cy="66" rx="5" ry="3" fill="#EC7063" opacity="0.28"/>
+    
+    <!-- Eyes -->
+    <circle cx="52" cy="58" r="2.8" fill="#2C3E50"/>
+    <circle cx="76" cy="58" r="2.8" fill="#2C3E50"/>
+    <!-- Eyebrows -->
+    <path d="M46 50 Q52 47.5 57 50" stroke="#8d4828" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M71 50 Q76 47.5 82 50" stroke="#8d4828" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <!-- Nose -->
+    <path d="M64 59 L62.5 66 Q64 67.5 66 66" stroke="#dab595" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    
+    <!-- Smile -->
+    <path d="M56 73 Q64 79 72 73" stroke="#B03A2E" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    
+    <path d="M35 52 C35 28 48 21 64 21 C80 21 93 28 93 52 C87 38 75 34 64 35 C53 34 41 38 35 52 Z" fill="#A0522D"/><path d="M37 42 Q64 26 91 42" stroke="#F1C40F" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

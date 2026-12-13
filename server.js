@@ -8741,13 +8741,17 @@ app.get('/p/:temaId/:itemId/:sig', publicPreviewLimiter, async (req, res) => {
         const ogDesc = plainOpis
             ? (plainOpis.length > 165 ? plainOpis.slice(0, 165).trim() + '…' : plainOpis)
             : `${data.temaNaziv} — погледај локацију на интерактивној историјској карти КАРТА.СРБ.`;
+        const reqHost = req.get('host') || '';
+        const baseUrl = /^(localhost|127\.0\.0\.1)(:\d+)?$/i.test(reqHost)
+            ? `http://${reqHost}`
+            : 'https://www.xn--80aa2azak.xn--90a3ac';
         const ogImage = process.env.MAPBOX_TOKEN_DEFAULT
-            ? `https://www.xn--80aa2azak.xn--90a3ac/api/public/og-image/p/${temaId}/${itemId}/${sig}.jpg`
+            ? `${baseUrl}/api/public/og-image/p/${temaId}/${itemId}/${sig}.jpg`
             : undefined;
         const html = renderPregledHtml({
             title: ogTitle,
             description: ogDesc,
-            url: `https://www.xn--80aa2azak.xn--90a3ac/p/${temaId}/${itemId}/${sig}`,
+            url: `${baseUrl}/p/${temaId}/${itemId}/${sig}`,
             image: ogImage
         });
         res.setHeader('Content-Type', 'text/html; charset=utf-8');
@@ -8776,13 +8780,17 @@ app.get('/s/:slug', publicPreviewLimiter, async (req, res) => {
         const ogDesc = plainOpis
             ? (plainOpis.length > 165 ? plainOpis.slice(0, 165).trim() + '…' : plainOpis)
             : `Интерактивни приказ ${data.brojStavki} локација из теме „${data.temaNaziv}“ на КАРТА.СРБ.`;
+        const reqHost = req.get('host') || '';
+        const baseUrl = /^(localhost|127\.0\.0\.1)(:\d+)?$/i.test(reqHost)
+            ? `http://${reqHost}`
+            : 'https://www.xn--80aa2azak.xn--90a3ac';
         const ogImage = data.hasOgImage
-            ? `https://www.xn--80aa2azak.xn--90a3ac/api/public/og-image/s/${encodeURIComponent(slug)}.jpg`
+            ? `${baseUrl}/api/public/og-image/s/${encodeURIComponent(slug)}.jpg`
             : undefined;
         const html = renderPregledHtml({
             title: ogTitle,
             description: ogDesc,
-            url: `https://www.xn--80aa2azak.xn--90a3ac/s/${slug}`,
+            url: `${baseUrl}/s/${slug}`,
             image: ogImage
         });
         res.setHeader('Content-Type', 'text/html; charset=utf-8');

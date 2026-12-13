@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <clipPath id="c"><circle cx="64" cy="64" r="64"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <circle cx="64" cy="64" r="64" fill="#E8F8F5"/>
+    <path d="M88 34 C105 38 112 60 103 86 C96 79 92 66 90 52 Z" fill="#834325"/>
+    <!-- Shoulders & Shirt -->
+    <path d="M18 128 C20 103 38 94 64 94 C90 94 108 103 110 128 Z" fill="#E67E22"/>
+    <!-- Neck -->
+    <rect x="54" y="81" width="20" height="18" rx="6" fill="#FDEBD0"/>
+    <path d="M54 85 C58 91 70 91 74 85 L74 81 L54 81 Z" fill="#e1d1b9"/>
+    <path d="M52 94 C56 101 72 101 76 94" stroke="#bd671c" stroke-width="3" fill="none"/>
+    <path d="M44 92 Q64 105 84 92 L86 104 Q64 114 42 104 Z" fill="#E74C3C"/><rect x="68" y="102" width="11" height="22" rx="4" fill="#C0392B"/>
+    <!-- Ears -->
+    <circle cx="37" cy="61" r="6" fill="#FDEBD0"/>
+    <circle cx="91" cy="61" r="6" fill="#FDEBD0"/>
+    
+    <!-- Head -->
+    <rect x="38" y="30" width="52" height="58" rx="26" fill="#FDEBD0"/>
+    
+    <g fill="#A0522D" opacity="0.45"><circle cx="46" cy="64" r="1"/><circle cx="50" cy="66" r="1"/><circle cx="48" cy="68" r="0.9"/><circle cx="82" cy="64" r="1"/><circle cx="78" cy="66" r="1"/><circle cx="80" cy="68" r="0.9"/></g>
+    <!-- Eyes -->
+    <circle cx="52" cy="58" r="2.8" fill="#2C3E50"/>
+    <circle cx="76" cy="58" r="2.8" fill="#2C3E50"/>
+    <!-- Eyebrows -->
+    <path d="M46 50 Q52 47.5 57 50" stroke="#8d4828" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M71 50 Q76 47.5 82 50" stroke="#8d4828" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <!-- Nose -->
+    <path d="M64 59 L62.5 66 Q64 67.5 66 66" stroke="#e1d1b9" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    
+    <!-- Smile -->
+    <path d="M56 73 Q64 79 72 73" stroke="#B03A2E" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    
+    <path d="M35 52 C35 28 48 21 64 21 C80 21 93 28 93 52 C87 38 75 34 64 35 C53 34 41 38 35 52 Z" fill="#A0522D"/>
+  </g>
+</svg>
