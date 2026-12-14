@@ -552,6 +552,22 @@ function initPodrskaSection() {
             $('.nav-item.izbor[title2="korisnik"]').trigger('click');
         };
     }
+
+    var saradniciLink = document.getElementById('podrska_otvori_saradnike_link');
+    if (saradniciLink) {
+        saradniciLink.onclick = function () {
+            window.openOpsteSectionTarget = 'opste_izbor_sadrzaj';
+            $('.nav-item.izbor[title2="opste"]').trigger('click');
+        };
+    }
+
+    var izborPodrskeLink = document.getElementById('podrska_otvori_izbor_podrske_link');
+    if (izborPodrskeLink) {
+        izborPodrskeLink.onclick = function () {
+            window.openOpsteSectionTarget = 'opste_podrska_sadrzaj';
+            $('.nav-item.izbor[title2="opste"]').trigger('click');
+        };
+    }
 }
 
 // ============================================

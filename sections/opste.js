@@ -6,6 +6,16 @@ $(document).ready(function () {
     ucitajNovosti();
     ucitajStatistiku();
     ucitajIzborPodrske();
+
+    if (window.openOpsteSectionTarget) {
+        const targetId = window.openOpsteSectionTarget;
+        window.openOpsteSectionTarget = null;
+        const $target = $('#' + targetId);
+        if ($target.length) {
+            $('#opste_accordion .collapse.show').removeClass('show');
+            $target.addClass('show');
+        }
+    }
 });
 
 async function ucitajNovosti() {
@@ -175,7 +185,7 @@ async function ucitajIzborPodrske() {
         {
             kljuc: 'prijatelj',
             naslov: 'Пријатељи карте',
-            opis: 'једнократна подршка',
+            opis: 'једнократна новчана подршка',
             ikona: 'bi-star-fill',
             bojaIkone: '#3b7a9e'
         }

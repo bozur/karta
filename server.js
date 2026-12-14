@@ -5404,7 +5404,7 @@ app.get('/api/opste/stats', async (req, res) => {
                 + COALESCE(cp.misljenja_poeni, 0)
             ) > 0
             ORDER BY points DESC, k.id ASC
-            LIMIT 5
+            LIMIT 10
         `);
 
         const payload = {
@@ -8532,7 +8532,7 @@ app.post('/api/share-set', async (req, res) => {
 
 // Editor management of public share sets
 app.get('/api/urednik/javni-prikazi', async (req, res) => {
-    const perms = await requireEditorAccess(req, res);
+    const perms = await requireUrednikAccess(req, res);
     if (!perms) return;
     try {
         const pool = await poolPromise;
@@ -8555,7 +8555,7 @@ app.get('/api/urednik/javni-prikazi', async (req, res) => {
 });
 
 app.delete('/api/urednik/javni-prikazi/:id', async (req, res) => {
-    const perms = await requireEditorAccess(req, res);
+    const perms = await requireUrednikAccess(req, res);
     if (!perms) return;
     const id = parseInt(req.params.id, 10);
     if (!Number.isInteger(id) || id <= 0) {

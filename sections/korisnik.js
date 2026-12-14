@@ -242,8 +242,8 @@ if (typeof window.presetAvatarsData === 'undefined') {
     window.presetAvatarsData = null;
 }
 
-const AVATAR_CATEGORY_ORDER = ['nosnje', 'vladari', 'ustanici', 'duhovnost', 'zanimanja', 'licnosti', 'kape', 'kokarde', 'zastave', 'oruzje', 'zivotinje'];
-const AVATAR_CATEGORY_LABELS = {
+var AVATAR_CATEGORY_ORDER = ['nosnje', 'vladari', 'ustanici', 'duhovnost', 'zanimanja', 'licnosti', 'kape', 'kokarde', 'zastave', 'oruzje', 'zivotinje'];
+var AVATAR_CATEGORY_LABELS = {
     sve: 'Све',
     nosnje: 'Ношње',
     vladari: 'Владари',
