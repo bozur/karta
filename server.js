@@ -8252,6 +8252,7 @@ async function loadPublicSetData(slug) {
         isCurated: Boolean(row.is_curated),
         hasOgImage: Boolean(row.has_og_image),
         brojStavki: Number(row.broj_stavki) || (Array.isArray(snapshot.features) ? snapshot.features.length : 0),
+        view: snapshot.view || null,
         options: snapshot.options || { razred: [], vrsta: [], podvrsta: [] },
         colors: snapshot.colors || { razred: [], vrsta: [], podvrsta: [] },
         features: Array.isArray(snapshot.features) ? snapshot.features : []
@@ -8436,7 +8437,19 @@ app.post('/api/share-set', async (req, res) => {
             });
         }
 
+        let cleanView = null;
+        if (req.body.view && typeof req.body.view === 'object') {
+            const vLat = Number(req.body.view.lat);
+            const vLng = Number(req.body.view.lng);
+            const vZoom = Number(req.body.view.zoom);
+            if (Number.isFinite(vLat) && Number.isFinite(vLng) && Number.isFinite(vZoom) &&
+                vLat >= -90 && vLat <= 90 && vLng >= -180 && vLng <= 180 && vZoom >= 1 && vZoom <= 20) {
+                cleanView = { lat: vLat, lng: vLng, zoom: Math.round(vZoom) };
+            }
+        }
+
         const snapshotJson = JSON.stringify({
+            view: cleanView,
             options: optData.options,
             colors: optData.colors,
             features

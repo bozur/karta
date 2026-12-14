@@ -303,9 +303,9 @@
             var layer = L.geoJSON(feat, {
                 style: function () {
                     return {
-                        color: data.boja || '#d9534f',
+                        color: data.boja || '#3388ff',
                         weight: 3,
-                        fillOpacity: 0.25
+                        fillOpacity: 0.22
                     };
                 },
                 pointToLayer: function (feature, latlng) {
@@ -453,11 +453,11 @@
                             return window.getBorderFeatureStyle(feature, data.temaId);
                         }
                         var p = feature.properties || {};
-                        var col = (colors.razred && colors.razred[p.r]) || (colors.vrsta && colors.vrsta[p.v]) || '#d9534f';
+                        var col = (colors.razred && colors.razred[p.r]) || (colors.vrsta && colors.vrsta[p.v]) || '#3388ff';
                         return {
                             color: col,
                             weight: 2.5,
-                            fillOpacity: 0.22
+                            fillOpacity: 0.2
                         };
                     },
                     onEachFeature: function (feature, layer) {
@@ -531,8 +531,17 @@
             }
         }
 
-        // Initial render of full set
-        renderFeatureSubset(features, true);
+        // Initial render of full set — preserve saved camera (center + zoom) if provided
+        var hasSavedView = Boolean(
+            data.view &&
+            Number.isFinite(Number(data.view.lat)) &&
+            Number.isFinite(Number(data.view.lng)) &&
+            Number.isFinite(Number(data.view.zoom))
+        );
+        renderFeatureSubset(features, !hasSavedView);
+        if (hasSavedView) {
+            map.setView([Number(data.view.lat), Number(data.view.lng)], Number(data.view.zoom));
+        }
 
         // --- Film / Timeline Playback (with optional ?autoplay=1) ---
         function parseHistTimestamp(rawVal) {

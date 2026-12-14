@@ -1563,19 +1563,62 @@ function pripremiDrustveneMreze() {
             } else if (Array.isArray(window.currentVisibleBorderFeatures) && window.currentVisibleBorderFeatures.length > 0) {
                 features = window.currentVisibleBorderFeatures;
             }
+
+            // Capture current map view (center + zoom) and optionally filter features to visible map area
+            var mapObj = (typeof karta !== 'undefined' && karta) ? karta : window.karta;
+            var savedView = null;
+            var samoVidljivoEl = document.getElementById('podrska_javni_samo_vidljivo');
+            var samoVidljivo = Boolean(samoVidljivoEl && samoVidljivoEl.checked);
+
+            function featureIntersectsBounds(feat, bnd) {
+                if (!feat || !feat.geometry || !feat.geometry.coordinates) return false;
+                var minLat = Infinity, maxLat = -Infinity, minLng = Infinity, maxLng = -Infinity;
+                function walk(node) {
+                    if (!Array.isArray(node) || node.length === 0) return;
+                    if (typeof node[0] === 'number' && typeof node[1] === 'number') {
+                        var lng = node[0], lat = node[1];
+                        if (lat < minLat) minLat = lat;
+                        if (lat > maxLat) maxLat = lat;
+                        if (lng < minLng) minLng = lng;
+                        if (lng > maxLng) maxLng = lng;
+                        return;
+                    }
+                    for (var k = 0; k < node.length; k++) walk(node[k]);
+                }
+                walk(feat.geometry.coordinates);
+                if (!Number.isFinite(minLat) || !Number.isFinite(minLng)) return false;
+                return maxLat >= bnd.getSouth() && minLat <= bnd.getNorth() && maxLng >= bnd.getWest() && minLng <= bnd.getEast();
+            }
+
+            if (mapObj && typeof mapObj.getCenter === 'function' && typeof mapObj.getZoom === 'function') {
+                var c = mapObj.getCenter();
+                savedView = {
+                    lat: Number(c.lat.toFixed(5)),
+                    lng: Number(c.lng.toFixed(5)),
+                    zoom: mapObj.getZoom()
+                };
+                if (samoVidljivo && typeof mapObj.getBounds === 'function') {
+                    var bnd = mapObj.getBounds();
+                    features = features.filter(function (f) { return featureIntersectsBounds(f, bnd); });
+                }
+            }
+
             var ids = [];
             for (var i = 0; i < features.length; i++) {
                 var fid = features[i] && features[i].properties && features[i].properties.id;
                 if (fid !== undefined && fid !== null) ids.push(fid);
             }
             if (ids.length === 0) {
-                postaviMrezeStatus('На карти тренутно нема приказаних ставки. Покрените претрагу у дијелу Теме.', true);
+                postaviMrezeStatus(samoVidljivo
+                    ? 'У тренутно видљивом дијелу карте нема ставки. Одзумирајте или искључите опцију „Само тренутно видљиви дио карте“.'
+                    : 'На карти тренутно нема приказаних ставки. Покрените претрагу у дијелу Теме.', true);
                 return;
             }
 
             var payload = {
                 temaId: temaId,
-                ids: ids
+                ids: ids,
+                view: savedView
             };
 
             var naslovZaSliku = dohvatiNazivAktivneTeme() || 'КАРТА.СРБ';
