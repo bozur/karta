@@ -2,7 +2,7 @@
 
 This document describes all features and behaviors of the "uputstvo" (instructions) tab for displaying user guide and help content.
 
-**Last Updated:** 2025-12-31  
+**Last Updated:** 2026-12-15  
 **Files:** `sections/uputstvo.html`, `sections/uputstvo.js`
 
 ---
@@ -52,7 +52,8 @@ The content is organized into a Bootstrap accordion structure (`#uputstvo_accord
 8.  **Контакт** (Contact)
 
 ### Initial State
-- **Introduction:** visible at the top.
+- **Introduction & Legal Links:** Visible at the top — introductory paragraph (`#p0`) followed directly by links to **Услови коришћења** (`uslovi.html`) and **Приватност** (`privatnost.html`), opening in a new tab (`target="_blank" rel="noopener noreferrer"`) so logged-in users can read them without logging out or losing their current map view.
+- **PWA Install Panel (`#uputstvo_pwa_install_panel`):** Shown conditionally below the legal links when PWA installation guidance is applicable.
 - **Sections:** All collapsed by default. Clicking a header expands that section and collapses others (accordion behavior).
 
 ---

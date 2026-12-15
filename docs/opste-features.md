@@ -2,8 +2,8 @@
 
 This document describes all features and behaviors of the "opste" (general) tab for displaying news, statistics, and user rankings.
 
-**Last Updated:** 2025-12-31  
-**Files:** `sections/opste.html`, `sections/opste.js`
+**Last Updated:** 2026-12-15  
+**Files:** `sections/opste.html`, `sections/opste.js`, `server.js`
 
 ---
 
@@ -155,59 +155,57 @@ Display overall platform statistics.
 ## 4. Избор сарадника (Top Contributors) Section
 
 ### Purpose
-Display top 5 contributors based on point calculation.
+Display top 10 contributors based on point calculation, along with the scoring rules and avatar unlock thresholds.
 
 ### Structure
 
 **Toggle Element:** `#opste_izbor`  
 **Content Container:** `#opste_izbor_sadrzaj`  
 **List Container:** `#opste_izbor_lista`  
-**Default State:** Collapsed
+**Default State:** Collapsed (can be opened directly via `window.openOpsteSectionTarget = 'opste_izbor_sadrzaj'`)
 
 ### Point Calculation Formula
 
 ```
-Total Points = (stavki × 10) + dogadjaja + zapisa
+Total Points = (stavki × 10) + (dogadjaja × 5) + (zapisa × 5) + comment_upvotes (max 5 per comment)
 ```
 
-**Where:**
-- `stavki` = Total records in table_1 through table_6 inserted by user
-- `dogadjaja` = Total records in dogadjaji inserted by user
-- `zapisa` = Total records in zapisi inserted by user
-
-### Display Format
-
-**Format:** `{rank}. {points} {username} (ставки: {stavki}, догађаја: {dogadjaja}, записа: {zapisa})`
-
-**Example:**
-```
-1. 4580 user123 (ставки: 456, догађаја: 12, записа: 8)
-2. 3210 contributor2 (ставки: 320, догађаја: 5, записа: 5)
-```
+### Avatar Collection Unlock Thresholds (by Contributor Points)
+- **150 бодова** — цела ризница аватара (Tier 1)
+- **500 бодова** — сребрни оквир око аватара (Tier 2)
+- **1.000 бодова** — златни оквир око аватара (Tier 3)
 
 ### Implementation
 
-**Data Source:** Included in `/api/opste/stats` response  
-**Limit:** Top 5 contributors  
-**Sorting:** By total points (descending)
+**Data Source:** Included in `/api/opste/stats` response (`LIMIT 10`, cached 3 minutes; each contributor row includes `slika_url` and computed `avatar_ring`)  
+**Sorting:** By total points (descending), then `k.id ASC`  
+**Avatar Display (`sections/opste.js`):** Each ranked contributor displays their chosen profile avatar with their active silver (`.avatar-silver-ring`) or gold (`.avatar-gold-ring`) ring. Users who have not selected an avatar display a neutral gray circular `bi-person-fill` placeholder rather than a default preset avatar.
 
 ---
 
 ## 5. Избор подршке (Support Selection) Section
 
 ### Purpose
-Display support/donation options (future feature).
+Display opt-in financial supporters grouped into three symbolic tiers without exposing monetary amounts.
 
 ### Structure
 
 **Toggle Element:** `#opste_podrska`  
 **Content Container:** `#opste_podrska_sadrzaj`  
-**Default State:** Collapsed
+**List Container:** `#opste_podrska_lista`  
+**Default State:** Collapsed (can be opened directly via `window.openOpsteSectionTarget = 'opste_podrska_sadrzaj'`)
 
-### Current Status
+### Tiers (Cool-to-Warm Progression, Bottom to Top)
+1. **Задужбинари** (`zaduzbinar`, warm burgundy `#b83b28`) — већа или дугорочна подршка
+2. **Добротвори** (`dobrotvor`, warm amber `#e08e00`) — стална месечна подршка
+3. **Пријатељи карте** (`prijatelj`, cool blue `#3b7a9e`) — једнократна новчана подршка
 
-**Implementation:** Placeholder  
-**Content:** "Нема података."
+### Implementation
+
+**Status:** **Fully Dynamic** (`ucitajIzborPodrske()` in `sections/opste.js`)  
+**API Endpoint:** `GET /api/opste/podrska` (public; returns only `id`, `ime`, `nivo`, `napomena`, `kreirano` from `podrska_dobrotvori`)  
+**Management:** Owner-only in `Уредник → уплате` via `POST /api/urednik/dobrotvori` and `DELETE /api/urednik/dobrotvori/:id`.  
+**Privacy:** Supporters are anonymous by default and listed only upon explicit opt-in (name, nickname, or organization). Empty tiers remain visible with an encouraging placeholder.
 
 ---
 
@@ -226,7 +224,8 @@ Provide guidelines for contributors on how to collaborate effectively.
 
 **Topics Covered:**
 - How to coordinate work to avoid duplication
-- Specific theme suggestions (e.g., "страдање објеката СПЦ")
+- Specific theme suggestions (e.g., "страдање објеката СПЦ", "промјена назива", "логори за Србе", "записи, црквишта и света места")
+- **границе:** Users are asked to send reference historical maps via email or share links to online maps (including vassalage/status notes) for accurate import, noting that the theme is locked for regular users because precise border drawing is demanding
 - Source recommendations for different themes
 - Contact information for collaboration
 
@@ -457,4 +456,5 @@ CREATE TABLE statistika (
 |------|---------|-------------|
 | 2025-12-04 | Initial documentation created | AI Assistant |
 | 2025-12-31 | Major update: Replaced static content with dynamic API implementation, added contributor rankings with point calculation, added collaboration guidelines section, updated database schema to PostgreSQL | AI Assistant |
+| 2026-12-15 | Updated `избор сарадника` to top 10 with full points formula and avatar unlock thresholds (150/500/1000); documented dynamic 3-tier `избор подршке` (`podrska_dobrotvori`, `GET /api/opste/podrska`) and cross-tab deep-linking via `window.openOpsteSectionTarget` | AI Assistant |
 

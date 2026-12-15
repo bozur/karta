@@ -2,8 +2,8 @@
 
 This document describes the overall application architecture, authentication system, and main pages (index.html and karta.html).
 
-**Last Updated:** 2025-12-31  
-**Files:** `index.html`, `index.js`, `karta.html`, `karta.js`, `server.js`, `.env`, `render.yaml`
+**Last Updated:** 2026-12-15  
+**Files:** `index.html`, `index.js`, `karta.html`, `karta.js`, `pregled.html`, `js/pregled.js`, `server.js`, `.env`, `render.yaml`
 
 ---
 
@@ -71,6 +71,8 @@ karta/
 ├── index.js                # Landing page logic
 ├── karta.html              # Main application page
 ├── karta.js                # Main application logic
+├── pregled.html            # Public read-only preview page (/p/... and /s/...)
+├── js/pregled.js           # Public preview map, comments, and film playback logic
 ├── server.js               # Express server & API routes
 ├── .env                    # Environment variables (gitignored)
 ├── package.json            # Dependencies
@@ -520,12 +522,13 @@ All drawing tool tooltips and buttons are localized to Serbian Cyrillic via `L.d
 - **Edit mode:** "Измени слојеве", "Обриши слојеве", "Превуци ручице или показиваче ради измене"
 - **No layers:** "Нема слоја за измену", "Нема слоја за брисање"
 
-### Custom Marker
+### Custom Marker & Intro Border Overlay
 
 **Icon:** Skadar marker  
 **Path:** `/ikone/skadar.png`  
 **Location:** [42.046475, 19.494058]  
-**Popup:** "Скадар - престони град!"
+**Popup:** "Скадар - најдуже престони град Срба"  
+**Intro Polygon (`window.vardilPolygon`):** Unified outer contour of the Serbian Empire with vassal states under Emperor Stefan Dušan (1346–1355), styled in `#7B1FA2` and fading out smoothly after 5 seconds alongside the Skadar marker.
 
 ---
 
@@ -575,7 +578,7 @@ const pool = new Pool({
 5. **Rate limiters & anti-scraping:**
    - `apiLimiter` — 400 requests/hour per IP on `/api/search`, `/api/zapisi`, `/api/dogadjaji/search`, `/api/misljenja/search`, `/api/points`, `/api/comments`
    - `searchLimiter` — 60 searches/viewport refreshes per minute per IP on `/api/search`
-   - Universal bbox + server-side clustering in `/api/search`: queries matching > 1,500 items return aggregated grid clusters (`mode: 'clusters'`) instead of raw items until the user zooms into a viewport (`bbox`) containing ≤ 1,500 items (powered by `min_lat, max_lat, min_lng, max_lng` columns and partial indexes `idx_table_X_bbox_approved` across all `table_X` tables). Themes with `teme.koristi_broj = true` also use the universal `broj` column (`INTEGER NOT NULL DEFAULT 1`) for weighted cluster sums (`SUM(broj)`) and logarithmically scaled razred icons with count badges. Only authenticated owners/theme editors can enable `showAll` („све“), verified server-side.
+   - Universal bbox + server-side clustering in `/api/search`: queries matching > 1,500 items return aggregated grid clusters (`mode: 'clusters'`) instead of raw items until the user zooms into a viewport (`bbox`) containing ≤ 1,500 items (powered by `min_lat, max_lat, min_lng, max_lng` columns and partial indexes `idx_table_X_bbox_approved` across all `table_X` tables). Themes with `teme.koristi_broj = true` (Themes 4 „логори за Србе“, 5 „страдања Срба“, and 14 „србске битке“) also use the universal `broj` column (`INTEGER NOT NULL DEFAULT 1`) for weighted cluster sums (`SUM(broj)`), high-resolution `128×148` razred icons with logarithmic scaling, tiered halos/badges, magnitude-based `zIndexOffset`, and zoom-aware polygon helper markers (which hide automatically once the polygon reaches `≥ 36px` on screen). `db.js` automatically verifies Theme 4's extra `razred` options (`аустроугарски`, `маџарски`, `муслимански`) and `koristi_broj = true`, and modular dataset scripts (`data/build_logori.js`, `data/import4_logori.js`, `data/update4_broj_and_botn.js`) manage bulk imports into `table_4`. Only authenticated owners/theme editors can enable `showAll` („све“), verified server-side.
    - `uploadLimiter` — 5 uploads per day
    - `authLimiter` — brute-force protection on login/register endpoints
 
@@ -868,6 +871,11 @@ flatpickr(".flatpickr-datetime", {
 - **Plan:** Basic (256MB)
 - **Managed:** Yes (automatic backups)
 
+### Monitoring & Owner System Analytics
+
+- **External Uptime Check:** `GET /api/health` verifies Express server and PostgreSQL (`SELECT 1`), suitable for external uptime monitors (e.g., UptimeRobot / Better Stack) with a Cloudflare WAF Skip rule for `/api/health`.
+- **In-App Owner Analytics (`GET /api/urednik/system-analytics`):** Available in `Уредник → систем и аналитика` (owner-only, 60s cache, `?refresh=1` bypass). Reports Node RAM vs 512 MB, `uploads/` disk usage vs 15 GB, PostgreSQL size & top 6 tables, active connections/sessions/Push subscriptions, 7d/30d community activity, public share preview views (`javni_prikazi.pregleda`), and in-memory ring buffers for recent `5xx`/Resend errors (25) and slow API requests `> 1.5s` (15).
+
 ---
 
 ## Version History
@@ -879,4 +887,5 @@ flatpickr(".flatpickr-datetime", {
 | 2025-12-04 | Initial documentation created | AI Assistant |
 | 2025-12-04 | Added Serbian Cyrillic localization for drawing tools and zoom controls | AI Assistant |
 | 2025-12-31 | Major update: PostgreSQL migration, Render deployment, email system (Resend), comments system, Flatpickr integration, urednik tab, updated file structure | AI Assistant |
+| 2026-12-15 | Documented external `/api/health` uptime monitoring, owner-only `GET /api/urednik/system-analytics` dashboard, and public share view tracking (`javni_prikazi.pregleda`) | AI Assistant |
 

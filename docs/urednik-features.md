@@ -2,7 +2,7 @@
 
 This document describes all features and behaviors of the "urednik" (editor/admin) tab for managing content approval, user administration, and system maintenance.
 
-**Last Updated:** 2026-11-30  
+**Last Updated:** 2026-12-15  
 **Files:** `sections/urednik.html`, `sections/urednik.js`, `server.js`, `database/add_tema_prava_and_audit.sql`
 
 ---
@@ -140,26 +140,25 @@ Review and moderate user-reported opinions (comments with `downvote_count > 0`).
 
 ---
 
-## 6. Pretraga Korisnika (User Search)
+## 6. Корисници (User List, Search & Management)
 
 ### Purpose
-Search and manage user accounts.
+Browse, filter, sort, search, and manage user accounts (Owner only).
 
-### Search Form
+### Controls & Auto-Load
+- **Auto-Load on Expand:** Expanding `#urednik_pretraga_korisnika_podaci` automatically fetches the first page of users without requiring a search query.
+- **Search Input (`#user_search_input`) & Button (`#btn_user_search`):** Optional filter matching username (`korisnik`), email (`eposta`), first name (`ime`), or last name (`prezime`); empty input lists all users.
+- **Role Filter (`#user_filter_select`):** `all` (`Сви корисници`), `urednici` (`Уредници` — Owner or theme editors), `direktan` (`Директан унос` — global `moze_ucitati` or per-theme `direktan_unos`), `blokirani` (`Блокирани`).
+- **Sort (`#user_sort_select`):** `last_login` (`Последња пријава`), `newest` (`Најновији`), `most_active` (`Највише уноса` — sum of `brojac_stavki + brojac_dogadjaja + brojac_zapisa`), `logins` (`Највише пријава`), `name` (`По имену (А–Ш)`).
 
-**Input:** `#user_search_input` - Username or email  
-**Button:** `#btn_user_search`
-
-### Search Results
-
-**Table:** `#user_search_body`
-
-**Columns:**
-- ID
-- Корисник (username)
-- Е-пошта (email)
-
-**Click Behavior:** Opens user detail panel
+### Results & Pagination
+- **Summary (`#user_search_summary`):** Displays range and total count (`Приказано X–Y од N`).
+- **Table (`#user_search_body`):**
+  - `ID`
+  - `Корисник` (username, role/status badges, last login date, and contribution/login count)
+  - `Е-пошта` (email)
+- **Pagination (`#user_search_pagination`):** 25 users per page with `#btn_users_prev` / `#btn_users_next` controls.
+- **Click Behavior:** Opens `#user_detail_panel`; after saving edits, returning to the list (`#btn_back_to_user_search`) refreshes the current page so updated badges appear immediately.
 
 ### User Detail Panel
 
@@ -174,8 +173,8 @@ Search and manage user accounts.
 - Email (`u_detail_email`)
 
 **Access Statistics:**
-- Прва посјета (`u_detail_p0`) - First login
-- Задња посјета (`u_detail_p1`) - Last login
+- Прва посјета (`u_detail_p0`) - First login (`DD.MM.YYYY. HH:MM`)
+- Задња посјета (`u_detail_p1`) - Last login (`DD.MM.YYYY. HH:MM`)
 - Пријава (`u_detail_count`) - Login count
 
 **Activity Statistics:**
@@ -195,6 +194,9 @@ Search and manage user accounts.
 - Lists every theme with a 3-state selector: `обичан` (requires approval), `директан унос` (auto-approve), `уредник теме` (auto-approve + approve/edit/delete items in that theme).
 - Includes bulk-set links (`Све: обичан | директан | уредник`).
 
+**Support Tier Selector (`#u_detail_nivo_podrske`):**
+- Assigns `korisnik.nivo_podrske` (`""` none, `prijatelj` — Tier 1 Ризница, `dobrotvor` — Tier 2 silver ring, `zaduzbinar` — Tier 3 gold ring). Saving clears `opsteStatsCache` so updated rings appear immediately in `Опште → избор сарадника`.
+
 **Textarea:**
 - `u_detail_napomena` - Admin notes
 
@@ -202,9 +204,9 @@ Search and manage user accounts.
 
 ### API Endpoints
 
-**Search:** `GET /api/urednik/users/search?q=username` (returns role counts/badges)  
-**Get Details:** `GET /api/urednik/users/:id` (returns user stats, `tema_prava`, and all `teme`)  
-**Update:** `POST /api/urednik/users/update` (updates `moze_ucitati`, `blokiran`, `napomena`, `tema_prava`, and invalidates cache)
+**List / Search:** `GET /api/urednik/users/search?q=&filter=all|urednici|direktan|blokirani&sort=last_login|newest|most_active|logins|name&page=1&limit=25` (returns paginated `results` with role counts/badges, `pristup0`, `pristup1`, `brojac_pristupa`, `brojac_doprinosa`, plus `total`, `page`, `limit`, `totalPages`)  
+**Get Details:** `GET /api/urednik/users/:id` (returns user stats, `nivo_podrske`, `tema_prava`, and all `teme`)  
+**Update:** `POST /api/urednik/users/update` (updates `moze_ucitati`, `blokiran`, `nivo_podrske`, `napomena`, `tema_prava`, and invalidates `userPermissionsCache` + `opsteStatsCache`)
 
 ---
 
@@ -531,6 +533,36 @@ Manage the monthly technical cost threshold (RSD) and monthly collected donation
 
 ---
 
+## 12c. Sistem i Analitika (Owner-Only System Health & Community Analytics)
+
+### Purpose
+Provide the owner with a lightweight, in-app overview of server resources, database/disk limits (aligned with Render Starter 512 MB RAM and 15 GB persistent disk), 7/30-day community activity trends, public share preview views, and recent runtime errors without leaving the Urednik tab.
+
+### UI Elements (`sections/urednik.html`)
+- **Collapse section (owner-only):** `#urednik_sistem_analitika` (`систем и аналитика`) / `#urednik_sistem_analitika_podaci`
+- **Refresh controls:** `#sys_analytics_updated`, `#btn_sys_analytics_refresh` (`освежи`), `#sys_analytics_loading`, `#sys_analytics_error`
+- **1. Ресурси и сервер:**
+  - Node RAM progress bar (`#sys_ram_label`, `#sys_ram_bar` vs 512 MB; warning ≥ 70%, danger ≥ 85%)
+  - `uploads/` disk usage progress bar (`#sys_disk_label`, `#sys_disk_bar` vs 15 GB; warning ≥ 75%, danger ≥ 90%)
+  - Server uptime & Node version (`#sys_uptime_val`), PostgreSQL DB size & active/pool connections (`#sys_db_val`), active sessions (`#sys_sessions_val`), Push subscriptions (`#sys_push_val`), and top 6 largest DB tables (`#sys_top_tables`)
+- **2. Активност заједнице:**
+  - Total users, Google accounts, and active users in last 24h / 7d / 30d (`#sys_users_summary`)
+  - 7-day / 30-day table (`#sys_activity_tbody`): new users, new stavke (all themes), events, records, comments, and contact messages
+  - Top 5 most active themes in the last 30 days (`#sys_top_themes`)
+- **3. Јавни прикази (`/s/...`):**
+  - Total active shared sets and total views (`#sys_public_summary`) + top 6 most-viewed sets (`#sys_public_top_list`) with clickable links and view counts
+- **4. Последње грешке (од рестарта):**
+  - Badge (`#sys_errors_count`) and list (`#sys_errors_list`) of up to 25 recent `5xx` API responses and failed Resend email calls
+  - Slow API requests (`> 1.5s`, excluding backup downloads) shown in `#sys_slow_wrap` / `#sys_slow_list` (up to 15)
+
+### Behavior & API (`sections/urednik.js`, `server.js`)
+- `initSystemAnalytics()` binds `show.bs.collapse.sysAnalytics` to `loadSystemAnalytics(false)` and `#btn_sys_analytics_refresh` to `loadSystemAnalytics(true)`.
+- **API Endpoint:** `GET /api/urednik/system-analytics` (owner-only via `requireOwner`, 60-second in-memory cache bypassed with `?refresh=1`).
+- **In-memory ring buffers (`server.js`):** Middleware records `5xx` errors (`recentServerErrors`, max 25) and slow API requests (`recentSlowRequests`, max 15) since last restart; `sendEmail()` also pushes Resend failures into `recentServerErrors`.
+- **Public Share View Tracking (`javni_prikazi`):** `ensureJavniPrikaziSchema()` auto-adds `pregleda INTEGER DEFAULT 0` and `poslednji_pregled TIMESTAMP WITH TIME ZONE`. `trackPublicSetView(slug, req)` increments views on `GET /api/public/set/:slug` while filtering preview/crawler bots and throttling repeats per IP + slug for 5 minutes.
+
+---
+
 ## 13. Global Functions
 
 ### showAlert(container, message, type)
@@ -589,3 +621,4 @@ showAlert($('#novosti_alerts'), 'Success!', 'success');
 | 2025-12-31 | Initial documentation created | AI Assistant |
 | 2026-11-22 | Added Uplate (monthly donations & technical costs) admin section | AI Assistant |
 | 2026-11-25 | Added accordion behavior, live summary badges, user opinions count, Pretraga Događaja/Zapisa (search/edit/delete), renamed Prijavljena Mišljenja, and backup tracking (`bekap_log`) | AI Assistant |
+| 2026-12-15 | Added owner-only `систем и аналитика` dashboard (`GET /api/urednik/system-analytics`), in-memory error/slow-request ring buffers, and view counter (`pregleda`) on `javni_prikazi` | AI Assistant |

@@ -2,8 +2,8 @@
 
 This document describes all features and behaviors of the "teme" (themes) tab for searching, displaying, and managing map markers by theme categories.
 
-**Last Updated:** 2026-11-28  
-**Files:** `sections/teme.html`, `sections/teme.js`, `db.js`, `database/postgresql_schema.sql`
+**Last Updated:** 2026-12-15  
+**Files:** `sections/teme.html`, `sections/teme.js`, `js/borders.js`, `karta.js`, `db.js`, `server.js`, `database/postgresql_schema.sql`
 
 ---
 
@@ -37,6 +37,7 @@ The teme tab allows users to select a theme/category, then search for map marker
 | `tip` | NVARCHAR(20) | NOT NULL, CHECK IN ('razred', 'vrsta', 'podvrsta') | Option type |
 | `redosled` | INT | NOT NULL | Order/position in dropdown (0-based index) |
 | `vrednost` | NVARCHAR(100) | NOT NULL | The actual option value/text |
+| `boja` | VARCHAR(20) | NULL | Optional hex color per option (used by border theme `vrsta`; preserved on theme updates) |
 
 ### Table: `Table_{tema_id}`
 
@@ -135,7 +136,8 @@ The teme tab allows users to select a theme/category, then search for map marker
   - Located next to „скупи“ (`#gr_cluster_checkbox`) in the Teme tab.
   - Visible **only** to the owner (all themes) or an editor assigned to the selected theme; unchecked by default.
   - Strictly verified on the server (`perms.canModerateTema(tabela)`); unauthorized `showAll` requests are ignored.
-- **Icons & Magnitude (`koristi_broj`):** Uses `window.createIcon(r, tabela, broj)` to generate theme-specific markers (`ikone/{tema}/{razred}.png`). When a theme has `koristi_broj = true` (configured in Уредник → нова тема), items with `broj > 1` render with a logarithmically scaled razred icon, halo, and compact count badge, while both server-side and client-side clusters sum `broj` (`SUM(broj)`). Input forms („ново“ row + map popup) and point details display the `број` field only for themes with `koristi_broj = true`.
+- **Icons & Magnitude (`koristi_broj`):** Uses `window.createIcon(r, tabela, broj)` to generate theme-specific markers (`ikone/{tema}/{razred}.png`). Themes with `koristi_broj = true` (currently Themes **4** „логори за Србе“, **5** „страдања Срба“, and **14** „србске битке“, configurable in Уредник → нова тема) use high-resolution **`128×148`** icons so scaled markers stay sharp. Items with `broj > 1` render with a logarithmically scaled razred icon, tiered halo/badge, and magnitude-based `zIndexOffset` (so major sites sit above nearby smaller markers), while both server-side and client-side clusters sum `broj` (`SUM(broj)`). For Theme 4 (`логори за Србе`), `broj` stores the upper estimate of inmates with a steep curve (`30`–`1,000,000`), and `db.js` ensures the extra razred options `7: аустроугарски`, `8: маџарски`, and `9: муслимански` plus `koristi_broj = true`.
+- **Small Polygon Helper Marker:** When a `Polygon` / `MultiPolygon` (outside border theme `6`) is smaller than `36px` on screen, `onEachFeature` displays a centroid `helperMarker` using `window.createIcon(r, tabela, broj)` (including the `broj` badge and `zIndexOffset`) and automatically hides the marker once zoomed in enough to view the polygon clearly (`≥ 36px`). Input forms („ново“ row + map popup) and point details display the `број` field only for themes with `koristi_broj = true`.
 - **Events:** Automatically triggers `searchDogadjajiForTeme(od, do)` to find overlapping events.
 
 ---
@@ -197,8 +199,13 @@ The Teme tab automatically searches for and displays "Dogadjaji" (Events) that o
 
 ### UI
 - **Section:** Collapsible "Догађаји" section below the map/search tools. Results are loaded in the background after a search, and the section **remains collapsed** until the user manually expands it.
+- **Hide-on-Map Control:** Header includes a synchronized „сакриј са карте“ button (`#teme_clear_dogadjaji_btn`) that appears whenever event markers are shown on the map and calls `window.hideAllDogadjajiOnMap()` to remove them and close `#dogadjaj_layer`.
 - **Results:** Compact table matching the `Догађаји` tab layout — all cells top-aligned (`vertical-align: top`), minimal width (`width: 1%; white-space: nowrap;`) for the ID and Geo-icon columns, and full remaining width for the description.
-- **Interaction:** Clicking an event opens its detailed view (loading `dogadjaji.js` dynamically if needed).
+- **Interaction:** Clicking an event opens its detailed view and pans to its marker (loading `dogadjaji.js` dynamically if needed).
+- **Playback Integration (`прикажи као снимак`):**
+  - Includes an opt-in checkbox `прикажи и догађаје` (`#playback_show_dogadjaji_checkbox`), **unchecked by default**.
+  - When unchecked, playback renders only theme items without automatically opening `#dogadjaj_layer` or placing event markers.
+  - When checked, overlapping events are shown via `window.viewDogadjaj(id, { panTo: false })` (top-center detail layer + map marker without changing map centering). Unchecking mid-playback immediately closes the active event layer and removes its marker.
 
 ---
 
@@ -208,7 +215,34 @@ Displays full details when a search result marker key (anchored link) is clicked
 
 ---
 
-## 10. API Endpoints Summary
+## 10. Border Theme (`границе`, Theme ID 6)
+
+All specialized border behaviors are strictly isolated via `window.isBorderTheme(tabela)` in `js/borders.js` (currently `BORDER_THEME_IDS = ['6']`), leaving all point/event themes unchanged.
+
+### Semantic Structure (`teme_opcije` for Theme 6)
+- **`razred`** (polity level): `царевина`, `краљевина`, `кнежевина`, `деспотовина`, `војводство`, `бановина`, `република`, `област`.
+- **`vrsta`** (sovereign polity / color): `Србска`, `Римска`, `Турска`, `Бугарска`, `Угарска`, `Аустријска`, `Млетачка`, `Немачка`, `Руска`, `Француска`, `Грчка`, `Румунија`, `Остало` — each stores an optional hex color in `teme_opcije.boja` (returned by `GET /api/v2/theme-options/:id` under `colors`), with a deterministic Golden Angle HSL fallback for any newly added polity.
+- **`podvrsta`** (hierarchical status): `самостална`, `вазална` (colored by its suzerain's `vrsta`), `у саставу` (internal subdivision/province).
+
+### Cartographic Rendering & Interaction (`js/borders.js`)
+- **Stacked transparency (3–4 layers):** Low fill opacities (`0.20` sovereign, `0.11` vassal, `0.06–0.09` subdivision) keep underlying map geography legible.
+- **Unified solid outer outlines:** `renderBorderOuterOutlines()` merges touching polygons of the same `vrsta` using `turf.union` to draw one crisp solid outer border (`weight: 2.8`), while sovereign cores use `stroke: false` so internal boundaries with vassals (`dashArray: '6, 5'`) and subdivisions (`dashArray: '2, 4'` / `'4, 4'`) render cleanly without overlapping solid strokes.
+- **Z-order & hover:** `sortGeoJSONFeatures()` orders `самостална` bottom → `вазална` middle → `у саставу` top (and largest to smallest within each rank). Hovering a sovereign state highlights the entire realm (core + vassals of the same `vrsta`); hovering a vassal or subdivision highlights only that entity with its own tooltip and popup.
+- **Dynamic legend:** `updateBorderLegend()` displays a bottom-left legend showing the three border line styles and only the polities (`vrsta`) currently visible on screen (removed automatically on theme switch).
+
+### Editorial Lock & Overlap-Avoidance Drawing
+- **Locking (`zakljucano = TRUE`):** Regular users cannot submit border polygons (they submit reference maps via email or `Записи`), while the owner and editors assigned to the theme can still insert (`canCurrentUserShowAll` / `perms.canModerateTema`).
+- **„Избјегни преклапање“ (`#teme_avoid_overlap_checkbox`):** Visible only for border themes alongside `алат`. Uses `turf.difference` (`clipBorderOverlaps()`) against currently visible `самостална` and `вазална` borders (same time slice) both on `draw:created.teme` (with `minZoom = 4` instead of `13`) and on `draw:edited` save, rebuilding a clean `L.polygon` without duplicate closing points so Leaflet.Draw vertex editing stays fully functional.
+
+### Temporal Search, Clean Single-Year Preview & Playback
+- **Interval overlap search (`POST /api/search`):** For Theme 6, `od`/`do` uses `(vrijeme1 IS NULL OR vrijeme1 >= @od)` and `(vrijeme0 IS NULL OR vrijeme0 <= @do)` and includes `opis` in `properties.o`.
+- **No multi-century stacking:** After clicking `тражи` on Theme 6, `initBorderTimelinePreview()` renders a single clean point-in-time snapshot (`vrijeme0 <= t < vrijeme1`) and opens `#playback_info_layer` in paused mode with a timeline scrubber (`#playback_scrubber`), speed selector (`0.5s / 1s / 2s / 3s`), and `HistoricalDate` BC/AD support.
+- **Date clamping:** `clampBorderTimeRange()` clamps both `calculatePlaybackRange()` and the timeline scrubber to the user's searched `[od, do]` range so polities never disappear by scrubbing past the searched end date.
+- **GeoJSON Import Tools:** `data/import6_granice.js` imports GeoJSON `Polygon`/`MultiPolygon` sets into `table_6` (with `--dry-run` validation and automatic bbox calculation); `data/build_granice_1331_1355.js` builds topologically exact, Natural Earth 50m coastline-clipped borders via PostGIS.
+
+---
+
+## 11. API Endpoints Summary
 
 - **GET `/api/v2/themes`**: List of themes.
 - **GET `/api/v2/theme-options/:id`**: Options for a theme.

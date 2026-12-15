@@ -2,8 +2,8 @@
 
 This document describes all features and behaviors of the "korisnik" (user profile) tab for viewing and editing user information.
 
-**Last Updated:** 2025-12-31  
-**Files:** `sections/korisnik.html`, `sections/korisnik.js`
+**Last Updated:** 2026-12-15  
+**Files:** `sections/korisnik.html`, `sections/korisnik.js`, `css/custom.css`, `js/jquery-comments.js`, `server.js`, `slike/avatari/kolekcija/catalog.json`
 
 ---
 
@@ -31,6 +31,7 @@ The korisnik tab allows logged-in users to view their profile statistics and edi
 | `pristup1` | DATETIME2 | NULL | Last login timestamp |
 | `brojac_pristupa` | INT | DEFAULT 0 | Total login count |
 | `moze_ucitati` | BIT | DEFAULT 0 | Upload permission flag |
+| `nivo_podrske` | VARCHAR(30) | NULL | Support tier (`prijatelj`, `dobrotvor`, `zaduzbinar`), auto-added by `server.js` |
 
 ---
 
@@ -493,10 +494,35 @@ The korisnik tab allows logged-in users to view their profile statistics and edi
 
 ---
 
+### Avatar System — Ризница & Основни (`GET /api/avatars`)
+
+The profile edit form includes an always-expanded avatar picker (`#avatar_picker_collapse`) with two tabs plus custom image upload (max 100 KB):
+
+1. **Ризница (`#avatar_tab_kolekcija`)** — Special Serbian historical, regional, spiritual, insurgent, heraldic, and nature collection in **Style B — Књишки гваш (Warm Stylized Storybook Gouache)**:
+   - Stored in `slike/avatari/kolekcija/` as transparent `128×128 px` WebP files (~4–7 KB each; served with `maxAge: '7d'` and automatic `.png` → `.webp` fallback for legacy profile URLs) and indexed by `slike/avatari/kolekcija/catalog.json`.
+   - Currently **84 avatars** (target 100) organized into **11 dynamic category filter pills** (`AVATAR_CATEGORY_ORDER` in `sections/korisnik.js`): `Ношње`, `Владари`, `Устаници`, `Духовност`, `Занимања`, `Личности`, `Капе`, `Кокарде`, `Заставе`, `Оружје`, `Животиње`.
+2. **Основни (`#avatar_tab_osnovni`)** — **100 free vector SVG avatars** (`slike/avatari/avatar-01.svg` through `avatar-100.svg`), loaded and numerically sorted dynamically by `GET /api/avatars`.
+
+#### Unlock Tiers & Rings (`getUserAvatarEligibility()` in `server.js`)
+Unlocked via **either** contributor points **or** support tier (`korisnik.nivo_podrske`):
+- **Tier 0:** 100 basic SVGs + custom upload.
+- **Tier 1 (`unlockedTier = 1`):** Unlocks the entire **Ризница** (`≥ 150` points OR `prijatelj`).
+- **Tier 2 (`unlockedTier = 2`, `ringType = 'silver'`):** Silver ring + soft silver radial glow (`.avatar-silver-ring` in `css/custom.css`) around *any* chosen avatar (`≥ 500` points OR `dobrotvor`).
+- **Tier 3 (`unlockedTier = 3`, `ringType = 'gold'`):** Gold ring + soft gold radial glow (`.avatar-gold-ring` in `css/custom.css`) around *any* chosen avatar (`≥ 1000` points OR `zaduzbinar` OR site owner).
+
+#### Security, Consistency & Live Sync
+- **Backend lock enforcement:** `PUT /api/user/update` rejects locked Ризница URLs with `HTTP 403` and normalizes legacy `.png` collection URLs to `.webp`.
+- **Username uniqueness:** `POST /api/user/check-username` and `PUT /api/user/update` enforce trimmed, case-insensitive uniqueness (`LOWER(TRIM(korisnik)) = LOWER(@username)`).
+- **Live comment & profile sync:** Saving a profile updates `window.currentUserProfilePic` and `window.currentUserAvatarRing` immediately; `GET /api/comments` joins live `k.slika_url` and `avatar_ring` so all past and new comments reflect the user's current avatar and silver/gold ring (`js/jquery-comments.js`).
+- **Contributor progress display:** Profile header shows live contributor points (`#user-points-count`), active support tier (`#user-support-label`), locked-avatar progress bar (`#avatar_locked_info`), and quick links to `Подршка` and `Опште`.
+
+---
+
 ## Version History
 
 | Date | Changes | Modified By |
 |------|---------|-------------|
 | 2025-12-04 | Initial documentation created | AI Assistant |
 | 2025-12-31 | Added unique username enforcement, password visibility toggle, new counter fields (brojac_stavki, brojac_zapisa, brojac_dogadjaja, brojac_primjedbi), email preferences (obavjestenja), admin fields (blokiran, napomena), updated database schema to PostgreSQL | AI Assistant |
+| 2026-12-15 | Documented `nivo_podrske`, full avatar system (Ризница 84/100 transparent WebP avatars across 11 categories + 100 basic SVG avatars), 3-tier unlock & silver/gold rings, `403` lock enforcement, `.png`→`.webp` fallback, trimmed case-insensitive username uniqueness, and live comment avatar/ring sync | AI Assistant |
 

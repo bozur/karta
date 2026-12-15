@@ -253,28 +253,27 @@ User checks "алат"
 
 ### Marker Behavior
 
-#### Global Variable:
+#### Global Variables & Map Controls:
 ```javascript
-var currentDogadjajiMarker = null;
+window.currentDogadjajiMarker = null;
+window.dogadjajiClusterLayer = null;
+window.dogadjajiMarkersById = {};
+window.dogadjajiResultsById = {};
 ```
+- **Hide-on-Map Button (`#dogadjaji_clear_map_btn`):** Placed next to the „Догађаји“ title (and synchronized with `#teme_clear_dogadjaji_btn` on the „Теме“ tab via `window.updateDogadjajiClearButtons()`). Automatically shown whenever `dogadjajiClusterLayer` or `currentDogadjajiMarker` is active on the map. Clicking calls `window.hideAllDogadjajiOnMap()`, which removes both the cluster layer and any single event marker and closes `#dogadjaj_layer`.
 
-#### When Event Row Clicked:
-1. **Always remove previous marker first**
-   - If `currentDogadjajiMarker` exists → remove from map
-   - Set to `null`
+#### When Event Row Clicked (`focusDogadjajOnMap(id)`):
+1. **If `dogadjajiClusterLayer` is active on the map:**
+   - Uses `zoomToShowLayer(marker)` (or `karta.panTo`) and opens the marker popup.
 
-2. **If event has coordinates:**
-   - Parse WKT format: `POINT(lng lat)`
-   - Create calendar icon marker
-   - Add to map
-   - Bind popup with event description
-   - **Pan to marker location (NO zoom change)**
-   - Store in `currentDogadjajiMarker`
+2. **If `dogadjajiClusterLayer` was hidden/cleared and event has coordinates:**
+   - Removes any previous `currentDogadjajiMarker`
+   - Parses WKT format: `POINT(lng lat)`
+   - Creates a single calendar icon marker (`currentDogadjajiMarker`), adds it to map, binds popup, **pans to marker location**, opens popup, and re-enables the „сакриј са карте“ button.
 
 3. **If event has no coordinates:**
-   - Previous marker already removed
-   - No new marker added
-   - Map position unchanged
+   - Opens `#dogadjaj_layer` details directly via `openDogadjajDetails(id)`.
+   - Map position unchanged.
 
 ### Coordinate Format:
 - **Storage:** WKT format `POINT(longitude latitude)`
@@ -321,9 +320,10 @@ var currentDogadjajiMarker = null;
 ### Layer Behavior
 
 #### Opening:
-- Triggered by `viewDogadjaj(id)` function
+- Triggered by `viewDogadjaj(id, options)` function
 - Adds class `show` to `#dogadjaj_layer`
 - Fetches event details via API
+- Pans the map to the event marker by default (`options.panTo !== false`); passing `{ panTo: false }` (used during theme playback) displays the layer and marker without changing map centering
 
 #### Closing:
 - **Close Button:** `#dogadjaj_close`

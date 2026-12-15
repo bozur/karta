@@ -753,7 +753,36 @@ function focusDogadjajOnMap(id) {
         return;
     }
 
-    // Event has no coordinates (or markers layer not active): open details directly
+    // Cluster layer was hidden/cleared: if event has coordinates, show a single marker and center map on it
+    const cached = window.dogadjajiResultsById && window.dogadjajiResultsById[String(id)];
+    if (cached && cached.koordinate && String(cached.koordinate).trim() && typeof karta !== 'undefined') {
+        const coordMatch = String(cached.koordinate).match(/POINT\s*\(\s*([\d.-]+)\s+([\d.-]+)\s*\)/i);
+        if (coordMatch) {
+            const lng = parseFloat(coordMatch[1]);
+            const lat = parseFloat(coordMatch[2]);
+            if (!isNaN(lat) && !isNaN(lng)) {
+                if (window.currentDogadjajiMarker) {
+                    karta.removeLayer(window.currentDogadjajiMarker);
+                    window.currentDogadjajiMarker = null;
+                }
+                if (currentDogadjajiMarker) {
+                    karta.removeLayer(currentDogadjajiMarker);
+                    currentDogadjajiMarker = null;
+                }
+                const singleMarker = L.marker([lat, lng], { icon: createDogadjajCalendarIcon() })
+                    .addTo(karta)
+                    .bindPopup(buildDogadjajPopupHtml(cached));
+                currentDogadjajiMarker = singleMarker;
+                window.currentDogadjajiMarker = singleMarker;
+                karta.panTo([lat, lng]);
+                singleMarker.openPopup();
+                updateDogadjajiClearButtons();
+                return;
+            }
+        }
+    }
+
+    // Event has no coordinates: open details directly
     openDogadjajDetails(id);
 }
 
