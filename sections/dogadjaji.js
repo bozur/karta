@@ -6,6 +6,9 @@ $(document).ready(function () {
     console.log('Dogadjaji section loaded');
     initializeDogadjaji();
     initDogadjajLayer();
+    if (typeof window.updateDogadjajiClearButtons === 'function') {
+        window.updateDogadjajiClearButtons();
+    }
 });
 
 function initializeDogadjaji() {
@@ -618,15 +621,40 @@ function createDogadjajCalendarIcon() {
     });
 }
 
+function updateDogadjajiClearButtons() {
+    const hasMapEvents = Boolean(
+        (window.dogadjajiClusterLayer && typeof karta !== 'undefined' && karta.hasLayer(window.dogadjajiClusterLayer)) ||
+        (window.currentDogadjajiMarker && typeof karta !== 'undefined' && karta.hasLayer(window.currentDogadjajiMarker))
+    );
+    $('#dogadjaji_clear_map_btn, #teme_clear_dogadjaji_btn').toggle(hasMapEvents);
+}
+
+window.updateDogadjajiClearButtons = updateDogadjajiClearButtons;
+
 function clearDogadjajiSearchMarkers() {
     if (window.dogadjajiClusterLayer && typeof karta !== 'undefined') {
         karta.removeLayer(window.dogadjajiClusterLayer);
     }
     window.dogadjajiClusterLayer = null;
     window.dogadjajiMarkersById = {};
+    updateDogadjajiClearButtons();
 }
 
 window.clearDogadjajiSearchMarkers = clearDogadjajiSearchMarkers;
+
+function hideAllDogadjajiOnMap() {
+    clearDogadjajiSearchMarkers();
+    if (typeof closeDogadjajLayer === 'function') {
+        closeDogadjajLayer();
+    } else if (window.currentDogadjajiMarker && typeof karta !== 'undefined') {
+        karta.removeLayer(window.currentDogadjajiMarker);
+        window.currentDogadjajiMarker = null;
+    }
+    $('#dogadjaji_results table tr.dogadjaj-row-active').removeClass('dogadjaj-row-active');
+    updateDogadjajiClearButtons();
+}
+
+window.hideAllDogadjajiOnMap = hideAllDogadjajiOnMap;
 
 function buildDogadjajPopupHtml(dogadjaj) {
     const opisHtml = escapeDogadjajHtml(dogadjaj.opis || 'Није наведено');
@@ -689,6 +717,7 @@ function renderDogadjajiMarkersOnMap(results, fitToBounds) {
     if (markerCount > 0) {
         window.dogadjajiClusterLayer = clusterLayer;
         clusterLayer.addTo(karta);
+        updateDogadjajiClearButtons();
 
         if (fitToBounds) {
             try {
@@ -816,6 +845,7 @@ function viewDogadjaj(id, options) {
 
                         // Sync with window variable for playback access
                         window.currentDogadjajiMarker = currentDogadjajiMarker;
+                        updateDogadjajiClearButtons();
 
                         // Pan to marker without changing zoom (skipped during playback)
                         if (shouldPan) {
@@ -1077,6 +1107,7 @@ function closeDogadjajLayer() {
         karta.removeLayer(currentDogadjajiMarker);
         currentDogadjajiMarker = null;
     }
+    updateDogadjajiClearButtons();
 }
 
 // Expose globally for playback integration

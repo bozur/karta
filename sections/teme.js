@@ -991,6 +991,37 @@ function displayDogadjajiResults(results) {
     }
 
     resultsContainer.show();
+    if (typeof window.updateDogadjajiClearButtons === 'function') {
+        window.updateDogadjajiClearButtons();
+    }
+}
+
+if (typeof window.updateDogadjajiClearButtons !== 'function') {
+    window.updateDogadjajiClearButtons = function () {
+        const hasMapEvents = Boolean(
+            (window.dogadjajiClusterLayer && typeof karta !== 'undefined' && karta.hasLayer(window.dogadjajiClusterLayer)) ||
+            (window.currentDogadjajiMarker && typeof karta !== 'undefined' && karta.hasLayer(window.currentDogadjajiMarker))
+        );
+        $('#dogadjaji_clear_map_btn, #teme_clear_dogadjaji_btn').toggle(hasMapEvents);
+    };
+}
+
+if (typeof window.hideAllDogadjajiOnMap !== 'function') {
+    window.hideAllDogadjajiOnMap = function () {
+        if (typeof window.clearDogadjajiSearchMarkers === 'function') {
+            window.clearDogadjajiSearchMarkers();
+        } else if (window.dogadjajiClusterLayer && typeof karta !== 'undefined') {
+            karta.removeLayer(window.dogadjajiClusterLayer);
+            window.dogadjajiClusterLayer = null;
+        }
+        if (typeof window.closeDogadjajLayer === 'function') {
+            window.closeDogadjajLayer();
+        } else if (window.currentDogadjajiMarker && typeof karta !== 'undefined') {
+            karta.removeLayer(window.currentDogadjajiMarker);
+            window.currentDogadjajiMarker = null;
+        }
+        window.updateDogadjajiClearButtons();
+    };
 }
 
 // Function to view događaj from teme tab
@@ -3023,3 +3054,9 @@ function togglePausePlayback() {
         }
     }
 }
+
+$(function () {
+    if (typeof window.updateDogadjajiClearButtons === 'function') {
+        window.updateDogadjajiClearButtons();
+    }
+});

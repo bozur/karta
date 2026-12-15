@@ -85,8 +85,14 @@
 </style>
 
 <div class="sekcija-fiksni-vrh">
-    <span class="sekcija-fiksni-deo" style="display: block">
+    <span class="sekcija-fiksni-deo" style="display: flex; align-items: center; justify-content: space-between; gap: 8px;">
         <span class="naslov">Догађаји</span>
+        <button type="button" id="dogadjaji_clear_map_btn" class="btn btn-sm btn-outline-secondary"
+            onclick="window.hideAllDogadjajiOnMap && window.hideAllDogadjajiOnMap()"
+            title="Уклони приказане догађаје са карте"
+            style="display: none; padding: 1px 7px; font-size: 0.78rem; line-height: 1.3;">
+            <i class="bi bi-eye-slash"></i> сакриј са карте
+        </button>
     </span>
 
     <div id="dogadjaji_accordion" class="sekcija-accordion-flex">
