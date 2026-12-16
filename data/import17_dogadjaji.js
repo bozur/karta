@@ -244,8 +244,14 @@ async function importRomanEvents() {
         const transaction = new sql.Transaction(pool);
         await transaction.begin();
 
+        // Sync sequence so new events always get IDs strictly after existing production events
+        await new sql.Request(transaction).query(
+            `SELECT setval(pg_get_serial_sequence('dogadjaji', 'id'), COALESCE((SELECT MAX(id) FROM dogadjaji), 1), (SELECT COUNT(*) > 0 FROM dogadjaji))`
+        );
+
         let inserted = 0;
         let skipped = 0;
+        const insertedIds = [];
 
         for (const ev of EVENTS) {
             const p0 = normalizeTimestamp(ev.pocetak, false);
@@ -270,10 +276,14 @@ async function importRomanEvents() {
             req.input('stanje', sql.NVarChar, '1');
             req.input('odobrio', sql.Int, hajdukId);
 
-            await req.query(`
+            const insRes = await req.query(`
                 INSERT INTO dogadjaji (opis, pocetak, kraj, izvor, korisnik_id, zapis, koordinate, stanje, odobrio, odobrio_vrijeme, unos)
                 VALUES (@opis, @pocetak::timestamptz, @kraj::timestamptz, @izvor, @korisnik_id, NULL, @koordinate, @stanje, @odobrio, NOW(), NOW())
+                RETURNING id
             `);
+            if (insRes.recordset && insRes.recordset[0]) {
+                insertedIds.push(insRes.recordset[0].id);
+            }
             inserted++;
         }
 
@@ -285,7 +295,8 @@ async function importRomanEvents() {
         }
 
         await transaction.commit();
-        console.log(`dogadjaji import completed: inserted=${inserted}, skipped=${skipped} (korisnik_id=${hajdukId}).`);
+        const idRange = insertedIds.length > 0 ? `, ids=${insertedIds[0]}..${insertedIds[insertedIds.length - 1]}` : '';
+        console.log(`dogadjaji import completed: inserted=${inserted}, skipped=${skipped}${idRange} (korisnik_id=${hajdukId}).`);
         process.exit(0);
     } catch (err) {
         console.error('Error importing Roman events:', err);
