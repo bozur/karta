@@ -36,6 +36,10 @@ scraper/turska/
 scraper/hydronymica_albanica/
 scraper/ylli/
 scraper/clayer/
+scraper/iordan_1963/
+scraper/decret799/
+scraper/ro_carpathians/
+scraper/tomic/
 uploads/
 
 # Reference slike za generisanje avatara (ne idu na produkciju)
