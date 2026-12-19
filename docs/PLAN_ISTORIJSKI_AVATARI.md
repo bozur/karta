@@ -1,15 +1,9 @@
 # Plan koncepta: Ризница istorijskih i zavičajnih avatara za КАРТА.СРБ
 
-> **Status realizacije (2026-12-15):** Implementirano u produkciji!
-> - **Izabrani likovni stil:** Stil B — *Књишки гваш (Warm Stylized Storybook Gouache)* sa providnom pozadinom (`128×128 px` WebP, ~4–7 KB po sličici).
-> - **Naziv u aplikaciji:** **Ризница** (trenutno **84/100** avatara u 11 kategorija: Ношње 12, Владари 5, Устаници 5, Духовност 5, Занимања 7, Личности 14, Капе 7, Кокарде 11, Заставе 3, Оружје 6, Животиње 9) + **Основни** (**100** SVG avatara, `avatar-01.svg`–`avatar-100.svg`).
+> **Status realizacije (2026-12-19):** **ЗАВРШЕНО 100% — 200 аватара у продукцији!**
+> - **Izabrani likovni stil:** Stil B — *Књишки гваш (Warm Stylized Storybook Gouache)* sa providnom pozadinom (`128×128 px` WebP, 526,2 KB ukupno za svih 100).
+> - **Naziv u aplikaciji:** **Ризница** (**100** avatara u 11 kategorija: Ношње 14, Владари 5, Устаници 6, Духовност 5, Занимања 7, Личности 19, Капе 10, Кокарде 11, Заставе 8, Оружје 6, Животиње 9) + **Основни** (**100** SVG avatara, `avatar-01.svg`–`avatar-100.svg`).
 > - **Pragovi otključavanja:** 150 bodova / Пријатељ карте (Ризница), 500 bodova / Добротвор (srebrni okvir), 1.000 bodova / Задужбинар / власник (zlatni okvir).
-> - **Preostalo do 100 u Ризници (nakon reseta nedeljne kvote 18. decembra):**
->   - *Ispravka (1):* **Црногорска капа** (po korisnikovoj referenci sa 5 zlatnih lukova od ruba ka unutrašnjosti i 4 ocila unutar luka).
->   - *Личности (+5 → 19):* **Вук Мандушић**, **Старина Новак**, **Краљевић Марко**, **Стеван Синђелић**, **Мајор Милан Тепић**.
->   - *Заставе (+5 → 8):* **Застава Цара Душана**, **Устаничка застава (1804)**, **Застава Српске Војводине (1848)**, **Четничка застава**, **Грб/застава Котроманића**.
->   - *Капе (+3 → 10):* **Официрска шајкача са шилтом**, **Војвођански паорски шешир**, **Средњовековни витешки шлем**.
->   - *Ношње / Устаници (+3):* **Солунац (1914–1918)**, **Далматинац / Бокељ**, **Крајишник**.
 
 Ovaj dokument je poslužio kao polazna osnova za detaljnu razradu dizajna, tehničke implementacije i promocije posebne kolekcije avatara.
 

@@ -500,7 +500,7 @@ The profile edit form includes an always-expanded avatar picker (`#avatar_picker
 
 1. **Ризница (`#avatar_tab_kolekcija`)** — Special Serbian historical, regional, spiritual, insurgent, heraldic, and nature collection in **Style B — Књишки гваш (Warm Stylized Storybook Gouache)**:
    - Stored in `slike/avatari/kolekcija/` as transparent `128×128 px` WebP files (~4–7 KB each; served with `maxAge: '7d'` and automatic `.png` → `.webp` fallback for legacy profile URLs) and indexed by `slike/avatari/kolekcija/catalog.json`.
-   - Currently **84 avatars** (target 100) organized into **11 dynamic category filter pills** (`AVATAR_CATEGORY_ORDER` in `sections/korisnik.js`): `Ношње`, `Владари`, `Устаници`, `Духовност`, `Занимања`, `Личности`, `Капе`, `Кокарде`, `Заставе`, `Оружје`, `Животиње`.
+   - **100 avatars** organized into **11 dynamic category filter pills** (`AVATAR_CATEGORY_ORDER` in `sections/korisnik.js`): `Ношње` (14), `Владари` (5), `Устаници` (6), `Духовност` (5), `Занимања` (7), `Личности` (19), `Капе` (10), `Кокарде` (11), `Заставе` (8), `Оружје` (6), `Животиње` (9).
 2. **Основни (`#avatar_tab_osnovni`)** — **100 free vector SVG avatars** (`slike/avatari/avatar-01.svg` through `avatar-100.svg`), loaded and numerically sorted dynamically by `GET /api/avatars`.
 
 #### Unlock Tiers & Rings (`getUserAvatarEligibility()` in `server.js`)
@@ -524,5 +524,5 @@ Unlocked via **either** contributor points **or** support tier (`korisnik.nivo_p
 |------|---------|-------------|
 | 2025-12-04 | Initial documentation created | AI Assistant |
 | 2025-12-31 | Added unique username enforcement, password visibility toggle, new counter fields (brojac_stavki, brojac_zapisa, brojac_dogadjaja, brojac_primjedbi), email preferences (obavjestenja), admin fields (blokiran, napomena), updated database schema to PostgreSQL | AI Assistant |
-| 2026-12-15 | Documented `nivo_podrske`, full avatar system (Ризница 84/100 transparent WebP avatars across 11 categories + 100 basic SVG avatars), 3-tier unlock & silver/gold rings, `403` lock enforcement, `.png`→`.webp` fallback, trimmed case-insensitive username uniqueness, and live comment avatar/ring sync | AI Assistant |
+| 2026-12-15 | Documented `nivo_podrske`, full avatar system (Ризница 100 transparent WebP avatars across 11 categories + 100 basic SVG avatars), 3-tier unlock & silver/gold rings, `403` lock enforcement, `.png`→`.webp` fallback, trimmed case-insensitive username uniqueness, and live comment avatar/ring sync | AI Assistant |
 

@@ -93,7 +93,7 @@ All payment details are centralized in `PODRSKA_CONFIG` at the top of `sections/
 ## 4. Gratitude Avatars & Purpose of Support Blocks
 
 - **Automatic Supporter Identification (`username #ID`)**: For logged-in users, `sections/podrska.js` automatically appends `username #ID` to **Сврха уплате** (domestic manual slip), **NBS IPS QR** (ASCII-transliterated, always preserving `#ID` within the 35-character NBS field limit), **IBAN / SWIFT** reference, and the **Ko-fi** guidance note so donations can be matched accurately to user accounts for unlocking avatar tiers.
-- **Знак захвалности (`podrska-avatari-kartica`)**: Previews the **Ризница** historical & regional avatar collection (`.webp`, currently 84/100 avatars) unlocked by financial support tiers or contributor points, with clickable links to:
+- **Знак захвалности (`podrska-avatari-kartica`)**: Previews the **Ризница** historical & regional avatar collection (`.webp`, 100 avatars) unlocked by financial support tiers or contributor points, with clickable links to:
   - `опште → избор сарадника` (`#podrska_otvori_saradnike_link` on *"бодовима сарадника"*),
   - `корисник` profile avatar picker (`#podrska_otvori_avatare_link`),
   - `опште → избор подршке` (`#podrska_otvori_izbor_podrske_link`).
@@ -133,4 +133,4 @@ Auto-created on first request by `ensurePodrskaTables(pool)` in `server.js` (SQL
 | 2026-12-15 | Documented 5-item support purpose block, monthly standing order callout, lazy-revealed/encoded recipient name privacy, avatar gratitude links to `опште`, and `requireUrednikAccess` fix on `/api/urednik/javni-prikazi` | AI Assistant |
 | 2026-12-15 | Added interactive public share links (`/p/:temaId/:itemId/:sig` with details + comments, `/s/:slug` with viewport/zoom preservation, film playback & `?autoplay=1`, dynamic OG map images, `javni_prikazi` table, RAM caches, and 90-day auto-cleanup of non-curated sets); fixed weighted `L.divIcon` marker capture in `snimiKartuKaoCanvas()` | AI Assistant |
 | 2026-12-15 | Added view counter (`pregleda`, `poslednji_pregled`) on `javni_prikazi` via `GET /api/public/set/:slug` (bot-filtered, 5-min IP+slug throttled) and displayed `👁️ N` badge in the editor list (`#podrska_urednik_prikazi_lista`) | AI Assistant |
-| 2026-12-15 | Documented automatic `username #ID` payment identification (NBS IPS QR 35-char ASCII, manual slip, SWIFT, Ko-fi), **Ризница** naming (84/100 WebP avatars), homepage OG preview (`slike/og-preview.jpg` with punycode), and `07_Изабери_свој_лик_на_КАРТА_СРБ.png` promo collage | AI Assistant |
+| 2026-12-15 | Documented automatic `username #ID` payment identification (NBS IPS QR 35-char ASCII, manual slip, SWIFT, Ko-fi), **Ризница** naming (100 WebP avatars), homepage OG preview (`slike/og-preview.jpg` with punycode), and `07_Изабери_свој_лик_на_КАРТА_СРБ.png` promo collage | AI Assistant |
