@@ -224,7 +224,7 @@ Provide guidelines for contributors on how to collaborate effectively.
 
 **Topics Covered:**
 - How to coordinate work to avoid duplication
-- Specific theme suggestions (e.g., "страдање објеката СПЦ", "промјена назива", "логори за Србе", "записи, црквишта и света места")
+- Specific theme suggestions (e.g., "напади на објекте СПЦ", "промјена назива", "логори за Србе", "записи, црквишта и света места")
 - **границе:** Users are asked to send reference historical maps via email or share links to online maps (including vassalage/status notes) for accurate import, noting that the theme is locked for regular users because precise border drawing is demanding
 - Source recommendations for different themes
 - Contact information for collaboration
