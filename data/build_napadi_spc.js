@@ -20,7 +20,10 @@ const modules = [
     require('./napadi_spc_deo8_osmanski_srbija_kim_cg'),
     require('./napadi_spc_deo9_osmanski_bih_hrvatska_vojvodina'),
     require('./napadi_spc_deo10_posleratno_1945_1990'),
-    require('./napadi_spc_deo11_savremeni_hr_bih_2000_2025')
+    require('./napadi_spc_deo11_savremeni_hr_bih_2000_2025'),
+    require('./napadi_spc_deo12_srednji_vek_i_rani_osmanski'),
+    require('./napadi_spc_deo13_psr_dopuna'),
+    require('./napadi_spc_deo14_dsr_srbija_cg_mk_dopuna')
 ];
 
 const VALID_RAZRED = new Set([
