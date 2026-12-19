@@ -15,7 +15,10 @@ const modules = [
     require('./napadi_spc_deo3_kim_groblja'),
     require('./napadi_spc_deo4_dsr_srem_fruska_gora'),
     require('./napadi_spc_deo5_dsr_ndh_hrvatska'),
-    require('./napadi_spc_deo6_dsr_bih_srbija_kim')
+    require('./napadi_spc_deo6_dsr_bih_srbija_kim'),
+    require('./napadi_spc_deo7_psr_1914_1918'),
+    require('./napadi_spc_deo8_osmanski_srbija_kim_cg'),
+    require('./napadi_spc_deo9_osmanski_bih_hrvatska_vojvodina')
 ];
 
 const VALID_RAZRED = new Set([
