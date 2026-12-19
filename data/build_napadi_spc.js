@@ -12,7 +12,10 @@ const path = require('path');
 const modules = [
     require('./napadi_spc_deo1_kim_1998_1999'),
     require('./napadi_spc_deo2_kim_2004_i_kasnije'),
-    require('./napadi_spc_deo3_kim_groblja')
+    require('./napadi_spc_deo3_kim_groblja'),
+    require('./napadi_spc_deo4_dsr_srem_fruska_gora'),
+    require('./napadi_spc_deo5_dsr_ndh_hrvatska'),
+    require('./napadi_spc_deo6_dsr_bih_srbija_kim')
 ];
 
 const VALID_RAZRED = new Set([
