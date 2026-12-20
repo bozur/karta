@@ -35,7 +35,7 @@
     { "id": "monahinja", "naziv": "Монахиња", "kategorija": "duhovnost", "opis": "Православна монахиња са књигом", "url": "/slike/avatari/kolekcija/monahinja.webp" },
     { "id": "pustinjak", "naziv": "Пустињак", "kategorija": "duhovnost", "opis": "Стари испосник и пустињак", "url": "/slike/avatari/kolekcija/pustinjak.webp" },
     { "id": "guslar", "naziv": "Гуслар", "kategorija": "zanimanja", "opis": "Народни гуслар са гуслама", "url": "/slike/avatari/kolekcija/guslar.webp" },
-    { "id": "frulas", "naziv": "Фрулаш", "kategorija": "zanimanja", "opis": "Народни фрулаш са шајкачом и фрулом", "url": "/slike/avatari/kolekcija/frulas.webp" },
+    { "id": "frulas", "naziv": "Фрулаш", "kategorija": "zanimanja", "opis": "Чобанче са дрвеном фрулом", "url": "/slike/avatari/kolekcija/frulas.webp" },
     { "id": "pastir", "naziv": "Пастир", "kategorija": "zanimanja", "opis": "Планински пастир у белом гуњу и шубари", "url": "/slike/avatari/kolekcija/pastir.webp" },
     { "id": "kovac", "naziv": "Ковач", "kategorija": "zanimanja", "opis": "Народни ковач са чекићем и кожном кецељом", "url": "/slike/avatari/kolekcija/kovac.webp" },
     { "id": "vezilja", "naziv": "Везиља", "kategorija": "zanimanja", "opis": "Народна везиља са венцем божура и жита", "url": "/slike/avatari/kolekcija/vezilja.webp" },

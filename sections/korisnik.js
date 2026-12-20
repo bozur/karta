@@ -49,7 +49,7 @@ function displayUserData(data) {
 
     // Display profile picture
     if (user.slika_url) {
-        $('#user-profile-img').attr('src', user.slika_url).show();
+        $('#user-profile-img').attr('src', avatarDisplayUrl(user.slika_url)).show();
     } else {
         $('#user-profile-img').hide();
     }
@@ -242,6 +242,12 @@ if (typeof window.presetAvatarsData === 'undefined') {
     window.presetAvatarsData = null;
 }
 
+var AVATAR_ASSET_VERSION = '20261220';
+function avatarDisplayUrl(url) {
+    if (!url || !url.startsWith('/slike/avatari/kolekcija/')) return url;
+    return url.includes('?') ? url : `${url}?v=${AVATAR_ASSET_VERSION}`;
+}
+
 var AVATAR_CATEGORY_ORDER = ['nosnje', 'vladari', 'ustanici', 'duhovnost', 'zanimanja', 'licnosti', 'kape', 'kokarde', 'zastave', 'oruzje', 'zivotinje'];
 var AVATAR_CATEGORY_LABELS = {
     sve: 'Све',
@@ -286,7 +292,7 @@ function showLockedAvatarInfo(item, progress) {
 
     box.html(`
         <div style="display: flex; align-items: center; gap: 10px;">
-            <img src="${item.url}" alt="${item.naziv}" style="width: 54px; height: 54px; border-radius: 50%; object-fit: cover; border: 2px solid #f5a615; flex-shrink: 0;">
+            <img src="${avatarDisplayUrl(item.url)}" alt="${item.naziv}" style="width: 54px; height: 54px; border-radius: 50%; object-fit: cover; border: 2px solid #f5a615; flex-shrink: 0;">
             <div style="flex: 1; min-width: 0;">
                 <div style="font-weight: 600; color: #222;">${item.naziv} <span style="font-weight: 400; color: #666;">— ${item.opis || 'ризница аватара'}</span></div>
                 <div style="font-size: 0.75rem; color: #444; margin-top: 2px;">
@@ -384,7 +390,7 @@ function renderPresetAvatars(data) {
             if (!item.unlocked) wrap.addClass('locked');
 
             const img = $('<img>')
-                .attr('src', item.url)
+                .attr('src', avatarDisplayUrl(item.url))
                 .attr('alt', item.naziv)
                 .attr('title', item.unlocked ? `${item.naziv} — ${item.opis}` : `${item.naziv} (закључано — кликните за детаље)`)
                 .attr('data-url', item.url)
@@ -410,7 +416,7 @@ function renderPresetAvatars(data) {
                 $('#edit_slika_url').val(item.url);
                 $('#edit_slika_file').val('');
                 $('#edit_slika_label').text(item.naziv);
-                $('#user-profile-img').attr('src', item.url).show();
+                $('#user-profile-img').attr('src', avatarDisplayUrl(item.url)).show();
                 $('#clear_slika_btn').show();
                 syncSelectedAvatar(item.url);
                 $('#form_error').hide();
