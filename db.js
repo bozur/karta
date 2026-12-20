@@ -548,6 +548,16 @@ const poolPromise = (async () => {
                 `);
                 console.log('✓ Theme 6 ("границе") options, colors, and lock status initialized');
             }
+
+            // Ensure "Влашка / Молдавија" option exists in Theme 6 vrsta (with Serbian-adjacent plum/burgundy color)
+            await client.query(`
+                INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost, boja)
+                SELECT 6, 'vrsta', COALESCE((SELECT MAX(redosled) + 1 FROM teme_opcije WHERE tema_id = 6 AND tip = 'vrsta'), 13), 'Влашка / Молдавија', '#AD1457'
+                WHERE NOT EXISTS (
+                    SELECT 1 FROM teme_opcije
+                    WHERE tema_id = 6 AND tip = 'vrsta' AND vrednost = 'Влашка / Молдавија'
+                )
+            `);
         }
 
         await client.query(`

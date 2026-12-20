@@ -39,6 +39,8 @@
         'грчка': '#0288D1',
         'румунија': '#AD1457',
         'румунска': '#AD1457',
+        'влашка / молдавија': '#AD1457',
+        'влашка': '#AD1457',
         'остало': '#6D4C41'
     };
 
@@ -280,13 +282,29 @@
             });
         }
 
+        function countSovereignsForVrsta(vrstaKey) {
+            let count = 0;
+            if (global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
+                global.addedGeoJSON.eachLayer(function (l) {
+                    const lf = l && l.feature;
+                    if (!lf || !lf.properties) return;
+                    const lVrsta = String(lf.properties.v !== undefined && lf.properties.v !== null ? lf.properties.v : '');
+                    if (lVrsta === vrstaKey && getBorderStatusRank(lf, t) === 0) {
+                        count++;
+                    }
+                });
+            }
+            return count;
+        }
+
         layer.on('mouseover', function () {
             const rank = getBorderStatusRank(feature, t);
             const hoveredVrsta = String((feature.properties && feature.properties.v !== undefined && feature.properties.v !== null) ? feature.properties.v : '');
             const isOtherGroup = isOstaloVrsta(feature, t);
+            const multiSovereign = !isOtherGroup && countSovereignsForVrsta(hoveredVrsta) > 1;
 
-            if (rank === 0 && !isOtherGroup && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
-                // Hovering sovereign state highlights the whole realm (sovereign core + its vassals of the same vrsta)
+            if (rank === 0 && !isOtherGroup && !multiSovereign && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
+                // Single sovereign realm + its vassals: hovering sovereign highlights the whole realm
                 global.addedGeoJSON.eachLayer(function (l) {
                     const lf = l && l.feature;
                     if (!lf || !lf.properties) return;
@@ -297,7 +315,7 @@
                     }
                 });
             } else if (typeof layer.setStyle === 'function') {
-                // Hovering a vassal, inner subdivision, or individual "Остало" state highlights only that entity
+                // Hovering an independent peer state (when multiple sovereign states share vrsta), vassal, subdivision, or "Остало" state highlights only that entity
                 layer.setStyle(getBorderHoverStyle(feature, t));
             }
         });
@@ -306,8 +324,9 @@
             const rank = getBorderStatusRank(feature, t);
             const hoveredVrsta = String((feature.properties && feature.properties.v !== undefined && feature.properties.v !== null) ? feature.properties.v : '');
             const isOtherGroup = isOstaloVrsta(feature, t);
+            const multiSovereign = !isOtherGroup && countSovereignsForVrsta(hoveredVrsta) > 1;
 
-            if (rank === 0 && !isOtherGroup && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
+            if (rank === 0 && !isOtherGroup && !multiSovereign && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
                 global.addedGeoJSON.eachLayer(function (l) {
                     const lf = l && l.feature;
                     if (!lf || !lf.properties) return;
@@ -501,17 +520,24 @@
                 return;
             }
             const vKey = String((f.properties && f.properties.v !== undefined && f.properties.v !== null) ? f.properties.v : '');
+            const statusRank = getBorderStatusRank(f, t);
             if (!byVrsta.has(vKey)) {
                 byVrsta.set(vKey, {
                     color: getBorderColor(f, t),
-                    items: []
+                    items: [],
+                    sovereignItems: [],
+                    vassalItems: []
                 });
             }
-            byVrsta.get(vKey).items.push({
+            const normalizedFeature = {
                 type: 'Feature',
                 properties: {},
                 geometry: normalizePolygonGeometry(f.geometry)
-            });
+            };
+            const bucket = byVrsta.get(vKey);
+            bucket.items.push(normalizedFeature);
+            if (statusRank === 0) bucket.sovereignItems.push(normalizedFeature);
+            else if (statusRank === 1) bucket.vassalItems.push(normalizedFeature);
         });
 
         const group = L.layerGroup();
@@ -529,8 +555,28 @@
             }).addTo(group);
         });
 
-        byVrsta.forEach(({ color, items }) => {
+        byVrsta.forEach(({ color, items, sovereignItems, vassalItems }) => {
             if (items.length === 0) return;
+
+            // When 2+ independent ("самостална") states share the same vrsta (e.g. Serbian Despotate,
+            // Kingdom of Bosnia, Herzegovina, Duchy of Đurađ Kastriot; or Wallachia & Moldavia; or Moscow & Novgorod),
+            // draw each sovereign state's own solid border so borders BETWEEN independent states remain clearly visible!
+            if (sovereignItems.length >= 2) {
+                sovereignItems.forEach((feat) => {
+                    L.geoJSON(feat, {
+                        interactive: false,
+                        style: {
+                            color: color,
+                            weight: 2.6,
+                            opacity: 0.95,
+                            fill: false,
+                            dashArray: null
+                        }
+                    }).addTo(group);
+                });
+                if (vassalItems.length === 0) return;
+            }
+
             let merged = items[0];
             for (let i = 1; i < items.length; i++) {
                 try {
