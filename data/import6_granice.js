@@ -3,11 +3,11 @@
  * into table_6 ("границе").
  *
  * Usage:
- *   node data/import6_granice.js <path-to-geojson> [--dry-run] [--user-id=1] [--stanje=1]
+ *   node data/import6_granice.js <path-to-geojson> [--dry-run] [--replace-range=YYYY-MM-DD,YYYY-MM-DD] [--replace-all] [--user-id=1] [--stanje=1]
  *
  * Example:
- *   node data/import6_granice.js data/granice_demo_1331_1355.geojson --dry-run
- *   node data/import6_granice.js data/granice_demo_1331_1355.geojson
+ *   node data/import6_granice.js data/granice_1331_1355_hires.geojson --dry-run
+ *   node data/import6_granice.js data/granice_1331_1355_hires.geojson --replace-range=1331-01-01,1355-12-31
  */
 require('dotenv').config();
 const fs = require('fs');
@@ -15,9 +15,16 @@ const path = require('path');
 const { pool, computeBboxFromCoords } = require('../db');
 
 function parseArgs(argv) {
-    const args = { file: null, dryRun: false, userId: 1, stanje: '1' };
+    const args = { file: null, dryRun: false, replaceAll: false, replaceRange: null, userId: 1, stanje: '1' };
     for (const a of argv.slice(2)) {
         if (a === '--dry-run') args.dryRun = true;
+        else if (a === '--replace-all') args.replaceAll = true;
+        else if (a.startsWith('--replace-range=')) {
+            const parts = a.slice('--replace-range='.length).split(',').map(s => s.trim());
+            if (parts.length === 2 && parts[0] && parts[1]) {
+                args.replaceRange = [parts[0], parts[1]];
+            }
+        }
         else if (a.startsWith('--user-id=')) args.userId = parseInt(a.split('=')[1], 10) || 1;
         else if (a.startsWith('--stanje=')) args.stanje = a.split('=')[1] === '0' ? '0' : '1';
         else if (!args.file) args.file = a;
@@ -95,7 +102,21 @@ async function main() {
         });
 
         console.log(`Учитано ${features.length} граница из ${path.basename(fullPath)} (dryRun=${args.dryRun})`);
-        if (!args.dryRun) await client.query('BEGIN');
+        if (!args.dryRun) {
+            await client.query('BEGIN');
+            if (args.replaceAll) {
+                const delRes = await client.query('DELETE FROM table_6');
+                console.log(`  ↺ Обрисано претходних редова из table_6 (--replace-all): ${delRes.rowCount}`);
+            } else if (args.replaceRange) {
+                const fromTs = normalizeTimestamp(args.replaceRange[0], false);
+                const toTs = normalizeTimestamp(args.replaceRange[1], true);
+                const delRes = await client.query(
+                    'DELETE FROM table_6 WHERE vrijeme0 >= $1 AND vrijeme1 <= $2',
+                    [fromTs, toTs]
+                );
+                console.log(`  ↺ Обрисано претходних редова у опсегу ${args.replaceRange[0]} .. ${args.replaceRange[1]}: ${delRes.rowCount}`);
+            }
+        }
 
         let inserted = 0;
         for (let i = 0; i < features.length; i++) {

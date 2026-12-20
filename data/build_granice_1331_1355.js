@@ -205,6 +205,175 @@ const POLY_SOUTHERN_GREECE_1331 = stitch([
     [20.80, 38.45]
 ]);
 
+// 15. Papal States (Папска држава, 1331–1355): Central Italy (Rome, Lazio, Umbria, Marche, Romagna)
+const POLY_PAPAL_STATES_1331 = stitch([
+    [10.60, 42.65], [11.65, 42.75], [12.15, 43.45], [12.40, 44.15],
+    [12.35, 44.95], [13.20, 44.50], [14.10, 43.55], [13.95, 42.85],
+    [13.45, 42.20], [13.20, 41.35], [12.20, 41.40], [11.30, 42.00],
+    [10.60, 42.65]
+]);
+
+// 16. Kingdom of Naples — Angevins (Напуљска краљевина, 1331–1355): Southern mainland Italy
+const POLY_NAPLES_1331 = stitch([
+    [13.20, 41.35], [13.45, 42.20], [13.95, 42.85], [14.60, 42.75],
+    [16.30, 42.05], [18.80, 40.20], [17.40, 38.60], [15.70, 37.80],
+    [15.65, 38.22], [14.70, 39.80], [13.60, 40.90], [13.20, 41.35]
+]);
+
+// 17. Kingdom of Sicily — Crown of Aragon (Краљевина Сицилија, 1331–1355): Sicily & Sardinia
+const POLY_SICILY_1331 = stitch([
+    [12.10, 38.30], [15.70, 38.35], [15.65, 37.80], [15.40, 36.50],
+    [12.20, 37.20], [12.10, 38.30]
+]);
+
+// 18. Kingdom of France (Краљевина Француска, 1331–1355) — FULL natural borders (Atlantic, Channel, Pyrenees, HRE)
+const POLY_FRANCE_1331 = stitch([
+    // Shared eastern border with HRE (North Sea / Flanders down to Rhone / Provence)
+    [3.20, 51.40], [3.80, 50.50], [4.75, 49.75], [5.45, 49.10],
+    [5.65, 48.10], [5.40, 47.20], [5.15, 46.20], [4.85, 45.10],
+    [4.70, 44.10], [4.60, 43.30],
+    // Mediterranean coast -> Pyrenees (border with Aragon / Navarre)
+    [3.40, 42.30], [2.00, 42.45], [0.50, 42.65], [-1.00, 42.95],
+    [-1.85, 43.35],
+    // Bay of Biscay, Brittany, English Channel outer sea envelope (trimmed to exact Natural Earth 50m coast)
+    [-2.50, 44.50], [-4.80, 47.20], [-5.30, 48.55], [-2.50, 49.85],
+    [0.50, 50.30], [1.60, 51.15], [3.20, 51.40]
+]);
+
+// 19. Kingdom of Poland (Краљевина Пољска — Казимир III Велики, 1331–1355): north of Hungary/Carpathians, east of HRE/Silesia
+const POLY_POLAND_1331 = stitch([
+    [18.45, 49.55], [18.85, 50.15], [18.25, 50.95], [17.55, 51.65],
+    [16.15, 52.35], [15.65, 53.15], [16.85, 54.15], [18.10, 53.50],
+    [19.40, 53.25], [21.30, 53.20], [22.90, 52.70], [23.60, 51.50],
+    [24.80, 50.40], [25.20, 49.10], [23.50, 48.60], [21.25, 49.30],
+    [19.65, 49.35], [18.45, 49.55]
+]);
+
+// 20. State of the Teutonic Order — Prussia (Држава Тевтонског реда, 1331–1355): Baltic coast north of Poland
+const POLY_TEUTONIC_1331 = stitch([
+    [16.85, 54.15], [17.50, 54.85], [20.50, 55.90], [21.20, 56.10],
+    [22.60, 55.50], [22.90, 54.20], [22.50, 53.30], [21.30, 53.20],
+    [19.40, 53.25], [18.10, 53.50], [16.85, 54.15]
+]);
+
+// 21. Grand Duchy of Lithuania (Велика кнежевина Литванија, 1331–1355) — FULL natural borders (Lithuania, Belarus, Kiev)
+const POLY_LITHUANIA_1331 = stitch([
+    [22.50, 53.30], [22.90, 54.20], [22.60, 55.50], [23.80, 56.35],
+    [25.60, 56.25], [27.40, 55.95], [29.40, 56.10], [31.20, 55.55],
+    [32.30, 54.50], [32.70, 53.10], [32.40, 51.60], [31.40, 50.35],
+    [29.80, 49.65], [27.80, 49.25], [25.20, 49.10], [24.80, 50.40],
+    [23.60, 51.50], [22.90, 52.70], [21.30, 53.20], [22.50, 53.30]
+]);
+
+// 22. Moldavian March (1346–1355 only, Voivode Dragoș, vassal of Hungary; in 1331–1345 this territory was under the Golden Horde)
+const POLY_MOLDAVIA_1346 = stitch([
+    [25.15, 47.75], [25.95, 47.05], [26.35, 46.15], [26.35, 45.75],
+    [27.20, 45.70], [28.05, 45.45], [28.22, 45.26], [28.80, 45.22],
+    [29.65, 45.22], [30.35, 46.15], [29.95, 46.75], [29.10, 47.35],
+    [28.50, 48.05], [27.40, 48.45], [26.20, 48.55], [25.20, 48.35],
+    [25.15, 47.75]
+]);
+
+// 22b. Golden Horde (Златна Хорда — Узбек-кан / Џанибек, 1331–1355) — FULL natural borders from Carpathians/Dniester to Volga & Caspian Sea
+const POLY_GOLDEN_HORDE = stitch([
+    // Western border along Carpathians / Moldavia (1331–1345) & Poland/Lithuania
+    [25.15, 47.75], [25.95, 47.05], [26.35, 46.15], [26.35, 45.75],
+    [27.20, 45.70], [28.05, 45.45], [28.22, 45.26], [28.80, 45.22],
+    [29.65, 45.22],
+    // Black Sea, Crimea, Sea of Azov, North Caucasus to Caspian Sea
+    [32.50, 45.40], [33.50, 44.30], [36.50, 44.70], [39.50, 43.40],
+    [44.00, 42.80], [48.20, 41.80], [49.00, 44.50], [51.80, 46.80],
+    // Lower/Middle Volga & Ural steppe northern border back to Russian principalities & Lithuania
+    [52.20, 50.50], [51.50, 54.50], [49.00, 56.20], [45.00, 55.20],
+    [41.50, 53.60], [38.00, 52.40], [35.00, 51.50], [32.40, 51.60],
+    [31.40, 50.35], [29.80, 49.65], [27.80, 49.25], [25.20, 49.10],
+    [25.20, 48.35], [25.15, 47.75]
+]);
+
+// 22c. Grand Duchy of Moscow / Vladimir-Suzdal Rus (Велика кнежевина Московска и Владимирска, Иван I Калита / Симеон Поносни, 1331–1355)
+const POLY_MUSCOVY_1331 = stitch([
+    [32.30, 54.50], [32.70, 53.10], [32.40, 51.60], [35.00, 51.50],
+    [38.00, 52.40], [41.50, 53.60], [45.00, 55.20], [49.00, 56.20],
+    [47.50, 58.60], [44.50, 59.80], [40.50, 59.50], [37.50, 58.20],
+    [34.80, 57.20], [32.60, 56.10], [31.20, 55.55], [32.30, 54.50]
+]);
+
+// 22d. Novgorod Republic (Новгородска република, 1331–1355): NW Rus from Gulf of Finland & Lake Ladoga to White Sea
+const POLY_NOVGOROD_1331 = stitch([
+    [28.00, 57.60], [27.40, 55.95], [29.40, 56.10], [31.20, 55.55],
+    [32.60, 56.10], [34.80, 57.20], [37.50, 58.20], [40.50, 59.50],
+    [44.50, 59.80], [45.50, 62.50], [41.50, 64.80], [36.00, 64.50],
+    [32.00, 63.20], [29.50, 61.20], [28.20, 59.90], [27.80, 58.80],
+    [28.00, 57.60]
+]);
+
+// 23. Venetian Crete — Candia (Млетачки Крит / Кандија, 1331–1355)
+const POLY_CRETE_VENICE = stitch([
+    [23.40, 35.75], [26.45, 35.45], [26.40, 34.85], [23.45, 35.10],
+    [23.40, 35.75]
+]);
+
+// 24. Individual Anatolian Turkish Beyliks (full natural historical borders, no artificial cutoffs)
+// 24a. Beylik of Karasi (1331–1345 only; annexed by Ottoman State in 1345!)
+const POLY_BEYLIK_KARASI_1331 = stitch([
+    [26.05, 39.25], [26.25, 40.25], [27.60, 40.45], [28.30, 40.55],
+    [28.10, 39.80], [28.40, 39.25], [27.20, 39.15], [26.05, 39.25]
+]);
+
+// 24b. Beylik of Saruhan (Manisa / northern Aegean Anatolia, 1331–1355)
+const POLY_BEYLIK_SARUHAN = stitch([
+    [26.50, 39.20], [27.20, 39.15], [28.40, 39.25], [28.75, 38.65],
+    [28.10, 38.45], [27.15, 38.55], [26.50, 38.75], [26.50, 39.20]
+]);
+
+// 24c. Beylik of Aydin (Smyrna/Izmir & Ephesus, 1331–1355)
+const POLY_BEYLIK_AYDIN = stitch([
+    [26.20, 38.65], [27.15, 38.55], [28.10, 38.45], [28.75, 38.65],
+    [29.10, 38.10], [28.45, 37.65], [27.30, 37.55], [26.20, 37.90],
+    [26.20, 38.65]
+]);
+
+// 24d. Beylik of Mentese (SW Anatolia / Caria, 1331–1355)
+const POLY_BEYLIK_MENTESE = stitch([
+    [27.00, 37.55], [28.45, 37.65], [29.35, 37.35], [29.45, 36.45],
+    [27.90, 36.55], [27.00, 36.90], [27.00, 37.55]
+]);
+
+// 24e. Beylik of Germiyan (Kutahya / western interior Anatolia, 1331–1355)
+const POLY_BEYLIK_GERMIYAN = stitch([
+    [28.10, 39.80], [28.90, 39.65], [30.40, 39.65], [31.10, 39.35],
+    [31.05, 38.40], [30.10, 37.85], [29.10, 38.10], [28.75, 38.65],
+    [28.40, 39.25], [28.10, 39.80]
+]);
+
+// 24f. Beylik of Hamid & Teke (Pisidia & Antalya coast, 1331–1355)
+const POLY_BEYLIK_HAMID_TEKE = stitch([
+    [29.10, 38.10], [30.10, 37.85], [31.05, 38.40], [31.70, 37.80],
+    [32.15, 36.55], [30.40, 36.15], [29.45, 36.45], [29.35, 37.35],
+    [28.45, 37.65], [29.10, 38.10]
+]);
+
+// 24g. Beylik of Candar / Isfendiyar (Kastamonu & Sinop, Black Sea coast, 1331–1355)
+const POLY_BEYLIK_CANDAR = stitch([
+    [30.70, 41.20], [32.30, 42.10], [35.30, 42.20], [35.40, 41.15],
+    [34.20, 40.75], [32.90, 40.60], [31.20, 40.50], [30.70, 41.20]
+]);
+
+// 24h. Beylik of Karaman (Konya & Cilician coast — strongest Anatolian beylik, 1331–1355)
+const POLY_BEYLIK_KARAMAN = stitch([
+    [31.05, 38.40], [31.10, 39.35], [32.80, 39.55], [34.40, 38.95],
+    [35.20, 37.90], [34.70, 36.70], [33.20, 36.05], [32.15, 36.55],
+    [31.70, 37.80], [31.05, 38.40]
+]);
+
+// 24i. Beylik of Eretna (Ankara, Sivas, Kayseri — central-eastern Anatolia, successor to Ilkhanate, 1331–1355)
+const POLY_BEYLIK_ERETNA = stitch([
+    [30.40, 39.65], [31.10, 40.30], [31.20, 40.50], [32.90, 40.60],
+    [34.20, 40.75], [35.40, 41.15], [37.40, 40.75], [39.20, 40.15],
+    [39.40, 39.15], [37.80, 38.45], [36.20, 38.25], [35.20, 37.90],
+    [34.40, 38.95], [32.80, 39.55], [31.10, 39.35], [30.40, 39.65]
+]);
+
 // Inner subdivision ("у саставу"): Zetska oblast (1346–1355)
 const POLY_ZETA_RAW = stitch([
     [18.45, 42.42], [18.62, 42.68], [18.92, 42.86], [19.32, 42.95],
@@ -288,7 +457,7 @@ const DEFINITIONS = [
     },
     {
         period: 'both',
-        opis: 'Краљевина Угарска (1331–1355)',
+        opis: 'Краљевина Угарска (Карло I Роберт / Лајош I Велики, 1331–1355)',
         razred: 'краљевина',
         vrsta: 'Угарска',
         podvrsta: 'самостална',
@@ -363,6 +532,259 @@ const DEFINITIONS = [
         izvor: 'Историјски атлас Балкана (1331–1355); обална линија Natural Earth 50m',
         geom: POLY_SOUTHERN_GREECE_1331
     },
+    {
+        period: 'both',
+        opis: 'Папска држава — средња Италија (1331–1355)',
+        razred: 'област',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Европе (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_PAPAL_STATES_1331
+    },
+    {
+        period: 'both',
+        opis: 'Напуљска краљевина — Анжујци (1331–1355)',
+        razred: 'краљевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Европе (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_NAPLES_1331
+    },
+    {
+        period: 'both',
+        opis: 'Краљевина Сицилија — Арагон (1331–1355)',
+        razred: 'краљевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Европе (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_SICILY_1331
+    },
+    {
+        period: 'both',
+        opis: 'Краљевина Француска (1331–1355)',
+        razred: 'краљевина',
+        vrsta: 'Француска',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Европе (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_FRANCE_1331
+    },
+    {
+        period: 'both',
+        opis: 'Краљевина Пољска (Казимир III Велики, 1331–1355)',
+        razred: 'краљевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Европе (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_POLAND_1331
+    },
+    {
+        period: 'both',
+        opis: 'Држава Тевтонског реда — Пруска (1331–1355)',
+        razred: 'област',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Европе (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_TEUTONIC_1331
+    },
+    {
+        period: 'both',
+        opis: 'Велика кнежевина Литванија (1331–1355)',
+        razred: 'кнежевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Европе (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_LITHUANIA_1331
+    },
+    {
+        period: 'p2',
+        opis: 'Молдавска марка — војвода Драгош, вазал Угарске (1346–1355)',
+        razred: 'кнежевина',
+        vrsta: 'Угарска',
+        podvrsta: 'вазална',
+        vrijeme0: '1346-04-16 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Источне Европе (1346–1355); обална линија Natural Earth 50m',
+        geom: POLY_MOLDAVIA_1346
+    },
+    {
+        period: 'p1',
+        opis: 'Златна Хорда — Узбек-кан / Џанибек (1331–1345)',
+        razred: 'царевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1346-04-15 23:59',
+        izvor: 'Историјски атлас Источне Европе (1331–1345); обална линија Natural Earth 50m',
+        geom: POLY_GOLDEN_HORDE
+    },
+    {
+        period: 'p2',
+        opis: 'Златна Хорда — Џанибек (1346–1355)',
+        razred: 'царевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1346-04-16 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Источне Европе (1346–1355); обална линија Natural Earth 50m',
+        geom: POLY_GOLDEN_HORDE
+    },
+    {
+        period: 'both',
+        opis: 'Велика кнежевина Владимирско-московска (Иван I Калита / Симеон Поносни, 1331–1355)',
+        razred: 'кнежевина',
+        vrsta: 'Руска',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Источне Европе (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_MUSCOVY_1331
+    },
+    {
+        period: 'both',
+        opis: 'Новгородска република (1331–1355)',
+        razred: 'република',
+        vrsta: 'Руска',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Источне Европе (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_NOVGOROD_1331
+    },
+    {
+        period: 'both',
+        opis: 'Млетачка република — Крит / Кандија (1331–1355)',
+        razred: 'република',
+        vrsta: 'Млетачка',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Средоземља (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_CRETE_VENICE
+    },
+    {
+        period: 'p1',
+        opis: 'Беглук Караси — сјеверозападна Мала Азија (1331–1345)',
+        razred: 'кнежевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1346-04-15 23:59',
+        izvor: 'Историјски атлас Мале Азије (1331–1345); обална линија Natural Earth 50m',
+        geom: POLY_BEYLIK_KARASI_1331
+    },
+    {
+        period: 'both',
+        opis: 'Беглук Сарухан — Маниса (1331–1355)',
+        razred: 'кнежевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Мале Азије (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_BEYLIK_SARUHAN
+    },
+    {
+        period: 'both',
+        opis: 'Беглук Ајдин — Смирна и Ефес (1331–1355)',
+        razred: 'кнежевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Мале Азије (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_BEYLIK_AYDIN
+    },
+    {
+        period: 'both',
+        opis: 'Беглук Ментеше — југозападна Мала Азија (1331–1355)',
+        razred: 'кнежевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Мале Азије (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_BEYLIK_MENTESE
+    },
+    {
+        period: 'both',
+        opis: 'Беглук Гермијан — Кутахија (1331–1355)',
+        razred: 'кнежевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Мале Азије (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_BEYLIK_GERMIYAN
+    },
+    {
+        period: 'both',
+        opis: 'Беглук Хамид и Теке — Анталија и Писидија (1331–1355)',
+        razred: 'кнежевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Мале Азије (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_BEYLIK_HAMID_TEKE
+    },
+    {
+        period: 'both',
+        opis: 'Беглук Џандар — Кастамону и Синоп (1331–1355)',
+        razred: 'кнежевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Мале Азије (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_BEYLIK_CANDAR
+    },
+    {
+        period: 'both',
+        opis: 'Беглук Караман — Конија (1331–1355)',
+        razred: 'кнежевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Мале Азије (1331–1355); обална линија Natural Earth 50m',
+        geom: POLY_BEYLIK_KARAMAN
+    },
+    {
+        period: 'p1',
+        opis: 'Беглук Еретна — Анкара, Сивас и Кајсери (1331–1345)',
+        razred: 'кнежевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1331-09-08 00:00',
+        vrijeme1: '1346-04-15 23:59',
+        izvor: 'Историјски атлас Мале Азије (1331–1345); обална линија Natural Earth 50m',
+        geom: POLY_BEYLIK_ERETNA
+    },
+    {
+        period: 'p2',
+        opis: 'Беглук Еретна — Сивас и Кајсери (1346–1355)',
+        razred: 'кнежевина',
+        vrsta: 'Остало',
+        podvrsta: 'самостална',
+        vrijeme0: '1346-04-16 00:00',
+        vrijeme1: '1355-12-20 23:59',
+        izvor: 'Историјски атлас Мале Азије (1346–1355); обална линија Natural Earth 50m',
+        geom: POLY_BEYLIK_ERETNA
+    },
     // INNER SUBDIVISION ("у саставу") — sits inside Serbian Empire 1346–1355
     {
         period: 'sub_p2',
@@ -388,11 +810,11 @@ async function main() {
                 `INSERT INTO tmp_land (geom)
                  SELECT ST_Intersection(
                      ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326)),
-                     ST_MakeEnvelope(2.5, 35.8, 33.8, 56.5, 4326)
+                     ST_MakeEnvelope(-5.8, 34.5, 53.0, 65.5, 4326)
                  )
                  WHERE ST_Intersects(
                      ST_SetSRID(ST_GeomFromGeoJSON($1), 4326),
-                     ST_MakeEnvelope(2.5, 35.8, 33.8, 56.5, 4326)
+                     ST_MakeEnvelope(-5.8, 34.5, 53.0, 65.5, 4326)
                  )`,
                 [JSON.stringify(f.geometry)]
             );

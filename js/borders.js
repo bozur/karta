@@ -67,6 +67,13 @@
         return String(code);
     }
 
+    function isOstaloVrsta(feature, tabela) {
+        const props = (feature && feature.properties) || {};
+        const t = String(tabela || (typeof global.tabela !== 'undefined' ? global.tabela : '6'));
+        const vLabel = getOptionLabel(t, 1, props.v).trim().toLowerCase();
+        return vLabel === 'остало' || vLabel === 'ostalo';
+    }
+
     function getBorderColor(feature, tabela) {
         const props = (feature && feature.properties) || {};
         const t = String(tabela || (typeof global.tabela !== 'undefined' ? global.tabela : '6'));
@@ -276,8 +283,9 @@
         layer.on('mouseover', function () {
             const rank = getBorderStatusRank(feature, t);
             const hoveredVrsta = String((feature.properties && feature.properties.v !== undefined && feature.properties.v !== null) ? feature.properties.v : '');
+            const isOtherGroup = isOstaloVrsta(feature, t);
 
-            if (rank === 0 && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
+            if (rank === 0 && !isOtherGroup && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
                 // Hovering sovereign state highlights the whole realm (sovereign core + its vassals of the same vrsta)
                 global.addedGeoJSON.eachLayer(function (l) {
                     const lf = l && l.feature;
@@ -289,7 +297,7 @@
                     }
                 });
             } else if (typeof layer.setStyle === 'function') {
-                // Hovering a vassal or inner subdivision highlights only that entity
+                // Hovering a vassal, inner subdivision, or individual "Остало" state highlights only that entity
                 layer.setStyle(getBorderHoverStyle(feature, t));
             }
         });
@@ -297,8 +305,9 @@
         layer.on('mouseout', function () {
             const rank = getBorderStatusRank(feature, t);
             const hoveredVrsta = String((feature.properties && feature.properties.v !== undefined && feature.properties.v !== null) ? feature.properties.v : '');
+            const isOtherGroup = isOstaloVrsta(feature, t);
 
-            if (rank === 0 && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
+            if (rank === 0 && !isOtherGroup && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
                 global.addedGeoJSON.eachLayer(function (l) {
                     const lf = l && l.feature;
                     if (!lf || !lf.properties) return;
@@ -474,9 +483,23 @@
 
         const t = String(tabela);
         const byVrsta = new Map();
+        const individualItems = [];
         features.forEach(f => {
             if (!f || !f.geometry) return;
             if (f.geometry.type !== 'Polygon' && f.geometry.type !== 'MultiPolygon') return;
+            // Polities grouped under "Остало" are distinct independent states (e.g. Poland, Lithuania, Papal States, Naples),
+            // so each keeps its own solid outer boundary instead of being unioned together
+            if (isOstaloVrsta(f, t)) {
+                individualItems.push({
+                    color: getBorderColor(f, t),
+                    feature: {
+                        type: 'Feature',
+                        properties: {},
+                        geometry: normalizePolygonGeometry(f.geometry)
+                    }
+                });
+                return;
+            }
             const vKey = String((f.properties && f.properties.v !== undefined && f.properties.v !== null) ? f.properties.v : '');
             if (!byVrsta.has(vKey)) {
                 byVrsta.set(vKey, {
@@ -492,6 +515,19 @@
         });
 
         const group = L.layerGroup();
+
+        individualItems.forEach(({ color, feature }) => {
+            L.geoJSON(feature, {
+                interactive: false,
+                style: {
+                    color: color,
+                    weight: 2.3,
+                    opacity: 0.9,
+                    fill: false,
+                    dashArray: null
+                }
+            }).addTo(group);
+        });
 
         byVrsta.forEach(({ color, items }) => {
             if (items.length === 0) return;
