@@ -825,6 +825,12 @@ async function sendEmail({ to, subject, html, text, bcc, category }) {
             subject: subject,
             html: html
         };
+        if (category === 'nalaz' || category === 'posta') {
+            const replyToAddr = (process.env.RESEND_REPLY_TO || 'kontakt@tokkro.resend.app').trim();
+            if (replyToAddr) {
+                payload.reply_to = replyToAddr;
+            }
+        }
         if (text) {
             payload.text = text;
         }
@@ -9736,16 +9742,31 @@ app.post('/api/urednik/posebni-nalazi/:id/test', async (req, res) => {
         const baseUrl = /^(localhost|127\.0\.0\.1)(:\d+)?$/i.test(reqHost) ? `http://${reqHost}` : 'https://www.xn--80aa2azak.xn--90a3ac';
 
         let pushSent = 0;
+        let pushAttempted = 0;
+        let pushNote = '';
         let emailSent = false;
-        try {
-            const pRes = await sendPushToUser(pool, perms.userId, {
-                title: `[ПРОБА] ${nalaz.naslov}`,
-                body: nalaz.kratak_tekst,
-                url: `/api/public/n/${nalaz.id}`,
-                tag: `nalaz-test-${nalaz.id}`
-            });
-            pushSent = pRes && pRes.delivered ? pRes.delivered : 0;
-        } catch (e) {}
+        if (!isWebPushConfigured) {
+            pushNote = ' (VAPID кључеви нису подешени на овом серверу)';
+        } else {
+            try {
+                const pRes = await sendPushToUser(pool, perms.userId, {
+                    title: `[ПРОБА] ${nalaz.naslov}`,
+                    body: nalaz.kratak_tekst,
+                    url: `/api/public/n/${nalaz.id}`,
+                    tag: `nalaz-test-${nalaz.id}-${Date.now()}`,
+                    renotify: true
+                });
+                pushAttempted = pRes && pRes.attempted ? pRes.attempted : 0;
+                pushSent = pRes && pRes.delivered ? pRes.delivered : 0;
+                if (pushAttempted === 0) {
+                    pushNote = ' (овај уређај није пријављен у Корисник → „пуш“)';
+                } else if (pushSent === 0) {
+                    pushNote = ` (покушано: ${pushAttempted}, није испоручено — провјерите дозволу у прегледачу)`;
+                }
+            } catch (e) {
+                pushNote = ` (грешка: ${e.message})`;
+            }
+        }
 
         if (ownerEmail) {
             await sendEmail({
@@ -9762,9 +9783,10 @@ app.post('/api/urednik/posebni-nalazi/:id/test', async (req, res) => {
         res.json({
             success: true,
             pushSent,
+            pushAttempted,
             emailSent,
             quota,
-            message: `Пробно послато — е-пошта: ${emailSent ? 'ДА' : 'НЕ'}, „пуш“ уређаја: ${pushSent}.`
+            message: `Пробно послато — е-пошта: ${emailSent ? 'ДА' : 'НЕ'}, „пуш“ уређаја: ${pushSent}${pushNote}.`
         });
     } catch (err) {
         console.error('Error sending test nalaz:', err);
