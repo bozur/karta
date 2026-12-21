@@ -127,12 +127,29 @@ $(document).ready(function () {
                 window.currentUserIntroSeen = Boolean(data.user.vidio_uvod);
 
                 // Прикажи слој добродошлице само при првом уласку када су видеи спремни
-                if (window.INTRO_VIDEO_CONFIG.ready && !window.currentUserIntroSeen) {
+                // (preskoči ako korisnik dolazi direktno preko ?open=... linka da mu odmah pokažemo traženi prikaz)
+                var initialOpenParam = null;
+                var initialAutoplay = false;
+                try {
+                    var urlParams = new URLSearchParams(window.location.search || '');
+                    initialOpenParam = urlParams.get('open');
+                    initialAutoplay = urlParams.get('autoplay') === '1';
+                } catch (e) {}
+
+                if (window.INTRO_VIDEO_CONFIG.ready && !window.currentUserIntroSeen && !initialOpenParam) {
                     window.openWelcomeIntroModal();
                 }
 
-                // Gradually fade out Skadar marker and Vardil polygon after 5 seconds
-                setTimeout(function () {
+                // If user arrived via a shared link, Push notification, or email finding link (?open=p:tema:id or ?open=s:slug)
+                if (initialOpenParam) {
+                    handleDeepLinkOpen(initialOpenParam, initialAutoplay);
+                    if (window.history && window.history.replaceState) {
+                        window.history.replaceState({}, '', window.location.pathname);
+                    }
+                }
+
+                // Gradually fade out Skadar marker and Vardil polygon after 5 seconds (only if no deep link opened)
+                if (!initialOpenParam) setTimeout(function () {
                     var fadeDurationMs = 3500;
                     var startStrokeOpacity = 0.65;
                     var startFillOpacity = 0.22;
@@ -746,6 +763,150 @@ $(document).ready(function () {
             });
         });
     };
+
+    function showDeepLinkBanner(title, metaText, slug) {
+        $('#deeplink_banner').remove();
+        var safeTitle = $('<div>').text(title || '').html();
+        var safeMeta = $('<div>').text(metaText || '').html();
+        var filmHref = slug ? ('/s/' + encodeURIComponent(slug) + '?autoplay=1&preview=1') : '';
+        var bannerHtml = '<div id="deeplink_banner" style="position:fixed;top:62px;left:50%;transform:translateX(-50%);z-index:1150;background:rgba(20,24,31,0.94);color:#fff;border:1px solid rgba(245,166,21,0.65);border-radius:10px;padding:8px 14px;display:flex;align-items:center;gap:12px;box-shadow:0 6px 20px rgba(0,0,0,0.35);max-width:calc(100vw - 28px);font-size:0.84rem;">' +
+            '<div style="min-width:0;">' +
+            '<div style="font-weight:700;color:#f5a615;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:58vw;">' + safeTitle + '</div>' +
+            (safeMeta ? '<div style="font-size:0.75rem;color:#d6dde8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:58vw;">' + safeMeta + '</div>' : '') +
+            '</div>' +
+            (filmHref ? '<a href="' + filmHref + '" target="_blank" style="background:#f5a615;color:#14181f;font-weight:700;font-size:0.76rem;padding:4px 9px;border-radius:6px;text-decoration:none;white-space:nowrap;"><i class="bi bi-play-fill"></i> Филм</a>' : '') +
+            '<button type="button" id="deeplink_banner_close" style="background:transparent;border:none;color:#cfd6e0;font-size:1.1rem;line-height:1;cursor:pointer;padding:0 2px;" title="Затвори">&times;</button>' +
+            '</div>';
+        $('body').append(bannerHtml);
+        $('#deeplink_banner_close').on('click', function () {
+            $('#deeplink_banner').fadeOut(180, function () { $(this).remove(); });
+        });
+    }
+
+    function handleDeepLinkOpen(openParam, autoplay) {
+        var raw = String(openParam || '').trim();
+        var pointMatch = raw.match(/^p:(\d+):(\d+)$/i);
+        if (pointMatch) {
+            var pTema = pointMatch[1];
+            var pId = pointMatch[2];
+            setTimeout(function () {
+                if (typeof window.openPointOnMapAndSidebar === 'function') {
+                    window.openPointOnMapAndSidebar(pTema, pId);
+                }
+            }, 250);
+            return;
+        }
+
+        var setMatch = raw.match(/^s:([a-z0-9-]{3,80})$/i);
+        if (setMatch) {
+            var slug = setMatch[1].toLowerCase();
+            if (autoplay) {
+                // If link specifically requests film autoplay, open directly on the full map film preview
+                window.location.replace('/s/' + encodeURIComponent(slug) + '?autoplay=1&preview=1');
+                return;
+            }
+            fetch('/api/public/set/' + encodeURIComponent(slug), { cache: 'no-store' })
+                .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+                .then(function (data) {
+                    var cleanTema = String(data.temaId);
+                    window.tabela = cleanTema;
+                    tabela = cleanTema;
+                    window.lastSelectedTeme = cleanTema;
+
+                    // Populate caches so full popups, borders, and sidebar details work immediately
+                    window.themeOptionsCache = window.themeOptionsCache || {};
+                    window.themeOptionColorsCache = window.themeOptionColorsCache || {};
+                    var opts = data.options || { razred: [], vrsta: [], podvrsta: [] };
+                    var colors = data.colors || { razred: [], vrsta: [], podvrsta: [] };
+                    window.themeOptionsCache[cleanTema] = [opts.razred || [], opts.vrsta || [], opts.podvrsta || []];
+                    window.themeOptionColorsCache[cleanTema] = colors;
+
+                    window.temeState = window.temeState || {};
+                    window.temeState.searchResults = {
+                        type: 'FeatureCollection',
+                        koristiBroj: Boolean(data.koristiBroj),
+                        features: data.features || []
+                    };
+
+                    if (typeof window.addedGeoJSON !== 'undefined' && window.addedGeoJSON && karta) {
+                        try { karta.removeLayer(window.addedGeoJSON); } catch (e) {}
+                        window.addedGeoJSON = null;
+                    }
+                    if (typeof window.clearBorderOuterOutlines === 'function' && karta) {
+                        window.clearBorderOuterOutlines(karta);
+                    }
+                    if (window.skadarMarker && karta) {
+                        try { karta.removeLayer(window.skadarMarker); } catch (e) {}
+                    }
+                    if (window.vardilPolygon && karta) {
+                        try { karta.removeLayer(window.vardilPolygon); } catch (e) {}
+                    }
+
+                    var isBorder = typeof window.isBorderTheme === 'function' && window.isBorderTheme(cleanTema);
+                    var features = Array.isArray(data.features) ? data.features : [];
+                    var pts = features.filter(function (f) { return f.geometry && f.geometry.type === 'Point'; });
+                    var shps = features.filter(function (f) { return f.geometry && f.geometry.type !== 'Point'; });
+
+                    var groupLayer = L.featureGroup();
+                    if (shps.length > 0) {
+                        var orderedShps = (isBorder && typeof window.getBorderStatusRank === 'function')
+                            ? shps.slice().sort(function (a, b) { return window.getBorderStatusRank(a, cleanTema) - window.getBorderStatusRank(b, cleanTema); })
+                            : shps;
+                        var shpGeo = L.geoJSON({ type: 'FeatureCollection', features: orderedShps }, {
+                            style: function (feature) {
+                                if (isBorder && typeof window.getBorderFeatureStyle === 'function') {
+                                    return window.getBorderFeatureStyle(feature, cleanTema);
+                                }
+                                var p = feature.properties || {};
+                                var col = (colors.razred && colors.razred[p.r]) || (colors.vrsta && colors.vrsta[p.v]) || '#3388ff';
+                                return { color: col, weight: 2.5, fillOpacity: 0.2 };
+                            },
+                            onEachFeature: window.onEachFeature
+                        });
+                        groupLayer.addLayer(shpGeo);
+                        if (isBorder && typeof window.renderBorderOuterOutlines === 'function') {
+                            window.renderBorderOuterOutlines(karta, orderedShps, cleanTema);
+                        }
+                    }
+
+                    if (pts.length > 0) {
+                        var cluster = L.markerClusterGroup({ chunkedLoading: false, maxClusterRadius: 50, animate: false });
+                        var ptGeo = L.geoJSON({ type: 'FeatureCollection', features: pts }, {
+                            pointToLayer: function (feature, latlng) {
+                                var bVal = (feature.properties && feature.properties.b) || 1;
+                                return L.marker(latlng, {
+                                    icon: window.createIcon(feature.properties.r, cleanTema, data.koristiBroj ? bVal : 1),
+                                    zIndexOffset: (data.koristiBroj && bVal > 1) ? Math.min(900, Math.round(Math.log10(bVal) * 140)) : 0
+                                });
+                            },
+                            onEachFeature: window.onEachFeature
+                        });
+                        cluster.addLayer(ptGeo);
+                        groupLayer.addLayer(cluster);
+                    }
+
+                    karta.invalidateSize(false);
+                    groupLayer.addTo(karta);
+                    window.addedGeoJSON = groupLayer;
+
+                    if (data.view && Number.isFinite(Number(data.view.lat)) && Number.isFinite(Number(data.view.lng)) && Number.isFinite(Number(data.view.zoom))) {
+                        karta.setView([Number(data.view.lat), Number(data.view.lng)], Number(data.view.zoom));
+                    } else {
+                        try {
+                            var b = groupLayer.getBounds();
+                            if (b && b.isValid()) karta.fitBounds(b, { padding: [45, 45], maxZoom: 12 });
+                        } catch (e) {}
+                    }
+
+                    var metaText = (data.temaNaziv ? ('Тема: ' + data.temaNaziv + ' · ') : '') +
+                        (data.brojStavki || features.length) + ' ставки · кликните на тачку за пун опис и мишљења';
+                    showDeepLinkBanner(data.naslov || data.temaNaziv || 'Приказ са карте', metaText, slug);
+                })
+                .catch(function (err) {
+                    console.warn('Could not open deep-linked set:', err);
+                });
+        }
+    }
 
     window.refreshCurrentPointDetails = function () {
         if (idpointinfo && idpointtable) {

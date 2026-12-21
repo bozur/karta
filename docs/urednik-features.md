@@ -2,7 +2,7 @@
 
 This document describes all features and behaviors of the "urednik" (editor/admin) tab for managing content approval, user administration, and system maintenance.
 
-**Last Updated:** 2026-12-15  
+**Last Updated:** 2026-12-21  
 **Files:** `sections/urednik.html`, `sections/urednik.js`, `server.js`, `database/add_tema_prava_and_audit.sql`
 
 ---
@@ -18,7 +18,18 @@ The urednik tab is an administrative interface accessible only to users with edi
   - `одобравање ставки`: yellow badge (`#badge_pending_stavki`) when pending items > 0
   - `одобравање догађаја`: yellow badge (`#badge_pending_dogadjaja`) when pending events > 0
   - `одобравање записа`: yellow badge (`#badge_pending_zapisa`) when pending records > 0
+  - `посебни налази`: amber badge (`#badge_pending_nalazi`) when editor-proposed weekly findings await owner approval
   - `покретање бекапа`: compact date of last backup + `+N` new entries badge (`#badge_backup_info`) with breakdown tooltip
+
+### Посебни налази (Evergreen Weekly Drip) & Resend Quota Tracker
+- **Role-based workflow:**
+  - **Editors** can submit proposals (`POST /api/urednik/posebni-nalazi`), edit or delete their own pending items, and view approved items. All editor submissions enter with `status = 'pending'` and are **never sent** until approved by the owner.
+  - **Owner** submissions are immediately `approved`. The owner can approve/reject proposals, pause/resume active findings, edit/delete any item, send a test Push + Email (`POST /api/urednik/posebni-nalazi/:id/test`), and view delivery/open stats per item.
+- **Compact Scalable UI:** Auto-suggests the next free `redosled` number (`1, 2, 3...`), renders high-contrast status pills (`одобрено`, `паузирано`, `чека одобрење`, `одбијено`), supports search + status filtering for 200–300+ entries, and uses single-row collapsible cards that expand on click to show the Push text, full email body, link permanence badge (`стална веза` / `привремена (90 д.)` / `непостојећа веза!`), open-rate stats (`послато / отворено (%)`), and action buttons.
+- **Permanent Link Validation & Auto-Promotion:** When saving or approving a `/s/<slug>` link (accepting Cyrillic, Punycode, or relative URLs and normalizing to `/s/...`), `validateAndPromoteNalazUrl()` verifies the link exists and automatically promotes temporary 90-day user links (`is_curated = FALSE`) to permanent (`is_curated = TRUE`) upon owner save/approval. Single-item `/p/...` links are inherently permanent.
+- **Click Tracking, Forwarding & Viber/WhatsApp Share:** Both Push notifications and the email main CTA route through `GET /api/public/n/:id`, atomically incrementing `posebni_nalazi.otvoreno` before redirecting to the target `/s/...` or `/p/...` link (opening the full map for logged-in users, or the guest preview with 1-click Google Sign-In for forwarded non-users). Every email also includes direct **Viber** and **WhatsApp** share buttons pointing to the canonical public URL.
+- **Scheduler (`runWeeklyNalaziDrip` in `server.js`):** Checks every 2 hours, sends only between **10:00 and 20:00 Europe/Belgrade**, delivers the next unsent approved finding per user every **7 days** (starting 3 days after first login), respects `obavjestenja_nalazi` and `kanal_obavjestenja`, enforces a daily email cap of `75%` of `RESEND_DAILY_LIMIT` (leaving reserve for auth/comment emails), and includes an HMAC-signed 1-click unsubscribe link (`/api/public/unsubscribe-nalazi/:uid/:sig`).
+- **Resend Quota Dashboard (`#resend_quota_box`, owner-only):** Persisted in PostgreSQL table `email_dnevni_brojac` (updated on every `sendEmail()` call, counting `to` + `bcc`). Displays today's usage vs. `RESEND_DAILY_LIMIT` (default `100`, broken down into findings vs. other emails), current month usage vs. `RESEND_MONTHLY_LIMIT` (default `3000`), 30-day daily peak, and a warning banner above 80%.
 
 ---
 

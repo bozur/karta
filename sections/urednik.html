@@ -200,6 +200,111 @@
         </div>
     </div>
 
+    <!-- Posebni nalazi (weekly evergreen drip — editors propose, owner approves) -->
+    <div id="urednik_posebni_nalazi" class="mt-2" style="display: flex; align-items: center; gap: 10px;">
+        <span><strong>посебни налази</strong> <span id="badge_pending_nalazi" class="badge badge-pill" style="display:none; background:#f5a615; color:#14181f; font-size:0.72rem;"></span><span class="bi bi-arrows-expand ml-2" data-toggle="collapse"
+                data-target="#urednik_posebni_nalazi_podaci" style="cursor: pointer;"></span></span>
+    </div>
+    <div id="urednik_posebni_nalazi_podaci" class="collapse" data-parent="#urednik_content">
+        <div style="margin-top: 8px; font-size: 0.83rem;">
+            <!-- Resend Quota Widget (owner only) -->
+            <div id="resend_quota_box" class="urednik-owner-only nt-section-box" style="display: none; background: #f8f9fa; border-color: #dee2e6;">
+                <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+                    <strong style="color:#222;"><i class="bi bi-envelope-check mr-1"></i>Resend квота е-поште</strong>
+                    <button type="button" id="btn_refresh_resend_quota" class="btn btn-sm btn-outline-secondary" style="padding:1px 7px; font-size:0.72rem;">освјежи</button>
+                </div>
+                <div style="margin-bottom:6px;">
+                    <div style="display:flex; justify-content:space-between; font-size:0.76rem;">
+                        <span>Данас (укупно)</span>
+                        <span id="resend_today_label">—</span>
+                    </div>
+                    <div class="progress" style="height:7px; margin-top:2px;">
+                        <div id="resend_today_bar" class="progress-bar bg-success" role="progressbar" style="width:0%;"></div>
+                    </div>
+                    <div id="resend_today_detail" style="font-size:0.72rem; color:#666; margin-top:2px;">—</div>
+                </div>
+                <div style="margin-bottom:4px;">
+                    <div style="display:flex; justify-content:space-between; font-size:0.76rem;">
+                        <span>Овог мјесеца</span>
+                        <span id="resend_month_label">—</span>
+                    </div>
+                    <div class="progress" style="height:7px; margin-top:2px;">
+                        <div id="resend_month_bar" class="progress-bar bg-success" role="progressbar" style="width:0%;"></div>
+                    </div>
+                </div>
+                <div id="resend_max30_label" style="font-size:0.72rem; color:#555; margin-top:4px;">—</div>
+                <div id="resend_quota_warning" style="display:none; font-size:0.75rem; color:#856404; background:#fff3cd; border:1px solid #ffeeba; border-radius:4px; padding:4px 7px; margin-top:5px;"></div>
+            </div>
+
+            <!-- Content Runway Indicator (owner only) -->
+            <div id="nalazi_runway_box" class="urednik-owner-only nt-section-box" style="display: none; font-size: 0.77rem; line-height: 1.4;">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
+                    <strong><i class="bi bi-calendar-week mr-1"></i>Залиха недјељних налаза</strong>
+                    <span id="nalazi_runway_pill" style="display:inline-block;padding:1px 7px;border-radius:999px;font-size:0.7rem;font-weight:700;">—</span>
+                </div>
+                <div id="nalazi_runway_detail" style="margin-top:4px; color:#333;">—</div>
+            </div>
+
+            <!-- Add / Edit Form -->
+            <div class="nt-section-box">
+                <div style="font-weight: 600; margin-bottom: 5px;" id="nalaz_form_title">Додај посебан налаз / приказ</div>
+                <div id="nalaz_editor_note" style="font-size: 0.74rem; color: #666; margin-bottom: 6px;">
+                    Налази се шаљу пријављеним корисницима редом, једном у 7 дана (10–20h). Сваки предлог уредника чека одобрење власника.
+                </div>
+                <input type="hidden" id="nalaz_edit_id" value="">
+                <div class="form-row mb-1 align-items-end">
+                    <div class="col-3">
+                        <label for="nalaz_redosled" class="mb-0" style="font-size:0.71rem; color:#555;">Ред. бр.</label>
+                        <input type="number" id="nalaz_redosled" class="form-control form-control-sm" value="1" min="1" title="Редослијед слања (мањи број иде први)">
+                    </div>
+                    <div class="col-9">
+                        <label for="nalaz_naslov" class="mb-0" style="font-size:0.71rem; color:#555;">Наслов</label>
+                        <input type="text" id="nalaz_naslov" class="form-control form-control-sm" maxlength="200" placeholder="нпр. Да ли сте знали о Дунаву?">
+                    </div>
+                </div>
+                <div class="form-group mb-1">
+                    <input type="text" id="nalaz_kratak_tekst" class="form-control form-control-sm" maxlength="240" placeholder="Кратак текст за „пуш“ обавјештење (до 240 знакова)">
+                </div>
+                <div class="form-group mb-1">
+                    <textarea id="nalaz_tekst_eposte" class="form-control form-control-sm" rows="3" maxlength="4000" placeholder="Дужи текст за е-пошту..."></textarea>
+                </div>
+                <div class="form-group mb-2">
+                    <input type="text" id="nalaz_url" class="form-control form-control-sm" maxlength="300" placeholder="Стална веза на карти (/s/... или /p/...)">
+                    <div style="font-size:0.7rem; color:#666; margin-top:2px;">Користите само сталне везе. Привремене (/s/...) се при одобрењу власника аутоматски означавају као сталне.</div>
+                </div>
+                <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                    <button type="button" id="btn_sacuvaj_nalaz" class="btn btn-sm btn-warning font-weight-bold" style="color:#14181f;">Сачувај налаз</button>
+                    <button type="button" id="btn_otkazi_izmenu_nalaza" class="btn btn-sm btn-outline-secondary" style="display:none;">Откажи</button>
+                    <span id="nalaz_alerts" style="font-size:0.78rem; flex:1;"></span>
+                </div>
+            </div>
+
+            <!-- List of findings (compact 1-row entries with filter & expandable details) -->
+            <div class="mt-2">
+                <div style="display:flex; align-items:center; justify-content:space-between; gap:6px; margin-bottom:5px; flex-wrap:wrap;">
+                    <span style="font-weight:600;">Листа налаза <small id="nalazi_count_label" class="text-muted"></small></span>
+                </div>
+                <div class="form-row mb-1">
+                    <div class="col-7">
+                        <input type="text" id="nalazi_search_input" class="form-control form-control-sm" placeholder="Претражи наслов..." style="font-size:0.76rem;">
+                    </div>
+                    <div class="col-5">
+                        <select id="nalazi_filter_status" class="form-control form-control-sm" style="font-size:0.76rem;">
+                            <option value="all">Сви статуси</option>
+                            <option value="pending">Чека одобрење</option>
+                            <option value="approved">Одобрено</option>
+                            <option value="paused">Паузирано</option>
+                            <option value="rejected">Одбијено</option>
+                        </select>
+                    </div>
+                </div>
+                <div id="urednik_nalazi_lista" style="max-height: 380px; overflow-y: auto; font-size: 0.78rem;">
+                    <div class="text-muted py-1">Отворите секцију за учитавање...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
     <!-- Nova Tema -->
     <div id="urednik_nova_tema" class="mt-2 urednik-owner-only" style="display: flex; align-items: center; gap: 10px;">
         <span><strong>нова тема</strong><span class="bi bi-arrows-expand ml-2" data-toggle="collapse"

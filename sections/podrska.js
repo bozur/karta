@@ -1502,8 +1502,12 @@ function pripremiDrustveneMreze() {
                     row.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 6px;background:#fff;border:1px solid #e5e7eb;border-radius:4px;margin-bottom:4px;';
                     var info = document.createElement('div');
                     info.style.cssText = 'min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;';
-                    info.innerHTML = '<strong>' + (it.naslov || it.slug).replace(/</g, '&lt;') + '</strong> <span style="color:#666;">(' + (it.broj_stavki || 0) + ' · <i class="bi bi-eye"></i> ' + (it.pregleda || 0) + ')</span><br>' +
-                        '<a href="/s/' + encodeURIComponent(it.slug) + '" target="_blank" style="color:#c87800;">/s/' + it.slug.replace(/</g, '&lt;') + '</a>';
+                    var inNalazi = Number(it.u_nalazima_count) > 0;
+                    var nalazTag = inNalazi
+                        ? ' <span style="display:inline-block;padding:0 5px;border-radius:4px;font-size:0.65rem;font-weight:700;background:#d4edda;color:#155724;border:1px solid #b8dfca;vertical-align:middle;" title="Користи се у Посебним налазима — заштићено од брисања">у налазима</span>'
+                        : '';
+                    info.innerHTML = '<strong>' + (it.naslov || it.slug).replace(/</g, '&lt;') + '</strong> <span style="color:#666;">(' + (it.broj_stavki || 0) + ' · <i class="bi bi-eye"></i> ' + (it.pregleda || 0) + ')</span>' + nalazTag + '<br>' +
+                        '<a href="/s/' + encodeURIComponent(it.slug) + '?preview=1" target="_blank" style="color:#c87800;" title="Отвори као гост (без пријаве)">/s/' + it.slug.replace(/</g, '&lt;') + '</a>';
                     var actions = document.createElement('div');
                     actions.style.cssText = 'display:flex;gap:4px;flex-shrink:0;';
 
@@ -1519,15 +1523,27 @@ function pripremiDrustveneMreze() {
 
                     var delBtn = document.createElement('button');
                     delBtn.type = 'button';
-                    delBtn.className = 'btn btn-xs btn-outline-danger';
-                    delBtn.style.cssText = 'padding:1px 6px;font-size:0.72rem;';
-                    delBtn.innerHTML = '<i class="bi bi-trash"></i>';
-                    delBtn.title = 'Обриши приказ';
-                    delBtn.onclick = function () {
-                        if (!confirm('Обрисати јавни приказ „' + (it.naslov || it.slug) + '“?')) return;
-                        fetch('/api/urednik/javni-prikazi/' + encodeURIComponent(it.id), { method: 'DELETE' })
-                            .then(function () { ucitajUrednikJavnePrikaze(); });
-                    };
+                    if (inNalazi) {
+                        delBtn.className = 'btn btn-xs btn-outline-secondary';
+                        delBtn.style.cssText = 'padding:1px 6px;font-size:0.72rem;opacity:0.6;';
+                        delBtn.innerHTML = '<i class="bi bi-lock-fill"></i>';
+                        delBtn.title = 'Заштићено — веза се користи у Посебним налазима';
+                        delBtn.onclick = function () {
+                            alert('Ова јавна веза се користи у „Уредник → посебни налази“ и не може се обрисати док се тамо не замијени или обрише.');
+                        };
+                    } else {
+                        delBtn.className = 'btn btn-xs btn-outline-danger';
+                        delBtn.style.cssText = 'padding:1px 6px;font-size:0.72rem;';
+                        delBtn.innerHTML = '<i class="bi bi-trash"></i>';
+                        delBtn.title = 'Обриши приказ';
+                        delBtn.onclick = function () {
+                            if (!confirm('Обрисати јавни приказ „' + (it.naslov || it.slug) + '“?')) return;
+                            fetch('/api/urednik/javni-prikazi/' + encodeURIComponent(it.id), { method: 'DELETE' })
+                                .then(function (r) { return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || 'Грешка'); return d; }); })
+                                .then(function () { ucitajUrednikJavnePrikaze(); })
+                                .catch(function (err) { alert(err.message || 'Није могуће обрисати приказ.'); });
+                        };
+                    }
 
                     actions.appendChild(copyBtn);
                     actions.appendChild(delBtn);
@@ -1684,8 +1700,9 @@ function pripremiDrustveneMreze() {
                     var rezBox = document.getElementById('podrska_javni_link_rezultat');
                     var rezInp = document.getElementById('podrska_javni_link_input');
                     var rezOpen = document.getElementById('podrska_javni_link_otvori');
+                    var guestPreviewSuffix = autoplaySuffix ? (autoplaySuffix + '&preview=1') : '?preview=1';
                     if (rezInp) rezInp.value = aktivniJavniUrlDisplay;
-                    if (rezOpen) rezOpen.href = resData.path + autoplaySuffix;
+                    if (rezOpen) rezOpen.href = resData.path + guestPreviewSuffix;
                     if (rezBox) rezBox.style.display = 'block';
 
                     kopirajUTekst(aktivniJavniUrlDisplay, document.getElementById('podrska_javni_link_kopiraj'));
@@ -1718,7 +1735,12 @@ function pripremiDrustveneMreze() {
     if (btnViber) {
         btnViber.onclick = function () {
             var tekst = aktivniJavniNaslov + ': ' + aktivniJavniUrlDisplay;
-            window.open('viber://forward?text=' + encodeURIComponent(tekst), '_blank');
+            var isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || '');
+            if (isMobile) {
+                window.location.href = 'viber://forward?text=' + encodeURIComponent(tekst);
+            } else {
+                window.open('/api/public/share-viber?text=' + encodeURIComponent(tekst), '_blank', 'noopener,noreferrer');
+            }
         };
     }
 
@@ -1730,10 +1752,24 @@ function pripremiDrustveneMreze() {
         };
     }
 
+    var btnTgShare = document.getElementById('podrska_deli_tg');
+    if (btnTgShare) {
+        btnTgShare.onclick = function () {
+            window.open('https://t.me/share/url?url=' + encodeURIComponent(aktivniJavniUrlPunycode) + '&text=' + encodeURIComponent(aktivniJavniNaslov), '_blank', 'noopener,noreferrer');
+        };
+    }
+
     var btnFbShare = document.getElementById('podrska_deli_fb');
     if (btnFbShare) {
         btnFbShare.onclick = function () {
             window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(aktivniJavniUrlPunycode), '_blank', 'noopener,noreferrer');
+        };
+    }
+
+    var btnXShare = document.getElementById('podrska_deli_x');
+    if (btnXShare) {
+        btnXShare.onclick = function () {
+            window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(aktivniJavniNaslov) + '&url=' + encodeURIComponent(aktivniJavniUrlPunycode), '_blank', 'noopener,noreferrer');
         };
     }
 

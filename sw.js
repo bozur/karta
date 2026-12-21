@@ -2,7 +2,7 @@
 // Uses a lightweight network-first navigation fallback (no aggressive asset caching)
 // so users always receive the latest application code and map data.
 
-const SW_VERSION = 'karta-pwa-v1';
+const SW_VERSION = 'karta-pwa-v2';
 
 const OFFLINE_HTML = `<!DOCTYPE html>
 <html lang="sr">
@@ -131,7 +131,9 @@ self.addEventListener('notificationclick', (event) => {
       for (const client of windowClients) {
         if (client.url.startsWith(self.location.origin) && 'focus' in client) {
           if (client.url !== absoluteTarget && 'navigate' in client) {
-            return client.navigate(absoluteTarget).then((navigated) => (navigated || client).focus());
+            return client.navigate(absoluteTarget)
+              .then((navigated) => (navigated || client).focus())
+              .catch(() => self.clients.openWindow ? self.clients.openWindow(absoluteTarget) : client.focus());
           }
           return client.focus();
         }

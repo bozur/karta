@@ -2,7 +2,7 @@
 
 This document describes all features and behaviors of the "korisnik" (user profile) tab for viewing and editing user information.
 
-**Last Updated:** 2026-12-15  
+**Last Updated:** 2026-12-21  
 **Files:** `sections/korisnik.html`, `sections/korisnik.js`, `css/custom.css`, `js/jquery-comments.js`, `server.js`, `slike/avatari/kolekcija/catalog.json`
 
 ---
@@ -32,6 +32,8 @@ The korisnik tab allows logged-in users to view their profile statistics and edi
 | `brojac_pristupa` | INT | DEFAULT 0 | Total login count |
 | `moze_ucitati` | BIT | DEFAULT 0 | Upload permission flag |
 | `nivo_podrske` | VARCHAR(30) | NULL | Support tier (`prijatelj`, `dobrotvor`, `zaduzbinar`), auto-added by `server.js` |
+| `obavjestenja_nalazi` | SMALLINT | NOT NULL DEFAULT 1 | Opt-in for weekly special findings & map displays (Push + email), auto-added by `server.js` |
+| `poslednji_nalaz_poslat` | TIMESTAMPTZ | NULL | Timestamp of the last weekly special finding delivered to the user, auto-added by `server.js` |
 
 ---
 

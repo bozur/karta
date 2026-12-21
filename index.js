@@ -4,11 +4,31 @@ $(document).ready(function () {
     const currentYear = new Date().getFullYear();
     $('#current-year').text(currentYear);
 
-    // Show notice if redirected from an expired/invalid public share link
+    // Show notice if redirected from an expired/invalid public share link & preserve optional safe "next" target
+    let pendingNextPath = '';
+    function sanitizeNextPath(raw) {
+        if (!raw || typeof raw !== 'string') return '';
+        const trimmed = raw.trim();
+        if (!trimmed.startsWith('/') || trimmed.startsWith('//')) return '';
+        if (/^\/(p\/\d+\/\d+\/[a-f0-9]+|s\/[a-z0-9-]+|karta\.html)(\?.*)?$/i.test(trimmed)) {
+            return trimmed.slice(0, 300);
+        }
+        return '';
+    }
     try {
         const params = new URLSearchParams(window.location.search || '');
         if (params.get('veza') === 'istekla') {
             $('#veza-istekla-alert').show();
+        }
+        const nextParam = sanitizeNextPath(params.get('next') || '');
+        if (nextParam) {
+            pendingNextPath = nextParam;
+            sessionStorage.setItem('karta_pending_next', nextParam);
+        } else {
+            const storedNext = sanitizeNextPath(sessionStorage.getItem('karta_pending_next') || '');
+            if (storedNext) pendingNextPath = storedNext;
+        }
+        if (params.get('veza') === 'istekla' && !params.get('next')) {
             if (window.history && window.history.replaceState) {
                 window.history.replaceState({}, '', window.location.pathname);
             }
@@ -160,12 +180,16 @@ $(document).ready(function () {
             const submitLogin = (token) => {
                 const _hp_check = $('#change-logging').find('input[name="_hp_check"]').val();
                 const data = { username, password, remember, _hp_check };
+                if (pendingNextPath) {
+                    data.next = pendingNextPath;
+                }
                 if (token) {
                     data['g-recaptcha-response'] = token;
                 }
 
                 $.post('/api/login', data, function (response) {
                     if (response.success) {
+                        try { sessionStorage.removeItem('karta_pending_next'); } catch (e) {}
                         window.location.href = response.redirect;
                     }
                 }).fail(function (xhr) {
@@ -272,9 +296,13 @@ $(document).ready(function () {
                             url: '/api/auth/google',
                             type: 'POST',
                             contentType: 'application/json',
-                            data: JSON.stringify({ access_token: tokenResponse.access_token }),
+                            data: JSON.stringify({
+                                access_token: tokenResponse.access_token,
+                                next: pendingNextPath || undefined
+                            }),
                             success: function (res) {
                                 if (res.success) {
+                                    try { sessionStorage.removeItem('karta_pending_next'); } catch (e) {}
                                     window.location.href = res.redirect || '/karta.html';
                                 }
                             },

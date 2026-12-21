@@ -19,6 +19,7 @@ window.applyUrednikRoleVisibility = applyUrednikRoleVisibility;
 function initUrednikSection() {
     console.log('Urednik section initialized');
     applyUrednikRoleVisibility();
+    initPosebniNalazi();
     if (window.currentUserIsOwner) {
         initReportedComments();
         initNovaTema();
@@ -4447,6 +4448,7 @@ async function loadUrednikSummaryCounts() {
         updateUrednikBadge('#badge_reported_misljenja', data.reportedMisljenja || 0);
         updateUrednikBadge('#badge_pending_dogadjaja', data.pendingDogadjaja || 0);
         updateUrednikBadge('#badge_pending_zapisa', data.pendingZapisa || 0);
+        updateUrednikBadge('#badge_pending_nalazi', data.pendingNalazi || 0);
 
         // Database backup status
         const b = data.backup || {};
@@ -4730,4 +4732,380 @@ async function loadSystemAnalytics(forceRefresh) {
         $loading.hide();
         $btn.prop('disabled', false);
     }
+}
+
+// =========================================================================
+// Posebni nalazi (Weekly evergreen drip) & Resend Quota Dashboard
+// =========================================================================
+
+function escapeNalazHtml(str) {
+    return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
+function renderResendQuota(q) {
+    const box = document.getElementById('resend_quota_box');
+    if (!box || !q || !window.currentUserIsOwner) return;
+    box.style.display = 'block';
+
+    const dailyLimit = Math.max(1, q.dailyLimit || 100);
+    const monthlyLimit = Math.max(1, q.monthlyLimit || 3000);
+    const todayPct = Math.min(100, Math.round(((q.todayTotal || 0) / dailyLimit) * 100));
+    const monthPct = Math.min(100, Math.round(((q.monthTotal || 0) / monthlyLimit) * 100));
+
+    const barClass = (pct) => pct >= 90 ? 'bg-danger' : (pct >= 70 ? 'bg-warning' : 'bg-success');
+
+    $('#resend_today_label').text(`${q.todayTotal || 0} / ${dailyLimit} (${todayPct}%)`);
+    $('#resend_today_bar').css('width', todayPct + '%').removeClass('bg-success bg-warning bg-danger').addClass(barClass(todayPct));
+    const otherToday = Math.max(0, (q.todayTotal || 0) - (q.todayNalazi || 0));
+    $('#resend_today_detail').text(`Од тога налази: ${q.todayNalazi || 0} (дневни лимит за серију: ${q.dailyNalaziCap || 75}), остало: ${otherToday}`);
+
+    $('#resend_month_label').text(`${q.monthTotal || 0} / ${monthlyLimit} (${monthPct}%)`);
+    $('#resend_month_bar').css('width', monthPct + '%').removeClass('bg-success bg-warning bg-danger').addClass(barClass(monthPct));
+
+    $('#resend_max30_label').text(`Максимум у једном дану (посљедњих 30 дана): ${q.maxDayLast30 || 0} порука.`);
+
+    const $warn = $('#resend_quota_warning');
+    if (todayPct >= 80 || monthPct >= 80) {
+        $warn.text('Потрошња Resend квоте је прешла 80% — размотрите на вријеме повећање плана.').show();
+    } else {
+        $warn.hide();
+    }
+}
+
+function formatSrShortDate(iso) {
+    if (!iso) return '—';
+    const d = new Date(iso);
+    if (isNaN(d.getTime())) return '—';
+    const dd = String(d.getDate()).padStart(2, '0');
+    const mm = String(d.getMonth() + 1).padStart(2, '0');
+    return `${dd}.${mm}.${d.getFullYear()}.`;
+}
+
+function renderNalaziRunway(rw) {
+    const box = document.getElementById('nalazi_runway_box');
+    if (!box || !rw || !window.currentUserIsOwner) return;
+    box.style.display = 'block';
+
+    const wMin = parseInt(rw.minWeeksRemaining, 10) || 0;
+    const wNew = parseInt(rw.weeksForNewUsers, 10) || 0;
+    const pill = document.getElementById('nalazi_runway_pill');
+
+    if (wMin === 0) {
+        box.style.background = '#fff5f5';
+        box.style.borderColor = '#f5c6cb';
+        pill.style.cssText = 'display:inline-block;padding:1px 7px;border-radius:999px;font-size:0.7rem;font-weight:700;background:#f8d7da;color:#721c24;border:1px solid #f5c6cb;';
+        pill.textContent = '0 недјеља!';
+    } else if (wMin <= 3) {
+        box.style.background = '#fff9ec';
+        box.style.borderColor = '#ffe08a';
+        pill.style.cssText = 'display:inline-block;padding:1px 7px;border-radius:999px;font-size:0.7rem;font-weight:700;background:#fff3cd;color:#856404;border:1px solid #ffe08a;';
+        pill.textContent = `${wMin} нед.`;
+    } else {
+        box.style.background = '#f3faf5';
+        box.style.borderColor = '#c5e3cd';
+        pill.style.cssText = 'display:inline-block;padding:1px 7px;border-radius:999px;font-size:0.7rem;font-weight:700;background:#d4edda;color:#155724;border:1px solid #b8dfca;';
+        pill.textContent = `${wMin} нед.`;
+    }
+
+    let html = `Активних одобрених налаза: <strong>${wNew}</strong>`;
+    if (wNew > 0) {
+        html += ` (за нове кориснике покривено до <strong>${formatSrShortDate(rw.coveredUntilNew)}</strong>).`;
+    } else {
+        html += ' — нема активних налаза за слање.';
+    }
+    if (wNew > 0) {
+        if (wMin === 0) {
+            html += `<br><span style="color:#721c24;font-weight:600;">${rw.usersAtEnd > 0 ? `${rw.usersAtEnd} корисник(а) је већ примило све налазе` : 'Залиха је исцрпљена'} — додајте нове!</span>`;
+        } else {
+            html += `<br>Најнапреднијем кориснику покривено до <strong>${formatSrShortDate(rw.coveredUntilOldest)}</strong>.`;
+        }
+    }
+    document.getElementById('nalazi_runway_detail').innerHTML = html;
+}
+
+function resetNalazForm() {
+    $('#nalaz_edit_id').val('');
+    const nextNum = window._nextNalazRedosled || 1;
+    $('#nalaz_redosled').val(String(nextNum));
+    $('#nalaz_naslov').val('');
+    $('#nalaz_kratak_tekst').val('');
+    $('#nalaz_tekst_eposte').val('');
+    $('#nalaz_url').val('');
+    $('#nalaz_form_title').text('Додај посебан налаз / приказ');
+    $('#btn_sacuvaj_nalaz').text(window.currentUserIsOwner ? 'Сачувај и одобри' : 'Пошаљи предлог');
+    $('#btn_otkazi_izmenu_nalaza').hide();
+}
+
+function getNalazStatusPill(item) {
+    const base = 'display:inline-block;padding:1px 6px;border-radius:999px;font-size:0.68rem;font-weight:700;line-height:1.35;white-space:nowrap;';
+    if (item.status === 'approved') {
+        return item.aktivan
+            ? `<div style="${base}background:#d4edda;color:#155724;border:1px solid #b8dfca;">одобрено</div>`
+            : `<div style="${base}background:#e9ecef;color:#495057;border:1px solid #ced4da;">паузирано</div>`;
+    }
+    if (item.status === 'rejected') {
+        return `<div style="${base}background:#f8d7da;color:#721c24;border:1px solid #f5c6cb;">одбијено</div>`;
+    }
+    return `<div style="${base}background:#fff3cd;color:#856404;border:1px solid #ffe08a;">чека одобрење</div>`;
+}
+
+function getNalazLinkPill(linkStatus) {
+    const base = 'display:inline-block;padding:1px 5px;border-radius:4px;font-size:0.67rem;font-weight:600;margin-left:5px;';
+    if (linkStatus === 'permanent') {
+        return `<div style="${base}background:#e6f4ea;color:#137333;border:1px solid #c5e3cd;">стална веза</div>`;
+    }
+    if (linkStatus === 'temporary') {
+        return `<div style="${base}background:#fff3cd;color:#856404;border:1px solid #ffe08a;">привремена (90 д.)</div>`;
+    }
+    if (linkStatus === 'missing') {
+        return `<div style="${base}background:#f8d7da;color:#721c24;border:1px solid #f5c6cb;">непостојећа веза!</div>`;
+    }
+    return '';
+}
+
+function renderPosebniNalaziList() {
+    const lista = document.getElementById('urednik_nalazi_lista');
+    if (!lista) return;
+    const allItems = Array.isArray(window._cachedPosebniNalazi) ? window._cachedPosebniNalazi : [];
+    const isOwner = Boolean(window.currentUserIsOwner);
+    const search = ($('#nalazi_search_input').val() || '').trim().toLowerCase();
+    const filter = ($('#nalazi_filter_status').val() || 'all');
+
+    const items = allItems.filter(it => {
+        if (filter === 'pending' && it.status !== 'pending') return false;
+        if (filter === 'approved' && !(it.status === 'approved' && it.aktivan)) return false;
+        if (filter === 'paused' && !(it.status === 'approved' && !it.aktivan)) return false;
+        if (filter === 'rejected' && it.status !== 'rejected') return false;
+        if (search) {
+            const hay = `${it.redosled} ${it.naslov || ''} ${it.kratak_tekst || ''} ${it.predlozio_korisnik || ''}`.toLowerCase();
+            if (!hay.includes(search)) return false;
+        }
+        return true;
+    });
+
+    $('#nalazi_count_label').text(`(${items.length} / ${allItems.length})`);
+
+    if (items.length === 0) {
+        lista.innerHTML = '<div class="text-muted py-1">Нема налаза за изабрани филтер.</div>';
+        return;
+    }
+
+    lista.innerHTML = '';
+
+    items.forEach(item => {
+        const sent = parseInt(item.isporuceno, 10) || 0;
+        const opened = parseInt(item.otvoreno, 10) || 0;
+        const pct = sent > 0 ? Math.round((opened / sent) * 100) : 0;
+        const canEditOrDel = isOwner || (Number(item.predlozio_id) === Number(window.currentUserId) && item.status === 'pending');
+
+        let btnsHtml = '';
+        if (isOwner && item.status === 'pending') {
+            btnsHtml += `<button type="button" class="btn btn-sm btn-success py-0 px-2 btn-nalaz-status" data-id="${item.id}" data-action="approve">Одобри</button> `;
+            btnsHtml += `<button type="button" class="btn btn-sm btn-outline-danger py-0 px-2 btn-nalaz-status" data-id="${item.id}" data-action="reject">Одбиј</button> `;
+        }
+        if (isOwner && item.status === 'approved') {
+            btnsHtml += `<button type="button" class="btn btn-sm btn-outline-secondary py-0 px-2 btn-nalaz-status" data-id="${item.id}" data-action="toggle_active">${item.aktivan ? 'Паузирај' : 'Активирај'}</button> `;
+            btnsHtml += `<button type="button" class="btn btn-sm btn-outline-warning py-0 px-2 btn-nalaz-test" data-id="${item.id}" style="color:#7a4c00;">Проба</button> `;
+        }
+        if (canEditOrDel) {
+            btnsHtml += `<button type="button" class="btn btn-sm btn-outline-primary py-0 px-2 btn-nalaz-edit" data-id="${item.id}">Измјени</button> `;
+            btnsHtml += `<button type="button" class="btn btn-sm btn-outline-danger py-0 px-2 btn-nalaz-del" data-id="${item.id}"><i class="bi bi-trash"></i></button>`;
+        }
+
+        const wrap = document.createElement('div');
+        wrap.style.cssText = 'background:#fff; border:1px solid #dee2e6; border-radius:4px; margin-bottom:4px; overflow:hidden;';
+
+        const header = document.createElement('div');
+        header.className = 'nalaz-row-toggle';
+        header.style.cssText = 'display:flex; align-items:center; gap:6px; padding:5px 7px; cursor:pointer; user-select:none;';
+        header.innerHTML = `
+            <strong style="min-width:26px; font-size:0.74rem; color:#555;">#${escapeNalazHtml(item.redosled)}</strong>
+            <div style="flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:600; color:#222;" title="${escapeNalazHtml(item.naslov)}">${escapeNalazHtml(item.naslov)}</div>
+            ${getNalazStatusPill(item)}
+            <small style="color:#666; white-space:nowrap; font-size:0.7rem;" title="Послато / Отворено">${sent} · <i class="bi bi-eye"></i> ${opened}${sent > 0 ? ` (${pct}%)` : ''}</small>
+            <i class="bi bi-chevron-down nalaz-chevron" style="font-size:0.72rem; color:#666; transition:transform 0.15s;"></i>
+        `;
+
+        const details = document.createElement('div');
+        details.className = 'nalaz-row-details';
+        details.style.cssText = 'display:none; padding:7px 8px; border-top:1px solid #eceef1; background:#fafbfc; font-size:0.76rem; line-height:1.45;';
+        const safeEmailBody = escapeNalazHtml(item.tekst_eposte || '').replace(/\r?\n/g, '<br>');
+        const safeUrl = escapeNalazHtml(item.url || '');
+        const openHref = item.url ? (item.url.startsWith('/') ? item.url + (item.url.includes('?') ? '&' : '?') + 'preview=1' : item.url) : '';
+
+        details.innerHTML = `
+            <div style="margin-bottom:4px;"><strong>Пуш текст:</strong> ${escapeNalazHtml(item.kratak_tekst)}</div>
+            <div style="margin-bottom:5px; padding:6px 8px; background:#fff; border:1px solid #e5e7eb; border-radius:4px; max-height:160px; overflow-y:auto;">
+                <div style="font-size:0.7rem; color:#666; margin-bottom:2px;"><strong>Пун текст за е-пошту:</strong></div>
+                ${safeEmailBody}
+            </div>
+            ${item.url ? `<div style="margin-bottom:4px; display:flex; align-items:center; flex-wrap:wrap;"><strong>Веза:</strong>&nbsp;<a href="${escapeNalazHtml(openHref)}" target="_blank" style="color:#c87800; word-break:break-all;">${safeUrl}</a>${getNalazLinkPill(item.link_status)}</div>` : ''}
+            <div style="font-size:0.71rem; color:#777; margin-bottom:6px;">Предложио: ${escapeNalazHtml(item.predlozio_korisnik || 'уредник')} · Послато: <strong>${sent}</strong> · Отворено: <strong>${opened}</strong>${sent > 0 ? ` (${pct}%)` : ''}</div>
+            <div style="display:flex; flex-wrap:wrap; gap:4px;">${btnsHtml}</div>
+        `;
+
+        header.addEventListener('click', () => {
+            const isOpen = details.style.display === 'block';
+            details.style.display = isOpen ? 'none' : 'block';
+            const chev = header.querySelector('.nalaz-chevron');
+            if (chev) chev.style.transform = isOpen ? '' : 'rotate(180deg)';
+        });
+
+        wrap.appendChild(header);
+        wrap.appendChild(details);
+        lista.appendChild(wrap);
+    });
+
+    $(lista).find('.btn-nalaz-status').off('click').on('click', async function (e) {
+        e.stopPropagation();
+        const id = $(this).data('id');
+        const action = $(this).data('action');
+        const r = await fetch(`/api/urednik/posebni-nalazi/${id}/status`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ action })
+        });
+        if (r.ok) {
+            loadPosebniNalazi();
+            loadUrednikSummaryCounts();
+        }
+    });
+
+    $(lista).find('.btn-nalaz-test').off('click').on('click', async function (e) {
+        e.stopPropagation();
+        const id = $(this).data('id');
+        const $b = $(this);
+        $b.prop('disabled', true);
+        try {
+            const r = await fetch(`/api/urednik/posebni-nalazi/${id}/test`, { method: 'POST' });
+            const d = await r.json();
+            if (!r.ok) throw new Error(d.error || 'Грешка');
+            $('#nalaz_alerts').css('color', '#1f7a33').text(d.message || 'Пробно послато.');
+            if (d.quota) renderResendQuota(d.quota);
+        } catch (err) {
+            $('#nalaz_alerts').css('color', '#dc3545').text(err.message || 'Грешка при пробном слању.');
+        } finally {
+            $b.prop('disabled', false);
+        }
+    });
+
+    $(lista).find('.btn-nalaz-edit').off('click').on('click', function (e) {
+        e.stopPropagation();
+        const id = Number($(this).data('id'));
+        const item = (window._cachedPosebniNalazi || []).find(x => Number(x.id) === id);
+        if (!item) return;
+        $('#nalaz_edit_id').val(item.id);
+        $('#nalaz_redosled').val(item.redosled || 1);
+        $('#nalaz_naslov').val(item.naslov || '');
+        $('#nalaz_kratak_tekst').val(item.kratak_tekst || '');
+        $('#nalaz_tekst_eposte').val(item.tekst_eposte || '');
+        $('#nalaz_url').val(item.url || '');
+        $('#nalaz_form_title').text(`Измјена налаза #${item.id}`);
+        $('#btn_sacuvaj_nalaz').text('Сачувај измјене');
+        $('#btn_otkazi_izmenu_nalaza').show();
+        const fEl = document.getElementById('nalaz_form_title');
+        if (fEl && fEl.scrollIntoView) fEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+
+    $(lista).find('.btn-nalaz-del').off('click').on('click', async function (e) {
+        e.stopPropagation();
+        const id = $(this).data('id');
+        if (!confirm('Обрисати овај посебан налаз?')) return;
+        const r = await fetch(`/api/urednik/posebni-nalazi/${id}`, { method: 'DELETE' });
+        if (r.ok) {
+            loadPosebniNalazi();
+            loadUrednikSummaryCounts();
+        }
+    });
+}
+
+async function loadPosebniNalazi() {
+    const lista = document.getElementById('urednik_nalazi_lista');
+    if (!lista) return;
+    lista.innerHTML = '<div class="text-muted py-1">Учитавање...</div>';
+
+    try {
+        const res = await fetch('/api/urednik/posebni-nalazi', { cache: 'no-store' });
+        const data = await res.json();
+        if (!res.ok || !data.success) throw new Error(data.error || 'Грешка');
+
+        if (data.isOwner && data.quota) {
+            renderResendQuota(data.quota);
+        }
+        if (data.isOwner && data.runway) {
+            renderNalaziRunway(data.runway);
+        }
+
+        window._nextNalazRedosled = data.nextRedosled || 1;
+        if (!$('#nalaz_edit_id').val()) {
+            $('#nalaz_redosled').val(String(window._nextNalazRedosled));
+        }
+
+        window._cachedPosebniNalazi = Array.isArray(data.nalazi) ? data.nalazi : [];
+        renderPosebniNalaziList();
+    } catch (err) {
+        console.error('Error loading posebni nalazi:', err);
+        lista.innerHTML = `<div class="text-danger py-1">${escapeNalazHtml(err.message || 'Грешка при учитавању.')}</div>`;
+    }
+}
+
+function initPosebniNalazi() {
+    resetNalazForm();
+    const noteEl = document.getElementById('nalaz_editor_note');
+    if (noteEl && window.currentUserIsOwner) {
+        noteEl.textContent = 'Налази се шаљу пријављеним корисницима редом, једном у 7 дана (10–20h). Ваши уноси су одмах одобрени, а предлози уредника чекају ваше одобрење.';
+    }
+
+    $('#urednik_posebni_nalazi_podaci').off('show.bs.collapse').on('show.bs.collapse', function () {
+        loadPosebniNalazi();
+    });
+
+    $('#nalazi_search_input').off('input').on('input', renderPosebniNalaziList);
+    $('#nalazi_filter_status').off('change').on('change', renderPosebniNalaziList);
+
+    $('#btn_refresh_resend_quota').off('click').on('click', async function () {
+        try {
+            const r = await fetch('/api/urednik/resend-quota', { cache: 'no-store' });
+            const d = await r.json();
+            if (r.ok && d.quota) renderResendQuota(d.quota);
+        } catch (e) {}
+    });
+
+    $('#btn_otkazi_izmenu_nalaza').off('click').on('click', resetNalazForm);
+
+    $('#btn_sacuvaj_nalaz').off('click').on('click', async function () {
+        const editId = $('#nalaz_edit_id').val();
+        const payload = {
+            redosled: parseInt($('#nalaz_redosled').val(), 10) || (window._nextNalazRedosled || 1),
+            naslov: ($('#nalaz_naslov').val() || '').trim(),
+            kratak_tekst: ($('#nalaz_kratak_tekst').val() || '').trim(),
+            tekst_eposte: ($('#nalaz_tekst_eposte').val() || '').trim(),
+            url: ($('#nalaz_url').val() || '').trim()
+        };
+        const $alert = $('#nalaz_alerts');
+        $alert.text('');
+
+        try {
+            const endpoint = editId ? `/api/urednik/posebni-nalazi/${editId}` : '/api/urednik/posebni-nalazi';
+            const method = editId ? 'PUT' : 'POST';
+            const r = await fetch(endpoint, {
+                method,
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+            });
+            const d = await r.json();
+            if (!r.ok || !d.success) throw new Error(d.error || 'Грешка при чувању.');
+            $alert.css('color', '#1f7a33').text(d.message || 'Сачувано.');
+            await loadPosebniNalazi();
+            resetNalazForm();
+            loadUrednikSummaryCounts();
+        } catch (err) {
+            $alert.css('color', '#dc3545').text(err.message || 'Грешка.');
+        }
+    });
 }

@@ -128,6 +128,10 @@ function populateEditForm(user) {
         ? true
         : (user.obavjestenja_misljenja == 1 || user.obavjestenja_misljenja === true);
     $('#edit_obavjestenja_misljenja').prop('checked', misljenjaNotif);
+    const nalaziNotif = (user.obavjestenja_nalazi === undefined || user.obavjestenja_nalazi === null)
+        ? true
+        : (user.obavjestenja_nalazi == 1 || user.obavjestenja_nalazi === true);
+    $('#edit_obavjestenja_nalazi').prop('checked', nalaziNotif);
     $('#edit_kanal_obavjestenja').val(user.kanal_obavjestenja || 'email');
     if (typeof refreshPushUiState === 'function') {
         refreshPushUiState(user.push_devices_count);
@@ -727,6 +731,7 @@ function initKorisnikSection() {
         const potvrdi_lozinka = $('#edit_potvrdi_lozinka').val();
         const obavjestenja = $('#edit_obavjestenja').is(':checked') ? 1 : 0;
         const obavjestenja_misljenja = $('#edit_obavjestenja_misljenja').is(':checked') ? 1 : 0;
+        const obavjestenja_nalazi = $('#edit_obavjestenja_nalazi').is(':checked') ? 1 : 0;
 
         let hasError = false;
 
@@ -806,6 +811,7 @@ function initKorisnikSection() {
                     nova_lozinka: nova_lozinka || null,
                     obavjestenja: obavjestenja,
                     obavjestenja_misljenja: obavjestenja_misljenja,
+                    obavjestenja_nalazi: obavjestenja_nalazi,
                     kanal_obavjestenja: $('#edit_kanal_obavjestenja').val() || 'email'
                 };
 

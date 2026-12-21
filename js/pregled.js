@@ -1,6 +1,23 @@
 (function () {
     'use strict';
 
+    // Preserve current preview path on all login CTA links so users return to the exact item/set after signing in
+    var currentLoginUrl = '/';
+    try {
+        var curParams = new URLSearchParams(window.location.search || '');
+        var cleanNextPath = window.location.pathname || '';
+        if (curParams.get('autoplay') === '1') {
+            cleanNextPath += '?autoplay=1';
+        }
+        if (/^\/(p\/\d+\/\d+\/[a-f0-9]+|s\/[a-z0-9-]+)/i.test(cleanNextPath)) {
+            currentLoginUrl = '/?next=' + encodeURIComponent(cleanNextPath);
+        }
+        var loginLinks = document.querySelectorAll('a[data-login-cta="1"]');
+        for (var li = 0; li < loginLinks.length; li++) {
+            loginLinks[li].setAttribute('href', currentLoginUrl);
+        }
+    } catch (e) {}
+
     function escapeHtml(str) {
         return String(str || '')
             .replace(/&/g, '&amp;')
@@ -400,9 +417,9 @@
                 html += '<div style="font-size:0.75rem;color:#555;margin-top:4px;"><b>Извор:</b> ' + linkifyIzvor(p.izv) + '</div>';
             }
             if (!data.punOpis) {
-                html += '<a href="/" class="pregled-popup-cta">Пријави се за пун опис и изворе</a>';
+                html += '<a href="' + currentLoginUrl + '" class="pregled-popup-cta">Пријави се за пун опис и изворе</a>';
             } else {
-                html += '<a href="/" class="pregled-popup-cta">Отвори у КАРТА.СРБ</a>';
+                html += '<a href="' + currentLoginUrl + '" class="pregled-popup-cta">Отвори у КАРТА.СРБ</a>';
             }
             html += '</div>';
             return html;

@@ -782,8 +782,33 @@ async function requireUrednikAccess(req, res) {
 
 // API Routes
 
-// Email helper function using Resend API
-async function sendEmail({ to, subject, html, bcc }) {
+// Email helper function using Resend API (+ persistent daily/monthly quota tracking)
+const RESEND_DAILY_LIMIT = parseInt(process.env.RESEND_DAILY_LIMIT, 10) || 100;
+const RESEND_MONTHLY_LIMIT = parseInt(process.env.RESEND_MONTHLY_LIMIT, 10) || 3000;
+let lastResendHeaderQuota = null;
+
+async function recordEmailQuotaUsage(recipientCount, isNalaz = false) {
+    try {
+        const count = Math.max(1, parseInt(recipientCount, 10) || 1);
+        const nalaziInc = isNalaz ? count : 0;
+        const pool = await poolPromise;
+        await pool.request()
+            .input('ukupno', sql.Int, count)
+            .input('nalazi', sql.Int, nalaziInc)
+            .query(`
+                INSERT INTO email_dnevni_brojac (datum, ukupno, nalazi, azurirano)
+                VALUES (CURRENT_DATE, @ukupno, @nalazi, NOW())
+                ON CONFLICT (datum) DO UPDATE
+                SET ukupno = email_dnevni_brojac.ukupno + EXCLUDED.ukupno,
+                    nalazi = email_dnevni_brojac.nalazi + EXCLUDED.nalazi,
+                    azurirano = NOW()
+            `);
+    } catch (err) {
+        console.warn('Could not record email quota usage:', err.message);
+    }
+}
+
+async function sendEmail({ to, subject, html, bcc, category }) {
     const apiKey = process.env.RESEND_API_KEY;
     if (!apiKey) {
         console.error('RESEND_API_KEY is missing in .env file');
@@ -791,14 +816,16 @@ async function sendEmail({ to, subject, html, bcc }) {
     }
 
     try {
+        const toList = Array.isArray(to) ? to.filter(Boolean) : (to ? [to] : []);
+        const bccList = Array.isArray(bcc) ? bcc.filter(Boolean) : (bcc ? [bcc] : []);
         const payload = {
             from: 'Kontakt obrazac <kontakt@xn--80aa2azak.xn--90a3ac>',
-            to: Array.isArray(to) ? to : [to],
+            to: toList,
             subject: subject,
             html: html
         };
-        if (bcc) {
-            payload.bcc = Array.isArray(bcc) ? bcc : [bcc];
+        if (bccList.length > 0) {
+            payload.bcc = bccList;
         }
 
         const response = await axios.post('https://api.resend.com/emails', payload, {
@@ -807,6 +834,22 @@ async function sendEmail({ to, subject, html, bcc }) {
                 'Content-Type': 'application/json'
             }
         });
+
+        // Capture Resend quota headers if exposed by API
+        try {
+            const h = response.headers || {};
+            if (h['x-resend-daily-quota'] || h['ratelimit-remaining']) {
+                lastResendHeaderQuota = {
+                    dailyQuotaUsed: h['x-resend-daily-quota'] ? Number(h['x-resend-daily-quota']) : null,
+                    rateRemaining: h['ratelimit-remaining'] ? Number(h['ratelimit-remaining']) : null,
+                    updatedAt: new Date().toISOString()
+                };
+            }
+        } catch (e) {}
+
+        // Persist count in PostgreSQL (background, never blocks email result)
+        recordEmailQuotaUsage(toList.length + bccList.length, category === 'nalaz');
+
         return response.data;
     } catch (error) {
         const errorData = error.response ? error.response.data : error.message;
@@ -3379,7 +3422,7 @@ app.get('/api/user-info', async (req, res) => {
         // 1. Fetch user profile
         const userResult = await pool.request()
             .input('id', sql.Int, userId)
-            .query("SELECT id, ime, prezime, korisnik, eposta, slika_url, pristup0, pristup1, brojac_pristupa, obavjestenja, COALESCE(obavjestenja_misljenja, 1) AS obavjestenja_misljenja, COALESCE(kanal_obavjestenja, 'email') AS kanal_obavjestenja FROM korisnik WHERE id = @id");
+            .query("SELECT id, ime, prezime, korisnik, eposta, slika_url, pristup0, pristup1, brojac_pristupa, obavjestenja, COALESCE(obavjestenja_misljenja, 1) AS obavjestenja_misljenja, COALESCE(obavjestenja_nalazi, 1) AS obavjestenja_nalazi, COALESCE(kanal_obavjestenja, 'email') AS kanal_obavjestenja FROM korisnik WHERE id = @id");
 
         if (userResult.recordset.length === 0) {
             return res.status(404).json({ error: 'User not found' });
@@ -3456,6 +3499,7 @@ app.get('/api/user-info', async (req, res) => {
                 brojac_pristupa: user.brojac_pristupa,
                 obavjestenja: user.obavjestenja,
                 obavjestenja_misljenja: user.obavjestenja_misljenja,
+                obavjestenja_nalazi: user.obavjestenja_nalazi,
                 kanal_obavjestenja: normalizeNotificationChannel(user.kanal_obavjestenja),
                 push_devices_count: pushDevicesCount,
                 points: avatarEligibility.points,
@@ -3541,7 +3585,7 @@ app.put('/api/user/update', async (req, res) => {
         return res.status(401).json({ error: 'Not authenticated' });
     }
 
-    const { ime, prezime, korisnik, eposta, slika_url, lozinka, nova_lozinka, obavjestenja, obavjestenja_misljenja, kanal_obavjestenja } = req.body;
+    const { ime, prezime, korisnik, eposta, slika_url, lozinka, nova_lozinka, obavjestenja, obavjestenja_misljenja, obavjestenja_nalazi, kanal_obavjestenja } = req.body;
 
     // Validate mandatory fields
     if (!eposta || !lozinka) {
@@ -3657,6 +3701,11 @@ app.put('/api/user/update', async (req, res) => {
         if (obavjestenja_misljenja !== null && obavjestenja_misljenja !== undefined) {
             updateFields.push('obavjestenja_misljenja = @obavjestenja_misljenja');
             request.input('obavjestenja_misljenja', sql.Int, obavjestenja_misljenja ? 1 : 0);
+        }
+
+        if (obavjestenja_nalazi !== null && obavjestenja_nalazi !== undefined) {
+            updateFields.push('obavjestenja_nalazi = @obavjestenja_nalazi');
+            request.input('obavjestenja_nalazi', sql.Int, obavjestenja_nalazi ? 1 : 0);
         }
 
         if (kanal_obavjestenja !== null && kanal_obavjestenja !== undefined) {
@@ -3836,7 +3885,7 @@ app.post('/api/login', authLimiter, async (req, res) => {
         return res.status(400).json({ error: botCheck.error });
     }
 
-    const { username, password, remember } = req.body;
+    const { username, password, remember, next } = req.body;
 
     try {
         const pool = await poolPromise;
@@ -3904,8 +3953,9 @@ app.post('/api/login', authLimiter, async (req, res) => {
                 console.error('CRITICAL: Session save error during login:', err);
                 return res.status(500).json({ error: 'Internal server error' });
             }
-            console.log(`✓ Session saved for user ${user.id}. Redirecting to /karta.html`);
-            res.json({ success: true, redirect: '/karta.html' });
+            const redirectTarget = resolveLoginRedirect(next);
+            console.log(`✓ Session saved for user ${user.id}. Redirecting to ${redirectTarget}`);
+            res.json({ success: true, redirect: redirectTarget });
         });
 
     } catch (err) {
@@ -3916,7 +3966,7 @@ app.post('/api/login', authLimiter, async (req, res) => {
 
 // POST /api/auth/google - Google OAuth 2.0 / OpenID Connect Login & Registration
 app.post('/api/auth/google', authLimiter, async (req, res) => {
-    const { credential, access_token } = req.body;
+    const { credential, access_token, next } = req.body;
 
     if (!credential && !access_token) {
         return res.status(400).json({ error: 'Недостаје Google акредитив.' });
@@ -4051,8 +4101,9 @@ app.post('/api/auth/google', authLimiter, async (req, res) => {
                 console.error('CRITICAL: Session save error during Google login:', err);
                 return res.status(500).json({ error: 'Internal server error' });
             }
-            console.log(`✓ Session saved for Google user ${user.id}. Redirecting to /karta.html`);
-            res.json({ success: true, redirect: '/karta.html' });
+            const redirectTarget = resolveLoginRedirect(next);
+            console.log(`✓ Session saved for Google user ${user.id}. Redirecting to ${redirectTarget}`);
+            res.json({ success: true, redirect: redirectTarget });
         });
 
     } catch (err) {
@@ -5806,7 +5857,8 @@ app.get('/api/urednik/summary-counts', async (req, res) => {
 
         await Promise.all([
             ensureBekapLogTable(pool),
-            ensureCommentsModerationColumn(pool)
+            ensureCommentsModerationColumn(pool),
+            ensurePosebniNalaziSchema()
         ]);
 
         const [
@@ -5815,15 +5867,18 @@ app.get('/api/urednik/summary-counts', async (req, res) => {
             reportedRes,
             themesRes,
             lastDbBackupRes,
-            lastFilesBackupRes
+            lastFilesBackupRes,
+            pendingNalaziRes
         ] = await Promise.all([
             pool.request().query("SELECT COUNT(*) AS count FROM dogadjaji WHERE stanje = '0'"),
             pool.request().query("SELECT COUNT(*) AS count FROM zapisi WHERE stanje = '0'"),
             pool.request().query('SELECT COUNT(*) AS count FROM comments WHERE downvote_count > COALESCE(pregledano_downvotes, 0)'),
             pool.request().query('SELECT id FROM teme'),
             pool.request().query("SELECT id, created_at, napomena FROM bekap_log WHERE COALESCE(tip, 'baza') = 'baza' ORDER BY created_at DESC LIMIT 1"),
-            pool.request().query("SELECT id, created_at, napomena FROM bekap_log WHERE tip = 'fajlovi' ORDER BY created_at DESC LIMIT 1")
+            pool.request().query("SELECT id, created_at, napomena FROM bekap_log WHERE tip = 'fajlovi' ORDER BY created_at DESC LIMIT 1"),
+            pool.request().query("SELECT COUNT(*) AS count FROM posebni_nalazi WHERE status = 'pending'")
         ]);
+        const pendingNalazi = parseInt(pendingNalaziRes.recordset[0]?.count, 10) || 0;
 
         const pendingDogadjaja = parseInt(pendingDogadjajiRes.recordset[0]?.count, 10) || 0;
         const pendingZapisa = parseInt(pendingZapisiRes.recordset[0]?.count, 10) || 0;
@@ -5906,6 +5961,7 @@ app.get('/api/urednik/summary-counts', async (req, res) => {
             pendingDogadjaja,
             pendingZapisa,
             reportedMisljenja,
+            pendingNalazi,
             backup: {
                 lastBackupAt,
                 napomena: lastBackupRow ? lastBackupRow.napomena : null,
@@ -8548,19 +8604,35 @@ app.get('/api/urednik/javni-prikazi', async (req, res) => {
     const perms = await requireUrednikAccess(req, res);
     if (!perms) return;
     try {
+        await ensurePosebniNalaziSchema();
         const pool = await poolPromise;
-        const result = await pool.query(`
-            SELECT jp.id, jp.slug, jp.naslov, jp.opis, jp.tema_id, jp.pun_opis, jp.aktivan,
-                   jp.broj_stavki, jp.is_curated, jp.kreiran, jp.azuriran,
-                   COALESCE(jp.pregleda, 0) AS pregleda, jp.poslednji_pregled,
-                   t.naziv AS tema_naziv, k.korisnik AS kreirao_korisnik
-            FROM javni_prikazi jp
-            LEFT JOIN teme t ON jp.tema_id = t.id
-            LEFT JOIN korisnik k ON jp.kreirao_id = k.id
-            ORDER BY jp.azuriran DESC
-            LIMIT 100
-        `);
-        res.json({ prikazi: result.recordset || [] });
+        const [result, nalazUrlsRes] = await Promise.all([
+            pool.query(`
+                SELECT jp.id, jp.slug, jp.naslov, jp.opis, jp.tema_id, jp.pun_opis, jp.aktivan,
+                       jp.broj_stavki, jp.is_curated, jp.kreiran, jp.azuriran,
+                       COALESCE(jp.pregleda, 0) AS pregleda, jp.poslednji_pregled,
+                       t.naziv AS tema_naziv, k.korisnik AS kreirao_korisnik
+                FROM javni_prikazi jp
+                LEFT JOIN teme t ON jp.tema_id = t.id
+                LEFT JOIN korisnik k ON jp.kreirao_id = k.id
+                ORDER BY jp.azuriran DESC
+                LIMIT 100
+            `),
+            pool.query("SELECT url FROM posebni_nalazi WHERE url IS NOT NULL AND url <> ''")
+        ]);
+        const slugUsageMap = new Map();
+        for (const nr of (nalazUrlsRes.recordset || [])) {
+            const m = String(nr.url || '').match(/\/s\/([a-z0-9-]+)/i);
+            if (m) {
+                const s = m[1].toLowerCase();
+                slugUsageMap.set(s, (slugUsageMap.get(s) || 0) + 1);
+            }
+        }
+        const prikazi = (result.recordset || []).map(r => ({
+            ...r,
+            u_nalazima_count: slugUsageMap.get(String(r.slug || '').toLowerCase()) || 0
+        }));
+        res.json({ prikazi });
     } catch (err) {
         console.error('Error listing javni_prikazi:', err);
         res.status(500).json({ error: 'Грешка при учитавању јавних приказа.' });
@@ -8575,7 +8647,25 @@ app.delete('/api/urednik/javni-prikazi/:id', async (req, res) => {
         return res.status(400).json({ error: 'Неисправан ID.' });
     }
     try {
+        await ensurePosebniNalaziSchema();
         const pool = await poolPromise;
+        const lookupRes = await pool.request()
+            .input('id', sql.Int, id)
+            .query('SELECT slug FROM javni_prikazi WHERE id = @id LIMIT 1');
+        if (lookupRes.recordset.length === 0) {
+            return res.status(404).json({ error: 'Приказ није пронађен.' });
+        }
+        const slug = String(lookupRes.recordset[0].slug || '').toLowerCase();
+        const refRes = await pool.request()
+            .input('pattern', sql.NVarChar, `%/s/${slug}%`)
+            .query('SELECT COUNT(*)::int AS cnt FROM posebni_nalazi WHERE LOWER(COALESCE(url, \'\')) LIKE @pattern');
+        const refCount = parseInt(refRes.recordset[0]?.cnt, 10) || 0;
+        if (refCount > 0) {
+            return res.status(409).json({
+                error: `Ова јавна веза (/s/${slug}) се користи у Посебним налазима (${refCount}) и заштићена је од брисања. Прво је замијените или обришите у Уредник → посебни налази.`
+            });
+        }
+
         const delRes = await pool.request()
             .input('id', sql.Int, id)
             .query('DELETE FROM javni_prikazi WHERE id = @id RETURNING slug');
@@ -8737,11 +8827,39 @@ app.get('/api/public/og-image/p/:temaId/:itemId/:sig.jpg', publicPreviewLimiter,
     }
 });
 
+function resolveLoginRedirect(rawNext) {
+    if (!rawNext || typeof rawNext !== 'string') return '/karta.html';
+    const trimmed = rawNext.trim();
+    if (!trimmed.startsWith('/') || trimmed.startsWith('//')) return '/karta.html';
+
+    const pMatch = trimmed.match(/^\/p\/(\d+)\/(\d+)\/[a-f0-9]+/i);
+    if (pMatch) {
+        return `/karta.html?open=p:${pMatch[1]}:${pMatch[2]}`;
+    }
+
+    const sMatch = trimmed.match(/^\/s\/([a-z0-9-]+)(?:\?(.*))?$/i);
+    if (sMatch) {
+        const q = sMatch[2] ? new URLSearchParams(sMatch[2]) : null;
+        const autoplay = q && q.get('autoplay') === '1' ? '&autoplay=1' : '';
+        return `/karta.html?open=s:${sMatch[1].toLowerCase()}${autoplay}`;
+    }
+
+    if (/^\/karta\.html(\?.*)?$/i.test(trimmed)) {
+        return trimmed.slice(0, 300);
+    }
+
+    return '/karta.html';
+}
+
 // Public HTML route: single point with dynamic OG tags
 app.get('/p/:temaId/:itemId/:sig', publicPreviewLimiter, async (req, res) => {
     const { temaId, itemId, sig } = req.params;
     if (!/^\d+$/.test(temaId) || !/^\d+$/.test(itemId) || !verifyPublicPoint(temaId, itemId, sig)) {
         return res.redirect('/?veza=istekla');
+    }
+    // Already logged-in users go straight into the full interactive map (unless explicitly testing guest preview via ?preview=1)
+    if (req.session && req.session.user && req.query.preview !== '1') {
+        return res.redirect(`/karta.html?open=p:${temaId}:${itemId}`);
     }
     try {
         const data = await loadPublicPointData(temaId, itemId);
@@ -8780,6 +8898,11 @@ app.get('/s/:slug', publicPreviewLimiter, async (req, res) => {
     const slug = String(req.params.slug || '').trim().toLowerCase();
     if (!/^[a-z0-9-]{3,80}$/.test(slug)) {
         return res.redirect('/?veza=istekla');
+    }
+    // Already logged-in users go straight into the full interactive map (unless explicitly testing guest preview via ?preview=1)
+    if (req.session && req.session.user && req.query.preview !== '1') {
+        const autoplay = req.query.autoplay === '1' ? '&autoplay=1' : '';
+        return res.redirect(`/karta.html?open=s:${encodeURIComponent(slug)}${autoplay}`);
     }
     try {
         const data = await loadPublicSetData(slug);
@@ -8862,13 +8985,851 @@ async function cleanupExpiredJavniPrikazi() {
     }
 }
 
+// =========================================================================
+// WEEKLY SPECIAL FINDINGS ("ПОСЕБНИ НАЛАЗИ" — EVERGREEN DRIP + RESEND QUOTA)
+// =========================================================================
+
+let posebniNalaziSchemaReady = false;
+async function ensurePosebniNalaziSchema() {
+    if (posebniNalaziSchemaReady) return;
+    try {
+        const pool = await poolPromise;
+        await pool.query(`ALTER TABLE korisnik ADD COLUMN IF NOT EXISTS obavjestenja_nalazi SMALLINT NOT NULL DEFAULT 1`);
+        await pool.query(`ALTER TABLE korisnik ADD COLUMN IF NOT EXISTS poslednji_nalaz_poslat TIMESTAMP WITH TIME ZONE`);
+        await pool.query(`
+            CREATE TABLE IF NOT EXISTS posebni_nalazi (
+                id SERIAL PRIMARY KEY,
+                redosled INTEGER NOT NULL DEFAULT 100,
+                naslov VARCHAR(200) NOT NULL,
+                kratak_tekst VARCHAR(240) NOT NULL,
+                tekst_eposte TEXT NOT NULL,
+                url VARCHAR(300) DEFAULT '',
+                status VARCHAR(16) NOT NULL DEFAULT 'pending',
+                aktivan BOOLEAN NOT NULL DEFAULT TRUE,
+                predlozio_id INTEGER,
+                odobrio_id INTEGER,
+                otvoreno INTEGER NOT NULL DEFAULT 0,
+                kreiran TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+                odobren_u TIMESTAMP WITH TIME ZONE
+            )
+        `);
+        await pool.query(`ALTER TABLE posebni_nalazi ADD COLUMN IF NOT EXISTS otvoreno INTEGER NOT NULL DEFAULT 0`);
+        await pool.query(`
+            CREATE TABLE IF NOT EXISTS posebni_nalazi_isporuke (
+                user_id INTEGER NOT NULL,
+                nalaz_id INTEGER NOT NULL,
+                poslato_u TIMESTAMP WITH TIME ZONE DEFAULT NOW(),
+                kanal VARCHAR(16) DEFAULT 'email',
+                PRIMARY KEY (user_id, nalaz_id)
+            )
+        `);
+        await pool.query(`
+            CREATE TABLE IF NOT EXISTS email_dnevni_brojac (
+                datum DATE PRIMARY KEY,
+                ukupno INTEGER NOT NULL DEFAULT 0,
+                nalazi INTEGER NOT NULL DEFAULT 0,
+                azurirano TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+            )
+        `);
+        posebniNalaziSchemaReady = true;
+    } catch (err) {
+        console.error('Error ensuring posebni_nalazi schema:', err.message);
+    }
+}
+
+function signUnsubscribeNalazi(userId) {
+    return crypto
+        .createHmac('sha256', getShareSecret())
+        .update(`unsub_nalazi:${String(userId)}`)
+        .digest('hex')
+        .slice(0, 14);
+}
+
+function verifyUnsubscribeNalazi(userId, sig) {
+    if (!sig || typeof sig !== 'string' || !/^[a-f0-9]{14}$/i.test(sig)) return false;
+    const expected = signUnsubscribeNalazi(userId);
+    try {
+        return crypto.timingSafeEqual(Buffer.from(expected, 'utf8'), Buffer.from(sig.toLowerCase(), 'utf8'));
+    } catch (e) {
+        return false;
+    }
+}
+
+function normalizeNalazRelativeUrl(rawUrl) {
+    let clean = String(rawUrl || '').trim();
+    if (!clean) return '';
+    // Strip our own Cyrillic or Punycode origin so URLs are stored cleanly as /s/... or /p/...
+    clean = clean.replace(/^https?:\/\/(www\.)?(карта\.срб|xn--80aa2azak\.xn--90a3ac)/i, '');
+    if (clean && !clean.startsWith('/') && !/^https?:\/\//i.test(clean)) {
+        return null; // invalid
+    }
+    return clean.slice(0, 300);
+}
+
+async function validateAndPromoteNalazUrl(pool, rawUrl, shouldPromoteToPermanent) {
+    const normalized = normalizeNalazRelativeUrl(rawUrl);
+    if (normalized === null) {
+        return { ok: false, error: 'Веза мора бити интерна (/s/... или /p/...) или почињати са https://.' };
+    }
+    if (!normalized) {
+        return { ok: true, url: '', promoted: false };
+    }
+    const setMatch = normalized.match(/^\/s\/([a-z0-9-]+)(?:\?.*)?$/i);
+    if (setMatch) {
+        const slug = setMatch[1].toLowerCase();
+        const check = await pool.request()
+            .input('slug', sql.NVarChar, slug)
+            .query('SELECT id, COALESCE(is_curated, FALSE) AS is_curated FROM javni_prikazi WHERE slug = @slug AND aktivan = TRUE LIMIT 1');
+        if (check.recordset.length === 0) {
+            return { ok: false, error: `Јавна веза /s/${slug} не постоји или је обрисана. Направите је прво у Подршка → друштвене мреже.` };
+        }
+        let promoted = false;
+        if (!check.recordset[0].is_curated && shouldPromoteToPermanent) {
+            await pool.request()
+                .input('slug', sql.NVarChar, slug)
+                .query('UPDATE javni_prikazi SET is_curated = TRUE WHERE slug = @slug');
+            publicSetCache.delete(slug);
+            promoted = true;
+        }
+        return { ok: true, url: normalized, promoted };
+    }
+    return { ok: true, url: normalized, promoted: false };
+}
+
+function buildNalazPublicUrl(rawUrl, baseUrl = 'https://www.xn--80aa2azak.xn--90a3ac') {
+    const clean = String(rawUrl || '').trim();
+    if (!clean) return baseUrl + '/karta.html';
+    if (clean.startsWith('/')) return baseUrl + clean;
+    if (/^https?:\/\//i.test(clean)) return clean;
+    return baseUrl + '/' + clean;
+}
+
+function buildNalazDisplayShareUrl(rawUrl) {
+    const clean = normalizeNalazRelativeUrl(rawUrl);
+    if (!clean) return 'https://карта.срб';
+    if (clean.startsWith('/')) return 'https://карта.срб' + clean;
+    return clean;
+}
+
+function buildNalazEmailHtml(nalaz, userId, baseUrl = 'https://www.xn--80aa2azak.xn--90a3ac') {
+    const safeTitle = escapeHtmlAttr(nalaz.naslov || 'Посебан налаз на КАРТА.СРБ');
+    const safeBody = escapeHtmlAttr(nalaz.tekst_eposte || nalaz.kratak_tekst || '').replace(/\r?\n/g, '<br>');
+    // Main button routes through /api/public/n/:id so clicks are counted (and works for both logged-in users and guests/forwards!)
+    const trackedUrl = nalaz.id
+        ? `${baseUrl}/api/public/n/${nalaz.id}`
+        : buildNalazPublicUrl(nalaz.url, baseUrl);
+    const shareUrlEncoded = encodeURIComponent(buildNalazPublicUrl(nalaz.url, baseUrl));
+    const shareText = `${nalaz.naslov || 'КАРТА.СРБ'} — ${buildNalazDisplayShareUrl(nalaz.url)}`;
+    // Gmail/Outlook strip custom viber:// schemes, so route via a normal https:// bridge page
+    const viberShareUrl = nalaz.id
+        ? `${baseUrl}/api/public/share-viber/${nalaz.id}`
+        : `${baseUrl}/api/public/share-viber?text=${encodeURIComponent(shareText)}`;
+    const waShareUrl = `https://wa.me/?text=${encodeURIComponent(shareText)}`;
+    const tgShareUrl = `https://t.me/share/url?url=${shareUrlEncoded}&text=${encodeURIComponent(nalaz.naslov || 'КАРТА.СРБ')}`;
+    const fbShareUrl = `https://www.facebook.com/sharer/sharer.php?u=${shareUrlEncoded}`;
+    const xShareUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(nalaz.naslov || 'КАРТА.СРБ')}&url=${shareUrlEncoded}`;
+    const unsubSig = signUnsubscribeNalazi(userId);
+    const unsubUrl = `${baseUrl}/api/public/unsubscribe-nalazi/${userId}/${unsubSig}`;
+
+    return `
+        <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #222; line-height: 1.55;">
+            <div style="background: #14181f; padding: 14px 18px; border-bottom: 3px solid #f5a615;">
+                <span style="color: #f5a615; font-weight: 700; font-size: 16px; letter-spacing: 0.5px;">КАРТА.СРБ</span>
+                <span style="color: #cfd6e0; font-size: 12px; margin-left: 8px;">Посебни налази и прикази</span>
+            </div>
+            <div style="padding: 18px; background: #ffffff; border: 1px solid #e5e7eb; border-top: none;">
+                <h2 style="margin: 0 0 12px 0; font-size: 19px; color: #14181f;">${safeTitle}</h2>
+                <div style="font-size: 15px; color: #333; margin-bottom: 18px;">${safeBody}</div>
+                <div style="margin: 20px 0 14px 0;">
+                    <a href="${escapeHtmlAttr(trackedUrl)}" style="display: inline-block; background: #f5a615; color: #14181f; font-weight: 700; text-decoration: none; padding: 10px 18px; border-radius: 6px; font-size: 14px;">
+                        Погледај на карти &rarr;
+                    </a>
+                </div>
+                <div style="margin: 10px 0 16px 0; font-size: 12px; color: #555; line-height: 2.1;">
+                    <span style="margin-right: 4px;">Подијели пријатељима:</span>
+                    <a href="${escapeHtmlAttr(viberShareUrl)}" style="display:inline-block; margin: 0 3px 3px 0; padding: 3px 9px; background:#7360f2; color:#fff; text-decoration:none; border-radius:4px; font-weight:600; font-size:12px;">Viber</a>
+                    <a href="${escapeHtmlAttr(waShareUrl)}" style="display:inline-block; margin: 0 3px 3px 0; padding: 3px 9px; background:#25d366; color:#fff; text-decoration:none; border-radius:4px; font-weight:600; font-size:12px;">WhatsApp</a>
+                    <a href="${escapeHtmlAttr(tgShareUrl)}" style="display:inline-block; margin: 0 3px 3px 0; padding: 3px 9px; background:#0088cc; color:#fff; text-decoration:none; border-radius:4px; font-weight:600; font-size:12px;">Telegram</a>
+                    <a href="${escapeHtmlAttr(fbShareUrl)}" style="display:inline-block; margin: 0 3px 3px 0; padding: 3px 9px; background:#1877f2; color:#fff; text-decoration:none; border-radius:4px; font-weight:600; font-size:12px;">Facebook</a>
+                    <a href="${escapeHtmlAttr(xShareUrl)}" style="display:inline-block; margin: 0 3px 3px 0; padding: 3px 9px; background:#14181f; color:#fff; text-decoration:none; border-radius:4px; font-weight:600; font-size:12px;">X</a>
+                    <span style="display:block; margin-top:4px; font-size:11px; color:#777; line-height:1.4;">Ову поруку можете слободно прослиједити и пријатељима који још немају налог — отвориће им се јавни преглед карте.</span>
+                </div>
+                <hr style="border: none; border-top: 1px solid #e9ecef; margin: 16px 0 12px 0;">
+                <p style="font-size: 12px; color: #666; margin: 0 0 8px 0;">
+                    КАРТА.СРБ ради потпуно без реклама захваљујући добровољној подршци корисника.
+                    Ако желите да подржите даљи развој, то можете учинити у дијелу <strong>Подршка</strong> након пријаве.
+                </p>
+                <p style="font-size: 11px; color: #888; margin: 0;">
+                    Ова порука је дио недељне серије посебних налаза.
+                    <a href="${escapeHtmlAttr(unsubUrl)}" style="color: #888; text-decoration: underline;">Одјави се са ове серије једним кликом</a>
+                    или промијените подешавања у дијелу <em>Корисник</em>.
+                </p>
+            </div>
+        </div>
+    `;
+}
+
+// HTTPS bridge page for Viber sharing (email clients like Gmail/Outlook strip raw viber:// links)
+function renderViberShareBridge(res, shareText, displayUrl) {
+    const viberDeepLink = `viber://forward?text=${encodeURIComponent(shareText)}`;
+    const safeText = escapeHtmlAttr(shareText);
+    const safeUrl = escapeHtmlAttr(displayUrl || 'https://карта.срб');
+    const safeViberHref = escapeHtmlAttr(viberDeepLink);
+    res.setHeader('Content-Type', 'text/html; charset=utf-8');
+    res.send(`<!DOCTYPE html><html lang="sr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Подијели на Viber — КАРТА.СРБ</title></head>
+<body style="font-family:Arial,sans-serif;background:#14181f;color:#f1f1f1;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:20px;">
+  <div style="max-width:420px;width:100%;background:#1e2430;border:1px solid #7360f2;border-radius:12px;padding:24px;text-align:center;">
+    <h2 style="color:#a99bff;margin:0 0 10px 0;font-size:20px;">Подијели на Viber</h2>
+    <p style="font-size:14px;color:#dbe1ea;line-height:1.5;margin:0 0 18px 0;">${safeText}</p>
+    <a href="${safeViberHref}" style="display:block;background:#7360f2;color:#fff;padding:11px 18px;border-radius:7px;font-weight:700;text-decoration:none;margin-bottom:10px;">Отвори Viber</a>
+    <button type="button" id="copyBtn" style="width:100%;background:transparent;color:#f5a615;border:1px solid #f5a615;padding:9px 14px;border-radius:7px;font-weight:600;cursor:pointer;">Копирај везу</button>
+    <div id="msg" style="font-size:12px;color:#7ee29a;margin-top:8px;display:none;">Веза је копирана!</div>
+    <a href="${safeUrl}" style="display:inline-block;margin-top:14px;color:#cfd6e0;font-size:12px;text-decoration:underline;">Погледај на карти</a>
+  </div>
+  <script>
+    setTimeout(function(){ window.location.href = ${JSON.stringify(viberDeepLink)}; }, 150);
+    document.getElementById('copyBtn').onclick = function(){
+      var t = ${JSON.stringify(shareText)};
+      if (navigator.clipboard) { navigator.clipboard.writeText(t).then(function(){ document.getElementById('msg').style.display='block'; }); }
+    };
+  </script>
+</body></html>`);
+}
+
+app.get('/api/public/share-viber/:id', publicPreviewLimiter, async (req, res) => {
+    const id = parseInt(req.params.id, 10);
+    if (!Number.isInteger(id) || id <= 0) return res.redirect('/');
+    try {
+        await ensurePosebniNalaziSchema();
+        const pool = await poolPromise;
+        const r = await pool.request().input('id', sql.Int, id).query('SELECT naslov, url FROM posebni_nalazi WHERE id = @id LIMIT 1');
+        if (r.recordset.length === 0) return res.redirect('/?veza=istekla');
+        const row = r.recordset[0];
+        const displayUrl = buildNalazDisplayShareUrl(row.url);
+        const shareText = `${row.naslov || 'КАРТА.СРБ'} — ${displayUrl}`;
+        return renderViberShareBridge(res, shareText, displayUrl);
+    } catch (err) {
+        console.error('Error in share-viber:', err.message);
+        return res.redirect('/');
+    }
+});
+
+app.get('/api/public/share-viber', publicPreviewLimiter, (req, res) => {
+    const rawText = String(req.query.text || 'КАРТА.СРБ — https://карта.срб').slice(0, 400);
+    return renderViberShareBridge(res, rawText, 'https://карта.срб');
+});
+
+// Public click-tracking redirector for special findings (/api/public/n/:id)
+app.get('/api/public/n/:id', publicPreviewLimiter, async (req, res) => {
+    const id = parseInt(req.params.id, 10);
+    if (!Number.isInteger(id) || id <= 0) {
+        return res.redirect('/');
+    }
+    try {
+        await ensurePosebniNalaziSchema();
+        const pool = await poolPromise;
+        const r = await pool.request()
+            .input('id', sql.Int, id)
+            .query('UPDATE posebni_nalazi SET otvoreno = COALESCE(otvoreno, 0) + 1 WHERE id = @id RETURNING url');
+        if (r.recordset.length === 0) {
+            return res.redirect('/?veza=istekla');
+        }
+        const target = normalizeNalazRelativeUrl(r.recordset[0].url || '') || '/karta.html';
+        return res.redirect(target);
+    } catch (err) {
+        console.error('Error tracking nalaz click:', err.message);
+        return res.redirect('/');
+    }
+});
+
+// Public 1-click unsubscribe from weekly special findings
+app.get('/api/public/unsubscribe-nalazi/:uid/:sig', publicPreviewLimiter, async (req, res) => {
+    const uid = parseInt(req.params.uid, 10);
+    const sig = String(req.params.sig || '');
+    if (!Number.isInteger(uid) || uid <= 0 || !verifyUnsubscribeNalazi(uid, sig)) {
+        return res.status(403).send('<!DOCTYPE html><html lang="sr"><meta charset="UTF-8"><body style="font-family:Arial;text-align:center;padding:40px;"><h2>Неисправна веза за одјаву.</h2><a href="/">Повратак на КАРТА.СРБ</a></body></html>');
+    }
+    try {
+        await ensurePosebniNalaziSchema();
+        const pool = await poolPromise;
+        await pool.request()
+            .input('uid', sql.Int, uid)
+            .query('UPDATE korisnik SET obavjestenja_nalazi = 0 WHERE id = @uid');
+        res.setHeader('Content-Type', 'text/html; charset=utf-8');
+        res.send(`<!DOCTYPE html><html lang="sr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Одјава — КАРТА.СРБ</title></head><body style="font-family:Arial,sans-serif;background:#14181f;color:#f1f1f1;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:20px;"><div style="max-width:420px;background:#1e2430;border:1px solid #f5a615;border-radius:10px;padding:24px;text-align:center;"><h2 style="color:#f5a615;margin-top:0;">Одјава је успјешна</h2><p style="font-size:14px;line-height:1.5;color:#dbe1ea;">Више нећете примати недељна обавјештења о посебним налазима и приказима. Подешавања можете поново промијенити у било ком тренутку у дијелу <strong>Корисник</strong>.</p><a href="/" style="display:inline-block;margin-top:12px;background:#f5a615;color:#14181f;padding:9px 18px;border-radius:6px;font-weight:700;text-decoration:none;">Отвори КАРТА.СРБ</a></div></body></html>`);
+    } catch (err) {
+        console.error('Error unsubscribing from nalazi:', err);
+        res.status(500).send('Грешка при одјави.');
+    }
+});
+
+// Helper: fetch Resend daily & monthly usage for owner dashboard
+async function getResendQuotaStats(pool) {
+    await ensurePosebniNalaziSchema();
+    const [todayRes, monthRes, max30Res] = await Promise.all([
+        pool.query("SELECT COALESCE(ukupno, 0) AS ukupno, COALESCE(nalazi, 0) AS nalazi FROM email_dnevni_brojac WHERE datum = CURRENT_DATE"),
+        pool.query("SELECT COALESCE(SUM(ukupno), 0)::int AS ukupno, COALESCE(SUM(nalazi), 0)::int AS nalazi FROM email_dnevni_brojac WHERE DATE_TRUNC('month', datum) = DATE_TRUNC('month', CURRENT_DATE)"),
+        pool.query("SELECT COALESCE(MAX(ukupno), 0)::int AS max_dan FROM email_dnevni_brojac WHERE datum >= CURRENT_DATE - INTERVAL '30 days'")
+    ]);
+
+    const todayRow = todayRes.recordset[0] || { ukupno: 0, nalazi: 0 };
+    const monthRow = monthRes.recordset[0] || { ukupno: 0, nalazi: 0 };
+    const max30 = parseInt(max30Res.recordset[0]?.max_dan, 10) || 0;
+
+    return {
+        todayTotal: parseInt(todayRow.ukupno, 10) || 0,
+        todayNalazi: parseInt(todayRow.nalazi, 10) || 0,
+        dailyLimit: RESEND_DAILY_LIMIT,
+        dailyNalaziCap: Math.floor(RESEND_DAILY_LIMIT * 0.75),
+        monthTotal: parseInt(monthRow.ukupno, 10) || 0,
+        monthNalazi: parseInt(monthRow.nalazi, 10) || 0,
+        monthlyLimit: RESEND_MONTHLY_LIMIT,
+        maxDayLast30: max30,
+        headerQuota: lastResendHeaderQuota
+    };
+}
+
+// GET /api/urednik/resend-quota (owner-only)
+app.get('/api/urednik/resend-quota', async (req, res) => {
+    const perms = await requireOwner(req, res);
+    if (!perms) return;
+    try {
+        const pool = await poolPromise;
+        const quota = await getResendQuotaStats(pool);
+        res.set('Cache-Control', 'no-store');
+        res.json({ success: true, quota });
+    } catch (err) {
+        console.error('Error loading resend quota:', err);
+        res.status(500).json({ error: 'Грешка при учитавању квоте за Resend.' });
+    }
+});
+
+// GET /api/urednik/posebni-nalazi (editors see approved + own proposals; owner sees all)
+app.get('/api/urednik/posebni-nalazi', async (req, res) => {
+    const perms = await requireUrednikAccess(req, res);
+    if (!perms) return;
+    try {
+        await ensurePosebniNalaziSchema();
+        const pool = await poolPromise;
+        const result = perms.isOwner
+            ? await pool.query(`
+                SELECT pn.*,
+                       k.korisnik AS predlozio_korisnik,
+                       (SELECT COUNT(*)::int FROM posebni_nalazi_isporuke pni WHERE pni.nalaz_id = pn.id) AS isporuceno
+                FROM posebni_nalazi pn
+                LEFT JOIN korisnik k ON pn.predlozio_id = k.id
+                ORDER BY CASE WHEN pn.status = 'pending' THEN 0 ELSE 1 END, pn.redosled ASC, pn.id ASC
+            `)
+            : await pool.request()
+                .input('uid', sql.Int, perms.userId)
+                .query(`
+                    SELECT pn.*,
+                           k.korisnik AS predlozio_korisnik,
+                           (SELECT COUNT(*)::int FROM posebni_nalazi_isporuke pni WHERE pni.nalaz_id = pn.id) AS isporuceno
+                    FROM posebni_nalazi pn
+                    LEFT JOIN korisnik k ON pn.predlozio_id = k.id
+                    WHERE pn.predlozio_id = @uid OR pn.status = 'approved'
+                    ORDER BY CASE WHEN pn.status = 'pending' THEN 0 ELSE 1 END, pn.redosled ASC, pn.id ASC
+                `);
+        const rowsRaw = result.recordset || [];
+        // Annotate each finding with link permanence status for /s/... links
+        const slugsToCheck = new Set();
+        for (const r of rowsRaw) {
+            const m = String(r.url || '').match(/\/s\/([a-z0-9-]+)/i);
+            if (m) slugsToCheck.add(m[1].toLowerCase());
+        }
+        const slugStatusMap = new Map();
+        if (slugsToCheck.size > 0) {
+            const slugList = Array.from(slugsToCheck);
+            const slugReq = pool.request();
+            const placeholders = slugList.map((s, idx) => {
+                const paramName = `slug_${idx}`;
+                slugReq.input(paramName, sql.NVarChar, s);
+                return `@${paramName}`;
+            }).join(',');
+            const jRes = await slugReq.query(`SELECT slug, aktivan, COALESCE(is_curated, FALSE) AS is_curated FROM javni_prikazi WHERE slug IN (${placeholders})`);
+            for (const jr of (jRes.recordset || [])) {
+                slugStatusMap.set(String(jr.slug).toLowerCase(), {
+                    exists: Boolean(jr.aktivan),
+                    permanent: Boolean(jr.is_curated)
+                });
+            }
+        }
+
+        const nalazi = rowsRaw.map(r => {
+            const m = String(r.url || '').match(/\/s\/([a-z0-9-]+)/i);
+            let linkStatus = 'ok';
+            if (m) {
+                const st = slugStatusMap.get(m[1].toLowerCase());
+                if (!st || !st.exists) linkStatus = 'missing';
+                else if (st.permanent) linkStatus = 'permanent';
+                else linkStatus = 'temporary';
+            } else if (/\/p\/\d+\/\d+\/[a-f0-9]+/i.test(String(r.url || ''))) {
+                linkStatus = 'permanent';
+            }
+            return {
+                ...r,
+                otvoreno: parseInt(r.otvoreno, 10) || 0,
+                isporuceno: parseInt(r.isporuceno, 10) || 0,
+                link_status: linkStatus
+            };
+        });
+
+        const maxRes = await pool.query('SELECT COALESCE(MAX(redosled), 0)::int AS max_redosled FROM posebni_nalazi');
+        const nextRedosled = (parseInt(maxRes.recordset[0]?.max_redosled, 10) || 0) + 1;
+
+        // Compute content runway (how many weeks remain before users run out of unseen approved active findings)
+        let runway = null;
+        if (perms.isOwner) {
+            const approvedActiveIds = nalazi
+                .filter(n => n.status === 'approved' && Boolean(n.aktivan))
+                .map(n => Number(n.id));
+            const activeCount = approvedActiveIds.length;
+            let minRemainingForAnyUser = activeCount;
+            let usersAtEnd = 0;
+
+            if (activeCount > 0) {
+                const maxDeliveredRes = await pool.query(`
+                    SELECT
+                        k.id AS user_id,
+                        COUNT(pni.nalaz_id)::int AS received_cnt
+                    FROM korisnik k
+                    LEFT JOIN posebni_nalazi_isporuke pni
+                        ON pni.user_id = k.id
+                        AND pni.nalaz_id IN (SELECT id FROM posebni_nalazi WHERE status = 'approved' AND aktivan = TRUE)
+                    WHERE COALESCE(k.obavjestenja_nalazi, 1) = 1
+                      AND COALESCE(k.blokiran, FALSE) = FALSE
+                    GROUP BY k.id
+                `);
+                for (const ur of (maxDeliveredRes.recordset || [])) {
+                    const rem = Math.max(0, activeCount - (parseInt(ur.received_cnt, 10) || 0));
+                    if (rem < minRemainingForAnyUser) minRemainingForAnyUser = rem;
+                    if (rem === 0) usersAtEnd++;
+                }
+            } else {
+                minRemainingForAnyUser = 0;
+            }
+
+            const nowMs = Date.now();
+            const weekMs = 7 * 24 * 60 * 60 * 1000;
+            runway = {
+                activeCount,
+                weeksForNewUsers: activeCount,
+                coveredUntilNew: activeCount > 0 ? new Date(nowMs + activeCount * weekMs).toISOString() : null,
+                minWeeksRemaining: minRemainingForAnyUser,
+                coveredUntilOldest: minRemainingForAnyUser > 0 ? new Date(nowMs + minRemainingForAnyUser * weekMs).toISOString() : null,
+                usersAtEnd
+            };
+        }
+
+        const quota = perms.isOwner ? await getResendQuotaStats(pool) : null;
+        res.set('Cache-Control', 'no-store');
+        res.json({
+            success: true,
+            isOwner: perms.isOwner,
+            nextRedosled,
+            nalazi,
+            quota,
+            runway
+        });
+    } catch (err) {
+        console.error('Error listing posebni_nalazi:', err);
+        res.status(500).json({ error: 'Грешка при учитавању посебних налаза.' });
+    }
+});
+
+// POST /api/urednik/posebni-nalazi (owner -> approved immediately; editor -> pending approval)
+app.post('/api/urednik/posebni-nalazi', async (req, res) => {
+    const perms = await requireUrednikAccess(req, res);
+    if (!perms) return;
+
+    const naslov = String(req.body.naslov || '').trim().slice(0, 200);
+    const kratakTekst = String(req.body.kratak_tekst || '').trim().slice(0, 240);
+    const tekstEposte = String(req.body.tekst_eposte || '').trim().slice(0, 4000);
+    const rawUrl = String(req.body.url || '').trim();
+    const parsedRedosled = parseInt(req.body.redosled, 10);
+
+    if (naslov.length < 3 || kratakTekst.length < 5 || tekstEposte.length < 10) {
+        return res.status(400).json({ error: 'Попуните наслов, кратак текст за „пуш“ и текст за е-пошту.' });
+    }
+
+    const status = perms.isOwner ? 'approved' : 'pending';
+    const aktivan = perms.isOwner ? (req.body.aktivan !== false) : true;
+
+    try {
+        await ensurePosebniNalaziSchema();
+        const pool = await poolPromise;
+        const urlCheck = await validateAndPromoteNalazUrl(pool, rawUrl, perms.isOwner);
+        if (!urlCheck.ok) {
+            return res.status(400).json({ error: urlCheck.error });
+        }
+        let redosled = Number.isFinite(parsedRedosled) && parsedRedosled > 0 ? parsedRedosled : null;
+        if (!redosled) {
+            const maxRes = await pool.query('SELECT COALESCE(MAX(redosled), 0)::int AS max_redosled FROM posebni_nalazi');
+            redosled = (parseInt(maxRes.recordset[0]?.max_redosled, 10) || 0) + 1;
+        } else {
+            const dupRes = await pool.request()
+                .input('redosled', sql.Int, redosled)
+                .query('SELECT id, naslov FROM posebni_nalazi WHERE redosled = @redosled LIMIT 1');
+            if (dupRes.recordset.length > 0) {
+                const maxRes = await pool.query('SELECT COALESCE(MAX(redosled), 0)::int AS max_redosled FROM posebni_nalazi');
+                const nextFree = (parseInt(maxRes.recordset[0]?.max_redosled, 10) || 0) + 1;
+                return res.status(409).json({
+                    error: `Редни број #${redosled} већ постоји („${dupRes.recordset[0].naslov}“). Изаберите други број, нпр. ${nextFree}.`
+                });
+            }
+        }
+        const ins = await pool.request()
+            .input('redosled', sql.Int, redosled)
+            .input('naslov', sql.NVarChar, naslov)
+            .input('kratak_tekst', sql.NVarChar, kratakTekst)
+            .input('tekst_eposte', sql.NVarChar, tekstEposte)
+            .input('url', sql.NVarChar, urlCheck.url)
+            .input('status', sql.NVarChar, status)
+            .input('aktivan', sql.Bit, aktivan)
+            .input('predlozio_id', sql.Int, perms.userId)
+            .input('odobrio_id', sql.Int, perms.isOwner ? perms.userId : null)
+            .query(`
+                INSERT INTO posebni_nalazi (redosled, naslov, kratak_tekst, tekst_eposte, url, status, aktivan, predlozio_id, odobrio_id, odobren_u)
+                VALUES (@redosled, @naslov, @kratak_tekst, @tekst_eposte, @url, @status, @aktivan, @predlozio_id, @odobrio_id, ${perms.isOwner ? 'NOW()' : 'NULL'})
+                RETURNING id
+            `);
+        const promoNote = urlCheck.promoted ? ' (јавна веза је аутоматски означена као стална)' : '';
+        res.json({
+            success: true,
+            id: ins.recordset[0]?.id,
+            status,
+            message: (perms.isOwner
+                ? 'Налаз је додат и одмах одобрен за слање'
+                : 'Предлог је послат и чека одобрење власника') + promoNote + '.'
+        });
+    } catch (err) {
+        console.error('Error creating posebni_nalaz:', err);
+        res.status(500).json({ error: 'Грешка при чувању налаза.' });
+    }
+});
+
+// PUT /api/urednik/posebni-nalazi/:id (owner: any; editor: only own pending)
+app.put('/api/urednik/posebni-nalazi/:id', async (req, res) => {
+    const perms = await requireUrednikAccess(req, res);
+    if (!perms) return;
+    const id = parseInt(req.params.id, 10);
+    if (!Number.isInteger(id) || id <= 0) return res.status(400).json({ error: 'Неисправан ID.' });
+
+    const naslov = String(req.body.naslov || '').trim().slice(0, 200);
+    const kratakTekst = String(req.body.kratak_tekst || '').trim().slice(0, 240);
+    const tekstEposte = String(req.body.tekst_eposte || '').trim().slice(0, 4000);
+    const rawUrl = String(req.body.url || '').trim();
+    const redosled = Number.isFinite(parseInt(req.body.redosled, 10)) ? parseInt(req.body.redosled, 10) : 1;
+
+    if (naslov.length < 3 || kratakTekst.length < 5 || tekstEposte.length < 10) {
+        return res.status(400).json({ error: 'Попуните наслов, кратак текст и текст за е-пошту.' });
+    }
+
+    try {
+        await ensurePosebniNalaziSchema();
+        const pool = await poolPromise;
+        const check = await pool.request().input('id', sql.Int, id).query('SELECT predlozio_id, status FROM posebni_nalazi WHERE id = @id');
+        if (check.recordset.length === 0) return res.status(404).json({ error: 'Налаз није пронађен.' });
+        const row = check.recordset[0];
+        if (!perms.isOwner && (Number(row.predlozio_id) !== perms.userId || row.status !== 'pending')) {
+            return res.status(403).json({ error: 'Можете мијењати само сопствене предлоге на чекању.' });
+        }
+
+        if (!Number.isFinite(redosled) || redosled <= 0) {
+            return res.status(400).json({ error: 'Редни број мора бити позитиван цио број (1, 2, 3...).' });
+        }
+        const dupRes = await pool.request()
+            .input('redosled', sql.Int, redosled)
+            .input('id', sql.Int, id)
+            .query('SELECT id, naslov FROM posebni_nalazi WHERE redosled = @redosled AND id <> @id LIMIT 1');
+        if (dupRes.recordset.length > 0) {
+            const maxRes = await pool.query('SELECT COALESCE(MAX(redosled), 0)::int AS max_redosled FROM posebni_nalazi');
+            const nextFree = (parseInt(maxRes.recordset[0]?.max_redosled, 10) || 0) + 1;
+            return res.status(409).json({
+                error: `Редни број #${redosled} већ постоји („${dupRes.recordset[0].naslov}“). Изаберите други број, нпр. ${nextFree}.`
+            });
+        }
+
+        const urlCheck = await validateAndPromoteNalazUrl(pool, rawUrl, perms.isOwner);
+        if (!urlCheck.ok) {
+            return res.status(400).json({ error: urlCheck.error });
+        }
+
+        await pool.request()
+            .input('id', sql.Int, id)
+            .input('redosled', sql.Int, redosled)
+            .input('naslov', sql.NVarChar, naslov)
+            .input('kratak_tekst', sql.NVarChar, kratakTekst)
+            .input('tekst_eposte', sql.NVarChar, tekstEposte)
+            .input('url', sql.NVarChar, urlCheck.url)
+            .query('UPDATE posebni_nalazi SET redosled = @redosled, naslov = @naslov, kratak_tekst = @kratak_tekst, tekst_eposte = @tekst_eposte, url = @url WHERE id = @id');
+        res.json({
+            success: true,
+            message: urlCheck.promoted
+                ? 'Измјене сачуване (јавна веза је аутоматски означена као стална).'
+                : 'Измјене су сачуване.'
+        });
+    } catch (err) {
+        console.error('Error updating posebni_nalaz:', err);
+        res.status(500).json({ error: 'Грешка при измјени налаза.' });
+    }
+});
+
+// POST /api/urednik/posebni-nalazi/:id/status (owner-only: approve / reject / toggle aktivan)
+app.post('/api/urednik/posebni-nalazi/:id/status', async (req, res) => {
+    const perms = await requireOwner(req, res);
+    if (!perms) return;
+    const id = parseInt(req.params.id, 10);
+    if (!Number.isInteger(id) || id <= 0) return res.status(400).json({ error: 'Неисправан ID.' });
+
+    try {
+        await ensurePosebniNalaziSchema();
+        const pool = await poolPromise;
+        const { action } = req.body || {};
+        if (action === 'approve') {
+            // Auto-promote any linked /s/<slug> share set to permanent when owner approves
+            const cur = await pool.request().input('id', sql.Int, id).query('SELECT url FROM posebni_nalazi WHERE id = @id');
+            if (cur.recordset.length > 0 && cur.recordset[0].url) {
+                await validateAndPromoteNalazUrl(pool, cur.recordset[0].url, true);
+            }
+            await pool.request()
+                .input('id', sql.Int, id)
+                .input('oid', sql.Int, perms.userId)
+                .query("UPDATE posebni_nalazi SET status = 'approved', aktivan = TRUE, odobrio_id = @oid, odobren_u = NOW() WHERE id = @id");
+        } else if (action === 'reject') {
+            await pool.request()
+                .input('id', sql.Int, id)
+                .input('oid', sql.Int, perms.userId)
+                .query("UPDATE posebni_nalazi SET status = 'rejected', aktivan = FALSE, odobrio_id = @oid WHERE id = @id");
+        } else if (action === 'toggle_active') {
+            await pool.request()
+                .input('id', sql.Int, id)
+                .query('UPDATE posebni_nalazi SET aktivan = NOT aktivan WHERE id = @id');
+        } else {
+            return res.status(400).json({ error: 'Непозната акција.' });
+        }
+        res.json({ success: true });
+    } catch (err) {
+        console.error('Error updating nalaz status:', err);
+        res.status(500).json({ error: 'Грешка при промјени статуса.' });
+    }
+});
+
+// POST /api/urednik/posebni-nalazi/:id/test (owner-only: send test Push + Email to owner)
+app.post('/api/urednik/posebni-nalazi/:id/test', async (req, res) => {
+    const perms = await requireOwner(req, res);
+    if (!perms) return;
+    const id = parseInt(req.params.id, 10);
+    if (!Number.isInteger(id) || id <= 0) return res.status(400).json({ error: 'Неисправан ID.' });
+
+    try {
+        await ensurePosebniNalaziSchema();
+        const pool = await poolPromise;
+        const r = await pool.request().input('id', sql.Int, id).query('SELECT * FROM posebni_nalazi WHERE id = @id');
+        if (r.recordset.length === 0) return res.status(404).json({ error: 'Налаз није пронађен.' });
+        const nalaz = r.recordset[0];
+
+        const uRes = await pool.request().input('uid', sql.Int, perms.userId).query('SELECT eposta FROM korisnik WHERE id = @uid');
+        const ownerEmail = uRes.recordset[0]?.eposta;
+        const reqHost = req.get('host') || '';
+        const baseUrl = /^(localhost|127\.0\.0\.1)(:\d+)?$/i.test(reqHost) ? `http://${reqHost}` : 'https://www.xn--80aa2azak.xn--90a3ac';
+
+        let pushSent = 0;
+        let emailSent = false;
+        try {
+            const pRes = await sendPushToUser(pool, perms.userId, {
+                title: `[ПРОБА] ${nalaz.naslov}`,
+                body: nalaz.kratak_tekst,
+                url: `/api/public/n/${nalaz.id}`,
+                tag: `nalaz-test-${nalaz.id}`
+            });
+            pushSent = pRes && pRes.delivered ? pRes.delivered : 0;
+        } catch (e) {}
+
+        if (ownerEmail) {
+            await sendEmail({
+                to: ownerEmail,
+                subject: `[ПРОБА] ${nalaz.naslov}`,
+                html: buildNalazEmailHtml(nalaz, perms.userId, baseUrl),
+                category: 'nalaz'
+            });
+            emailSent = true;
+        }
+
+        const quota = await getResendQuotaStats(pool);
+        res.json({
+            success: true,
+            pushSent,
+            emailSent,
+            quota,
+            message: `Пробно послато — е-пошта: ${emailSent ? 'ДА' : 'НЕ'}, „пуш“ уређаја: ${pushSent}.`
+        });
+    } catch (err) {
+        console.error('Error sending test nalaz:', err);
+        res.status(500).json({ error: 'Грешка при пробном слању: ' + (err.message || '') });
+    }
+});
+
+// DELETE /api/urednik/posebni-nalazi/:id (owner: any; editor: only own pending)
+app.delete('/api/urednik/posebni-nalazi/:id', async (req, res) => {
+    const perms = await requireUrednikAccess(req, res);
+    if (!perms) return;
+    const id = parseInt(req.params.id, 10);
+    if (!Number.isInteger(id) || id <= 0) return res.status(400).json({ error: 'Неисправан ID.' });
+
+    try {
+        await ensurePosebniNalaziSchema();
+        const pool = await poolPromise;
+        const check = await pool.request().input('id', sql.Int, id).query('SELECT predlozio_id, status FROM posebni_nalazi WHERE id = @id');
+        if (check.recordset.length === 0) return res.status(404).json({ error: 'Налаз није пронађен.' });
+        const row = check.recordset[0];
+        if (!perms.isOwner && (Number(row.predlozio_id) !== perms.userId || row.status !== 'pending')) {
+            return res.status(403).json({ error: 'Можете обрисати само сопствене предлоге на чекању.' });
+        }
+        await pool.request().input('id', sql.Int, id).query('DELETE FROM posebni_nalazi_isporuke WHERE nalaz_id = @id');
+        await pool.request().input('id', sql.Int, id).query('DELETE FROM posebni_nalazi WHERE id = @id');
+        res.json({ success: true });
+    } catch (err) {
+        console.error('Error deleting posebni_nalaz:', err);
+        res.status(500).json({ error: 'Грешка при брисању налаза.' });
+    }
+});
+
+// Evergreen weekly drip scheduler (checks every 2 hours, sends only 10:00–20:00 Europe/Belgrade)
+let weeklyDripInProgress = false;
+async function runWeeklyNalaziDrip() {
+    if (weeklyDripInProgress) return;
+    weeklyDripInProgress = true;
+    try {
+        // Respect polite daytime hours in Serbia (10:00 - 20:00 Europe/Belgrade)
+        const belgradeHourStr = new Intl.DateTimeFormat('en-GB', {
+            timeZone: 'Europe/Belgrade',
+            hour: '2-digit',
+            hour12: false
+        }).format(new Date());
+        const belgradeHour = parseInt(belgradeHourStr, 10);
+        if (!Number.isFinite(belgradeHour) || belgradeHour < 10 || belgradeHour >= 20) {
+            return;
+        }
+
+        await ensurePosebniNalaziSchema();
+        const pool = await poolPromise;
+
+        // Check if there are any approved & active findings
+        const activeNalaziRes = await pool.query(`
+            SELECT id, redosled, naslov, kratak_tekst, tekst_eposte, url
+            FROM posebni_nalazi
+            WHERE status = 'approved' AND aktivan = TRUE
+            ORDER BY redosled ASC, id ASC
+        `);
+        const activeNalazi = activeNalaziRes.recordset || [];
+        if (activeNalazi.length === 0) return;
+
+        const quota = await getResendQuotaStats(pool);
+        let remainingEmailCap = Math.max(0, quota.dailyNalaziCap - quota.todayNalazi);
+        // Never exceed overall daily limit either (leave at least 10 reserve for login/reset/comments)
+        const remainingOverall = Math.max(0, (quota.dailyLimit - 10) - quota.todayTotal);
+        remainingEmailCap = Math.min(remainingEmailCap, remainingOverall);
+
+        // Eligible users: opted in, not blocked, registered >= 3 days ago, last finding >= 7 days ago (or never)
+        const usersRes = await pool.query(`
+            SELECT id, eposta, COALESCE(kanal_obavjestenja, 'email') AS kanal_obavjestenja
+            FROM korisnik
+            WHERE COALESCE(obavjestenja_nalazi, 1) = 1
+              AND COALESCE(blokiran, FALSE) = FALSE
+              AND (pristup0 IS NULL OR pristup0 <= NOW() - INTERVAL '3 days')
+              AND (poslednji_nalaz_poslat IS NULL OR poslednji_nalaz_poslat <= NOW() - INTERVAL '7 days')
+            ORDER BY poslednji_nalaz_poslat ASC NULLS FIRST, id ASC
+            LIMIT 120
+        `);
+        const candidates = usersRes.recordset || [];
+        if (candidates.length === 0) return;
+
+        let sentPushUsers = 0;
+        let sentEmailUsers = 0;
+
+        for (const user of candidates) {
+            const deliveredRes = await pool.request()
+                .input('uid', sql.Int, user.id)
+                .query('SELECT nalaz_id FROM posebni_nalazi_isporuke WHERE user_id = @uid');
+            const deliveredSet = new Set((deliveredRes.recordset || []).map(r => Number(r.nalaz_id)));
+            const nextNalaz = activeNalazi.find(n => !deliveredSet.has(Number(n.id)));
+            if (!nextNalaz) continue;
+
+            const channel = normalizeNotificationChannel(user.kanal_obavjestenja);
+            let deliveredViaPush = false;
+            let deliveredViaEmail = false;
+
+            if (channel === 'push' || channel === 'oba') {
+                try {
+                    const pRes = await sendPushToUser(pool, user.id, {
+                        title: nextNalaz.naslov,
+                        body: nextNalaz.kratak_tekst,
+                        url: `/api/public/n/${nextNalaz.id}`,
+                        tag: `nalaz-${nextNalaz.id}`
+                    });
+                    if (pRes && pRes.delivered > 0) {
+                        deliveredViaPush = true;
+                        sentPushUsers++;
+                    }
+                } catch (e) {}
+            }
+
+            const wantsEmail = (channel === 'email' || channel === 'oba' || (channel === 'push' && !deliveredViaPush));
+            if (wantsEmail && user.eposta && remainingEmailCap > 0) {
+                try {
+                    await sendEmail({
+                        to: user.eposta,
+                        subject: nextNalaz.naslov,
+                        html: buildNalazEmailHtml(nextNalaz, user.id),
+                        category: 'nalaz'
+                    });
+                    deliveredViaEmail = true;
+                    remainingEmailCap--;
+                    sentEmailUsers++;
+                } catch (e) {
+                    console.warn(`Drip email failed for user ${user.id}:`, e.message);
+                }
+            }
+
+            if (deliveredViaPush || deliveredViaEmail) {
+                const usedKanal = (deliveredViaPush && deliveredViaEmail) ? 'oba' : (deliveredViaPush ? 'push' : 'email');
+                await pool.request()
+                    .input('uid', sql.Int, user.id)
+                    .input('nid', sql.Int, nextNalaz.id)
+                    .input('kanal', sql.NVarChar, usedKanal)
+                    .query(`
+                        INSERT INTO posebni_nalazi_isporuke (user_id, nalaz_id, kanal)
+                        VALUES (@uid, @nid, @kanal)
+                        ON CONFLICT (user_id, nalaz_id) DO NOTHING
+                    `);
+                await pool.request()
+                    .input('uid', sql.Int, user.id)
+                    .query('UPDATE korisnik SET poslednji_nalaz_poslat = NOW() WHERE id = @uid');
+            }
+        }
+
+        if (sentPushUsers > 0 || sentEmailUsers > 0) {
+            console.log(`✓ Weekly nalaze drip finished: push=${sentPushUsers}, email=${sentEmailUsers}`);
+        }
+    } catch (err) {
+        console.error('Error in runWeeklyNalaziDrip:', err);
+    } finally {
+        weeklyDripInProgress = false;
+    }
+}
+
 app.listen(port, () => {
     console.log(`Server running on http://localhost:${port}`);
     ensureCommentNotificationSchema();
     ensurePushNotificationSchema();
     ensureJavniPrikaziSchema();
+    ensurePosebniNalaziSchema();
     setTimeout(cleanupExpiredJavniPrikazi, 2 * 60 * 1000);
     setInterval(cleanupExpiredJavniPrikazi, 24 * 60 * 60 * 1000);
+    setTimeout(runWeeklyNalaziDrip, 3 * 60 * 1000);
+    setInterval(runWeeklyNalaziDrip, 2 * 60 * 60 * 1000);
 });
 
 // --- Monthly Digest Logic ---
