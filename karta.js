@@ -764,17 +764,17 @@ $(document).ready(function () {
         });
     };
 
-    function showDeepLinkBanner(title, metaText, slug) {
+    function showDeepLinkBanner(title, metaText, slug, showFilmBtn) {
         $('#deeplink_banner').remove();
         var safeTitle = $('<div>').text(title || '').html();
         var safeMeta = $('<div>').text(metaText || '').html();
-        var filmHref = slug ? ('/s/' + encodeURIComponent(slug) + '?autoplay=1&preview=1') : '';
+        var filmHref = (showFilmBtn && slug) ? ('/s/' + encodeURIComponent(slug) + '?autoplay=1&preview=1') : '';
         var bannerHtml = '<div id="deeplink_banner" style="position:fixed;top:62px;left:50%;transform:translateX(-50%);z-index:1150;background:rgba(20,24,31,0.94);color:#fff;border:1px solid rgba(245,166,21,0.65);border-radius:10px;padding:8px 14px;display:flex;align-items:center;gap:12px;box-shadow:0 6px 20px rgba(0,0,0,0.35);max-width:calc(100vw - 28px);font-size:0.84rem;">' +
             '<div style="min-width:0;">' +
             '<div style="font-weight:700;color:#f5a615;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:58vw;">' + safeTitle + '</div>' +
             (safeMeta ? '<div style="font-size:0.75rem;color:#d6dde8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:58vw;">' + safeMeta + '</div>' : '') +
             '</div>' +
-            (filmHref ? '<a href="' + filmHref + '" target="_blank" style="background:#f5a615;color:#14181f;font-weight:700;font-size:0.76rem;padding:4px 9px;border-radius:6px;text-decoration:none;white-space:nowrap;"><i class="bi bi-play-fill"></i> Филм</a>' : '') +
+            (filmHref ? '<a href="' + filmHref + '" style="background:#f5a615;color:#14181f;font-weight:700;font-size:0.76rem;padding:4px 9px;border-radius:6px;text-decoration:none;white-space:nowrap;"><i class="bi bi-play-fill"></i> Филм</a>' : '') +
             '<button type="button" id="deeplink_banner_close" style="background:transparent;border:none;color:#cfd6e0;font-size:1.1rem;line-height:1;cursor:pointer;padding:0 2px;" title="Затвори">&times;</button>' +
             '</div>';
         $('body').append(bannerHtml);
@@ -864,6 +864,29 @@ $(document).ready(function () {
                             onEachFeature: window.onEachFeature
                         });
                         groupLayer.addLayer(shpGeo);
+
+                        // Add invisible wide touch/click hit-area over thin lines (e.g. rivers) so mobile users can tap them easily
+                        var lineFeatures = orderedShps.filter(function (f) {
+                            return f.geometry && (f.geometry.type === 'LineString' || f.geometry.type === 'MultiLineString');
+                        });
+                        if (lineFeatures.length > 0) {
+                            var lineHitLayer = L.geoJSON({ type: 'FeatureCollection', features: lineFeatures }, {
+                                style: function () {
+                                    return { color: '#000', weight: 22, opacity: 0, fill: false, interactive: true };
+                                },
+                                onEachFeature: function (feature, hitLayer) {
+                                    var popupLabel = (feature.properties && feature.properties.v !== undefined &&
+                                        window.themeOptionsCache && window.themeOptionsCache[cleanTema] && window.themeOptionsCache[cleanTema][1])
+                                        ? (window.themeOptionsCache[cleanTema][1][feature.properties.v] || feature.properties.v)
+                                        : '';
+                                    if (feature.properties && feature.properties.id !== undefined) {
+                                        hitLayer.bindPopup('<a href="#" class="detalji" pointinfo="' + feature.properties.id + '"><i class="bi bi-book"></i></a> ' + (popupLabel || ('Ставка #' + feature.properties.id)));
+                                    }
+                                }
+                            });
+                            groupLayer.addLayer(lineHitLayer);
+                        }
+
                         if (isBorder && typeof window.renderBorderOuterOutlines === 'function') {
                             window.renderBorderOuterOutlines(karta, orderedShps, cleanTema);
                         }
@@ -898,9 +921,31 @@ $(document).ready(function () {
                         } catch (e) {}
                     }
 
+                    // Pick accurate wording for the geometry types actually present in this set
+                    var hasPts = pts.length > 0;
+                    var hasLines = shps.some(function (f) { return f.geometry && (f.geometry.type === 'LineString' || f.geometry.type === 'MultiLineString'); });
+                    var hasPolys = shps.some(function (f) { return f.geometry && (f.geometry.type === 'Polygon' || f.geometry.type === 'MultiPolygon'); });
+                    var clickHint = 'кликните на ставку за пун опис и мишљења';
+                    if (hasPts && !hasLines && !hasPolys) clickHint = 'кликните на тачку за пун опис и мишљења';
+                    else if (!hasPts && hasLines && !hasPolys) clickHint = 'кликните на линију за пун опис и мишљења';
+                    else if (!hasPts && !hasLines && hasPolys) clickHint = 'кликните на област за пун опис и мишљења';
+
+                    // Only show the "Филм" button when there are at least 2 distinct dated items
+                    var uniqueDates = new Set();
+                    features.forEach(function (f) {
+                        var v0 = f.properties && f.properties.v0;
+                        if (v0) {
+                            var ts = (window.HistoricalDate && typeof window.HistoricalDate.parseAny === 'function')
+                                ? (window.HistoricalDate.parseAny(v0) || null)
+                                : new Date(v0);
+                            if (ts && !isNaN(ts.getTime())) uniqueDates.add(ts.getTime());
+                        }
+                    });
+                    var canPlayFilm = uniqueDates.size >= 2;
+
                     var metaText = (data.temaNaziv ? ('Тема: ' + data.temaNaziv + ' · ') : '') +
-                        (data.brojStavki || features.length) + ' ставки · кликните на тачку за пун опис и мишљења';
-                    showDeepLinkBanner(data.naslov || data.temaNaziv || 'Приказ са карте', metaText, slug);
+                        (data.brojStavki || features.length) + ' ставки · ' + clickHint;
+                    showDeepLinkBanner(data.naslov || data.temaNaziv || 'Приказ са карте', metaText, slug, canPlayFilm);
                 })
                 .catch(function (err) {
                     console.warn('Could not open deep-linked set:', err);

@@ -3,9 +3,16 @@
 
     // Preserve current preview path on all login CTA links so users return to the exact item/set after signing in
     var currentLoginUrl = '/';
+    var loggedInBackUrl = '/karta.html';
+    var isViewerLoggedIn = false;
     try {
         var curParams = new URLSearchParams(window.location.search || '');
         var cleanNextPath = window.location.pathname || '';
+        var pMatch = cleanNextPath.match(/^\/p\/(\d+)\/(\d+)\/[a-f0-9]+/i);
+        var sMatch = cleanNextPath.match(/^\/s\/([a-z0-9-]+)/i);
+        if (pMatch) loggedInBackUrl = '/karta.html?open=p:' + pMatch[1] + ':' + pMatch[2];
+        else if (sMatch) loggedInBackUrl = '/karta.html?open=s:' + sMatch[1].toLowerCase();
+
         if (curParams.get('autoplay') === '1') {
             cleanNextPath += '?autoplay=1';
         }
@@ -16,6 +23,29 @@
         for (var li = 0; li < loginLinks.length; li++) {
             loginLinks[li].setAttribute('href', currentLoginUrl);
         }
+
+        // If the viewer is already logged in (e.g. clicked "Филм" from the main map), show "Назад на пуну карту" instead of "Пријави се"
+        fetch('/api/check-auth', { credentials: 'same-origin' })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (auth) {
+                if (auth && auth.user) {
+                    isViewerLoggedIn = true;
+                    var ctas = document.querySelectorAll('a[data-login-cta="1"]');
+                    for (var ci = 0; ci < ctas.length; ci++) {
+                        ctas[ci].setAttribute('href', loggedInBackUrl);
+                        if (ci === 0) {
+                            ctas[ci].innerHTML = '<i class="bi bi-arrow-left"></i> <span class="cta-full">Назад на пуну карту</span><span class="cta-short">На карту</span>';
+                        } else {
+                            ctas[ci].innerHTML = '<i class="bi bi-compass"></i> Назад на пуну карту';
+                        }
+                    }
+                    var footerHint = document.getElementById('pregled_footer_hint');
+                    if (footerHint) {
+                        footerHint.textContent = 'Пријављени сте. Вратите се на пуну карту за све описе, изворе, мишљења и претрагу.';
+                    }
+                }
+            })
+            .catch(function () {});
     } catch (e) {}
 
     function escapeHtml(str) {
@@ -416,7 +446,9 @@
             if (data.punOpis && p.izv) {
                 html += '<div style="font-size:0.75rem;color:#555;margin-top:4px;"><b>Извор:</b> ' + linkifyIzvor(p.izv) + '</div>';
             }
-            if (!data.punOpis) {
+            if (isViewerLoggedIn) {
+                html += '<a href="' + loggedInBackUrl + '" class="pregled-popup-cta">Назад на пуну карту</a>';
+            } else if (!data.punOpis) {
                 html += '<a href="' + currentLoginUrl + '" class="pregled-popup-cta">Пријави се за пун опис и изворе</a>';
             } else {
                 html += '<a href="' + currentLoginUrl + '" class="pregled-popup-cta">Отвори у КАРТА.СРБ</a>';
@@ -489,6 +521,22 @@
                 }).addTo(map);
                 if (isBorder && typeof window.renderBorderOuterOutlines === 'function') {
                     window.renderBorderOuterOutlines(map, orderedShps, data.temaId);
+                }
+
+                // Add invisible wide touch/click hit-area over thin lines (e.g. rivers) so mobile users can tap them easily
+                var lineShps = orderedShps.filter(function (f) {
+                    return f.geometry && (f.geometry.type === 'LineString' || f.geometry.type === 'MultiLineString');
+                });
+                if (lineShps.length > 0) {
+                    var lineHitGeo = L.geoJSON({ type: 'FeatureCollection', features: lineShps }, {
+                        style: function () {
+                            return { color: '#000', weight: 22, opacity: 0, fill: false, interactive: true };
+                        },
+                        onEachFeature: function (feature, hitLayer) {
+                            hitLayer.bindPopup(buildFeaturePopup(feature));
+                        }
+                    });
+                    activeShapeLayer.addLayer(lineHitGeo);
                 }
                 if (shouldFitBounds) {
                     try {

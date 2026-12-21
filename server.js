@@ -808,7 +808,7 @@ async function recordEmailQuotaUsage(recipientCount, isNalaz = false) {
     }
 }
 
-async function sendEmail({ to, subject, html, bcc, category }) {
+async function sendEmail({ to, subject, html, text, bcc, category }) {
     const apiKey = process.env.RESEND_API_KEY;
     if (!apiKey) {
         console.error('RESEND_API_KEY is missing in .env file');
@@ -825,6 +825,9 @@ async function sendEmail({ to, subject, html, bcc, category }) {
             subject: subject,
             html: html
         };
+        if (text) {
+            payload.text = text;
+        }
         if (bccList.length > 0) {
             payload.bcc = bccList;
         }
@@ -9112,10 +9115,37 @@ function buildNalazDisplayShareUrl(rawUrl) {
     return clean;
 }
 
+function buildNalazEmailText(nalaz, userId, baseUrl = 'https://www.xn--80aa2azak.xn--90a3ac') {
+    const title = String(nalaz.naslov || 'Посебан налаз на КАРТА.СРБ').trim();
+    const body = String(nalaz.tekst_eposte || nalaz.kratak_tekst || '').trim();
+    const trackedUrl = nalaz.id
+        ? `${baseUrl}/api/public/n/${nalaz.id}`
+        : buildNalazPublicUrl(nalaz.url, baseUrl);
+    const displayShareUrl = buildNalazDisplayShareUrl(nalaz.url);
+    const unsubSig = signUnsubscribeNalazi(userId);
+    const unsubUrl = `${baseUrl}/api/public/unsubscribe-nalazi/${userId}/${unsubSig}`;
+
+    return [
+        title,
+        '',
+        body,
+        '',
+        `Погледај на карти: ${trackedUrl}`,
+        '',
+        'Ако знаш за слично мјесто или причу која би била занимљива, предложи нам одговором на ову поруку како бисмо је додали на листу за остале кориснике.',
+        '',
+        `Ову поруку можеш слободно прослиједити и пријатељима који још немају налог (${displayShareUrl}).`,
+        '',
+        '--',
+        'КАРТА.СРБ ради без реклама захваљујући добровољној подршци корисника (дио „Подршка“ након пријаве).',
+        `Одјава са ове недељне серије: ${unsubUrl}`
+    ].join('\n');
+}
+
 function buildNalazEmailHtml(nalaz, userId, baseUrl = 'https://www.xn--80aa2azak.xn--90a3ac') {
     const safeTitle = escapeHtmlAttr(nalaz.naslov || 'Посебан налаз на КАРТА.СРБ');
     const safeBody = escapeHtmlAttr(nalaz.tekst_eposte || nalaz.kratak_tekst || '').replace(/\r?\n/g, '<br>');
-    // Main button routes through /api/public/n/:id so clicks are counted (and works for both logged-in users and guests/forwards!)
+    // Main link routes through /api/public/n/:id so clicks are counted (and works for both logged-in users and guests/forwards!)
     const trackedUrl = nalaz.id
         ? `${baseUrl}/api/public/n/${nalaz.id}`
         : buildNalazPublicUrl(nalaz.url, baseUrl);
@@ -9132,42 +9162,26 @@ function buildNalazEmailHtml(nalaz, userId, baseUrl = 'https://www.xn--80aa2azak
     const unsubSig = signUnsubscribeNalazi(userId);
     const unsubUrl = `${baseUrl}/api/public/unsubscribe-nalazi/${userId}/${unsubSig}`;
 
-    return `
-        <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; color: #222; line-height: 1.55;">
-            <div style="background: #14181f; padding: 14px 18px; border-bottom: 3px solid #f5a615;">
-                <span style="color: #f5a615; font-weight: 700; font-size: 16px; letter-spacing: 0.5px;">КАРТА.СРБ</span>
-                <span style="color: #cfd6e0; font-size: 12px; margin-left: 8px;">Посебни налази и прикази</span>
-            </div>
-            <div style="padding: 18px; background: #ffffff; border: 1px solid #e5e7eb; border-top: none;">
-                <h2 style="margin: 0 0 12px 0; font-size: 19px; color: #14181f;">${safeTitle}</h2>
-                <div style="font-size: 15px; color: #333; margin-bottom: 18px;">${safeBody}</div>
-                <div style="margin: 20px 0 14px 0;">
-                    <a href="${escapeHtmlAttr(trackedUrl)}" style="display: inline-block; background: #f5a615; color: #14181f; font-weight: 700; text-decoration: none; padding: 10px 18px; border-radius: 6px; font-size: 14px;">
-                        Погледај на карти &rarr;
-                    </a>
-                </div>
-                <div style="margin: 10px 0 16px 0; font-size: 12px; color: #555; line-height: 2.1;">
-                    <span style="margin-right: 4px;">Подијели пријатељима:</span>
-                    <a href="${escapeHtmlAttr(viberShareUrl)}" style="display:inline-block; margin: 0 3px 3px 0; padding: 3px 9px; background:#7360f2; color:#fff; text-decoration:none; border-radius:4px; font-weight:600; font-size:12px;">Viber</a>
-                    <a href="${escapeHtmlAttr(waShareUrl)}" style="display:inline-block; margin: 0 3px 3px 0; padding: 3px 9px; background:#25d366; color:#fff; text-decoration:none; border-radius:4px; font-weight:600; font-size:12px;">WhatsApp</a>
-                    <a href="${escapeHtmlAttr(tgShareUrl)}" style="display:inline-block; margin: 0 3px 3px 0; padding: 3px 9px; background:#0088cc; color:#fff; text-decoration:none; border-radius:4px; font-weight:600; font-size:12px;">Telegram</a>
-                    <a href="${escapeHtmlAttr(fbShareUrl)}" style="display:inline-block; margin: 0 3px 3px 0; padding: 3px 9px; background:#1877f2; color:#fff; text-decoration:none; border-radius:4px; font-weight:600; font-size:12px;">Facebook</a>
-                    <a href="${escapeHtmlAttr(xShareUrl)}" style="display:inline-block; margin: 0 3px 3px 0; padding: 3px 9px; background:#14181f; color:#fff; text-decoration:none; border-radius:4px; font-weight:600; font-size:12px;">X</a>
-                    <span style="display:block; margin-top:4px; font-size:11px; color:#777; line-height:1.4;">Ову поруку можете слободно прослиједити и пријатељима који још немају налог — отвориће им се јавни преглед карте.</span>
-                </div>
-                <hr style="border: none; border-top: 1px solid #e9ecef; margin: 16px 0 12px 0;">
-                <p style="font-size: 12px; color: #666; margin: 0 0 8px 0;">
-                    КАРТА.СРБ ради потпуно без реклама захваљујући добровољној подршци корисника.
-                    Ако желите да подржите даљи развој, то можете учинити у дијелу <strong>Подршка</strong> након пријаве.
-                </p>
-                <p style="font-size: 11px; color: #888; margin: 0;">
-                    Ова порука је дио недељне серије посебних налаза.
-                    <a href="${escapeHtmlAttr(unsubUrl)}" style="color: #888; text-decoration: underline;">Одјави се са ове серије једним кликом</a>
-                    или промијените подешавања у дијелу <em>Корисник</em>.
-                </p>
-            </div>
-        </div>
-    `;
+    // Clean personal-letter layout (avoids marketing/newsletter HTML patterns that trigger Gmail Promotions tab)
+    return `<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #222; max-width: 580px;">
+<p style="margin: 0 0 12px 0; font-size: 16px; font-weight: 600; color: #14181f;">${safeTitle}</p>
+<p style="margin: 0 0 14px 0;">${safeBody}</p>
+<p style="margin: 0 0 14px 0;"><a href="${escapeHtmlAttr(trackedUrl)}" style="color: #b86e00; font-weight: 600;">Погледај на карти &rarr;</a></p>
+<p style="margin: 0 0 14px 0; font-size: 13px; color: #444;">Ако знаш за слично мјесто или причу која би била занимљива, предложи нам одговором на ову поруку како бисмо је додали на листу за остале кориснике.</p>
+<p style="margin: 0 0 16px 0; font-size: 13px; color: #555;">
+Подијели пријатељима:
+<a href="${escapeHtmlAttr(viberShareUrl)}" style="color: #555; text-decoration: underline;">Viber</a> ·
+<a href="${escapeHtmlAttr(waShareUrl)}" style="color: #555; text-decoration: underline;">WhatsApp</a> ·
+<a href="${escapeHtmlAttr(tgShareUrl)}" style="color: #555; text-decoration: underline;">Telegram</a> ·
+<a href="${escapeHtmlAttr(fbShareUrl)}" style="color: #555; text-decoration: underline;">Facebook</a> ·
+<a href="${escapeHtmlAttr(xShareUrl)}" style="color: #555; text-decoration: underline;">X</a><br>
+<span style="font-size: 12px; color: #777;">Слободно прослиједите и пријатељима који још немају налог — отвориће им се јавни преглед карте.</span>
+</p>
+<p style="margin: 16px 0 0 0; padding-top: 10px; border-top: 1px solid #e5e7eb; font-size: 12px; color: #777; line-height: 1.5;">
+КАРТА.СРБ ради без реклама захваљујући добровољној подршци корисника (дио „Подршка“ након пријаве).<br>
+<a href="${escapeHtmlAttr(unsubUrl)}" style="color: #777;">Одјава са ове недељне серије</a> · подешавања у дијелу <em>Корисник</em>.
+</p>
+</div>`;
 }
 
 // HTTPS bridge page for Viber sharing (email clients like Gmail/Outlook strip raw viber:// links)
@@ -9654,6 +9668,7 @@ app.post('/api/urednik/posebni-nalazi/:id/test', async (req, res) => {
                 to: ownerEmail,
                 subject: `[ПРОБА] ${nalaz.naslov}`,
                 html: buildNalazEmailHtml(nalaz, perms.userId, baseUrl),
+                text: buildNalazEmailText(nalaz, perms.userId, baseUrl),
                 category: 'nalaz'
             });
             emailSent = true;
@@ -9785,6 +9800,7 @@ async function runWeeklyNalaziDrip() {
                         to: user.eposta,
                         subject: nextNalaz.naslov,
                         html: buildNalazEmailHtml(nextNalaz, user.id),
+                        text: buildNalazEmailText(nextNalaz, user.id),
                         category: 'nalaz'
                     });
                     deliveredViaEmail = true;
