@@ -4837,7 +4837,7 @@ function resetNalazForm() {
     $('#nalaz_tekst_eposte').val('');
     $('#nalaz_url').val('');
     $('#nalaz_form_title').text('Додај посебан налаз / приказ');
-    $('#btn_sacuvaj_nalaz').text(window.currentUserIsOwner ? 'Сачувај и одобри' : 'Пошаљи предлог');
+    $('#btn_sacuvaj_nalaz').text(window.currentUserIsOwner ? 'Сачувај (паузирано)' : 'Пошаљи предлог');
     $('#btn_otkazi_izmenu_nalaza').hide();
 }
 
@@ -5058,7 +5058,7 @@ function initPosebniNalazi() {
     resetNalazForm();
     const noteEl = document.getElementById('nalaz_editor_note');
     if (noteEl && window.currentUserIsOwner) {
-        noteEl.textContent = 'Налази се шаљу пријављеним корисницима редом, једном у 7 дана (10–20h). Ваши уноси су одмах одобрени, а предлози уредника чекају ваше одобрење.';
+        noteEl.textContent = 'Налази се шаљу пријављеним корисницима редом, једном у 7 дана (10–20h). Нови унос се чува као паузиран — пошаљите себи „Проба“, па кликните „Активирај“.';
     }
 
     $('#urednik_posebni_nalazi_podaci').off('show.bs.collapse').on('show.bs.collapse', function () {

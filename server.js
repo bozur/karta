@@ -818,8 +818,9 @@ async function sendEmail({ to, subject, html, bcc, category }) {
     try {
         const toList = Array.isArray(to) ? to.filter(Boolean) : (to ? [to] : []);
         const bccList = Array.isArray(bcc) ? bcc.filter(Boolean) : (bcc ? [bcc] : []);
+        const senderName = category === 'nalaz' ? 'КАРТА.СРБ' : 'Kontakt obrazac';
         const payload = {
-            from: 'Kontakt obrazac <kontakt@xn--80aa2azak.xn--90a3ac>',
+            from: `${senderName} <kontakt@xn--80aa2azak.xn--90a3ac>`,
             to: toList,
             subject: subject,
             html: html
@@ -9454,7 +9455,8 @@ app.post('/api/urednik/posebni-nalazi', async (req, res) => {
     }
 
     const status = perms.isOwner ? 'approved' : 'pending';
-    const aktivan = perms.isOwner ? (req.body.aktivan !== false) : true;
+    // Owner-created findings start paused so they can test with "Проба" before activating delivery
+    const aktivan = perms.isOwner ? (req.body.aktivan === true) : false;
 
     try {
         await ensurePosebniNalaziSchema();
@@ -9500,7 +9502,7 @@ app.post('/api/urednik/posebni-nalazi', async (req, res) => {
             id: ins.recordset[0]?.id,
             status,
             message: (perms.isOwner
-                ? 'Налаз је додат и одмах одобрен за слање'
+                ? 'Налаз је сачуван као паузиран — пошаљите себи „Проба“, па кликните „Активирај“ када је спреман'
                 : 'Предлог је послат и чека одобрење власника') + promoNote + '.'
         });
     } catch (err) {
