@@ -19,7 +19,14 @@ The urednik tab is an administrative interface accessible only to users with edi
   - `одобравање догађаја`: yellow badge (`#badge_pending_dogadjaja`) when pending events > 0
   - `одобравање записа`: yellow badge (`#badge_pending_zapisa`) when pending records > 0
   - `посебни налази`: amber badge (`#badge_pending_nalazi`) when editor-proposed weekly findings await owner approval
+  - `пошта`: red badge (`#badge_unread_posta`) when unread inbound emails or contact-form messages exist (owner-only)
   - `покретање бекапа`: compact date of last backup + `+N` new entries badge (`#badge_backup_info`) with breakdown tooltip
+
+### Пошта (Owner Mini-Inbox & Anonymous Replies as `kontakt@карта.срб`)
+- **Database:** `posta_poruke` table auto-created by `ensurePostaSchema()` in `server.js`. Captures both contact-form submissions (`POST /api/kontakt`) and inbound emails sent/replied to `kontakt@карта.срб` (`POST /api/resend-webhook`, fetching full body & attachment metadata from Resend's Receiving API when the webhook only sends metadata).
+- **Replies without exposing personal email:** Owner replies via `POST /api/urednik/posta/:id/odgovori`, sent straight through Resend API as `КАРТА.СРБ <kontakt@xn--80aa2azak.xn--90a3ac>` (plain text + clean HTML). Reply history is linked via `parent_id`.
+- **Inbound Attachments (images, PDFs, documents):** Metadata is stored in `prilozi_json`; clicking a file calls owner-only `GET /api/urednik/posta/:id/prilog/:attId`, which fetches a fresh 1-hour `download_url` from Resend (`GET /emails/receiving/:email_id/attachments`) and streams it to the owner without bloating the database or disk.
+- **Gmail Notification:** Inbound emails still trigger a short notification to `OWNER_GMAIL` reminding the owner to reply inside `Уредник → пошта`.
 
 ### Посебни налази (Evergreen Weekly Drip) & Resend Quota Tracker
 - **Role-based workflow:**

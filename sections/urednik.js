@@ -21,6 +21,7 @@ function initUrednikSection() {
     applyUrednikRoleVisibility();
     initPosebniNalazi();
     if (window.currentUserIsOwner) {
+        initPosta();
         initReportedComments();
         initNovaTema();
         initThemeLocking();
@@ -4449,6 +4450,7 @@ async function loadUrednikSummaryCounts() {
         updateUrednikBadge('#badge_pending_dogadjaja', data.pendingDogadjaja || 0);
         updateUrednikBadge('#badge_pending_zapisa', data.pendingZapisa || 0);
         updateUrednikBadge('#badge_pending_nalazi', data.pendingNalazi || 0);
+        updateUrednikBadge('#badge_unread_posta', data.unreadPosta || 0);
 
         // Database backup status
         const b = data.backup || {};
@@ -5108,4 +5110,177 @@ function initPosebniNalazi() {
             $alert.css('color', '#dc3545').text(err.message || 'Грешка.');
         }
     });
+}
+
+// =========================================================================
+// Owner Mini-Inbox ("ПОШТА" — read inbound emails, attachments & reply as kontakt@карта.срб)
+// =========================================================================
+
+async function loadUrednikPosta() {
+    const lista = document.getElementById('urednik_posta_lista');
+    if (!lista) return;
+    lista.innerHTML = '<div class="text-muted py-1">Учитавање...</div>';
+
+    try {
+        const res = await fetch('/api/urednik/posta', { cache: 'no-store' });
+        const data = await res.json();
+        if (!res.ok || !data.success) throw new Error(data.error || 'Грешка');
+
+        updateUrednikBadge('#badge_unread_posta', data.unreadCount || 0);
+        const items = Array.isArray(data.poruke) ? data.poruke : [];
+        if (items.length === 0) {
+            lista.innerHTML = '<div class="text-muted py-1">Још нема примљених порука.</div>';
+            return;
+        }
+
+        lista.innerHTML = '';
+        items.forEach(item => {
+            const d = item.kreirano ? new Date(item.kreirano) : null;
+            const dateStr = d && !isNaN(d.getTime())
+                ? `${String(d.getDate()).padStart(2, '0')}.${String(d.getMonth() + 1).padStart(2, '0')}.`
+                : '';
+            const hasAtt = Array.isArray(item.prilozi) && item.prilozi.length > 0;
+            const senderLabel = item.od_ime ? `${item.od_ime}` : item.od_adresa;
+
+            const wrap = document.createElement('div');
+            wrap.style.cssText = `background:${item.procitano ? '#fff' : '#fffaf0'}; border:1px solid ${item.procitano ? '#dee2e6' : '#f0c36d'}; border-radius:4px; margin-bottom:4px; overflow:hidden;`;
+
+            const header = document.createElement('div');
+            header.style.cssText = 'display:flex; align-items:center; gap:6px; padding:6px 7px; cursor:pointer; user-select:none;';
+            const statusPill = item.odgovoreno
+                ? '<div style="display:inline-block;padding:0 5px;border-radius:999px;font-size:0.65rem;font-weight:700;background:#d4edda;color:#155724;border:1px solid #b8dfca;white-space:nowrap;">одговорено</div>'
+                : (!item.procitano
+                    ? '<div style="display:inline-block;padding:0 5px;border-radius:999px;font-size:0.65rem;font-weight:700;background:#f8d7da;color:#721c24;border:1px solid #f5c6cb;white-space:nowrap;">ново</div>'
+                    : '');
+            header.innerHTML = `
+                <div style="flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:${item.procitano ? '500' : '700'}; color:#222;">
+                    ${escapeNalazHtml(senderLabel)} — ${escapeNalazHtml(item.naslov)}
+                </div>
+                ${hasAtt ? `<small style="color:#666; white-space:nowrap;" title="Прилози"><i class="bi bi-paperclip"></i>${item.prilozi.length}</small>` : ''}
+                ${statusPill}
+                <small style="color:#777; white-space:nowrap; font-size:0.7rem;">${dateStr}</small>
+                <i class="bi bi-chevron-down posta-chevron" style="font-size:0.72rem; color:#666; transition:transform 0.15s;"></i>
+            `;
+
+            const details = document.createElement('div');
+            details.style.cssText = 'display:none; padding:8px; border-top:1px solid #eceef1; background:#fafbfc; font-size:0.76rem; line-height:1.45;';
+
+            let attsHtml = '';
+            if (hasAtt) {
+                attsHtml = '<div style="margin:6px 0; padding:5px 7px; background:#fff; border:1px solid #e5e7eb; border-radius:4px;"><strong>Прилози:</strong> ';
+                attsHtml += item.prilozi.map(a => {
+                    const kb = a.size ? ` (${Math.max(1, Math.round(a.size / 1024))} KB)` : '';
+                    return `<a href="/api/urednik/posta/${item.id}/prilog/${encodeURIComponent(a.id)}" target="_blank" style="display:inline-block;margin:2px 6px 2px 0;color:#c87800;font-weight:600;text-decoration:underline;"><i class="bi bi-paperclip"></i>${escapeNalazHtml(a.filename)}${kb}</a>`;
+                }).join('');
+                attsHtml += '</div>';
+            }
+
+            let repliesHtml = '';
+            if (Array.isArray(item.odgovori) && item.odgovori.length > 0) {
+                repliesHtml = item.odgovori.map(rep => `
+                    <div style="margin:6px 0; padding:6px 8px; background:#f0f7f2; border-left:3px solid #28a745; border-radius:3px;">
+                        <div style="font-size:0.69rem; color:#2b6b3a; font-weight:600;">Ваш одговор (као kontakt@карта.срб):</div>
+                        <div style="white-space:pre-wrap;">${escapeNalazHtml(rep.tekst || '')}</div>
+                    </div>
+                `).join('');
+            }
+
+            const canReply = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(item.od_adresa || '') && item.od_adresa !== 'anonymous@karta.rs';
+            const replyBoxHtml = canReply ? `
+                <div style="margin-top:6px;">
+                    <textarea class="form-control form-control-sm posta-reply-text" rows="2" placeholder="Напишите одговор као КАРТА.СРБ..." style="font-size:0.76rem;"></textarea>
+                    <div style="display:flex; gap:6px; align-items:center; margin-top:4px;">
+                        <button type="button" class="btn btn-sm btn-warning font-weight-bold py-0 px-2 btn-posta-reply" data-id="${item.id}" style="color:#14181f;">Пошаљи одговор</button>
+                        <button type="button" class="btn btn-sm btn-outline-danger py-0 px-2 ml-auto btn-posta-del" data-id="${item.id}"><i class="bi bi-trash"></i></button>
+                    </div>
+                </div>
+            ` : `
+                <div style="margin-top:6px; display:flex; align-items:center; justify-content:space-between;">
+                    <small class="text-muted">Нема адресе за одговор.</small>
+                    <button type="button" class="btn btn-sm btn-outline-danger py-0 px-2 btn-posta-del" data-id="${item.id}"><i class="bi bi-trash"></i></button>
+                </div>
+            `;
+
+            details.innerHTML = `
+                <div style="font-size:0.72rem; color:#555; margin-bottom:4px;">
+                    <strong>Од:</strong> ${escapeNalazHtml(item.od_ime ? `${item.od_ime} <${item.od_adresa}>` : item.od_adresa)}
+                    <span style="margin-left:6px;color:#888;">(${item.izvor === 'kontakt' ? 'контакт форма' : 'е-пошта'})</span>
+                </div>
+                <div style="padding:6px 8px; background:#fff; border:1px solid #e5e7eb; border-radius:4px; white-space:pre-wrap; word-break:break-word; max-height:200px; overflow-y:auto;">${escapeNalazHtml(item.tekst || '')}</div>
+                ${attsHtml}
+                ${repliesHtml}
+                ${replyBoxHtml}
+            `;
+
+            header.addEventListener('click', async () => {
+                const isOpen = details.style.display === 'block';
+                details.style.display = isOpen ? 'none' : 'block';
+                const chev = header.querySelector('.posta-chevron');
+                if (chev) chev.style.transform = isOpen ? '' : 'rotate(180deg)';
+                if (!isOpen && !item.procitano) {
+                    item.procitano = true;
+                    wrap.style.background = '#fff';
+                    wrap.style.borderColor = '#dee2e6';
+                    try {
+                        await fetch(`/api/urednik/posta/${item.id}/procitano`, { method: 'POST' });
+                        loadUrednikSummaryCounts();
+                    } catch (e) {}
+                }
+            });
+
+            wrap.appendChild(header);
+            wrap.appendChild(details);
+            lista.appendChild(wrap);
+        });
+
+        $(lista).find('.btn-posta-reply').off('click').on('click', async function (e) {
+            e.stopPropagation();
+            const $btn = $(this);
+            const id = $btn.data('id');
+            const $ta = $btn.closest('div').parent().find('.posta-reply-text');
+            const tekst = ($ta.val() || '').trim();
+            if (tekst.length < 2) {
+                $('#urednik_posta_alerts').css('color', '#dc3545').text('Унесите текст одговора.');
+                return;
+            }
+            $btn.prop('disabled', true);
+            try {
+                const r = await fetch(`/api/urednik/posta/${id}/odgovori`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ tekst })
+                });
+                const d = await r.json();
+                if (!r.ok || !d.success) throw new Error(d.error || 'Грешка');
+                $('#urednik_posta_alerts').css('color', '#1f7a33').text(d.message || 'Одговор је послат.');
+                loadUrednikPosta();
+                loadUrednikSummaryCounts();
+            } catch (err) {
+                $('#urednik_posta_alerts').css('color', '#dc3545').text(err.message || 'Грешка при слању одговора.');
+            } finally {
+                $btn.prop('disabled', false);
+            }
+        });
+
+        $(lista).find('.btn-posta-del').off('click').on('click', async function (e) {
+            e.stopPropagation();
+            const id = $(this).data('id');
+            if (!confirm('Обрисати ову поруку?')) return;
+            const r = await fetch(`/api/urednik/posta/${id}`, { method: 'DELETE' });
+            if (r.ok) {
+                loadUrednikPosta();
+                loadUrednikSummaryCounts();
+            }
+        });
+    } catch (err) {
+        console.error('Error loading posta:', err);
+        lista.innerHTML = `<div class="text-danger py-1">${escapeNalazHtml(err.message || 'Грешка при учитавању поште.')}</div>`;
+    }
+}
+
+function initPosta() {
+    $('#urednik_posta_podaci').off('show.bs.collapse').on('show.bs.collapse', function () {
+        loadUrednikPosta();
+    });
+    $('#btn_refresh_posta').off('click').on('click', loadUrednikPosta);
 }

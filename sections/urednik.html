@@ -305,6 +305,24 @@
         </div>
     </div>
 
+    <!-- Posta (owner-only mini-inbox to read & reply as kontakt@карта.срб, incl. attachments) -->
+    <div id="urednik_posta" class="mt-2 urednik-owner-only" style="display: flex; align-items: center; gap: 10px;">
+        <span><strong>пошта</strong> <span id="badge_unread_posta" class="badge badge-pill" style="display:none; background:#dc3545; color:#fff; font-size:0.72rem;"></span><span class="bi bi-arrows-expand ml-2" data-toggle="collapse"
+                data-target="#urednik_posta_podaci" style="cursor: pointer;"></span></span>
+    </div>
+    <div id="urednik_posta_podaci" class="collapse urednik-owner-only" data-parent="#urednik_content">
+        <div style="margin-top: 8px; font-size: 0.8rem;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:6px;">
+                <span style="font-size:0.73rem; color:#555;">Сви одговори се шаљу као <strong>КАРТА.СРБ &lt;kontakt@карта.срб&gt;</strong>.</span>
+                <button type="button" id="btn_refresh_posta" class="btn btn-sm btn-outline-secondary" style="padding:1px 7px; font-size:0.72rem; white-space:nowrap;">освјежи</button>
+            </div>
+            <div id="urednik_posta_alerts" style="font-size:0.76rem; margin-bottom:4px;"></div>
+            <div id="urednik_posta_lista" style="max-height: 420px; overflow-y: auto;">
+                <div class="text-muted py-1">Отворите секцију за учитавање...</div>
+            </div>
+        </div>
+    </div>
+
     <!-- Nova Tema -->
     <div id="urednik_nova_tema" class="mt-2 urednik-owner-only" style="display: flex; align-items: center; gap: 10px;">
         <span><strong>нова тема</strong><span class="bi bi-arrows-expand ml-2" data-toggle="collapse"

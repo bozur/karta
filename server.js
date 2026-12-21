@@ -818,7 +818,7 @@ async function sendEmail({ to, subject, html, text, bcc, category }) {
     try {
         const toList = Array.isArray(to) ? to.filter(Boolean) : (to ? [to] : []);
         const bccList = Array.isArray(bcc) ? bcc.filter(Boolean) : (bcc ? [bcc] : []);
-        const senderName = category === 'nalaz' ? 'КАРТА.СРБ' : 'Kontakt obrazac';
+        const senderName = (category === 'nalaz' || category === 'posta') ? 'КАРТА.СРБ' : 'Kontakt obrazac';
         const payload = {
             from: `${senderName} <kontakt@xn--80aa2azak.xn--90a3ac>`,
             to: toList,
@@ -951,7 +951,7 @@ app.post('/api/kontakt', async (req, res) => {
 
         let poruka = null;
         try {
-            await poolPromise;
+            const dbWrap = await poolPromise;
             const isecak = napraviKontaktIsecak(cleanMessage);
             const insertResult = await pool.query(
                 `INSERT INTO kontakt_poruke (naslov, isecak)
@@ -960,8 +960,23 @@ app.post('/api/kontakt', async (req, res) => {
                 [cleanSubject.slice(0, 150), isecak]
             );
             poruka = insertResult.rows[0] || null;
+
+            // Save into owner's mini-inbox so replies go out as kontakt@карта.срб without exposing personal Gmail
+            await ensurePostaSchema();
+            await dbWrap.request()
+                .input('smer', sql.NVarChar, 'in')
+                .input('izvor', sql.NVarChar, 'kontakt')
+                .input('od_adresa', sql.NVarChar, String(userEmail || '').slice(0, 200))
+                .input('od_ime', sql.NVarChar, String(userName || '').slice(0, 200))
+                .input('ka_adresa', sql.NVarChar, 'kontakt@карта.срб')
+                .input('naslov', sql.NVarChar, cleanSubject.slice(0, 300))
+                .input('tekst', sql.NVarChar, cleanMessage.slice(0, 15000))
+                .query(`
+                    INSERT INTO posta_poruke (smer, izvor, od_adresa, od_ime, ka_adresa, naslov, tekst, prilozi_json)
+                    VALUES (@smer, @izvor, @od_adresa, @od_ime, @ka_adresa, @naslov, @tekst, '[]')
+                `);
         } catch (dbError) {
-            console.error('Error saving kontakt_poruke entry:', dbError.message);
+            console.error('Error saving kontakt_poruke / posta_poruke entry:', dbError.message);
         }
 
         res.json({ success: true, data, poruka });
@@ -983,23 +998,87 @@ app.post('/api/resend-webhook', async (req, res) => {
         return res.sendStatus(200);
     }
 
-    const emailData = payload.data;
+    const emailData = payload.data || {};
     const ownerEmail = process.env.OWNER_GMAIL || 'bozur.vujicic@gmail.com';
+    const resendEmailId = emailData.email_id || emailData.id || '';
 
-    console.log(`Inbound email received from ${emailData.from} to ${emailData.to}`);
+    console.log(`Inbound email received from ${emailData.from} to ${emailData.to} (email_id=${resendEmailId})`);
 
     try {
-        // Forward the inbound email to owner's Gmail
+        // Newer Resend webhooks send metadata only — fetch full body/attachments via Receiving API if needed
+        let bodyText = emailData.text || '';
+        let bodyHtml = emailData.html || '';
+        let attachmentsMeta = Array.isArray(emailData.attachments) ? emailData.attachments : [];
+
+        if (resendEmailId && process.env.RESEND_API_KEY && (!bodyText && !bodyHtml)) {
+            try {
+                const detailResp = await axios.get(`https://api.resend.com/emails/receiving/${encodeURIComponent(resendEmailId)}`, {
+                    headers: { 'Authorization': `Bearer ${process.env.RESEND_API_KEY}` },
+                    timeout: 6000
+                });
+                const detail = detailResp.data || {};
+                bodyText = detail.text || bodyText;
+                bodyHtml = detail.html || bodyHtml;
+                if (Array.isArray(detail.attachments) && detail.attachments.length > 0) {
+                    attachmentsMeta = detail.attachments;
+                }
+            } catch (fetchErr) {
+                console.warn('Could not fetch full inbound email from Resend API:', fetchErr.message);
+            }
+        }
+
+        // Fallback: if webhook has no plain text, strip HTML tags cleanly for inbox storage
+        const storedText = (bodyText || String(bodyHtml || '').replace(/<br\s*\/?>/gi, '\n').replace(/<\/p>/gi, '\n\n').replace(/<[^>]+>/g, '').trim() || 'Нема текстуалног садржаја.').slice(0, 15000);
+        const rawFrom = String(emailData.from || '').trim();
+        const emailMatch = rawFrom.match(/<([^>]+)>/);
+        const senderAddr = (emailMatch ? emailMatch[1] : rawFrom).trim().slice(0, 200);
+        const senderName = (emailMatch ? rawFrom.replace(/<[^>]+>/, '').replace(/"/g, '') : '').trim().slice(0, 200);
+        const toAddr = Array.isArray(emailData.to) ? emailData.to.join(', ') : String(emailData.to || '');
+        const cleanAtts = attachmentsMeta.map(a => ({
+            id: String(a.id || ''),
+            filename: String(a.filename || 'prilog').slice(0, 200),
+            content_type: String(a.content_type || 'application/octet-stream').slice(0, 120),
+            size: Number(a.size) || 0
+        })).filter(a => a.id);
+
+        try {
+            await ensurePostaSchema();
+            const dbWrap = await poolPromise;
+            await dbWrap.request()
+                .input('smer', sql.NVarChar, 'in')
+                .input('izvor', sql.NVarChar, 'email')
+                .input('resend_email_id', sql.NVarChar, resendEmailId ? String(resendEmailId).slice(0, 120) : null)
+                .input('od_adresa', sql.NVarChar, senderAddr || 'непознато')
+                .input('od_ime', sql.NVarChar, senderName)
+                .input('ka_adresa', sql.NVarChar, toAddr.slice(0, 200))
+                .input('naslov', sql.NVarChar, String(emailData.subject || '(без наслова)').slice(0, 300))
+                .input('tekst', sql.NVarChar, storedText)
+                .input('prilozi_json', sql.NVarChar, JSON.stringify(cleanAtts))
+                .query(`
+                    INSERT INTO posta_poruke (smer, izvor, resend_email_id, od_adresa, od_ime, ka_adresa, naslov, tekst, prilozi_json)
+                    VALUES (@smer, @izvor, @resend_email_id, @od_adresa, @od_ime, @ka_adresa, @naslov, @tekst, @prilozi_json)
+                `);
+        } catch (dbErr) {
+            console.error('Error saving inbound email into posta_poruke:', dbErr.message);
+        }
+
+        // Notify owner on Gmail (short notice reminding them to reply inside Urednik -> пошта so personal email stays hidden)
+        const attNote = cleanAtts.length > 0 ? `<p><strong>Прилози:</strong> ${cleanAtts.length} (${cleanAtts.map(a => escapeHtmlAttr(a.filename)).join(', ')})</p>` : '';
         await sendEmail({
             to: ownerEmail,
-            subject: `Fwd: [Inbound] ${emailData.subject}`,
+            subject: `[КАРТА.СРБ пошта] ${emailData.subject || '(без наслова)'}`,
+            category: 'posta',
             html: `
-                <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 20px;">
-                    <p><strong>Originalna poruka primljena na:</strong> ${emailData.to}</p>
-                    <p><strong>Od:</strong> ${emailData.from}</p>
-                    <p><strong>Datum:</strong> ${emailData.created_at}</p>
+                <div style="font-family: Arial, sans-serif; font-size: 14px; color: #222; max-width: 560px;">
+                    <p style="margin: 0 0 8px 0;">Стигла је нова порука на <strong>${escapeHtmlAttr(toAddr || 'kontakt@карта.срб')}</strong>.</p>
+                    <p style="margin: 0 0 4px 0;"><strong>Од:</strong> ${escapeHtmlAttr(rawFrom)}</p>
+                    <p style="margin: 0 0 4px 0;"><strong>Наслов:</strong> ${escapeHtmlAttr(emailData.subject || '(без наслова)')}</p>
+                    ${attNote}
+                    <div style="margin: 12px 0; padding: 10px; background: #f6f7f9; border-left: 3px solid #f5a615; white-space: pre-wrap;">${escapeHtmlAttr(storedText.slice(0, 600))}${storedText.length > 600 ? '…' : ''}</div>
+                    <p style="font-size: 12px; color: #666; margin: 10px 0 0 0;">
+                        Одговорите директно у <strong>Уредник &rarr; пошта</strong> на КАРТА.СРБ како би одговор отишао са <em>kontakt@карта.срб</em> (без откривања ваше приватне адресе).
+                    </p>
                 </div>
-                ${emailData.html || emailData.text || 'Nema sadržaja.'}
             `
         });
 
@@ -5862,7 +5941,8 @@ app.get('/api/urednik/summary-counts', async (req, res) => {
         await Promise.all([
             ensureBekapLogTable(pool),
             ensureCommentsModerationColumn(pool),
-            ensurePosebniNalaziSchema()
+            ensurePosebniNalaziSchema(),
+            ensurePostaSchema()
         ]);
 
         const [
@@ -5872,7 +5952,8 @@ app.get('/api/urednik/summary-counts', async (req, res) => {
             themesRes,
             lastDbBackupRes,
             lastFilesBackupRes,
-            pendingNalaziRes
+            pendingNalaziRes,
+            unreadPostaRes
         ] = await Promise.all([
             pool.request().query("SELECT COUNT(*) AS count FROM dogadjaji WHERE stanje = '0'"),
             pool.request().query("SELECT COUNT(*) AS count FROM zapisi WHERE stanje = '0'"),
@@ -5880,9 +5961,11 @@ app.get('/api/urednik/summary-counts', async (req, res) => {
             pool.request().query('SELECT id FROM teme'),
             pool.request().query("SELECT id, created_at, napomena FROM bekap_log WHERE COALESCE(tip, 'baza') = 'baza' ORDER BY created_at DESC LIMIT 1"),
             pool.request().query("SELECT id, created_at, napomena FROM bekap_log WHERE tip = 'fajlovi' ORDER BY created_at DESC LIMIT 1"),
-            pool.request().query("SELECT COUNT(*) AS count FROM posebni_nalazi WHERE status = 'pending'")
+            pool.request().query("SELECT COUNT(*) AS count FROM posebni_nalazi WHERE status = 'pending'"),
+            pool.request().query("SELECT COUNT(*) AS count FROM posta_poruke WHERE smer = 'in' AND procitano = FALSE")
         ]);
         const pendingNalazi = parseInt(pendingNalaziRes.recordset[0]?.count, 10) || 0;
+        const unreadPosta = parseInt(unreadPostaRes.recordset[0]?.count, 10) || 0;
 
         const pendingDogadjaja = parseInt(pendingDogadjajiRes.recordset[0]?.count, 10) || 0;
         const pendingZapisa = parseInt(pendingZapisiRes.recordset[0]?.count, 10) || 0;
@@ -5966,6 +6049,7 @@ app.get('/api/urednik/summary-counts', async (req, res) => {
             pendingZapisa,
             reportedMisljenja,
             pendingNalazi,
+            unreadPosta,
             backup: {
                 lastBackupAt,
                 napomena: lastBackupRow ? lastBackupRow.napomena : null,
@@ -9838,12 +9922,257 @@ async function runWeeklyNalaziDrip() {
     }
 }
 
+// =========================================================================
+// OWNER MINI-INBOX ("ПОШТА" — reply anonymously as kontakt@карта.срб)
+// =========================================================================
+
+let postaSchemaReady = false;
+async function ensurePostaSchema() {
+    if (postaSchemaReady) return;
+    try {
+        const pool = await poolPromise;
+        await pool.query(`
+            CREATE TABLE IF NOT EXISTS posta_poruke (
+                id SERIAL PRIMARY KEY,
+                smer VARCHAR(8) NOT NULL DEFAULT 'in',
+                izvor VARCHAR(16) NOT NULL DEFAULT 'email',
+                resend_email_id VARCHAR(120),
+                od_adresa VARCHAR(200) NOT NULL,
+                od_ime VARCHAR(200) DEFAULT '',
+                ka_adresa VARCHAR(200) DEFAULT '',
+                naslov VARCHAR(300) DEFAULT '',
+                tekst TEXT DEFAULT '',
+                prilozi_json TEXT DEFAULT '[]',
+                procitano BOOLEAN NOT NULL DEFAULT FALSE,
+                odgovoreno BOOLEAN NOT NULL DEFAULT FALSE,
+                parent_id INTEGER,
+                kreirano TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+            )
+        `);
+        await pool.query(`CREATE INDEX IF NOT EXISTS idx_posta_poruke_smer_kreirano ON posta_poruke (smer, kreirano DESC)`);
+        postaSchemaReady = true;
+    } catch (err) {
+        console.error('Error ensuring posta_poruke schema:', err.message);
+    }
+}
+
+// GET /api/urednik/posta (owner-only)
+app.get('/api/urednik/posta', async (req, res) => {
+    const perms = await requireOwner(req, res);
+    if (!perms) return;
+    try {
+        await ensurePostaSchema();
+        const pool = await poolPromise;
+        const [inRes, outRes] = await Promise.all([
+            pool.query(`
+                SELECT id, smer, izvor, resend_email_id, od_adresa, od_ime, ka_adresa, naslov, tekst, prilozi_json, procitano, odgovoreno, kreirano
+                FROM posta_poruke
+                WHERE smer = 'in'
+                ORDER BY kreirano DESC, id DESC
+                LIMIT 100
+            `),
+            pool.query(`
+                SELECT id, parent_id, ka_adresa, naslov, tekst, kreirano
+                FROM posta_poruke
+                WHERE smer = 'out'
+                ORDER BY kreirano ASC, id ASC
+            `)
+        ]);
+        const repliesByParent = new Map();
+        for (const r of (outRes.recordset || [])) {
+            const pid = Number(r.parent_id);
+            if (!repliesByParent.has(pid)) repliesByParent.set(pid, []);
+            repliesByParent.get(pid).push(r);
+        }
+        const poruke = (inRes.recordset || []).map(row => {
+            let prilozi = [];
+            try {
+                prilozi = JSON.parse(row.prilozi_json || '[]');
+                if (!Array.isArray(prilozi)) prilozi = [];
+            } catch (e) { prilozi = []; }
+            return {
+                id: row.id,
+                izvor: row.izvor,
+                hasResendId: Boolean(row.resend_email_id),
+                od_adresa: row.od_adresa,
+                od_ime: row.od_ime || '',
+                ka_adresa: row.ka_adresa || '',
+                naslov: row.naslov || '(без наслова)',
+                tekst: row.tekst || '',
+                prilozi,
+                procitano: Boolean(row.procitano),
+                odgovoreno: Boolean(row.odgovoreno),
+                kreirano: row.kreirano,
+                odgovori: repliesByParent.get(Number(row.id)) || []
+            };
+        });
+        const unreadCount = poruke.filter(p => !p.procitano).length;
+        res.set('Cache-Control', 'no-store');
+        res.json({ success: true, unreadCount, poruke });
+    } catch (err) {
+        console.error('Error listing posta_poruke:', err);
+        res.status(500).json({ error: 'Грешка при учитавању поште.' });
+    }
+});
+
+// POST /api/urednik/posta/:id/procitano (owner-only)
+app.post('/api/urednik/posta/:id/procitano', async (req, res) => {
+    const perms = await requireOwner(req, res);
+    if (!perms) return;
+    const id = parseInt(req.params.id, 10);
+    if (!Number.isInteger(id) || id <= 0) return res.status(400).json({ error: 'Неисправан ID.' });
+    try {
+        await ensurePostaSchema();
+        const pool = await poolPromise;
+        await pool.request().input('id', sql.Int, id).query('UPDATE posta_poruke SET procitano = TRUE WHERE id = @id');
+        res.json({ success: true });
+    } catch (err) {
+        res.status(500).json({ error: 'Грешка.' });
+    }
+});
+
+// POST /api/urednik/posta/:id/odgovori (owner-only: send reply as КАРТА.СРБ <kontakt@карта.срб>)
+app.post('/api/urednik/posta/:id/odgovori', async (req, res) => {
+    const perms = await requireOwner(req, res);
+    if (!perms) return;
+    const id = parseInt(req.params.id, 10);
+    const replyText = String(req.body.tekst || '').trim();
+    if (!Number.isInteger(id) || id <= 0) return res.status(400).json({ error: 'Неисправан ID.' });
+    if (replyText.length < 2) return res.status(400).json({ error: 'Унесите текст одговора.' });
+
+    try {
+        await ensurePostaSchema();
+        const pool = await poolPromise;
+        const origRes = await pool.request().input('id', sql.Int, id).query("SELECT id, od_adresa, naslov, tekst FROM posta_poruke WHERE id = @id AND smer = 'in' LIMIT 1");
+        if (origRes.recordset.length === 0) return res.status(404).json({ error: 'Порука није пронађена.' });
+        const orig = origRes.recordset[0];
+        const recipient = String(orig.od_adresa || '').trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(recipient) || recipient === 'anonymous@karta.rs') {
+            return res.status(400).json({ error: 'Порука нема исправну адресу е-поште за одговор.' });
+        }
+
+        const baseSubject = String(orig.naslov || '').trim();
+        const replySubject = /^re:/i.test(baseSubject) ? baseSubject : `Re: ${baseSubject || 'КАРТА.СРБ'}`;
+        const safeReplyHtml = escapeHtmlAttr(replyText).replace(/\r?\n/g, '<br>');
+        const safeOrigQuote = escapeHtmlAttr(String(orig.tekst || '').slice(0, 600)).replace(/\r?\n/g, '<br>');
+
+        await sendEmail({
+            to: recipient,
+            subject: replySubject,
+            category: 'posta',
+            text: `${replyText}\n\n--\nКАРТА.СРБ (kontakt@карта.срб)\n\n> ${String(orig.tekst || '').slice(0, 600).replace(/\r?\n/g, '\n> ')}`,
+            html: `<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #222; max-width: 580px;">
+<p style="margin: 0 0 14px 0;">${safeReplyHtml}</p>
+<p style="margin: 0 0 12px 0; font-size: 13px; color: #666;">Срдачно,<br>КАРТА.СРБ</p>
+<div style="margin-top: 14px; padding-left: 10px; border-left: 2px solid #dee2e6; font-size: 12px; color: #777;">${safeOrigQuote}</div>
+</div>`
+        });
+
+        await pool.request()
+            .input('parent_id', sql.Int, id)
+            .input('ka_adresa', sql.NVarChar, recipient.slice(0, 200))
+            .input('naslov', sql.NVarChar, replySubject.slice(0, 300))
+            .input('tekst', sql.NVarChar, replyText.slice(0, 15000))
+            .query(`
+                INSERT INTO posta_poruke (smer, izvor, od_adresa, od_ime, ka_adresa, naslov, tekst, procitano, parent_id)
+                VALUES ('out', 'reply', 'kontakt@карта.срб', 'КАРТА.СРБ', @ka_adresa, @naslov, @tekst, TRUE, @parent_id)
+            `);
+        await pool.request().input('id', sql.Int, id).query('UPDATE posta_poruke SET procitano = TRUE, odgovoreno = TRUE WHERE id = @id');
+
+        res.json({ success: true, message: `Одговор је послат на ${recipient} као КАРТА.СРБ.` });
+    } catch (err) {
+        console.error('Error sending reply from posta:', err);
+        res.status(500).json({ error: 'Грешка при слању одговора: ' + (err.message || '') });
+    }
+});
+
+// GET /api/urednik/posta/:id/prilog/:attId (owner-only: stream attachment via fresh Resend download URL)
+app.get('/api/urednik/posta/:id/prilog/:attId', async (req, res) => {
+    const perms = await requireOwner(req, res);
+    if (!perms) return;
+    const id = parseInt(req.params.id, 10);
+    const attId = String(req.params.attId || '').trim();
+    if (!Number.isInteger(id) || id <= 0 || !attId) return res.status(400).send('Неисправан захтјев.');
+    if (!process.env.RESEND_API_KEY) return res.status(500).send('RESEND_API_KEY није подешен.');
+
+    try {
+        await ensurePostaSchema();
+        const pool = await poolPromise;
+        const r = await pool.request().input('id', sql.Int, id).query('SELECT resend_email_id FROM posta_poruke WHERE id = @id LIMIT 1');
+        const resendEmailId = r.recordset[0]?.resend_email_id;
+        if (!resendEmailId) return res.status(404).send('Прилог није доступан.');
+
+        const listResp = await axios.get(`https://api.resend.com/emails/receiving/${encodeURIComponent(resendEmailId)}/attachments`, {
+            headers: { 'Authorization': `Bearer ${process.env.RESEND_API_KEY}` },
+            timeout: 8000
+        });
+        const list = (listResp.data && Array.isArray(listResp.data.data)) ? listResp.data.data : [];
+        const att = list.find(a => String(a.id) === attId);
+        if (!att || !att.download_url) return res.status(404).send('Прилог није пронађен.');
+
+        const safeFilename = String(att.filename || 'prilog').replace(/[\r\n"]/g, '_');
+        const ext = path.extname(safeFilename).toLowerCase();
+        const BLOCKED_ATTACHMENT_EXTS = new Set([
+            '.exe', '.bat', '.cmd', '.com', '.msi', '.scr', '.pif', '.vbs', '.vbe',
+            '.js', '.jse', '.wsf', '.wsh', '.ps1', '.hta', '.lnk', '.reg', '.dll',
+            '.cpl', '.jar', '.sh', '.docm', '.xlsm', '.pptm', '.dotm', '.xltm'
+        ]);
+        if (BLOCKED_ATTACHMENT_EXTS.has(ext)) {
+            res.setHeader('Content-Type', 'text/html; charset=utf-8');
+            return res.status(403).send(`<!DOCTYPE html><html lang="sr"><meta charset="UTF-8"><body style="font-family:Arial,sans-serif;background:#14181f;color:#f1f1f1;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:20px;"><div style="max-width:440px;background:#1e2430;border:1px solid #dc3545;border-radius:10px;padding:24px;text-align:center;"><h2 style="color:#ff6b78;margin-top:0;">Преузимање блокирано</h2><p style="font-size:14px;line-height:1.5;">Тип фајла <strong>${escapeHtmlAttr(ext)}</strong> (${escapeHtmlAttr(safeFilename)}) је блокиран из безбједносних разлога (извршни фајл или документ са макроима).</p></div></body></html>`);
+        }
+
+        const fileResp = await axios.get(att.download_url, { responseType: 'arraybuffer', timeout: 15000, maxContentLength: 25 * 1024 * 1024 });
+        const fileBuffer = Buffer.from(fileResp.data);
+
+        // Scan with VirusTotal if VIRUSTOTAL_API_KEY is configured (reusing existing helper)
+        if (VIRUSTOTAL_API_KEY) {
+            const tmpPath = path.join(require('os').tmpdir(), `karta_posta_${Date.now()}_${crypto.randomBytes(4).toString('hex')}${ext.replace(/[^a-z0-9.]/g, '')}`);
+            try {
+                fs.writeFileSync(tmpPath, fileBuffer);
+                const scanRes = await scanFileWithVirusTotal(tmpPath);
+                if (scanRes && scanRes.isInfected) {
+                    res.setHeader('Content-Type', 'text/html; charset=utf-8');
+                    return res.status(403).send(`<!DOCTYPE html><html lang="sr"><meta charset="UTF-8"><body style="font-family:Arial,sans-serif;background:#14181f;color:#f1f1f1;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:20px;"><div style="max-width:440px;background:#1e2430;border:1px solid #dc3545;border-radius:10px;padding:24px;text-align:center;"><h2 style="color:#ff6b78;margin-top:0;">⚠ Откривен могући вирус</h2><p style="font-size:14px;line-height:1.5;">VirusTotal је означио прилог <strong>${escapeHtmlAttr(safeFilename)}</strong> као сумњив или заражен (${escapeHtmlAttr((scanRes.viruses || []).join(', '))}). Преузимање је заустављено ради ваше заштите.</p></div></body></html>`);
+                }
+            } finally {
+                try { if (fs.existsSync(tmpPath)) fs.unlinkSync(tmpPath); } catch (e) {}
+            }
+        }
+
+        res.setHeader('X-Content-Type-Options', 'nosniff');
+        res.setHeader('Content-Type', att.content_type || 'application/octet-stream');
+        res.setHeader('Content-Disposition', `attachment; filename*=UTF-8''${encodeURIComponent(safeFilename)}`);
+        res.send(fileBuffer);
+    } catch (err) {
+        console.error('Error downloading inbound attachment:', err.message);
+        res.status(500).send('Грешка при преузимању прилога.');
+    }
+});
+
+// DELETE /api/urednik/posta/:id (owner-only)
+app.delete('/api/urednik/posta/:id', async (req, res) => {
+    const perms = await requireOwner(req, res);
+    if (!perms) return;
+    const id = parseInt(req.params.id, 10);
+    if (!Number.isInteger(id) || id <= 0) return res.status(400).json({ error: 'Неисправан ID.' });
+    try {
+        await ensurePostaSchema();
+        const pool = await poolPromise;
+        await pool.request().input('id', sql.Int, id).query('DELETE FROM posta_poruke WHERE id = @id OR parent_id = @id');
+        res.json({ success: true });
+    } catch (err) {
+        res.status(500).json({ error: 'Грешка при брисању поруке.' });
+    }
+});
+
 app.listen(port, () => {
     console.log(`Server running on http://localhost:${port}`);
     ensureCommentNotificationSchema();
     ensurePushNotificationSchema();
     ensureJavniPrikaziSchema();
     ensurePosebniNalaziSchema();
+    ensurePostaSchema();
     setTimeout(cleanupExpiredJavniPrikazi, 2 * 60 * 1000);
     setInterval(cleanupExpiredJavniPrikazi, 24 * 60 * 60 * 1000);
     setTimeout(runWeeklyNalaziDrip, 3 * 60 * 1000);
