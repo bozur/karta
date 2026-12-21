@@ -4,6 +4,17 @@ $(document).ready(function () {
     const currentYear = new Date().getFullYear();
     $('#current-year').text(currentYear);
 
+    // Show notice if redirected from an expired/invalid public share link
+    try {
+        const params = new URLSearchParams(window.location.search || '');
+        if (params.get('veza') === 'istekla') {
+            $('#veza-istekla-alert').show();
+            if (window.history && window.history.replaceState) {
+                window.history.replaceState({}, '', window.location.pathname);
+            }
+        }
+    } catch (e) {}
+
     // Mobile PWA Info Modal & Install Prompt
     const $pwaOverlay = $('#pwa-info-overlay');
     const $pwaTriggerWrap = $('#pwa-trigger-wrap');

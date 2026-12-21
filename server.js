@@ -8741,12 +8741,12 @@ app.get('/api/public/og-image/p/:temaId/:itemId/:sig.jpg', publicPreviewLimiter,
 app.get('/p/:temaId/:itemId/:sig', publicPreviewLimiter, async (req, res) => {
     const { temaId, itemId, sig } = req.params;
     if (!/^\d+$/.test(temaId) || !/^\d+$/.test(itemId) || !verifyPublicPoint(temaId, itemId, sig)) {
-        return res.redirect('/');
+        return res.redirect('/?veza=istekla');
     }
     try {
         const data = await loadPublicPointData(temaId, itemId);
         if (!data) {
-            return res.redirect('/');
+            return res.redirect('/?veza=istekla');
         }
         const labelParts = [data.vrsta, data.podvrsta].filter(Boolean).join(' — ');
         const ogTitle = `${labelParts || data.temaNaziv} | КАРТА.СРБ`;
@@ -8779,12 +8779,12 @@ app.get('/p/:temaId/:itemId/:sig', publicPreviewLimiter, async (req, res) => {
 app.get('/s/:slug', publicPreviewLimiter, async (req, res) => {
     const slug = String(req.params.slug || '').trim().toLowerCase();
     if (!/^[a-z0-9-]{3,80}$/.test(slug)) {
-        return res.redirect('/');
+        return res.redirect('/?veza=istekla');
     }
     try {
         const data = await loadPublicSetData(slug);
         if (!data) {
-            return res.redirect('/');
+            return res.redirect('/?veza=istekla');
         }
         const countSuffix = ` (${data.brojStavki})`;
         const cleanTitle = String(data.naslov || data.temaNaziv || 'КАРТА.СРБ').trim();
