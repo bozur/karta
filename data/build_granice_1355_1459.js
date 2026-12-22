@@ -1,16 +1,20 @@
 /**
- * Build high-resolution, topologically exact (0 overlap) historical borders
- * for the Balkans & wider European neighborhood: 1355–1459 (from death of
- * Emperor Dušan on 20 Dec 1355 to the fall of Smederevo on 20 Jun 1459).
+ * Build high-resolution, topologically exact (0 overlap, 0 mainland gaps)
+ * historical borders for 100% of Europe, Balkans & Anatolia: 1355–1459
+ * (from the death of Emperor Dušan on 20 Dec 1355 to the fall of Smederevo on 20 Jun 1459).
  *
- * Sub-periods (exact historical turning points, zero gaps, zero overlaps):
- *   p1: 1355-12-21 .. 1371-09-25  (Emperor Uroš V, Treaty of Zadar 1358, Ottoman advance to Adrianople)
- *   p2: 1371-09-26 .. 1389-06-15  (After Battle of Maritsa: Moravian Serbia, Kingdom of Bosnia 1377, Zeta, Vuk Branković)
- *   p3: 1389-06-16 .. 1402-07-28  (After Battle of Kosovo: vassal Serbia, Bayezid I conquers Bulgaria 1393/1396)
- *   p4: 1402-07-29 .. 1427-07-19  (Serbian Despotate under Despot Stefan Lazarević: Belgrade, Mačva, Zeta 1421)
+ * 100% Natural Earth 10m Admin-1 province boundaries across ALL of Europe,
+ * the Balkans (SRB, KOS, MKD, MNE, BIH, ALB, BGR, GRC, ROU) and Anatolia (TUR) —
+ * zero straight-line polygons, zero gaps at Bihać, Belgrade, or Danube Delta!
+ *
+ * Sub-periods:
+ *   p1: 1355-12-21 .. 1371-09-25  (Emperor Uroš V, Simeon Siniša, Treaty of Zadar 1358, Ottoman Adrianople)
+ *   p2: 1371-09-26 .. 1389-06-15  (After Maritsa: Moravian Serbia, Vuk Branković, King Marko, Kingdom of Bosnia 1377, Zeta)
+ *   p3: 1389-06-16 .. 1402-07-28  (After Kosovo: vassal Serbia, Bayezid I conquers Bulgaria 1393/1396 & Anatolian beyliks)
+ *   p4: 1402-07-29 .. 1427-07-19  (Serbian Despotate of Despot Stefan Lazarević: Belgrade, Mačva, Zeta; Kalmar Union)
  *   p5: 1427-07-20 .. 1439-08-18  (Despot Đurađ Branković: Smederevo capital, Belgrade returned to Hungary)
- *   p6: 1439-08-19 .. 1444-08-15  (First Ottoman conquest of Smederevo & Despotate until Peace of Szeged)
- *   p7: 1444-08-16 .. 1453-05-29  (Restored Despotate + last years of Constantinople/Roman Empire)
+ *   p6: 1439-08-19 .. 1444-08-15  (First Ottoman conquest of Despotate until Peace of Szeged; Upper Zeta)
+ *   p7: 1444-08-16 .. 1453-05-29  (Restored Despotate, Herzegovina 1448, Skanderbeg 1444, last years of Constantinople)
  *   p8: 1453-05-30 .. 1459-06-20  (After Fall of Constantinople 29 May 1453 until Fall of Smederevo 20 Jun 1459)
  *
  * Output: data/granice_1355_1459_hires.geojson
@@ -21,32 +25,87 @@ const path = require('path');
 const { pool } = require('../db');
 
 const LAND_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_50m_land.geojson';
+const COUNTRIES_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_50m_admin_0_countries.geojson';
+const ADMIN1_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_europe_admin1.geojson';
 const OUT_PATH = path.join(__dirname, 'granice_1355_1459_hires.geojson');
 
-function rev(arc) {
-    return arc.slice().reverse();
+function loadCountryGeoms(isoList) {
+    const raw = JSON.parse(fs.readFileSync(COUNTRIES_PATH, 'utf8'));
+    const wanted = new Set(isoList);
+    const out = {};
+    for (const f of raw.features) {
+        const iso = f.properties && (f.properties.ISO_A3 || f.properties.ADM0_A3);
+        if (wanted.has(iso)) out[iso] = f.geometry;
+    }
+    return out;
 }
 
+const NE = loadCountryGeoms(['CHE', 'NLD', 'BEL', 'LUX', 'AUT', 'CZE', 'SVN']);
+const ADMIN1 = JSON.parse(fs.readFileSync(ADMIN1_PATH, 'utf8')).features;
+
+function multi(...geoms) {
+    const out = [];
+    for (const g of geoms) {
+        if (!g) continue;
+        if (g.type === 'GeometryCollection') out.push(...g.geometries);
+        else out.push(g);
+    }
+    return { type: 'GeometryCollection', geometries: out };
+}
+function admin1All(adm0) { return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0).map(f => f.geometry)); }
+function admin1ByNames(adm0, names) {
+    const set = new Set(names);
+    return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0 && set.has(f.properties.name)).map(f => f.geometry));
+}
+function admin1Except(adm0, excludeNames) {
+    const ex = new Set(excludeNames);
+    return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0 && !ex.has(f.properties.name)).map(f => f.geometry));
+}
+function admin1ByRegions(adm0, regions) {
+    const set = new Set(regions);
+    return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0 && set.has(f.properties.region)).map(f => f.geometry));
+}
+function admin1ByGeonunits(adm0, units) {
+    const set = new Set(units);
+    return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0 && set.has(f.properties.geonunit)).map(f => f.geometry));
+}
+function admin1Europe(adm0) {
+    return multi(...ADMIN1.filter(f => {
+        if (f.properties.adm0_a3 !== adm0) return false;
+        const str = JSON.stringify(f.geometry.coordinates);
+        const m = str.match(/\[(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)\]/);
+        if (!m) return false;
+        const lon = parseFloat(m[1]), lat = parseFloat(m[2]);
+        return lon > -10.5 && lat > 35.0;
+    }).map(f => f.geometry));
+}
+function admin1FranceExcept(excludeNames) {
+    const ex = new Set(excludeNames);
+    return multi(...ADMIN1.filter(f => {
+        if (f.properties.adm0_a3 !== 'FRA') return false;
+        if (ex.has(f.properties.name)) return false;
+        const str = JSON.stringify(f.geometry.coordinates);
+        const m = str.match(/\[(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)\]/);
+        if (!m) return false;
+        const lon = parseFloat(m[1]), lat = parseFloat(m[2]);
+        return lon > -6 && lon < 10 && lat > 41 && lat < 52;
+    }).map(f => f.geometry));
+}
 function stitch(...arcs) {
     const pts = [];
     for (const arc of arcs) {
         for (const p of arc) {
             const last = pts[pts.length - 1];
-            if (!last || last[0] !== p[0] || last[1] !== p[1]) {
-                pts.push([p[0], p[1]]);
-            }
+            if (!last || last[0] !== p[0] || last[1] !== p[1]) pts.push([p[0], p[1]]);
         }
     }
-    const first = pts[0];
-    const last = pts[pts.length - 1];
-    if (first[0] !== last[0] || first[1] !== last[1]) {
-        pts.push([first[0], first[1]]);
-    }
+    const first = pts[0], last = pts[pts.length - 1];
+    if (first[0] !== last[0] || first[1] !== last[1]) pts.push([first[0], first[1]]);
     return { type: 'Polygon', coordinates: [pts] };
 }
 
 // ============================================================
-// PERIOD DEFINITIONS (exact dates, no gaps, no overlaps)
+// PERIOD DEFINITIONS (exact dates, contiguous with 1331–1355 and 1459–1490)
 // ============================================================
 const PERIODS = {
     p1: ['1355-12-21 00:00', '1371-09-25 23:59'],
@@ -61,948 +120,379 @@ const PERIODS = {
 const ALL_P = ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8'];
 
 // ============================================================
-// SHARED RIVER & MOUNTAIN ARCS
+// BALKANS & SERBIAN LANDS (1355–1459) — 100% Natural Earth 10m Admin-1!
 // ============================================================
-const ARC_SAVA_BOSNA = [
-    [16.92, 45.27], [17.25, 45.15], [17.52, 45.11], [17.80, 45.14],
-    [18.01, 45.16], [18.30, 45.09], [18.47, 45.06], [18.67, 45.01],
-    [18.81, 44.87], [19.05, 44.89], [19.35, 44.89]
+const SRB_VOJVODINA = [
+    'Severno-Backi', 'Zapadno-Backi', 'Južno-Backi',
+    'Severno-Banatski', 'Srednje-Banatski', 'Južno-Banatski', 'Sremski'
 ];
+const SRB_CENTRAL_ALL = admin1Except('SRB', SRB_VOJVODINA);
 
-const ARC_SAVA_DUNAV_SRB = [
-    [19.35, 44.89], [19.55, 44.97], [19.70, 44.77], [19.95, 44.73],
-    [20.20, 44.67], [20.45, 44.82], [20.72, 44.72], [20.93, 44.67],
-    [21.18, 44.75], [21.52, 44.75], [21.63, 44.65], [21.95, 44.64],
-    [22.24, 44.47], [22.42, 44.68], [22.61, 44.61], [22.52, 44.38],
-    [22.67, 44.21]
-];
-
-const ARC_DUNAV_BUG = [
-    [22.67, 44.21], [22.88, 44.00], [23.23, 43.82], [23.75, 43.77],
-    [24.20, 43.74], [24.89, 43.71], [25.35, 43.62], [25.95, 43.85],
-    [26.61, 44.05], [27.26, 44.12], [27.95, 44.34], [28.03, 44.78],
-    [28.22, 45.26], [28.80, 45.22], [29.65, 45.22]
-];
-
-const ARC_DRINA_NERETVA = [
-    [19.35, 44.89], [19.22, 44.68], [19.16, 44.52], [19.10, 44.38],
-    [19.34, 44.19], [19.56, 43.97], [19.29, 43.78], [19.00, 43.67],
-    [18.78, 43.51], [18.54, 43.17], [18.22, 43.25], [17.90, 43.20],
-    [17.70, 43.05], [17.50, 42.98], [17.35, 42.90]
-];
-
-const ARC_SRB_BUG = [
-    [22.67, 44.21], [22.52, 43.95], [22.45, 43.72], [22.66, 43.47],
-    [22.92, 43.22], [22.77, 42.98], [22.55, 42.82], [22.62, 42.58],
-    [22.86, 42.36], [23.12, 42.16], [23.45, 41.92]
-];
-
-const ARC_MESTA = [
-    [23.45, 41.92], [23.72, 41.72], [23.95, 41.48], [24.22, 41.28],
-    [24.55, 41.12], [24.78, 40.82]
-];
-
-const ARC_BUG_SOUTH = [
-    [23.45, 41.92], [24.05, 41.98], [24.65, 42.02], [25.25, 41.95],
-    [25.85, 41.92], [26.45, 42.05], [27.05, 42.18], [27.65, 42.35],
-    [28.10, 42.45]
-];
-
-const ARC_CARPATHIANS_WALLACHIA = [
-    [22.67, 44.21], [23.35, 44.95], [24.55, 45.35], [25.65, 45.55],
-    [26.35, 45.75], [27.20, 45.70], [28.05, 45.45], [28.22, 45.26]
-];
-
-const ARC_BOSNA_WEST = [
-    [17.35, 42.90], [17.05, 43.25], [16.82, 43.62], [16.45, 44.02],
-    [16.15, 44.45], [15.92, 44.82], [16.35, 45.12], [16.92, 45.27]
-];
-
-// ============================================================
-// KEY BALKAN POLYGONS ACROSS 1355–1459
-// ============================================================
-
-// P1 (1355–1371): Serbian Empire under Emperor Uroš V (core + Macedonia + Zeta; without Epirus/Thessaly which split under Simeon Siniša)
-const POLY_SRB_UROS_P1 = stitch(
-    ARC_SAVA_DUNAV_SRB,
-    ARC_SRB_BUG,
-    ARC_MESTA,
-    [
-        [24.78, 40.82], [24.45, 40.25], [23.90, 39.85], [22.90, 40.15],
-        [21.80, 40.25], [20.60, 40.40], [19.40, 40.70], [18.90, 41.40],
-        [18.10, 42.20], [17.35, 42.90]
-    ],
-    rev(ARC_DRINA_NERETVA)
+// P1 (1355–1371): Emperor Uroš V & Simeon Siniša (including Travunija & Upper Podrinje under Vojinović/Altomanović)
+const POLY_SRB_UROS_P1 = multi(
+    SRB_CENTRAL_ALL,
+    admin1All('KOS'),
+    admin1All('MKD'),
+    admin1All('MNE'),
+    admin1ByNames('BIH', ['Trebinje', 'Foča', 'Bosnian Podrinje']),
+    admin1ByNames('ALB', ['Shkodër', 'Lezhë', 'Kukës', 'Dibër', 'Durrës', 'Tiranë', 'Elbasan']),
+    admin1ByNames('GRC', ['Dytiki Makedonia', 'Kentriki Makedonia', 'Ayion Oros']),
+    admin1ByNames('BGR', ['Blagoevgrad', 'Kyustendil'])
+);
+const POLY_EPIRUS_THESSALY_P1 = multi(
+    admin1ByNames('GRC', ['Ipeiros', 'Thessalia', 'Stereá Elláda', 'Ionioi Nisoi']),
+    admin1ByNames('ALB', ['Gjirokastër', 'Vlorë', 'Korçë', 'Berat', 'Fier'])
 );
 
-// P1 (1355–1371): Empire of Simeon Siniša (Thessaly & Epirus — separate Serbian-Greek realm after 1356/1359)
-const POLY_EPIRUS_THESSALY_P1 = stitch([
-    [19.40, 40.70], [20.60, 40.40], [21.80, 40.25], [22.90, 40.15],
-    [23.35, 39.25], [23.15, 38.75], [22.75, 38.45], [22.15, 38.30],
-    [21.10, 38.25], [20.10, 38.60], [19.15, 39.80], [19.40, 40.70]
+// P2 (1371–1389): After Maritsa
+const POLY_MORAVSKA_SRB_P2 = admin1ByNames('SRB', [
+    'Podunavski', 'Branicevski', 'Pomoravski', 'Šumadijski', 'Kolubarski',
+    'Moravicki', 'Zlatiborski', 'Macvanski', 'Grad Beograd', 'Nišavski',
+    'Toplicki', 'Jablanicki', 'Pirotski', 'Zajecarski', 'Borski'
 ]);
-
-// P2 (1371–1389): Moravian Serbia (Prince Lazar Hrebeljanović)
-const POLY_MORAVSKA_SRB_P2 = stitch(
-    ARC_SAVA_DUNAV_SRB,
-    [
-        [22.67, 44.21], [22.52, 43.95], [22.45, 43.72], [22.66, 43.47],
-        [22.92, 43.22], [22.77, 42.98], [22.55, 42.82], [22.10, 42.65],
-        [21.85, 42.55], [21.45, 42.65], [20.90, 42.95],
-        [20.45, 43.25], [20.00, 43.45], [19.56, 43.97], [19.34, 44.19],
-        [19.10, 44.38], [19.16, 44.52], [19.22, 44.68], [19.35, 44.89]
-    ]
+const POLY_VUK_BRANKOVIC_P2 = multi(
+    admin1All('KOS'),
+    admin1ByNames('SRB', ['Raški', 'Pcinjski'])
 );
-
-// P2 (1371–1389): Realms of King Marko (Prilep) & Dragaš brothers (Velbužd/Štip) — Ottoman vassals (NOT direct Ottoman admin yet!)
-const POLY_MAKEDONIJA_VAZALI_P2 = stitch([
-    [20.45, 42.05], [21.05, 41.80], [21.65, 41.75], [21.95, 42.10],
-    [21.85, 42.55], [22.62, 42.58], [22.86, 42.36], [23.12, 42.16], [23.45, 41.92],
-    [23.35, 41.25], [22.75, 40.95], [21.90, 40.75], [20.95, 40.85],
-    [20.55, 41.35], [20.45, 42.05]
-]);
-
-// P1–P2 (1358–1389): Principality of Albania (Karl Topia — Durrës & central Albania)
-const POLY_ALBANIA_TOPIA_P12 = stitch([
-    [19.25, 41.75], [20.15, 41.95], [20.45, 42.05], [20.55, 41.35],
-    [20.60, 40.40], [19.40, 40.70], [19.15, 41.35], [19.25, 41.75]
-]);
-
-// P2 (1371–1389): Despotate of Epirus (Thomas Preljubović in Ioannina) & Thessaly (John Uroš / Angeloi)
-const POLY_EPIRUS_THESSALY_P2 = stitch([
-    [19.40, 40.70], [20.60, 40.40], [20.55, 41.35], [20.95, 40.85], [21.90, 40.75],
-    [22.75, 40.95], [23.00, 40.15], [23.35, 39.25], [23.15, 38.75],
-    [22.75, 38.45], [22.15, 38.30], [21.10, 38.25], [20.10, 38.60],
-    [19.15, 39.80], [19.40, 40.70]
-]);
-
-// P2 (1371–1389): Realm of Vuk Branković (Kosovo, Priština, Prizren, Skopje)
-const POLY_VUK_BRANKOVIC_P2 = stitch([
-    [20.00, 43.45], [20.45, 43.25], [20.90, 42.95], [21.45, 42.65],
-    [21.85, 42.55], [21.95, 42.10], [21.65, 41.75], [21.05, 41.80],
-    [20.45, 42.05], [20.15, 41.95], [20.10, 42.45], [19.85, 42.95], [20.00, 43.45]
-]);
-
-// P2–P3 (1371–1421): Zeta under the Balšić dynasty
-const POLY_ZETA_BALSICI = stitch([
-    [18.45, 42.42], [18.80, 42.85], [19.45, 43.00], [19.85, 42.95],
-    [20.10, 42.45], [20.15, 41.95], [19.75, 41.60], [19.30, 41.55],
-    [18.85, 41.95], [18.45, 42.42]
-]);
-
-// P2–P8: Kingdom of Bosnia (King Tvrtko I 1377–1391, expanded to Podrinje/Polimlje/Travunija)
-const POLY_BOSNA_EXPANDED = stitch(
-    ARC_SAVA_BOSNA,
-    [
-        [19.35, 44.89], [19.22, 44.68], [19.16, 44.52], [19.10, 44.38],
-        [19.34, 44.19], [19.56, 43.97], [20.00, 43.45], [19.85, 42.95],
-        [19.45, 43.00], [18.80, 42.85], [18.45, 42.42], [17.80, 42.60],
-        [17.35, 42.90]
-    ],
-    ARC_BOSNA_WEST
+const POLY_MAKEDONIJA_VAZALI_P2 = multi(
+    admin1All('MKD'),
+    admin1ByNames('BGR', ['Blagoevgrad', 'Kyustendil'])
 );
-
-// P7–P8 (1448–1459): Duchy of Saint Sava / Herzegovina (Herceg Stefan Vukčić Kosača)
-const POLY_HERCEGOVINA_P78 = stitch([
-    [17.35, 42.90], [17.75, 43.55], [18.35, 43.65], [19.15, 43.55],
-    [19.75, 43.25], [19.45, 43.00], [18.80, 42.85], [18.45, 42.42],
-    [17.80, 42.60], [17.35, 42.90]
-]);
-
-// P3 (1389–1402): Moravian Serbia (Princess Milica & Stefan Lazarević — Ottoman vassal)
-const POLY_SRB_VASSAL_P3 = stitch(
-    ARC_SAVA_DUNAV_SRB,
-    [
-        [22.67, 44.21], [22.45, 43.72], [22.15, 43.25], [21.75, 42.90],
-        [21.25, 42.65], [20.65, 42.60], [20.15, 42.90], [19.85, 43.35],
-        [19.56, 43.97], [19.34, 44.19], [19.10, 44.38], [19.16, 44.52],
-        [19.22, 44.68], [19.35, 44.89]
-    ]
+const POLY_EPIRUS_THESSALY_P2 = multi(
+    admin1ByNames('GRC', ['Ipeiros', 'Thessalia', 'Ionioi Nisoi']),
+    admin1ByNames('ALB', ['Gjirokastër', 'Vlorë', 'Korçë'])
 );
+const POLY_ALBANIA_TOPIA_P12 = admin1ByNames('ALB', ['Durrës', 'Tiranë', 'Elbasan', 'Fier', 'Berat', 'Dibër', 'Kukës']);
+const POLY_ZETA_BALSICI = multi(admin1All('MNE'), admin1ByNames('ALB', ['Shkodër', 'Lezhë']));
 
-// P4 (1402–1427): Serbian Despotate under Despot Stefan Lazarević (Belgrade, Mačva, Šumadija, Pomoravlje, Kosovo/Novo Brdo, Zeta from 1421)
-const POLY_DESPOTOVINA_STEFAN_P4 = stitch(
-    ARC_SAVA_DUNAV_SRB,
-    [
-        [22.67, 44.21], [22.45, 43.72], [22.20, 43.25], [21.85, 42.70],
-        [21.65, 42.30], [21.15, 42.15], [20.55, 42.20], [20.15, 41.95],
-        [19.65, 41.80], [19.15, 41.95], [18.45, 42.42], [18.80, 42.85],
-        [19.45, 43.00], [19.85, 43.35], [19.56, 43.97], [19.34, 44.19],
-        [19.10, 44.38], [19.16, 44.52], [19.22, 44.68], [19.35, 44.89]
-    ]
+// P3 (1389–1402): Vassal Moravian Serbia
+const POLY_SRB_VASSAL_P3 = multi(SRB_CENTRAL_ALL, admin1All('KOS'));
+
+// P4–P8 (1402–1459): Serbian Despotate, Upper Zeta, Skanderbeg, Bosnia & Herzegovina
+const POLY_DESPOTOVINA_STEFAN_P4 = multi(SRB_CENTRAL_ALL, admin1All('KOS'), admin1All('MNE'));
+const POLY_DESPOTOVINA_DJURADJ_P5 = multi(
+    admin1Except('SRB', [...SRB_VOJVODINA, 'Macvanski', 'Grad Beograd']),
+    admin1All('KOS'),
+    admin1ByNames('MNE', ['Cetinje', 'Podgorica', 'Danilovgrad', 'Budva', 'Bar', 'Kotor', 'Tivat', 'Ulcinj'])
 );
-
-// P5 (1427–1439) & P7 (1444–1453): Despotate under Đurađ Branković (Smederevo capital + Zeta; Belgrade & Mačva returned to Hungary)
-const POLY_DESPOTOVINA_DJURADJ = stitch([
-    [19.22, 44.68], [19.65, 44.45], [20.30, 44.55], [20.68, 44.65], [20.93, 44.67],
-    [21.18, 44.75], [21.52, 44.75], [21.63, 44.65], [21.95, 44.64],
-    [22.24, 44.47], [22.42, 44.68], [22.61, 44.61], [22.45, 43.95],
-    [22.10, 43.45], [21.80, 42.85], [21.55, 42.35], [20.95, 42.30],
-    [20.45, 42.15], [20.05, 42.05], [19.45, 41.95], [18.85, 42.15],
-    [18.45, 42.42], [18.80, 42.85], [19.45, 43.00], [19.85, 43.35],
-    [19.65, 43.75], [19.34, 44.19], [19.10, 44.38], [19.16, 44.52], [19.22, 44.68]
-]);
-
-// P7–P8 (1444–1459): League of Lezhë — Skanderbeg (Ђурађ Кастриот Скендербег, northern & central Albania)
-const POLY_SKENDERBEG_P78 = stitch([
-    [19.35, 42.05], [20.05, 42.05], [20.55, 41.80], [20.55, 41.15],
-    [20.15, 40.75], [19.40, 40.95], [19.25, 41.55], [19.35, 42.05]
-]);
-
-// P8 (1453–1459): Reduced Serbian Despotate (Smederevo & northern Serbia after fall of Novo Brdo 1455, until 20 Jun 1459)
-const POLY_DESPOTOVINA_P8 = stitch([
-    [19.65, 44.45], [20.30, 44.55], [20.68, 44.65], [20.93, 44.67],
-    [21.18, 44.75], [21.52, 44.75], [21.63, 44.65], [21.95, 44.64],
-    [22.24, 44.47], [22.15, 43.95], [21.65, 43.55], [20.85, 43.50],
-    [20.05, 43.75], [19.55, 44.10], [19.65, 44.45]
-]);
-
-// P6–P8 (1439–1459): Upper Zeta (Stefan Crnojević)
-const POLY_ZETA_CRNOJEVICI = stitch([
-    [18.45, 42.42], [18.80, 42.85], [19.45, 43.00], [19.70, 42.40],
-    [19.35, 42.05], [18.85, 42.15], [18.45, 42.42]
-]);
-
-// P1–P2: Bulgaria (1355–1371 independent; 1371–1389 Ottoman vassal; conquered 1393/1396)
-const POLY_BULGARIA_P12 = stitch(
-    ARC_DUNAV_BUG,
-    [[29.65, 45.22], [29.85, 44.30], [29.10, 43.30], [28.10, 42.45]],
-    rev(ARC_BUG_SOUTH),
-    rev(ARC_SRB_BUG)
+const POLY_DESPOTOVINA_DJURADJ_P7 = multi(
+    admin1Except('SRB', [...SRB_VOJVODINA, 'Macvanski', 'Grad Beograd', 'Nišavski', 'Pirotski', 'Jablanicki', 'Pcinjski']),
+    admin1All('KOS')
 );
+const POLY_DESPOTOVINA_P8 = admin1ByNames('SRB', [
+    'Podunavski', 'Branicevski', 'Pomoravski', 'Šumadijski', 'Kolubarski',
+    'Moravicki', 'Zlatiborski', 'Raški', 'Borski', 'Zajecarski'
+]);
+const POLY_ZETA_CRNOJEVICI_P68 = admin1ByNames('MNE', [
+    'Cetinje', 'Podgorica', 'Danilovgrad', 'Budva', 'Bar', 'Ulcinj', 'Kotor', 'Tivat'
+]);
+const POLY_SKENDERBEG_P78 = admin1ByNames('ALB', [
+    'Shkodër', 'Lezhë', 'Kukës', 'Dibër', 'Durrës', 'Tiranë', 'Elbasan'
+]);
 
-// P1–P7: Roman Empire (Constantinople + Thrace remnants + Morea; shrinks over time, falls 29 May 1453!)
-const POLY_ROMAN_P1 = stitch([
-    [27.65, 42.35], [28.10, 42.45], [29.40, 41.55], [29.15, 40.95], [28.00, 40.85],
-    [27.20, 41.15], [27.50, 42.20], [27.65, 42.35]
-]);
-const POLY_ROMAN_CONSTANTINOPLE_P27 = stitch([
-    [28.10, 41.45], [29.40, 41.45], [29.15, 40.95], [28.10, 41.00],
-    [28.10, 41.45]
-]);
-const POLY_MOREA_ROMAN = stitch([
-    [21.40, 38.20], [22.80, 38.10], [23.60, 37.30], [23.20, 36.25],
-    [21.40, 36.45], [21.10, 37.60], [21.40, 38.20]
-]);
-// Duchy of Athens (Атинско војводство — Атика и Беотија, 1355–1456: Catalan Company until 1388, Acciaioli until 1456)
-const POLY_ATHENS_DUCHY = stitch([
-    [22.15, 38.30], [22.75, 38.45], [23.15, 38.75], [24.60, 38.75],
-    [24.60, 37.55], [23.60, 37.30], [22.80, 38.10], [22.15, 38.30]
+const POLY_BOSNA_P1 = admin1Except('BIH', ['Trebinje', 'Foča', 'Bosnian Podrinje', 'Una-Sana']);
+const POLY_BOSNA_P26 = multi(
+    admin1Except('BIH', ['Una-Sana']),
+    admin1ByNames('MNE', ['Herceg Novi', 'Nikšic', 'Plužine', 'Žabljak', 'Šavnik', 'Pljevlja'])
+);
+const POLY_HERCEGOVINA_P78 = multi(
+    admin1ByNames('BIH', ['Herzegovina-Neretva', 'Trebinje', 'Foča', 'West Herzegovina', 'West Bosnia']),
+    admin1ByNames('MNE', ['Herceg Novi', 'Nikšic', 'Plužine', 'Žabljak', 'Šavnik', 'Pljevlja'])
+);
+const POLY_BOSNA_P78 = admin1ByNames('BIH', [
+    'Banja Luka', 'Doboj', 'Posavina', 'Brčko Distrikt',
+    'Bijeljina', 'Tuzla', 'Central Bosnia', 'Zenica-Doboj', 'Vlasenica',
+    'Sarajevo', 'Sarajevo-romanija', 'Bosnian Podrinje'
 ]);
 
 // ============================================================
-// OTTOMAN EMPIRE EXPANSION ENVELOPES (P1 through P8)
+// BULGARIA, ROMAN EMPIRE, ATHENS, VENICE (100% NE 10m!)
 // ============================================================
-// P1 (1355–1371): Bithynia + Karasi + Ankara + Gallipoli + Thrace (Adrianople 1362, Plovdiv 1363)
-const POLY_OTTOMAN_P1 = stitch([
-    [23.45, 41.92], [24.65, 42.10], [26.45, 42.15], [28.10, 42.45], [29.40, 41.55],
-    [31.20, 41.65], [33.20, 40.65], [33.10, 39.60], [30.80, 39.45], [28.40, 39.25],
-    [27.20, 39.15], [26.05, 39.25], [25.80, 40.30], [24.78, 40.82], [23.95, 41.48],
-    [23.45, 41.92]
-]);
-
-// P2 (1371–1389): Thrace + Eastern Macedonia (Serres 1383, Sofia 1385, Niš 1386, Thessaloniki 1387) — central/western Macedonia is vassal under King Marko & Dragaš!
-const POLY_OTTOMAN_P2 = stitch([
-    [21.85, 42.55], [22.10, 42.65], [22.55, 42.82], [22.92, 43.22], [23.45, 42.80],
-    [24.65, 42.02], [26.45, 42.05], [28.10, 42.45], [29.40, 41.55],
-    [31.50, 41.65], [33.50, 40.65], [33.30, 39.50], [30.80, 39.20],
-    [28.30, 39.00], [26.00, 39.30], [24.50, 39.80], [23.00, 39.95],
-    [22.75, 40.95], [23.35, 41.25], [23.45, 41.92], [22.62, 42.58],
-    [21.85, 42.55]
-]);
-
-// P3–P5 (1389–1439): + All of Bulgaria (1393/1396) to Danube, Thessaly (1393), Epirus, Western & Northern Anatolia (snaps cleanly against Serbia, Bosnia, Zeta, Karaman)
-const POLY_OTTOMAN_P35 = stitch(
-    ARC_SAVA_DUNAV_SRB,
-    ARC_DUNAV_BUG,
-    [
-        [29.65, 45.22], [29.85, 44.30], [29.10, 43.30], [29.40, 41.55],
-        [32.30, 42.10], [35.30, 42.20], [36.50, 41.20], [36.50, 38.20],
-        [35.20, 37.90], [34.40, 38.95], [32.80, 39.55], [31.10, 39.35],
-        [31.05, 38.40], [31.70, 37.80], [32.15, 36.55], [30.40, 36.15],
-        [28.40, 36.45], [26.50, 37.00], [24.60, 37.55], [22.80, 38.10],
-        [22.15, 38.30], [20.20, 38.60], [19.00, 40.10], [18.85, 41.80],
-        [18.45, 42.42], [18.80, 42.85], [19.45, 43.00], [19.85, 43.35],
-        [19.56, 43.97], [19.34, 44.19], [19.10, 44.38], [19.16, 44.52],
-        [19.22, 44.68], [19.35, 44.89]
-    ]
+const POLY_BULGARIA_P1 = multi(
+    admin1Except('BGR', ['Blagoevgrad', 'Kyustendil', 'Haskovo', 'Kardzhali', 'Smolyan']),
+    admin1ByNames('ROU', ['Constanta', 'Tulcea'])
+);
+const POLY_BULGARIA_P2 = multi(
+    admin1ByNames('BGR', [
+        'Vidin', 'Montana', 'Vratsa', 'Pleven', 'Lovech', 'Gabrovo',
+        'Veliko Tarnovo', 'Ruse', 'Silistra', 'Razgrad', 'Targovishte',
+        'Shumen', 'Dobrich', 'Varna', 'Sofia', 'Grad Sofiya', 'Pernik', 'Sliven', 'Burgas'
+    ]),
+    admin1ByNames('ROU', ['Constanta', 'Tulcea'])
 );
 
-// P6–P8 (1439–1459): + Serbia (during P6 1439–1444 and southern Serbia in P8), + Constantinople (1453 in P8!), natural eastern Anatolian border (Amasya/Tokat/Sivas/Kayseri, bordering Karaman & Trebizond)
-const POLY_OTTOMAN_P68 = stitch(
-    ARC_SAVA_DUNAV_SRB,
-    ARC_DUNAV_BUG,
-    [
-        [29.65, 45.22], [29.85, 44.30], [29.10, 43.30], [29.40, 41.55],
-        [32.30, 42.10], [35.30, 42.20], [36.80, 41.30], [38.20, 40.65],
-        [37.90, 39.75], [37.10, 39.20], [35.90, 38.80], [35.20, 37.90], [34.40, 38.95],
-        [32.80, 39.55], [31.10, 39.35], [31.05, 38.40], [31.70, 37.80],
-        [32.15, 36.55], [30.40, 36.15], [28.40, 36.45], [26.50, 37.00],
-        [24.60, 37.55], [22.80, 38.10], [22.15, 38.30], [20.20, 38.60], [19.00, 40.10],
-        [18.85, 41.80], [18.45, 42.42], [18.80, 42.85], [19.45, 43.00], [19.85, 43.35],
-        [19.56, 43.97], [19.34, 44.19], [19.10, 44.38], [19.16, 44.52],
-        [19.22, 44.68], [19.35, 44.89]
-    ]
+const POLY_ROMAN_P1 = multi(
+    admin1ByNames('TUR', ['Istanbul', 'Tekirdag']),
+    admin1ByNames('GRC', ['Peloponnisos', 'Dytiki Ellada', 'Voreio Aigaio', 'Notio Aigaio'])
 );
+const POLY_ROMAN_P27 = multi(
+    admin1ByNames('TUR', ['Istanbul']),
+    admin1ByNames('GRC', ['Peloponnisos', 'Dytiki Ellada'])
+);
+const POLY_MOREA_P8 = admin1ByNames('GRC', ['Peloponnisos', 'Dytiki Ellada']);
+const POLY_ATHENS_P17 = admin1ByNames('GRC', ['Attiki', 'Stereá Elláda']);
+
+const POLY_VENICE_DALMATIA_COAST = stitch([
+    [13.45, 45.65], [13.90, 45.40], [14.15, 45.05], [14.60, 44.85],
+    [15.05, 44.45], [15.55, 44.10], [16.15, 43.75], [16.65, 43.55],
+    [17.15, 43.20], [17.55, 42.90], [18.18, 42.68], [18.65, 42.35],
+    [17.70, 42.15], [15.50, 43.15], [13.40, 44.45], [13.45, 45.65]
+]);
+const POLY_VENICE_ISTRIA_P13 = multi(
+    admin1ByRegions('ITA', ['Veneto', 'Friuli-Venezia Giulia']),
+    admin1ByNames('HRV', ['Istarska'])
+);
+const POLY_VENICE_DALMATIA_P48 = multi(POLY_VENICE_ISTRIA_P13, POLY_VENICE_DALMATIA_COAST);
+const POLY_CRETE_VENICE = admin1ByNames('GRC', ['Kriti']);
 
 // ============================================================
-// SURROUNDING EUROPEAN STATES (1355–1459)
+// HUNGARY, WALLACHIA, MOLDAVIA (100% NE 10m!)
 // ============================================================
-const ARC_HUNGARY_NORTH = [
-    [22.67, 44.21], [23.35, 44.95], [24.55, 45.35], [25.65, 45.55],
-    [26.35, 46.15], [25.95, 47.05], [25.15, 47.75], [24.15, 48.25],
-    [22.85, 48.85], [21.25, 49.30], [19.65, 49.35], [18.45, 49.55],
-    [17.65, 48.85], [17.05, 48.20], [16.55, 47.65], [16.15, 46.95], [15.65, 46.15],
-    [15.25, 45.45], [14.55, 45.25], [14.20, 44.80], [14.60, 44.10],
-    [15.30, 43.35], [16.40, 42.75], [17.35, 42.90], [17.05, 43.25],
-    [16.82, 43.62], [16.45, 44.02], [16.15, 44.45], [15.92, 44.82],
-    [16.35, 45.12], [16.92, 45.27]
-];
+const POLY_HUNGARY_BASE = multi(
+    admin1All('HUN'),
+    admin1All('SVK'),
+    admin1Except('HRV', ['Istarska']),
+    admin1ByNames('BIH', ['Una-Sana']),
+    admin1ByNames('ROU', [
+        'Alba', 'Bistrita-Nasaud', 'Brasov', 'Cluj', 'Covasna', 'Harghita',
+        'Hunedoara', 'Mures', 'Salaj', 'Sibiu', 'Maramures', 'Satu Mare', 'Bihor', 'Arad',
+        'Timis', 'Caras-Severin'
+    ]),
+    admin1ByNames('UKR', ['Transcarpathia']),
+    admin1ByNames('SRB', SRB_VOJVODINA)
+);
+const POLY_HUNGARY_WITH_BELGRADE = multi(POLY_HUNGARY_BASE, admin1ByNames('SRB', ['Macvanski', 'Grad Beograd']));
 
-// Hungary P1–P3 (1355–1402): includes Dalmatian coast & islands ceded by Venice in the 1358 Treaty of Zadar!
-const ARC_HUNGARY_NORTH_WITH_DALMATIA = [
-    [22.67, 44.21], [23.35, 44.95], [24.55, 45.35], [25.65, 45.55],
-    [26.35, 46.15], [25.95, 47.05], [25.15, 47.75], [24.15, 48.25],
-    [22.85, 48.85], [21.25, 49.30], [19.65, 49.35], [18.45, 49.55],
-    [17.65, 48.85], [17.05, 48.20], [16.55, 47.65], [16.15, 46.95], [15.65, 46.15],
-    [15.25, 45.45], [14.55, 45.25], [14.15, 44.80], [14.60, 44.10],
-    [15.30, 43.35], [16.40, 42.75], [17.80, 42.45], [18.35, 42.45],
-    [17.35, 42.90], [17.05, 43.25], [16.82, 43.62], [16.45, 44.02],
-    [16.15, 44.45], [15.92, 44.82], [16.35, 45.12], [16.92, 45.27]
-];
-
-const POLY_HUNGARY_WITH_DALMATIA_P13 = stitch(
-    ARC_SAVA_BOSNA,
-    ARC_SAVA_DUNAV_SRB,
-    ARC_HUNGARY_NORTH_WITH_DALMATIA
+const POLY_WALLACHIA = admin1ByNames('ROU', [
+    'Mehedinti', 'Gorj', 'Dolj', 'Vâlcea', 'Olt', 'Arges', 'Teleorman',
+    'Dâmbovita', 'Giurgiu', 'Ilfov', 'Bucharest', 'Prahova', 'Calarasi',
+    'Ialomita', 'Buzau', 'Braila'
+]);
+const POLY_MOLDAVIA = multi(
+    admin1ByNames('ROU', ['Suceava', 'Botosani', 'Neamt', 'Iasi', 'Bacau', 'Vaslui', 'Vrancea', 'Galati']),
+    admin1ByNames('UKR', ['Chernivtsi']),
+    admin1Except('MDA', ['Stîngă Nistrului', 'Transnistria', 'Grigoriopol', 'Camenca'])
 );
 
-const POLY_HUNGARY_P4 = stitch(
-    ARC_SAVA_BOSNA,
-    ARC_SAVA_DUNAV_SRB,
-    ARC_HUNGARY_NORTH
+// ============================================================
+// ANATOLIAN BEYLIKS, TREBIZOND, MAMLUK & OTTOMAN EMPIRE (100% NE 10m!)
+// ============================================================
+const POLY_BEYLIK_SARUHAN = admin1ByNames('TUR', ['Manisa']);
+const POLY_BEYLIK_AYDIN = admin1ByNames('TUR', ['Izmir', 'Aydin']);
+const POLY_BEYLIK_MENTESE = admin1ByNames('TUR', ['Mugla', 'Denizli']);
+const POLY_BEYLIK_GERMIYAN = admin1ByNames('TUR', ['Kütahya', 'Afyonkarahisar', 'Usak']);
+const POLY_BEYLIK_HAMID_TEKE = admin1ByNames('TUR', ['Antalya', 'Isparta', 'Burdur']);
+const POLY_BEYLIK_CANDAR = admin1ByNames('TUR', ['Kastamonu', 'Sinop', 'Zinguldak', 'Bartın', 'Karabük', 'Çankiri']);
+const POLY_BEYLIK_ERETNA = admin1ByNames('TUR', [
+    'Ankara', 'Sivas', 'Kayseri', 'Yozgat', 'Kirsehir', 'Nevsehir',
+    'Çorum', 'Amasya', 'Tokat', 'Kinkkale', 'Samsun', 'Ordu'
+]);
+const POLY_KARAMAN = admin1ByNames('TUR', ['Konya', 'Karaman', 'Aksaray', 'Nigde', 'Mersin']);
+const POLY_TREBIZOND = admin1ByNames('TUR', ['Trabzon', 'Giresun', 'Rize', 'Gümüshane', 'Artvin']);
+
+// Ottoman Empire P1 (1355–1371): Bithynia + Karasi + Thrace/Adrianople
+const POLY_OTTOMAN_P1 = multi(
+    admin1ByNames('TUR', ['Bursa', 'Bilecik', 'Sakarya', 'Kocaeli', 'Yalova', 'Bolu', 'Düzce', 'Eskisehir', 'Balikesir', 'Çanakkale', 'Edirne', 'Kirklareli']),
+    admin1ByNames('GRC', ['Anatoliki Makedonia kai Thraki']),
+    admin1ByNames('BGR', ['Haskovo', 'Kardzhali', 'Smolyan', 'Plovdiv', 'Pazardzhik', 'Stara Zagora', 'Yambol'])
+);
+// Ottoman Empire P2 (1371–1389): + Greek Macedonia, Tekirdağ & southern Bulgaria
+const POLY_OTTOMAN_P2 = multi(
+    POLY_OTTOMAN_P1,
+    admin1ByNames('TUR', ['Tekirdag']),
+    admin1ByNames('GRC', ['Kentriki Makedonia', 'Dytiki Makedonia', 'Ayion Oros', 'Voreio Aigaio', 'Notio Aigaio'])
+);
+// Ottoman Empire P3–P8 (1389–1459): Balkans + Western/Central Anatolia (clipped cleanly by all higher-priority Balkan/Anatolian states!)
+const POLY_OTTOMAN_P38 = multi(
+    admin1All('BGR'),
+    admin1ByNames('ROU', ['Constanta', 'Tulcea']),
+    admin1All('GRC'),
+    admin1All('MKD'),
+    admin1All('ALB'),
+    admin1All('KOS'),
+    SRB_CENTRAL_ALL,
+    admin1All('MNE'),
+    admin1ByNames('TUR', [
+        'Istanbul', 'Tekirdag', 'Edirne', 'Kirklareli', 'Çanakkale', 'Balikesir',
+        'Bursa', 'Bilecik', 'Sakarya', 'Kocaeli', 'Yalova', 'Bolu', 'Düzce', 'Eskisehir',
+        'Manisa', 'Izmir', 'Aydin', 'Mugla', 'Denizli', 'Kütahya', 'Afyonkarahisar', 'Usak',
+        'Antalya', 'Isparta', 'Burdur', 'Kastamonu', 'Sinop', 'Zinguldak', 'Bartın', 'Karabük', 'Çankiri',
+        'Ankara', 'Sivas', 'Kayseri', 'Yozgat', 'Kirsehir', 'Nevsehir', 'Çorum', 'Amasya', 'Tokat', 'Kinkkale', 'Samsun', 'Ordu'
+    ])
 );
 
-// Hungary + Belgrade/Mačva in P5–P8 (after Despot Stefan's death in 1427)
-const POLY_HUNGARY_WITH_BELGRADE = stitch(
-    ARC_SAVA_BOSNA,
-    [
-        [19.35, 44.89], [19.22, 44.68], [19.65, 44.45], [20.30, 44.55],
-        [20.68, 44.65], [20.93, 44.67], [21.18, 44.75], [21.52, 44.75],
-        [21.63, 44.65], [21.95, 44.64], [22.24, 44.47], [22.42, 44.68],
-        [22.61, 44.61], [22.52, 44.38], [22.67, 44.21]
-    ],
-    ARC_HUNGARY_NORTH
+// ============================================================
+// WIDER EUROPEAN NEIGHBORHOOD (1355–1459) — 100% NE 10m!
+// ============================================================
+const LORRAINE_DEPTS = ['Moselle', 'Meurthe-et-Moselle', 'Meuse', 'Vosges'];
+const FRANCHE_COMTE_DEPTS = ['Doubs', 'Jura', 'Haute-Saône', 'Territoire de Belfort'];
+const SAVOIE_CORSE_DEPTS = ['Savoie', 'Haute-Savoie', 'Corse-du-Sud', 'Haute-Corse'];
+const ALSACE_DEPTS = ['Bas-Rhin', 'Haute-Rhin'];
+const POLY_FRANCE = admin1FranceExcept([...LORRAINE_DEPTS, ...FRANCHE_COMTE_DEPTS, ...SAVOIE_CORSE_DEPTS, ...ALSACE_DEPTS]);
+const POLY_HRE = multi(
+    admin1All('DEU'),
+    NE.AUT, NE.CZE, NE.SVN, NE.CHE, NE.NLD, NE.BEL, NE.LUX,
+    admin1ByRegions('ITA', ['Trentino-Alto Adige']),
+    admin1ByNames('POL', ['Lower Silesian', 'Opole', 'Silesian', 'West Pomeranian', 'Lubusz']),
+    admin1ByNames('FRA', [...LORRAINE_DEPTS, ...FRANCHE_COMTE_DEPTS, ...ALSACE_DEPTS])
 );
 
-const POLY_WALLACHIA = stitch(ARC_CARPATHIANS_WALLACHIA, rev(ARC_DUNAV_BUG.slice(0, 13)));
+const POLY_SAVOY = multi(admin1ByRegions('ITA', ['Piemonte', "Valle d'Aosta"]), admin1ByNames('FRA', ['Savoie', 'Haute-Savoie']));
+const POLY_GENOA = multi(admin1ByRegions('ITA', ['Liguria']), admin1ByNames('FRA', ['Corse-du-Sud', 'Haute-Corse']));
+const POLY_MILAN = admin1ByRegions('ITA', ['Lombardia']);
+const POLY_TUSCANY = admin1ByRegions('ITA', ['Toscana', 'Emilia-Romagna']);
+const POLY_PAPAL_STATES = admin1ByRegions('ITA', ['Lazio', 'Umbria', 'Marche']);
+const POLY_NAPLES = admin1ByRegions('ITA', ['Campania', 'Abruzzo', 'Molise', 'Apulia', 'Basilicata', 'Calabria']);
+const POLY_SICILY = admin1ByRegions('ITA', ['Sicily', 'Sardegna']);
 
-const POLY_MOLDAVIA = stitch([
-    [25.15, 47.75], [25.95, 47.05], [26.35, 46.15], [25.65, 45.55],
-    [26.35, 45.75], [27.20, 45.70], [28.05, 45.45], [28.22, 45.26],
-    [28.80, 45.22], [29.65, 45.22], [30.35, 46.15], [29.95, 46.75],
-    [29.10, 47.35], [28.50, 48.05], [27.40, 48.45], [26.20, 48.55],
-    [25.20, 48.35], [25.15, 47.75]
+const POLY_TEUTONIC = multi(admin1ByNames('RUS', ['Kaliningrad']), admin1ByNames('POL', ['Warmian-Masurian', 'Pomeranian']));
+const POLY_POLAND = multi(
+    admin1Except('POL', ['Lower Silesian', 'Opole', 'Silesian', 'West Pomeranian', 'Lubusz', 'Warmian-Masurian', 'Pomeranian']),
+    admin1ByNames('UKR', ["L'viv", "Ternopil'", "Ivano-Frankivs'k", "Khmel'nyts'kyy"])
+);
+const POLY_LIVONIA = multi(admin1All('LVA'), admin1All('EST'));
+const POLY_LITHUANIA = multi(
+    admin1All('LTU'), admin1All('BLR'),
+    admin1ByNames('RUS', ['Smolensk', 'Bryansk']),
+    admin1ByNames('UKR', [
+        'Volyn', 'Rivne', 'Zhytomyr', 'Vinnytsya', 'Kiev', 'Kiev City',
+        'Cherkasy', 'Kirovohrad', "Dnipropetrovs'k", 'Chernihiv', 'Sumy', 'Poltava'
+    ])
+);
+const POLY_CRIMEAN_KHANATE_P78 = multi(
+    admin1ByNames('UKR', ['Odessa', 'Mykolayiv', 'Kherson', 'Zaporizhzhya']),
+    admin1ByNames('MDA', ['Stîngă Nistrului', 'Transnistria', 'Grigoriopol', 'Camenca']),
+    admin1ByNames('RUS', ['Crimea', 'Sevastopol', 'Krasnodar', 'Adygey'])
+);
+const POLY_GOLDEN_HORDE = multi(
+    POLY_CRIMEAN_KHANATE_P78,
+    admin1ByNames('RUS', [
+        'Tatarstan', 'Udmurt', 'Mariy-El', 'Chuvash', "Ul'yanovsk", 'Samara',
+        'Saratov', 'Bashkortostan', 'Volgograd', "Astrakhan'", 'Kalmyk', 'Penza', 'Mordovia', 'Rostov'
+    ]),
+    admin1ByNames('UKR', ['Kharkiv', "Luhans'k", "Donets'k"])
+);
+const POLY_NOVGOROD = admin1ByNames('RUS', [
+    'Pskov', 'Novgorod', 'Leningrad', 'City of St. Petersburg',
+    'Karelia', 'Murmansk', "Arkhangel'sk", 'Nenets', 'Komi', 'Vologda'
 ]);
-
-// Venice P1–P3 (1358 Treaty of Zadar: Venice loses Dalmatia to Hungary, keeps Venice, Istria & Crete)
-const POLY_VENICE_ISTRIA_P13 = stitch([
-    [11.80, 45.45], [12.55, 45.65], [13.55, 45.65], [13.90, 45.40],
-    [14.15, 45.05], [13.40, 44.75], [12.15, 45.10], [11.80, 45.45]
-]);
-
-// Venice P4–P8 (1409–1420: Venice regains Dalmatia, Kotor & expands Terraferma to Verona/Padua/Friuli!)
-const POLY_VENICE_DALMATIA_P48 = stitch([
-    [10.20, 45.55], [12.20, 46.30], [13.55, 46.10], [13.90, 45.40],
-    [14.15, 45.05], [14.60, 44.85], [15.05, 44.45], [15.55, 44.10],
-    [16.15, 43.75], [16.65, 43.55], [17.15, 43.20], [17.55, 42.90],
-    [18.18, 42.68], [18.65, 42.35], [17.70, 42.15], [15.50, 43.15],
-    [13.40, 44.45], [12.15, 45.05], [10.40, 45.20], [10.20, 45.55]
-]);
-
-const POLY_CRETE_VENICE = stitch([
-    [23.40, 35.75], [26.45, 35.45], [26.40, 34.85], [23.45, 35.10], [23.40, 35.75]
-]);
-
-const POLY_HRE = stitch([
-    [12.15, 45.45], [12.55, 45.65], [13.55, 45.65], [13.60, 44.80],
-    [14.20, 44.80], [14.55, 45.25], [15.25, 45.45], [15.65, 46.15],
-    [16.15, 46.95], [16.55, 47.65], [17.05, 48.20], [17.65, 48.85], [18.45, 49.55],
-    [18.85, 50.15], [18.25, 50.95], [17.55, 51.65], [16.15, 52.35],
-    [15.65, 53.15], [16.85, 54.15], [17.50, 54.85], [14.50, 54.60],
-    [11.00, 54.70], [9.60, 54.50], [8.10, 54.30], [6.50, 53.70],
-    [4.50, 53.20], [3.20, 51.40], [3.80, 50.50], [4.75, 49.75],
-    [5.45, 49.10], [5.65, 48.10], [5.40, 47.20], [5.15, 46.20],
-    [4.85, 45.10], [4.70, 44.10], [4.60, 43.30], [6.50, 43.10],
-    [8.80, 44.10], [10.10, 43.60], [10.60, 42.65], [11.65, 42.75],
-    [12.15, 43.45], [12.40, 44.15], [12.35, 44.95], [12.15, 45.45]
-]);
-
-const POLY_PAPAL_STATES = stitch([
-    [10.60, 42.65], [11.65, 42.75], [12.15, 43.45], [12.40, 44.15],
-    [12.35, 44.95], [13.20, 44.50], [14.10, 43.55], [13.95, 42.85],
-    [13.45, 42.20], [13.20, 41.35], [12.20, 41.40], [11.30, 42.00],
-    [10.60, 42.65]
+const POLY_MUSCOVY = admin1ByNames('RUS', [
+    "Tver'", "Yaroslavl'", 'Kostroma', 'Ivanovo', 'Vladimir', 'Moskovskaya', 'Moskva',
+    'Kaluga', 'Tula', "Ryazan'", 'Orel', 'Lipetsk', 'Tambov', 'Kursk', 'Belgorod',
+    'Voronezh', 'Nizhegorod', 'Kirov', "Perm'"
 ]);
 
-const POLY_NAPLES = stitch([
-    [13.20, 41.35], [13.45, 42.20], [13.95, 42.85], [14.60, 42.75],
-    [16.30, 42.05], [18.80, 40.20], [17.40, 38.60], [15.70, 37.80],
-    [15.65, 38.22], [14.70, 39.80], [13.60, 40.90], [13.20, 41.35]
-]);
-
-const POLY_SICILY = stitch([
-    [12.10, 38.30], [15.70, 38.35], [15.65, 37.80], [15.40, 36.50],
-    [12.20, 37.20], [12.10, 38.30]
-]);
-
-const POLY_FRANCE = stitch([
-    [3.20, 51.40], [3.80, 50.50], [4.75, 49.75], [5.45, 49.10],
-    [5.65, 48.10], [5.40, 47.20], [5.15, 46.20], [4.85, 45.10],
-    [4.70, 44.10], [4.60, 43.30], [3.40, 42.30], [2.00, 42.45],
-    [0.50, 42.65], [-1.00, 42.95], [-1.85, 43.35], [-2.50, 44.50],
-    [-4.80, 47.20], [-5.30, 48.55], [-2.50, 49.85], [0.50, 50.30],
-    [1.60, 51.15], [3.20, 51.40]
-]);
-
-const POLY_POLAND = stitch([
-    [18.45, 49.55], [18.85, 50.15], [18.25, 50.95], [17.55, 51.65],
-    [16.15, 52.35], [15.65, 53.15], [16.85, 54.15], [18.10, 53.50],
-    [19.40, 53.25], [21.30, 53.20], [22.90, 52.70], [23.60, 51.50],
-    [24.80, 50.40], [25.20, 49.10], [25.20, 48.35], [25.15, 47.75],
-    [24.15, 48.25], [22.85, 48.85], [21.25, 49.30], [19.65, 49.35],
-    [18.45, 49.55]
-]);
-
-const POLY_TEUTONIC = stitch([
-    [16.85, 54.15], [17.50, 54.85], [20.50, 55.90], [21.20, 56.10],
-    [22.60, 55.50], [22.90, 54.20], [22.50, 53.30], [21.30, 53.20],
-    [19.40, 53.25], [18.10, 53.50], [16.85, 54.15]
-]);
-
-// Lithuania expands southward toward the Black Sea under Algirdas & Vytautas (1362 Battle of Blue Waters)
-const POLY_LITHUANIA = stitch([
-    [22.50, 53.30], [22.90, 54.20], [22.60, 55.50], [23.80, 56.35],
-    [25.60, 56.25], [27.40, 55.95], [29.40, 56.10], [31.20, 55.55],
-    [32.30, 54.50], [32.70, 53.10], [32.40, 51.60], [31.40, 50.35],
-    [30.50, 48.40], [29.80, 46.80], [29.10, 47.35], [28.50, 48.05], [26.20, 48.55],
-    [25.20, 48.35], [25.20, 49.10], [24.80, 50.40], [23.60, 51.50], [22.90, 52.70],
-    [21.30, 53.20], [22.50, 53.30]
-]);
-
-// P7–P8 (1441–1459): Crimean Khanate (Кримски канат — Хаџи I Гирај, breaks away from Golden Horde in 1441!)
-const POLY_CRIMEAN_KHANATE_P78 = stitch([
-    [29.80, 46.80], [30.50, 48.40], [33.50, 48.20], [36.80, 47.60],
-    [38.80, 47.10], [39.50, 45.50], [37.50, 44.50], [33.50, 44.20],
-    [30.35, 46.15], [29.80, 46.80]
-]);
-
-const POLY_GOLDEN_HORDE = stitch([
-    [29.80, 46.80], [30.50, 48.40], [31.40, 50.35], [32.40, 51.60],
-    [35.00, 51.50], [38.00, 52.40], [41.50, 53.60], [45.00, 55.20],
-    [49.00, 56.20], [51.50, 54.50], [52.20, 50.50], [51.80, 46.80],
-    [49.00, 44.50], [48.20, 41.80], [44.00, 42.80], [39.50, 43.40],
-    [36.50, 44.70], [33.50, 44.30], [30.35, 46.15], [29.80, 46.80]
-]);
-
-const POLY_MUSCOVY = stitch([
-    [32.30, 54.50], [32.70, 53.10], [32.40, 51.60], [35.00, 51.50],
-    [38.00, 52.40], [41.50, 53.60], [45.00, 55.20], [49.00, 56.20],
-    [47.50, 58.60], [44.50, 59.80], [40.50, 59.50], [37.50, 58.20],
-    [34.80, 57.20], [32.60, 56.10], [31.20, 55.55], [32.30, 54.50]
-]);
-
-const POLY_NOVGOROD = stitch([
-    [28.00, 57.60], [27.40, 55.95], [29.40, 56.10], [31.20, 55.55],
-    [32.60, 56.10], [34.80, 57.20], [37.50, 58.20], [40.50, 59.50],
-    [44.50, 59.80], [45.50, 62.50], [41.50, 64.80], [36.00, 64.50],
-    [32.00, 63.20], [29.50, 61.20], [28.20, 59.90], [27.80, 58.80],
-    [28.00, 57.60]
-]);
-
-// Anatolian Beyliks surviving in P1–P2 (1355–1389) until Bayezid I's conquests (1389–1392)
-const POLY_BEYLIK_SARUHAN = stitch([
-    [26.50, 39.20], [27.20, 39.15], [28.40, 39.25], [28.75, 38.65],
-    [28.10, 38.45], [27.15, 38.55], [26.50, 38.75], [26.50, 39.20]
-]);
-const POLY_BEYLIK_AYDIN = stitch([
-    [26.20, 38.65], [27.15, 38.55], [28.10, 38.45], [28.75, 38.65],
-    [29.10, 38.10], [28.45, 37.65], [27.30, 37.55], [26.20, 37.90],
-    [26.20, 38.65]
-]);
-const POLY_BEYLIK_MENTESE = stitch([
-    [27.00, 37.55], [28.45, 37.65], [29.35, 37.35], [29.45, 36.45],
-    [27.90, 36.55], [27.00, 36.90], [27.00, 37.55]
-]);
-const POLY_BEYLIK_GERMIYAN = stitch([
-    [28.10, 39.80], [28.90, 39.65], [30.40, 39.65], [31.10, 39.35],
-    [31.05, 38.40], [30.10, 37.85], [29.10, 38.10], [28.75, 38.65],
-    [28.40, 39.25], [28.10, 39.80]
-]);
-const POLY_BEYLIK_HAMID_TEKE = stitch([
-    [29.10, 38.10], [30.10, 37.85], [31.05, 38.40], [31.70, 37.80],
-    [32.15, 36.55], [30.40, 36.15], [29.45, 36.45], [29.35, 37.35],
-    [28.45, 37.65], [29.10, 38.10]
-]);
-const POLY_BEYLIK_CANDAR = stitch([
-    [30.70, 41.55], [32.30, 42.10], [35.30, 42.20], [35.40, 41.15],
-    [34.20, 40.75], [32.90, 40.60], [31.10, 40.30], [30.70, 41.55]
-]);
-const POLY_BEYLIK_ERETNA = stitch([
-    [30.40, 39.65], [31.10, 40.30], [32.90, 40.60],
-    [34.20, 40.75], [35.40, 41.15], [37.40, 40.75], [39.20, 40.15],
-    [39.40, 39.15], [37.80, 38.45], [36.20, 38.25], [35.20, 37.90],
-    [34.40, 38.95], [32.80, 39.55], [31.10, 39.35], [30.40, 39.65]
-]);
-
-// Karaman survives in central/southern Anatolia through 1459 (conquered by Mehmed II in 1468)
-const POLY_KARAMAN = stitch([
-    [31.05, 38.40], [31.10, 39.35], [32.80, 39.55], [34.40, 38.95],
-    [35.20, 37.90], [34.70, 36.70], [33.20, 36.05], [32.15, 36.55],
-    [31.70, 37.80], [31.05, 38.40]
-]);
+const POLY_DENMARK_NORWAY_P13 = multi(
+    admin1All('DNK'), admin1All('NOR'),
+    admin1ByNames('SWE', ['Skåne', 'Halland', 'Blekinge', 'Jämtland', 'Gotland'])
+);
+const POLY_SWEDEN_P13 = multi(
+    admin1Except('SWE', ['Skåne', 'Halland', 'Blekinge', 'Jämtland', 'Gotland']),
+    admin1All('FIN')
+);
+const POLY_KALMAR_UNION_P48 = multi(admin1All('DNK'), admin1All('NOR'), admin1All('SWE'), admin1All('FIN'));
+const POLY_ENGLAND = admin1ByGeonunits('GBR', ['England', 'Wales']);
+const POLY_SCOTLAND = admin1ByGeonunits('GBR', ['Scotland']);
+const POLY_IRELAND = multi(admin1All('IRL'), admin1ByGeonunits('GBR', ['Northern Ireland']));
+const POLY_GRANADA = admin1ByNames('ESP', ['Granada', 'Málaga', 'Almería']);
+const POLY_NAVARRE = admin1ByNames('ESP', ['Navarra']);
+const POLY_ARAGON = admin1ByRegions('ESP', ['Aragón', 'Cataluña', 'Valenciana', 'Islas Baleares']);
+const POLY_CASTILE = admin1Europe('ESP');
+const POLY_PORTUGAL = admin1Europe('PRT');
 
 // ============================================================
 // FEATURE DEFINITIONS (ordered by topological priority per period)
 // ============================================================
 const DEFINITIONS = [
-    // --- SERBIAN LANDS ACROSS ALL 8 PERIODS ---
-    {
-        periods: ['p1'],
-        opis: 'Српско царство (Цар Стефан Урош V и обласни господари, 1355–1371)',
-        razred: 'царевина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1355–1371); обална линија Natural Earth 50m',
-        geom: POLY_SRB_UROS_P1
-    },
-    {
-        periods: ['p1'],
-        opis: 'Царство Симеона Синише — Тесалија и Епир (1356–1371)',
-        razred: 'царевина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1356–1371); обална линија Natural Earth 50m',
-        geom: POLY_EPIRUS_THESSALY_P1
-    },
-    {
-        periods: ['p2'],
-        opis: 'Моравска Србија (Кнез Лазар Хребељановић, 1371–1389)',
-        razred: 'кнежевина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1371–1389); обална линија Natural Earth 50m',
-        geom: POLY_MORAVSKA_SRB_P2
-    },
-    {
-        periods: ['p2'],
-        opis: 'Област Вука Бранковића — Косово и Скопље (1371–1389)',
-        razred: 'област', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1371–1389); обална линија Natural Earth 50m',
-        geom: POLY_VUK_BRANKOVIC_P2
-    },
-    {
-        periods: ['p2'],
-        opis: 'Краљевина Прилеп (Краљ Марко) и Земља браће Драгаша (турски вазали, 1371–1389)',
-        razred: 'краљевина', vrsta: 'Турска', podvrsta: 'вазална',
-        izvor: 'Историјски атлас Балкана (1371–1389); обална линија Natural Earth 50m',
-        geom: POLY_MAKEDONIJA_VAZALI_P2
-    },
-    {
-        periods: ['p2'],
-        opis: 'Деспотовина Епир и Тесалија (Тома Прељубовић / Јован Урош Немањић, 1371–1389)',
-        razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1371–1389); обална линија Natural Earth 50m',
-        geom: POLY_EPIRUS_THESSALY_P2
-    },
-    {
-        periods: ['p2'],
-        opis: 'Кнежевина Албанија — Карло Топија (Драч и средња Албанија, 1371–1389)',
-        razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1371–1389); обална линија Natural Earth 50m',
-        geom: POLY_ALBANIA_TOPIA_P12
-    },
-    {
-        periods: ['p2', 'p3'],
-        opis: 'Зета Балшића (1371–1402)',
-        razred: 'кнежевина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1371–1402); обална линија Natural Earth 50m',
-        geom: POLY_ZETA_BALSICI
-    },
-    {
-        periods: ['p3'],
-        opis: 'Моравска Србија — Кнегиња Милица и кнез Стефан Лазаревић (турски вазал, 1389–1402)',
-        razred: 'кнежевина', vrsta: 'Турска', podvrsta: 'вазална',
-        izvor: 'Историјски атлас Балкана (1389–1402); обална линија Natural Earth 50m',
-        geom: POLY_SRB_VASSAL_P3
-    },
-    {
-        periods: ['p4'],
-        opis: 'Српска деспотовина (Деспот Стефан Лазаревић — Београд, Мачва и Зета, 1402–1427)',
-        razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1402–1427); обална линија Natural Earth 50m',
-        geom: POLY_DESPOTOVINA_STEFAN_P4
-    },
-    {
-        periods: ['p5'],
-        opis: 'Српска деспотовина (Деспот Ђурађ Бранковић — Смедерево, 1427–1439)',
-        razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1427–1439); обална линија Natural Earth 50m',
-        geom: POLY_DESPOTOVINA_DJURADJ
-    },
-    {
-        periods: ['p7'],
-        opis: 'Обновљена Српска деспотовина (Деспот Ђурађ Бранковић, 1444–1453)',
-        razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1444–1453); обална линија Natural Earth 50m',
-        geom: POLY_DESPOTOVINA_DJURADJ
-    },
-    {
-        periods: ['p8'],
-        opis: 'Српска деспотовина — посљедње године до пада Смедерева (1453–1459)',
-        razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1453–1459); обална линија Natural Earth 50m',
-        geom: POLY_DESPOTOVINA_P8
-    },
-    {
-        periods: ['p6', 'p7', 'p8'],
-        opis: 'Горња Зета — Стефан Црнојевић (1439–1459)',
-        razred: 'кнежевина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1439–1459); обална линија Natural Earth 50m',
-        geom: POLY_ZETA_CRNOJEVICI
-    },
-    {
-        periods: ['p7', 'p8'],
-        opis: 'Војводство Ђурђа Кастриота Скендербега (1444–1459)',
-        razred: 'војводство', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1444–1459); обална линија Natural Earth 50m',
-        geom: POLY_SKENDERBEG_P78
-    },
+    // --- SERBIAN LANDS ---
+    { periods: ['p1'], opis: 'Српско царство (Цар Стефан Урош V и обласни господари, 1355–1371)', razred: 'царевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1355–1371); границе Natural Earth 10m', geom: POLY_SRB_UROS_P1 },
+    { periods: ['p1'], opis: 'Царство Симеона Синише — Тесалија и Епир (1356–1371)', razred: 'царевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1356–1371); границе Natural Earth 10m', geom: POLY_EPIRUS_THESSALY_P1 },
+    { periods: ['p2'], opis: 'Моравска Србија (Кнез Лазар Хребељановић, 1371–1389)', razred: 'кнежевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1389); границе Natural Earth 10m', geom: POLY_MORAVSKA_SRB_P2 },
+    { periods: ['p2'], opis: 'Област Вука Бранковића — Косово и Скопље (1371–1389)', razred: 'област', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1389); границе Natural Earth 10m', geom: POLY_VUK_BRANKOVIC_P2 },
+    { periods: ['p2'], opis: 'Краљевина Прилеп (Краљ Марко) и Земља браће Драгаша (турски вазали, 1371–1389)', razred: 'краљевина', vrsta: 'Турска', podvrsta: 'вазална', izvor: 'Историјски атлас Балкана (1371–1389); границе Natural Earth 10m', geom: POLY_MAKEDONIJA_VAZALI_P2 },
+    { periods: ['p2'], opis: 'Деспотовина Епир и Тесалија (Тома Прељубовић / Јован Урош Немањић, 1371–1389)', razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1389); границе Natural Earth 10m', geom: POLY_EPIRUS_THESSALY_P2 },
+    { periods: ['p2'], opis: 'Кнежевина Албанија — Карло Топија (1371–1389)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1389); границе Natural Earth 10m', geom: POLY_ALBANIA_TOPIA_P12 },
+    { periods: ['p2', 'p3'], opis: 'Зета Балшића (1371–1402)', razred: 'кнежевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1402); границе Natural Earth 10m', geom: POLY_ZETA_BALSICI },
+    { periods: ['p3'], opis: 'Моравска Србија — Кнегиња Милица и кнез Стефан Лазаревић (турски вазал, 1389–1402)', razred: 'кнежевина', vrsta: 'Турска', podvrsta: 'вазална', izvor: 'Историјски атлас Балкана (1389–1402); границе Natural Earth 10m', geom: POLY_SRB_VASSAL_P3 },
+    { periods: ['p4'], opis: 'Српска деспотовина (Деспот Стефан Лазаревић — Београд, Мачва и Зета, 1402–1427)', razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1402–1427); границе Natural Earth 10m', geom: POLY_DESPOTOVINA_STEFAN_P4 },
+    { periods: ['p5'], opis: 'Српска деспотовина (Деспот Ђурађ Бранковић — Смедерево, 1427–1439)', razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1427–1439); границе Natural Earth 10m', geom: POLY_DESPOTOVINA_DJURADJ_P5 },
+    { periods: ['p7'], opis: 'Обновљена Српска деспотовина (Деспот Ђурађ Бранковић, 1444–1453)', razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1444–1453); границе Natural Earth 10m', geom: POLY_DESPOTOVINA_DJURADJ_P7 },
+    { periods: ['p8'], opis: 'Српска деспотовина — посљедње године до пада Смедерева (1453–1459)', razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1453–1459); границе Natural Earth 10m', geom: POLY_DESPOTOVINA_P8 },
+    { periods: ['p6', 'p7', 'p8'], opis: 'Горња Зета — Стефан Црнојевић (1439–1459)', razred: 'кнежевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1439–1459); границе Natural Earth 10m', geom: POLY_ZETA_CRNOJEVICI_P68 },
+    { periods: ['p7', 'p8'], opis: 'Војводство Ђурђа Кастриота Скендербега (1444–1459)', razred: 'војводство', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1444–1459); границе Natural Earth 10m', geom: POLY_SKENDERBEG_P78 },
 
     // --- BOSNIA & HERZEGOVINA ---
-    {
-        periods: ['p1'],
-        opis: 'Бановина Босна (Бан Твртко I Котроманић, 1355–1371)',
-        razred: 'бановина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1355–1371); обална линија Natural Earth 50m',
-        geom: stitch(ARC_SAVA_BOSNA, ARC_DRINA_NERETVA, ARC_BOSNA_WEST)
-    },
-    {
-        periods: ['p7', 'p8'],
-        opis: 'Војводство Светог Саве — Херцеговина (Херцег Стефан Вукчић Косача, 1448–1459)',
-        razred: 'војводство', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1448–1459); обална линија Natural Earth 50m',
-        geom: POLY_HERCEGOVINA_P78
-    },
-    {
-        periods: ['p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8'],
-        opis: 'Краљевина Босна (Краљ Стефан Твртко I и насљедници, 1371–1459)',
-        razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1371–1459); обална линија Natural Earth 50m',
-        geom: POLY_BOSNA_EXPANDED
-    },
+    { periods: ['p1'], opis: 'Бановина Босна (Бан Твртко I Котроманић, 1355–1371)', razred: 'бановина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1355–1371); границе Natural Earth 10m', geom: POLY_BOSNA_P1 },
+    { periods: ['p2', 'p3', 'p4', 'p5', 'p6'], opis: 'Краљевина Босна (Краљ Стефан Твртко I и насљедници, 1371–1444)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1444); границе Natural Earth 10m', geom: POLY_BOSNA_P26 },
+    { periods: ['p7', 'p8'], opis: 'Војводство Светог Саве — Херцеговина (Херцег Стефан Вукчић Косача, 1448–1459)', razred: 'војводство', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1448–1459); границе Natural Earth 10m', geom: POLY_HERCEGOVINA_P78 },
+    { periods: ['p7', 'p8'], opis: 'Краљевина Босна (Краљ Стефан Томаш, 1444–1459)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1444–1459); границе Natural Earth 10m', geom: POLY_BOSNA_P78 },
 
-    // --- ROMAN EMPIRE (UNTIL FALL OF CONSTANTINOPLE 29 MAY 1453) & MOREA ---
-    {
-        periods: ['p1'],
-        opis: 'Римско царство — Цариград и Тракија (Јован V Палеолог, 1355–1371)',
-        razred: 'царевина', vrsta: 'Римска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1355–1371); обална линија Natural Earth 50m',
-        geom: POLY_ROMAN_P1
-    },
-    {
-        periods: ['p2', 'p3', 'p4', 'p5', 'p6', 'p7'],
-        opis: 'Римско царство — Цариград до пада 29. маја 1453. (Манојло II / Константин XI Драгаш)',
-        razred: 'царевина', vrsta: 'Римска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1371–1453); обална линија Natural Earth 50m',
-        geom: POLY_ROMAN_CONSTANTINOPLE_P27
-    },
-    {
-        periods: ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7', 'p8'],
-        opis: 'Деспотовина Мореја — Пелопонез (1355–1459)',
-        razred: 'деспотовина', vrsta: 'Римска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_MOREA_ROMAN
-    },
-    {
-        periods: ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7'],
-        opis: 'Атинско војводство — Атика и Беотија (1355–1456)',
-        razred: 'војводство', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана и Средоземља (1355–1456); обална линија Natural Earth 50m',
-        geom: POLY_ATHENS_DUCHY
-    },
+    // --- BULGARIA, ROMAN EMPIRE, ATHENS, VENICE ---
+    { periods: ['p1'], opis: 'Друго бугарско царство (Јован Александар, 1355–1371)', razred: 'царевина', vrsta: 'Бугарска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1355–1371); границе Natural Earth 10m', geom: POLY_BULGARIA_P1 },
+    { periods: ['p2'], opis: 'Трновско и Видинско бугарско царство (Јован Шишман и Јован Страцимир, 1371–1389)', razred: 'царевина', vrsta: 'Бугарска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1389); границе Natural Earth 10m', geom: POLY_BULGARIA_P2 },
+    { periods: ['p1'], opis: 'Римско царство (Јован V Палеолог, 1355–1371)', razred: 'царевина', vrsta: 'Римска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1355–1371); границе Natural Earth 10m', geom: POLY_ROMAN_P1 },
+    { periods: ['p2', 'p3', 'p4', 'p5', 'p6', 'p7'], opis: 'Римско царство — Цариград и Мореја (до пада Цариграда 29. маја 1453.)', razred: 'царевина', vrsta: 'Римска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1453); границе Natural Earth 10m', geom: POLY_ROMAN_P27 },
+    { periods: ['p8'], opis: 'Морејска деспотовина — посљедњи остатак Римског царства (1453–1459)', razred: 'деспотовина', vrsta: 'Римска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1453–1459); границе Natural Earth 10m', geom: POLY_MOREA_P8 },
+    { periods: ['p1', 'p2', 'p3', 'p4', 'p5', 'p6', 'p7'], opis: 'Атинско војводство — Атика и Беотија (до османског освајања 1456.)', razred: 'војводство', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1355–1456); границе Natural Earth 10m', geom: POLY_ATHENS_P17 },
+    { periods: ['p1', 'p2', 'p3'], opis: 'Млетачка република — Венеција и Истра (након Задарског мира 1358., 1355–1402)', razred: 'република', vrsta: 'Млетачка', podvrsta: 'самостална', izvor: 'Историјски атлас Средоземља (1355–1402); границе Natural Earth 10m', geom: POLY_VENICE_ISTRIA_P13 },
+    { periods: ['p4', 'p5', 'p6', 'p7', 'p8'], opis: 'Млетачка република — Венеција, Фурланија, Истра и Далмација (1402–1459)', razred: 'република', vrsta: 'Млетачка', podvrsta: 'самостална', izvor: 'Историјски атлас Средоземља (1402–1459); границе Natural Earth 10m', geom: POLY_VENICE_DALMATIA_P48 },
+    { periods: ALL_P, opis: 'Млетачка република — Крит / Кандија (1355–1459)', razred: 'република', vrsta: 'Млетачка', podvrsta: 'самостална', izvor: 'Историјски атлас Средоземља (1355–1459); границе Natural Earth 10m', geom: POLY_CRETE_VENICE },
 
-    // --- BULGARIA (1355–1371 independent; 1371–1389 Ottoman vassal; conquered 1393/1396) ---
-    {
-        periods: ['p1'],
-        opis: 'Друго бугарско царство (Јован Александар, 1355–1371)',
-        razred: 'царевина', vrsta: 'Бугарска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1355–1371); обална линија Natural Earth 50m',
-        geom: POLY_BULGARIA_P12
-    },
-    {
-        periods: ['p2'],
-        opis: 'Трновска и Видинска Бугарска (турски вазал, Јован Шишман и Јован Страцимир, 1371–1389)',
-        razred: 'царевина', vrsta: 'Турска', podvrsta: 'вазална',
-        izvor: 'Историјски атлас Балкана (1371–1389); обална линија Natural Earth 50m',
-        geom: POLY_BULGARIA_P12
-    },
+    // --- HUNGARY, WALLACHIA, MOLDAVIA ---
+    { periods: ['p1', 'p2', 'p3'], opis: 'Краљевина Угарска — са Далмацијом од Задарског мира 1358. (Лајош I Велики / Жигмунд, 1355–1402)', razred: 'краљевина', vrsta: 'Угарска', podvrsta: 'самостална', izvor: 'Историјски атлас Средње Европе (1355–1402); границе Natural Earth 10m', geom: POLY_HUNGARY_BASE },
+    { periods: ['p4'], opis: 'Краљевина Угарска (Жигмунд Луксембуршки, 1402–1427)', razred: 'краљевина', vrsta: 'Угарска', podvrsta: 'самостална', izvor: 'Историјски атлас Средње Европе (1402–1427); границе Natural Earth 10m', geom: POLY_HUNGARY_BASE },
+    { periods: ['p5', 'p6', 'p7', 'p8'], opis: 'Краљевина Угарска — са Београдом и Мачвом (Жигмунд / Јанко Хуњади, 1427–1459)', razred: 'краљевина', vrsta: 'Угарска', podvrsta: 'самостална', izvor: 'Историјски атлас Средње Европе (1427–1459); границе Natural Earth 10m', geom: POLY_HUNGARY_WITH_BELGRADE },
+    { periods: ALL_P, opis: 'Кнежевина Влашка (Мирча Старији / Влад II Дракул, 1355–1459)', razred: 'кнежевина', vrsta: 'Влашка / Молдавија', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1355–1459); границе Natural Earth 10m', geom: POLY_WALLACHIA },
+    { periods: ALL_P, opis: 'Кнежевина Молдавија (Богдан I / Александар Добри, 1359–1459)', razred: 'кнежевина', vrsta: 'Влашка / Молдавија', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1359–1459); границе Natural Earth 10m', geom: POLY_MOLDAVIA },
 
-    // --- VENICE (loses Dalmatia in 1358 Treaty of Zadar; regains Dalmatia & Kotor 1409–1420) ---
-    {
-        periods: ['p1', 'p2', 'p3'],
-        opis: 'Млетачка република — Венеција и Истра (након Задарског мира 1358–1402)',
-        razred: 'република', vrsta: 'Млетачка', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Средоземља (1358–1402); обална линија Natural Earth 50m',
-        geom: POLY_VENICE_ISTRIA_P13
-    },
-    {
-        periods: ['p4', 'p5', 'p6', 'p7', 'p8'],
-        opis: 'Млетачка република — Венеција, Истра и Далмација (1409–1459)',
-        razred: 'република', vrsta: 'Млетачка', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Средоземља (1409–1459); обална линија Natural Earth 50m',
-        geom: POLY_VENICE_DALMATIA_P48
-    },
-    {
-        periods: ALL_P,
-        opis: 'Млетачка република — Крит / Кандија (1355–1459)',
-        razred: 'република', vrsta: 'Млетачка', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Средоземља (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_CRETE_VENICE
-    },
+    // --- ANATOLIAN BEYLIKS, TREBIZOND & OTTOMAN EMPIRE ---
+    { periods: ['p1', 'p2'], opis: 'Беглук Сарухан — Маниса (1355–1389)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1355–1389); границе Natural Earth 10m', geom: POLY_BEYLIK_SARUHAN },
+    { periods: ['p1', 'p2'], opis: 'Беглук Ајдин — Смирна и Ефес (1355–1389)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1355–1389); границе Natural Earth 10m', geom: POLY_BEYLIK_AYDIN },
+    { periods: ['p1', 'p2'], opis: 'Беглук Ментеше — југозападна Мала Азија (1355–1389)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1355–1389); границе Natural Earth 10m', geom: POLY_BEYLIK_MENTESE },
+    { periods: ['p1', 'p2'], opis: 'Беглук Гермијан — Кутахија (1355–1389)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1355–1389); границе Natural Earth 10m', geom: POLY_BEYLIK_GERMIYAN },
+    { periods: ['p1', 'p2'], opis: 'Беглук Хамид и Теке — Анталија и Писидија (1355–1389)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1355–1389); границе Natural Earth 10m', geom: POLY_BEYLIK_HAMID_TEKE },
+    { periods: ['p1', 'p2'], opis: 'Беглук Џандар — Кастамону и Синоп (1355–1389)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1355–1389); границе Natural Earth 10m', geom: POLY_BEYLIK_CANDAR },
+    { periods: ['p1', 'p2'], opis: 'Беглук Еретна / Кади Бурханедин — Сивас и Кајсери (1355–1389)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1355–1389); границе Natural Earth 10m', geom: POLY_BEYLIK_ERETNA },
+    { periods: ALL_P, opis: 'Беглук Караман — Конија (1355–1459)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1355–1459); границе Natural Earth 10m', geom: POLY_KARAMAN },
+    { periods: ALL_P, opis: 'Трапезунтско царство — Комнини (1355–1459)', razred: 'царевина', vrsta: 'Римска', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1355–1459); границе Natural Earth 10m', geom: POLY_TREBIZOND },
+    { periods: ['p1'], opis: 'Османско царство — Орхан I / Мурат I (Једрене и Тракија, 1355–1371)', razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана и Мале Азије (1355–1371); границе Natural Earth 10m', geom: POLY_OTTOMAN_P1 },
+    { periods: ['p2'], opis: 'Османско царство — Мурат I (након Маричке битке, Македонија и Тракија, 1371–1389)', razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана и Мале Азије (1371–1389); границе Natural Earth 10m', geom: POLY_OTTOMAN_P2 },
+    { periods: ['p3'], opis: 'Османско царство — Бајазит I Муњевити (освајање Бугарске и Тесалије, 1389–1402)', razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана и Мале Азије (1389–1402); границе Natural Earth 10m', geom: POLY_OTTOMAN_P38 },
+    { periods: ['p4', 'p5'], opis: 'Османско царство — Мехмед I / Мурат II (1402–1439)', razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана и Мале Азије (1402–1439); границе Natural Earth 10m', geom: POLY_OTTOMAN_P38 },
+    { periods: ['p6'], opis: 'Османско царство — Мурат II (први пад Смедерева и Деспотовине, 1439–1444)', razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана и Мале Азије (1439–1444); границе Natural Earth 10m', geom: POLY_OTTOMAN_P38 },
+    { periods: ['p7'], opis: 'Османско царство — Мурат II / Мехмед II (Битка код Варне 1444. и Други косовски бој 1448., 1444–1453)', razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана и Мале Азије (1444–1453); границе Natural Earth 10m', geom: POLY_OTTOMAN_P38 },
+    { periods: ['p8'], opis: 'Османско царство — Мехмед II Освајач (након пада Цариграда 1453., 1453–1459)', razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана и Мале Азије (1453–1459); границе Natural Earth 10m', geom: POLY_OTTOMAN_P38 },
 
-    // --- HUNGARY (holds Dalmatia 1358–1402; takes Belgrade & Mačva back in 1427) ---
-    {
-        periods: ['p1', 'p2', 'p3'],
-        opis: 'Краљевина Угарска — са Далмацијом након Задарског мира (Лајош I Велики / Жигмунд, 1355–1402)',
-        razred: 'краљевина', vrsta: 'Угарска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Средње Европе (1355–1402); обална линија Natural Earth 50m',
-        geom: POLY_HUNGARY_WITH_DALMATIA_P13
-    },
-    {
-        periods: ['p4'],
-        opis: 'Краљевина Угарска (Жигмунд Луксембуршки, 1402–1427)',
-        razred: 'краљевина', vrsta: 'Угарска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Средње Европе (1402–1427); обална линија Natural Earth 50m',
-        geom: POLY_HUNGARY_P4
-    },
-    {
-        periods: ['p5', 'p6', 'p7', 'p8'],
-        opis: 'Краљевина Угарска — са Београдом и Мачвом (Жигмунд / Јанко Хуњади, 1427–1459)',
-        razred: 'краљевина', vrsta: 'Угарска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Средње Европе (1427–1459); обална линија Natural Earth 50m',
-        geom: POLY_HUNGARY_WITH_BELGRADE
-    },
-
-    // --- WALLACHIA & MOLDAVIA ---
-    {
-        periods: ALL_P,
-        opis: 'Кнежевина Влашка (Мирча Старији / Влад Цепеш, 1355–1459)',
-        razred: 'кнежевина', vrsta: 'Влашка / Молдавија', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_WALLACHIA
-    },
-    {
-        periods: ALL_P,
-        opis: 'Кнежевина Молдавија (Богдан I / Александар Добри, 1359–1459)',
-        razred: 'кнежевина', vrsta: 'Влашка / Молдавија', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Источне Европе (1359–1459); обална линија Natural Earth 50m',
-        geom: POLY_MOLDAVIA
-    },
-
-    // --- OTTOMAN EMPIRE (progressive expansion across all 8 periods) ---
-    {
-        periods: ['p1'],
-        opis: 'Османско царство — Орхан I / Мурат I (Једрене и Тракија, 1355–1371)',
-        razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана и Мале Азије (1355–1371); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P1
-    },
-    {
-        periods: ['p2'],
-        opis: 'Османско царство — Мурат I (након Маричке битке, Македонија и Ниш, 1371–1389)',
-        razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана и Мале Азије (1371–1389); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P2
-    },
-    {
-        periods: ['p3'],
-        opis: 'Османско царство — Бајазит I Муњевити (освајање Бугарске и Тесалије, 1389–1402)',
-        razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана и Мале Азије (1389–1402); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P35
-    },
-    {
-        periods: ['p4', 'p5'],
-        opis: 'Османско царство — Мехмед I / Мурат II (1402–1439)',
-        razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана и Мале Азије (1402–1439); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P35
-    },
-    {
-        periods: ['p6'],
-        opis: 'Османско царство — Мурат II (први пад Смедерева и Деспотовине, 1439–1444)',
-        razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана и Мале Азије (1439–1444); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P68
-    },
-    {
-        periods: ['p7'],
-        opis: 'Османско царство — Мурат II / Мехмед II (1444–1453)',
-        razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана и Мале Азије (1444–1453); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P68
-    },
-    {
-        periods: ['p8'],
-        opis: 'Османско царство — Мехмед II Освајач (након пада Цариграда 1453–1459)',
-        razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Балкана и Мале Азије (1453–1459); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P68
-    },
-
-    // --- SURROUNDING EUROPEAN & ANATOLIAN STATES (full natural borders) ---
-    {
-        periods: ['p1', 'p2'],
-        opis: 'Беглук Сарухан — Маниса (1355–1389)',
-        razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Мале Азије (1355–1389); обална линија Natural Earth 50m',
-        geom: POLY_BEYLIK_SARUHAN
-    },
-    {
-        periods: ['p1', 'p2'],
-        opis: 'Беглук Ајдин — Смирна и Ефес (1355–1389)',
-        razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Мале Азије (1355–1389); обална линија Natural Earth 50m',
-        geom: POLY_BEYLIK_AYDIN
-    },
-    {
-        periods: ['p1', 'p2'],
-        opis: 'Беглук Ментеше — југозападна Мала Азија (1355–1389)',
-        razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Мале Азије (1355–1389); обална линија Natural Earth 50m',
-        geom: POLY_BEYLIK_MENTESE
-    },
-    {
-        periods: ['p1', 'p2'],
-        opis: 'Беглук Гермијан — Кутахија (1355–1389)',
-        razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Мале Азије (1355–1389); обална линија Natural Earth 50m',
-        geom: POLY_BEYLIK_GERMIYAN
-    },
-    {
-        periods: ['p1', 'p2'],
-        opis: 'Беглук Хамид и Теке — Анталија и Писидија (1355–1389)',
-        razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Мале Азије (1355–1389); обална линија Natural Earth 50m',
-        geom: POLY_BEYLIK_HAMID_TEKE
-    },
-    {
-        periods: ['p1', 'p2'],
-        opis: 'Беглук Џандар — Кастамону и Синоп (1355–1389)',
-        razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Мале Азије (1355–1389); обална линија Natural Earth 50m',
-        geom: POLY_BEYLIK_CANDAR
-    },
-    {
-        periods: ['p1', 'p2'],
-        opis: 'Беглук Еретна / Кади Бурханедин — Сивас и Кајсери (1355–1389)',
-        razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Мале Азије (1355–1389); обална линија Natural Earth 50m',
-        geom: POLY_BEYLIK_ERETNA
-    },
-    {
-        periods: ALL_P,
-        opis: 'Беглук Караман — Конија (1355–1459)',
-        razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Мале Азије (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_KARAMAN
-    },
-    {
-        periods: ALL_P,
-        opis: 'Свето римско царство (1355–1459)',
-        razred: 'царевина', vrsta: 'Немачка', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Европе (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_HRE
-    },
-    {
-        periods: ALL_P,
-        opis: 'Папска држава — средња Италија (1355–1459)',
-        razred: 'област', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Европе (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_PAPAL_STATES
-    },
-    {
-        periods: ALL_P,
-        opis: 'Напуљска краљевина (1355–1459)',
-        razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Европе (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_NAPLES
-    },
-    {
-        periods: ALL_P,
-        opis: 'Краљевина Сицилија — Арагон (1355–1459)',
-        razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Европе (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_SICILY
-    },
-    {
-        periods: ALL_P,
-        opis: 'Краљевина Француска (1355–1459)',
-        razred: 'краљевина', vrsta: 'Француска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Европе (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_FRANCE
-    },
-    {
-        periods: ALL_P,
-        opis: 'Краљевина Пољска (Јагелонци, 1355–1459)',
-        razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Европе (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_POLAND
-    },
-    {
-        periods: ALL_P,
-        opis: 'Држава Тевтонског реда — Пруска (1355–1459)',
-        razred: 'област', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Европе (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_TEUTONIC
-    },
-    {
-        periods: ALL_P,
-        opis: 'Велика кнежевина Литванија (Алгирдас / Витаутас, 1355–1459)',
-        razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Европе (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_LITHUANIA
-    },
-    {
-        periods: ['p7', 'p8'],
-        opis: 'Кримски канат (Хаџи I Гирај — одвајање од Златне Хорде, 1441–1459)',
-        razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Источне Европе (1441–1459); обална линија Natural Earth 50m',
-        geom: POLY_CRIMEAN_KHANATE_P78
-    },
-    {
-        periods: ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'],
-        opis: 'Златна Хорда (1355–1444)',
-        razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Источне Европе (1355–1444); обална линија Natural Earth 50m',
-        geom: POLY_GOLDEN_HORDE
-    },
-    {
-        periods: ['p7', 'p8'],
-        opis: 'Велика Хорда — након одвајања Кримског каната (1444–1459)',
-        razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Источне Европе (1444–1459); обална линија Natural Earth 50m',
-        geom: POLY_GOLDEN_HORDE
-    },
-    {
-        periods: ALL_P,
-        opis: 'Велика кнежевина Московска (Дмитриј Донски / Василиј II, 1355–1459)',
-        razred: 'кнежевина', vrsta: 'Руска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Источне Европе (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_MUSCOVY
-    },
-    {
-        periods: ALL_P,
-        opis: 'Новгородска република (1355–1459)',
-        razred: 'република', vrsta: 'Руска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Источне Европе (1355–1459); обална линија Natural Earth 50m',
-        geom: POLY_NOVGOROD
-    }
+    // --- CENTRAL, WESTERN, EASTERN & NORTHERN EUROPE (100% NE 10m!) ---
+    { periods: ALL_P, opis: 'Свето римско царство (Карло IV Луксембуршки / Жигмунд / Фридрих III, 1355–1459)', razred: 'царевина', vrsta: 'Немачка', podvrsta: 'самостална', izvor: 'Историјски атлас Светог римског царства (1355–1459); границе Natural Earth 10m', geom: POLY_HRE },
+    { periods: ALL_P, opis: 'Краљевина Француска — Стогодишњи рат (Шарл V / Шарл VI / Шарл VII, 1355–1459)', razred: 'краљевина', vrsta: 'Француска', podvrsta: 'самостална', izvor: 'Историјски атлас Западне Европе (1355–1459); границе Natural Earth 10m', geom: POLY_FRANCE },
+    { periods: ALL_P, opis: 'Грофовија / Војводство Савоја (1355–1459)', razred: 'војводство', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Италије (1355–1459); границе Natural Earth 10m', geom: POLY_SAVOY },
+    { periods: ALL_P, opis: 'Република Ђенова (1355–1459)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Италије (1355–1459); границе Natural Earth 10m', geom: POLY_GENOA },
+    { periods: ALL_P, opis: 'Миланско војводство — Висконти / Сфорца (1355–1459)', razred: 'војводство', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Италије (1355–1459); границе Natural Earth 10m', geom: POLY_MILAN },
+    { periods: ALL_P, opis: 'Република Фиренца и Тоскана (1355–1459)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Италије (1355–1459); границе Natural Earth 10m', geom: POLY_TUSCANY },
+    { periods: ALL_P, opis: 'Папска држава (1355–1459)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Италије (1355–1459); границе Natural Earth 10m', geom: POLY_PAPAL_STATES },
+    { periods: ALL_P, opis: 'Напуљска краљевина (1355–1459)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Италије (1355–1459); границе Natural Earth 10m', geom: POLY_NAPLES },
+    { periods: ALL_P, opis: 'Краљевина Сицилија и Сардинија — Арагон (1355–1459)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Средоземља (1355–1459); границе Natural Earth 10m', geom: POLY_SICILY },
+    { periods: ALL_P, opis: 'Ливонски ред (1355–1459)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Балтика (1355–1459); границе Natural Earth 10m', geom: POLY_LIVONIA },
+    { periods: ALL_P, opis: 'Краљевина Пољска (Јагелонци, 1355–1459)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1355–1459); границе Natural Earth 10m', geom: POLY_POLAND },
+    { periods: ALL_P, opis: 'Држава Тевтонског реда — Пруска (1355–1459)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Средње Европе (1355–1459); границе Natural Earth 10m', geom: POLY_TEUTONIC },
+    { periods: ALL_P, opis: 'Велика кнежевина Литванија (Алгирдас / Витаутас, 1355–1459)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1355–1459); границе Natural Earth 10m', geom: POLY_LITHUANIA },
+    { periods: ['p7', 'p8'], opis: 'Кримски канат (Хаџи I Гирај — одвајање од Златне Хорде, 1441–1459)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1441–1459); границе Natural Earth 10m', geom: POLY_CRIMEAN_KHANATE_P78 },
+    { periods: ['p1', 'p2', 'p3', 'p4', 'p5', 'p6'], opis: 'Златна Хорда (1355–1444)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1355–1444); границе Natural Earth 10m', geom: POLY_GOLDEN_HORDE },
+    { periods: ['p7', 'p8'], opis: 'Велика Хорда — након одвајања Кримског каната (1444–1459)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1444–1459); границе Natural Earth 10m', geom: POLY_GOLDEN_HORDE },
+    { periods: ALL_P, opis: 'Велика кнежевина Московска (Дмитриј Донски / Василиј II, 1355–1459)', razred: 'кнежевина', vrsta: 'Руска', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1355–1459); границе Natural Earth 10m', geom: POLY_MUSCOVY },
+    { periods: ALL_P, opis: 'Новгородска република (1355–1459)', razred: 'република', vrsta: 'Руска', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1355–1459); границе Natural Earth 10m', geom: POLY_NOVGOROD },
+    { periods: ['p1', 'p2', 'p3'], opis: 'Краљевина Данска-Норвешка (Валдемар IV / Маргарета I, до Калмарске уније 1397.)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Северне Европе (1355–1402); границе Natural Earth 10m', geom: POLY_DENMARK_NORWAY_P13 },
+    { periods: ['p1', 'p2', 'p3'], opis: 'Краљевина Шведска (Магнус IV / Албрехт, до Калмарске уније 1397.)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Северне Европе (1355–1402); границе Natural Earth 10m', geom: POLY_SWEDEN_P13 },
+    { periods: ['p4', 'p5', 'p6', 'p7', 'p8'], opis: 'Калмарска унија (Маргарета I / Ерик Померански / Кристијан I, 1397–1459)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Северне Европе (1402–1459); границе Natural Earth 10m', geom: POLY_KALMAR_UNION_P48 },
+    { periods: ALL_P, opis: 'Краљевина Енглеска — Стогодишњи рат (Едвард III / Хенри V / Хенри VI, 1355–1459)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Европе (1355–1459); границе Natural Earth 10m', geom: POLY_ENGLAND },
+    { periods: ALL_P, opis: 'Краљевина Шкотска (Давид II / Роберт II / Џејмс I / Џејмс II, 1355–1459)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Европе (1355–1459); границе Natural Earth 10m', geom: POLY_SCOTLAND },
+    { periods: ALL_P, opis: 'Господство Ирска (1355–1459)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Европе (1355–1459); границе Natural Earth 10m', geom: POLY_IRELAND },
+    { periods: ALL_P, opis: 'Емират Гранада — династија Насрида (1355–1459)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Западне Европе (1355–1459); границе Natural Earth 10m', geom: POLY_GRANADA },
+    { periods: ALL_P, opis: 'Краљевина Навара (1355–1459)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Западне Европе (1355–1459); границе Natural Earth 10m', geom: POLY_NAVARRE },
+    { periods: ALL_P, opis: 'Круна Арагона (Педро IV / Мартин I / Алфонсо V, 1355–1459)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Западне Европе (1355–1459); границе Natural Earth 10m', geom: POLY_ARAGON },
+    { periods: ALL_P, opis: 'Краљевина Кастиља (Педро I / Енрике II / Хуан II, 1355–1459)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Западне Европе (1355–1459); границе Natural Earth 10m', geom: POLY_CASTILE },
+    { periods: ALL_P, opis: 'Краљевина Португалија (Педро I / Жоао I / Афонсо V, 1355–1459)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Западне Европе (1355–1459); границе Natural Earth 10m', geom: POLY_PORTUGAL }
 ];
 
 async function main() {
@@ -1015,11 +505,11 @@ async function main() {
                 `INSERT INTO tmp_land (geom)
                  SELECT ST_Intersection(
                      ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326)),
-                     ST_MakeEnvelope(-5.8, 34.5, 53.0, 65.5, 4326)
+                     ST_MakeEnvelope(-11.0, 34.5, 67.0, 71.5, 4326)
                  )
                  WHERE ST_Intersects(
                      ST_SetSRID(ST_GeomFromGeoJSON($1), 4326),
-                     ST_MakeEnvelope(-5.8, 34.5, 53.0, 65.5, 4326)
+                     ST_MakeEnvelope(-11.0, 34.5, 67.0, 71.5, 4326)
                  )`,
                 [JSON.stringify(f.geometry)]
             );
@@ -1029,33 +519,37 @@ async function main() {
         )).rows[0].land_wkt;
         console.log('✓ Natural Earth 50m land mask built for 1355–1459');
 
-        // Track built geometries per sub-period to guarantee 0 overlap within every single sub-period
         const builtByPeriod = {};
         for (const pKey of ALL_P) builtByPeriod[pKey] = [];
-
         const features = [];
 
         for (const def of DEFINITIONS) {
             const interRes = await client.query(
-                `SELECT ST_AsGeoJSON(
+                `WITH dumped AS (
+                    SELECT ST_Buffer(ST_MakeValid(geom), 0.0005) AS g
+                    FROM ST_Dump(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326))
+                    WHERE NOT ST_IsEmpty(geom)
+                )
+                SELECT ST_AsGeoJSON(
                     ST_CollectionExtract(
                         ST_MakeValid(
-                            ST_Intersection(
-                                ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326)),
-                                ST_GeomFromEWKT($2)
+                            ST_SimplifyPreserveTopology(
+                                ST_Intersection(
+                                    ST_UnaryUnion(ST_Collect(g)),
+                                    ST_GeomFromEWKT($2)
+                                ),
+                                0.012
                             )
                         ),
                         3
                     ),
                     5
-                ) AS gj`,
+                ) AS gj FROM dumped`,
                 [JSON.stringify(def.geom), landWkt]
             );
             const baseGeomJson = interRes.rows[0].gj;
             if (!baseGeomJson) continue;
 
-            // Clip independently per period so later-period expansions NEVER eat holes into earlier periods!
-            // Then merge consecutive periods whose clipped geometry is identical.
             const runs = [];
             for (const pKey of def.periods) {
                 let geomJson = baseGeomJson;

@@ -506,21 +506,28 @@
         features.forEach(f => {
             if (!f || !f.geometry) return;
             if (f.geometry.type !== 'Polygon' && f.geometry.type !== 'MultiPolygon') return;
+            const statusRank = getBorderStatusRank(f, t);
+            // Subdivisions ("у саставу", rank 2) sit inside their parent state and keep their own dotted border;
+            // they must never be drawn as a solid outer outline.
+            if (statusRank === 2) return;
+
             // Polities grouped under "Остало" are distinct independent states (e.g. Poland, Lithuania, Papal States, Naples),
-            // so each keeps its own solid outer boundary instead of being unioned together
+            // so each sovereign state keeps its own solid outer boundary instead of being unioned together.
+            // Vassals under "Остало" (rank 1, e.g. Duchy of Prussia) keep their dashed border without a solid overlay.
             if (isOstaloVrsta(f, t)) {
-                individualItems.push({
-                    color: getBorderColor(f, t),
-                    feature: {
-                        type: 'Feature',
-                        properties: {},
-                        geometry: normalizePolygonGeometry(f.geometry)
-                    }
-                });
+                if (statusRank === 0) {
+                    individualItems.push({
+                        color: getBorderColor(f, t),
+                        feature: {
+                            type: 'Feature',
+                            properties: {},
+                            geometry: normalizePolygonGeometry(f.geometry)
+                        }
+                    });
+                }
                 return;
             }
             const vKey = String((f.properties && f.properties.v !== undefined && f.properties.v !== null) ? f.properties.v : '');
-            const statusRank = getBorderStatusRank(f, t);
             if (!byVrsta.has(vKey)) {
                 byVrsta.set(vKey, {
                     color: getBorderColor(f, t),

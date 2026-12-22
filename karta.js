@@ -402,6 +402,7 @@ $(document).ready(function () {
         window.tabela = activeTabela;
         tabela = activeTabela;
 
+        $('#sidebar').html('<div style="padding: 12px; color: #666; font-size: 0.9rem;">Учитавање детаља...</div>');
         if (!sidebar.isVisible()) {
             sidebar.show();
         }
@@ -674,6 +675,11 @@ $(document).ready(function () {
                         });
                     }
                 });
+            }).fail(function (jqXHR) {
+                var msg = (jqXHR && jqXHR.status === 404)
+                    ? 'Ова ставка више није пронађена у бази (могуће је да је у међувремену ажурирана). Освјежите претрагу или страницу (Ctrl+F5) и покушајте поново.'
+                    : 'Грешка при учитавању детаља ставке. Покушајте поново.';
+                $('#sidebar').html('<div style="padding: 14px; color: #842029; background: #f8d7da; border: 1px solid #f5c2c7; border-radius: 6px; font-size: 0.9rem; line-height: 1.4;">' + msg + '</div>');
             });
         });
     }
