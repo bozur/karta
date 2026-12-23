@@ -489,7 +489,7 @@ const poolPromise = (async () => {
             await client.query(
                 `UPDATE teme
                  SET opis = $1
-                 WHERE id = 6 AND (opis IS NULL OR opis NOT LIKE '%Цртање граница је прилично заметно%')`,
+                 WHERE id = 6 AND (opis IS NULL OR opis NOT LIKE '%Сигурно су унете и многе грешке%')`,
                 [theme6Opis]
             );
             const legacyPodvrstaCheck = await client.query(`
