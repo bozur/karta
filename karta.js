@@ -952,6 +952,16 @@ $(document).ready(function () {
                     var metaText = (data.temaNaziv ? ('Тема: ' + data.temaNaziv + ' · ') : '') +
                         (data.brojStavki || features.length) + ' ставки · ' + clickHint;
                     showDeepLinkBanner(data.naslov || data.temaNaziv || 'Приказ са карте', metaText, slug, canPlayFilm);
+
+                    // If a shared set contains only 1 item (e.g. a single polygon), open its details automatically
+                    if (features.length === 1 && features[0].properties && features[0].properties.id !== undefined) {
+                        var onlyId = String(features[0].properties.id);
+                        setTimeout(function () {
+                            if (typeof showPointDetails === 'function') {
+                                showPointDetails(onlyId, cleanTema);
+                            }
+                        }, 200);
+                    }
                 })
                 .catch(function (err) {
                     console.warn('Could not open deep-linked set:', err);
@@ -1175,14 +1185,19 @@ $(document).ready(function () {
             return;
         }
 
-        // does this feature have a property named popupContent?
-        if (feature.properties && feature.properties.v) {
-            var popupLabel = feature.properties.v; // Default to raw value/index
-            // Try to resolve using dynamic cache
+        // Bind popup for ALL items (note: v === 0 is falsy in JS, so check !== undefined/null)
+        if (feature.properties && ((feature.properties.v !== undefined && feature.properties.v !== null && feature.properties.v !== '') || feature.properties.id !== undefined)) {
+            var popupLabel = (feature.properties.v !== undefined && feature.properties.v !== null && feature.properties.v !== '')
+                ? String(feature.properties.v)
+                : ('Ставка #' + feature.properties.id);
             if (typeof window.themeOptionsCache !== 'undefined' &&
                 window.themeOptionsCache[currentTabela] &&
-                window.themeOptionsCache[currentTabela][1]) {
-                popupLabel = window.themeOptionsCache[currentTabela][1][feature.properties.v] || feature.properties.v;
+                window.themeOptionsCache[currentTabela][1] &&
+                feature.properties.v !== undefined && feature.properties.v !== null && feature.properties.v !== '') {
+                var resolved = window.themeOptionsCache[currentTabela][1][feature.properties.v];
+                if (resolved !== undefined && resolved !== null && resolved !== '') {
+                    popupLabel = resolved;
+                }
             }
 
             popupHtml = '<a href="#" class="detalji" pointinfo="' + feature.properties.id + '"><i class="bi bi-book"></i></a> ' + popupLabel;
