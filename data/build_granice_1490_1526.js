@@ -124,7 +124,7 @@ const POLY_VENICE_DALMATIA_COAST = stitch([
 ]);
 const POLY_VENICE = multi(
     admin1ByRegions('ITA', ['Veneto', 'Friuli-Venezia Giulia']),
-    admin1ByNames('HRV', ['Istarska']),
+    admin1ByNames('HRV', ['Istarska', 'Zadarska']),
     POLY_VENICE_DALMATIA_COAST
 );
 const POLY_CRETE_VENICE = stitch([

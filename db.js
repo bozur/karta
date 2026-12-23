@@ -484,6 +484,14 @@ const poolPromise = (async () => {
         // Migrate Theme 6 ("границе") options if still using legacy color podvrsta and table_6 is empty
         const theme6Check = await client.query(`SELECT id FROM teme WHERE id = 6`);
         if (theme6Check.rows.length > 0) {
+            const theme6Opis =
+                'Цртање граница је прилично заметно и тренутно је предвиђено да корисници доставе путем е-поште или слику карте која би требала да се унесе или други одговарајући извор. Из тог разлога је тема тренутно закључана. Сигурно су унете и многе грешке, па молимо кориснике да нам укажу на њих са позивом на изворе како бисмо их исправили.';
+            await client.query(
+                `UPDATE teme
+                 SET opis = $1
+                 WHERE id = 6 AND (opis IS NULL OR opis NOT LIKE '%Цртање граница је прилично заметно%')`,
+                [theme6Opis]
+            );
             const legacyPodvrstaCheck = await client.query(`
                 SELECT 1 FROM teme_opcije
                 WHERE tema_id = 6 AND tip = 'podvrsta' AND vrednost = 'плава'

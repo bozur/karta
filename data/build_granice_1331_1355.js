@@ -95,10 +95,11 @@ function stitch(...arcs) {
 }
 
 const PERIODS = {
-    p1: ['1331-09-08 00:00', '1346-04-15 23:59'],
-    p2: ['1346-04-16 00:00', '1355-12-20 23:59']
+    p1: ['1331-09-08 00:00', '1342-12-31 23:59'],
+    p2: ['1343-01-01 00:00', '1346-04-15 23:59'],
+    p3: ['1346-04-16 00:00', '1355-12-20 23:59']
 };
-const ALL_P = ['p1', 'p2'];
+const ALL_P = ['p1', 'p2', 'p3'];
 
 // ============================================================
 // BALKANS (1331–1355) — 100% Natural Earth 10m Admin-1!
@@ -109,33 +110,50 @@ const SRB_VOJVODINA = [
 ];
 const SRB_CENTRAL_ALL = admin1Except('SRB', SRB_VOJVODINA);
 
-// Kingdom of Serbia (Stefan Dušan, 1331–1345) — including Travunija & Upper Podrinje
+// Drama & Kavala west of Mesta (Nestos) river — eastern frontier of Dušan's Empire
+const POLY_DRAMA_KAVALA_MESTA = stitch([
+    [23.50, 41.60], [24.72, 41.55], [24.80, 40.85], [24.20, 40.70], [23.50, 40.70], [23.50, 41.60]
+]);
+
+// Makarska Littoral (Krajina) & Imotski — part of Banate of Bosnia since 1326
+const POLY_MAKARSKA_IMOTSKI = stitch([
+    [16.70, 43.45], [17.20, 43.55], [17.65, 43.15], [17.55, 42.90], [16.70, 43.25], [16.70, 43.45]
+]);
+
+// P1 (1331–1342): Kingdom of Serbia (Stefan Dušan) — including Travunija, Upper Podrinje & Velbužd (Kyustendil, since 1330)
 const POLY_SRB_1331 = multi(
     SRB_CENTRAL_ALL,
     admin1All('KOS'),
     admin1All('MKD'),
     admin1All('MNE'),
     admin1ByNames('BIH', ['Trebinje', 'Foča', 'Bosnian Podrinje']),
+    admin1ByNames('BGR', ['Kyustendil']),
     admin1ByNames('ALB', ['Shkodër', 'Lezhë', 'Kukës', 'Dibër', 'Durrës', 'Tiranë', 'Elbasan'])
 );
 
-// Serbian Empire (Emperor Stefan Dušan, 1346–1355) — including Travunija & Upper Podrinje
-const POLY_SRB_1346 = multi(
-    SRB_CENTRAL_ALL,
-    admin1All('KOS'),
-    admin1All('MKD'),
-    admin1All('MNE'),
-    admin1ByNames('BIH', ['Trebinje', 'Foča', 'Bosnian Podrinje']),
+// P2 (1343–1346): Kingdom of Serbia on the eve of coronation — conquest of Macedonia, Serres (1345), Melnik, Mount Athos & Albania
+const POLY_SRB_1343 = multi(
+    POLY_SRB_1331,
     admin1All('ALB'),
-    admin1ByNames('GRC', ['Dytiki Makedonia', 'Kentriki Makedonia', 'Ayion Oros', 'Ipeiros', 'Thessalia', 'Stereá Elláda', 'Ionioi Nisoi']),
-    admin1ByNames('BGR', ['Blagoevgrad', 'Kyustendil'])
+    admin1ByNames('BGR', ['Blagoevgrad']),
+    admin1ByNames('GRC', ['Dytiki Makedonia', 'Kentriki Makedonia', 'Ayion Oros']),
+    POLY_DRAMA_KAVALA_MESTA
+);
+
+// P3 (1346–1355): Serbian Empire (Emperor Stefan Dušan) — adding Epirus, Thessaly, Aetolia & Acarnania
+const POLY_SRB_1346 = multi(
+    POLY_SRB_1343,
+    admin1ByNames('GRC', ['Ipeiros', 'Thessalia', 'Stereá Elláda', 'Dytiki Ellada', 'Ionioi Nisoi'])
 );
 
 // Inner subdivision ("у саставу"): Zetska oblast (1346–1355)
 const POLY_ZETA_SUB = multi(admin1All('MNE'), admin1ByNames('ALB', ['Shkodër', 'Lezhë']));
 
-// Banate of Bosnia (Stjepan II Kotromanić / Tvrtko I, 1331–1355) — without Travunija/Podrinje (in Serbia) and Bihać (in Hungary)
-const POLY_BOSNA = admin1Except('BIH', ['Trebinje', 'Foča', 'Bosnian Podrinje', 'Una-Sana']);
+// Banate of Bosnia (Stjepan II Kotromanić / Tvrtko I, 1331–1355) — including Makarska/Imotski, without Travunija/Podrinje (in Serbia) and Bihać (in Hungary)
+const POLY_BOSNA = multi(
+    admin1Except('BIH', ['Trebinje', 'Foča', 'Bosnian Podrinje', 'Una-Sana']),
+    POLY_MAKARSKA_IMOTSKI
+);
 
 // Second Bulgarian Empire (vassal of Serbia, Ivan Alexander, 1331–1355)
 const POLY_BULGARIA = multi(
@@ -143,13 +161,17 @@ const POLY_BULGARIA = multi(
     admin1ByNames('ROU', ['Constanta', 'Tulcea'])
 );
 
-// Roman Empire (Byzantium) P1 (1331–1345) & P2 (1346–1355)
+// Roman Empire (Byzantium) P1 (1331–1342), P2 (1343–1346) & P3 (1346–1355)
 const POLY_ROMAN_P1 = multi(
     admin1ByNames('TUR', ['Istanbul', 'Tekirdag', 'Edirne', 'Kirklareli']),
     admin1ByNames('GRC', ['Anatoliki Makedonia kai Thraki', 'Kentriki Makedonia', 'Dytiki Makedonia', 'Ayion Oros', 'Ipeiros', 'Thessalia', 'Peloponnisos', 'Voreio Aigaio', 'Notio Aigaio', 'Ionioi Nisoi']),
     admin1ByNames('ALB', ['Gjirokastër', 'Vlorë', 'Korçë', 'Berat', 'Fier'])
 );
 const POLY_ROMAN_P2 = multi(
+    admin1ByNames('TUR', ['Istanbul', 'Tekirdag', 'Edirne', 'Kirklareli']),
+    admin1ByNames('GRC', ['Anatoliki Makedonia kai Thraki', 'Ipeiros', 'Thessalia', 'Peloponnisos', 'Voreio Aigaio', 'Notio Aigaio', 'Ionioi Nisoi'])
+);
+const POLY_ROMAN_P3 = multi(
     admin1ByNames('TUR', ['Istanbul', 'Tekirdag', 'Edirne', 'Kirklareli']),
     admin1ByNames('GRC', ['Anatoliki Makedonia kai Thraki', 'Peloponnisos', 'Voreio Aigaio', 'Notio Aigaio'])
 );
@@ -290,15 +312,17 @@ const POLY_PORTUGAL = admin1Europe('PRT');
 // ============================================================
 const DEFINITIONS = [
     // --- SERBIA & VASSALS ---
-    { periods: ['p1'], opis: 'Краљевина Србија (Стефан Душан, 1331–1345)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1345); границе Natural Earth 10m', geom: POLY_SRB_1331 },
-    { periods: ['p2'], opis: 'Српско царство (Цар Стефан Душан, 1346–1355)', razred: 'царевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1346–1355); границе Natural Earth 10m', geom: POLY_SRB_1346 },
-    { periods: ['p2'], opis: 'Зетска област (у саставу Српског царства, 1346–1355)', razred: 'област', vrsta: 'Србска', podvrsta: 'у саставу', izvor: 'Историјски атлас Балкана (1346–1355); границе Natural Earth 10m', geom: POLY_ZETA_SUB },
+    { periods: ['p1'], opis: 'Краљевина Србија — са Велбуждом, Травунијом и Вардарском Македонијом (Стефан Душан, 1331–1342)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1342); границе Natural Earth 10m', geom: POLY_SRB_1331 },
+    { periods: ['p2'], opis: 'Краљевина Србија — освајање Македоније, Албаније, Сера, Драме и Свете Горе до Месте (Стефан Душан, 1343–1346)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1343–1346); границе Natural Earth 10m', geom: POLY_SRB_1343 },
+    { periods: ['p3'], opis: 'Српско царство — са Епиром, Тесалијом и Тракијом до Месте (Цар Стефан Душан, 1346–1355)', razred: 'царевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1346–1355); границе Natural Earth 10m', geom: POLY_SRB_1346 },
+    { periods: ['p3'], opis: 'Зетска област (у саставу Српског царства, 1346–1355)', razred: 'област', vrsta: 'Србска', podvrsta: 'у саставу', izvor: 'Историјски атлас Балкана (1346–1355); границе Natural Earth 10m', geom: POLY_ZETA_SUB },
     { periods: ALL_P, opis: 'Бановина Босна (Стефан II Котроманић / Твртко I — формално угарски вазал, фактички самостална, 1331–1355)', razred: 'бановина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1355); границе Natural Earth 10m', geom: POLY_BOSNA },
     { periods: ALL_P, opis: 'Друго бугарско царство (Јован Александар — вазал Србије, 1331–1355)', razred: 'царевина', vrsta: 'Србска', podvrsta: 'вазална', izvor: 'Историјски атлас Балкана (1331–1355); границе Natural Earth 10m', geom: POLY_BULGARIA },
 
     // --- ROMAN EMPIRE, SOUTHERN GREECE, VENICE ---
-    { periods: ['p1'], opis: 'Римско царство (Андроник III Палеолог, 1331–1345)', razred: 'царевина', vrsta: 'Римска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1345); границе Natural Earth 10m', geom: POLY_ROMAN_P1 },
-    { periods: ['p2'], opis: 'Римско царство (Јован VI Кантакузин / Јован V Палеолог, 1346–1355)', razred: 'царевина', vrsta: 'Римска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1346–1355); границе Natural Earth 10m', geom: POLY_ROMAN_P2 },
+    { periods: ['p1'], opis: 'Римско царство (Андроник III Палеолог, 1331–1342)', razred: 'царевина', vrsta: 'Римска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1342); границе Natural Earth 10m', geom: POLY_ROMAN_P1 },
+    { periods: ['p2'], opis: 'Римско царство — грађански рат (Јован V Палеолог / Јован VI Кантакузин, 1343–1346)', razred: 'царевина', vrsta: 'Римска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1343–1346); границе Natural Earth 10m', geom: POLY_ROMAN_P2 },
+    { periods: ['p3'], opis: 'Римско царство (Јован VI Кантакузин / Јован V Палеолог, 1346–1355)', razred: 'царевина', vrsta: 'Римска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1346–1355); границе Natural Earth 10m', geom: POLY_ROMAN_P3 },
     { periods: ALL_P, opis: 'Ахајска кнежевина и Атинско војводство (1331–1355)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1355); границе Natural Earth 10m', geom: POLY_SOUTHERN_GREECE },
     { periods: ALL_P, opis: 'Млетачка република — Венеција, Фурланија, Истра и Далмација (1331–1355)', razred: 'република', vrsta: 'Млетачка', podvrsta: 'самостална', izvor: 'Историјски атлас Средоземља (1331–1355); границе Natural Earth 10m', geom: POLY_VENICE },
     { periods: ALL_P, opis: 'Млетачка република — Крит / Кандија (1331–1355)', razred: 'република', vrsta: 'Млетачка', podvrsta: 'самостална', izvor: 'Историјски атлас Средоземља (1331–1355); границе Natural Earth 10m', geom: POLY_CRETE_VENICE },
@@ -306,12 +330,12 @@ const DEFINITIONS = [
     // --- HUNGARY, WALLACHIA, MOLDAVIAN MARCH ---
     { periods: ALL_P, opis: 'Краљевина Угарска (Карло I Роберт / Лајош I Велики, 1331–1355)', razred: 'краљевина', vrsta: 'Угарска', podvrsta: 'самостална', izvor: 'Историјски атлас Средње Европе (1331–1355); границе Natural Earth 10m', geom: POLY_HUNGARY },
     { periods: ALL_P, opis: 'Кнежевина Влашка (Басараб I / Никола Александар, 1331–1355)', razred: 'кнежевина', vrsta: 'Влашка / Молдавија', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1355); границе Natural Earth 10m', geom: POLY_WALLACHIA },
-    { periods: ['p2'], opis: 'Молдавска марка — војвода Драгош, вазал Угарске (1346–1355)', razred: 'кнежевина', vrsta: 'Угарска', podvrsta: 'вазална', izvor: 'Историјски атлас Источне Европе (1346–1355); границе Natural Earth 10m', geom: POLY_MOLDAVIA_1346 },
+    { periods: ['p3'], opis: 'Молдавска марка — војвода Драгош, вазал Угарске (1346–1355)', razred: 'кнежевина', vrsta: 'Угарска', podvrsta: 'вазална', izvor: 'Историјски атлас Источне Европе (1346–1355); границе Natural Earth 10m', geom: POLY_MOLDAVIA_1346 },
 
     // --- OTTOMAN STATE, ANATOLIAN BEYLIKS & TREBIZOND ---
-    { periods: ['p1'], opis: 'Османска држава — Орхан I, Битинија (1331–1345)', razred: 'кнежевина', vrsta: 'Турска', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1331–1345); границе Natural Earth 10m', geom: POLY_OTTOMAN_1331 },
-    { periods: ['p2'], opis: 'Османска држава — Орхан I, Караси, Галипоље и Анкара (1346–1355)', razred: 'кнежевина', vrsta: 'Турска', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1346–1355); границе Natural Earth 10m', geom: POLY_OTTOMAN_1346 },
-    { periods: ['p1'], opis: 'Беглук Караси — сјеверозападна Мала Азија (1331–1345)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1331–1345); границе Natural Earth 10m', geom: POLY_BEYLIK_KARASI_1331 },
+    { periods: ['p1', 'p2'], opis: 'Османска држава — Орхан I, Битинија (1331–1345)', razred: 'кнежевина', vrsta: 'Турска', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1331–1345); границе Natural Earth 10m', geom: POLY_OTTOMAN_1331 },
+    { periods: ['p3'], opis: 'Османска држава — Орхан I, Караси, Галипоље и Анкара (1346–1355)', razred: 'кнежевина', vrsta: 'Турска', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1346–1355); границе Natural Earth 10m', geom: POLY_OTTOMAN_1346 },
+    { periods: ['p1', 'p2'], opis: 'Беглук Караси — сјеверозападна Мала Азија (1331–1345)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1331–1345); границе Natural Earth 10m', geom: POLY_BEYLIK_KARASI_1331 },
     { periods: ALL_P, opis: 'Беглук Сарухан — Маниса (1331–1355)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1331–1355); границе Natural Earth 10m', geom: POLY_BEYLIK_SARUHAN },
     { periods: ALL_P, opis: 'Беглук Ајдин — Смирна и Ефес (1331–1355)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1331–1355); границе Natural Earth 10m', geom: POLY_BEYLIK_AYDIN },
     { periods: ALL_P, opis: 'Беглук Ментеше — југозападна Мала Азија (1331–1355)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Мале Азије (1331–1355); границе Natural Earth 10m', geom: POLY_BEYLIK_MENTESE },
@@ -336,8 +360,8 @@ const DEFINITIONS = [
     { periods: ALL_P, opis: 'Краљевина Пољска (Казимир III Велики, 1331–1355)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1331–1355); границе Natural Earth 10m', geom: POLY_POLAND },
     { periods: ALL_P, opis: 'Држава Тевтонског реда — Пруска (1331–1355)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Средње Европе (1331–1355); границе Natural Earth 10m', geom: POLY_TEUTONIC },
     { periods: ALL_P, opis: 'Велика кнежевина Литванија (Гедиминас / Алгирдас, 1331–1355)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1331–1355); границе Natural Earth 10m', geom: POLY_LITHUANIA },
-    { periods: ['p1'], opis: 'Златна Хорда (Узбек-кан / Џанибек, 1331–1345)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1331–1345); границе Natural Earth 10m', geom: POLY_GOLDEN_HORDE },
-    { periods: ['p2'], opis: 'Златна Хорда (Џанибек, 1346–1355)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1346–1355); границе Natural Earth 10m', geom: POLY_GOLDEN_HORDE },
+    { periods: ['p1', 'p2'], opis: 'Златна Хорда (Узбек-кан / Џанибек, 1331–1345)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1331–1345); границе Natural Earth 10m', geom: POLY_GOLDEN_HORDE },
+    { periods: ['p3'], opis: 'Златна Хорда (Џанибек, 1346–1355)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1346–1355); границе Natural Earth 10m', geom: POLY_GOLDEN_HORDE },
     { periods: ALL_P, opis: 'Велика кнежевина Владимирско-московска (Иван I Калита / Симеон Поносни, 1331–1355)', razred: 'кнежевина', vrsta: 'Руска', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1331–1355); границе Natural Earth 10m', geom: POLY_MUSCOVY },
     { periods: ALL_P, opis: 'Новгородска република (1331–1355)', razred: 'република', vrsta: 'Руска', podvrsta: 'самостална', izvor: 'Историјски атлас Источне Европе (1331–1355); границе Natural Earth 10m', geom: POLY_NOVGOROD },
     { periods: ALL_P, opis: 'Краљевина Данска (Валдемар IV, 1331–1355)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Северне Европе (1331–1355); границе Natural Earth 10m', geom: POLY_DENMARK },

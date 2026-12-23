@@ -156,14 +156,17 @@ const POLY_VUK_BRANKOVIC_P2 = multi(
 );
 const POLY_MAKEDONIJA_VAZALI_P2 = multi(
     admin1All('MKD'),
+    admin1ByNames('ALB', ['Dibër']),
     admin1ByNames('BGR', ['Blagoevgrad', 'Kyustendil'])
 );
 const POLY_EPIRUS_THESSALY_P2 = multi(
     admin1ByNames('GRC', ['Ipeiros', 'Thessalia', 'Ionioi Nisoi']),
     admin1ByNames('ALB', ['Gjirokastër', 'Vlorë', 'Korçë'])
 );
-const POLY_ALBANIA_TOPIA_P12 = admin1ByNames('ALB', ['Durrës', 'Tiranë', 'Elbasan', 'Fier', 'Berat', 'Dibër', 'Kukës']);
-const POLY_ZETA_BALSICI = multi(admin1All('MNE'), admin1ByNames('ALB', ['Shkodër', 'Lezhë']));
+// Principality of Albania (Karlo Topija, 1371–1389): strictly south of the Drin river (Durrës, Krujë, Tiranë, Elbasan)
+const POLY_ALBANIA_TOPIA_P12 = admin1ByNames('ALB', ['Durrës', 'Tiranë', 'Elbasan', 'Fier', 'Berat']);
+// Zeta of the Balšići (1371–1402): extends south to the Drin river (Skadar, Lješ, Pilot, Has/Kukës)
+const POLY_ZETA_BALSICI = multi(admin1All('MNE'), admin1ByNames('ALB', ['Shkodër', 'Lezhë', 'Kukës']));
 
 // P3 (1389–1402): Vassal Moravian Serbia
 const POLY_SRB_VASSAL_P3 = multi(SRB_CENTRAL_ALL, admin1All('KOS'));
@@ -190,13 +193,29 @@ const POLY_SKENDERBEG_P78 = admin1ByNames('ALB', [
     'Shkodër', 'Lezhë', 'Kukës', 'Dibër', 'Durrës', 'Tiranë', 'Elbasan'
 ]);
 
-const POLY_BOSNA_P1 = admin1Except('BIH', ['Trebinje', 'Foča', 'Bosnian Podrinje', 'Una-Sana']);
-const POLY_BOSNA_P26 = multi(
+// Makarska Littoral (Krajina) & Imotski — part of Bosnia/Herzegovina until 1482
+const POLY_MAKARSKA_IMOTSKI = stitch([
+    [16.70, 43.45], [17.20, 43.55], [17.65, 43.15], [17.55, 42.90], [16.70, 43.25], [16.70, 43.45]
+]);
+
+const POLY_BOSNA_P1 = multi(
+    admin1Except('BIH', ['Trebinje', 'Foča', 'Bosnian Podrinje', 'Una-Sana']),
+    POLY_MAKARSKA_IMOTSKI
+);
+const POLY_BOSNA_P2 = multi(
     admin1Except('BIH', ['Una-Sana']),
+    POLY_MAKARSKA_IMOTSKI,
     admin1ByNames('MNE', ['Herceg Novi', 'Nikšic', 'Plužine', 'Žabljak', 'Šavnik', 'Pljevlja'])
 );
+// P3 (1389–1402): Tvrtko I & Hrvoje Vukčić Hrvatinić — Bosnia rules Split, Trogir, Šibenik, Knin, Klis, Cetina & Makarska!
+const POLY_BOSNA_P3_DALMATIA = multi(
+    POLY_BOSNA_P2,
+    admin1ByNames('HRV', ['Splitsko-Dalmatinska', 'Šibensko-Kninska'])
+);
+const POLY_BOSNA_P46 = POLY_BOSNA_P2;
 const POLY_HERCEGOVINA_P78 = multi(
     admin1ByNames('BIH', ['Herzegovina-Neretva', 'Trebinje', 'Foča', 'West Herzegovina', 'West Bosnia']),
+    POLY_MAKARSKA_IMOTSKI,
     admin1ByNames('MNE', ['Herceg Novi', 'Nikšic', 'Plužine', 'Žabljak', 'Šavnik', 'Pljevlja'])
 );
 const POLY_BOSNA_P78 = admin1ByNames('BIH', [
@@ -242,7 +261,12 @@ const POLY_VENICE_ISTRIA_P13 = multi(
     admin1ByRegions('ITA', ['Veneto', 'Friuli-Venezia Giulia']),
     admin1ByNames('HRV', ['Istarska'])
 );
-const POLY_VENICE_DALMATIA_P48 = multi(POLY_VENICE_ISTRIA_P13, POLY_VENICE_DALMATIA_COAST);
+// From 1409–1420 onward: Venice holds Zadar + Ravni Kotari (Zadarska) and the Dalmatian coast (Šibenik, Trogir, Split, Omiš)
+const POLY_VENICE_DALMATIA_P48 = multi(
+    POLY_VENICE_ISTRIA_P13,
+    admin1ByNames('HRV', ['Zadarska']),
+    POLY_VENICE_DALMATIA_COAST
+);
 const POLY_CRETE_VENICE = admin1ByNames('GRC', ['Kriti']);
 
 // ============================================================
@@ -423,8 +447,10 @@ const DEFINITIONS = [
 
     // --- BOSNIA & HERZEGOVINA ---
     { periods: ['p1'], opis: 'Бановина Босна (Бан Твртко I Котроманић, 1355–1371)', razred: 'бановина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1355–1371); границе Natural Earth 10m', geom: POLY_BOSNA_P1 },
-    { periods: ['p2', 'p3', 'p4', 'p5', 'p6'], opis: 'Краљевина Босна (Краљ Стефан Твртко I и насљедници, 1371–1444)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1444); границе Natural Earth 10m', geom: POLY_BOSNA_P26 },
-    { periods: ['p7', 'p8'], opis: 'Војводство Светог Саве — Херцеговина (Херцег Стефан Вукчић Косача, 1448–1459)', razred: 'војводство', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1448–1459); границе Natural Earth 10m', geom: POLY_HERCEGOVINA_P78 },
+    { periods: ['p2'], opis: 'Краљевина Босна (Краљ Стефан Твртко I, 1371–1389)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1389); границе Natural Earth 10m', geom: POLY_BOSNA_P2 },
+    { periods: ['p3'], opis: 'Краљевина Босна — са Далмацијом: Сплит, Трогир, Шибеник, Книн, Клис и Цетина (Краљ Твртко I / Хрвоје Вукчић Хрватинић, 1389–1402)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1389–1402); границе Natural Earth 10m', geom: POLY_BOSNA_P3_DALMATIA },
+    { periods: ['p4', 'p5', 'p6'], opis: 'Краљевина Босна (Остоја / Твртко II — са Макарским приморјем и Имотским, 1402–1444)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1402–1444); границе Natural Earth 10m', geom: POLY_BOSNA_P46 },
+    { periods: ['p7', 'p8'], opis: 'Војводство Светог Саве — Херцеговина са Макарским приморјем и Имотским (Херцег Стефан Вукчић Косача, 1448–1459)', razred: 'војводство', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1448–1459); границе Natural Earth 10m', geom: POLY_HERCEGOVINA_P78 },
     { periods: ['p7', 'p8'], opis: 'Краљевина Босна (Краљ Стефан Томаш, 1444–1459)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1444–1459); границе Natural Earth 10m', geom: POLY_BOSNA_P78 },
 
     // --- BULGARIA, ROMAN EMPIRE, ATHENS, VENICE ---

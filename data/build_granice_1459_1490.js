@@ -112,16 +112,21 @@ const ALL_P = ['p1', 'p2', 'p3', 'p4', 'p5'];
 // ============================================================
 // SERBIAN LANDS (1459–1490) — 100% Real Natural Earth 10m Admin-1!
 // ============================================================
+const POLY_MAKARSKA_IMOTSKI = stitch([
+    [16.70, 43.45], [17.20, 43.55], [17.65, 43.15], [17.55, 42.90], [16.70, 43.25], [16.70, 43.45]
+]);
 const POLY_HERCEGOVINA_P1 = multi(
     admin1ByNames('BIH', ['Herzegovina-Neretva', 'Trebinje', 'Foča', 'West Herzegovina', 'West Bosnia']),
+    POLY_MAKARSKA_IMOTSKI,
     admin1ByNames('MNE', ['Herceg Novi', 'Nikšic', 'Plužine', 'Žabljak', 'Šavnik', 'Pljevlja'])
 );
 const POLY_HERCEGOVINA_P24 = multi(
     admin1ByNames('BIH', ['Herzegovina-Neretva', 'Trebinje', 'West Herzegovina']),
+    POLY_MAKARSKA_IMOTSKI,
     admin1ByNames('MNE', ['Herceg Novi'])
 );
 const POLY_BOSNA_P1 = admin1ByNames('BIH', [
-    'Una-Sana', 'Banja Luka', 'Doboj', 'Posavina', 'Brčko Distrikt',
+    'Banja Luka', 'Doboj', 'Posavina', 'Brčko Distrikt',
     'Bijeljina', 'Tuzla', 'Central Bosnia', 'Zenica-Doboj', 'Vlasenica',
     'Sarajevo', 'Sarajevo-romanija', 'Bosnian Podrinje'
 ]);
@@ -144,7 +149,7 @@ const POLY_VENICE_DALMATIA_COAST = stitch([
 ]);
 const POLY_VENICE = multi(
     admin1ByRegions('ITA', ['Veneto', 'Friuli-Venezia Giulia']),
-    admin1ByNames('HRV', ['Istarska']),
+    admin1ByNames('HRV', ['Istarska', 'Zadarska']),
     POLY_VENICE_DALMATIA_COAST
 );
 const POLY_VENICE_SHKODER_P3 = admin1ByNames('ALB', ['Shkodër', 'Lezhë', 'Durrës']);
@@ -162,6 +167,7 @@ const POLY_HUNGARY_P1 = multi(
     admin1All('HUN'),
     admin1All('SVK'),
     admin1Except('HRV', ['Istarska', 'Dubrovacko-Neretvanska']),
+    admin1ByNames('BIH', ['Una-Sana']),
     admin1ByNames('ROU', [
         'Alba', 'Bistrita-Nasaud', 'Brasov', 'Cluj', 'Covasna', 'Harghita',
         'Hunedoara', 'Mures', 'Salaj', 'Sibiu', 'Maramures', 'Satu Mare', 'Bihor', 'Arad',

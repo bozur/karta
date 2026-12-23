@@ -565,12 +565,30 @@
         byVrsta.forEach(({ color, items, sovereignItems, vassalItems }) => {
             if (items.length === 0) return;
 
-            // When 2+ independent ("самостална") states share the same vrsta (e.g. Serbian Despotate,
-            // Kingdom of Bosnia, Herzegovina, Duchy of Đurađ Kastriot; or Wallachia & Moldavia; or Moscow & Novgorod),
-            // draw each sovereign state's own solid border so borders BETWEEN independent states remain clearly visible!
+            // When 2+ independent ("самостална") states share the same vrsta (e.g. Serbian Empire & Banate of Bosnia
+            // in 1331–1355, or Serbian Despotate / Kingdom of Bosnia / Herzegovina / Skanderbeg in 1444–1459),
+            // draw each sovereign state's own solid outer border — merged with any touching vassals of the same vrsta
+            // so the shared border between a suzerain and its vassal (e.g. Serbia–Bulgaria) stays purely dashed!
             if (sovereignItems.length >= 2) {
+                const usedVassals = new Set();
                 sovereignItems.forEach((feat) => {
-                    L.geoJSON(feat, {
+                    let mergedSov = feat;
+                    vassalItems.forEach((vFeat, vIdx) => {
+                        if (usedVassals.has(vIdx)) return;
+                        try {
+                            const touches = typeof global.turf.booleanIntersects === 'function'
+                                ? global.turf.booleanIntersects(mergedSov, vFeat)
+                                : false;
+                            if (touches) {
+                                const u = global.turf.union(mergedSov, vFeat);
+                                if (u && u.geometry) {
+                                    mergedSov = u;
+                                    usedVassals.add(vIdx);
+                                }
+                            }
+                        } catch (e) { }
+                    });
+                    L.geoJSON(mergedSov, {
                         interactive: false,
                         style: {
                             color: color,
@@ -581,7 +599,21 @@
                         }
                     }).addTo(group);
                 });
-                if (vassalItems.length === 0) return;
+                // Draw any remaining vassal that did not touch a sovereign polity
+                vassalItems.forEach((vFeat, vIdx) => {
+                    if (usedVassals.has(vIdx)) return;
+                    L.geoJSON(vFeat, {
+                        interactive: false,
+                        style: {
+                            color: color,
+                            weight: 2.6,
+                            opacity: 0.95,
+                            fill: false,
+                            dashArray: null
+                        }
+                    }).addTo(group);
+                });
+                return;
             }
 
             let merged = items[0];
