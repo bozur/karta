@@ -9257,7 +9257,7 @@ function buildNalazEmailHtml(nalaz, userId, baseUrl = 'https://www.xn--80aa2azak
 <p style="margin: 0 0 12px 0; font-size: 16px; font-weight: 600; color: #14181f;">${safeTitle}</p>
 <p style="margin: 0 0 14px 0;">${safeBody}</p>
 <p style="margin: 0 0 14px 0;"><a href="${escapeHtmlAttr(trackedUrl)}" style="color: #b86e00; font-weight: 600;">Погледај на карти &rarr;</a></p>
-<p style="margin: 0 0 14px 0; font-size: 13px; color: #444;">Ако знаш за слично мјесто или причу која би била занимљива, предложи нам одговором на ову поруку како бисмо је додали на листу за остале кориснике.</p>
+<p style="margin: 0 0 14px 0;">Ако знаш за слично мјесто или причу која би била занимљива, предложи нам одговором на ову поруку како бисмо је додали на листу за остале кориснике.</p>
 <p style="margin: 0 0 16px 0; font-size: 13px; color: #555;">
 Подијели пријатељима:
 <a href="${escapeHtmlAttr(viberShareUrl)}" style="color: #555; text-decoration: underline;">Viber</a> ·
