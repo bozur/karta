@@ -9423,7 +9423,7 @@ app.get('/api/urednik/posebni-nalazi', async (req, res) => {
                        (SELECT COUNT(*)::int FROM posebni_nalazi_isporuke pni WHERE pni.nalaz_id = pn.id) AS isporuceno
                 FROM posebni_nalazi pn
                 LEFT JOIN korisnik k ON pn.predlozio_id = k.id
-                ORDER BY CASE WHEN pn.status = 'pending' THEN 0 ELSE 1 END, pn.redosled ASC, pn.id ASC
+                ORDER BY CASE WHEN pn.status = 'pending' THEN 0 ELSE 1 END, pn.redosled DESC, pn.id DESC
             `)
             : await pool.request()
                 .input('uid', sql.Int, perms.userId)
@@ -9434,7 +9434,7 @@ app.get('/api/urednik/posebni-nalazi', async (req, res) => {
                     FROM posebni_nalazi pn
                     LEFT JOIN korisnik k ON pn.predlozio_id = k.id
                     WHERE pn.predlozio_id = @uid OR pn.status = 'approved'
-                    ORDER BY CASE WHEN pn.status = 'pending' THEN 0 ELSE 1 END, pn.redosled ASC, pn.id ASC
+                    ORDER BY CASE WHEN pn.status = 'pending' THEN 0 ELSE 1 END, pn.redosled DESC, pn.id DESC
                 `);
         const rowsRaw = result.recordset || [];
         // Annotate each finding with link permanence status for /s/... links
