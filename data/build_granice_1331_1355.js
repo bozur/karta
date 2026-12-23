@@ -106,21 +106,50 @@ const ALL_P = ['p1', 'p2', 'p3'];
 // ============================================================
 const SRB_VOJVODINA = [
     'Severno-Backi', 'Zapadno-Backi', 'Južno-Backi',
-    'Severno-Banatski', 'Srednje-Banatski', 'Južno-Banatski', 'Sremski'
+    'Severno-Banatski', 'Srednje-Banatski', 'Južno-Banatski'
 ];
 const SRB_CENTRAL_ALL = admin1Except('SRB', SRB_VOJVODINA);
 
-// Drama & Kavala west of Mesta (Nestos) river — eastern frontier of Dušan's Empire
+// Circle 2 (Droysen 1886): Eastern frontier of Dušan's Empire in Rhodopes/Thrace (Drama, Kavala, Xanthi, Tschernomen)
 const POLY_DRAMA_KAVALA_MESTA = stitch([
-    [23.50, 41.60], [24.72, 41.55], [24.80, 40.85], [24.20, 40.70], [23.50, 40.70], [23.50, 41.60]
+    [23.50, 41.80], [24.75, 42.02], [25.60, 41.95], [26.18, 41.72],
+    [25.65, 41.35], [25.18, 40.92], [24.20, 40.70], [23.50, 40.70], [23.50, 41.80]
 ]);
+
+// Circle 3 (Droysen 1886): Tiny Roman (Byzantine) coastal pocket at Thessaloniki ONLY (Chalkidiki peninsulas stay Serbian!)
+const POLY_ROMAN_THESSALONIKI = stitch([
+    [22.82, 40.68], [23.16, 40.66], [23.18, 40.48], [22.92, 40.46], [22.82, 40.58], [22.82, 40.68]
+]);
+
+// Circle 4 (Droysen 1886): Duchy of Athens (Attica, Boeotia, Phocis) & Principality of Achaea (northern Peloponnese incl. Patras)
+// Ensures Dušan's Empire stays strictly NORTH of the Gulf of Corinth (Aetolia-Acarnania & Thessaly only!)
+const POLY_ATHENS_ACHAEA_CLIP = multi(
+    // Duchy of Athens (Attica + Boeotia + Phocis + Euboea)
+    stitch([
+        [22.15, 38.38], [22.95, 38.92], [24.65, 39.05], [24.65, 37.60],
+        [23.20, 37.60], [22.90, 38.05], [22.15, 38.38]
+    ]),
+    // Principality of Achaea (northern & western Peloponnese incl. Patras, south of Gulf of Corinth)
+    stitch([
+        [21.00, 38.34], [22.15, 38.38], [22.90, 38.05], [23.20, 37.55],
+        [22.40, 37.55], [21.95, 37.10], [21.30, 36.70], [21.00, 37.50], [21.00, 38.34]
+    ])
+);
 
 // Makarska Littoral (Krajina) & Imotski — part of Banate of Bosnia since 1326
 const POLY_MAKARSKA_IMOTSKI = stitch([
     [16.70, 43.45], [17.20, 43.55], [17.65, 43.15], [17.55, 42.90], [16.70, 43.25], [16.70, 43.45]
 ]);
 
-// P1 (1331–1342): Kingdom of Serbia (Stefan Dušan) — including Travunija, Upper Podrinje & Velbužd (Kyustendil, since 1330)
+// Circle 1 (Droysen 1886): Western Bosnia frontier — smooth medieval arc from coast east of Split north to the Sava (NOT the 1945 BiH border!)
+// Eastern & southern edges extend generously past Serbia/Travunija and the Adriatic coast so ST_Difference clips them cleanly with 0 slivers!
+const POLY_BOSNA_DROYSEN_WEST = stitch([
+    [16.55, 43.25], [16.45, 43.85], [16.28, 44.35], [16.32, 44.78],
+    [16.68, 45.12], [17.25, 45.22], [18.50, 45.10], [19.85, 44.95],
+    [19.85, 43.40], [18.80, 42.35], [17.20, 42.75], [16.55, 43.25]
+]);
+
+// P1 (1331–1342): Kingdom of Serbia (Stefan Dušan) — including Srem, Travunija, Upper Podrinje & Velbužd (Kyustendil, since 1330)
 const POLY_SRB_1331 = multi(
     SRB_CENTRAL_ALL,
     admin1All('KOS'),
@@ -131,29 +160,30 @@ const POLY_SRB_1331 = multi(
     admin1ByNames('ALB', ['Shkodër', 'Lezhë', 'Kukës', 'Dibër', 'Durrës', 'Tiranë', 'Elbasan'])
 );
 
-// P2 (1343–1346): Kingdom of Serbia on the eve of coronation — conquest of Macedonia, Serres (1345), Melnik, Mount Athos & Albania
+// P2 (1343–1346): Kingdom of Serbia on the eve of coronation — conquest of Macedonia, Serres (1345), Melnik, Sofia, Mount Athos & Albania
 const POLY_SRB_1343 = multi(
     POLY_SRB_1331,
     admin1All('ALB'),
-    admin1ByNames('BGR', ['Blagoevgrad']),
+    admin1ByNames('BGR', ['Blagoevgrad', 'Pernik', 'Grad Sofiya', 'Sofia']),
     admin1ByNames('GRC', ['Dytiki Makedonia', 'Kentriki Makedonia', 'Ayion Oros']),
     POLY_DRAMA_KAVALA_MESTA
 );
 
-// P3 (1346–1355): Serbian Empire (Emperor Stefan Dušan) — adding Epirus, Thessaly, Aetolia & Acarnania
+// P3 (1346–1355): Serbian Empire (Emperor Stefan Dušan) — adding Epirus, Thessaly, Aetolia, Acarnania & Rhodopes to Tschernomen/Xanthi (Droysen 1886)
 const POLY_SRB_1346 = multi(
     POLY_SRB_1343,
+    admin1ByNames('BGR', ['Smolyan', 'Kardzhali']),
     admin1ByNames('GRC', ['Ipeiros', 'Thessalia', 'Stereá Elláda', 'Dytiki Ellada', 'Ionioi Nisoi'])
 );
 
-// Inner subdivision ("у саставу"): Zetska oblast (1346–1355)
-const POLY_ZETA_SUB = multi(admin1All('MNE'), admin1ByNames('ALB', ['Shkodër', 'Lezhë']));
-
-// Banate of Bosnia (Stjepan II Kotromanić / Tvrtko I, 1331–1355) — including Makarska/Imotski, without Travunija/Podrinje (in Serbia) and Bihać (in Hungary)
-const POLY_BOSNA = multi(
-    admin1Except('BIH', ['Trebinje', 'Foča', 'Bosnian Podrinje', 'Una-Sana']),
-    POLY_MAKARSKA_IMOTSKI
+// Inner subdivision ("у саставу"): Historical Zetska oblast (1346–1355) — southern MNE + Skadar/Lješ (NOT 1945 Montenegro!)
+const POLY_ZETA_SUB = multi(
+    admin1ByNames('MNE', ['Podgorica', 'Danilovgrad', 'Cetinje', 'Budva', 'Bar', 'Ulcinj', 'Kotor', 'Tivat', 'Plav', 'Andrijevica']),
+    admin1ByNames('ALB', ['Shkodër', 'Lezhë'])
 );
+
+// Circle 1 (Droysen 1886): Banate of Bosnia (Stjepan II Kotromanić / Tvrtko I, 1331–1355) — smooth medieval western border per Droysen (not 1945 BiH!)
+const POLY_BOSNA = POLY_BOSNA_DROYSEN_WEST;
 
 // Second Bulgarian Empire (vassal of Serbia, Ivan Alexander, 1331–1355)
 const POLY_BULGARIA = multi(
@@ -198,7 +228,7 @@ const POLY_HUNGARY = multi(
     admin1All('HUN'),
     admin1All('SVK'),
     admin1Except('HRV', ['Istarska']),
-    admin1ByNames('BIH', ['Una-Sana']),
+    admin1All('BIH'),
     admin1ByNames('ROU', [
         'Alba', 'Bistrita-Nasaud', 'Brasov', 'Cluj', 'Covasna', 'Harghita',
         'Hunedoara', 'Mures', 'Salaj', 'Sibiu', 'Maramures', 'Satu Mare', 'Bihor', 'Arad',
@@ -312,11 +342,13 @@ const POLY_PORTUGAL = admin1Europe('PRT');
 // ============================================================
 const DEFINITIONS = [
     // --- SERBIA & VASSALS ---
-    { periods: ['p1'], opis: 'Краљевина Србија — са Велбуждом, Травунијом и Вардарском Македонијом (Стефан Душан, 1331–1342)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1342); границе Natural Earth 10m', geom: POLY_SRB_1331 },
+    { periods: ['p2', 'p3'], opis: 'Римско царство — Солун (енклава под цариградском влашћу, 1343–1355)', razred: 'област', vrsta: 'Римска', podvrsta: 'самостална', izvor: 'Balkans in 1350 according to Gustav Droysen from 19th century.jpg (Allgemeiner Historischer Handatlas, 1886); границе Natural Earth 10m', geom: POLY_ROMAN_THESSALONIKI },
+    { periods: ['p3'], opis: 'Ахајска кнежевина и Атинско војводство — Пелопонез, Атика, Беотија и Еубеја (1346–1355)', razred: 'војводство', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Balkans in 1350 according to Gustav Droysen from 19th century.jpg (Allgemeiner Historischer Handatlas, 1886); границе Natural Earth 10m', geom: POLY_ATHENS_ACHAEA_CLIP },
+    { periods: ['p1'], opis: 'Краљевина Србија — са Сремом, Велбуждом, Травунијом и Вардарском Македонијом (Стефан Душан, 1331–1342)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1342); границе Natural Earth 10m', geom: POLY_SRB_1331 },
     { periods: ['p2'], opis: 'Краљевина Србија — освајање Македоније, Албаније, Сера, Драме и Свете Горе до Месте (Стефан Душан, 1343–1346)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1343–1346); границе Natural Earth 10m', geom: POLY_SRB_1343 },
-    { periods: ['p3'], opis: 'Српско царство — са Епиром, Тесалијом и Тракијом до Месте (Цар Стефан Душан, 1346–1355)', razred: 'царевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1346–1355); границе Natural Earth 10m', geom: POLY_SRB_1346 },
+    { periods: ['p3'], opis: 'Српско царство — са Сремом, Епиром, Тесалијом и Тракијом до Месте (Цар Стефан Душан, 1346–1355)', razred: 'царевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Balkans in 1350 according to Gustav Droysen from 19th century.jpg (Allgemeiner Historischer Handatlas, 1886); границе Natural Earth 10m', geom: POLY_SRB_1346 },
     { periods: ['p3'], opis: 'Зетска област (у саставу Српског царства, 1346–1355)', razred: 'област', vrsta: 'Србска', podvrsta: 'у саставу', izvor: 'Историјски атлас Балкана (1346–1355); границе Natural Earth 10m', geom: POLY_ZETA_SUB },
-    { periods: ALL_P, opis: 'Бановина Босна (Стефан II Котроманић / Твртко I — формално угарски вазал, фактички самостална, 1331–1355)', razred: 'бановина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1355); границе Natural Earth 10m', geom: POLY_BOSNA },
+    { periods: ALL_P, opis: 'Бановина Босна (Стефан II Котроманић / Твртко I, 1331–1355)', razred: 'бановина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1355); границе Natural Earth 10m', geom: POLY_BOSNA },
     { periods: ALL_P, opis: 'Друго бугарско царство (Јован Александар — вазал Србије, 1331–1355)', razred: 'царевина', vrsta: 'Србска', podvrsta: 'вазална', izvor: 'Историјски атлас Балкана (1331–1355); границе Natural Earth 10m', geom: POLY_BULGARIA },
 
     // --- ROMAN EMPIRE, SOUTHERN GREECE, VENICE ---

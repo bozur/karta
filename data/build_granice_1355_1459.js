@@ -151,8 +151,9 @@ const POLY_MORAVSKA_SRB_P2 = admin1ByNames('SRB', [
     'Toplicki', 'Jablanicki', 'Pirotski', 'Zajecarski', 'Borski'
 ]);
 const POLY_VUK_BRANKOVIC_P2 = multi(
-    admin1All('KOS'),
-    admin1ByNames('SRB', ['Raški', 'Pcinjski'])
+    admin1Except('KOS', ['Peć', 'Dečani', 'Đakovica', 'Prizren', 'Dragaš']),
+    admin1ByNames('SRB', ['Raški', 'Pcinjski']),
+    admin1ByNames('MNE', ['Mojkovac', 'Kolašin', 'Bijelo Polje', 'Berane', 'Rožaje'])
 );
 const POLY_MAKEDONIJA_VAZALI_P2 = multi(
     admin1All('MKD'),
@@ -165,22 +166,37 @@ const POLY_EPIRUS_THESSALY_P2 = multi(
 );
 // Principality of Albania (Karlo Topija, 1371–1389): strictly south of the Drin river (Durrës, Krujë, Tiranë, Elbasan)
 const POLY_ALBANIA_TOPIA_P12 = admin1ByNames('ALB', ['Durrës', 'Tiranë', 'Elbasan', 'Fier', 'Berat']);
-// Zeta of the Balšići (1371–1402): extends south to the Drin river (Skadar, Lješ, Pilot, Has/Kukës)
-const POLY_ZETA_BALSICI = multi(admin1All('MNE'), admin1ByNames('ALB', ['Shkodër', 'Lezhë', 'Kukës']));
+// Zeta of the Balšići P2 (Stracimir & Đurađ I Balšić, 1371–1389): historical Zeta + Skadar/Lješ/Drim + Metohija (Peć, Dečani, Prizren)
+// Excludes Onogošt/Nikšić (Bosnia) and Brskovo/Polimlje (Serbia)!
+const POLY_ZETA_BALSICI_P2 = multi(
+    admin1ByNames('MNE', ['Podgorica', 'Danilovgrad', 'Cetinje', 'Budva', 'Bar', 'Ulcinj', 'Plav', 'Andrijevica']),
+    admin1ByNames('ALB', ['Shkodër', 'Lezhë', 'Kukës']),
+    admin1ByNames('KOS', ['Peć', 'Dečani', 'Đakovica', 'Prizren', 'Dragaš'])
+);
+// Zeta of the Balšići P3 (Đurađ II Balšić, 1389–1402): historical Zeta + Skadar/Lješ/Drim (without Metohija)
+const POLY_ZETA_BALSICI_P3 = multi(
+    admin1ByNames('MNE', ['Podgorica', 'Danilovgrad', 'Cetinje', 'Budva', 'Bar', 'Ulcinj', 'Plav', 'Andrijevica']),
+    admin1ByNames('ALB', ['Shkodër', 'Lezhë', 'Kukës'])
+);
 
-// P3 (1389–1402): Vassal Moravian Serbia
-const POLY_SRB_VASSAL_P3 = multi(SRB_CENTRAL_ALL, admin1All('KOS'));
+// P3 (1389–1402): Vassal Moravian Serbia (including Brskovo / Polimlje)
+const POLY_SRB_VASSAL_P3 = multi(
+    SRB_CENTRAL_ALL,
+    admin1All('KOS'),
+    admin1ByNames('MNE', ['Mojkovac', 'Kolašin', 'Bijelo Polje', 'Berane', 'Rožaje'])
+);
 
 // P4–P8 (1402–1459): Serbian Despotate, Upper Zeta, Skanderbeg, Bosnia & Herzegovina
 const POLY_DESPOTOVINA_STEFAN_P4 = multi(SRB_CENTRAL_ALL, admin1All('KOS'), admin1All('MNE'));
 const POLY_DESPOTOVINA_DJURADJ_P5 = multi(
     admin1Except('SRB', [...SRB_VOJVODINA, 'Macvanski', 'Grad Beograd']),
     admin1All('KOS'),
-    admin1ByNames('MNE', ['Cetinje', 'Podgorica', 'Danilovgrad', 'Budva', 'Bar', 'Kotor', 'Tivat', 'Ulcinj'])
+    admin1ByNames('MNE', ['Cetinje', 'Podgorica', 'Danilovgrad', 'Budva', 'Bar', 'Kotor', 'Tivat', 'Ulcinj', 'Mojkovac', 'Kolašin', 'Bijelo Polje', 'Berane', 'Rožaje', 'Plav', 'Andrijevica'])
 );
 const POLY_DESPOTOVINA_DJURADJ_P7 = multi(
     admin1Except('SRB', [...SRB_VOJVODINA, 'Macvanski', 'Grad Beograd', 'Nišavski', 'Pirotski', 'Jablanicki', 'Pcinjski']),
-    admin1All('KOS')
+    admin1All('KOS'),
+    admin1ByNames('MNE', ['Mojkovac', 'Kolašin', 'Bijelo Polje', 'Berane', 'Rožaje', 'Plav', 'Andrijevica'])
 );
 const POLY_DESPOTOVINA_P8 = admin1ByNames('SRB', [
     'Podunavski', 'Branicevski', 'Pomoravski', 'Šumadijski', 'Kolubarski',
@@ -205,7 +221,7 @@ const POLY_BOSNA_P1 = multi(
 const POLY_BOSNA_P2 = multi(
     admin1Except('BIH', ['Una-Sana']),
     POLY_MAKARSKA_IMOTSKI,
-    admin1ByNames('MNE', ['Herceg Novi', 'Nikšic', 'Plužine', 'Žabljak', 'Šavnik', 'Pljevlja'])
+    admin1ByNames('MNE', ['Herceg Novi', 'Kotor', 'Tivat', 'Nikšic', 'Plužine', 'Žabljak', 'Šavnik', 'Pljevlja'])
 );
 // P3 (1389–1402): Tvrtko I & Hrvoje Vukčić Hrvatinić — Bosnia rules Split, Trogir, Šibenik, Knin, Klis, Cetina & Makarska!
 const POLY_BOSNA_P3_DALMATIA = multi(
@@ -436,7 +452,8 @@ const DEFINITIONS = [
     { periods: ['p2'], opis: 'Краљевина Прилеп (Краљ Марко) и Земља браће Драгаша (турски вазали, 1371–1389)', razred: 'краљевина', vrsta: 'Турска', podvrsta: 'вазална', izvor: 'Историјски атлас Балкана (1371–1389); границе Natural Earth 10m', geom: POLY_MAKEDONIJA_VAZALI_P2 },
     { periods: ['p2'], opis: 'Деспотовина Епир и Тесалија (Тома Прељубовић / Јован Урош Немањић, 1371–1389)', razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1389); границе Natural Earth 10m', geom: POLY_EPIRUS_THESSALY_P2 },
     { periods: ['p2'], opis: 'Кнежевина Албанија — Карло Топија (1371–1389)', razred: 'кнежевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1389); границе Natural Earth 10m', geom: POLY_ALBANIA_TOPIA_P12 },
-    { periods: ['p2', 'p3'], opis: 'Зета Балшића (1371–1402)', razred: 'кнежевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1402); границе Natural Earth 10m', geom: POLY_ZETA_BALSICI },
+    { periods: ['p2'], opis: 'Зета Балшића — Подгорица, Бар, Улцињ, Скадар, Љеш, Плав, Пећ и Призрен (Страцимир и Ђурађ I Балшић, 1371–1389)', razred: 'кнежевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1371–1389); границе Natural Earth 10m', geom: POLY_ZETA_BALSICI_P2 },
+    { periods: ['p3'], opis: 'Зета Балшића — Подгорица, Бар, Улцињ, Скадар и Љеш (Ђурађ II Балшић, 1389–1402)', razred: 'кнежевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1389–1402); границе Natural Earth 10m', geom: POLY_ZETA_BALSICI_P3 },
     { periods: ['p3'], opis: 'Моравска Србија — Кнегиња Милица и кнез Стефан Лазаревић (турски вазал, 1389–1402)', razred: 'кнежевина', vrsta: 'Турска', podvrsta: 'вазална', izvor: 'Историјски атлас Балкана (1389–1402); границе Natural Earth 10m', geom: POLY_SRB_VASSAL_P3 },
     { periods: ['p4'], opis: 'Српска деспотовина (Деспот Стефан Лазаревић — Београд, Мачва и Зета, 1402–1427)', razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1402–1427); границе Natural Earth 10m', geom: POLY_DESPOTOVINA_STEFAN_P4 },
     { periods: ['p5'], opis: 'Српска деспотовина (Деспот Ђурађ Бранковић — Смедерево, 1427–1439)', razred: 'деспотовина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1427–1439); границе Natural Earth 10m', geom: POLY_DESPOTOVINA_DJURADJ_P5 },
