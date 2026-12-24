@@ -1,0 +1,979 @@
+<style>
+    .podrska-header {
+        cursor: pointer;
+        user-select: none;
+        text-align: left;
+    }
+
+    .podrska-header:hover {
+        color: #d98a00;
+    }
+
+    .podrska-placanje-kartica {
+        background: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-radius: 6px;
+        padding: 0 12px 12px 12px;
+        margin: 12px 0;
+        text-align: left;
+        overflow: hidden;
+    }
+
+    .podrska-tabovi {
+        display: flex;
+        margin: 0 -12px 12px -12px;
+        border-bottom: 1px solid #dee2e6;
+        background: #eef0f2;
+    }
+
+    .podrska-tab-btn {
+        flex: 1;
+        border: none;
+        background: transparent;
+        padding: 8px 6px;
+        font-size: 0.82rem;
+        font-weight: 600;
+        color: #555;
+        cursor: pointer;
+        text-align: center;
+        border-bottom: 2px solid transparent;
+        transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    .podrska-tab-btn:first-child {
+        border-right: 1px solid #dee2e6;
+    }
+
+    .podrska-tab-btn:hover {
+        color: #000;
+        background: rgba(255, 255, 255, 0.5);
+    }
+
+    .podrska-tab-btn.aktivan {
+        background: #f8f9fa;
+        color: #000;
+        border-bottom-color: #f5a615;
+    }
+
+    .podrska-paypal-blok {
+        text-align: center;
+        padding-bottom: 10px;
+        margin-bottom: 10px;
+        border-bottom: 1px solid #dee2e6;
+    }
+
+    .podrska-mreze-kartica {
+        background: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-radius: 6px;
+        padding: 12px;
+        margin: 10px 0 12px 0;
+        text-align: left;
+    }
+
+    .podrska-mreze-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-top: 8px;
+    }
+
+    .podrska-mreze-btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 8px 6px;
+        background: #ffffff;
+        border: 1px solid #ced4da;
+        border-radius: 5px;
+        cursor: pointer;
+        text-align: center;
+        transition: border-color 0.15s, background-color 0.15s;
+        color: #222;
+        font-size: 0.8rem;
+        line-height: 1.3;
+    }
+
+    .podrska-mreze-btn:hover {
+        border-color: #f5a615;
+        background: #fff9ee;
+    }
+
+    .podrska-mreze-btn:disabled {
+        opacity: 0.6;
+        cursor: wait;
+    }
+
+    .podrska-mreze-btn i {
+        font-size: 1.15rem;
+        margin-bottom: 3px;
+        color: #d98a00;
+    }
+
+    .podrska-mreze-btn small {
+        font-size: 0.7rem;
+        color: #666;
+        margin-top: 2px;
+    }
+
+    .podrska-deljenje-red {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid #dee2e6;
+        align-items: center;
+    }
+
+    .podrska-deljenje-btn {
+        font-size: 0.78rem;
+        padding: 4px 9px;
+        border-radius: 4px;
+        border: 1px solid #ced4da;
+        background: #fff;
+        color: #222;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .podrska-deljenje-btn:hover {
+        border-color: #f5a615;
+        background: #fff9ee;
+        color: #000;
+        text-decoration: none;
+    }
+
+    .podrska-qr-okvir {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        text-align: left;
+    }
+
+    .podrska-qr-levo {
+        display: flex;
+        flex-direction: column;
+        flex: 1 1 0;
+        min-width: 0;
+        gap: 7px;
+    }
+
+    .podrska-qr-desno {
+        flex: 0 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .podrska-qr-slika {
+        position: relative;
+        background: #ffffff;
+        padding: 6px;
+        border: 1px solid #dee2e6;
+        border-radius: 6px;
+        display: inline-block;
+        margin: 0;
+        overflow: hidden;
+    }
+
+    .podrska-qr-slika img {
+        display: block;
+        width: 150px;
+        height: 150px;
+        image-rendering: pixelated;
+        transition: filter 0.2s ease, opacity 0.2s ease;
+    }
+
+    .podrska-qr-slika.zamucen img {
+        filter: blur(6px);
+        opacity: 0.32;
+        pointer-events: none;
+    }
+
+    .podrska-qr-poruka {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+        text-align: center;
+        font-size: 0.76rem;
+        font-weight: 600;
+        color: #333;
+        background: rgba(255, 255, 255, 0.45);
+        cursor: pointer;
+    }
+
+    .podrska-iznos-brzi {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+        width: 100%;
+    }
+
+    .podrska-iznos-cip {
+        font-size: 0.76rem;
+        padding: 3px 6px;
+        border: 1px solid #ced4da;
+        border-radius: 12px;
+        background: #ffffff;
+        color: #333;
+        cursor: pointer;
+        text-align: center;
+        transition: border-color 0.15s, background-color 0.15s;
+    }
+
+    .podrska-iznos-cip:hover,
+    .podrska-iznos-cip.aktivan {
+        border-color: #f5a615;
+        background: #fff4dd;
+        color: #000;
+        font-weight: 600;
+    }
+
+    .podrska-iznos-red {
+        width: 100%;
+    }
+
+    .podrska-iznos-red input {
+        width: 100%;
+        font-size: 0.83rem;
+        padding: 4px 8px;
+        height: auto;
+    }
+
+    @media (max-width: 360px) {
+        .podrska-qr-okvir {
+            flex-direction: column;
+            align-items: stretch;
+        }
+    }
+
+    .podrska-podaci-red {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 4px 0;
+        border-bottom: 1px solid #ececec;
+        gap: 8px;
+        text-align: left;
+    }
+
+    .podrska-podaci-red:last-of-type {
+        border-bottom: none;
+    }
+
+    .podrska-podaci-oznaka {
+        color: #555;
+        font-size: 0.82rem;
+        white-space: nowrap;
+    }
+
+    .podrska-podaci-vrednost {
+        font-weight: 600;
+        font-size: 0.85rem;
+        text-align: right;
+        word-break: break-word;
+    }
+
+    .podrska-kopiraj-btn {
+        font-size: 0.75rem;
+        padding: 2px 6px;
+        margin-left: 6px;
+        cursor: pointer;
+    }
+
+    .podrska-toggle-link {
+        font-size: 0.82rem;
+        color: #007bff;
+        cursor: pointer;
+        text-decoration: underline;
+        display: inline-block;
+        margin-top: 8px;
+    }
+
+    .podrska-toggle-link:hover {
+        color: #d98a00;
+    }
+
+    .podrska-napomena {
+        font-size: 0.82rem;
+        color: #555;
+        background: #fff8eb;
+        border-left: 3px solid #f5a615;
+        padding: 7px 10px;
+        margin: 10px 0 12px 0;
+        border-radius: 0 4px 4px 0;
+        text-align: left;
+    }
+
+    .podrska-namena-kartica {
+        background: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-left: 3px solid #f5a615;
+        border-radius: 5px;
+        padding: 9px 11px;
+        margin-top: 10px;
+        text-align: left;
+    }
+
+    .podrska-namena-naslov {
+        font-weight: 600;
+        font-size: 0.85rem;
+        color: #222;
+        margin-bottom: 6px;
+    }
+
+    .podrska-namena-lista {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        font-size: 0.81rem;
+        line-height: 1.45;
+        color: #333;
+    }
+
+    .podrska-namena-lista li {
+        display: flex;
+        align-items: flex-start;
+        gap: 7px;
+    }
+
+    .podrska-namena-lista i {
+        color: #d98a00;
+        margin-top: 2px;
+        flex-shrink: 0;
+    }
+
+    .podrska-unos-lista {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 8px;
+        text-align: left;
+    }
+
+    .podrska-unos-stavka {
+        background: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-left: 3px solid #f5a615;
+        border-radius: 5px;
+        padding: 8px 10px;
+        font-size: 0.84rem;
+        line-height: 1.5;
+    }
+
+    .podrska-unos-naslov {
+        font-weight: 600;
+        color: #222;
+        margin-bottom: 3px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .podrska-unos-naslov i {
+        color: #d98a00;
+    }
+
+    .podrska-promo-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-top: 6px;
+    }
+
+    .podrska-promo-kartica {
+        background: #ffffff;
+        border: 1px solid #ced4da;
+        border-radius: 5px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition: border-color 0.15s;
+    }
+
+    .podrska-promo-kartica:hover {
+        border-color: #f5a615;
+    }
+
+    .podrska-promo-pregled {
+        display: block;
+        width: 100%;
+        height: 82px;
+        background: #eef0f2;
+        overflow: hidden;
+        text-decoration: none;
+    }
+
+    .podrska-promo-pregled img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+
+    .podrska-promo-video-ikonica {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.8rem;
+        color: #d98a00;
+    }
+
+    .podrska-promo-telo {
+        padding: 6px 7px;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        flex: 1;
+        justify-content: space-between;
+    }
+
+    .podrska-promo-naslov {
+        font-size: 0.76rem;
+        font-weight: 600;
+        color: #222;
+        line-height: 1.25;
+        word-break: break-word;
+    }
+
+    .podrska-promo-preuzmi {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        font-size: 0.74rem;
+        padding: 3px 6px;
+        border-radius: 4px;
+        border: 1px solid #ced4da;
+        background: #f8f9fa;
+        color: #222;
+        text-decoration: none;
+        transition: border-color 0.15s, background-color 0.15s;
+    }
+
+    .podrska-promo-preuzmi:hover {
+        border-color: #f5a615;
+        background: #fff4dd;
+        color: #000;
+        text-decoration: none;
+    }
+
+    .podrska-promo-prazno {
+        grid-column: 1 / -1;
+        font-size: 0.78rem;
+        color: #666;
+        line-height: 1.45;
+    }
+
+    .podrska-avatari-kartica {
+        background: #fffaf0;
+        border: 1px solid #f0dfb8;
+        border-left: 3px solid #d98a00;
+        border-radius: 5px;
+        padding: 9px 11px;
+        margin-top: 10px;
+        text-align: left;
+    }
+
+    .podrska-avatari-red {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin: 6px 0 7px 0;
+    }
+
+    .podrska-avatari-red img {
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 1px solid #dedede;
+        background: transparent;
+    }
+
+    .podrska-svrha-napomena {
+        font-size: 0.75rem;
+        color: #444;
+        background: #eef6fb;
+        border: 1px solid #cfe2ef;
+        border-radius: 4px;
+        padding: 5px 8px;
+        margin-top: 8px;
+        text-align: left;
+        line-height: 1.4;
+    }
+</style>
+
+
+<div class="sekcija-fiksni-vrh">
+    <span class="sekcija-fiksni-deo" style="display: block">
+        <span class="naslov">Подршка</span>
+    </span>
+
+    <div id="podrska_accordion" class="sekcija-accordion-flex">
+        <div class="sekcija-fiksni-deo-ogranicen">
+            <!-- Унос података -->
+            <div id="podrska_unos_podataka" class="mt-2 podrska-header" data-toggle="collapse"
+                data-target="#podrska_unos_podataka_sadrzaj">
+                <strong>унос података</strong> <span class="bi bi-arrows-expand ml-2"></span>
+            </div>
+            <div id="podrska_unos_podataka_sadrzaj" class="collapse" data-parent="#podrska_accordion">
+                <div style="margin-top: 10px; line-height: 1.55;">
+                    <div class="podrska-unos-lista">
+                        <div class="podrska-unos-stavka">
+                            <div class="podrska-unos-naslov">
+                                <i class="bi bi-layers"></i> 1. Унос ставки (теме)
+                            </div>
+                            У дијелу „теме“, избором одговарајуће теме, можете да предложите нове ставке (тачке, линије
+                            или области) на карти. Сваки нови провјерени унос директно обогаћује карту, а на страни
+                            „опште“ можете пронаћи приједлоге за рад на основу постојећих записа.
+                        </div>
+                        <div class="podrska-unos-stavka">
+                            <div class="podrska-unos-naslov">
+                                <i class="bi bi-calendar3"></i> 2. Унос догађаја
+                            </div>
+                            У дијелу „догађаји“ можете да додајете важне историјске и друге догађаје који објашњавају
+                            контекст, међузависност и размјере приказаних ставки. Додавање догађаја је важан вид
+                            подршке јер повезује просторну и временску слику на карти.
+                        </div>
+                        <div class="podrska-unos-stavka">
+                            <div class="podrska-unos-naslov">
+                                <i class="bi bi-folder"></i> 3. Унос записа
+                            </div>
+                            Можете нас подржати и уносом докумената у дијелу „записи“, који затим служе као поуздани
+                            извори и препорука осталим корисницима за унос и обраду. Наравно, ту треба бити пажљив и
+                            предлагати првенствено оне записе до којих се тешко долази или нису познати као могући
+                            извор података.
+                        </div>
+                        <div class="podrska-unos-stavka">
+                            <div class="podrska-unos-naslov">
+                                <i class="bi bi-chat-dots"></i> 4. Унос мишљења и оцјењивање
+                            </div>
+                            У дијелу „мишљења“, као и директно на појединим ставкама и догађајима, можете уносити
+                            примједбе, допуне и оцјене постојећих података. Свако аргументовано мишљење и указивање на
+                            непрецизност представља драгоцјен вид подршке у одржавању тачности и квалитета садржаја.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    <!-- Друштвене мреже -->
+    <div id="podrska_drustvene_mreze" class="mt-2 podrska-header" data-toggle="collapse"
+        data-target="#podrska_drustvene_mreze_sadrzaj">
+        <strong>друштвене мреже</strong> <span class="bi bi-arrows-expand ml-2"></span>
+    </div>
+    <div id="podrska_drustvene_mreze_sadrzaj" class="collapse" data-parent="#podrska_accordion">
+        <div style="margin-top: 10px; line-height: 1.6;">
+            <div class="podrska-mreze-kartica">
+                <div style="font-weight: 600; font-size: 0.86rem; margin-bottom: 6px; line-height: 1.4;">
+                    Направите слику или видео тренутног приказа карте и поделите са особама које би ово занимало!
+                </div>
+                <div style="margin-bottom: 8px;">
+                    <input type="text" id="podrska_mreze_natpis" class="form-control form-control-sm" maxlength="90"
+                        placeholder="Натпис на слици (опционо, нпр. назив теме)" style="font-size: 0.82rem;">
+                </div>
+
+                <div class="podrska-mreze-grid">
+                    <button type="button" class="podrska-mreze-btn" id="podrska_btn_slika_fb">
+                        <i class="bi bi-facebook"></i>
+                        <strong>Facebook / Viber / WA</strong>
+                        <small>Слика 1200×630</small>
+                    </button>
+                    <button type="button" class="podrska-mreze-btn" id="podrska_btn_slika_ig">
+                        <i class="bi bi-instagram"></i>
+                        <strong>Instagram објава</strong>
+                        <small>Слика 1080×1080</small>
+                    </button>
+                    <button type="button" class="podrska-mreze-btn" id="podrska_btn_slika_story">
+                        <i class="bi bi-phone"></i>
+                        <strong>Story / TikTok</strong>
+                        <small>Слика 1080×1920 (9:16)</small>
+                    </button>
+                    <button type="button" class="podrska-mreze-btn" id="podrska_btn_video_tiktok">
+                        <i class="bi bi-film"></i>
+                        <strong>TikTok / Reels видео</strong>
+                        <small>Анимација 10 сек (9:16)</small>
+                    </button>
+                </div>
+
+                <div style="font-size: 0.74rem; color: #666; margin-top: 6px;">
+                    Савет: Подесите жељени део карте пре клика. За TikTok / Reels видео додајте музику по избору
+                    директно у апликацији.
+                </div>
+
+                <div id="podrska_mreze_status"
+                    style="display: none; font-size: 0.8rem; margin-top: 6px; color: #28a745; font-weight: 600;">
+                </div>
+
+                <!-- Интерактивна јавна веза тренутног приказа карте -->
+                <div style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #dee2e6;">
+                    <div style="font-weight: 600; font-size: 0.84rem; margin-bottom: 4px;">
+                        Јавна веза за групни приказ карте
+                    </div>
+                    <div style="font-size: 0.75rem; color: #555; margin-bottom: 7px; line-height: 1.4;">
+                        Направите јавну везу коју други могу одмах отворити без пријаве да виде тренутни распоред ставки на карти (пун опис и претрага остају за пријављене кориснике).
+                    </div>
+
+                    <!-- Уредничке додатне опције (приказују се само уреднику/власнику) -->
+                    <div id="podrska_urednik_prikaz_opcije" style="display: none; background: #fff; border: 1px solid #e2e5ea; border-radius: 5px; padding: 8px; margin-bottom: 8px;">
+                        <div style="font-size: 0.76rem; font-weight: 600; color: #8a5600; margin-bottom: 5px;">
+                            Уредничке опције приказа
+                        </div>
+                        <input type="text" id="podrska_javni_naslov" class="form-control form-control-sm mb-1" maxlength="180"
+                            placeholder="Наслов приказа (нпр. Српски топоними у Албанији)" style="font-size: 0.8rem;">
+                        <textarea id="podrska_javni_opis" class="form-control form-control-sm mb-1" rows="2" maxlength="600"
+                            placeholder="Кратак уводни опис за посјетиоце (опционо)" style="font-size: 0.8rem;"></textarea>
+                        <input type="text" id="podrska_javni_slug" class="form-control form-control-sm mb-1" maxlength="60"
+                            placeholder="Прилагођена адреса, латиница (нпр. toponimi-albanija — опционо)" style="font-size: 0.8rem;">
+                        <div class="form-check" style="font-size: 0.78rem; margin-top: 4px;">
+                            <input class="form-check-input" type="checkbox" id="podrska_javni_pun_opis">
+                            <label class="form-check-label" for="podrska_javni_pun_opis">
+                                Прикажи пун опис и изворе (укључити нпр. за емисије)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-check mb-1" style="font-size: 0.78rem;">
+                        <input class="form-check-input" type="checkbox" id="podrska_javni_samo_vidljivo" checked>
+                        <label class="form-check-label" for="podrska_javni_samo_vidljivo">
+                            Само тренутно видљиви дио карте (чува зум и област)
+                        </label>
+                    </div>
+
+                    <div class="form-check mb-2" style="font-size: 0.78rem;">
+                        <input class="form-check-input" type="checkbox" id="podrska_javni_autoplay">
+                        <label class="form-check-label" for="podrska_javni_autoplay">
+                            Аутоматски покрени филм кроз вријеме при отварању везе
+                        </label>
+                    </div>
+
+                    <button type="button" class="btn btn-sm btn-block" id="podrska_btn_javni_link"
+                        style="background: #fff4db; color: #7a4c00; border: 1px solid #e0b861; font-weight: 600; font-size: 0.82rem; padding: 6px 10px; border-radius: 5px;">
+                        <i class="bi bi-share-fill mr-1"></i> Направи јавну везу за тренутни приказ
+                    </button>
+
+                    <div id="podrska_javni_link_rezultat" style="display: none; margin-top: 7px;">
+                        <div class="input-group input-group-sm">
+                            <input type="text" id="podrska_javni_link_input" class="form-control" readonly style="font-size: 0.78rem; background: #fff;">
+                            <div class="input-group-append">
+                                <button type="button" class="btn btn-outline-secondary" id="podrska_javni_link_kopiraj" title="Копирај линк">
+                                    <i class="bi bi-clipboard"></i>
+                                </button>
+                                <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline-warning" id="podrska_javni_link_otvori"
+                                    style="color: #8a5600;" title="Отвори преглед">
+                                    <i class="bi bi-box-arrow-up-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="podrska_urednik_prikazi_lista_wrap" style="display: none; margin-top: 8px;">
+                        <div style="font-size: 0.76rem; font-weight: 600; color: #444; margin-bottom: 4px;">
+                            Сачувани јавни прикази:
+                        </div>
+                        <div id="podrska_urednik_prikazi_lista" style="max-height: 150px; overflow-y: auto; font-size: 0.76rem;"></div>
+                    </div>
+                </div>
+
+                <div class="podrska-deljenje-red">
+                    <button type="button" class="podrska-deljenje-btn" id="podrska_deli_viber" title="Подели на Viber">
+                        <i class="bi bi-chat-dots" style="color: #7360f2;"></i> Viber
+                    </button>
+                    <button type="button" class="podrska-deljenje-btn" id="podrska_deli_wa" title="Подели на WhatsApp">
+                        <i class="bi bi-whatsapp" style="color: #25d366;"></i> WhatsApp
+                    </button>
+                    <button type="button" class="podrska-deljenje-btn" id="podrska_deli_tg" title="Подели на Telegram">
+                        <i class="bi bi-telegram" style="color: #0088cc;"></i> Telegram
+                    </button>
+                    <button type="button" class="podrska-deljenje-btn" id="podrska_deli_fb" title="Подели на Facebook">
+                        <i class="bi bi-facebook" style="color: #1877f2;"></i> Facebook
+                    </button>
+                    <button type="button" class="podrska-deljenje-btn" id="podrska_deli_x" title="Подели на X (Twitter)">
+                        <i class="bi bi-twitter" style="color: #14181f;"></i> X
+                    </button>
+                    <button type="button" class="podrska-deljenje-btn" id="podrska_deli_link"
+                        title="Копирај или подели линк">
+                        <i class="bi bi-share"></i> Подели
+                    </button>
+                </div>
+            </div>
+
+            <div class="podrska-mreze-kartica" id="podrska_promo_blok">
+                <div style="font-weight: 600; font-size: 0.86rem; margin-bottom: 4px;">
+                    Приједлози и идеје за подјелу
+                </div>
+                <div id="podrska_promo_lista" class="podrska-promo-grid">
+                    <div class="podrska-promo-prazno">Учитавање...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Новчана подршка -->
+    <div id="podrska_novcana" class="mt-2 podrska-header sekcija-fiksni-deo" data-toggle="collapse" data-target="#podrska_novcana_sadrzaj">
+        <strong>новчана подршка</strong> <span class="bi bi-arrows-expand ml-2"></span>
+    </div>
+    <div id="podrska_novcana_sadrzaj" class="collapse show sekcija-lista-scroll" data-parent="#podrska_accordion">
+        <div style="margin-top: 10px; line-height: 1.6;">
+            <!-- Плаћање (табови: Србија / Иностранство) -->
+            <div class="podrska-placanje-kartica" id="podrska_placanje_blok">
+                <div class="podrska-tabovi" role="tablist">
+                    <button type="button" id="podrska_tab_srbija" class="podrska-tab-btn aktivan" role="tab"
+                        aria-selected="true">Домаће уплате</button>
+                    <button type="button" id="podrska_tab_inostranstvo" class="podrska-tab-btn" role="tab"
+                        aria-selected="false">Иностране уплате</button>
+                </div>
+
+                <!-- Таб 1: Уплате из Србије -->
+                <div id="podrska_sadrzaj_srbija">
+                    <!-- Десктоп приказ: IPS QR код -->
+                    <div id="podrska_desktop_qr" class="podrska-qr-okvir">
+                        <div class="podrska-qr-levo">
+                            <div style="font-weight: 600; font-size: 0.86rem;">
+                                НБС IPS QR за једнократну уплату
+                            </div>
+                            <div class="podrska-iznos-red">
+                                <input type="number" id="podrska_iznos_input" class="form-control form-control-sm"
+                                    min="1" step="1" placeholder="унесите износ (РСД)" aria-label="Износ (РСД)">
+                            </div>
+                            <div class="podrska-iznos-brzi">
+                                <button type="button" class="podrska-iznos-cip" data-iznos="500">500</button>
+                                <button type="button" class="podrska-iznos-cip" data-iznos="1000">1.000</button>
+                                <button type="button" class="podrska-iznos-cip" data-iznos="2000">2.000</button>
+                                <button type="button" class="podrska-iznos-cip" data-iznos="5000">5.000</button>
+                            </div>
+                            <span id="podrska_prikazi_podatke_btn" class="podrska-toggle-link" style="margin-top: 2px;">
+                                Прикажи податке за уплату
+                            </span>
+                        </div>
+                        <div class="podrska-qr-desno">
+                            <div id="podrska_qr_kontejner" class="podrska-qr-slika zamucen">
+                                <!-- QR код се генерише динамички -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Мобилни приказ: преузимање IPS QR кода + подаци за копирање на клик -->
+                    <div id="podrska_mobile_placanje" style="display: none;">
+                        <div style="font-weight: 600; font-size: 0.88rem; margin-bottom: 6px; text-align: left;">
+                            Уплата преко м-банкинга
+                        </div>
+                        <div style="display: flex; flex-wrap: wrap; gap: 6px; align-items: center;">
+                            <input type="number" id="podrska_mobile_iznos_input" class="form-control form-control-sm"
+                                min="1" step="1" placeholder="Износ (РСД)"
+                                style="width: 115px; font-size: 0.8rem; padding: 3px 8px; height: auto;">
+                            <button type="button" class="btn btn-sm btn-warning" id="podrska_preuzmi_qr_btn"
+                                style="font-size: 0.8rem;">
+                                <i class="bi bi-qr-code"></i> Преузми IPS QR код
+                            </button>
+                        </div>
+                        <div id="podrska_mobile_qr_upozorenje"
+                            style="display: none; font-size: 0.76rem; color: #d98a00; margin-top: 4px; text-align: left;">
+                            Унесите износ (РСД) да би НБС IPS QR код био исправан за преузимање.
+                        </div>
+                        <div style="font-size: 0.76rem; color: #666; margin-top: 5px; text-align: left;">
+                            Савет: У м-банкинг апликацији изаберите <em>IPS Скенирај &rarr; Учитај из галерије</em> и
+                            изаберите преузету слику, или прикажите податке за ручни унос.
+                        </div>
+
+                        <div style="margin-top: 8px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+                            <span id="podrska_mobile_prikazi_detalje_btn" class="podrska-toggle-link" style="margin-top: 0;">
+                                Прикажи податке за ручну уплату
+                            </span>
+                            <span id="podrska_prikazi_qr_btn" class="podrska-toggle-link" style="margin-top: 0;">
+                                Прикажи QR код
+                            </span>
+                        </div>
+
+                        <div id="podrska_mobile_detalji" style="display: none; margin-top: 8px; padding-top: 6px; border-top: 1px solid #dee2e6;">
+                            <div class="podrska-podaci-red">
+                                <span class="podrska-podaci-oznaka">Прималац:</span>
+                                <span class="podrska-podaci-vrednost">
+                                    <span id="podrska_primalac_tekst"></span>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
+                                        id="podrska_kopiraj_primalac" title="Копирај примаоца">
+                                        <i class="bi bi-clipboard"></i>
+                                    </button>
+                                </span>
+                            </div>
+                            <div class="podrska-podaci-red">
+                                <span class="podrska-podaci-oznaka">Број рачуна:</span>
+                                <span class="podrska-podaci-vrednost">
+                                    <span id="podrska_racun_tekst"></span>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
+                                        id="podrska_kopiraj_racun" title="Копирај број рачуна">
+                                        <i class="bi bi-clipboard"></i> Копирај
+                                    </button>
+                                </span>
+                            </div>
+                            <div class="podrska-podaci-red">
+                                <span class="podrska-podaci-oznaka">Шифра плаћања:</span>
+                                <span class="podrska-podaci-vrednost" id="podrska_sifra_tekst"></span>
+                            </div>
+                            <div class="podrska-podaci-red">
+                                <span class="podrska-podaci-oznaka">Сврха уплате:</span>
+                                <span class="podrska-podaci-vrednost">
+                                    <span id="podrska_svrha_tekst"></span>
+                                    <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
+                                        id="podrska_kopiraj_svrhu" title="Копирај сврху уплате">
+                                        <i class="bi bi-clipboard"></i>
+                                    </button>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="podrska_svrha_auto_napomena" class="podrska-svrha-napomena" style="display: none;"></div>
+
+                    <div style="font-size: 0.81rem; color: #333; line-height: 1.5; background: #fff8eb; border: 1px solid #f2dca6; border-radius: 5px; padding: 8px 10px; margin-top: 10px; text-align: left;">
+                        Посебно нам значи ако у својој м-банкинг апликацији поставите <u>месечни трајни налог</u>
+                        <strong>на било који износ</strong> — стабилна подршка нам омогућава да планирамо дугорочни
+                        развој, а по жељи можете бити наведени и као <strong>Добротвор</strong> у делу „опште → избор
+                        подршке“.
+                    </div>
+                </div>
+
+                <!-- Таб 2: Уплате из иностранства -->
+                <div id="podrska_sadrzaj_inostranstvo" style="display: none;">
+                    <!-- Главна опција: Ko-fi -->
+                    <div id="podrska_kofi_blok" class="podrska-paypal-blok"
+                        style="border-bottom: none; margin-bottom: 4px; padding-bottom: 6px;">
+                        <a id="podrska_kofi_link" href="#" target="_blank" rel="noopener noreferrer"
+                            class="btn btn-sm btn-warning"
+                            style="font-size: 0.85rem; font-weight: 600; padding: 6px 14px; display: inline-flex; align-items: center; gap: 7px;">
+                            <svg width="20" height="18" viewBox="0 0 24 20" fill="none"
+                                xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="flex-shrink: 0;">
+                                <path
+                                    d="M18.2 3.2H2.8C2.1 3.2 1.6 3.7 1.6 4.4V12.2C1.6 15.8 4.4 18.6 8 18.6H12.2C15.5 18.6 18.2 16.2 18.6 13H19.4C21.5 13 23.2 11.3 23.2 9.2V7C23.2 4.9 21.5 3.2 19.4 3.2H18.2ZM18.6 10.6V5.6H19.4C20.2 5.6 20.8 6.2 20.8 7V9.2C20.8 10 20.2 10.6 19.4 10.6H18.6Z"
+                                    fill="#FFFFFF" stroke="#222222" stroke-width="1.3" stroke-linejoin="round" />
+                                <path
+                                    d="M10.1 14.3C10.1 14.3 6.2 11.9 6.2 9.2C6.2 7.8 7.3 6.8 8.5 6.8C9.3 6.8 9.8 7.2 10.1 7.7C10.4 7.2 10.9 6.8 11.7 6.8C12.9 6.8 14 7.8 14 9.2C14 11.9 10.1 14.3 10.1 14.3Z"
+                                    fill="#FF5E5B" />
+                            </svg>
+                            <span>Подржи преко Ko-fi</span>
+                        </a>
+                        <div style="font-size: 0.76rem; color: #555; margin-top: 6px; text-align: center;">
+                            Само за међународне уплате до ~400 € (картица / PayPal). Не подржава уплате у домаћем
+                            промету.
+                        </div>
+                        <div id="podrska_kofi_user_napomena" class="podrska-svrha-napomena" style="display: none; margin-top: 7px;"></div>
+                    </div>
+
+                    <!-- Секундарна опција: Непосредан банковни трансфер за веће износе -->
+                    <div style="text-align: center; border-top: 1px solid #dee2e6; padding-top: 6px; margin-top: 6px;">
+                        <span id="podrska_prikazi_swift_btn" class="podrska-toggle-link" style="margin-top: 0;">
+                            Непосредан банковни трансфер (IBAN / SWIFT) — преко 400 €
+                        </span>
+                    </div>
+
+                    <div id="podrska_ino_swift_blok" style="display: none; margin-top: 10px;">
+                        <div style="font-size: 0.76rem; color: #666; margin-bottom: 6px; text-align: left;">
+                            Због фиксних банкарских провизија код SWIFT трансфера, овај начин се препоручује за веће
+                            износе (преко 400 €).
+                        </div>
+                        <div class="podrska-podaci-red">
+                            <span class="podrska-podaci-oznaka">Прималац:</span>
+                            <span class="podrska-podaci-vrednost">
+                                <span id="podrska_ino_primalac"></span>
+                                <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
+                                    id="podrska_kopiraj_ino_primalac" title="Копирај примаоца">
+                                    <i class="bi bi-clipboard"></i>
+                                </button>
+                            </span>
+                        </div>
+                        <div class="podrska-podaci-red">
+                            <span class="podrska-podaci-oznaka">IBAN:</span>
+                            <span class="podrska-podaci-vrednost">
+                                <span id="podrska_ino_iban"></span>
+                                <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
+                                    id="podrska_kopiraj_iban" title="Копирај IBAN">
+                                    <i class="bi bi-clipboard"></i> Копирај
+                                </button>
+                            </span>
+                        </div>
+                        <div class="podrska-podaci-red">
+                            <span class="podrska-podaci-oznaka">SWIFT / BIC:</span>
+                            <span class="podrska-podaci-vrednost">
+                                <span id="podrska_ino_swift"></span>
+                                <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
+                                    id="podrska_kopiraj_swift" title="Копирај SWIFT">
+                                    <i class="bi bi-clipboard"></i>
+                                </button>
+                            </span>
+                        </div>
+                        <div class="podrska-podaci-red" id="podrska_ino_banka_red">
+                            <span class="podrska-podaci-oznaka">Банка:</span>
+                            <span class="podrska-podaci-vrednost" id="podrska_ino_banka"></span>
+                        </div>
+                        <div class="podrska-podaci-red">
+                            <span class="podrska-podaci-oznaka">Сврха уплате:</span>
+                            <span class="podrska-podaci-vrednost">
+                                <span id="podrska_ino_svrha"></span>
+                                <button type="button" class="btn btn-outline-secondary btn-sm podrska-kopiraj-btn"
+                                    id="podrska_kopiraj_ino_svrhu" title="Копирај сврху уплате">
+                                    <i class="bi bi-clipboard"></i>
+                                </button>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Знак захвалности: посебна колекција аватара -->
+            <div class="podrska-avatari-kartica">
+                <div class="podrska-namena-naslov" style="margin-bottom: 3px;">
+                    Знак захвалности: завичајни и историјски аватари
+                </div>
+                <div class="podrska-avatari-red" id="podrska_avatari_pregled">
+                    <img src="/slike/avatari/kolekcija/licanin.webp" alt="Личанин" title="Личанин — Пријатељ карте" loading="lazy" decoding="async">
+                    <img src="/slike/avatari/kolekcija/hercegovka.webp" alt="Херцеговка" title="Херцеговка — Пријатељ карте" loading="lazy" decoding="async">
+                    <img src="/slike/avatari/kolekcija/crnogorac.webp" alt="Црногорац" title="Црногорац — Пријатељ карте" loading="lazy" decoding="async">
+                    <img src="/slike/avatari/kolekcija/sumadinac.webp" alt="Шумадинац" title="Шумадинац — Пријатељ карте" loading="lazy" decoding="async">
+                    <img src="/slike/avatari/kolekcija/sumadinka.webp" alt="Шумадинка" title="Шумадинка — сребрни оквир (Добротвор)" class="avatar-silver-ring" loading="lazy" decoding="async">
+                    <img src="/slike/avatari/kolekcija/carica.webp" alt="Царица" title="Царица — златни оквир (Задужбинар)" class="avatar-gold-ring" loading="lazy" decoding="async">
+                </div>
+                <div style="font-size: 0.79rem; color: #333; line-height: 1.45;">
+                    <strong>Пријатељи карте</strong> откључавају целу ризницу аватара, <strong>Добротвори</strong> добијају сјајни сребрни оквир, а <strong>Задужбинари</strong> златни оквир око било ког изабраног лика (могуће је откључати и <span id="podrska_otvori_saradnike_link" class="podrska-toggle-link" style="margin-top: 0; font-size: inherit;">бодовима сарадника</span>).
+                </div>
+                <div style="margin-top: 5px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+                    <span id="podrska_otvori_avatare_link" class="podrska-toggle-link" style="margin-top: 0; font-size: 0.79rem;">
+                        Погледај ризницу у профилу &rarr;
+                    </span>
+                    <span id="podrska_otvori_izbor_podrske_link" class="podrska-toggle-link" style="margin-top: 0; font-size: 0.79rem;">
+                        Избор подршке &rarr;
+                    </span>
+                </div>
+            </div>
+
+            <!-- Шта омогућава подршка -->
+            <div class="podrska-namena-kartica">
+                <div class="podrska-namena-naslov">Шта омогућава ваша подршка</div>
+                <ul class="podrska-namena-lista">
+                    <li><i class="bi bi-shield-lock"></i> <span><strong>Заштита система и података</strong> — сигурност, заштита од напада и редовне резервне копије да прикупљени подаци трајно опстану.</span></li>
+                    <li><i class="bi bi-hdd-network"></i> <span><strong>Рад система</strong> — хостинг, база података и домен.</span></li>
+                    <li><i class="bi bi-check2-circle"></i> <span><strong>Одржавање садржаја</strong> — провјера, одобравање уноса, исправке и рад са корисницима.</span></li>
+                    <li><i class="bi bi-stars"></i> <span><strong>Даљи развој</strong> — нове функције, теме и стално унапређење карте.</span></li>
+                    <li><i class="bi bi-compass"></i> <span><strong>Независност</strong> — рад без реклама и утицаја спонзора.</span></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    </div>
+</div>

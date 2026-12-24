@@ -1,0 +1,8659 @@
+[
+  {
+    "type": "node",
+    "id": 1781727259,
+    "lat": 43.7239623,
+    "lon": 15.8039351,
+    "tags": {
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2338183172,
+    "lat": 44.2794754,
+    "lon": 15.2836003,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Stari grad Ljubač",
+      "name_1": "Castrum Liube"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2571160781,
+    "lat": 42.8385192,
+    "lon": 17.6934791,
+    "tags": {
+      "heritage": "2",
+      "historic": "fort",
+      "man_made": "tower",
+      "material": "stone",
+      "name": "Arcimun",
+      "tower:construction": "freestanding",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2571160782,
+    "lat": 42.8396384,
+    "lon": 17.6939916,
+    "tags": {
+      "heritage": "2",
+      "historic": "fort",
+      "man_made": "tower",
+      "material": "stone",
+      "name": "Minčeta",
+      "tower:construction": "freestanding",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2571160783,
+    "lat": 42.8395804,
+    "lon": 17.6937096,
+    "tags": {
+      "heritage": "2",
+      "historic": "fort",
+      "man_made": "tower",
+      "material": "stone",
+      "name": "Sokolić",
+      "tower:construction": "freestanding",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3190507345,
+    "lat": 43.831119,
+    "lon": 16.0304836,
+    "tags": {
+      "historic": "fort",
+      "name": "Ključica",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3254558406,
+    "lat": 43.979863,
+    "lon": 16.0255832,
+    "tags": {
+      "historic": "fort",
+      "name": "Trošenj grad",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3343716993,
+    "lat": 43.8554953,
+    "lon": 16.155806,
+    "tags": {
+      "ele": "334",
+      "historic": "castle",
+      "name": "Gradina",
+      "ruins": "yes",
+      "wikidata": "Q105926456"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4298616237,
+    "lat": 44.7510901,
+    "lon": 15.6788281,
+    "tags": {
+      "building": "ruins",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "name": "Mrsinjgrad",
+      "ruins": "yes",
+      "source": "Jadranko, PD Obruč, gps-planine",
+      "tourism": "attraction",
+      "wikidata": "Q12637387"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4407431466,
+    "lat": 43.5124897,
+    "lon": 16.1120939,
+    "tags": {
+      "historic": "castle",
+      "name": "Citadela"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4459705356,
+    "lat": 44.5196782,
+    "lon": 15.4332032,
+    "tags": {
+      "historic": "fort",
+      "name": "Stari grad Bilaj",
+      "ruins": "yes",
+      "wikidata": "Q97288963",
+      "wikipedia": "hr:Bilaj (tvrđava u Gospiću)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6078228588,
+    "lat": 43.5474277,
+    "lon": 16.3954767,
+    "tags": {
+      "historic": "castle",
+      "name": "Kaštilac",
+      "wikidata": "Q6381965",
+      "wikimedia_commons": "Category:Kaštilac, Kaštel Gomilica",
+      "wikipedia": "hr:Kaštilac u Kaštel Gomilici"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6113853746,
+    "lat": 44.111551,
+    "lon": 15.6261425,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Miodrag gradina",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6156295478,
+    "lat": 44.0192754,
+    "lon": 15.4771673,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "fort",
+      "historic:civilization": "medieval",
+      "name": "Gradina Tinj",
+      "name_1": "Tynun",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6337999450,
+    "lat": 44.8836532,
+    "lon": 13.8072275,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Küsten-Batterie Valmaggiore",
+      "ruins": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6338001377,
+    "lat": 44.8795419,
+    "lon": 13.8115527,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Batterie_Zonchi.jpg",
+      "military": "yes",
+      "name": "Batterie Zonchi",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6419428077,
+    "lat": 43.9556734,
+    "lon": 15.549612,
+    "tags": {
+      "access": "customers",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Vrana"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7012556885,
+    "lat": 43.125746,
+    "lon": 17.1891811,
+    "tags": {
+      "historic": "fort",
+      "name": "Fortica",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7096258883,
+    "lat": 44.1152359,
+    "lon": 15.6193373,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Šušina kula"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7571698190,
+    "lat": 44.534418,
+    "lon": 15.7672818,
+    "tags": {
+      "historic": "fort",
+      "name": "Utvrda Udbina",
+      "ruins": "yes",
+      "wikidata": "Q31199806",
+      "wikipedia": "hr:Tvrđava Udbina"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7784004338,
+    "lat": 44.169929,
+    "lon": 15.4563016,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Kula Jankovića",
+      "website": "https://www.kulajankovica.hr/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7800749715,
+    "lat": 44.2052309,
+    "lon": 15.7272047,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Stari Obrovac",
+      "ruins": "yes",
+      "website": "https://tz-obrovac.hr/stari-obrovac-i-klisina/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7800775863,
+    "lat": 44.1987597,
+    "lon": 15.7612172,
+    "tags": {
+      "historic": "fort",
+      "name": "Klisina",
+      "ruins": "yes",
+      "website": "https://tz-obrovac.hr/stari-obrovac-i-klisina/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7935388551,
+    "lat": 44.1744753,
+    "lon": 15.1732057,
+    "tags": {
+      "alt_name": "Kulina",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Sv. Bartul - Kulina"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8455661303,
+    "lat": 43.9171101,
+    "lon": 15.3961413,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Ugrinića dvori",
+      "ruins": "yes",
+      "website": "https://www.tzo-tkon.hr/vodi%C4%8D/kulturne-znamenitosti/ugrini%C4%87a-dvori"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8517038105,
+    "lat": 43.8809815,
+    "lon": 15.6197863,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Osridak - Gradina"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8517661210,
+    "lat": 42.7108046,
+    "lon": 17.908739,
+    "tags": {
+      "historic": "fort",
+      "name": "Ljetnikovac Vice Stjepovića-Skočibuhe",
+      "start_date": "1563.",
+      "wikidata": "Q12635613",
+      "wikipedia": "hr:Ljetnikovac Vice Stjepovića-Skočibuhe na Šipanu"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8544095343,
+    "lat": 42.6903677,
+    "lon": 17.9435979,
+    "tags": {
+      "historic": "fort",
+      "name": "Knežev dvor"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8768160240,
+    "lat": 43.8856722,
+    "lon": 15.9791693,
+    "tags": {
+      "alt_name": "Utješinovića grad;Babin grad;Orlov grad",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Kamičak",
+      "ruins": "yes",
+      "start_date": "before C15",
+      "wikidata": "Q16113362",
+      "wikipedia": "hr:Kamičak (utvrda, Krka)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9295532911,
+    "lat": 42.5529017,
+    "lon": 18.3974936,
+    "tags": {
+      "historic": "ruins",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9531995784,
+    "lat": 43.3329625,
+    "lon": 16.4089842,
+    "tags": {
+      "historic": "fort",
+      "name": "Baterija",
+      "ruins": "yes",
+      "wikipedia": "hr:Baterija (tvrđava na Braču)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9835954599,
+    "lat": 44.2149851,
+    "lon": 15.5975406,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Pržunac",
+      "tower:construction": "stone"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9896944224,
+    "lat": 44.2142684,
+    "lon": 15.5926149,
+    "tags": {
+      "description": "S velikom vjerojatnošću možemo pretpostaviti da su Osmanlije pritom radile i na utvrđivanju pojedinih točaka duž trgovačkoga puta Novigradskim morem i kanjonom Zrmanje. To se\nposebno odnosi na utvrde Pržunac na kruševačkoj i Šibenik na jaseničkoj strani k",
+      "historic": "fort",
+      "name": "Gradina Šibenik",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9896944225,
+    "lat": 44.2072744,
+    "lon": 15.5963283,
+    "tags": {
+      "historic": "fort",
+      "name": "Gradina Bojnik",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10555087105,
+    "lat": 44.2738206,
+    "lon": 15.3023535,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Gradina Venac"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10646808133,
+    "lat": 43.9552768,
+    "lon": 16.0048314,
+    "tags": {
+      "alt_name": "Vilingrad",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Bogočin",
+      "ruins": "yes",
+      "source": "https://www.npkrka.hr/hr/kulturna-bastina/srednjovjekovne-utvrde/bogocin-vilin-grad/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10646922046,
+    "lat": 43.8590472,
+    "lon": 15.9448776,
+    "tags": {
+      "alt_name": "Uzdaj-kula",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Uzdah-kula",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11866989052,
+    "lat": 43.8646245,
+    "lon": 15.8628716,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Sonković",
+      "ruins": "yes",
+      "wikipedia": "hr:Sonković#Povijest"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12294807961,
+    "lat": 44.5402155,
+    "lon": 14.45153,
+    "tags": {
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12337081547,
+    "lat": 44.1886493,
+    "lon": 16.0517021,
+    "tags": {
+      "historic": "ruins",
+      "name": "Rakovnik Kula",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13013338775,
+    "lat": 43.198055,
+    "lon": 16.5311813,
+    "tags": {
+      "historic": "fort",
+      "name": "gradina Lompić",
+      "ruins": "yes",
+      "source": "https://starogradsko-polje.com/uncategorized-hr/lompic/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13377959975,
+    "lat": 44.0142706,
+    "lon": 16.0663994,
+    "tags": {
+      "historic": "fort",
+      "name": "Cudato",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14276668953,
+    "lat": 44.1173239,
+    "lon": 15.237207,
+    "tags": {
+      "access": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dušana Volfová",
+      "start_date": "1955-10-12"
+    }
+  },
+  {
+    "type": "way",
+    "id": 33149524,
+    "center": {
+      "lat": 43.7376213,
+      "lon": 15.8895869
+    },
+    "tags": {
+      "access": "customers",
+      "castle_type": "fortress",
+      "charge": "60 HRK/person;40 HRK/child;140 HRK/family",
+      "fee": "yes",
+      "historic": "castle",
+      "name": "Tvrđava svetog Mihovila",
+      "name:de": "Festung St. Michael",
+      "name:en": "Saint Michael's Fortress",
+      "name:mk": "Св. Михаил",
+      "opening_hours": "Mar Mo-Su 10:00-18:00; Apr,May Mo-Su 09:00-20:00; Jul,Aug Mo-Su 09:00-24:00; Sep Mo-Su 09:00-20:00; Oct Mo-Su 10:00-18:00; Nov-Feb Mo-Su 09:00-16:00",
+      "tourism": "attraction",
+      "wikidata": "Q17284821",
+      "wikipedia": "hr:Tvrđava sv. Mihovila u Šibeniku"
+    }
+  },
+  {
+    "type": "way",
+    "id": 39476341,
+    "center": {
+      "lat": 43.7025294,
+      "lon": 16.6323529
+    },
+    "tags": {
+      "alt_name": "Stari grad",
+      "barrier": "city_wall",
+      "historic": "castle",
+      "name": "Sinjska tvrđava",
+      "ruins": "yes",
+      "wikidata": "Q12642703",
+      "wikipedia": "hr:Stari grad Sinj"
+    }
+  },
+  {
+    "type": "way",
+    "id": 39519263,
+    "center": {
+      "lat": 43.7017951,
+      "lon": 16.6362797
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "castle",
+      "name": "Kamičak",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikidata": "Q12634171",
+      "wikipedia": "hr:Kamičak (utvrda, Sinj)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 42917888,
+    "center": {
+      "lat": 43.549639,
+      "lon": 16.3432533
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Kaštel Celio Cega",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "wikidata": "Q12634372",
+      "wikimedia_commons": "File:Kaštel_Celio_Cega_-_1.jpg",
+      "wikipedia": "hr:Kaštel Celio Cega"
+    }
+  },
+  {
+    "type": "way",
+    "id": 42917896,
+    "center": {
+      "lat": 43.5476127,
+      "lon": 16.3354862
+    },
+    "tags": {
+      "addr:housenumber": "10",
+      "addr:street": "Obala kralja Tomislava",
+      "building": "yes",
+      "building:material": "stone",
+      "historic": "fort",
+      "name": "Kaštel Štafileo",
+      "wikidata": "Q12634380",
+      "wikipedia": "hr:Kaštel Štafileo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 70217401,
+    "center": {
+      "lat": 43.4448981,
+      "lon": 16.693466
+    },
+    "tags": {
+      "alt_name": "Mirabela",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Tvrđava Peovica",
+      "name:cs": "Pevnost Peovica",
+      "name:de": "Festung Peovica",
+      "name:en": "Peovica Fort",
+      "name:hr": "Tvrđava Peovica",
+      "name:sk": "Pevnosť Peovica",
+      "note": "Opening times summer: daily 9-20h",
+      "opening_hours": "Mo-Su 09:00-17:00",
+      "price": "20 Kuna",
+      "ruins": "yes",
+      "wikidata": "Q6872302",
+      "wikipedia": "hr:Peovica"
+    }
+  },
+  {
+    "type": "way",
+    "id": 75602003,
+    "center": {
+      "lat": 44.1160263,
+      "lon": 15.2267363
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 80921475,
+    "center": {
+      "lat": 43.9137701,
+      "lon": 16.3951474
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Prozor",
+      "ruins": "yes",
+      "start_date": "1406",
+      "wikidata": "Q7252924"
+    }
+  },
+  {
+    "type": "way",
+    "id": 88890930,
+    "center": {
+      "lat": 44.881854,
+      "lon": 13.855493
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Fort San Giorgio",
+      "ruins": "yes",
+      "wikidata": "Q12631113",
+      "wikipedia": "hr:Fort San Giorgio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 91009454,
+    "center": {
+      "lat": 43.1825905,
+      "lon": 16.5956668
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "castle",
+      "name": "Tvrdalj Petra Hektorovića",
+      "wikidata": "Q3407085",
+      "wikipedia": "hr:Tvrdalj Petra Hektorovića u Starom Gradu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 118714915,
+    "center": {
+      "lat": 43.1645953,
+      "lon": 16.44347
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "castle",
+      "name": "Baterija",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 119724239,
+    "center": {
+      "lat": 43.1775217,
+      "lon": 16.4489887
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "fort",
+      "loc_name": "Napoljun",
+      "name": "Tvrđava Napoleon",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 122070312,
+    "center": {
+      "lat": 44.9431436,
+      "lon": 15.6689259
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Drežnik",
+      "ref:hr:uzkb": "Z-291",
+      "ruins": "yes",
+      "wikidata": "Q1011500",
+      "wikipedia": "hr:Drežnik (stari grad)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 123002134,
+    "center": {
+      "lat": 44.1115221,
+      "lon": 15.2316625
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 123002488,
+    "center": {
+      "lat": 44.1109563,
+      "lon": 15.2271701
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "image": "https://photos.app.goo.gl/vB4cEyZQgPrw8Dqg8",
+      "material": "stone",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 124055770,
+    "center": {
+      "lat": 44.1167503,
+      "lon": 15.2260752
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 124199047,
+    "center": {
+      "lat": 43.5086014,
+      "lon": 16.4399344
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palača Cindro",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "wikidata": "Q65141858",
+      "wikipedia": "hr:Palača Cindro u Splitu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 124847582,
+    "center": {
+      "lat": 43.0439734,
+      "lon": 16.0886856
+    },
+    "tags": {
+      "addr:city": "Komiža",
+      "addr:postcode": "21485",
+      "building": "yes",
+      "height": "15",
+      "historic": "castle",
+      "name": "Kaštel",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "wikidata": "Q97214867",
+      "wikipedia": "hr:Kaštel (Komiža)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 125506924,
+    "center": {
+      "lat": 43.5066963,
+      "lon": 16.442602
+    },
+    "tags": {
+      "addr:city": "Split",
+      "addr:country": "HR",
+      "addr:housenumber": "7",
+      "addr:postcode": "21000",
+      "addr:street": "Poljana kneza Trpimira",
+      "building": "yes",
+      "building:levels": "3",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Nadbiskupska palača",
+      "roof:material": "roof_tiles",
+      "roof:shape": "hipped",
+      "wikidata": "Q16112384",
+      "wikimedia_commons": "Category:Archbishop's Palace, Split",
+      "wikipedia": "hr:Nadbiskupska palača u Splitu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 127530589,
+    "center": {
+      "lat": 44.1120724,
+      "lon": 15.2296191
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 127584815,
+    "center": {
+      "lat": 44.1102499,
+      "lon": 15.2296111
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 128673613,
+    "center": {
+      "lat": 43.5600391,
+      "lon": 16.5241526
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Tvrđava Klis",
+      "name:en": "Klis Fortress",
+      "name:it": "Forte Clissa",
+      "opening_hours": "Mo-Su 08:30-20:30",
+      "wikidata": "Q2712312",
+      "wikimedia_commons": "Category:Klis Fortress",
+      "wikipedia": "hr:Kliška tvrđava"
+    }
+  },
+  {
+    "type": "way",
+    "id": 128996247,
+    "center": {
+      "lat": 44.8351675,
+      "lon": 13.8328119
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "building": "yes",
+      "historic": "fort",
+      "name": "Fort Verudella",
+      "start_date": "1886",
+      "wikidata": "Q12631119",
+      "wikipedia": "hr:Fort Verudella"
+    }
+  },
+  {
+    "type": "way",
+    "id": 129228063,
+    "center": {
+      "lat": 43.1713295,
+      "lon": 16.4373147
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 136004609,
+    "center": {
+      "lat": 44.8730713,
+      "lon": 13.8569479
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Utvrda Monvidal",
+      "name:de": "Fort Monvidal",
+      "name:hr": "Utvrda Monvidal",
+      "name:it": "Forte Monvidal",
+      "ruins": "yes",
+      "start_date": "1856",
+      "wikidata": "Q16115327",
+      "wikipedia": "hr:Fort Monvidal"
+    }
+  },
+  {
+    "type": "way",
+    "id": 142932112,
+    "center": {
+      "lat": 43.5086575,
+      "lon": 16.4474083
+    },
+    "tags": {
+      "access": "yes",
+      "barrier": "city_wall",
+      "castle_type": "fortress",
+      "fee": "no",
+      "historic": "castle",
+      "material": "stone",
+      "name": "Tvrđava Gripe",
+      "start_date": "1647",
+      "tourism": "attraction",
+      "wheelchair": "yes",
+      "wikidata": "Q15013540",
+      "wikipedia": "hr:Tvrđava Gripe"
+    }
+  },
+  {
+    "type": "way",
+    "id": 145033136,
+    "center": {
+      "lat": 43.4447704,
+      "lon": 16.6994514
+    },
+    "tags": {
+      "addr:city": "Omiš",
+      "addr:postcode": "21310",
+      "alt_name": "Fortica",
+      "barrier": "city_wall",
+      "castle_type": "fortress",
+      "fee": "yes",
+      "historic": "castle",
+      "name": "Tvrđava \"Stari grad\"",
+      "name:cs": "Pevnost \"Stari grad\"",
+      "name:de": "Festung \"Stari grad\"",
+      "name:en": "Fort \"Stari grad\"",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikidata": "Q7601914"
+    }
+  },
+  {
+    "type": "way",
+    "id": 160359148,
+    "center": {
+      "lat": 44.8527568,
+      "lon": 13.8459197
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Fort Casoni Vecchi",
+      "ruins": "yes",
+      "wikidata": "Q16115309",
+      "wikipedia": "hr:Fort Casoni Vecchi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 164252295,
+    "center": {
+      "lat": 43.7372728,
+      "lon": 15.8964699
+    },
+    "tags": {
+      "access": "customers",
+      "alt_name": "Tvrđava Šubićevac",
+      "alt_name:en": "Šubićevac Fortress",
+      "barrier": "city_wall",
+      "castle_type": "fortress",
+      "charge": "40 HRK/person;25 HRK/child;90 HRK/family",
+      "fee": "yes",
+      "historic": "castle",
+      "name": "Tvrđava Barone",
+      "name:de": "Festung Baron",
+      "name:en": "Barone Fortress",
+      "name:it": "Fortezza Barone",
+      "opening_hours": "Mar Mo-Su 10:00-18:00; Apr,May Mo-Su 09:00-20:00; Jul,Aug Mo-Su 09:00-24:00; Sep Mo-Su 09:00-20:00; Oct Mo-Su 10:00-18:00; Nov-Feb Mo-Su 09:00-16:00",
+      "ruins": "yes",
+      "start_date": "1646",
+      "wikidata": "Q16116808",
+      "wikipedia": "hr:Tvrđava Šubićevac"
+    }
+  },
+  {
+    "type": "way",
+    "id": 164252296,
+    "center": {
+      "lat": 43.7404406,
+      "lon": 15.8938806
+    },
+    "tags": {
+      "access": "permissive",
+      "alt_name": "Tvrđava Tanaja",
+      "castle_type": "fortress",
+      "fee": "no",
+      "historic": "castle",
+      "name": "Tvrđava svetog Ivana",
+      "name:de": "Festung St. Johannes",
+      "name:en": "St. John's Fortress",
+      "ruins": "yes",
+      "start_date": "1646",
+      "wikidata": "Q12644027",
+      "wikipedia": "hr:Tvrđava sv. Ivana u Šibeniku"
+    }
+  },
+  {
+    "type": "way",
+    "id": 164431391,
+    "center": {
+      "lat": 43.7214988,
+      "lon": 15.85479
+    },
+    "tags": {
+      "alt_name:it": "Fortezza di San Nicolò",
+      "building": "fortress",
+      "historic": "fort",
+      "name": "Tvrđava svetog Nikole",
+      "name:de": "Festung St. Nikolaus",
+      "name:en": "Saint Nicolaus fortres",
+      "name:it": "Fortezza di San Nicola",
+      "start_date": "C16",
+      "wheelchair": "no",
+      "wikidata": "Q7590832",
+      "wikipedia": "hr:Utvrda sv. Nikole"
+    }
+  },
+  {
+    "type": "way",
+    "id": 164912693,
+    "center": {
+      "lat": 43.1747643,
+      "lon": 16.4419605
+    },
+    "tags": {
+      "alt_name": "Španjola",
+      "area": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Tvrđava Fortica",
+      "name:cs": "Pevnost Španjol",
+      "name:de": "Festung Španjola / Fortica",
+      "name:en": "Fortress Španjola / Fortica",
+      "note": "70kn Entry Fee",
+      "surface": "sett",
+      "wikidata": "Q42020849",
+      "wikipedia": "hr:Fortica (Hvar)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 165354386,
+    "center": {
+      "lat": 42.6407567,
+      "lon": 18.1042979
+    },
+    "tags": {
+      "building": "yes",
+      "fee": "yes",
+      "historic": "fort",
+      "name": "Lovrijenac",
+      "name:de": "Festung Lovrijenac",
+      "name:en": "Fort Lovrijenac",
+      "name:it": "Forte San Lorenzo",
+      "name:ko": "로브리예나츠 요새",
+      "tourism": "attraction",
+      "wheelchair": "limited",
+      "wikidata": "Q3396134",
+      "wikimedia_commons": "Category:Fort Lovrijenac",
+      "wikipedia": "hr:Lovrijenac"
+    }
+  },
+  {
+    "type": "way",
+    "id": 167571684,
+    "center": {
+      "lat": 43.6357288,
+      "lon": 15.6780807
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Gradina",
+      "ruins": "yes",
+      "source": "gps;local knowledge"
+    }
+  },
+  {
+    "type": "way",
+    "id": 168684493,
+    "center": {
+      "lat": 43.8189356,
+      "lon": 15.9216828
+    },
+    "tags": {
+      "building": "ruins",
+      "historic": "castle",
+      "name": "Turina",
+      "ruins": "yes",
+      "website": "https://www.skradin.hr/en/explore/cultural-heritage/fort-turina/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 171260814,
+    "center": {
+      "lat": 42.6421774,
+      "lon": 18.1106685
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 171260816,
+    "center": {
+      "lat": 42.6398678,
+      "lon": 18.1116323
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 171283156,
+    "center": {
+      "lat": 42.6423195,
+      "lon": 18.107509
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 171286080,
+    "center": {
+      "lat": 42.6415131,
+      "lon": 18.1066973
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 171286081,
+    "center": {
+      "lat": 42.6411046,
+      "lon": 18.1063784
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 171290433,
+    "center": {
+      "lat": 42.6421019,
+      "lon": 18.1110976
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 171294838,
+    "center": {
+      "lat": 42.6423374,
+      "lon": 18.1097823
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 171296971,
+    "center": {
+      "lat": 42.6429803,
+      "lon": 18.1084346
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 171795142,
+    "center": {
+      "lat": 42.6299691,
+      "lon": 18.1167408
+    },
+    "tags": {
+      "building": "yes",
+      "building:colour": "lightgrey",
+      "historic": "castle",
+      "name": "Utvrda Royal",
+      "name:en": "Fort Royal",
+      "ref": "13",
+      "wikidata": "Q111304707",
+      "wikimedia_commons": "Category:Fort Royal (Lokrum)",
+      "wikipedia": "hr:Utvrda Royal"
+    }
+  },
+  {
+    "type": "way",
+    "id": 172461166,
+    "center": {
+      "lat": 42.6422305,
+      "lon": 18.1124137
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Revelin",
+      "name:it": "Forte Revelin",
+      "wikidata": "Q4679200",
+      "wikimedia_commons": "Category:Fort Revelin",
+      "wikipedia": "hr:Tvrđava Revelin"
+    }
+  },
+  {
+    "type": "way",
+    "id": 172618650,
+    "center": {
+      "lat": 42.6420878,
+      "lon": 18.1123733
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 173272537,
+    "center": {
+      "lat": 44.9865498,
+      "lon": 14.903401
+    },
+    "tags": {
+      "access": "yes",
+      "addr:housenumber": "3",
+      "addr:street": "Nehajski put",
+      "alt_name": "Kula Nehaj",
+      "building": "yes",
+      "building:material": "stone",
+      "ele": "62",
+      "fee": "yes",
+      "height": "18",
+      "historic": "fort",
+      "name": "Tvrđava Nehaj",
+      "name:de": "Festung Nehaj",
+      "name:en": "Fortress of Nehaj",
+      "name:fr": "Fortresse Nehaj",
+      "name:it": "Fortezza Nehaj",
+      "opening_hours": "Jul-Aug 09:00-21:00; May-Jun,Sep-Oct 10:00-18:00",
+      "operator": "Gradski musej Senj",
+      "roof:shape": "flat",
+      "wikidata": "Q1408951",
+      "wikipedia": "hr:Tvrđava Nehaj"
+    }
+  },
+  {
+    "type": "way",
+    "id": 175054167,
+    "center": {
+      "lat": 44.8552433,
+      "lon": 13.9076449
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "fort",
+      "name": "Fort Turtian",
+      "wikidata": "Q16115360",
+      "wikipedia": "hr:Fort Turtian"
+    }
+  },
+  {
+    "type": "way",
+    "id": 176952926,
+    "center": {
+      "lat": 44.9940721,
+      "lon": 13.7341402
+    },
+    "tags": {
+      "building": "bunker",
+      "historic": "fort",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Fort_Benedetto.jpg",
+      "name": "Baterija Benedetto",
+      "name:de": "Küsten-Batterie Benedetto"
+    }
+  },
+  {
+    "type": "way",
+    "id": 180367431,
+    "center": {
+      "lat": 42.8369165,
+      "lon": 17.6967744
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Veliki Kaštio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 180714935,
+    "center": {
+      "lat": 43.0285482,
+      "lon": 17.6068385
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Kula Norinska",
+      "name:it": "Torre di Norin",
+      "ruins": "yes",
+      "wikidata": "Q12635023",
+      "wikipedia": "hr:Kula Norinska (utvrda)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 191745607,
+    "center": {
+      "lat": 42.6430904,
+      "lon": 18.1084502
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 193849369,
+    "center": {
+      "lat": 43.0094639,
+      "lon": 17.5658945
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "loc_name": "Fortica",
+      "name": "Brštanik",
+      "ref:hr:uzkb": "Z-6015",
+      "ruins": "yes",
+      "wikidata": "Q25556354",
+      "wikipedia": "hr:Brštanik"
+    }
+  },
+  {
+    "type": "way",
+    "id": 194940586,
+    "center": {
+      "lat": 42.9585546,
+      "lon": 17.1306749
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Tvrđava sv. Vlaha"
+    }
+  },
+  {
+    "type": "way",
+    "id": 199153648,
+    "center": {
+      "lat": 44.9988025,
+      "lon": 13.7255389
+    },
+    "tags": {
+      "access": "permit",
+      "building": "bunker",
+      "historic": "fort",
+      "name": "Fort Forno",
+      "name:de": "Küsten-Fort Forno",
+      "start_date": "1904",
+      "wikidata": "Q12631099",
+      "wikipedia": "hr:Fort Forno"
+    }
+  },
+  {
+    "type": "way",
+    "id": 203809968,
+    "center": {
+      "lat": 43.2056274,
+      "lon": 17.3657256
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Gradina",
+      "ruins": "yes",
+      "wikidata": "Q61685632",
+      "wikipedia": "hr:Gradina (Vrgorac)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 207485496,
+    "center": {
+      "lat": 42.39268,
+      "lon": 18.5330079
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Utvrda na Prevlaci",
+      "name:en": "Fort Prevlaka"
+    }
+  },
+  {
+    "type": "way",
+    "id": 208087226,
+    "center": {
+      "lat": 42.8427163,
+      "lon": 17.6958266
+    },
+    "tags": {
+      "access": "yes",
+      "barrier": "city_wall",
+      "building": "yes",
+      "ele": "250",
+      "height": "15",
+      "heritage": "2",
+      "historic": "fort",
+      "man_made": "tower",
+      "material": "stone",
+      "name": "Pozvizd",
+      "tower:construction": "freestanding",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "way",
+    "id": 228237167,
+    "center": {
+      "lat": 44.8727594,
+      "lon": 15.2339074
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Tvrđava Fortica",
+      "ref:hr:uzkb": "Z-322",
+      "ruins": "yes",
+      "wikidata": "Q105946478",
+      "wikipedia": "hr:Fortica (Otočac)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 228889609,
+    "center": {
+      "lat": 43.9051019,
+      "lon": 15.1351994
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "castle",
+      "name": "Grpašćak"
+    }
+  },
+  {
+    "type": "way",
+    "id": 229284213,
+    "center": {
+      "lat": 43.4291711,
+      "lon": 16.890872
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "fort",
+      "name": "Utvrda Duare",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 230741899,
+    "center": {
+      "lat": 42.7859031,
+      "lon": 17.8932985
+    },
+    "tags": {
+      "access": "yes",
+      "addr:city": "Slano",
+      "addr:housenumber": "2",
+      "addr:postcode": "20232",
+      "addr:street": "Put uz Komardu (Uz Dvor)",
+      "building": "yes",
+      "castle_type": "palace",
+      "contact:facebook": "rectorspalace",
+      "historic": "castle",
+      "name": "Knežev dvor Slano",
+      "name:en": "Rector's Palace Slano",
+      "phone": "+385 914238604",
+      "website": "https://dpds.hr/knezev-dvor-u-slanomee/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 230969970,
+    "center": {
+      "lat": 44.8608889,
+      "lon": 13.8084223
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Fort Ovina",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 234249146,
+    "center": {
+      "lat": 43.449791,
+      "lon": 17.2140348
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Tvrđava Topana",
+      "wikidata": "Q97231295"
+    }
+  },
+  {
+    "type": "way",
+    "id": 245264300,
+    "center": {
+      "lat": 43.7351893,
+      "lon": 15.7890326
+    },
+    "tags": {
+      "access": "private",
+      "historic": "castle",
+      "name": "ex-ljetnikovac Fausta Vrančića",
+      "wikidata": "Q130473946"
+    }
+  },
+  {
+    "type": "way",
+    "id": 250734212,
+    "center": {
+      "lat": 42.8453643,
+      "lon": 17.7034248
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Koruna",
+      "note": "don't use satellite imagery to draw wall",
+      "source": "gps log & aerial imagery"
+    }
+  },
+  {
+    "type": "way",
+    "id": 250734215,
+    "center": {
+      "lat": 42.8423911,
+      "lon": 17.6999392
+    },
+    "tags": {
+      "area": "yes",
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone",
+      "note": "don't use satellite imagery to draw wall",
+      "source": "gps log & aerial imagery"
+    }
+  },
+  {
+    "type": "way",
+    "id": 250734827,
+    "center": {
+      "lat": 42.8402882,
+      "lon": 17.6955855
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "building": "yes",
+      "heritage": "2",
+      "historic": "fort",
+      "man_made": "tower",
+      "material": "stone",
+      "name": "Stoviš",
+      "note": "don't use satellite imagery to draw wall",
+      "source": "gps log & aerial imagery",
+      "tower:construction": "freestanding",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "way",
+    "id": 250734828,
+    "center": {
+      "lat": 42.8389667,
+      "lon": 17.6937601
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "building": "yes",
+      "heritage": "2",
+      "historic": "citywalls",
+      "material": "stone",
+      "note": "don't use satellite imagery to draw wall",
+      "source": "gps log & aerial imagery"
+    }
+  },
+  {
+    "type": "way",
+    "id": 273326169,
+    "center": {
+      "lat": 44.998333,
+      "lon": 15.1316498
+    },
+    "tags": {
+      "alt_name": "Brinje",
+      "historic": "castle",
+      "name": "Sokolac",
+      "wikidata": "Q1014016",
+      "wikipedia": "hr:Sokolac (utvrda)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 298882937,
+    "center": {
+      "lat": 44.0339139,
+      "lon": 15.6096917
+    },
+    "tags": {
+      "heritage": "2",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Kaštel Benković",
+      "ref:hr:uzkb": "N-27",
+      "wikidata": "Q20526559",
+      "wikipedia": "hr:Kaštel Benković"
+    }
+  },
+  {
+    "type": "way",
+    "id": 301632762,
+    "center": {
+      "lat": 42.7096391,
+      "lon": 17.9025149
+    },
+    "tags": {
+      "amenity": "place_of_worship",
+      "building": "fort",
+      "church:type": "chapel",
+      "denomination": "roman_catholic",
+      "diocese": "Dubrovačka biskupija",
+      "historic": "fort",
+      "name": "crkva svetog Duha",
+      "parish": "Župa Gospe od Milosti (Suđurađ)",
+      "religion": "christian",
+      "source": "survey, Bing",
+      "start_date": "1578"
+    }
+  },
+  {
+    "type": "way",
+    "id": 344508450,
+    "center": {
+      "lat": 43.516691,
+      "lon": 16.2509326
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Mala palača Ćipiko",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "wikidata": "Q16116710",
+      "wikipedia": "hr:Palača Ćipiko"
+    }
+  },
+  {
+    "type": "way",
+    "id": 360816061,
+    "center": {
+      "lat": 43.5457604,
+      "lon": 16.4256502
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Nadbiskupska palača",
+      "wikidata": "Q16112377",
+      "wikipedia": "hr:Nadbiskupska palača u Kaštel Sućurcu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 363020693,
+    "center": {
+      "lat": 44.9136874,
+      "lon": 13.7619904
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "building": "yes",
+      "historic": "fort",
+      "name": "Fort Tegetthoff",
+      "wikidata": "Q12631114",
+      "wikipedia": "hr:Fort Tegetthoff"
+    }
+  },
+  {
+    "type": "way",
+    "id": 363223698,
+    "center": {
+      "lat": 44.1119,
+      "lon": 15.2278201
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 363271836,
+    "center": {
+      "lat": 44.8938423,
+      "lon": 13.7491575
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 363291213,
+    "center": {
+      "lat": 44.1140174,
+      "lon": 15.2276554
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palača Ghirardini"
+    }
+  },
+  {
+    "type": "way",
+    "id": 364214998,
+    "center": {
+      "lat": 44.1170619,
+      "lon": 15.2208342
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 367716170,
+    "center": {
+      "lat": 44.8367847,
+      "lon": 13.8317268
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Battery San Giovanni",
+      "start_date": "1886",
+      "wikidata": "Q12641676",
+      "wikipedia": "hr:San Giovanni"
+    }
+  },
+  {
+    "type": "way",
+    "id": 374709102,
+    "center": {
+      "lat": 44.1123536,
+      "lon": 15.2293443
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 380657936,
+    "center": {
+      "lat": 44.1152447,
+      "lon": 15.2284233
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 391660667,
+    "center": {
+      "lat": 44.0719411,
+      "lon": 15.15927
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Tvrđava sv. Mihovila",
+      "name:de": "Festung St. Michael",
+      "protect_class": "22",
+      "ref:hr:uzkb": "Z-1564",
+      "ruins": "yes",
+      "start_date": "13C",
+      "tourism": "attraction",
+      "website": "https://registar.kulturnadobra.hr/#/details/Z-1564",
+      "wheelchair": "no",
+      "wikidata": "Q2115875",
+      "wikipedia": "hr:Tvrđava sv. Mihovila u Prekom"
+    }
+  },
+  {
+    "type": "way",
+    "id": 394292120,
+    "center": {
+      "lat": 44.1817919,
+      "lon": 15.5495603
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 394292121,
+    "center": {
+      "lat": 44.1823092,
+      "lon": 15.5493925
+    },
+    "tags": {
+      "alt_name": "Stari grad Novigrad",
+      "historic": "fort",
+      "name": "Tvrđava Fortica",
+      "ruins": "yes",
+      "wikidata": "Q7064901",
+      "wikipedia": "en:Novigrad Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 394365508,
+    "center": {
+      "lat": 44.0335257,
+      "lon": 15.5676119
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "fort",
+      "name": "Kličevica",
+      "ref:hr:uzkb": "Z-1226",
+      "start_date": "1453",
+      "wikidata": "Q56196501"
+    }
+  },
+  {
+    "type": "way",
+    "id": 397584666,
+    "center": {
+      "lat": 43.3560803,
+      "lon": 16.6110795
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Dvorac Cerinić"
+    }
+  },
+  {
+    "type": "way",
+    "id": 433305635,
+    "center": {
+      "lat": 43.8293442,
+      "lon": 15.2624078
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "name": "Utvrda Tureta",
+      "name:en": "Fortress of Tureta",
+      "ruins": "yes",
+      "seamark:landmark:category": "tower",
+      "seamark:name": "Utvrda Tureta",
+      "seamark:type": "landmark",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 442805492,
+    "center": {
+      "lat": 44.5252866,
+      "lon": 15.0744694
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "castle",
+      "material": "stone",
+      "name": "Fortica",
+      "ruins": "yes",
+      "wikidata": "Q105943062",
+      "wikipedia": "hu:Fortica (Karlobag)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 463338886,
+    "center": {
+      "lat": 44.0965288,
+      "lon": 16.0467705
+    },
+    "tags": {
+      "alt_name": "Kegalj-grad",
+      "area": "yes",
+      "historic": "castle",
+      "name": "Kula Keglevića",
+      "ruins": "yes",
+      "wikidata": "Q12634391"
+    }
+  },
+  {
+    "type": "way",
+    "id": 492743098,
+    "center": {
+      "lat": 43.9242874,
+      "lon": 15.6800506
+    },
+    "tags": {
+      "area": "yes",
+      "building": "fortification",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Kaštel Budak",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 512637002,
+    "center": {
+      "lat": 44.5147803,
+      "lon": 14.2958784
+    },
+    "tags": {
+      "building": "yes",
+      "description": "Nekadašnja karaula JNA",
+      "historic": "fort",
+      "name": "Vela Straža",
+      "name:it": "Ex Posto di Avvistamento",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 517501231,
+    "center": {
+      "lat": 44.8556853,
+      "lon": 13.8138909
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Fort Stoja",
+      "wikidata": "Q12631117",
+      "wikipedia": "hr:Fort Stoja"
+    }
+  },
+  {
+    "type": "way",
+    "id": 521161667,
+    "center": {
+      "lat": 44.9987684,
+      "lon": 13.7314564
+    },
+    "tags": {
+      "access": "yes",
+      "building": "bunker",
+      "historic": "fort",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Batterie_Caluzzi.jpg",
+      "name": "Baterija Caluzzi",
+      "name:de": "Mörser Batterie Caluzzi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 524637043,
+    "center": {
+      "lat": 44.1147723,
+      "lon": 15.2288694
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 545369530,
+    "center": {
+      "lat": 42.8379999,
+      "lon": 17.6953863
+    },
+    "tags": {
+      "addr:city": "Ston",
+      "addr:housenumber": "14",
+      "addr:postcode": "20230",
+      "addr:street": "Placa",
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Biskupska palača"
+    }
+  },
+  {
+    "type": "way",
+    "id": 564155365,
+    "center": {
+      "lat": 43.9770806,
+      "lon": 16.03072
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Nečven",
+      "ruins": "yes",
+      "wikidata": "Q7021663",
+      "wikipedia": "hr:Nečven"
+    }
+  },
+  {
+    "type": "way",
+    "id": 588150697,
+    "center": {
+      "lat": 43.5082929,
+      "lon": 16.4386809
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palača Milesi",
+      "name:de": "Palast Milesi",
+      "roof:material": "roof_tiles",
+      "roof:shape": "hipped",
+      "wikidata": "Q65150868",
+      "wikimedia_commons": "Category:Milesi mansion",
+      "wikipedia": "hr:Palača Milesi u Splitu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 591397151,
+    "center": {
+      "lat": 44.2926407,
+      "lon": 15.4598176
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Utvrda Paklarić",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 609600200,
+    "center": {
+      "lat": 44.1113246,
+      "lon": 15.228579
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 610822361,
+    "center": {
+      "lat": 44.1109466,
+      "lon": 15.2306649
+    },
+    "tags": {
+      "defensive_works": "hornwork",
+      "historic": "fort",
+      "name": "Utvrda Forte",
+      "name:de": "Festung Forte",
+      "name:en": "Forte Fortress",
+      "name:fr": "La Place-Forte",
+      "name:it": "Il Forte"
+    }
+  },
+  {
+    "type": "way",
+    "id": 616135311,
+    "center": {
+      "lat": 44.877132,
+      "lon": 15.6144285
+    },
+    "tags": {
+      "alt_name": "Ruine Kozjak",
+      "building": "ruins",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "name": "Krčingrad",
+      "name:de": "Burgruine Krčingrad",
+      "ref:hr:uzkb": "Z-5692",
+      "ruins": "yes",
+      "start_date": "late C13",
+      "wikidata": "Q56055220"
+    }
+  },
+  {
+    "type": "way",
+    "id": 625302658,
+    "center": {
+      "lat": 43.1483983,
+      "lon": 16.7030624
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "ruins",
+      "name": "Grad Galešnik",
+      "ruins": "castle",
+      "tourism": "attraction",
+      "wikipedia": "hr:Galešnik (utvrda)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 636281481,
+    "center": {
+      "lat": 44.8834891,
+      "lon": 13.8909996
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "San Daniele"
+    }
+  },
+  {
+    "type": "way",
+    "id": 653117571,
+    "center": {
+      "lat": 42.6419968,
+      "lon": 18.1109533
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 653117906,
+    "center": {
+      "lat": 42.6400672,
+      "lon": 18.1078027
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 668103697,
+    "center": {
+      "lat": 42.639263,
+      "lon": 18.110971
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 668103698,
+    "center": {
+      "lat": 42.6403379,
+      "lon": 18.1078086
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 668142199,
+    "center": {
+      "lat": 42.6418069,
+      "lon": 18.1118002
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 668149629,
+    "center": {
+      "lat": 42.6413268,
+      "lon": 18.1112066
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 668155584,
+    "center": {
+      "lat": 42.640912,
+      "lon": 18.1111969
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 668156263,
+    "center": {
+      "lat": 42.6415303,
+      "lon": 18.1116142
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 668156509,
+    "center": {
+      "lat": 42.6418245,
+      "lon": 18.1117847
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 668283216,
+    "center": {
+      "lat": 42.6422826,
+      "lon": 18.1087006
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 669518116,
+    "center": {
+      "lat": 42.6896944,
+      "lon": 17.948918
+    },
+    "tags": {
+      "building": "ruins",
+      "historic": "fort",
+      "name": "Utvrda Sutvrač",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 669664855,
+    "center": {
+      "lat": 43.2058569,
+      "lon": 17.3666003
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "man_made": "tower",
+      "name": "Avala",
+      "tower:type": "defensive",
+      "wikidata": "Q61685601",
+      "wikipedia": "hr:Avala (kula u Vrgorcu)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 695054925,
+    "center": {
+      "lat": 42.9504692,
+      "lon": 17.565771
+    },
+    "tags": {
+      "alt_name": "Smrden grad",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Smrdan grad",
+      "ruins": "yes",
+      "wikidata": "Q29440133",
+      "wikipedia": "hr:Smrdan grad"
+    }
+  },
+  {
+    "type": "way",
+    "id": 696198671,
+    "center": {
+      "lat": 43.5152791,
+      "lon": 16.2473699
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "heritage": "2",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Tvrđava Kamerlengo",
+      "name:de": "Festung Kamerlengo",
+      "name:en": "Kamerlengo Castle",
+      "name:it": "Fortezza del Camerlengo",
+      "ref:hr:uzkb": "Z-3634",
+      "wikidata": "Q3182749",
+      "wikipedia": "hr:Kaštel Kamerlengo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 737336738,
+    "center": {
+      "lat": 43.5937129,
+      "lon": 16.7155229
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "loc_name": "Kuletina",
+      "name": "Nutjak",
+      "ref:hr:uzkb": "Z-5289",
+      "ruins": "yes",
+      "wikidata": "Q12638657",
+      "wikipedia": "hr:Nutjak"
+    }
+  },
+  {
+    "type": "way",
+    "id": 776787433,
+    "center": {
+      "lat": 44.44356,
+      "lon": 15.0544943
+    },
+    "tags": {
+      "addr:housenumber": "5",
+      "addr:postcode": "23250",
+      "addr:street": "Trg Kralja Petra Kresimira IV",
+      "alt_name": "Knežev dvor",
+      "building": "palace",
+      "castle_type": "palace",
+      "heritage": "yes",
+      "heritage:operator": "Kulturno dobro",
+      "historic": "castle",
+      "name": "Kneževa palača",
+      "name:hr": "Kneževa palača",
+      "ref:HR:rzkd": "Z-5309",
+      "tourism": "attraction",
+      "wikipedia": "hr:Pag (grad)#Spomenici i znamenitosti"
+    }
+  },
+  {
+    "type": "way",
+    "id": 792929428,
+    "center": {
+      "lat": 42.6416273,
+      "lon": 18.1068189
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 792936837,
+    "center": {
+      "lat": 42.6420392,
+      "lon": 18.1123322
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 792938105,
+    "center": {
+      "lat": 42.649927,
+      "lon": 18.110679
+    },
+    "tags": {
+      "alt_name": "Fort Impérial",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Tvrđava Imperial",
+      "name:fr": "Fort Impérial",
+      "start_date": "1806",
+      "tourism": "attraction",
+      "wikidata": "Q12644250",
+      "wikimedia_commons": "Category:Fort Imperial",
+      "wikipedia": "hr:Imperijal (tvrđava)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 836137910,
+    "center": {
+      "lat": 44.2000313,
+      "lon": 15.6828343
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Tvrđava Kurjaković",
+      "ruins": "yes",
+      "website": "https://tz-obrovac.hr/tvrdava-kurjakovic/",
+      "wikidata": "Q105946087",
+      "wikipedia": "hr:Tvrđava Kurjaković"
+    }
+  },
+  {
+    "type": "way",
+    "id": 836138320,
+    "center": {
+      "lat": 44.3229357,
+      "lon": 15.2553614
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Fortica",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 836335058,
+    "center": {
+      "lat": 44.0141939,
+      "lon": 16.4156635
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Glavaš (Dinarić)",
+      "ruins": "yes",
+      "wikidata": "Q3407142"
+    }
+  },
+  {
+    "type": "way",
+    "id": 843280377,
+    "center": {
+      "lat": 42.6392257,
+      "lon": 18.1109716
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 843280379,
+    "center": {
+      "lat": 42.6399956,
+      "lon": 18.1118145
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 852349665,
+    "center": {
+      "lat": 44.9100118,
+      "lon": 14.009358
+    },
+    "tags": {
+      "access": "yes",
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 864633120,
+    "center": {
+      "lat": 43.6084451,
+      "lon": 16.7989948
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "fort",
+      "name": "utvrda Čačvina",
+      "ref:hr:uzkb": "Z-3920",
+      "ruins": "yes",
+      "wikidata": "Q8079687",
+      "wikipedia": "hr:Čačvina (utvrda)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 870438422,
+    "center": {
+      "lat": 44.5818875,
+      "lon": 14.9855745
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 903910149,
+    "center": {
+      "lat": 42.5422715,
+      "lon": 18.4090842
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Sokol grad",
+      "ref:hr:uzkb": "Z-1616",
+      "wikidata": "Q12759022",
+      "wikipedia": "hr:Sokol grad (Konavle)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 914424153,
+    "center": {
+      "lat": 43.7791912,
+      "lon": 16.5545263
+    },
+    "tags": {
+      "alt_name": "Bićin grad",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Potravnik",
+      "name:en": "Potravlje Fortress",
+      "name:hu": "Travnik vára",
+      "ruins": "yes",
+      "wikidata": "Q7235127",
+      "wikipedia": "hr:Potravnik"
+    }
+  },
+  {
+    "type": "way",
+    "id": 917102628,
+    "center": {
+      "lat": 42.7391748,
+      "lon": 17.8571246
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Baterija"
+    }
+  },
+  {
+    "type": "way",
+    "id": 943373670,
+    "center": {
+      "lat": 43.5104037,
+      "lon": 16.4405351
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "defensive_works": "bastion",
+      "fortification_type": "bastion",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "archaeological_site",
+      "name": "Bedem Cornaro",
+      "ref:hr:uzkb": "Z-7058",
+      "wikidata": "Q65152489",
+      "wikimedia_commons": "Category:Bastion Cornaro in Split",
+      "wikipedia": "hr:Bedem Cornaro u Splitu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 977528150,
+    "center": {
+      "lat": 42.6403512,
+      "lon": 18.1444888
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 977528151,
+    "center": {
+      "lat": 42.6364713,
+      "lon": 18.1385543
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 977528155,
+    "center": {
+      "lat": 42.6427233,
+      "lon": 18.1389712
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Utvrda Dolić Mali"
+    }
+  },
+  {
+    "type": "way",
+    "id": 977528161,
+    "center": {
+      "lat": 42.6555188,
+      "lon": 18.127805
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 977528165,
+    "center": {
+      "lat": 42.6629696,
+      "lon": 18.1146164
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Utvrda Gradac Mali",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 977528170,
+    "center": {
+      "lat": 42.6631272,
+      "lon": 18.1176197
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Utvrda Gradac",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 977528175,
+    "center": {
+      "lat": 42.6598659,
+      "lon": 18.1042003
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Utvrda Strinčjera",
+      "ruins": "castle",
+      "wikidata": "Q12644252",
+      "wikipedia": "sh:Utvrda Strinčjera"
+    }
+  },
+  {
+    "type": "way",
+    "id": 977596260,
+    "center": {
+      "lat": 42.6728557,
+      "lon": 18.0765824
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 977596264,
+    "center": {
+      "lat": 42.6731576,
+      "lon": 18.0748781
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 977596893,
+    "center": {
+      "lat": 42.645438,
+      "lon": 18.1352332
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Utvrda Dolić",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 987089814,
+    "center": {
+      "lat": 42.6418227,
+      "lon": 18.1118094
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 996836409,
+    "center": {
+      "lat": 43.7350204,
+      "lon": 15.8907742
+    },
+    "tags": {
+      "addr:housenumber": "2",
+      "addr:street": "Dobrić",
+      "alt_name": "Kuća Kečkemet",
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palača Divnić"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1005839575,
+    "center": {
+      "lat": 42.5822669,
+      "lon": 18.227021
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1017803230,
+    "center": {
+      "lat": 43.735202,
+      "lon": 15.8906292
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palača Marenci"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1017814403,
+    "center": {
+      "lat": 43.7353803,
+      "lon": 15.8915093
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palača Draganić"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1017818483,
+    "center": {
+      "lat": 43.7351312,
+      "lon": 15.8912265
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palača Galbiani"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1025703784,
+    "center": {
+      "lat": 42.8428543,
+      "lon": 17.6944693
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "building": "yes",
+      "heritage": "2",
+      "historic": "fort",
+      "man_made": "tower",
+      "material": "stone",
+      "note": "zbog velike strmine satelitska snimka odstupa do 50 m",
+      "source": "gps log & bing",
+      "tower:construction": "freestanding",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1025707470,
+    "center": {
+      "lat": 42.905751,
+      "lon": 17.5353507
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "man_made": "tower",
+      "material": "stone",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1036218326,
+    "center": {
+      "lat": 43.0849026,
+      "lon": 17.5658684
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Vratar",
+      "ruins": "yes",
+      "wikidata": "Q29440107",
+      "wikipedia": "hr:Vratar (utvrda)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1038079891,
+    "center": {
+      "lat": 44.9387874,
+      "lon": 13.7414679
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "fort",
+      "name": "Fort Brioni Minor",
+      "wikidata": "Q12631094",
+      "wikipedia": "hr:Fort Brioni Minor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1038079927,
+    "center": {
+      "lat": 44.8638231,
+      "lon": 13.8004463
+    },
+    "tags": {
+      "building": "bunker",
+      "historic": "fort",
+      "name": "Tvrđava Muzil"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1038079942,
+    "center": {
+      "lat": 44.8661657,
+      "lon": 13.8536088
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Utvrda San Michele",
+      "name:de": "Fort San Michele",
+      "name:it": "Forte San Michele",
+      "start_date": "1851",
+      "wikidata": "Q16115351",
+      "wikipedia": "hr:Fort San Michele"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1038202063,
+    "center": {
+      "lat": 44.8864638,
+      "lon": 13.8103225
+    },
+    "tags": {
+      "barrier": "yes",
+      "building": "bunker",
+      "historic": "fort",
+      "name": "Fort Monte Grosso",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1079875626,
+    "center": {
+      "lat": 43.0739698,
+      "lon": 16.1966734
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Fort George",
+      "tourism": "attraction",
+      "wikidata": "Q112686578"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1098600135,
+    "center": {
+      "lat": 44.7485992,
+      "lon": 14.8014947
+    },
+    "tags": {
+      "alt_name": "Sv. Damjan",
+      "ele": "190",
+      "historic": "fort",
+      "historic:period": "byzantine",
+      "name": "Sv. Kuzme i Damjana",
+      "name:de": "St. Kuzma und Damjan",
+      "ruins": "yes",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1118685123,
+    "center": {
+      "lat": 43.2913468,
+      "lon": 17.04605
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Veliki kaštel",
+      "website": "https://www.kotisina-makarska.com/interpretacijski-centar-veliki-kastel/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1122901645,
+    "center": {
+      "lat": 42.6491057,
+      "lon": 18.136096
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1152505056,
+    "center": {
+      "lat": 43.3914216,
+      "lon": 16.2855836
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Kaštel Slavić",
+      "wikidata": "Q97648014",
+      "wikipedia": "hr:Kaštel Slavić u Grohotama"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1228017095,
+    "center": {
+      "lat": 44.8706585,
+      "lon": 13.8246421
+    },
+    "tags": {
+      "access": "no",
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "image": "https://commons.wikimedia.org/wiki/File:KaiserFranz.jpg",
+      "name": "Fort Kaiser Franz"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1230143660,
+    "center": {
+      "lat": 43.5476081,
+      "lon": 16.3391592
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Kaštel Pavla Cipika",
+      "wikidata": "Q5121289",
+      "wikipedia": "hr:Kaštel Pavla Cipika"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1244170267,
+    "center": {
+      "lat": 42.8399187,
+      "lon": 17.6947811
+    },
+    "tags": {
+      "area": "yes",
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone",
+      "note": "don't use satellite imagery to draw wall",
+      "source": "gps log & aerial imagery"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1244170269,
+    "center": {
+      "lat": 42.8398002,
+      "lon": 17.6962739
+    },
+    "tags": {
+      "area": "yes",
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone",
+      "note": "don't use satellite imagery to draw wall",
+      "source": "gps log & aerial imagery"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1276246494,
+    "center": {
+      "lat": 44.1116649,
+      "lon": 15.2278759
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1276246495,
+    "center": {
+      "lat": 44.110609,
+      "lon": 15.2266151
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297349981,
+    "center": {
+      "lat": 42.6426189,
+      "lon": 18.1092724
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297349982,
+    "center": {
+      "lat": 42.6427006,
+      "lon": 18.1090754
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297349983,
+    "center": {
+      "lat": 42.6427991,
+      "lon": 18.1089012
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297349984,
+    "center": {
+      "lat": 42.6428591,
+      "lon": 18.1087178
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297349985,
+    "center": {
+      "lat": 42.6424385,
+      "lon": 18.1094307
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297349986,
+    "center": {
+      "lat": 42.642337,
+      "lon": 18.1096692
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297349987,
+    "center": {
+      "lat": 42.6426509,
+      "lon": 18.1090315
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297349988,
+    "center": {
+      "lat": 42.64259,
+      "lon": 18.1092371
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297349989,
+    "center": {
+      "lat": 42.6428085,
+      "lon": 18.1086848
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297349990,
+    "center": {
+      "lat": 42.6427583,
+      "lon": 18.1088653
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297349991,
+    "center": {
+      "lat": 42.642651,
+      "lon": 18.1083383
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "citywalls",
+      "wall": "stone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297383710,
+    "center": {
+      "lat": 42.6389508,
+      "lon": 18.1096803
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1297393778,
+    "center": {
+      "lat": 42.6399292,
+      "lon": 18.1109597
+    },
+    "tags": {
+      "addr:city": "Dubrovnik",
+      "addr:country": "HR",
+      "addr:housenumber": "2",
+      "addr:postcode": "20000",
+      "addr:street": "Poljana Marina Držića",
+      "alt_name": "Palača Sorkočević",
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Biskupska palača"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1369148676,
+    "center": {
+      "lat": 43.0572582,
+      "lon": 16.1931466
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "fort",
+      "name": "Gospina Batarija",
+      "ref:hr:uzkb": "Z-6288",
+      "wikidata": "Q12631697",
+      "wikipedia": "hr:Gospina batarija"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1413510418,
+    "center": {
+      "lat": 43.3704279,
+      "lon": 17.1766345
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "ringfort",
+      "historic": "archaeological_site",
+      "historic:civilization": "illyrian",
+      "name": "Gradinica (Ilirska kružna utvrda)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1447187501,
+    "center": {
+      "lat": 44.883698,
+      "lon": 13.8072322
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Küsten-Batterie Valmaggiore"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1447187502,
+    "center": {
+      "lat": 44.8836873,
+      "lon": 13.8072185
+    },
+    "tags": {
+      "area": "yes",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1466041297,
+    "center": {
+      "lat": 42.6407623,
+      "lon": 18.1111723
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "two_sided": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1466480192,
+    "center": {
+      "lat": 42.6423678,
+      "lon": 18.107779
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1489808857,
+    "center": {
+      "lat": 42.9449434,
+      "lon": 17.5374343
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "fort",
+      "name": "Austrijska utvrda na brdu Glavica",
+      "ref:hr:uzkb": "P-5289",
+      "ruins": "yes",
+      "start_date": "C19"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1540763685,
+    "center": {
+      "lat": 44.9853509,
+      "lon": 19.0461729
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Utvrda Zvjezdangrad",
+      "name:hu": "Zvezdanvár",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1572451521,
+    "center": {
+      "lat": 44.8702868,
+      "lon": 13.8455855
+    },
+    "tags": {
+      "contact:phone": "+385 52 211 566",
+      "historic": "fort",
+      "name": "Mletačka utvrda",
+      "name:it": "Castello di Pola",
+      "name:pl": "Wenecka twierdza Kaśtel w Puli",
+      "url": "https://www.ppmi.hr/en/",
+      "wikidata": "Q12637178",
+      "wikipedia": "hr:Mletačka utvrda u Puli"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1581238194,
+    "center": {
+      "lat": 44.5214046,
+      "lon": 15.0881232
+    },
+    "tags": {
+      "alt_name": "Stari Vidovgrad;Drvišica",
+      "heritage": "1",
+      "heritage:operator": "Ministarstvo kulture i medija RH",
+      "historic": "archaeological_site",
+      "historic:period": "iron_age;roman;medieval",
+      "name": "Gradina",
+      "ref:hr:rkd": "Z-7390",
+      "site_type": "fortification;settlement"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2003902,
+    "center": {
+      "lat": 43.550663,
+      "lon": 16.3639766
+    },
+    "tags": {
+      "addr:city": "Kaštel Lukšić",
+      "addr:housenumber": "5",
+      "addr:postcode": "21215",
+      "addr:street": "Lušiško Brce",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Dvorac Vitturi",
+      "type": "multipolygon",
+      "wikidata": "Q12634379"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2839782,
+    "center": {
+      "lat": 44.1158928,
+      "lon": 15.2240727
+    },
+    "tags": {
+      "building": "yes",
+      "building:colour": "coral",
+      "building:levels": "2",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Biskupska palača",
+      "roof:material": "roof_tiles",
+      "roof:shape": "hipped",
+      "type": "multipolygon",
+      "wikidata": "Q20072838"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 6667179,
+    "center": {
+      "lat": 44.9887636,
+      "lon": 14.9030404
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Kaštel Ožegovićianum",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 9177502,
+    "center": {
+      "lat": 44.0099671,
+      "lon": 15.6686541
+    },
+    "tags": {
+      "castle_type": "castrum",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "name": "Asseria",
+      "ruins": "yes",
+      "type": "multipolygon",
+      "wikidata": "Q741219",
+      "wikipedia": "en:Asseria"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 10181015,
+    "center": {
+      "lat": 42.6921035,
+      "lon": 17.9414164
+    },
+    "tags": {
+      "access": "customers",
+      "building": "yes",
+      "historic": "fort",
+      "historic:civilization": "medieval",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 10553606,
+    "center": {
+      "lat": 44.0320737,
+      "lon": 15.3925793
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "building": "yes",
+      "castle_type": "fortress",
+      "height": "2",
+      "historic": "fort",
+      "historic:civilization": "medieval",
+      "man_made": "tower",
+      "material": "stone",
+      "name": "Kula Vrčevo",
+      "tower:type": "defensive",
+      "type": "multipolygon",
+      "wikidata": "Q65146049",
+      "wikipedia": "hr:Utvrda na Vrčevu"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 11493209,
+    "center": {
+      "lat": 43.8994104,
+      "lon": 15.445817
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Pustograd",
+      "ruins": "yes",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 12715023,
+    "center": {
+      "lat": 43.5105468,
+      "lon": 16.4377473
+    },
+    "tags": {
+      "alt_name": "Bašćun",
+      "archaeological_site": "fortification",
+      "defensive_works": "bastion",
+      "fortification_type": "bastion",
+      "historic": "archaeological_site",
+      "name": "Bedem Priuli",
+      "source": "Bing",
+      "start_date": "1667",
+      "type": "multipolygon",
+      "wikidata": "Q106840250",
+      "wikipedia": "hr:Bedem Priuli"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13374363,
+    "center": {
+      "lat": 43.7352425,
+      "lon": 15.8893503
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Kneževa palača",
+      "name:en": "The Duke's palace",
+      "roof:material": "roof_tiles",
+      "roof:shape": "hipped",
+      "type": "multipolygon",
+      "wikidata": "Q49098386"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13374364,
+    "center": {
+      "lat": 43.735551,
+      "lon": 15.8889926
+    },
+    "tags": {
+      "addr:city": "Šibenik",
+      "addr:housenumber": "1",
+      "addr:street": "Obala palih omladinaca",
+      "building": "palace",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Biskupska palača",
+      "ref:hr:uzkb": "Z-2018",
+      "start_date": "C14..C19",
+      "type": "multipolygon",
+      "wikidata": "Q16089469",
+      "wikipedia": "hr:Biskupska palača u Šibeniku"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13900200,
+    "center": {
+      "lat": 44.034665,
+      "lon": 16.1930512
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Kninska tvrđava",
+      "name:de": "Knin Festung",
+      "name:en": "Knin Fortress",
+      "name:hu": "Knin vára",
+      "toilets:wheelchair": "no",
+      "type": "multipolygon",
+      "wheelchair": "limited",
+      "wikidata": "Q3514386",
+      "wikipedia": "hr:Kninska tvrđava"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13902298,
+    "center": {
+      "lat": 44.9001559,
+      "lon": 13.8637039
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Fort Valmarin",
+      "type": "multipolygon",
+      "wikidata": "Q12631118",
+      "wikipedia": "hr:Fort Valmarin"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13902300,
+    "center": {
+      "lat": 44.8470712,
+      "lon": 13.8335347
+    },
+    "tags": {
+      "building": "bunker",
+      "historic": "fort",
+      "name": "Fort Bourguignon",
+      "type": "multipolygon",
+      "wikidata": "Q12631086"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13902302,
+    "center": {
+      "lat": 44.8353862,
+      "lon": 13.8871505
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Fort Castiun",
+      "name:hr": "Utvrda Pomer",
+      "type": "multipolygon",
+      "wikidata": "Q12631097",
+      "wikipedia": "hr:Fort Castiun"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13902305,
+    "center": {
+      "lat": 44.87362,
+      "lon": 13.7946605
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Utvrda Marie Louise",
+      "name:de": "Fort Marie Louise",
+      "name:en": "Fort Marie Louise",
+      "ruins": "yes",
+      "start_date": "1823",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13902307,
+    "center": {
+      "lat": 44.89183,
+      "lon": 13.797947
+    },
+    "tags": {
+      "access": "private",
+      "historic": "fort",
+      "name": "Fort Punta Christo",
+      "type": "multipolygon",
+      "website": "https://www.fortpuntachristo.net/",
+      "wikidata": "Q12631111",
+      "wikipedia": "hr:Fort Punta Christo"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13902308,
+    "center": {
+      "lat": 44.8821145,
+      "lon": 13.8150621
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Fort Monte Munide",
+      "ruins": "yes",
+      "type": "multipolygon",
+      "wikipedia": "hr:Fort Munida"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 15744342,
+    "center": {
+      "lat": 44.9786017,
+      "lon": 14.9852351
+    },
+    "tags": {
+      "bunker_type": "pillbox",
+      "historic": "fort",
+      "military": "bunker",
+      "name": "Utvrda Vratnik",
+      "ruins": "yes",
+      "type": "site"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 16562370,
+    "center": {
+      "lat": 44.1138076,
+      "lon": 15.2267311
+    },
+    "tags": {
+      "historic": "citywalls",
+      "name": "Gradske zidine",
+      "type": "site"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 16807717,
+    "center": {
+      "lat": 43.5501354,
+      "lon": 16.3446418
+    },
+    "tags": {
+      "addr:housenumber": "1",
+      "addr:street": "Trg Brce",
+      "building": "yes",
+      "historic": "fort",
+      "name": "Kaštel Koriolana Cipika",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "type": "multipolygon",
+      "wikidata": "Q12634374",
+      "wikipedia": "hr:Kaštel Koriolana Cipika"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 19789389,
+    "center": {
+      "lat": 44.883698,
+      "lon": 13.8072322
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "node",
+    "id": 954300494,
+    "lat": 45.3417002,
+    "lon": 15.5042136,
+    "tags": {
+      "historic": "castle",
+      "name": "Skrad",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1376228786,
+    "lat": 45.418113,
+    "lon": 15.3010452,
+    "tags": {
+      "historic": "ruins",
+      "name": "Stari grad Stelnik",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1509002329,
+    "lat": 46.16977,
+    "lon": 16.13959,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Židovina",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1509133934,
+    "lat": 46.16643,
+    "lon": 16.08443,
+    "tags": {
+      "castle_type": "defensive",
+      "ele": "745",
+      "historic": "castle",
+      "historic:civilization": "medieval_christianity",
+      "name": "Oštrcgrad",
+      "ruins": "yes",
+      "source": "https://hrcak.srce.hr/file/419149"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1509133952,
+    "lat": 46.1787757,
+    "lon": 16.0645173,
+    "tags": {
+      "castle_type": "defensive",
+      "ele": "520",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Pusti Lobor",
+      "ref:hr:uzkb": "Z-7694",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1759417272,
+    "lat": 45.8209845,
+    "lon": 15.8307946,
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "fort",
+      "name": "Susedgrad",
+      "name:hu": "Szomszédvár",
+      "name:hy": "Սուսեդգրադ",
+      "name:ru": "Сусеград",
+      "name:sr": "Суседград",
+      "ref:hr:uzkb": "RZG-0086-1969.",
+      "ruins": "yes",
+      "wikidata": "Q12643002",
+      "wikimedia_commons": "Category:Susedgrad Castle",
+      "wikipedia": "hr:Susedgrad"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1920698158,
+    "lat": 45.1711295,
+    "lon": 14.1373304,
+    "tags": {
+      "historic": "castle",
+      "name": "Kastell von Krsan"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2002445242,
+    "lat": 45.4942441,
+    "lon": 17.8507713,
+    "tags": {
+      "alt_name": "Stari grad Oršulić",
+      "ele": "670",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "ruins",
+      "name": "Stari grad Orahovica",
+      "ref:hr:uzkb": "Z-376",
+      "ruins": "castle",
+      "website": "http://tzgorahovica.hr/turizam/stari-grad",
+      "wikidata": "Q16112267",
+      "wikipedia": "hr:Stari grad, Orahovica"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2694130636,
+    "lat": 45.4436725,
+    "lon": 14.0812809,
+    "tags": {
+      "access": "yes",
+      "ele": "823",
+      "historic": "ruins",
+      "historic:civilization": "medieval",
+      "name": "Gradina Rašpor",
+      "natural": "peak",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2728608475,
+    "lat": 45.2161142,
+    "lon": 15.6839002,
+    "tags": {
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Klokoč",
+      "ref:hr:uzkb": "Z-290",
+      "ruins": "yes",
+      "wikidata": "Q6421226",
+      "wikipedia": "hr:Klokoč (utvrda)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3017314415,
+    "lat": 45.2070626,
+    "lon": 14.5536088,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "name": "Fortičina",
+      "opening_hours": "24/7",
+      "website": "https://www.info-krk.com/en/omisalj/culture/287/forticina",
+      "wheelchair": "no",
+      "wikidata": "Q131290111"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4344334313,
+    "lat": 45.1246965,
+    "lon": 13.8090111,
+    "tags": {
+      "historic": "castle",
+      "name": "Kastel Parentin",
+      "name:it": "Monparentin",
+      "ruins": "yes",
+      "website": "https://visitkanfanar.hr/en/attractions/dvigrad/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6115528472,
+    "lat": 45.3116885,
+    "lon": 17.4596328,
+    "tags": {
+      "historic": "fort",
+      "historic:civilization": "medieval",
+      "name": "Kula Gračanica",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6268059016,
+    "lat": 46.2212096,
+    "lon": 16.209361,
+    "tags": {
+      "historic": "ruins",
+      "name": "Utvrda Gradišće",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6610729391,
+    "lat": 46.3381876,
+    "lon": 16.1341083,
+    "tags": {
+      "historic": "castle",
+      "name": "Burg Vinica"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8281378602,
+    "lat": 45.3749957,
+    "lon": 16.3078208,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Klinac grad",
+      "wikipedia": "hr:Klinac grad"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8411268483,
+    "lat": 45.3111306,
+    "lon": 17.7603439,
+    "tags": {
+      "ele": "324",
+      "historic": "fort",
+      "historic:civilization": "medieval",
+      "name": "Viškovački grad",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8411331200,
+    "lat": 45.3052976,
+    "lon": 17.6345417,
+    "tags": {
+      "ele": "434",
+      "historic": "fort",
+      "historic:civilization": "medieval",
+      "name": "Vrhovački grad",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8411391495,
+    "lat": 45.3000165,
+    "lon": 17.5761831,
+    "tags": {
+      "ele": "367",
+      "historic": "fort",
+      "historic:civilization": "medieval",
+      "name": "Dolački stari grad",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8419391877,
+    "lat": 45.2825239,
+    "lon": 17.5950257,
+    "tags": {
+      "alt_name": "Gornja Vrbova grad",
+      "historic": "fort",
+      "historic:civilization": "medieval",
+      "name": "Vrbovački grad",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8807020753,
+    "lat": 45.2462685,
+    "lon": 14.5658175,
+    "tags": {
+      "access": "yes",
+      "historic": "fort",
+      "name": "Utvrda Almis",
+      "name:en": "Almis fort",
+      "name:it": "La fortezza di Almis",
+      "wikidata": "Q97238169",
+      "wikipedia": "hr:Bizantska tvrđava na Svetom Marku"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9251615144,
+    "lat": 45.4016793,
+    "lon": 16.2704078,
+    "tags": {
+      "historic": "ruins",
+      "name": "Stara Hrastovica",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9970745301,
+    "lat": 45.3141307,
+    "lon": 18.1870535,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "fort",
+      "name": "Utvrda Nevna",
+      "wikidata": "Q105946012"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10799778592,
+    "lat": 45.2780729,
+    "lon": 14.5808696,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Gradina Gradac",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11974924550,
+    "lat": 45.3491307,
+    "lon": 14.1106986,
+    "tags": {
+      "historic": "castle",
+      "name": "Kaštel Brigido"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12399522616,
+    "lat": 45.5026726,
+    "lon": 17.5639201,
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "historic:civilization": "middle-ages",
+      "name": "Kamengrad",
+      "ref:hr:uzkb": "Z-393",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13236768397,
+    "lat": 45.0026198,
+    "lon": 14.0315469,
+    "tags": {
+      "access": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Gradina Šiljar",
+      "start_date": "2025-10-16"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13682012745,
+    "lat": 45.9580308,
+    "lon": 16.2328712,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Kurija Lentulaj"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14206550802,
+    "lat": 45.2183266,
+    "lon": 15.6515358,
+    "tags": {
+      "fixme": "Pozicija nije točna, popraviti na licu mjesta",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Otmić",
+      "ref:hr:uzkb": "Z-288",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14277221651,
+    "lat": 46.2467249,
+    "lon": 16.0335385,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Stari grad Kamenica",
+      "ruins": "yes",
+      "source": "https://hrcak.srce.hr/file/404375"
+    }
+  },
+  {
+    "type": "way",
+    "id": 38483704,
+    "center": {
+      "lat": 45.7625615,
+      "lon": 18.1672092
+    },
+    "tags": {
+      "addr:housenumber": "1",
+      "addr:street": "Vukovarska ulica",
+      "building": "yes",
+      "castle_type": "stately",
+      "castle_type:de": "schloss",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Prandau",
+      "name:de": "Schloss Prandau",
+      "ref:hr:uzkb": "Z-1631",
+      "wikidata": "Q20527400",
+      "wikipedia": "hr:Dvorac Mailáth u Donjem Miholjcu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 43060545,
+    "center": {
+      "lat": 45.4917464,
+      "lon": 18.0929092
+    },
+    "tags": {
+      "addr:city": "Našice",
+      "addr:housenumber": "5",
+      "addr:postcode": "31500",
+      "addr:street": "Pejačevićev trg",
+      "building": "yes",
+      "building:architecture": "neo-baroque",
+      "castle_type": "stately",
+      "castle_type:de": "schloss",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Pejačević",
+      "ref:hr:uzkb": "Z-1656",
+      "start_date": "1812-01",
+      "wikidata": "Q12630303",
+      "wikipedia": "hr:Dvorac Pejačević u Našicama"
+    }
+  },
+  {
+    "type": "way",
+    "id": 62191848,
+    "center": {
+      "lat": 45.6716229,
+      "lon": 15.6469036
+    },
+    "tags": {
+      "building:condition": "partly_ruinous",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Dvorac Erdödy",
+      "name:en": "Castle Erdődy",
+      "ref:hr:uzkb": "Z-1574",
+      "wikidata": "Q98118776",
+      "wikipedia": "hr:Dvorac Erdődy u Jastrebarskom"
+    }
+  },
+  {
+    "type": "way",
+    "id": 75641791,
+    "center": {
+      "lat": 45.5458735,
+      "lon": 18.6793803
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Dvorac Mačkamama",
+      "wikidata": "Q1914845"
+    }
+  },
+  {
+    "type": "way",
+    "id": 76047761,
+    "center": {
+      "lat": 45.5609787,
+      "lon": 18.6772039
+    },
+    "tags": {
+      "addr:city": "Osijek",
+      "addr:housenumber": "2",
+      "addr:postcode": "31000",
+      "addr:street": "Trg Ante Starčevića",
+      "building": "yes",
+      "building:levels": "3",
+      "castle_type": "palace",
+      "height": "15",
+      "historic": "castle",
+      "name": "Palača Normann",
+      "roof:shape": "hipped",
+      "wikidata": "Q7053080",
+      "wikipedia": "en:Normann Palace"
+    }
+  },
+  {
+    "type": "way",
+    "id": 76087271,
+    "center": {
+      "lat": 45.5596563,
+      "lon": 18.6758991
+    },
+    "tags": {
+      "addr:city": "Osijek",
+      "addr:housenumber": "4",
+      "addr:postcode": "31000",
+      "addr:street": "Županijska ulica",
+      "building": "yes",
+      "building:levels": "3",
+      "castle_type": "palace",
+      "height": "15",
+      "historic": "castle",
+      "name": "Županijska palača",
+      "roof:shape": "hipped",
+      "wikidata": "Q5177938",
+      "wikipedia": "en:County palace in Osijek"
+    }
+  },
+  {
+    "type": "way",
+    "id": 77039500,
+    "center": {
+      "lat": 45.5607223,
+      "lon": 18.6950868
+    },
+    "tags": {
+      "addr:city": "Osijek",
+      "addr:country": "HR",
+      "addr:housenumber": "2",
+      "addr:postcode": "31000",
+      "addr:street": "Trg Svetog Trojstva",
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Zgrade Glavne straže",
+      "wikidata": "Q7723172",
+      "wikipedia": "hr:Zgrada Glavne straže u Osijeku"
+    }
+  },
+  {
+    "type": "way",
+    "id": 81105445,
+    "center": {
+      "lat": 45.5629644,
+      "lon": 18.6601006
+    },
+    "tags": {
+      "addr:housenumber": "141",
+      "addr:postcode": "31000",
+      "addr:street": "Ulica Josipa Jurja Strossmayera",
+      "building": "yes",
+      "castle_type": "manor",
+      "height": "16",
+      "historic": "castle",
+      "historic:civilization": "modern",
+      "name": "Dvorac Pejačević",
+      "wikidata": "Q7160993",
+      "wikipedia": "hr:Dvorac Pejačević u Retfali"
+    }
+  },
+  {
+    "type": "way",
+    "id": 87430097,
+    "center": {
+      "lat": 45.4704593,
+      "lon": 16.3862003
+    },
+    "tags": {
+      "access": "yes",
+      "alt_name": "Stari grad Sisak",
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "name": "Tvrđava Sisak",
+      "name:it": "Fortezza di Sisak",
+      "ref:hr:uzkb": "Z-3487",
+      "wikidata": "Q21486047",
+      "wikimedia_commons": "File:Tvrđava.sisak.JPG",
+      "wikipedia": "hr:Tvrđava Sisak"
+    }
+  },
+  {
+    "type": "way",
+    "id": 88013780,
+    "center": {
+      "lat": 45.7628193,
+      "lon": 18.1669685
+    },
+    "tags": {
+      "access": "permit",
+      "addr:city": "Donji Miholjac",
+      "building": "yes",
+      "castle_type": "stately",
+      "castle_type:de": "schloss",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Mailath",
+      "name:de": "Schloss Mailath",
+      "ref:hr:uzkb": "Z-1631",
+      "wikidata": "Q20527400",
+      "wikipedia": "hr:Dvorac Mailáth u Donjem Miholjcu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 88283735,
+    "center": {
+      "lat": 45.8336786,
+      "lon": 17.38538
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "chateau",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Pejačević",
+      "ref:hr:uzkb": "Z-4089",
+      "wikidata": "Q1164510",
+      "wikipedia": "hr:Dvorac Pejačević u Virovitici"
+    }
+  },
+  {
+    "type": "way",
+    "id": 89111741,
+    "center": {
+      "lat": 45.7989769,
+      "lon": 15.6981474
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Samobor",
+      "name:en": "Samobor Castle",
+      "ref:hr:uzkb": "Z-3834",
+      "ruins": "castle",
+      "wikidata": "Q1257228",
+      "wikipedia": "hr:Stari grad Samobor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 90498573,
+    "center": {
+      "lat": 45.6591381,
+      "lon": 18.4154195
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Normann-Prandau",
+      "ref:hr:uzkb": "Z-1272",
+      "website": "https://valpovo.hr/dvorac-prandau-normann/",
+      "wikidata": "Q1260658",
+      "wikipedia": "hr:Dvorac Prandau-Normann u Valpovu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 94244001,
+    "center": {
+      "lat": 45.5960166,
+      "lon": 17.2208769
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac grofa Jankovića",
+      "ref:hr:uzkb": "ROS-0038-1970.",
+      "wikidata": "Q12630299",
+      "wikipedia": "hr:Dvorac Janković u Daruvaru"
+    }
+  },
+  {
+    "type": "way",
+    "id": 96575793,
+    "center": {
+      "lat": 45.5036557,
+      "lon": 18.7423578
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Adamović Bartolović",
+      "ref:hr:uzkb": "Z-1271"
+    }
+  },
+  {
+    "type": "way",
+    "id": 97088757,
+    "center": {
+      "lat": 45.8164755,
+      "lon": 15.9751049
+    },
+    "tags": {
+      "architect": "Janko Jambrišak",
+      "architect:wikidata": "Q51535625",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Rauch",
+      "noaddress": "yes",
+      "ref:hr:uzkb": "Z-1014",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "start_date": "after 1721"
+    }
+  },
+  {
+    "type": "way",
+    "id": 101185039,
+    "center": {
+      "lat": 45.814272,
+      "lon": 15.9799323
+    },
+    "tags": {
+      "architect:wikidata": "Q77329",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Nadbiskupski dvor",
+      "ref:hr:uzkb": "Z-202",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "wikidata": "Q83297472",
+      "wikimedia_commons": "Category:Archbishop's Palace, Zagreb"
+    }
+  },
+  {
+    "type": "way",
+    "id": 101597252,
+    "center": {
+      "lat": 45.3713442,
+      "lon": 14.4606508
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "fixme": "Heritage bi trebao biti širi, oko crkve i nekih kuća",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Grad Grobnik",
+      "ref:hr:uzkb": "Z-113",
+      "wikidata": "Q12634373",
+      "wikipedia": "hr:Kaštel Grobnik"
+    }
+  },
+  {
+    "type": "way",
+    "id": 105590473,
+    "center": {
+      "lat": 45.8695314,
+      "lon": 15.9407275
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "castle_type:de": "burg",
+      "ele": "593",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Medvedgrad",
+      "name:uk": "Медведград",
+      "ref:hr:uzkb": "Z-2283",
+      "wikidata": "Q1013127",
+      "wikimedia_commons": "Category:Medvedgrad",
+      "wikipedia": "hr:Medvedgrad"
+    }
+  },
+  {
+    "type": "way",
+    "id": 113701153,
+    "center": {
+      "lat": 45.807,
+      "lon": 16.2299756
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Dvorac obitelji Drašković"
+    }
+  },
+  {
+    "type": "way",
+    "id": 116801988,
+    "center": {
+      "lat": 45.0406249,
+      "lon": 13.7862897
+    },
+    "tags": {
+      "addr:city": "Bale",
+      "addr:housenumber": "1",
+      "addr:postcode": "52211",
+      "addr:street": "Castel",
+      "alt_name": "Palača Soardo-Bembo",
+      "alt_name:it": "Palazzo Soardo Bembo",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Kaštel Soardo Bembo",
+      "name:en": "Soardo-Bembo Palace",
+      "name:it": "Castello Soardo Bembo",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 127651919,
+    "center": {
+      "lat": 45.6986273,
+      "lon": 16.0761172
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "ruins",
+      "name": "Dvor Josipović",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 137107981,
+    "center": {
+      "lat": 45.8167983,
+      "lon": 15.9751194
+    },
+    "tags": {
+      "addr:housenumber": "8",
+      "addr:street": "Opatička ulica",
+      "architect": "Bruno Bauer",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Bužan",
+      "ref:hr:uzkb": "Z-0628",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "start_date": "1754"
+    }
+  },
+  {
+    "type": "way",
+    "id": 148091551,
+    "center": {
+      "lat": 45.0257468,
+      "lon": 14.5763285
+    },
+    "tags": {
+      "access": "yes",
+      "building": "yes",
+      "castle_type": "fortress",
+      "fee": "yes",
+      "historic": "castle",
+      "name": "Frankopanski kaštel",
+      "name:it": "Castello Frangipane",
+      "wikidata": "Q5492218",
+      "wikipedia": "en:Frankopan Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 151506756,
+    "center": {
+      "lat": 45.7302442,
+      "lon": 15.9088407
+    },
+    "tags": {
+      "addr:city": "Brezovica",
+      "addr:housenumber": "90",
+      "addr:postcode": "10257",
+      "addr:street": "Brezovička cesta",
+      "building": "castle",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Brezovica",
+      "ref:hr:uzkb": "Z-2580",
+      "wikidata": "Q12630296",
+      "wikimedia_commons": "Category:Brezovica Castle",
+      "wikipedia": "hr:Dvorac Brezovica"
+    }
+  },
+  {
+    "type": "way",
+    "id": 152800276,
+    "center": {
+      "lat": 45.7070201,
+      "lon": 17.7047818
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Draškovićev dvorac",
+      "wikimedia_commons": "File:Dvorac_grofa_Janka_Draškovića.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 156383723,
+    "center": {
+      "lat": 45.8667849,
+      "lon": 15.7801727
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dvorac Lužnica",
+      "roof:material": "roof_tiles",
+      "wikidata": "Q16113005",
+      "wikipedia": "hr:Dvorac Lužnica"
+    }
+  },
+  {
+    "type": "way",
+    "id": 161466579,
+    "center": {
+      "lat": 45.1174601,
+      "lon": 15.5879946
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Stari grad Slovin",
+      "name:de": "Festung Sluin",
+      "name:en": "Old Town of Slunj",
+      "ruins": "yes",
+      "website": "https://slunj-rastoke.hr/en/the-history-of-the-old-town/",
+      "wikidata": "Q137947579"
+    }
+  },
+  {
+    "type": "way",
+    "id": 163105777,
+    "center": {
+      "lat": 46.3889254,
+      "lon": 16.4319736
+    },
+    "tags": {
+      "addr:street": "Perivoj Zrinskih",
+      "castle_type": "fortress",
+      "heritage": "2",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Zrinskih",
+      "name:en": "Zrinski Castle",
+      "name:hu": "Zrínyi vár",
+      "ref:hr:uzkb": "N-23",
+      "wikidata": "Q227176",
+      "wikipedia": "hr:Stari grad Čakovec"
+    }
+  },
+  {
+    "type": "way",
+    "id": 166179227,
+    "center": {
+      "lat": 45.2742554,
+      "lon": 14.6026652
+    },
+    "tags": {
+      "alt_name": "Stari grad Hreljin",
+      "building": "yes",
+      "historic": "castle",
+      "loc_name": "Hreljinska gradina",
+      "name": "Kaštel Hreljin",
+      "ruins": "yes",
+      "wikidata": "Q12060582"
+    }
+  },
+  {
+    "type": "way",
+    "id": 167095517,
+    "center": {
+      "lat": 45.1284643,
+      "lon": 14.7888266
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Frankopanski kaštel",
+      "name:hu": "Frangepán-várkastély",
+      "wikidata": "Q105954969"
+    }
+  },
+  {
+    "type": "way",
+    "id": 175321711,
+    "center": {
+      "lat": 45.4950724,
+      "lon": 15.5280155
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "historic:civilization": "middle-ages",
+      "name": "Stari grad Dubovac",
+      "ref:hr:uzkb": "Z-245",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "wikidata": "Q5311089",
+      "wikipedia": "hr:Stari grad Dubovac"
+    }
+  },
+  {
+    "type": "way",
+    "id": 176300066,
+    "center": {
+      "lat": 45.088149,
+      "lon": 13.8822059
+    },
+    "tags": {
+      "building": "yes",
+      "contact:website": "https://www.grimanicastle.com/",
+      "historic": "castle",
+      "name": "Kaštel Morosini-Grimani",
+      "name:en": "Morosini-Grimani Castle",
+      "name:it": "Castello Morosini-Grimani",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 177130250,
+    "center": {
+      "lat": 45.2240971,
+      "lon": 19.3729684
+    },
+    "tags": {
+      "addr:housenumber": "5",
+      "addr:postcode": "32236",
+      "addr:street": "Šetalište oca Mladena Barbarića",
+      "building": "yes",
+      "building:levels": "3",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Odescalchi",
+      "ref:hr:uzkb": "Z-1149"
+    }
+  },
+  {
+    "type": "way",
+    "id": 180262069,
+    "center": {
+      "lat": 45.8863627,
+      "lon": 15.7090649
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Laduč",
+      "ref:hr:uzkb": "Z-2255",
+      "wikidata": "Q12630302",
+      "wikipedia": "hr:Dvorac Laduč"
+    }
+  },
+  {
+    "type": "way",
+    "id": 180282867,
+    "center": {
+      "lat": 46.5009639,
+      "lon": 16.2741667
+    },
+    "tags": {
+      "addr:city": "Štrigova",
+      "addr:housenumber": "181",
+      "addr:street": "Banfi",
+      "alt_name": "Dvorac Banfi",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kurija Banfi",
+      "wikidata": "Q515354",
+      "wikipedia": "en:Banfi Manor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 180284809,
+    "center": {
+      "lat": 46.495544,
+      "lon": 16.2637791
+    },
+    "tags": {
+      "addr:city": "Štrigova",
+      "addr:housenumber": "90",
+      "addr:street": "Robadje",
+      "alt_name": "Dvorac Tkalec",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kurija Tkalec",
+      "wikidata": "Q7810665",
+      "wikipedia": "en:Tkalec Manor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 180680893,
+    "center": {
+      "lat": 45.3362866,
+      "lon": 13.8283821
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palača Polesini",
+      "name:de": "Polesini-Palast",
+      "name:en": "Polesini Palace",
+      "name:it": "Palazzo Polesini"
+    }
+  },
+  {
+    "type": "way",
+    "id": 180680894,
+    "center": {
+      "lat": 45.3368449,
+      "lon": 13.8282272
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Komunalna palača",
+      "name:de": "Kommunalpalast",
+      "name:en": "Communal Palace",
+      "name:it": "Palazzo del Podestà",
+      "wikimedia_commons": "Category:Communal Palace, Motovun"
+    }
+  },
+  {
+    "type": "way",
+    "id": 183898607,
+    "center": {
+      "lat": 45.7488373,
+      "lon": 15.7066671
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Okić grad",
+      "ref:hr:uzkb": "Z-3835",
+      "ruins": "yes",
+      "wikidata": "Q48106100",
+      "wikipedia": "hr:Okić-grad"
+    }
+  },
+  {
+    "type": "way",
+    "id": 189657398,
+    "center": {
+      "lat": 45.5111414,
+      "lon": 17.858242
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "ele": "418",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Ružica grad",
+      "name:hu": "Raholca vára",
+      "ref:hr:uzkb": "Z-375",
+      "ruins": "yes",
+      "wikidata": "Q1404670",
+      "wikipedia": "hr:Ružica grad"
+    }
+  },
+  {
+    "type": "way",
+    "id": 215422840,
+    "center": {
+      "lat": 46.0548171,
+      "lon": 16.1728913
+    },
+    "tags": {
+      "alt_name": "Utvrda grofova Konjskih",
+      "building": "castle",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "loc_name": "Stari grad",
+      "name": "Dvorac Konjščina"
+    }
+  },
+  {
+    "type": "way",
+    "id": 216648647,
+    "center": {
+      "lat": 45.5265631,
+      "lon": 19.0641721
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "historic:civilization": "middle-ages",
+      "name": "Erdutska utvrda",
+      "name:en": "Erdut Castle",
+      "name:hu": "Erdőd vára",
+      "ref:hr:uzkb": "Z-1643",
+      "ruins": "yes",
+      "wikidata": "Q105942806",
+      "wikipedia": "en:Erdut Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 216881784,
+    "center": {
+      "lat": 45.6143763,
+      "lon": 15.4707411
+    },
+    "tags": {
+      "castle_type": "castle",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Stari grad Ozalj",
+      "ref:hr:uzkb": "Z-286",
+      "wikidata": "Q1434773",
+      "wikipedia": "hr:Stari grad Ozalj"
+    }
+  },
+  {
+    "type": "way",
+    "id": 219564780,
+    "center": {
+      "lat": 45.9167848,
+      "lon": 15.9045361
+    },
+    "tags": {
+      "addr:city": "Gornja Bistra",
+      "addr:housenumber": "21",
+      "addr:postcode": "10298",
+      "addr:street": "Bolnička ulica",
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Oršić",
+      "ref:hr:uzkb": "Z-1896",
+      "start_date": "1775",
+      "wikidata": "Q12630305",
+      "wikipedia": "hr:Dvorac Oršić u Gornjoj Bistri"
+    }
+  },
+  {
+    "type": "way",
+    "id": 220068063,
+    "center": {
+      "lat": 46.0150831,
+      "lon": 15.8732484
+    },
+    "tags": {
+      "addr:housenumber": "7",
+      "addr:street": "Gredice Zabočke",
+      "alt_name": "Dvorac Gjalski;Dvorac Đalski",
+      "building": "castle",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Gredice",
+      "ref:hr:uzkb": "Z-2229",
+      "wikidata": "Q121636660",
+      "wikipedia": "hr:Dvorac Gredice"
+    }
+  },
+  {
+    "type": "way",
+    "id": 220072407,
+    "center": {
+      "lat": 46.1546579,
+      "lon": 15.6515184
+    },
+    "tags": {
+      "ele": "334",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Veliki Tabor",
+      "ref:hr:uzkb": "Z-3072",
+      "start_date": "1502",
+      "website": "https://www.veliki-tabor.hr/",
+      "wikidata": "Q606233",
+      "wikipedia": "hr:Veliki Tabor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 220381976,
+    "center": {
+      "lat": 45.9846669,
+      "lon": 16.0166362
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dvorac Oršić",
+      "wikidata": "Q1562965",
+      "wikipedia": "hr:Dvorac Oršić u Gornjoj Stubici"
+    }
+  },
+  {
+    "type": "way",
+    "id": 223692964,
+    "center": {
+      "lat": 45.4506026,
+      "lon": 13.652971
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Kaštel",
+      "name:it": "Castekvenere"
+    }
+  },
+  {
+    "type": "way",
+    "id": 226283659,
+    "center": {
+      "lat": 45.2185498,
+      "lon": 14.0094956
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Kula"
+    }
+  },
+  {
+    "type": "way",
+    "id": 229125067,
+    "center": {
+      "lat": 46.3080556,
+      "lon": 16.3382461
+    },
+    "tags": {
+      "addr:housenumber": "3",
+      "addr:street": "Trg kralja Tomislava",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Drašković-Nadasdy",
+      "ref:HR:kucni_broj": "1181141",
+      "ref:hr:uzkb": "Z-2614",
+      "wikidata": "Q112650616"
+    }
+  },
+  {
+    "type": "way",
+    "id": 229125965,
+    "center": {
+      "lat": 46.3050785,
+      "lon": 16.3365863
+    },
+    "tags": {
+      "addr:housenumber": "2",
+      "addr:street": "Zagrebačka ulica",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Patačić-Puttar",
+      "ref:HR:kucni_broj": "1168374",
+      "ref:hr:uzkb": "Z-903",
+      "start_date": "1767"
+    }
+  },
+  {
+    "type": "way",
+    "id": 229126021,
+    "center": {
+      "lat": 46.3078625,
+      "lon": 16.3357747
+    },
+    "tags": {
+      "addr:city": "Varaždin",
+      "addr:housenumber": "10",
+      "addr:postcode": "42000",
+      "addr:street": "Franjevački trg",
+      "building": "yes",
+      "building:colour": "white",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Herzer",
+      "ref:HR:kucni_broj": "17014811",
+      "ref:hr:uzkb": "Z-2942",
+      "roof:colour": "salmon",
+      "ruins": "no",
+      "wikidata": "Q132183133",
+      "wikimedia_commons": "Category:Palača Herzer (Varaždin)",
+      "wikipedia": "hr:Palača Herzer u Varaždinu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 229126039,
+    "center": {
+      "lat": 46.3074097,
+      "lon": 16.3354518
+    },
+    "tags": {
+      "addr:city": "Varaždin",
+      "addr:postcode": "42000",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Zagrebačkog kaptola",
+      "ref:hr:uzkb": "Z-3943"
+    }
+  },
+  {
+    "type": "way",
+    "id": 229153347,
+    "center": {
+      "lat": 46.3080585,
+      "lon": 16.3369156
+    },
+    "tags": {
+      "addr:city": "Varaždin",
+      "addr:housenumber": "6",
+      "addr:postcode": "42000",
+      "addr:street": "Franjevački trg",
+      "alt_name": "Palača Patačić-Bužan",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Wassermann-Kreuz",
+      "ref:HR:kucni_broj": "1175351",
+      "ref:hr:uzkb": "Z-6225",
+      "ruins": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 230115694,
+    "center": {
+      "lat": 45.9231709,
+      "lon": 16.4362206
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Lovrečina Grad",
+      "ref:hr:uzkb": "Z-2253",
+      "wikidata": "Q12635790",
+      "wikipedia": "hr:Lovrečina Grad"
+    }
+  },
+  {
+    "type": "way",
+    "id": 230389943,
+    "center": {
+      "lat": 45.3770871,
+      "lon": 14.9832194
+    },
+    "tags": {
+      "alt_name": "Dvorac Stara Sušica",
+      "building": "castle",
+      "castle_type": "stately",
+      "ele": "742",
+      "heritage": "4",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Stara Sušica",
+      "ref:hr:uzkb": "P-6680",
+      "website": "https://dvoracstarasusica.com/",
+      "wikimedia_commons": "File:Dvorac_u_Staroj_Sušici.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 234311230,
+    "center": {
+      "lat": 46.0923634,
+      "lon": 15.8285933
+    },
+    "tags": {
+      "alt_name": "Kurija Klokovec",
+      "building": "manor",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Klokovec",
+      "ref:hr:uzkb": "RZG-0113-1969."
+    }
+  },
+  {
+    "type": "way",
+    "id": 235011784,
+    "center": {
+      "lat": 46.066895,
+      "lon": 15.7850849
+    },
+    "tags": {
+      "addr:housenumber": "4",
+      "addr:street": "Ulica Ljudevita Gaja",
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Mihanović",
+      "ref:hr:uzkb": "Z-5008",
+      "wikidata": "Q121636677",
+      "wikipedia": "hr:Dvorac Mihanović"
+    }
+  },
+  {
+    "type": "way",
+    "id": 235013197,
+    "center": {
+      "lat": 46.3958489,
+      "lon": 16.4779632
+    },
+    "tags": {
+      "addr:city": "Pribislavec",
+      "addr:housenumber": "12",
+      "addr:street": "Kaštelska ulica",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dvorac Feštetić",
+      "wikidata": "Q700412",
+      "wikipedia": "en:Feštetić Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 235121007,
+    "center": {
+      "lat": 45.3265068,
+      "lon": 13.5570555
+    },
+    "tags": {
+      "alt_name": "Dvorac Dajla",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Palača Rigo",
+      "name:it": "Il palazzo Rigo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 235898889,
+    "center": {
+      "lat": 45.3366639,
+      "lon": 13.8277868
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 235898891,
+    "center": {
+      "lat": 45.3371884,
+      "lon": 13.828398
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 239472947,
+    "center": {
+      "lat": 45.7576278,
+      "lon": 15.6272171
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Stari grad Lipovec",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240207833,
+    "center": {
+      "lat": 46.0654456,
+      "lon": 15.9294091
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Mirkovec",
+      "ref:hr:uzkb": "Z-1906",
+      "start_date": "C17"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240351686,
+    "center": {
+      "lat": 46.3074228,
+      "lon": 16.1528871
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Bajnski dvori",
+      "wikidata": "Q686180",
+      "wikipedia": "hr:Bajnski dvori"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240540592,
+    "center": {
+      "lat": 46.1450371,
+      "lon": 15.783716
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Bežanec",
+      "ref:hr:uzkb": "Z-2228",
+      "website": "http://www.bezanec.hr/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240543057,
+    "center": {
+      "lat": 46.0452918,
+      "lon": 17.0686925
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "fort",
+      "name": "Stari grad Đurđevac",
+      "ref:hr:uzkb": "Z-2986",
+      "wikidata": "Q3407120",
+      "wikimedia_commons": "Category:Old town Đurđevac",
+      "wikipedia": "hr:Stari grad Đurđevac"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240547909,
+    "center": {
+      "lat": 46.1598515,
+      "lon": 15.7597327
+    },
+    "tags": {
+      "alt_name": "Dvorac Gorica",
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Keglević",
+      "ref:hr:uzkb": "Z-1907"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240552182,
+    "center": {
+      "lat": 46.1052459,
+      "lon": 16.3914426
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Dvorac Erdödy-Rubido",
+      "wikidata": "Q16112996",
+      "wikipedia": "hr:Dvorac Erdödy-Rubido u Gornjoj Rijeci"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240566074,
+    "center": {
+      "lat": 45.8764259,
+      "lon": 15.7465353
+    },
+    "tags": {
+      "addr:housenumber": "4",
+      "addr:street": "Zagrebačka ulica",
+      "building": "public",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dvorac Januševec",
+      "wikidata": "Q12630301",
+      "wikipedia": "hr:Dvorac Januševec"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240602364,
+    "center": {
+      "lat": 46.3056148,
+      "lon": 16.3338761
+    },
+    "tags": {
+      "building": "school",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Erdödy",
+      "ref:hr:uzkb": "Z-904",
+      "start_date": "1762",
+      "wikidata": "Q132396560"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240665119,
+    "center": {
+      "lat": 45.4339005,
+      "lon": 17.7240914
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Stari grad Kaptol",
+      "name:de": "Kaptoler Burg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240702060,
+    "center": {
+      "lat": 46.0151611,
+      "lon": 16.1072289
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dvorac Hellenbach",
+      "wikidata": "Q12630300",
+      "wikipedia": "hr:Dvorac Hellenbach u Mariji Bistrici"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240703564,
+    "center": {
+      "lat": 46.2624731,
+      "lon": 16.5396236
+    },
+    "tags": {
+      "addr:city": "Martijanec",
+      "addr:housenumber": "65",
+      "addr:street": "Varaždinska ulica",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Dvorac Patačić-Rauch"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240709440,
+    "center": {
+      "lat": 46.2721373,
+      "lon": 16.1885712
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Dvorac Maruševec",
+      "wikidata": "Q3407070",
+      "wikipedia": "hr:Dvorac Maruševec"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240711997,
+    "center": {
+      "lat": 46.1293252,
+      "lon": 15.614966
+    },
+    "tags": {
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Miljana",
+      "ref:hr:uzkb": "Z-2238",
+      "wikidata": "Q16113020",
+      "wikipedia": "hr:Dvorac Miljana"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240713477,
+    "center": {
+      "lat": 45.8727317,
+      "lon": 15.8067749
+    },
+    "tags": {
+      "addr:city": "Zaprešić",
+      "addr:housenumber": "12",
+      "addr:postcode": "10290",
+      "addr:street": "Aleja Đure Jelačića",
+      "building": "yes",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Novi dvori",
+      "ref:hr:uzkb": "Z-2072",
+      "wikimedia_commons": "File:Kompleks Novi dvori u Zaprešiću 04.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240718898,
+    "center": {
+      "lat": 46.3250166,
+      "lon": 16.1476692
+    },
+    "tags": {
+      "addr:housenumber": "42",
+      "addr:street": "Vinička ulica",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dvorac Opeka",
+      "name:de": "Schloss Opeka",
+      "ref:HR:kucni_broj": "621388",
+      "wikidata": "Q1552560",
+      "wikipedia": "hr:Dvorac Opeka"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240723242,
+    "center": {
+      "lat": 46.193569,
+      "lon": 16.7101587
+    },
+    "tags": {
+      "addr:city": "Rasinja",
+      "addr:housenumber": "10",
+      "addr:street": "Ulica baruna Inkeya",
+      "alt_name": "Dvorac Rasinja",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Dvorac Inkey"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240724503,
+    "center": {
+      "lat": 45.9794902,
+      "lon": 15.991343
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Stubički Golubovec"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240726851,
+    "center": {
+      "lat": 46.0799494,
+      "lon": 15.9092735
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Vranyczany-Dobrinović",
+      "ref:hr:uzkb": "Z-1730"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240728496,
+    "center": {
+      "lat": 45.4033367,
+      "lon": 17.6688159
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Trenkovo",
+      "ref:hr:uzkb": "Z-418"
+    }
+  },
+  {
+    "type": "way",
+    "id": 240731630,
+    "center": {
+      "lat": 46.2859768,
+      "lon": 16.7075475
+    },
+    "tags": {
+      "addr:city": "Veliki Bukovec",
+      "addr:housenumber": "7",
+      "addr:street": "Dravska ulica",
+      "alt_name": "Dvorac Veliki Bukovec",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Dvorac Drašković"
+    }
+  },
+  {
+    "type": "way",
+    "id": 241238176,
+    "center": {
+      "lat": 46.0601616,
+      "lon": 15.7223563
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Cesargrad",
+      "ref:hr:uzkb": "Z-3519",
+      "ruins": "yes",
+      "start_date": "~1399",
+      "wikidata": "Q12628847",
+      "wikipedia": "hr:Cesargrad"
+    }
+  },
+  {
+    "type": "way",
+    "id": 242926990,
+    "center": {
+      "lat": 46.184966,
+      "lon": 15.7444535
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Kostelski grad",
+      "ref:hr:uzkb": "Z-7162",
+      "ruins": "yes",
+      "website": "https://www.visitzagorje.hr/objekt/kostelgrad"
+    }
+  },
+  {
+    "type": "way",
+    "id": 243215211,
+    "center": {
+      "lat": 46.2521366,
+      "lon": 16.2806739
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Dvorac Šaulovec"
+    }
+  },
+  {
+    "type": "way",
+    "id": 255841971,
+    "center": {
+      "lat": 45.4712258,
+      "lon": 17.6536319
+    },
+    "tags": {
+      "destroyed:building": "castle",
+      "historic": "castle",
+      "name": "Velički stari grad",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 256335050,
+    "center": {
+      "lat": 45.4054917,
+      "lon": 13.8995185
+    },
+    "tags": {
+      "alt_name": "Petrapilosa",
+      "historic": "castle",
+      "name": "Pietrapelosa",
+      "name:de": "Kastell des Petrapilosa",
+      "name:en": "Petrapilosa Castle",
+      "name:it": "Castello di Pietrapelosa",
+      "name:pl": "Zamek Pietrapelosa",
+      "wikidata": "Q7192886",
+      "wikipedia": "en:Pietrapelosa"
+    }
+  },
+  {
+    "type": "way",
+    "id": 258517635,
+    "center": {
+      "lat": 45.0036014,
+      "lon": 13.7360907
+    },
+    "tags": {
+      "building": "bunker",
+      "historic": "fort",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Pavaria_Untertritt.jpg",
+      "name": "Sklonište Paravia",
+      "name:de": "Untertritt Paravia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 258517636,
+    "center": {
+      "lat": 45.0045126,
+      "lon": 13.7419211
+    },
+    "tags": {
+      "building": "bunker",
+      "historic": "fort",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Pavaria_Ost.jpg",
+      "name": "Fort Paravia istok",
+      "name:de": "Werk Paravia Ost"
+    }
+  },
+  {
+    "type": "way",
+    "id": 262320290,
+    "center": {
+      "lat": 45.1945011,
+      "lon": 14.1921872
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Kožljak",
+      "old_name:de": "Waxenstein",
+      "old_name:it": "Cosliacco",
+      "ref:hr:uzkb": "Z-7519"
+    }
+  },
+  {
+    "type": "way",
+    "id": 266175242,
+    "center": {
+      "lat": 45.2737781,
+      "lon": 14.103452
+    },
+    "tags": {
+      "alt_name": "Shabez, Šabec, Schabaz",
+      "historic": "castle",
+      "name": "Sveti Martin",
+      "name:de": "Possert",
+      "name:it": "S. Martino d'Arsa",
+      "name:la": "Castrum Sancti Martini",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikidata": "Q20949695"
+    }
+  },
+  {
+    "type": "way",
+    "id": 266953409,
+    "center": {
+      "lat": 45.7582101,
+      "lon": 15.4189155
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Stari grad Žumberak",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 267402903,
+    "center": {
+      "lat": 45.9816007,
+      "lon": 16.1967668
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Stari grad Zelingrad",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 267403606,
+    "center": {
+      "lat": 45.5003871,
+      "lon": 13.5128278
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Vila Cesare",
+      "name:it": "Villa Cesare a Salvore"
+    }
+  },
+  {
+    "type": "way",
+    "id": 267405768,
+    "center": {
+      "lat": 45.6310647,
+      "lon": 16.7566394
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Garić grad",
+      "name:de": "Schloß Garich",
+      "name:hu": "Garics vára",
+      "name:la": "Castrum Garig",
+      "name:ru": "Гарич град",
+      "name:sr": "Гарић град",
+      "name:sr-Latn": "Garić grad",
+      "name:uk": "Гарич-град",
+      "ref:hr:uzkb": "Z-7552",
+      "ruins": "yes",
+      "wikidata": "Q12631379",
+      "wikipedia": "hr:Garić grad"
+    }
+  },
+  {
+    "type": "way",
+    "id": 273435283,
+    "center": {
+      "lat": 45.4080775,
+      "lon": 15.2840066
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Bosiljevo",
+      "ref:hr:uzkb": "Z-296",
+      "wikidata": "Q12642708",
+      "wikipedia": "hr:Stari grad Bosiljevo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 276310365,
+    "center": {
+      "lat": 45.44663,
+      "lon": 14.3736833
+    },
+    "tags": {
+      "ele": "628",
+      "historic": "ruins",
+      "name": "Gradina",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 276971512,
+    "center": {
+      "lat": 46.3068588,
+      "lon": 16.3382489
+    },
+    "tags": {
+      "addr:housenumber": "4",
+      "addr:street": "Ulica Jurja Habdelića",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Zakmardy",
+      "ref:HR:kucni_broj": "1164413",
+      "ref:hr:uzkb": "Z-898"
+    }
+  },
+  {
+    "type": "way",
+    "id": 276972695,
+    "center": {
+      "lat": 46.3077024,
+      "lon": 16.3370591
+    },
+    "tags": {
+      "addr:housenumber": "5",
+      "addr:street": "Franjevački trg",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "2",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Patačić",
+      "ref:HR:kucni_broj": "1175350",
+      "ref:hr:uzkb": "Z-896",
+      "wikidata": "Q12639212",
+      "wikipedia": "hr:Palača Patačić u Varaždinu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 277830627,
+    "center": {
+      "lat": 46.283466,
+      "lon": 16.3232506
+    },
+    "tags": {
+      "addr:housenumber": "61",
+      "addr:street": "Ulica braće Radić",
+      "alt_name": "Dvorac Jalkovec",
+      "architect": "Paul Schulze-Naumburg",
+      "building": "yes",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Leitner",
+      "ref:HR:kucni_broj": "1448551",
+      "ref:hr:uzkb": "Z-1232",
+      "roof:colour": "salmon",
+      "roof:material": "roof_tiles",
+      "ruins": "no",
+      "wikidata": "Q141214126",
+      "wikimedia_commons": "File:Dvorac Jalkovec kod Varaždina.JPG",
+      "year_of_construction": "1911"
+    }
+  },
+  {
+    "type": "way",
+    "id": 280996731,
+    "center": {
+      "lat": 45.3324853,
+      "lon": 14.4554199
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "description": "https://farm5.staticflickr.com/4820/46539728421_9b8cdac809_o.jpg",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Trsatski kaštel",
+      "name:en": "Trsat Castle",
+      "name:it": "Castello di Tersatto",
+      "name:ru": "Крепость Трсат",
+      "ref:hr:uzkb": "Z-342",
+      "website": "https://www.trsatskagradina.com/",
+      "wikidata": "Q4795731"
+    }
+  },
+  {
+    "type": "way",
+    "id": 283522025,
+    "center": {
+      "lat": 45.4824162,
+      "lon": 15.4529294
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Stari grad Novigrad",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 285596316,
+    "center": {
+      "lat": 46.3068942,
+      "lon": 16.3373967
+    },
+    "tags": {
+      "addr:city": "Varaždin",
+      "addr:housenumber": "1",
+      "addr:postcode": "42000",
+      "addr:street": "Trg slobode",
+      "alt_name": "Palača Tomassi",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Petković-Ožegović",
+      "ref:HR:kucni_broj": "1183005",
+      "ref:hr:uzkb": "Z-2610"
+    }
+  },
+  {
+    "type": "way",
+    "id": 285655054,
+    "center": {
+      "lat": 46.3116797,
+      "lon": 16.3353149
+    },
+    "tags": {
+      "addr:city": "Varaždin",
+      "addr:housenumber": "14",
+      "addr:postcode": "42000",
+      "addr:street": "Ulica Vladimira Nazora",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Keglević",
+      "ref:HR:kucni_broj": "1166446",
+      "ref:hr:uzkb": "Z-2943",
+      "wikidata": "Q111827357"
+    }
+  },
+  {
+    "type": "way",
+    "id": 287510467,
+    "center": {
+      "lat": 45.2210795,
+      "lon": 16.5474533
+    },
+    "tags": {
+      "alt_name": "Stari grad Zrinski",
+      "castle_type": "fortress",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Kostajnica",
+      "ref:hr:uzkb": "Z-4414",
+      "wikidata": "Q5472727",
+      "wikipedia": "en:Kostajnica Fortress"
+    }
+  },
+  {
+    "type": "way",
+    "id": 289908945,
+    "center": {
+      "lat": 45.8175983,
+      "lon": 15.9750464
+    },
+    "tags": {
+      "addr:housenumber": "14",
+      "addr:street": "Opatička ulica",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Oršić",
+      "ref:HR:kucni_broj": "22074053",
+      "ref:hr:uzkb": "Z-0630",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "start_date": "1779"
+    }
+  },
+  {
+    "type": "way",
+    "id": 289908950,
+    "center": {
+      "lat": 45.8173701,
+      "lon": 15.9751019
+    },
+    "tags": {
+      "addr:housenumber": "12",
+      "addr:street": "Opatička ulica",
+      "architect": "Giovanni Nadalini;Ivan st. Plochberger;Franjo Klein",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Oršić",
+      "ref:HR:kucni_broj": "22074477",
+      "ref:hr:uzkb": "Z-1017",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "start_date": "mid C18"
+    }
+  },
+  {
+    "type": "way",
+    "id": 290024712,
+    "center": {
+      "lat": 45.8157707,
+      "lon": 15.9708268
+    },
+    "tags": {
+      "addr:housenumber": "22",
+      "addr:street": "Visoka ulica",
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Pongratz",
+      "ref:hr:uzkb": "Z-0645",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled"
+    }
+  },
+  {
+    "type": "way",
+    "id": 290814667,
+    "center": {
+      "lat": 46.0431589,
+      "lon": 15.9885145
+    },
+    "tags": {
+      "alt_name": "Dvorac Bedeković-Vranyczany",
+      "architect:wikidata": "Q16111000",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dvorac Gornja Bedekovčina",
+      "wikidata": "Q12630298"
+    }
+  },
+  {
+    "type": "way",
+    "id": 290847467,
+    "center": {
+      "lat": 46.0356759,
+      "lon": 15.9745493
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dvorac Donja Bedekovčina",
+      "wikidata": "Q12630294",
+      "wikipedia": "hr:Dvorac Donja Bedekovčina"
+    }
+  },
+  {
+    "type": "way",
+    "id": 291997821,
+    "center": {
+      "lat": 45.1984176,
+      "lon": 16.3678855
+    },
+    "tags": {
+      "area": "yes",
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Utvrda Zrin",
+      "ref:hr:uzkb": "Z-4416",
+      "ruins": "yes",
+      "wikidata": "Q3396104",
+      "wikipedia": "hr:Utvrda Zrin"
+    }
+  },
+  {
+    "type": "way",
+    "id": 293370613,
+    "center": {
+      "lat": 45.8167598,
+      "lon": 15.9767605
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 293428168,
+    "center": {
+      "lat": 45.81833,
+      "lon": 15.9773676
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 293471626,
+    "center": {
+      "lat": 45.8176806,
+      "lon": 15.9742657
+    },
+    "tags": {
+      "addr:housenumber": "22",
+      "addr:street": "Ulica Đure Basaričeka",
+      "architect:wikidata": "Q12627646",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Jelačić",
+      "ref:hr:uzkb": "Z-0984",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "start_date": "1748"
+    }
+  },
+  {
+    "type": "way",
+    "id": 295792641,
+    "center": {
+      "lat": 45.8157966,
+      "lon": 15.9738133
+    },
+    "tags": {
+      "addr:housenumber": "9",
+      "addr:street": "Trg svetog Marka",
+      "architect:wikidata": "Q16116738",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Grlečić-Jelačić",
+      "ref:hr:uzkb": "Z-0641",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled"
+    }
+  },
+  {
+    "type": "way",
+    "id": 295998491,
+    "center": {
+      "lat": 45.8179093,
+      "lon": 15.9732881
+    },
+    "tags": {
+      "addr:city": "Zagreb",
+      "addr:housenumber": "7",
+      "addr:postcode": "10000",
+      "addr:street": "Demetrova ulica",
+      "architect:wikidata": "Q12636501;Q12627646",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Magdalenić-Drašković-Jelačić",
+      "ref:hr:uzkb": "Z-0620",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "start_date": "1754"
+    }
+  },
+  {
+    "type": "way",
+    "id": 295998492,
+    "center": {
+      "lat": 45.8180689,
+      "lon": 15.973699
+    },
+    "tags": {
+      "addr:city": "Zagreb",
+      "addr:housenumber": "11",
+      "addr:postcode": "10000",
+      "addr:street": "Demetrova ulica",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Škrlec-Balbi",
+      "ref:hr:uzkb": "Z-0621",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "start_date": "early C18"
+    }
+  },
+  {
+    "type": "way",
+    "id": 296011545,
+    "center": {
+      "lat": 45.8145679,
+      "lon": 15.97359
+    },
+    "tags": {
+      "addr:housenumber": "6",
+      "addr:street": "Trg Katarine Zrinske",
+      "architect": "Kuno Waidmann",
+      "architect:wikidata": "Q16116738",
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Dverce",
+      "old_name": "Palača Buratti",
+      "ref:hr:uzkb": "Z-626",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "wikidata": "Q12639210",
+      "wikimedia_commons": "Category:Dverce Palace",
+      "wikipedia": "hr:Palača Dverce"
+    }
+  },
+  {
+    "type": "way",
+    "id": 296040731,
+    "center": {
+      "lat": 45.8158857,
+      "lon": 15.9725728
+    },
+    "tags": {
+      "addr:housenumber": "3",
+      "addr:street": "Ulica Josipa Freudenreicha",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Igerčić",
+      "notable_tenant:wikidata": "Q154418",
+      "ref:hr:uzkb": "Z-0622",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "start_date": "C18",
+      "wikimedia_commons": "File:Palača_Igerčić_u_Zagrebu.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 296513123,
+    "center": {
+      "lat": 45.8162065,
+      "lon": 15.9709778
+    },
+    "tags": {
+      "addr:housenumber": "18",
+      "addr:street": "Visoka ulica",
+      "architect:wikidata": "Q12631515",
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Vila Rastić-Turković",
+      "ref:hr:uzkb": "Z-0644",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "start_date": "1893"
+    }
+  },
+  {
+    "type": "way",
+    "id": 296513132,
+    "center": {
+      "lat": 45.8169434,
+      "lon": 15.9715793
+    },
+    "tags": {
+      "addr:housenumber": "8",
+      "addr:street": "Visoka ulica",
+      "architect": "Stjepan Uršić",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Babočaj-Gvozdanović",
+      "ref:hr:uzkb": "Z-1030",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "start_date": "1797..1809"
+    }
+  },
+  {
+    "type": "way",
+    "id": 296513230,
+    "center": {
+      "lat": 45.8165727,
+      "lon": 15.9718505
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Halper",
+      "ref:hr:uzkb": "Z-649",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled"
+    }
+  },
+  {
+    "type": "way",
+    "id": 298168590,
+    "center": {
+      "lat": 46.313114,
+      "lon": 16.3311648
+    },
+    "tags": {
+      "addr:housenumber": "51",
+      "addr:street": "Koprivnička ulica",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Pavlinski marof",
+      "ref:HR:kucni_broj": "1190012",
+      "ref:hr:uzkb": "Z-902",
+      "start_date": "1760"
+    }
+  },
+  {
+    "type": "way",
+    "id": 298743778,
+    "center": {
+      "lat": 45.3364525,
+      "lon": 13.8284255
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 298743786,
+    "center": {
+      "lat": 45.3359422,
+      "lon": 13.8276533
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 298891701,
+    "center": {
+      "lat": 45.238084,
+      "lon": 14.6467015
+    },
+    "tags": {
+      "building": "yes",
+      "height": "10 m",
+      "historic": "fort",
+      "name": "Drivenik",
+      "ruins": "yes",
+      "start_date": "C13",
+      "wikidata": "Q5307975",
+      "wikipedia": "en:Drivenik Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 300949372,
+    "center": {
+      "lat": 45.3296968,
+      "lon": 18.8371529
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Gosseau-Sandor-Khuen",
+      "name:en": "Gosseau-Sandor-Khuen Manor",
+      "ref:hr:uzkb": "Z-1159"
+    }
+  },
+  {
+    "type": "way",
+    "id": 321546422,
+    "center": {
+      "lat": 45.4057589,
+      "lon": 13.968049
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 321548738,
+    "center": {
+      "lat": 45.4632804,
+      "lon": 14.8535558
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Kaštel Zrinskih",
+      "ref:hr:uzkb": "Z-115",
+      "start_date": "1651",
+      "wikidata": "Q121636817",
+      "wikipedia": "hr:Kaštel Zrinskih"
+    }
+  },
+  {
+    "type": "way",
+    "id": 338582913,
+    "center": {
+      "lat": 45.2902809,
+      "lon": 14.0932898
+    },
+    "tags": {
+      "access": "yes",
+      "historic": "castle",
+      "name": "Kaštel Paz",
+      "name:en": "Paz Castle",
+      "ruins": "yes",
+      "wikimedia_commons": "File:Paz_VP02.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 358202310,
+    "center": {
+      "lat": 46.1331622,
+      "lon": 16.4641741
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "castle",
+      "name": "Stari grad Veliki Kalnik",
+      "ruins": "yes",
+      "wikidata": "Q16112277",
+      "wikipedia": "hr:Stari grad Veliki Kalnik"
+    }
+  },
+  {
+    "type": "way",
+    "id": 358205705,
+    "center": {
+      "lat": 46.1753195,
+      "lon": 16.283309
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Grebengrad",
+      "ruins": "yes",
+      "wikidata": "Q31200736",
+      "wikipedia": "hr:Greben grad (Zagorje)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 360202798,
+    "center": {
+      "lat": 45.1511532,
+      "lon": 13.6066675
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 371745414,
+    "center": {
+      "lat": 45.8153007,
+      "lon": 15.9800704
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 371745621,
+    "center": {
+      "lat": 45.8147035,
+      "lon": 15.9804168
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 371745624,
+    "center": {
+      "lat": 45.8149308,
+      "lon": 15.9795504
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 379308482,
+    "center": {
+      "lat": 45.7744832,
+      "lon": 15.8172461
+    },
+    "tags": {
+      "alt_name": "Dvorac Erdödy",
+      "building": "castle",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Kerestinec",
+      "ref:hr:uzkb": "Z-1720",
+      "start_date": "1576",
+      "wikidata": "Q65124294",
+      "wikipedia": "hr:Dvorac Kerestinec"
+    }
+  },
+  {
+    "type": "way",
+    "id": 380051108,
+    "center": {
+      "lat": 45.1558364,
+      "lon": 18.0073482
+    },
+    "tags": {
+      "heritage": "2",
+      "heritage:operator": "uzkb",
+      "historic": "fort",
+      "name": "Tvrđava Brod",
+      "name:de": "Festung Brod",
+      "name:en": "Brod Fortress",
+      "name:hu": "Bródi erőd",
+      "ref:hr:uzkb": "N-42",
+      "tourism": "attraction",
+      "wikidata": "Q1276499",
+      "wikipedia": "hr:Tvrđava Brod"
+    }
+  },
+  {
+    "type": "way",
+    "id": 380626107,
+    "center": {
+      "lat": 46.5003687,
+      "lon": 16.2815825
+    },
+    "tags": {
+      "addr:city": "Štrigova",
+      "addr:housenumber": "64A",
+      "addr:postcode": "40312",
+      "addr:street": "Štrigova",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kurija Fodroczy-Dunay"
+    }
+  },
+  {
+    "type": "way",
+    "id": 388755153,
+    "center": {
+      "lat": 45.8437675,
+      "lon": 18.6433757
+    },
+    "tags": {
+      "alt_name": "Dvorac Fridricha Habsburškog",
+      "building": "yes",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Kneževo",
+      "ref:hr:uzkb": "Z-1648",
+      "website": "https://sites.google.com/site/dvorcibaranje/home/dvorac-knezevo",
+      "wikidata": "Q12630309",
+      "wikipedia": "hr:Dvorac u Kneževu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 398122888,
+    "center": {
+      "lat": 45.1332893,
+      "lon": 16.2156748
+    },
+    "tags": {
+      "alt_name": "Grad Gvozdansko",
+      "barrier": "wall",
+      "historic": "fort",
+      "name": "Stari grad Gvozdansko",
+      "ruins": "yes",
+      "wikidata": "Q680644",
+      "wikipedia": "hr:Gvozdansko (utvrda)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 411804473,
+    "center": {
+      "lat": 45.6219646,
+      "lon": 18.6864087
+    },
+    "tags": {
+      "addr:housenumber": "124",
+      "addr:street": "Ulica svetog Ivana Krsitelja",
+      "building": "yes",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Esterhazy",
+      "ref:hr:uzkb": "Z-1629",
+      "wikidata": "Q13598742",
+      "wikipedia": "hr:Dvorac Esterhazy u Dardi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 418386793,
+    "center": {
+      "lat": 45.7333574,
+      "lon": 15.9728373
+    },
+    "tags": {
+      "building": "manor",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Kušević-Plavšić",
+      "ref:hr:uzkb": "Z-2645"
+    }
+  },
+  {
+    "type": "way",
+    "id": 421972670,
+    "center": {
+      "lat": 45.1929273,
+      "lon": 14.699681
+    },
+    "tags": {
+      "access": "yes",
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Gradina Badanj",
+      "ref:hr:uzkb": "RRI-0405-1976.",
+      "ruins": "yes",
+      "website": "https://www.rivieracrikvenica.com/en/badanj_fort",
+      "wikidata": "Q126824349",
+      "wikipedia": "hr:Gradina Badanj"
+    }
+  },
+  {
+    "type": "way",
+    "id": 446827799,
+    "center": {
+      "lat": 45.3788165,
+      "lon": 15.5442459
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Barilović",
+      "ref:hr:uzkb": "Z-295",
+      "ruins": "yes",
+      "wikimedia_commons": "File:Stari grad Barilović.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 474882042,
+    "center": {
+      "lat": 45.5608321,
+      "lon": 18.695959
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Tvrđa",
+      "wikidata": "Q1815788",
+      "wikipedia": "hr:Tvrđa"
+    }
+  },
+  {
+    "type": "way",
+    "id": 507406170,
+    "center": {
+      "lat": 46.1633545,
+      "lon": 16.1703791
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "elevation": "430",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Milengrad",
+      "ref:hr:uzkb": "Z-3511",
+      "ruins": "yes",
+      "wikidata": "Q3500497",
+      "wikipedia": "hr:Milengrad"
+    }
+  },
+  {
+    "type": "way",
+    "id": 507406171,
+    "center": {
+      "lat": 46.1616957,
+      "lon": 16.1148445
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Belecgrad",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 515734769,
+    "center": {
+      "lat": 46.4723887,
+      "lon": 16.3149762
+    },
+    "tags": {
+      "access": "permit",
+      "alt_name": "Kurija Zichy-Terbocz",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kurija Terbotz",
+      "start_date": "1800"
+    }
+  },
+  {
+    "type": "way",
+    "id": 521161627,
+    "center": {
+      "lat": 45.0073385,
+      "lon": 13.7348048
+    },
+    "tags": {
+      "building": "bunker",
+      "historic": "fort",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pavaria_West.jpg",
+      "name": "Fort Paravia zapad",
+      "name:de": "Werk Paravia West"
+    }
+  },
+  {
+    "type": "way",
+    "id": 522250427,
+    "center": {
+      "lat": 45.2045905,
+      "lon": 14.7183505
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Gradina Grižane",
+      "ruins": "yes",
+      "wikidata": "Q5609828",
+      "wikipedia": "en:Grižane Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 522270451,
+    "center": {
+      "lat": 45.2676001,
+      "lon": 15.2243661
+    },
+    "tags": {
+      "alt_name": "Kaštel Frankopan",
+      "castle_type": "fortress",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Frankopanski kaštel",
+      "ref:hr:uzkb": "Z-280",
+      "wikidata": "Q16115927",
+      "wikipedia": "hr:Frankopanski kaštel u Ogulinu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 522286097,
+    "center": {
+      "lat": 45.1486027,
+      "lon": 15.2467009
+    },
+    "tags": {
+      "alt_name": "Tržan-grad",
+      "area": "yes",
+      "ele": "675",
+      "historic": "ruins",
+      "name": "Modruš",
+      "ruins": "castle",
+      "wikidata": "Q1014307",
+      "wikipedia": "hr:Tržan-grad (Modruš)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 522505813,
+    "center": {
+      "lat": 45.1717111,
+      "lon": 14.6944286
+    },
+    "tags": {
+      "building": "yes",
+      "building:levels": "6",
+      "historic": "castle",
+      "name": "Kaštel",
+      "smoking": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 559267438,
+    "center": {
+      "lat": 45.6987593,
+      "lon": 18.8339396
+    },
+    "tags": {
+      "addr:city": "Lug",
+      "addr:housenumber": "1",
+      "addr:postcode": "31309",
+      "addr:street": "Titov dvorac",
+      "alt_name": "Novi dvorac",
+      "building": "yes",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "historic:civilization": "modern",
+      "name": "Dvorac Tikveš",
+      "phone": "+385992636778",
+      "ref:hr:uzkb": "Z-5846",
+      "wikidata": "Q3514405",
+      "wikipedia": "hr:Dvorac Tikveš"
+    }
+  },
+  {
+    "type": "way",
+    "id": 560824039,
+    "center": {
+      "lat": 45.4918593,
+      "lon": 18.090623
+    },
+    "tags": {
+      "building": "yes",
+      "building:architecture": "neoclassicism",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Mali dvorac",
+      "ref:hr:uzkb": "Z-1657",
+      "start_date": "1905"
+    }
+  },
+  {
+    "type": "way",
+    "id": 576851344,
+    "center": {
+      "lat": 46.4708715,
+      "lon": 16.2873333
+    },
+    "tags": {
+      "access": "private",
+      "addr:city": "Štrigova",
+      "addr:housenumber": "234",
+      "addr:street": "Sveti Urban",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Kurija Oberlenduš"
+    }
+  },
+  {
+    "type": "way",
+    "id": 626513484,
+    "center": {
+      "lat": 45.5627744,
+      "lon": 15.5175024
+    },
+    "tags": {
+      "access": "private",
+      "building": "yes",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "historic:civilization": "modern",
+      "name": "Dvorac Türk",
+      "ref:hr:uzkb": "Z-3242",
+      "start_date": "1905",
+      "wikidata": "Q25496552",
+      "wikipedia": "hr:Dvorac Türk – Mažuranić"
+    }
+  },
+  {
+    "type": "way",
+    "id": 633224386,
+    "center": {
+      "lat": 45.8004899,
+      "lon": 17.38604
+    },
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 669953033,
+    "center": {
+      "lat": 45.2641347,
+      "lon": 16.4379508
+    },
+    "tags": {
+      "building": "yes",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "fort",
+      "name": "Stari grad Prevršac",
+      "ref:hr:uzkb": "Z-4408",
+      "ruins": "fort",
+      "wikidata": "Q12642709",
+      "wikipedia": "hr:Stari grad Prekovršac"
+    }
+  },
+  {
+    "type": "way",
+    "id": 678370332,
+    "center": {
+      "lat": 46.024316,
+      "lon": 15.730249
+    },
+    "tags": {
+      "addr:city": "Novi Dvori Klanječki",
+      "addr:housenumber": "22",
+      "addr:postcode": "49290",
+      "addr:unit": "A",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dvorac Erdődy",
+      "ruins": "yes",
+      "wikidata": "Q121636349",
+      "wikimedia_commons": "File:Novi Dvori Klanječki.jpg",
+      "wikipedia": "hr:Novi Dvori Cesargradski"
+    }
+  },
+  {
+    "type": "way",
+    "id": 678511764,
+    "center": {
+      "lat": 46.2114445,
+      "lon": 15.6741908
+    },
+    "tags": {
+      "building": "castle",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Mali Tabor",
+      "ref:hr:uzkb": "Z-2706",
+      "wikidata": "Q62132726",
+      "wikipedia": "hr:Mali Tabor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 678520982,
+    "center": {
+      "lat": 46.1030779,
+      "lon": 15.7338996
+    },
+    "tags": {
+      "building": "school",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Velika Horvatska"
+    }
+  },
+  {
+    "type": "way",
+    "id": 686700623,
+    "center": {
+      "lat": 46.5191372,
+      "lon": 16.395401
+    },
+    "tags": {
+      "addr:city": "Sveti Martin na Muri",
+      "addr:housenumber": "36A",
+      "addr:postcode": "40313",
+      "addr:street": "Hlapičina",
+      "alt_name": "Majur Novi Dvori",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Novi Dvori"
+    }
+  },
+  {
+    "type": "way",
+    "id": 688901953,
+    "center": {
+      "lat": 45.4409555,
+      "lon": 13.7075566
+    },
+    "tags": {
+      "access": "yes",
+      "building": "yes",
+      "castle_type": "maison",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Momjanski kaštel",
+      "name:it": "Castello di Momiano",
+      "wikidata": "Q105488142",
+      "wikipedia": "sl:Grad Momjan"
+    }
+  },
+  {
+    "type": "way",
+    "id": 700217798,
+    "center": {
+      "lat": 45.5193,
+      "lon": 18.5516983
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Adamović-Mihalović",
+      "ref:hr:uzkb": "Z-1243"
+    }
+  },
+  {
+    "type": "way",
+    "id": 708429339,
+    "center": {
+      "lat": 46.201281,
+      "lon": 16.2564501
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Pusta Bela",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 725997904,
+    "center": {
+      "lat": 45.5431885,
+      "lon": 18.04967
+    },
+    "tags": {
+      "building": "yes",
+      "building:architecture": "art_nouveau",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Villa Neuschloss",
+      "ref:hr:uzkb": "Z-5872",
+      "start_date": "1909",
+      "wikimedia_commons": "File:Villa-Neuschloß.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 747130670,
+    "center": {
+      "lat": 45.912974,
+      "lon": 16.47828
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Biskupski dvorac",
+      "ref:hr:uzkb": "Z-3112",
+      "start_date": "1822",
+      "wikidata": "Q97212575",
+      "wikipedia": "hr:Biskupski dvorac u Gradecu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 801003904,
+    "center": {
+      "lat": 45.2243883,
+      "lon": 19.3757244
+    },
+    "tags": {
+      "addr:housenumber": "5",
+      "addr:street": "Trg Sv. Ivana Kapistrana",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Kurija Brnjaković"
+    }
+  },
+  {
+    "type": "way",
+    "id": 814269918,
+    "center": {
+      "lat": 45.0871006,
+      "lon": 18.8264894
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "fortification",
+      "area": "yes",
+      "fortification_type": "moat",
+      "historic": "archaeological_site",
+      "historic:civilization": "medieval",
+      "name": "Virgrad",
+      "name:hu": "Vérvár",
+      "tourism": "attraction",
+      "wikidata": "Q97290454",
+      "wikipedia": "hr:Virgrad"
+    }
+  },
+  {
+    "type": "way",
+    "id": 816503829,
+    "center": {
+      "lat": 46.0171296,
+      "lon": 15.937648
+    },
+    "tags": {
+      "addr:housenumber": "4",
+      "addr:street": "Bračak",
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Dvorac Bračak",
+      "start_date": "1889"
+    }
+  },
+  {
+    "type": "way",
+    "id": 817816746,
+    "center": {
+      "lat": 45.0861009,
+      "lon": 14.123102
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Palača Francovich",
+      "name:en": "Francovich Palace",
+      "name:it": "Palazzo Francovich"
+    }
+  },
+  {
+    "type": "way",
+    "id": 830720513,
+    "center": {
+      "lat": 45.7237835,
+      "lon": 15.5886924
+    },
+    "tags": {
+      "historic": "fort",
+      "historic:civilization": "medieval",
+      "name": "Turen",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 880655003,
+    "center": {
+      "lat": 45.6425691,
+      "lon": 16.6832947
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Jelengrad",
+      "ref:hr:uzkb": "Z-3632",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 948623175,
+    "center": {
+      "lat": 45.586939,
+      "lon": 15.5399275
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Plemićka kurija Zorkovac"
+    }
+  },
+  {
+    "type": "way",
+    "id": 970876556,
+    "center": {
+      "lat": 45.2406503,
+      "lon": 13.9295731
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Kuća Rapicio",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 990299378,
+    "center": {
+      "lat": 46.0774191,
+      "lon": 15.6594077
+    },
+    "tags": {
+      "addr:housenumber": "36",
+      "addr:place": "Razvor",
+      "building": "manor",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Kurija Erdody Razvor",
+      "ref:hr:uzkb": "Z-2305",
+      "wikidata": "Q108810730",
+      "wikipedia": "hr:Dvorac Razvor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 992541579,
+    "center": {
+      "lat": 45.1001213,
+      "lon": 14.6297062
+    },
+    "tags": {
+      "building:condition": "completely_ruinous",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Kaštel Gradec",
+      "ruins": "yes",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1016532402,
+    "center": {
+      "lat": 45.3175876,
+      "lon": 14.4960896
+    },
+    "tags": {
+      "access": "yes",
+      "alt_name": "Claustra",
+      "historic": "fort",
+      "name": "Utvrda Solin",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1039425675,
+    "center": {
+      "lat": 45.4070746,
+      "lon": 13.9686462
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1039425676,
+    "center": {
+      "lat": 45.4066997,
+      "lon": 13.9697746
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1108564873,
+    "center": {
+      "lat": 45.7992631,
+      "lon": 16.9532162
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Stara Utvrda Rača",
+      "name:la": "Ratcha",
+      "roof:shape": "pyramidal"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1130995922,
+    "center": {
+      "lat": 45.2402553,
+      "lon": 13.9305955
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Pazinski kaštel",
+      "name:de": "Burg Pazin",
+      "name:en": "Pazin Castle",
+      "name:it": "Castello di Pisino",
+      "wikidata": "Q19818469",
+      "wikimedia_commons": "File:Burg Pazin.JPG",
+      "wikipedia": "hr:Kaštel Pazin"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1132138638,
+    "center": {
+      "lat": 45.5282702,
+      "lon": 17.258432
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Zirch",
+      "name:en": "Old town of Zirch",
+      "name:tr": "Serçe kalesi",
+      "old_name": "Zirch",
+      "ref:hr:uzkb": "Z-5193",
+      "ruins": "yes",
+      "wikimedia_commons": "File:Sirač_in_winter_2009_(2).JPG"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1167309413,
+    "center": {
+      "lat": 45.1722195,
+      "lon": 14.0723588
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Kaštel Šumber",
+      "url": "https://www.biowin.at/all/Pflanzen/aufnahmeorte/kroatien/Sumber/Sumber.htm",
+      "wikipedia": "hr:Šumber"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1177705279,
+    "center": {
+      "lat": 46.1264839,
+      "lon": 16.3419587
+    },
+    "tags": {
+      "alt_name": "Stari grad Paka",
+      "barrier": "city_wall",
+      "historic": "ruins",
+      "name": "Utvrda Paka",
+      "ruins": "fort",
+      "start_date": "C13"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1218881614,
+    "center": {
+      "lat": 46.1062995,
+      "lon": 15.8678289
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Trnovec",
+      "ref:hr:uzkb": "Z-1727"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1228318623,
+    "center": {
+      "lat": 45.138344,
+      "lon": 15.7317712
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Utvrda Cetin",
+      "name:de": "Burg Czettin",
+      "name:hu": "Cetinvár",
+      "ruins": "yes",
+      "wikidata": "Q859811",
+      "wikipedia": "hr:Cetin"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1236651757,
+    "center": {
+      "lat": 45.3145056,
+      "lon": 13.5596158
+    },
+    "tags": {
+      "historic": "citywalls",
+      "location": "awash",
+      "ruins": "yes",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1236651758,
+    "center": {
+      "lat": 45.3145829,
+      "lon": 13.5593458
+    },
+    "tags": {
+      "historic": "citywalls",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1242776147,
+    "center": {
+      "lat": 45.5245663,
+      "lon": 19.0630921
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Adamović - Cseh",
+      "ref:hr:uzkb": "Z-1694"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1269287445,
+    "center": {
+      "lat": 45.2831507,
+      "lon": 17.380189
+    },
+    "tags": {
+      "access": "permissive",
+      "alt_name": "Grad Cernik;Dvorac Cernik",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Kulmer",
+      "ref:hr:uzkb": "Z-1279",
+      "wikidata": "Q12630295",
+      "wikipedia": "hr:Dvorac Cernik"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1355241813,
+    "center": {
+      "lat": 45.3015902,
+      "lon": 14.1217874
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Kaštel",
+      "name:en": "Boljun Castle",
+      "ref:hr:uzkb": "Z-350",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1466634998,
+    "center": {
+      "lat": 46.2144754,
+      "lon": 15.7293873
+    },
+    "tags": {
+      "alt_name": "Srednjevjekovni grad Vrbovec",
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Plemićki grad Vrbovec",
+      "ref:hr:uzkb": "Z-3779"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1470133889,
+    "center": {
+      "lat": 45.4351353,
+      "lon": 17.1937676
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "fort",
+      "name": "Stari grad Pakrac"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1478645584,
+    "center": {
+      "lat": 45.8579486,
+      "lon": 17.3001208
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Dvorac kurija Špišić"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1540079170,
+    "center": {
+      "lat": 45.3919805,
+      "lon": 14.0475877
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1540301802,
+    "center": {
+      "lat": 45.392643,
+      "lon": 14.047928
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1540301803,
+    "center": {
+      "lat": 45.393075,
+      "lon": 14.0477941
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1540301804,
+    "center": {
+      "lat": 45.3934256,
+      "lon": 14.0472515
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1540301805,
+    "center": {
+      "lat": 45.3936674,
+      "lon": 14.0467904
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "stone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1540853037,
+    "center": {
+      "lat": 45.8501225,
+      "lon": 17.249867
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Utvrda Bukovica",
+      "name:hu": "Bakva vára",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1558565497,
+    "center": {
+      "lat": 45.9925888,
+      "lon": 17.0426495
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Kurija Barnagor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1560149829,
+    "center": {
+      "lat": 45.2740509,
+      "lon": 14.5682525
+    },
+    "tags": {
+      "alt_name": "Kaštel Zrinskih",
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Zrinskih",
+      "ref:hr:uzkb": "Z-790"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1560183274,
+    "center": {
+      "lat": 46.2579059,
+      "lon": 15.9451536
+    },
+    "tags": {
+      "alt_name": "Dvor Trakošćan;Dvorac Trakošćan",
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "int_name": "Trakoscan Castle",
+      "name": "Trakošćan",
+      "name:ar": "قلعة تراكوسكان",
+      "name:bg": "Тракошчанска тврдина",
+      "name:de": "Schloss Trakošćan",
+      "name:hu": "Trakostyán vára",
+      "name:hy": "Տրակոշչանի ամրոց",
+      "name:it": "Castello di Trakošćan",
+      "name:pl": "Zamek Trakošćan",
+      "name:sl": "Grad Trakoščan",
+      "name:sr": "Дворац Тракошћан",
+      "name:zh": "特拉科什恰恩城堡",
+      "ref:hr:uzkb": "Z-886",
+      "type": "multipolygon",
+      "website": "https://trakoscan.hr/",
+      "wikidata": "Q2142160",
+      "wikipedia": "hr:Trakošćan"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1564132328,
+    "center": {
+      "lat": 45.4882973,
+      "lon": 18.6123185
+    },
+    "tags": {
+      "alt_name": "Kolođvar",
+      "alt_name:hr": "Korođgrad",
+      "castle_type:de": "wasserburg",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "fort",
+      "historic:civilization": "medieval",
+      "loc_name": "Zidine",
+      "name": "Korođvar",
+      "name:hu": "Korogyvar",
+      "ref:hr:uzkb": "Z-1646",
+      "ruins": "yes",
+      "wikimedia_commons": "File:Korođvar.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1564565991,
+    "center": {
+      "lat": 45.3549335,
+      "lon": 19.0006368
+    },
+    "tags": {
+      "area": "yes",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Eltz",
+      "name:de": "Schloss Eltz",
+      "name:en": "Eltz Manor",
+      "name:es": "Castillo Eltz",
+      "name:hr": "Dvorac Eltz",
+      "name:sr": "Дворац Елтз",
+      "name:sr-Latn": "Dvorac Eltz",
+      "name:sv": "Slottet Eltz",
+      "ref:hr:uzkb": "Z-787",
+      "start_date": "1751",
+      "wikidata": "Q1533265",
+      "wikipedia": "hr:Dvorac Eltz u Vukovaru"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1564566930,
+    "center": {
+      "lat": 45.23487,
+      "lon": 19.2801053
+    },
+    "tags": {
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Srednjovjekovna utvrda Šarengrad",
+      "ref:hr:uzkb": "Z-1169"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1565649065,
+    "center": {
+      "lat": 45.7990106,
+      "lon": 17.4978304
+    },
+    "tags": {
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Janković",
+      "ref:hr:uzkb": "Z-379"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1567462849,
+    "center": {
+      "lat": 46.1491975,
+      "lon": 15.7656775
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Dubrava",
+      "ref:hr:uzkb": "Z-5268"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1573349465,
+    "center": {
+      "lat": 45.129717,
+      "lon": 14.8361979
+    },
+    "tags": {
+      "alt_name": "Kugina kuća",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Gradina Ledenice",
+      "opening_hours": "24/7",
+      "ruins": "yes",
+      "website": "https://tz-novi-vinodolski.hr/istrazite-i-dozivite/kultura-i-povijest/gradina-ledenice/",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1573386687,
+    "center": {
+      "lat": 45.5641231,
+      "lon": 18.7003263
+    },
+    "tags": {
+      "historic": "fort",
+      "loc_name": "Katakombe",
+      "name": "Krunska utvrda",
+      "name:de": "Kronenwerk",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 1172532,
+    "center": {
+      "lat": 45.5611394,
+      "lon": 18.6960009
+    },
+    "tags": {
+      "addr:city": "Osijek",
+      "addr:housenumber": "3",
+      "addr:postcode": "31000",
+      "addr:street": "Trg Svetog Trojstva",
+      "building": "yes",
+      "building:levels": "3",
+      "castle_type": "palace",
+      "height": "18",
+      "historic": "castle",
+      "name": "Zgrada glavnog zapovjedništva",
+      "roof:height": "6",
+      "roof:shape": "hipped",
+      "type": "multipolygon",
+      "wikidata": "Q3327653",
+      "wikipedia": "hr:Zgrada glavnog zapovjedništva u Osijeku"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 1395348,
+    "center": {
+      "lat": 45.8162504,
+      "lon": 15.9743711
+    },
+    "tags": {
+      "architect": "Lav Kalda;Karlo Susan",
+      "architect:wikidata": "Q18196384",
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Saborska palača",
+      "name:en": "Sabor Palace",
+      "type": "multipolygon",
+      "wikidata": "Q10620480",
+      "wikipedia": "hr:Saborska palača"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2086542,
+    "center": {
+      "lat": 45.7017021,
+      "lon": 16.0003673
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Lukavec",
+      "ref:hr:uzkb": "Z-1722",
+      "roof:material": "roof_tiles",
+      "roof:shape": "gabled",
+      "type": "multipolygon",
+      "wikidata": "Q31200764",
+      "wikipedia": "hr:Lukavec (dvorac)"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 2346203,
+    "center": {
+      "lat": 45.5772193,
+      "lon": 15.3501829
+    },
+    "tags": {
+      "alt_name": "Utvrda Ribnik",
+      "building": "castle",
+      "castle_type:de": "wasserburg",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Stari grad Ribnik",
+      "ref:hr:uzkb": "Z-301",
+      "type": "multipolygon",
+      "wikidata": "Q107332002",
+      "wikimedia_commons": "File:Stari_grad_Ribnik_s_južne_strane.jpg"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3201253,
+    "center": {
+      "lat": 45.7010842,
+      "lon": 15.5375805
+    },
+    "tags": {
+      "addr:city": "Slavetić",
+      "addr:housenumber": "26",
+      "addr:postcode": "10450",
+      "addr:street": "Slavetić",
+      "building": "yes",
+      "castle_type": "manor",
+      "description": "This castle from 1600 is located on the green hill of the Slavetić region. Originally built as a medieval burg with a Gothic center and a guard tower and castle, in renovations it was converted into a spacious castle. Today the castle is privately owned.",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Oršić Slavetić",
+      "name:en": "Castle Oršić Slavetić",
+      "ref:hr:uzkb": "Z-2254",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "website": "http://www.slavetic.info/",
+      "wikidata": "Q97288644",
+      "wikipedia": "hr:Dvorac Oršić-Slavetić"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3238833,
+    "center": {
+      "lat": 46.2724894,
+      "lon": 16.076955
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dvorac Klenovnik",
+      "type": "multipolygon",
+      "wikidata": "Q6420557",
+      "wikipedia": "hr:Dvorac Klenovnik"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3245253,
+    "center": {
+      "lat": 46.121037,
+      "lon": 16.067451
+    },
+    "tags": {
+      "alt_name": "Loborgrad",
+      "building": "yes",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Lobor-grad",
+      "start_date": "C17",
+      "type": "multipolygon",
+      "wikidata": "Q15127719"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3247915,
+    "center": {
+      "lat": 46.3101681,
+      "lon": 16.33422
+    },
+    "tags": {
+      "addr:housenumber": "1",
+      "addr:street": "Šetalište Josipa Jurja Strossmayera",
+      "building": "yes",
+      "heritage": "2",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "mapillary": "204053227983274",
+      "name": "Stari grad Varaždin",
+      "name:de": "Schloss Varaždin",
+      "name:en": "Varaždin Old Castle",
+      "name:fr": "Château de Varaždin",
+      "name:hr": "Stari grad Varaždin",
+      "name:hu": "Varasdi vár",
+      "ref:hr:uzkb": "Z-889",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q1392307",
+      "wikimedia_commons": "File:Varaždin old castle.jpg",
+      "wikipedia": "hr:Stari grad Varaždin"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3430461,
+    "center": {
+      "lat": 45.3075786,
+      "lon": 14.5326599
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Bakarski kaštel",
+      "name:it": "Castello di Buccari",
+      "ruins": "no",
+      "type": "multipolygon",
+      "wikidata": "Q139418580"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3853039,
+    "center": {
+      "lat": 45.8162306,
+      "lon": 15.9750961
+    },
+    "tags": {
+      "addr:housenumber": "4",
+      "addr:street": "Opatička ulica",
+      "architect:wikidata": "Q960450",
+      "building": "yes",
+      "building:levels": "3",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Bombelles",
+      "ref:HR:kucni_broj": "22074056",
+      "ref:hr:uzkb": "Z-1013",
+      "start_date": "1727",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3853040,
+    "center": {
+      "lat": 45.8172144,
+      "lon": 15.9721155
+    },
+    "tags": {
+      "addr:city": "Zagreb",
+      "addr:housenumber": "1",
+      "addr:postcode": "10000",
+      "addr:street": "Demetrova ulica",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Amadeo",
+      "ref:hr:uzkb": "Z-0619",
+      "start_date": "late C18",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3853041,
+    "center": {
+      "lat": 45.8173776,
+      "lon": 15.9724616
+    },
+    "tags": {
+      "addr:housenumber": "3",
+      "addr:street": "Demetrova ulica",
+      "architect:wikidata": "Q12632852",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Mesić",
+      "ref:hr:uzkb": "Z-0990",
+      "start_date": "C18",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3936977,
+    "center": {
+      "lat": 45.8152001,
+      "lon": 15.9738589
+    },
+    "tags": {
+      "building": "yes",
+      "building:use": "education",
+      "castle_type": "stately",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Erdödy-Keglević",
+      "ref:hr:uzkb": "Z-617",
+      "start_date": "C17",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3943918,
+    "center": {
+      "lat": 46.2515997,
+      "lon": 16.619662
+    },
+    "tags": {
+      "addr:city": "Ludbreg",
+      "addr:housenumber": "15",
+      "addr:street": "Ulica Ivana Gundulića",
+      "architect:wikidata": "Q112405",
+      "building": "castle",
+      "castle_type": "stately",
+      "historic": "castle",
+      "name": "Dvorac Batthyany",
+      "type": "multipolygon",
+      "wikidata": "Q2240191",
+      "wikipedia": "hr:Dvorac Batthyany u Ludbregu"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 3960164,
+    "center": {
+      "lat": 45.8154014,
+      "lon": 15.974908
+    },
+    "tags": {
+      "addr:housenumber": "2",
+      "addr:street": "Ulica Jurja Habdelića",
+      "architect": "Lav Kalda",
+      "architect:wikidata": "Q12627646",
+      "building": "yes",
+      "castle_type": "palace",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Palača Zakmardi-Domin",
+      "panoramax": "53a1a9a0-dce5-4f4e-be90-b36dcd234e69",
+      "ref:HR:kucni_broj": "22074087",
+      "ref:hr:uzkb": "Z-0994",
+      "start_date": "mid C17",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 4684430,
+    "center": {
+      "lat": 45.4216127,
+      "lon": 15.1690972
+    },
+    "tags": {
+      "building": "castle",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Frankopan",
+      "ref:hr:uzkb": "RZG-0188-1969.",
+      "type": "multipolygon",
+      "wikidata": "Q105953116",
+      "wikimedia_commons": "File:Dvorac_u_Severinu.jpg"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 6039297,
+    "center": {
+      "lat": 45.4289717,
+      "lon": 17.885044
+    },
+    "tags": {
+      "building": "yes",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Kutjevo",
+      "ref:hr:uzkb": "Z-398",
+      "type": "multipolygon",
+      "wikidata": "Q1775452",
+      "wikipedia": "hr:Dvorac Kutjevo"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 9981861,
+    "center": {
+      "lat": 45.2757777,
+      "lon": 14.5645689
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "defensive",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Frankopan",
+      "name:de": "Schloss Frankopan",
+      "name:it": "Castello dei Frangipane",
+      "ref:hr:uzkb": "RRI-119-1961.",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 10068194,
+    "center": {
+      "lat": 45.6070065,
+      "lon": 18.7477766
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "manor",
+      "heritage": "3",
+      "heritage:operator": "uzkb",
+      "historic": "castle",
+      "name": "Dvorac Eugena Savojskog",
+      "ref:hr:uzkb": "Z-1622",
+      "type": "multipolygon",
+      "wikidata": "Q12630297",
+      "wikipedia": "hr:Dvorac Eugena Savojskog"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 10592443,
+    "center": {
+      "lat": 45.9977979,
+      "lon": 15.9110778
+    },
+    "tags": {
+      "addr:housenumber": "13",
+      "addr:street": "Park obitelji Prpić",
+      "alt_name": "Dvorac Vojković-Vojkffy",
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Dvorac Donje Oroslavje",
+      "type": "multipolygon",
+      "wikidata": "Q121636658",
+      "wikipedia": "hr:Dvorac Donje Oroslavje"
+    }
+  }
+]

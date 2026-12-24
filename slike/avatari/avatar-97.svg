@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <clipPath id="c"><circle cx="64" cy="64" r="64"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <circle cx="64" cy="64" r="64" fill="#D1F2EB"/>
+    
+    <!-- Shoulders & Shirt -->
+    <path d="M18 128 C20 103 38 94 64 94 C90 94 108 103 110 128 Z" fill="#922B21"/>
+    <!-- Neck -->
+    <rect x="54" y="81" width="20" height="18" rx="6" fill="#F5CBA7"/>
+    <path d="M54 85 C58 91 70 91 74 85 L74 81 L54 81 Z" fill="#dab595"/>
+    <path d="M52 94 C56 101 72 101 76 94" stroke="#78231b" stroke-width="3" fill="none"/>
+    <rect x="52" y="88" width="24" height="12" rx="4" fill="#72221a"/>
+    <!-- Ears -->
+    <circle cx="37" cy="61" r="6" fill="#F5CBA7"/>
+    <circle cx="91" cy="61" r="6" fill="#F5CBA7"/>
+    
+    <!-- Head -->
+    <rect x="38" y="30" width="52" height="58" rx="26" fill="#F5CBA7"/>
+    
+    
+    <!-- Eyes -->
+    <circle cx="52" cy="58" r="2.8" fill="#2C3E50"/>
+    <circle cx="76" cy="58" r="2.8" fill="#2C3E50"/>
+    <!-- Eyebrows -->
+    <path d="M46 50 Q52 47.5 57 50" stroke="#523830" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M71 50 Q76 47.5 82 50" stroke="#523830" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <!-- Nose -->
+    <path d="M64 59 L62.5 66 Q64 67.5 66 66" stroke="#dab595" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <path d="M38 64 C38 86 49 98 64 98 C79 98 90 86 90 64 C86 73 77 77 64 77 C51 77 42 73 38 64 Z" fill="#543a32"/><path d="M52 70 Q64 66 76 70" stroke="#463029" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+    <!-- Smile -->
+    <path d="M58 75 Q64 79 70 75" stroke="#FDEBD0" stroke-width="1.8" fill="none" stroke-linecap="round" opacity="0.8"/>
+    
+    <path d="M35 52 C34 28 47 20 65 20 C82 20 94 29 93 52 C88 40 80 35 72 34 C60 39 45 39 35 52 Z" fill="#5D4037"/>
+  </g>
+</svg>

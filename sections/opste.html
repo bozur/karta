@@ -1,0 +1,252 @@
+<style>
+    #opste_novosti_sadrzaj table tr.novost-obicna:hover {
+        background-color: rgba(0, 0, 0, 0.04);
+    }
+
+    #opste_novosti_sadrzaj table tr.novost-obicna td:first-child {
+        border-left: 3px solid transparent;
+    }
+
+    #opste_novosti_sadrzaj table tr.novost-vazna {
+        background-color: #f0f7f7;
+    }
+
+    #opste_novosti_sadrzaj table tr.novost-vazna:hover {
+        background-color: #e3f1f1;
+    }
+
+    #opste_novosti_sadrzaj table tr.novost-vazna td:first-child {
+        border-left: 3px solid #2b7a78;
+    }
+
+    #opste_novosti_sadrzaj table tr.novost-jako-vazna {
+        background-color: #fff8eb;
+    }
+
+    #opste_novosti_sadrzaj table tr.novost-jako-vazna:hover {
+        background-color: #ffefd2;
+    }
+
+    #opste_novosti_sadrzaj table tr.novost-jako-vazna td:first-child {
+        border-left: 3px solid #f5a615;
+    }
+
+    .opste-podrska-uvod {
+        font-size: 0.82rem;
+        color: #444;
+        line-height: 1.5;
+        margin-bottom: 10px;
+        text-align: left;
+    }
+
+    .opste-podrska-grupa {
+        background: #f3f8fb;
+        border: 1px solid #d5e3ec;
+        border-left: 3px solid #3b7a9e;
+        border-radius: 5px;
+        padding: 7px 10px;
+        margin-bottom: 8px;
+        text-align: left;
+    }
+
+    .opste-podrska-grupa.dobrotvor {
+        border-color: #f0dfb8;
+        border-left-color: #e08e00;
+        background: #fffaf0;
+    }
+
+    .opste-podrska-grupa.zaduzbinar {
+        border-color: #ecc9c3;
+        border-left-color: #b83b28;
+        background: #fdf4f2;
+    }
+
+    .opste-podrska-naslov {
+        font-weight: 600;
+        font-size: 0.85rem;
+        color: #222;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 5px;
+        margin-bottom: 4px;
+    }
+
+    .opste-podrska-opis {
+        font-size: 0.76rem;
+        font-weight: 400;
+        color: #666;
+    }
+
+    .opste-podrska-imena {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        font-size: 0.83rem;
+        color: #222;
+    }
+
+    .opste-podrska-imena li {
+        padding: 2px 0;
+    }
+
+    .opste-podrska-napomena-stavka {
+        color: #666;
+        font-size: 0.76rem;
+        margin-left: 5px;
+    }
+
+    .opste-podrska-prazno {
+        font-size: 0.78rem;
+        color: #777;
+        font-style: italic;
+    }
+
+    .opste-podrska-dno {
+        font-size: 0.76rem;
+        color: #666;
+        line-height: 1.45;
+        margin-top: 8px;
+        text-align: left;
+    }
+</style>
+
+<div class="sekcija-fiksni-vrh">
+    <span class="sekcija-fiksni-deo" style="display: block">
+        <span class="naslov">Опште</span>
+    </span>
+
+    <div id="opste_accordion" class="sekcija-accordion-flex">
+        <div class="sekcija-fiksni-deo-ogranicen">
+            <!-- Преглед Section -->
+            <div id="opste_pregled" class="mt-2"><strong>преглед</strong> <span class="bi bi-arrows-expand ml-2"
+                    data-toggle="collapse" data-target="#opste_pregled_sadrzaj"></span>
+            </div>
+            <div id="opste_pregled_sadrzaj" class="collapse" data-parent="#opste_accordion">
+                <div style="margin-top: 10px;">
+                    <div style="margin-bottom: 5px;">
+                        <span>новости:</span> <span id="pregled-novosti">...</span>
+                    </div>
+                    <div style="margin-bottom: 5px;">
+                        <span>тема:</span> <span id="pregled-tema">...</span>
+                    </div>
+                    <div style="margin-bottom: 5px;">
+                        <span>ставки:</span> <span id="pregled-stavki">...</span>
+                    </div>
+                    <div style="margin-bottom: 5px;">
+                        <span>догађаја:</span> <span id="pregled-dogadjaja">...</span>
+                    </div>
+                    <div style="margin-bottom: 5px;">
+                        <span>записа:</span> <span id="pregled-zapisa">...</span>
+                    </div>
+                    <div style="margin-bottom: 5px;">
+                        <span>корисника:</span> <span id="pregled-korisnika">...</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Избор Section -->
+            <div id="opste_izbor" class="mt-2"><strong>избор сарадника</strong> <span class="bi bi-arrows-expand ml-2"
+                    data-toggle="collapse" data-target="#opste_izbor_sadrzaj"></span>
+            </div>
+            <div id="opste_izbor_sadrzaj" class="collapse" data-parent="#opste_accordion">
+                <div id="opste_izbor_lista" style="margin-top: 10px;">
+                    <!-- Dynamic content will be loaded here -->
+                </div>
+                <div class="opste-podrska-uvod" style="margin-top: 8px; margin-bottom: 4px;">
+                    Приказано је првих 10 сарадника према укупном броју бодова: ставка = 10, догађај = 5, запис = 5, а за
+                    подржано мишљење +1 бод по туђој подршци (највише 5 по мишљењу).
+                </div>
+                <div class="opste-podrska-uvod" style="margin-top: 4px; margin-bottom: 4px;">
+                    Бодови сарадника откључавају и посебну збирку аватара: <strong>150 бодова</strong> — цела
+                    ризница аватара, <strong>500 бодова</strong> — сребрни оквир, <strong>1.000 бодова</strong> —
+                    златни оквир.
+                </div>
+            </div>
+
+            <!-- Избор подршке Section -->
+            <div id="opste_podrska" class="mt-2"><strong>избор подршке</strong> <span class="bi bi-arrows-expand ml-2"
+                    data-toggle="collapse" data-target="#opste_podrska_sadrzaj"></span>
+            </div>
+            <div id="opste_podrska_sadrzaj" class="collapse" data-parent="#opste_accordion">
+                <div style="margin-top: 10px;">
+                    <div id="opste_podrska_lista">
+                        <!-- Dynamic content will be loaded here -->
+                    </div>
+                    <div class="opste-podrska-uvod" style="margin-top: 10px; margin-bottom: 6px;">
+                        Желимо да се захвалимо свима који и новчано подржавају рад <strong>карта.срб</strong>. На
+                        списку су наведени само они који су изразили жељу да буду објављени (именом, надимком или
+                        називом организације).
+                    </div>
+                    <div class="opste-podrska-uvod" style="margin-top: 0;">
+                        Ако сте новчано подржали пројекат и желите да будете наведени, јавите нам се е-поштом са именом или
+                        надимком који желите да стоји.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Начин сарадње Section -->
+            <div id="opste_nacin_saradnje" class="mt-2"><strong>начин сарадње</strong> <span class="bi bi-arrows-expand ml-2"
+                    data-toggle="collapse" data-target="#opste_nacin_saradnje_sadrzaj"></span>
+            </div>
+            <div id="opste_nacin_saradnje_sadrzaj" class="collapse" data-parent="#opste_accordion">
+                <div style="margin-top: 10px; line-height: 1.6;">
+                    <ul style="padding-left: 18px; margin-bottom: 0;">
+                        <li style="margin-bottom: 6px;">
+                            <strong>напади на објекте СПЦ:</strong> за постојеће записе код којих је означено да је <em>простор</em> или <em>вријеме</em> неодређено, сарадници могу предложити тачне координате објекта и прецизнији датум напада уз навођење извора. За одвојене нападе на исти објекат у различитим периодима (или за засебне објекте на истој локацији, нпр. црква и парохијски дом) уносе се засебни записи са незнатно помереним координатама, док се за гробља уносе само случајеви већег разарања и масовног рушења споменика. Поред већ унетих података, карту је могуће значајно допунити из штампаних издања, архива и теренских евиденција које нису у потпуности доступне на мрежи:
+                            <ul style="padding-left: 16px; margin-top: 4px; margin-bottom: 2px;">
+                                <li><em>Други светски рат (мање парохијске цркве у НДХ, 1941–1945):</em> штампане монографије <em>Ђ. Слијепчевић — Историја СПЦ (књ. III)</em>, <em>В. Ђурић Мишина — Усташе и православље</em>, <em>Ј. Мирковић — Злочини над Србима у НДХ (фотомонографија)</em> и фондови <em>Архива СПЦ</em> и <em>Музеја жртава геноцида</em> (преко 300 сеоских храмова који нису пописани на мрежи).</li>
+                                <li><em>Косово и Метохија (преостала теже оштећена гробља и локални инциденти):</em> интегрални фото-каталог <em>ОЕБС-а (2011) — Maintenance of Orthodox Graveyards in Kosovo</em> (392 пописана гробља), штампани збирни извештаји <em>Канцеларије за КиМ</em> и парохијске евиденције <em>Епархије рашко-призренске</em> за појединачне нападе после 2004.</li>
+                                <li><em>Савремени инциденти у Хрватској и ФБиХ (2000–данас):</em> интегрални годишњи PDF билтени <a href="https://snv.hr/" target="_blank" rel="noopener noreferrer">Српског народног вијећа (СНВ)</a> од 2013. до данас (тачни датуми и мања места) и локални парохијски извештаји из ФБиХ.</li>
+                                <li><em>Први светски рат и старији периоди (XIII–XX век):</em> штампани епархијски <em>Шематизми</em> и летописи, извештаји <em>Државне комисије за утврђивање ратне штете (1919)</em>, зборник <em>Задужбине Косова</em> (1987) и локалне монографије о сеоским црквама.</li>
+                            </ul>
+                        </li>
+                        <li style="margin-bottom: 6px;">
+                            <strong>промјена назива:</strong> поред већ унетих великих научних збирки, сарадници могу значајно допунити карту ручним уносом ситних села, засеока, потока и микротопонима (као и исцртавањем токова за речице које су унете само као тачке) из следећих извора:
+                            <ul style="padding-left: 16px; margin-top: 4px; margin-bottom: 2px;">
+                                <li><em>Албанија:</em> стара карта <a href="https://maps.hungaricana.hu/hu/HTITerkeptar/22143/view/" target="_blank" rel="noopener noreferrer" style="overflow-wrap: anywhere;">Hungaricana (HTITerkeptar 22143)</a>, исцртавање токова ситних потока из <em>R. Elsie — Hydronymica Albanica</em>, микротопоними из <em>X. Ylli (2000) — Das slavische Lehngut im Albanischen II</em> и комплетан текст указа <em>Fletorja zyrtare nr. 64</em> (26.08.1938).</li>
+                                <li><em>Грчка:</em> преко 800 тачака са неодређеном врстом порекла (провера према <em>M. Vasmer — Die Slaven in Griechenland</em>, 1941. и регистру <em>Pandektis</em>).</li>
+                                <li><em>Румунија:</em> штампани томови <em>Tezaurul toponimic al României</em> (Румунска академија — Молдавија, Олтенија, Трансилванија), <em>E. Petrovici — Studii de dialectologie și toponimie</em> (1970) и <em>G. Weigand — Ortsnamen im Ompoly- und Arányos-Gebiet</em> (1925) за ситна села, потоке и потесе, као и исцртавање токова за водотоке унете као тачке из <em>I. Iordan (1963)</em>.</li>
+                                <li><em>Мађарска, Аустрија, Италија и Немачка:</em> засеоци, потоци и микротопоними са историјских аустроугарских карата (<a href="https://maps.arcanum.com/" target="_blank" rel="noopener noreferrer">Arcanum Maps</a>) и покрајинских топонимских књига (<em>L. Kiss</em>, <em>H.-D. Pohl</em>, <em>O. Kronsteiner</em>, <em>E. Eichler</em>, <em>G. B. Pellegrini</em>).</li>
+                            </ul>
+                        </li>
+                        <li style="margin-bottom: 6px;">
+                            <strong>логори за Србе:</strong> у опису наведите процењен број заточених и страдалих, у поље <em>број</em> упишите горњу процену заточених, а где постоје планови или сачувани остаци пожељно је исцртати површину целог логора (или предложити полигон уместо постојеће тачке). Поред великих логора који су већ унети, сарадници могу истраживати и допуњавати мање логоре, подлогоре и локалне/приватне затворе (уколико им нису лично сведочили) из следећих извора:
+                            <ul style="padding-left: 16px; margin-top: 4px; margin-bottom: 2px;">
+                                <li><em>Ратови 1991–1999 (БиХ, Хрватска, КиМ и Албанија):</em> портал <a href="http://www.zlocininadsrbima.com/" target="_blank" rel="noopener noreferrer">Злочини над Србима</a>, <a href="https://www.rcirz.org/" target="_blank" rel="noopener noreferrer">Републички центар за истраживање рата и ратних злочина (РЦИРЗ)</a>, регистри <em>Савеза логораша Републике Српске</em> (преко 500 мањих логора и приватних затвора у БиХ), ДИЦ <a href="https://www.veritas.org.rs/" target="_blank" rel="noopener noreferrer">Веритас</a> (Хрватска), извештаји <em>Комитета за прикупљање података о злочинима против човечности</em> (Београд) и документација о киднапованим и несталим на КиМ.</li>
+                                <li><em>НДХ и Други светски рат (1941–1945):</em> <a href="https://www.muzejgenocida.rs/" target="_blank" rel="noopener noreferrer">Музеј жртава геноцида</a>, <a href="https://jadovno.com/" target="_blank" rel="noopener noreferrer">Удружење Јадовно 1941</a>, <a href="https://www.jusp-jasenovac.hr/" target="_blank" rel="noopener noreferrer">ЈУСП Јасеновац</a>, <a href="https://cieh-chre.org/" target="_blank" rel="noopener noreferrer">CIEH / CHRE</a> (сачувани планови и границе логора у НДХ) и зборници <em>Земаљске комисије за утврђивање злочина окупатора</em>.</li>
+                                <li><em>Немачки и италијански подлогори (1941–1945):</em> <a href="https://arolsen-archives.org/" target="_blank" rel="noopener noreferrer">Arolsen Archives</a> и <em>USHMM Encyclopedia of Camps and Ghettos</em> (мањи радни подлогори <em>Außenlager</em> и <em>Arbeitskommando</em> у Немачкој, Аустрији и Норвешкој), као и база <a href="https://www.campifascisti.it/" target="_blank" rel="noopener noreferrer">Campi Fascisti</a> (мањи италијански интернациони логори).</li>
+                                <li><em>Први светски рат (1914–1918):</em> <em>В. Ћоровић — Црна књига</em>, извештаји <em>Р. А. Рајса</em> и евиденције мањих аустроугарских и бугарских интернационих логора и војничких гробаља.</li>
+                                <li><em>Комунистички логори и затвори (1944–1956):</em> евиденција <em>Државне комисије за тајне гробнице</em> (<a href="https://www.komisija1944.mpravde.gov.rs/" target="_blank" rel="noopener noreferrer">komisija1944</a>) и монографије <em>С. Цветковића — Између српа и чекића</em> (окружни затвори ОЗНЕ/УДБЕ и радни логори).</li>
+                                <li><em>Претварање тачака у полигоне:</em> за логоре који су унети као тачке, тачне границе комплекса могу се проверити на историјским картама (<a href="https://maps.arcanum.com/" target="_blank" rel="noopener noreferrer">Arcanum Maps</a>), катастарским плановима и сачуваним скицама логора.</li>
+                            </ul>
+                        </li>
+                        <li style="margin-bottom: 6px;">
+                            <strong>записи, црквишта и света места:</strong> посебно за записе је довољан податак да неко зна где се запис налази/налазио јер докумената за тако нешто у већини случајева нема.
+                        </li>
+                        <li style="margin-bottom: 6px;">
+                            <strong>границе:</strong> доставите е-поштом одговарајућу карту или нам укажите на њено постојање на мрежи како бисмо могли да је што тачније увеземо поред осталих, са ознакама о вазалностима и сличним, да би била што боље представљена. Ова тема је закључана за кориснике будући да је прецизно цртање карти врло захтјевно.
+                        </li>
+                        <li>
+                            <strong>србске цркве и манастири:</strong> за записе код којих је означено да је место (простор) неодређено потребно је предложити тачне координате цркве или манастира, а за оне са неодређеним временом поуздану годину подизања уз извор.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Новости Section -->
+        <div id="opste_novosti" class="mt-2 sekcija-fiksni-deo"><strong>новости</strong> <span class="bi bi-arrows-expand ml-2"
+                data-toggle="collapse" data-target="#opste_novosti_sadrzaj"></span>
+        </div>
+        <div id="opste_novosti_sadrzaj" class="collapse show sekcija-lista-scroll" data-parent="#opste_accordion">
+            <div style="margin-top: 10px;">
+                <table style="width: 100%; border-collapse: collapse;">
+                    <tbody id="opste_novosti_tabela">
+                        <!-- Dynamic content will be loaded here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

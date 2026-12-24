@@ -1,0 +1,2380 @@
+[
+  {
+    "qid": "Q206170",
+    "lat": 47.48694,
+    "lon": 19.04639,
+    "srLabel": null,
+    "localLabel": "Citadella",
+    "enLabel": "Citadella",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Citadella",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Citadella_(Budapest)",
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q31093488",
+    "lat": 48.0359783,
+    "lon": 19.3390909,
+    "srLabel": null,
+    "localLabel": "Leányhegy",
+    "enLabel": "Leányhegy",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Le%C3%A1nyhegy",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q1293329",
+    "lat": 48.171389,
+    "lon": 21.489722,
+    "srLabel": null,
+    "localLabel": "szabolcsi földvár",
+    "enLabel": "Szabolcs earthwork",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Szabolcsi_f%C3%B6ldv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort",
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q28832541",
+    "lat": 47.840556,
+    "lon": 19.932222,
+    "srLabel": null,
+    "localLabel": "Dezsővár",
+    "enLabel": "Dezsővár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Dezs%C5%91v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q26230425",
+    "lat": 47.866666666,
+    "lon": 20.2,
+    "srLabel": null,
+    "localLabel": "Verpeléti földvár",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q848017",
+    "lat": 48.312777777,
+    "lon": 20.749444444,
+    "srLabel": null,
+    "localLabel": "Borsod vára",
+    "enLabel": "Castle of Borsod",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Borsodi_f%C3%B6ldv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q28833051",
+    "lat": 47.859722,
+    "lon": 19.938889,
+    "srLabel": null,
+    "localLabel": "Világosvár",
+    "enLabel": "Világosvár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Vil%C3%A1gosv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q28832038",
+    "lat": 47.887222,
+    "lon": 19.923056,
+    "srLabel": null,
+    "localLabel": "Gyöngyössolymos–Óvár",
+    "enLabel": "Óvár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Gy%C3%B6ngy%C3%B6ssolymos%E2%80%93%C3%93v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q106692095",
+    "lat": 46.815833333,
+    "lon": 18.043611111,
+    "srLabel": null,
+    "localLabel": "Böre-vár",
+    "enLabel": "Böre Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/B%C3%B6re-v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort",
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1009712",
+    "lat": 48.090694,
+    "lon": 20.431647,
+    "srLabel": null,
+    "localLabel": "Gerenna-vár",
+    "enLabel": "Gerenna Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Gerenna-v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q26231641",
+    "lat": 47.4,
+    "lon": 19.88333,
+    "srLabel": null,
+    "localLabel": "nagyhalomi földvár",
+    "enLabel": "Nagyhalom",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Nagyhalomi_f%C3%B6ldv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q25456016",
+    "lat": 48.5274533,
+    "lon": 21.3122375,
+    "srLabel": null,
+    "localLabel": "Abaúj-vár",
+    "enLabel": "Abaúj Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Aba%C3%BAj-v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort",
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q31094832",
+    "lat": 47.7694109,
+    "lon": 20.476779,
+    "srLabel": null,
+    "localLabel": "Árpádvár",
+    "enLabel": "Árpád Castle, Szihalom",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/%C3%81rp%C3%A1dv%C3%A1r_(Szihalom)",
+    "inceptionYear": null,
+    "types": [
+      "hillfort",
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q26232538",
+    "lat": 46.79,
+    "lon": 18.0733,
+    "srLabel": null,
+    "localLabel": "Kási vár",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/K%C3%A1si_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q28831576",
+    "lat": 47.904167,
+    "lon": 19.925278,
+    "srLabel": null,
+    "localLabel": "Nyesettvár",
+    "enLabel": "Nyesettvár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Nyesettv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q21092008",
+    "lat": 48.33815,
+    "lon": 20.426867,
+    "srLabel": null,
+    "localLabel": "Mohosvár",
+    "enLabel": "Mohos Hill Fort",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Mohos_f%C3%B6ldv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q118396027",
+    "lat": 46.27,
+    "lon": 17.40472222,
+    "srLabel": null,
+    "localLabel": "Törökvár",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/T%C3%B6r%C3%B6kv%C3%A1r_(Nagykorp%C3%A1d)",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q22712304",
+    "lat": 47.750833333,
+    "lon": 18.094722222,
+    "srLabel": "Тврђава Моноштор",
+    "localLabel": "Monostori Erőd",
+    "enLabel": "Fort Monostor",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%9C%D0%BE%D0%BD%D0%BE%D1%88%D1%82%D0%BE%D1%80",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fort_Monostor",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q22981899",
+    "lat": 47.73425,
+    "lon": 18.12122,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Fort Igmánd, Komárom",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q1735365",
+    "lat": 47.682964,
+    "lon": 19.163189,
+    "srLabel": null,
+    "localLabel": "göd–bócsaújtelepi castrum",
+    "enLabel": "Castra of Göd-Bócsaújtelep",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1289892",
+    "lat": 47.79555556,
+    "lon": 18.74166667,
+    "srLabel": null,
+    "localLabel": "Solva",
+    "enLabel": "Solva",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Solva_(Hungary)",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Solva",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1735438",
+    "lat": 47.7362,
+    "lon": 17.8998,
+    "srLabel": null,
+    "localLabel": "Ad Statuas",
+    "enLabel": "Castra Ad Statuas",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Ad_Statuas_(%C3%81cs)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1735345",
+    "lat": 47.7590334,
+    "lon": 18.5372041,
+    "srLabel": null,
+    "localLabel": "Crumerum",
+    "enLabel": "Castrum Crumerum",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Crumerum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1735425",
+    "lat": 46.252567,
+    "lon": 20.150408,
+    "srLabel": null,
+    "localLabel": "szegedi vár",
+    "enLabel": "Castrum Partiscum",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Partiscum_(castra)",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Szegedi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1513659",
+    "lat": 46.9763,
+    "lon": 18.9368,
+    "srLabel": null,
+    "localLabel": "Intercisa",
+    "enLabel": "Castra Intercisa",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Intercisa",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1600970",
+    "lat": 47.809625,
+    "lon": 19.00106389,
+    "srLabel": null,
+    "localLabel": "Burgus Solva",
+    "enLabel": "Castra of Kisoroszi",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1735428",
+    "lat": 47.72698056,
+    "lon": 18.67660278,
+    "srLabel": null,
+    "localLabel": "Gardellaca",
+    "enLabel": "Castra of Tokod",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q868928",
+    "lat": 46.0875,
+    "lon": 18.769166666,
+    "srLabel": null,
+    "localLabel": "Contra Florentiam",
+    "enLabel": "Burgus Contra Florentiam",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Contra_Florentiam",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q973274",
+    "lat": 47.390797222,
+    "lon": 18.984636111,
+    "srLabel": null,
+    "localLabel": "Campona",
+    "enLabel": "Castra Campona",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Campona_(r%C3%B3mai_er%C5%91d)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q964298",
+    "lat": 46.0911,
+    "lon": 18.7613,
+    "srLabel": null,
+    "localLabel": "Lugio",
+    "enLabel": "Castrum Lugio",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Lugio",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1792747",
+    "lat": 47.787477,
+    "lon": 18.888633,
+    "srLabel": null,
+    "localLabel": "Castra ad Herculem",
+    "enLabel": "Castra Ad Herculem",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q282806",
+    "lat": 46.325833,
+    "lon": 18.769444,
+    "srLabel": null,
+    "localLabel": "Alisca",
+    "enLabel": "Castra Alisca Ad Latus",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Alisca",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q383902",
+    "lat": 47.7338,
+    "lon": 18.1941,
+    "srLabel": null,
+    "localLabel": "Brigetio",
+    "enLabel": "Brigetio",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Brigetio",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q667713",
+    "lat": 47.4927,
+    "lon": 19.0514,
+    "srLabel": null,
+    "localLabel": "Contra-Aquincum",
+    "enLabel": "Contra-Aquincum",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Contra-Aquincum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1265006",
+    "lat": 46.8683,
+    "lon": 18.9215,
+    "srLabel": null,
+    "localLabel": "Annamatia",
+    "enLabel": "Castra Annamatia",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Annamatia",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1735357",
+    "lat": 47.81284,
+    "lon": 18.82126,
+    "srLabel": null,
+    "localLabel": "Esztergom-Hideglelőskereszt",
+    "enLabel": "Castra of Esztergom-Hideglelőskereszt",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q578687",
+    "lat": 47.4392,
+    "lon": 19.0468,
+    "srLabel": null,
+    "localLabel": "albertfalvai római katonai tábor és település",
+    "enLabel": "Castra of Budapest-Albertfalva",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Albertfalvai_r%C3%B3mai_katonai_t%C3%A1bor_%C3%A9s_telep%C3%BCl%C3%A9s",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1678257",
+    "lat": 47.76091667,
+    "lon": 18.93058056,
+    "srLabel": null,
+    "localLabel": "Visegrád–Gizellamajor-erődítmény",
+    "enLabel": "Castra of Visegrád-Gizellamajor",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1735351",
+    "lat": 47.782658,
+    "lon": 19.054964,
+    "srLabel": null,
+    "localLabel": "Castra Cirpi",
+    "enLabel": "Castra Cirpi",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1016127",
+    "lat": 47.81853,
+    "lon": 19.05143,
+    "srLabel": null,
+    "localLabel": "Verőcemaros-Dunamező",
+    "enLabel": "Castra of Verőce",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q647481",
+    "lat": 47.798219,
+    "lon": 18.980285,
+    "srLabel": null,
+    "localLabel": "Pone Navata",
+    "enLabel": "Castra Ponte Navata",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Pone_Navata",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q600243",
+    "lat": 45.956111,
+    "lon": 18.683889,
+    "srLabel": null,
+    "localLabel": "Altinum",
+    "enLabel": "Castrum Altinum",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Altinum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q767611",
+    "lat": 46.446554,
+    "lon": 18.831014,
+    "srLabel": null,
+    "localLabel": "Alta Ripa",
+    "enLabel": "Castra of Tolna",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Alta_Ripa",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q139210",
+    "lat": 47.1297,
+    "lon": 18.8651,
+    "srLabel": null,
+    "localLabel": "Vetus Salina",
+    "enLabel": "Castra Vetus Salina",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Vetus_Salina",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1016119",
+    "lat": 47.64134444,
+    "lon": 19.0799,
+    "srLabel": null,
+    "localLabel": "Szentendre-Dera",
+    "enLabel": "Castra of Szentendre-Dera",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1648133",
+    "lat": 47.727619444,
+    "lon": 18.277269444,
+    "srLabel": null,
+    "localLabel": "Azaum",
+    "enLabel": "Castra Azaum",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Azaum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1659457",
+    "lat": 47.3006,
+    "lon": 18.918,
+    "srLabel": null,
+    "localLabel": "Matrica",
+    "enLabel": "Castra Matrica",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Matrica",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q17322776",
+    "lat": 47.875137,
+    "lon": 17.270426,
+    "srLabel": null,
+    "localLabel": "Ad Flexum",
+    "enLabel": "Flexum",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Ad_Flexum",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q206554",
+    "lat": 46.248611,
+    "lon": 18.686944,
+    "srLabel": null,
+    "localLabel": "Várdomb",
+    "enLabel": "Castra Ad Statuas",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Ad_Statuas_(V%C3%A1rdomb)",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1735427",
+    "lat": 47.665,
+    "lon": 19.073,
+    "srLabel": null,
+    "localLabel": "Ulcisia",
+    "enLabel": "Castra Ulcisia",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Ulcisia",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1563545",
+    "lat": 46.6557,
+    "lon": 18.8821,
+    "srLabel": null,
+    "localLabel": "Lussonium",
+    "enLabel": "Castrum Lussonium",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q623345",
+    "lat": 47.564139,
+    "lon": 19.049472,
+    "srLabel": "Аквинкум",
+    "localLabel": "Aquincum",
+    "enLabel": "Aquincum",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%90%D0%BA%D0%B2%D0%B8%D0%BD%D0%BA%D1%83%D0%BC",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Aquincum",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Aquincum_(t%C3%B6rt%C3%A9nelmi_telep%C3%BCl%C3%A9s)",
+    "inceptionYear": 106,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1221512",
+    "lat": 47.906944,
+    "lon": 19.044722,
+    "srLabel": null,
+    "localLabel": "nógrádi vár",
+    "enLabel": "Castle of Nógrád",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/N%C3%B3gr%C3%A1di_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1034304",
+    "lat": 47.926739,
+    "lon": 19.754747,
+    "srLabel": null,
+    "localLabel": "Hasznosi vár",
+    "enLabel": "Castle of Hasznos",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Hasznosi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q126366568",
+    "lat": 48.016666666,
+    "lon": 19.036111111,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Drégely Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q912743",
+    "lat": 48.13388889,
+    "lon": 20.47444444,
+    "srLabel": null,
+    "localLabel": "dédesi vár",
+    "enLabel": "Castle of Dédes",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/D%C3%A9desi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q644594",
+    "lat": 46.8048481,
+    "lon": 17.4362256,
+    "srLabel": null,
+    "localLabel": "Szigliget vára",
+    "enLabel": "Szigliget Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Szigligeti_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q658968",
+    "lat": 46.324081,
+    "lon": 16.878514,
+    "srLabel": null,
+    "localLabel": "Zrínyiújvár",
+    "enLabel": "Novi Zrin",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Novi_Zrin",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Zr%C3%ADnyi%C3%BAjv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1322090",
+    "lat": 48.128333,
+    "lon": 21.412222,
+    "srLabel": null,
+    "localLabel": "tokaji vár",
+    "enLabel": "Tokaj Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Tokaji_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1289052",
+    "lat": 47.939036,
+    "lon": 20.195828,
+    "srLabel": null,
+    "localLabel": "siroki vár",
+    "enLabel": "Castle of Sirok",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Siroki_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1246990",
+    "lat": 48.378653576,
+    "lon": 21.344366571,
+    "srLabel": null,
+    "localLabel": "regéci vár",
+    "enLabel": "Regéc Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Reg%C3%A9ci_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q120600758",
+    "lat": 46.4212,
+    "lon": 17.5788,
+    "srLabel": null,
+    "localLabel": "Koroknya-vár",
+    "enLabel": "Koroknya-vár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Koroknya-v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1037845",
+    "lat": 47.9978,
+    "lon": 19.58182,
+    "srLabel": null,
+    "localLabel": "hollókői vár",
+    "enLabel": "Hollókő Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Holl%C3%B3k%C5%91i_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1104179",
+    "lat": 47.940547222,
+    "lon": 20.089727777,
+    "srLabel": null,
+    "localLabel": "Kanázsvár",
+    "enLabel": "Kanázs Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Kan%C3%A1zsv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q851689",
+    "lat": 47.898118,
+    "lon": 19.534426,
+    "srLabel": null,
+    "localLabel": "bujáki vár",
+    "enLabel": "Buják Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Buj%C3%A1ki_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q792866",
+    "lat": 47.839444,
+    "lon": 19.974444,
+    "srLabel": null,
+    "localLabel": "Benevár",
+    "enLabel": "Benevár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Benev%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1248740",
+    "lat": 46.86594,
+    "lon": 17.24149,
+    "srLabel": null,
+    "localLabel": "Rezi vára",
+    "enLabel": "Rezi Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Rezi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1315126",
+    "lat": 48.38583333,
+    "lon": 21.63888889,
+    "srLabel": null,
+    "localLabel": "Újhely vára",
+    "enLabel": "Castle of Sátoraljaújhely",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/S%C3%A1toralja%C3%BAjhelyi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin",
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q874478",
+    "lat": 48.397105,
+    "lon": 20.656705,
+    "srLabel": null,
+    "localLabel": "Csorbakő vára",
+    "enLabel": "Csorbakő Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Csorbak%C5%91_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin",
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1111307",
+    "lat": 47.851389,
+    "lon": 20.144167,
+    "srLabel": null,
+    "localLabel": "kisnánai vár",
+    "enLabel": "Castle of Kisnána",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Kisn%C3%A1nai_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q635033",
+    "lat": 47.79783,
+    "lon": 18.7367,
+    "srLabel": null,
+    "localLabel": "esztergomi vár",
+    "enLabel": "Esztergom Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Esztergomi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1242857",
+    "lat": 46.078333,
+    "lon": 18.221389,
+    "srLabel": null,
+    "localLabel": "Pécsi vár",
+    "enLabel": "Castle of Pécs",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/P%C3%A9csi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1294887",
+    "lat": 47.5927,
+    "lon": 18.94935,
+    "srLabel": null,
+    "localLabel": "solymári vár",
+    "enLabel": "Castle of Solymár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Solym%C3%A1ri_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1010065",
+    "lat": 47.46804,
+    "lon": 18.39575,
+    "srLabel": null,
+    "localLabel": "gesztesi vár",
+    "enLabel": "Várgesztes Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Gesztesi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q872569",
+    "lat": 47.3511,
+    "lon": 17.8817,
+    "srLabel": null,
+    "localLabel": "Cseszneki vár",
+    "enLabel": "Castle of Csesznek",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castle_of_Csesznek",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Cseszneki_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1034849",
+    "lat": 46.91388889,
+    "lon": 17.50944444,
+    "srLabel": null,
+    "localLabel": "hegyesdi vár",
+    "enLabel": "Hegesdi Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Hegyesdi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q721728",
+    "lat": 47.9039,
+    "lon": 20.3794,
+    "srLabel": null,
+    "localLabel": "Eger vára",
+    "enLabel": "Castle of Eger",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Eger_Castle",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Egri_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q115676967",
+    "lat": 48.08225,
+    "lon": 19.521361111,
+    "srLabel": null,
+    "localLabel": "szécsényi vár",
+    "enLabel": "Szécsényi Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Sz%C3%A9cs%C3%A9nyi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q18289586",
+    "lat": 47.846111111,
+    "lon": 18.823055555,
+    "srLabel": null,
+    "localLabel": "Damásd vára",
+    "enLabel": "Damásd Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Dam%C3%A1sd_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1289898",
+    "lat": 48.32944444,
+    "lon": 21.45277778,
+    "srLabel": null,
+    "localLabel": "Solymos vára",
+    "enLabel": "Castle of Solymos",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castle_of_Solymos",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Solymos_v%C3%A1ra_(Magyarorsz%C3%A1g)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1506786",
+    "lat": 47.82166667,
+    "lon": 19.30722222,
+    "srLabel": null,
+    "localLabel": "Csővár vára",
+    "enLabel": "Castle of Csővár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Cs%C5%91v%C3%A1r_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin",
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21968096",
+    "lat": 46.286667,
+    "lon": 17.357222,
+    "srLabel": null,
+    "localLabel": "Báthori-várkastély",
+    "enLabel": "Báthory Castle at Ötvöskónyi",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/B%C3%A1thori-v%C3%A1rkast%C3%A9ly_(%C3%96tv%C3%B6sk%C3%B3nyi)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q31092274",
+    "lat": 47.996152,
+    "lon": 19.7191,
+    "srLabel": null,
+    "localLabel": "Fejérkő vára",
+    "enLabel": "Fejérkő vára",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Fej%C3%A9rk%C5%91_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1295003",
+    "lat": 47.23027778,
+    "lon": 17.54833333,
+    "srLabel": null,
+    "localLabel": "Szarvaskő vára",
+    "enLabel": "Castle of Döbrönte",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Szarvask%C5%91_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1128292",
+    "lat": 47.97805556,
+    "lon": 20.64138889,
+    "srLabel": null,
+    "localLabel": "Latorvár",
+    "enLabel": "Castle of Sály",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Latorv%C3%A1r_(S%C3%A1ly)",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q784297",
+    "lat": 46.871271,
+    "lon": 17.503627,
+    "srLabel": null,
+    "localLabel": "Csobánc vára",
+    "enLabel": "Castle Csobánc",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Csob%C3%A1nc_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin",
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1122457",
+    "lat": 47.398275863,
+    "lon": 18.929270715,
+    "srLabel": null,
+    "localLabel": "Kutyavár",
+    "enLabel": "Kutyavár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Kutyav%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1470654",
+    "lat": 48.084734,
+    "lon": 20.417667,
+    "srLabel": null,
+    "localLabel": "Éleskővár",
+    "enLabel": "Castle of Éleskő",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/%C3%89lesk%C5%91v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q944804",
+    "lat": 47.38958,
+    "lon": 16.53887,
+    "srLabel": null,
+    "localLabel": "kőszegi vár",
+    "enLabel": "Jurisics Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Jurisics_Castle",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/K%C5%91szegi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1471804",
+    "lat": 48.00416667,
+    "lon": 20.92305556,
+    "srLabel": null,
+    "localLabel": "Ónodi vár",
+    "enLabel": "Castle of Ónod",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/%C3%93nodi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1004539",
+    "lat": 46.73642,
+    "lon": 17.55897,
+    "srLabel": null,
+    "localLabel": "Fácános-vár",
+    "enLabel": "Castle Fácános in Fonyód",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/F%C3%A1c%C3%A1nos_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1462232",
+    "lat": 47.20111084,
+    "lon": 18.13861084,
+    "srLabel": null,
+    "localLabel": "Thury-vár",
+    "enLabel": "Thury Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/V%C3%A1rpalotai_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q685981",
+    "lat": 48.456388888,
+    "lon": 21.324444444,
+    "srLabel": null,
+    "localLabel": "Amadé-vár",
+    "enLabel": "Amadé Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Amad%C3%A9-v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q987862",
+    "lat": 46.93868056,
+    "lon": 16.86189444,
+    "srLabel": null,
+    "localLabel": "Nádasdy–Széchényi Várkastély",
+    "enLabel": "Castle of Egervár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Egerv%C3%A1ri_v%C3%A1rkast%C3%A9ly",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1374147",
+    "lat": 46.97277778,
+    "lon": 17.77166667,
+    "srLabel": null,
+    "localLabel": "Zádor-vár",
+    "enLabel": "Pécsely Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Z%C3%A1dor-v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3392874",
+    "lat": 47.956389,
+    "lon": 18.878889,
+    "srLabel": null,
+    "localLabel": "Salgóvár",
+    "enLabel": "Castle of Salgó, Perőcsény",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Salg%C3%B3v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1013784",
+    "lat": 48.31527778,
+    "lon": 21.56861111,
+    "srLabel": "Шарошпатак",
+    "localLabel": "Rákóczi-vár",
+    "enLabel": "Sárospatak Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A8%D0%B0%D1%80%D0%BE%D1%88%D0%BF%D0%B0%D1%82%D0%B0%D0%BA_(%D0%B7%D0%B0%D0%BC%D0%B0%D0%BA)",
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/S%C3%A1rospataki_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q872531",
+    "lat": 47.932846,
+    "lon": 20.566567,
+    "srLabel": null,
+    "localLabel": "Cserépvár",
+    "enLabel": "Castle of Cserépváralja",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Cser%C3%A9pv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1009686",
+    "lat": 47.43166667,
+    "lon": 18.28472222,
+    "srLabel": null,
+    "localLabel": "Gerencsérvár",
+    "enLabel": "Gerencsérvár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Gerencs%C3%A9rv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126366570",
+    "lat": 48.004166666,
+    "lon": 20.923055555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Ónod Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1092030",
+    "lat": 47.515277777,
+    "lon": 19.081944444,
+    "srLabel": "Дворац Вајдахуњад",
+    "localLabel": "Vajdahunyad vára",
+    "enLabel": "Vajdahunyad Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D1%80%D0%B0%D1%86_%D0%92%D0%B0%D1%98%D0%B4%D0%B0%D1%85%D1%83%D1%9A%D0%B0%D0%B4",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Vajdahunyad_Castle",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Vajdahunyad_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q910327",
+    "lat": 48.016619,
+    "lon": 19.036088,
+    "srLabel": null,
+    "localLabel": "Drégely vára",
+    "enLabel": "Drégely Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Dr%C3%A9gely_Castle",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Dr%C3%A9gely_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q647886",
+    "lat": 48.097222222,
+    "lon": 20.688888888,
+    "srLabel": "Диошђерска тврђава",
+    "localLabel": "Diósgyőri vár",
+    "enLabel": "Castle of Diósgyőr",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%94%D0%B8%D0%BE%D1%88%D1%92%D0%B5%D1%80%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castle_of_Di%C3%B3sgy%C5%91r",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Di%C3%B3sgy%C5%91ri_v%C3%A1r",
+    "inceptionYear": 1271,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1223249",
+    "lat": 47.9825,
+    "lon": 20.503333,
+    "srLabel": null,
+    "localLabel": "Odorvár",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Odorv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q264599",
+    "lat": 46.98222222,
+    "lon": 17.28222222,
+    "srLabel": null,
+    "localLabel": "Sümegi vár",
+    "enLabel": "Sümeg Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castle_of_S%C3%BCmeg",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/S%C3%BCmegi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q47002801",
+    "lat": 46.64583333,
+    "lon": 21.28583333,
+    "srLabel": null,
+    "localLabel": "Gyulai vár",
+    "enLabel": "Gyula Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Gyulai_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q46313",
+    "lat": 47.496111111,
+    "lon": 19.039722222,
+    "srLabel": "Будимски дворац",
+    "localLabel": "Budavári Palota",
+    "enLabel": "Buda Castle",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%91%D1%83%D0%B4%D0%B8%D0%BC%D1%81%D0%BA%D0%B8_%D0%B4%D0%B2%D0%BE%D1%80%D0%B0%D1%86",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Buda_Castle",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Budav%C3%A1ri_Palota",
+    "inceptionYear": 1244,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q28739527",
+    "lat": 47.859722,
+    "lon": 18.848056,
+    "srLabel": null,
+    "localLabel": "Zuvár",
+    "enLabel": "Zuvár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Zuv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q31190325",
+    "lat": 45.971316,
+    "lon": 18.132429,
+    "srLabel": null,
+    "localLabel": "Benyovszky-kastély",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1460510",
+    "lat": 47.51514,
+    "lon": 18.41457,
+    "srLabel": null,
+    "localLabel": "Vitányvár",
+    "enLabel": "Vitány Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Vit%C3%A1nyv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126366569",
+    "lat": 47.12,
+    "lon": 17.780833333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q28723341",
+    "lat": 46.97888889,
+    "lon": 16.78805556,
+    "srLabel": null,
+    "localLabel": "Márványkő vára",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/M%C3%A1rv%C3%A1nyk%C5%91_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q991348",
+    "lat": 47.12111111,
+    "lon": 17.78055556,
+    "srLabel": null,
+    "localLabel": "Essegvár",
+    "enLabel": "Esseg Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Essegv%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q31190400",
+    "lat": 46.64413,
+    "lon": 21.28422,
+    "srLabel": null,
+    "localLabel": "Almásy-kastély (Gyula)",
+    "enLabel": "Harruckern–Wenckheim–Almásy mansion in Gyula",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": 1800,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1425820",
+    "lat": 47.096944444,
+    "lon": 17.903055555,
+    "srLabel": null,
+    "localLabel": "Veszprém vára",
+    "enLabel": "Castle of Veszprém",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Veszpr%C3%A9m_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1471585",
+    "lat": 47.539444444,
+    "lon": 19.041666666,
+    "srLabel": null,
+    "localLabel": "óbudai királyi vár",
+    "enLabel": "Óbuda royal castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/%C3%93budai_kir%C3%A1lyi_v%C3%A1r",
+    "inceptionYear": 1300,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1212476",
+    "lat": 46.225,
+    "lon": 18.322222222,
+    "srLabel": null,
+    "localLabel": "Márévár",
+    "enLabel": "Castle of Máré",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/M%C3%A1r%C3%A9v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1297564",
+    "lat": 48.161389,
+    "lon": 21.202222,
+    "srLabel": null,
+    "localLabel": "Szerencs vára",
+    "enLabel": "Szerencs Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Szerencs_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q127028",
+    "lat": 47.150516,
+    "lon": 17.370222,
+    "srLabel": null,
+    "localLabel": "Somló vára",
+    "enLabel": "Castle of Somló",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Soml%C3%B3i_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1227304",
+    "lat": 46.75268,
+    "lon": 18.40112,
+    "srLabel": null,
+    "localLabel": "Ozorai Pipó vára",
+    "enLabel": "Pipo de Ozora Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Ozorai_Pip%C3%B3_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q42303698",
+    "lat": 48.08175,
+    "lon": 19.294527777,
+    "srLabel": null,
+    "localLabel": "Balassagyarmat vára",
+    "enLabel": "Castle of Balassagyarmat",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Balassagyarmat_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q876201",
+    "lat": 47.36031,
+    "lon": 18.27678,
+    "srLabel": null,
+    "localLabel": "Csókakő vára",
+    "enLabel": "Castle of Csókakő",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Cs%C3%B3kak%C5%91_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1294611",
+    "lat": 47.91138889,
+    "lon": 19.4225,
+    "srLabel": null,
+    "localLabel": "Szanda vára",
+    "enLabel": "Szanda Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Szanda_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126915779",
+    "lat": 47.513055555,
+    "lon": 20.140277777,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q572357",
+    "lat": 48.541944444,
+    "lon": 21.459722222,
+    "srLabel": null,
+    "localLabel": "füzéri vár",
+    "enLabel": "Castle of Füzér",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/F%C3%BCz%C3%A9ri_v%C3%A1r",
+    "inceptionYear": 1264,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q137779945",
+    "lat": 47.824384,
+    "lon": 19.533976,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Teleki Mansion in Szirák",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q997485",
+    "lat": 46.78277778,
+    "lon": 17.90277778,
+    "srLabel": null,
+    "localLabel": "Fehérkő vára",
+    "enLabel": "Castle of Kereki",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Feh%C3%A9rk%C5%91_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q2968610",
+    "lat": 46.4222,
+    "lon": 17.011,
+    "srLabel": null,
+    "localLabel": "Botszentgyörgy vára",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1298163",
+    "lat": 46.05111111,
+    "lon": 17.79583333,
+    "srLabel": null,
+    "localLabel": "Szigetvári vár",
+    "enLabel": "Castle of Szigetvár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Szigetv%C3%A1ri_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q31094616",
+    "lat": 47.73869,
+    "lon": 18.887134,
+    "srLabel": null,
+    "localLabel": "Árpádvár",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/%C3%81rp%C3%A1dv%C3%A1r_(D%C3%B6m%C3%B6s)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q833939",
+    "lat": 48.344444444,
+    "lon": 21.2325,
+    "srLabel": null,
+    "localLabel": "boldogkői vár",
+    "enLabel": "Boldogkő Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Boldogk%C5%91i_v%C3%A1r",
+    "inceptionYear": 1280,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1108883",
+    "lat": 46.98487,
+    "lon": 17.69568,
+    "srLabel": null,
+    "localLabel": "Kinizsi-vár",
+    "enLabel": "Kinizsi Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Kinizsi-v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q793849",
+    "lat": 46.206561031,
+    "lon": 17.14422306,
+    "srLabel": null,
+    "localLabel": "Berzence vára",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Berzence_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q903294",
+    "lat": 48.21166667,
+    "lon": 20.45388889,
+    "srLabel": null,
+    "localLabel": "Dedevár",
+    "enLabel": "Dedevár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Dedev%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q31091928",
+    "lat": 48.1075,
+    "lon": 19.790833333,
+    "srLabel": null,
+    "localLabel": "Baglyaskő vára",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Baglyask%C5%91_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1460281",
+    "lat": 47.79361111,
+    "lon": 18.98055556,
+    "srLabel": null,
+    "localLabel": "Visegrád vára",
+    "enLabel": "Visegrád Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Visegr%C3%A1di_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q855444",
+    "lat": 48.195833333,
+    "lon": 22.423888888,
+    "srLabel": null,
+    "localLabel": "Büdy-vár",
+    "enLabel": "Büdy-vár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/B%C3%BCdy-v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1225856",
+    "lat": 47.441388888,
+    "lon": 18.356111111,
+    "srLabel": null,
+    "localLabel": "Oroszlánkő vára",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Oroszl%C3%A1nk%C5%91_v%C3%A1ra_(Magyarorsz%C3%A1g)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1317190",
+    "lat": 47.6489,
+    "lon": 18.3194,
+    "srLabel": null,
+    "localLabel": "Tata vára",
+    "enLabel": "Tata Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Tata_Castle",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Tatai_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q134451208",
+    "lat": 47.43724,
+    "lon": 18.9238,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q662460",
+    "lat": 48.010277777,
+    "lon": 20.616388888,
+    "srLabel": null,
+    "localLabel": "Alsó-Kecskevár",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Als%C3%B3-Kecskev%C3%A1r",
+    "inceptionYear": 1200,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1125474",
+    "lat": 47.00929,
+    "lon": 16.606649,
+    "srLabel": null,
+    "localLabel": "Batthyány-Strattmann-kastély (Körmend)",
+    "enLabel": "Körmend Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/K%C3%B6rmendi_v%C3%A1rkast%C3%A9ly",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1121733",
+    "lat": 47.12167,
+    "lon": 18.37611,
+    "srLabel": null,
+    "localLabel": "Kula-vár",
+    "enLabel": "Kula Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Kula-v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q904581",
+    "lat": 47.10606,
+    "lon": 17.43793,
+    "srLabel": null,
+    "localLabel": "Esterházy-kastély (Devecser)",
+    "enLabel": "Castle of Devecser",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Devecseri_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q106920708",
+    "lat": 47.158722222,
+    "lon": 18.071666666,
+    "srLabel": null,
+    "localLabel": "Ösküi vár",
+    "enLabel": "castle of Öskü",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/%C3%96sk%C3%BCi_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1179344",
+    "lat": 47.880298,
+    "lon": 17.273043,
+    "srLabel": null,
+    "localLabel": "mosonmagyaróvári vár",
+    "enLabel": "Habsburg-Lothringen Castle in Magyaróvár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Mosonmagyar%C3%B3v%C3%A1ri_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q666402",
+    "lat": 45.85222222,
+    "lon": 18.29583333,
+    "srLabel": null,
+    "localLabel": "Siklós vára",
+    "enLabel": "Siklós Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castle_of_Sikl%C3%B3s",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Sikl%C3%B3si_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q874211",
+    "lat": 46.80833333,
+    "lon": 18.92805556,
+    "srLabel": null,
+    "localLabel": "Csonka-torony (Dunaföldvár)",
+    "enLabel": "Castle of Dunaföldvár",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Csonka-torony_(Dunaf%C3%B6ldv%C3%A1r)",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1326433",
+    "lat": 46.90611111,
+    "lon": 17.25972222,
+    "srLabel": null,
+    "localLabel": "Tátika-vár",
+    "enLabel": "Tátika Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/T%C3%A1tika-v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q135266228",
+    "lat": 47.484722222,
+    "lon": 16.743055555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1006763",
+    "lat": 48.00388889,
+    "lon": 20.52166667,
+    "srLabel": null,
+    "localLabel": "Füzérkő vára",
+    "enLabel": "Füzérkő Vára",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/F%C3%BCz%C3%A9rk%C5%91_v%C3%A1ra",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126366571",
+    "lat": 47.771944444,
+    "lon": 19.130833333,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Vác Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1400783",
+    "lat": 48.25972222,
+    "lon": 20.56666667,
+    "srLabel": null,
+    "localLabel": "Vadnai vár",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Vadnai_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q853797",
+    "lat": 47.226944444,
+    "lon": 18.093888888,
+    "srLabel": null,
+    "localLabel": "Bátorkő",
+    "enLabel": "Pusztapalota-várrom, Várpalota",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/B%C3%A1tork%C5%91",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1315082",
+    "lat": 47.25161111,
+    "lon": 16.93762222,
+    "srLabel": null,
+    "localLabel": "Nádasdy-vár",
+    "enLabel": "Sárvár Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/S%C3%A1rv%C3%A1ri_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1288738",
+    "lat": 46.75277778,
+    "lon": 18.5525,
+    "srLabel": null,
+    "localLabel": "simontornyai vár",
+    "enLabel": "Simontornya Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castle_of_Simontornya",
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Simontornyai_v%C3%A1r",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1112517",
+    "lat": 48.23055556,
+    "lon": 22.07194444,
+    "srLabel": null,
+    "localLabel": "kisvárdai vár",
+    "enLabel": "Kisvárda Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://hu.wikipedia.org/wiki/Kisv%C3%A1rdai_v%C3%A1r",
+    "inceptionYear": 1475,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126709995",
+    "lat": 47.552222222,
+    "lon": 17.761944444,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  }
+]

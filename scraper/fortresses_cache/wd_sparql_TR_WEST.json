@@ -1,0 +1,3725 @@
+[
+  {
+    "qid": "Q131902402",
+    "lat": 37.9132004,
+    "lon": 27.4755993,
+    "srLabel": null,
+    "localLabel": "Balatçık Kalesi",
+    "enLabel": "Balatçık Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902312",
+    "lat": 37.5018425,
+    "lon": 30.8911915,
+    "srLabel": null,
+    "localLabel": "Sığırlık-II Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902378",
+    "lat": 41.7668686,
+    "lon": 27.1487446,
+    "srLabel": null,
+    "localLabel": "Çayırlar Kalesi, Kırklareli",
+    "enLabel": "Çayırlar Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902352",
+    "lat": 39.106268379,
+    "lon": 30.444367315,
+    "srLabel": null,
+    "localLabel": "Kırkmerdiven Kale",
+    "enLabel": "Kırkmerdiven Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902367",
+    "lat": 36.1972198,
+    "lon": 29.8502789,
+    "srLabel": null,
+    "localLabel": "Teimiussa Kalesi",
+    "enLabel": "Teimiussa Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902340",
+    "lat": 37.7710991,
+    "lon": 27.4188995,
+    "srLabel": null,
+    "localLabel": "Asarkale, Söke",
+    "enLabel": "Asarkale (Söke)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902316",
+    "lat": 40.6032753,
+    "lon": 29.3107929,
+    "srLabel": null,
+    "localLabel": "Elmalık Kalesi",
+    "enLabel": "Elmalık Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902348",
+    "lat": 36.2230873,
+    "lon": 29.9464512,
+    "srLabel": null,
+    "localLabel": "Andriake Helenistik Garnizon",
+    "enLabel": "Andriake fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902329",
+    "lat": 38.7840919,
+    "lon": 27.0721779,
+    "srLabel": null,
+    "localLabel": "Sarıkale, Aliağa",
+    "enLabel": "Sarıkale (Aliağa)",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Sarikal",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902383",
+    "lat": 41.8755341,
+    "lon": 27.3541546,
+    "srLabel": null,
+    "localLabel": "Koruköy Kalesi, Kırklareli",
+    "enLabel": "Koruköy Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902391",
+    "lat": 41.9618721,
+    "lon": 27.9159298,
+    "srLabel": null,
+    "localLabel": "Sislioba Kalesi, Kırklareli",
+    "enLabel": "Sislioba Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902388",
+    "lat": 41.7282562,
+    "lon": 27.5794353,
+    "srLabel": null,
+    "localLabel": "Evciler Viran Kale, Kırklareli",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902384",
+    "lat": 41.7594795,
+    "lon": 27.3048153,
+    "srLabel": null,
+    "localLabel": "Yündalan Büyük Kale",
+    "enLabel": "Yündalan Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902325",
+    "lat": 38.9117393,
+    "lon": 27.9285126,
+    "srLabel": null,
+    "localLabel": "Durasıl Kalesi",
+    "enLabel": "Durasıl Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902360",
+    "lat": 37.9571953,
+    "lon": 28.3510838,
+    "srLabel": null,
+    "localLabel": "Mastaura Bizans Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902379",
+    "lat": 41.901432,
+    "lon": 27.2820969,
+    "srLabel": null,
+    "localLabel": "Kuzulu Kalesi",
+    "enLabel": "Kuzulu Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902342",
+    "lat": 41.8081856,
+    "lon": 27.3429012,
+    "srLabel": null,
+    "localLabel": "Kızılcageren Kalesi, Kırklareli",
+    "enLabel": "Kızılcageren Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902331",
+    "lat": 37.6264267,
+    "lon": 27.6131897,
+    "srLabel": null,
+    "localLabel": "Kaygıllı Kalesi",
+    "enLabel": "Kaygıllı Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902362",
+    "lat": 40.809597,
+    "lon": 27.3057117,
+    "srLabel": null,
+    "localLabel": "Ganos Dağları Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902330",
+    "lat": 39.0777779,
+    "lon": 26.9723263,
+    "srLabel": null,
+    "localLabel": "Kocaoba Kalesi, Dikili",
+    "enLabel": "Kocaoba Castle (Dikili)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902333",
+    "lat": 38.9996986,
+    "lon": 27.1254997,
+    "srLabel": null,
+    "localLabel": "Büyüksofulu Tepe Kalesi",
+    "enLabel": "Büyüksofulu Hill Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902393",
+    "lat": 41.7069511,
+    "lon": 27.8262577,
+    "srLabel": null,
+    "localLabel": "Korualtı Çingene Kalesi, Kırklareli",
+    "enLabel": "Korualtı Çingene Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902338",
+    "lat": 36.8131561,
+    "lon": 28.6042519,
+    "srLabel": null,
+    "localLabel": "Kızılkaya Kalesi",
+    "enLabel": "Kızılkaya Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902361",
+    "lat": 40.8497887,
+    "lon": 27.4127369,
+    "srLabel": null,
+    "localLabel": "Naip Kalesi",
+    "enLabel": "Naip Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902400",
+    "lat": 41.6298561,
+    "lon": 27.5658989,
+    "srLabel": null,
+    "localLabel": "Erenler Tavşanhisar Kalesi, Kırklareli",
+    "enLabel": "Erenler Tavşanhisar Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902339",
+    "lat": 36.7321358,
+    "lon": 27.6607456,
+    "srLabel": null,
+    "localLabel": "Eski Datça Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902386",
+    "lat": 41.7552681,
+    "lon": 27.5129356,
+    "srLabel": null,
+    "localLabel": "Kurudere Çayırköy Kalesi, Kırklareli",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902328",
+    "lat": 38.0302696,
+    "lon": 27.2622643,
+    "srLabel": null,
+    "localLabel": "Gölova Savunma Yapısı, Menderes",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902336",
+    "lat": 37.1776276,
+    "lon": 27.8856831,
+    "srLabel": null,
+    "localLabel": "Bozdağ Savunma Yapısı, Karacaağaç",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902375",
+    "lat": 37.0769997,
+    "lon": 27.8001003,
+    "srLabel": null,
+    "localLabel": "Asartepe, Fesleğen",
+    "enLabel": "Asartepe (Fesleğen)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902308",
+    "lat": 41.3089256,
+    "lon": 27.6056614,
+    "srLabel": null,
+    "localLabel": "Misinli Kalesi",
+    "enLabel": "Misinli Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902337",
+    "lat": 37.1353035,
+    "lon": 27.8492947,
+    "srLabel": null,
+    "localLabel": "Diş Dağı Savunma Yapısı, Bağdamları",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902396",
+    "lat": 41.6966858,
+    "lon": 27.5258293,
+    "srLabel": null,
+    "localLabel": "Çayırdere Taşağıl Kalesi, Kırklareli",
+    "enLabel": "Çayırdere Taşağıl Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902335",
+    "lat": 40.1743393,
+    "lon": 29.0725555,
+    "srLabel": null,
+    "localLabel": "Balabanbey Hisarı",
+    "enLabel": "Balabanbey Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902372",
+    "lat": 37.5333557,
+    "lon": 27.4557343,
+    "srLabel": null,
+    "localLabel": "Sobran Kalesi",
+    "enLabel": "Sobran Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902387",
+    "lat": 41.695139,
+    "lon": 27.515308,
+    "srLabel": null,
+    "localLabel": "Çayırdere Badem Tepe Kalesi, Kırklareli",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902364",
+    "lat": 37.270256,
+    "lon": 27.7885647,
+    "srLabel": null,
+    "localLabel": "Emir Avlusu, Beçin",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902377",
+    "lat": 36.2637367,
+    "lon": 29.3140068,
+    "srLabel": null,
+    "localLabel": "Patara Bizans Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902332",
+    "lat": 38.3179512,
+    "lon": 27.3328648,
+    "srLabel": null,
+    "localLabel": "Kırıklar Kalesi, Buca",
+    "enLabel": "Kırıklar Castle (Buca)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902363",
+    "lat": 37.4929924,
+    "lon": 28.3257141,
+    "srLabel": null,
+    "localLabel": "Asarcık Tepe",
+    "enLabel": "Asarcık Hill",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902394",
+    "lat": 41.8673935,
+    "lon": 27.4034977,
+    "srLabel": null,
+    "localLabel": "Armağan Dolapdere Kalesi, Kırklareli",
+    "enLabel": "Armağan Dolapdere Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902374",
+    "lat": 37.2275543,
+    "lon": 28.2681484,
+    "srLabel": null,
+    "localLabel": "Aldıran Asarı",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902390",
+    "lat": 41.7581825,
+    "lon": 27.6365318,
+    "srLabel": null,
+    "localLabel": "Yenice Kalesi, Kırklareli",
+    "enLabel": "Yenice Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902392",
+    "lat": 41.6838989,
+    "lon": 27.9608574,
+    "srLabel": null,
+    "localLabel": "Hamidiye Yanık Kale, Kırklareli",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902380",
+    "lat": 41.8603973,
+    "lon": 27.4759216,
+    "srLabel": null,
+    "localLabel": "Çukurpınar Kalesi, Kırklareli",
+    "enLabel": "Çukurpınar Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902385",
+    "lat": 41.8317795,
+    "lon": 27.3992119,
+    "srLabel": null,
+    "localLabel": "Çukurpınar Kışlalar Kalesi, Kırklareli",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902368",
+    "lat": 37.0512962,
+    "lon": 28.0839691,
+    "srLabel": null,
+    "localLabel": "Datçağız Kalesi",
+    "enLabel": "Datçağız Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902311",
+    "lat": 37.520504,
+    "lon": 30.8518734,
+    "srLabel": null,
+    "localLabel": "Sığırlık-I Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902389",
+    "lat": 41.774025,
+    "lon": 27.6067619,
+    "srLabel": null,
+    "localLabel": "Evciler Mayadağ Kalesi, Kırklareli",
+    "enLabel": "Evciler Mayadağ Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902317",
+    "lat": 37.1787338,
+    "lon": 27.7608795,
+    "srLabel": null,
+    "localLabel": "Manastır Dağı, Milas",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902373",
+    "lat": 37.5699959,
+    "lon": 27.5507088,
+    "srLabel": null,
+    "localLabel": "Karakaya Kalesi",
+    "enLabel": "Karakaya Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902395",
+    "lat": 41.8675652,
+    "lon": 27.5102959,
+    "srLabel": null,
+    "localLabel": "Mermer Ocağı Üstü Kalesi, Kırklareli",
+    "enLabel": "Mermer Ocağı Üstü Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902399",
+    "lat": 41.9061699,
+    "lon": 27.4268532,
+    "srLabel": null,
+    "localLabel": "Karadere Kalesi, Kırklareli",
+    "enLabel": "Karadere Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902327",
+    "lat": 37.7953987,
+    "lon": 27.4493999,
+    "srLabel": null,
+    "localLabel": "Sugözü Kalesi, Söke",
+    "enLabel": "Sugözü Castle (Söke)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902341",
+    "lat": 37.9590988,
+    "lon": 28.5200996,
+    "srLabel": null,
+    "localLabel": "Kalabak Kalesi, Kuyucak",
+    "enLabel": "Kalabak Castle (Kuyucak)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902407",
+    "lat": 39.300754,
+    "lon": 26.877466,
+    "srLabel": null,
+    "localLabel": "Asartepe, Çamoba",
+    "enLabel": "Asartepe (Çamoba)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902357",
+    "lat": 39.5091743,
+    "lon": 30.2716064,
+    "srLabel": null,
+    "localLabel": "Kayzer Kalesi",
+    "enLabel": "Kayzer Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902408",
+    "lat": 39.450086,
+    "lon": 27.134131,
+    "srLabel": null,
+    "localLabel": "Asarkaya",
+    "enLabel": "Asarkaya",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902381",
+    "lat": 41.7825623,
+    "lon": 27.3431339,
+    "srLabel": null,
+    "localLabel": "Gürgendere Kalesi, Kırklareli",
+    "enLabel": "Gürgendere Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902382",
+    "lat": 41.8359413,
+    "lon": 27.3943672,
+    "srLabel": null,
+    "localLabel": "Düzorman Kalesi, Kırklareli",
+    "enLabel": "Düzorman Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902211",
+    "lat": 38.0779991,
+    "lon": 27.4458008,
+    "srLabel": null,
+    "localLabel": "Taşatacak Kalesi",
+    "enLabel": "Taşatacak Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902204",
+    "lat": 37.6030006,
+    "lon": 28.4797001,
+    "srLabel": null,
+    "localLabel": "Amasya Kalesi, Bozdoğan",
+    "enLabel": "Amasya Castle (Bozdoğan)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902286",
+    "lat": 36.6827393,
+    "lon": 28.0440617,
+    "srLabel": null,
+    "localLabel": "Yeşil Ada Kalesi, Bozburun",
+    "enLabel": "Yeşil Ada Castle (Bozburun)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902279",
+    "lat": 37.6809998,
+    "lon": 27.7293625,
+    "srLabel": null,
+    "localLabel": "Teylimasar Kalesi",
+    "enLabel": "Teylimasar Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902203",
+    "lat": 38.0490952,
+    "lon": 28.952795,
+    "srLabel": null,
+    "localLabel": "Tripolis Yukarı Kale",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902253",
+    "lat": 39.4076385,
+    "lon": 29.2362423,
+    "srLabel": null,
+    "localLabel": "Eğrigöz Kalesi",
+    "enLabel": "Eğrigöz Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902232",
+    "lat": 41.0698624,
+    "lon": 28.248745,
+    "srLabel": null,
+    "localLabel": "Selymbria Kalesi",
+    "enLabel": "Selymbria Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902305",
+    "lat": 40.9285011,
+    "lon": 27.1017151,
+    "srLabel": null,
+    "localLabel": "Kermeyan Kalesi, Malkara",
+    "enLabel": "Kermeyan Castle (Malkara)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902215",
+    "lat": 39.2290955,
+    "lon": 30.7147388,
+    "srLabel": null,
+    "localLabel": "Akpara Kale",
+    "enLabel": "Akpara Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902219",
+    "lat": 36.5889587,
+    "lon": 28.0133495,
+    "srLabel": null,
+    "localLabel": "Loryma Kale",
+    "enLabel": "Loryma Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902289",
+    "lat": 40.6252975,
+    "lon": 27.5918655,
+    "srLabel": null,
+    "localLabel": "Marmara Adası Kalesi",
+    "enLabel": "Marmara Island Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902293",
+    "lat": 36.7028542,
+    "lon": 28.1372623,
+    "srLabel": null,
+    "localLabel": "Asarkale, Selimiye",
+    "enLabel": "Asarkale (Selimiye)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902208",
+    "lat": 37.8801994,
+    "lon": 28.7220993,
+    "srLabel": null,
+    "localLabel": "Çataloluk Leleg Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902280",
+    "lat": 37.5069695,
+    "lon": 27.7727947,
+    "srLabel": null,
+    "localLabel": "Atavlusu Kalesi",
+    "enLabel": "Atavlusu Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902276",
+    "lat": 36.863584571,
+    "lon": 30.043423846,
+    "srLabel": null,
+    "localLabel": "Gilevgi Kalesi",
+    "enLabel": "Gilevgi Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902261",
+    "lat": 40.1510963,
+    "lon": 27.6170921,
+    "srLabel": null,
+    "localLabel": "Babayaka Kalesi",
+    "enLabel": "Babayaka Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902287",
+    "lat": 36.8037987,
+    "lon": 28.287899,
+    "srLabel": null,
+    "localLabel": "Cennet Ada Garnizon Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902221",
+    "lat": 37.8022385,
+    "lon": 28.352747,
+    "srLabel": null,
+    "localLabel": "Arpaz Bizans Kalesi",
+    "enLabel": "Arpaz Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902222",
+    "lat": 36.7413216,
+    "lon": 27.6537533,
+    "srLabel": null,
+    "localLabel": "Hızırşah Kalesi",
+    "enLabel": "Hızırşah Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902291",
+    "lat": 36.6275864,
+    "lon": 28.1267624,
+    "srLabel": null,
+    "localLabel": "Taşlıca Kalesi, Marmaris",
+    "enLabel": "Taslica castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902255",
+    "lat": 40.3523445,
+    "lon": 29.5252991,
+    "srLabel": null,
+    "localLabel": "Hisarkale, Müşküle",
+    "enLabel": "Hisarkale (Müşküle)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902263",
+    "lat": 40.6522522,
+    "lon": 30.3591309,
+    "srLabel": null,
+    "localLabel": "Adliye Kale",
+    "enLabel": "Adliye Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902207",
+    "lat": 37.8454018,
+    "lon": 28.6499004,
+    "srLabel": null,
+    "localLabel": "Karacaören Roma Garnizonu, Karacasu",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902218",
+    "lat": 36.5659447,
+    "lon": 28.0157375,
+    "srLabel": null,
+    "localLabel": "Bozukkale",
+    "enLabel": "Bozukkale",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902224",
+    "lat": 38.3835335,
+    "lon": 26.7597885,
+    "srLabel": null,
+    "localLabel": "Dubatepe Kalesi",
+    "enLabel": "Dubatepe Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902227",
+    "lat": 36.7783051,
+    "lon": 31.4466362,
+    "srLabel": null,
+    "localLabel": "Manavgat Hisar",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902290",
+    "lat": 36.6881065,
+    "lon": 28.1003094,
+    "srLabel": null,
+    "localLabel": "Kaletepe Kalesi, Selimiye",
+    "enLabel": "Kaletepe Castle (Selimiye)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902214",
+    "lat": 39.2202339,
+    "lon": 30.7250214,
+    "srLabel": null,
+    "localLabel": "Gökgöz Kale",
+    "enLabel": "Gökgöz Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902277",
+    "lat": 36.669408562,
+    "lon": 30.000096112,
+    "srLabel": null,
+    "localLabel": "Asarlık Tepesi",
+    "enLabel": "Asarlık Hill",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902201",
+    "lat": 37.6230659,
+    "lon": 27.562748,
+    "srLabel": null,
+    "localLabel": "Güzeltepe Kalesi, Söke",
+    "enLabel": "Güzeltepe Castle (Söke)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902284",
+    "lat": 39.1992378,
+    "lon": 30.7135582,
+    "srLabel": null,
+    "localLabel": "Midas Kale",
+    "enLabel": "Midas Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902235",
+    "lat": 36.3174286,
+    "lon": 30.4670982,
+    "srLabel": null,
+    "localLabel": "Adrasan Kalesi",
+    "enLabel": "Adrasan Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902217",
+    "lat": 38.6666985,
+    "lon": 26.7348633,
+    "srLabel": null,
+    "localLabel": "Cedit Kale, Foça",
+    "enLabel": "Cedit Castle (Foça)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902200",
+    "lat": 37.4686546,
+    "lon": 27.5015011,
+    "srLabel": null,
+    "localLabel": "Zeytin Tepe Leleg Savunma Yapısı, Pınarcık",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902226",
+    "lat": 36.9974937,
+    "lon": 28.2891102,
+    "srLabel": null,
+    "localLabel": "Çetibeli Asarı",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902283",
+    "lat": 37.5309639,
+    "lon": 27.2764893,
+    "srLabel": null,
+    "localLabel": "Milet Bizans Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902257",
+    "lat": 40.3681679,
+    "lon": 28.3108177,
+    "srLabel": null,
+    "localLabel": "Çingene Kale",
+    "enLabel": "Çingene Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902205",
+    "lat": 37.6470985,
+    "lon": 28.7441006,
+    "srLabel": null,
+    "localLabel": "Sarnıçgediği Kalesi",
+    "enLabel": "Sarnıçgediği Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902294",
+    "lat": 39.5606918,
+    "lon": 30.2123032,
+    "srLabel": null,
+    "localLabel": "Fındık Asar Kale",
+    "enLabel": "Fındık Asar Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902220",
+    "lat": 37.6931,
+    "lon": 28.0028,
+    "srLabel": null,
+    "localLabel": "Altınova Kalesi, Çine",
+    "enLabel": "Altınova Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902262",
+    "lat": 36.761226178,
+    "lon": 28.125857728,
+    "srLabel": null,
+    "localLabel": "Kızkumu Kalesi",
+    "enLabel": "Kızkumu Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902258",
+    "lat": 41.8087273,
+    "lon": 27.2142258,
+    "srLabel": null,
+    "localLabel": "Keçikale Kalesi, Kırklareli",
+    "enLabel": "Keçikale Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902206",
+    "lat": 37.6235123,
+    "lon": 28.7324715,
+    "srLabel": null,
+    "localLabel": "Yeltepe Garnizon Yerleşimi, Karacasu",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902304",
+    "lat": 40.7698746,
+    "lon": 26.9400158,
+    "srLabel": null,
+    "localLabel": "Elmalı Kalesi, Malkara",
+    "enLabel": "Elmalı Castle (Malkara)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902237",
+    "lat": 36.2689285,
+    "lon": 29.9225311,
+    "srLabel": null,
+    "localLabel": "Kocagedik Tepe Kalesi",
+    "enLabel": "Kocagedik Hill Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902236",
+    "lat": 36.3469048,
+    "lon": 30.1737556,
+    "srLabel": null,
+    "localLabel": "Limyra Kalesi",
+    "enLabel": "Limyra Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902307",
+    "lat": 40.6931992,
+    "lon": 26.8002262,
+    "srLabel": null,
+    "localLabel": "Kalealtı Kalesi",
+    "enLabel": "Kalealtı Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902292",
+    "lat": 36.6579132,
+    "lon": 28.1340809,
+    "srLabel": null,
+    "localLabel": "Bağgediği Kalesi, Marmaris",
+    "enLabel": "Bağgediği Castle (Marmaris)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902264",
+    "lat": 36.980547199,
+    "lon": 27.317522643,
+    "srLabel": null,
+    "localLabel": "Aspat Kalesi",
+    "enLabel": "Aspat Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902223",
+    "lat": 36.7776566,
+    "lon": 30.4475079,
+    "srLabel": null,
+    "localLabel": "Hisarçandır Kalesi",
+    "enLabel": "Hisarçandır Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902295",
+    "lat": 39.5398064,
+    "lon": 30.1817493,
+    "srLabel": null,
+    "localLabel": "Doğuluşah Asarkaya",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902234",
+    "lat": 37.7503052,
+    "lon": 27.5899963,
+    "srLabel": null,
+    "localLabel": "Bıyıklı Kalesi, Koçarlı",
+    "enLabel": "Bıyıklı Castle (Koçarlı)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902274",
+    "lat": 36.302282949,
+    "lon": 29.969244449,
+    "srLabel": null,
+    "localLabel": "Belören Kalesi",
+    "enLabel": "Belören Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902147",
+    "lat": 37.0557404,
+    "lon": 28.3400269,
+    "srLabel": null,
+    "localLabel": "Akyaka Kalesi",
+    "enLabel": "Akyaka Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902198",
+    "lat": 36.689518,
+    "lon": 27.3857117,
+    "srLabel": null,
+    "localLabel": "Kumyer Kalesi",
+    "enLabel": "Kumyer Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902165",
+    "lat": 39.1784668,
+    "lon": 26.9518623,
+    "srLabel": null,
+    "localLabel": "Kılıçtepe Kalesi, Dikili",
+    "enLabel": "Kılıçtepe Castle (Dikili)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902144",
+    "lat": 37.698719,
+    "lon": 27.3111649,
+    "srLabel": null,
+    "localLabel": "Fındıkkale, Aydın",
+    "enLabel": "Fındıkkale (Aydın)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902105",
+    "lat": 36.9234772,
+    "lon": 28.6378822,
+    "srLabel": null,
+    "localLabel": "Hapishane Ada Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902155",
+    "lat": 37.7917137,
+    "lon": 27.9139805,
+    "srLabel": null,
+    "localLabel": "Gölhisar Kalesi",
+    "enLabel": "Gölhisar Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902148",
+    "lat": 38.1255417,
+    "lon": 27.3234272,
+    "srLabel": null,
+    "localLabel": "Metropolis Bizans Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902156",
+    "lat": 37.5383987,
+    "lon": 28.0706005,
+    "srLabel": null,
+    "localLabel": "Eski Çine Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902158",
+    "lat": 37.3094597,
+    "lon": 27.8337765,
+    "srLabel": null,
+    "localLabel": "Kuyruklu Kale, Milas",
+    "enLabel": "Kuyruklu Castle (Milas)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902104",
+    "lat": 36.3946304,
+    "lon": 30.4781799,
+    "srLabel": null,
+    "localLabel": "Olympos Ceneviz Kalesi",
+    "enLabel": "Olympos Genoese Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902140",
+    "lat": 40.9574509,
+    "lon": 29.1565361,
+    "srLabel": null,
+    "localLabel": "Maltepe Ceneviz Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902167",
+    "lat": 37.2772713,
+    "lon": 27.585125,
+    "srLabel": null,
+    "localLabel": "Iasos Akropolis Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902164",
+    "lat": 41.0203362,
+    "lon": 29.6458359,
+    "srLabel": null,
+    "localLabel": "Sarıkavak Kalesi",
+    "enLabel": "Sarıkavak Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902143",
+    "lat": 37.7866058,
+    "lon": 27.4429836,
+    "srLabel": null,
+    "localLabel": "Söke Kalesi",
+    "enLabel": "Söke Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902127",
+    "lat": 39.215775,
+    "lon": 30.725702,
+    "srLabel": null,
+    "localLabel": "Pişmiş Kale",
+    "enLabel": "Pişmiş Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902157",
+    "lat": 37.7450981,
+    "lon": 27.6816998,
+    "srLabel": null,
+    "localLabel": "Çulhalar Kalesi",
+    "enLabel": "Çulhalar Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902160",
+    "lat": 37.924633,
+    "lon": 29.1221695,
+    "srLabel": null,
+    "localLabel": "Selçuklu Kalesi, Hierapolis",
+    "enLabel": "Selçuklu Castle (Hierapolis)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902089",
+    "lat": 40.1742897,
+    "lon": 26.5546398,
+    "srLabel": null,
+    "localLabel": "Damyeri Kale Yerleşimi, Çanakkale",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902139",
+    "lat": 39.9624367,
+    "lon": 28.5857391,
+    "srLabel": null,
+    "localLabel": "Kestelek Kalesi",
+    "enLabel": "Kestelek Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902184",
+    "lat": 38.3366508,
+    "lon": 27.3759174,
+    "srLabel": null,
+    "localLabel": "Ballıcaoluk Kalesi",
+    "enLabel": "Ballıcaoluk Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902202",
+    "lat": 37.6139717,
+    "lon": 27.5282421,
+    "srLabel": null,
+    "localLabel": "Asarkale, Sayrakçı",
+    "enLabel": "Asarkale (Sayrakçı)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902182",
+    "lat": 41.1210785,
+    "lon": 29.5174522,
+    "srLabel": null,
+    "localLabel": "Heciz Kalesi",
+    "enLabel": "Heciz Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902128",
+    "lat": 39.049335,
+    "lon": 30.525003,
+    "srLabel": null,
+    "localLabel": "Göynüş Kalesi",
+    "enLabel": "Göynüş Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902115",
+    "lat": 36.6883621,
+    "lon": 27.4482002,
+    "srLabel": null,
+    "localLabel": "Yazıköy Kalesi",
+    "enLabel": "Yazıköy Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902095",
+    "lat": 39.3958092,
+    "lon": 28.1354599,
+    "srLabel": null,
+    "localLabel": "Bigadiç Kalesi",
+    "enLabel": "Bigadiç Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902117",
+    "lat": 37.5279465,
+    "lon": 27.6357651,
+    "srLabel": null,
+    "localLabel": "Çörlenasar Kalesi",
+    "enLabel": "Çörlenasar Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902191",
+    "lat": 37.5987244,
+    "lon": 27.4258633,
+    "srLabel": null,
+    "localLabel": "Myus Bizans Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902146",
+    "lat": 37.5059204,
+    "lon": 27.4917202,
+    "srLabel": null,
+    "localLabel": "Büyük İkiz Ada Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902116",
+    "lat": 39.5572472,
+    "lon": 28.1036167,
+    "srLabel": null,
+    "localLabel": "Ovabayındır Kalesi",
+    "enLabel": "Ovabayındır Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902166",
+    "lat": 37.2805252,
+    "lon": 27.5847073,
+    "srLabel": null,
+    "localLabel": "Iasos Kıstak Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902199",
+    "lat": 37.6219521,
+    "lon": 27.5165653,
+    "srLabel": null,
+    "localLabel": "Sayrakçı Kalesi",
+    "enLabel": "Sayrakçı Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902138",
+    "lat": 40.2239265,
+    "lon": 28.1704674,
+    "srLabel": null,
+    "localLabel": "Tophisar Kalesi",
+    "enLabel": "Tophisar Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902088",
+    "lat": 40.0464096,
+    "lon": 26.6331768,
+    "srLabel": null,
+    "localLabel": "Sivricetepe Kalesi, Çanakkale",
+    "enLabel": "Sivricetepe Castle (Çanakkale)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902162",
+    "lat": 37.7340012,
+    "lon": 28.3924999,
+    "srLabel": null,
+    "localLabel": "Asar Kale, Yazıkent",
+    "enLabel": "Asar Castle (Yazıkent)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902163",
+    "lat": 37.6723824,
+    "lon": 28.2991943,
+    "srLabel": null,
+    "localLabel": "Bozdoğan Kalesi",
+    "enLabel": "Bozdoğan Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902141",
+    "lat": 36.8840828,
+    "lon": 30.7057247,
+    "srLabel": null,
+    "localLabel": "Balıkpazarı Kapı Burcu, Antalya",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902109",
+    "lat": 36.6187515,
+    "lon": 29.1134682,
+    "srLabel": null,
+    "localLabel": "Fethiye Kalesi",
+    "enLabel": "Fethiye Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902136",
+    "lat": 39.2260208,
+    "lon": 30.6179199,
+    "srLabel": null,
+    "localLabel": "Kümbet Asar Kale",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902183",
+    "lat": 39.9287415,
+    "lon": 28.9695721,
+    "srLabel": null,
+    "localLabel": "Adranos Kalesi",
+    "enLabel": "Adranos Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902153",
+    "lat": 39.1695442,
+    "lon": 30.649929,
+    "srLabel": null,
+    "localLabel": "Yapıldak Asar Kale",
+    "enLabel": "Yapıldak Asar Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902192",
+    "lat": 37.4766579,
+    "lon": 27.5600338,
+    "srLabel": null,
+    "localLabel": "Yılanlı Kale, Karahayıt",
+    "enLabel": "Yılanlı Castle (Karahayıt)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901972",
+    "lat": 40.7573475,
+    "lon": 29.383727,
+    "srLabel": null,
+    "localLabel": "Darıca Kalesi",
+    "enLabel": "Darıca Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902090",
+    "lat": 40.0964813,
+    "lon": 26.6789494,
+    "srLabel": null,
+    "localLabel": "Osmanlar Köyü Asarlıktepe Kale Yerleşimi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902046",
+    "lat": 38.6594696,
+    "lon": 27.0916595,
+    "srLabel": null,
+    "localLabel": "Neon Teikhos Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901979",
+    "lat": 36.613621,
+    "lon": 30.441671,
+    "srLabel": null,
+    "localLabel": "Gedelme Kalesi",
+    "enLabel": "Gedelme Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902045",
+    "lat": 38.5229988,
+    "lon": 27.1520004,
+    "srLabel": null,
+    "localLabel": "Sancaklı Kalesi",
+    "enLabel": "Sancaklı Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901956",
+    "lat": 39.014263888,
+    "lon": 26.895052777,
+    "srLabel": null,
+    "localLabel": "Hatipler Kalesi",
+    "enLabel": "Hatipler Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902044",
+    "lat": 39.6380348,
+    "lon": 27.5717697,
+    "srLabel": null,
+    "localLabel": "Gömeniç Kalesi",
+    "enLabel": "Gömeniç Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902070",
+    "lat": 39.6639709,
+    "lon": 26.2064362,
+    "srLabel": null,
+    "localLabel": "Tavaklı Sakar Dağı Kalesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901978",
+    "lat": 39.49242,
+    "lon": 27.940367,
+    "srLabel": null,
+    "localLabel": "Chyraous",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902001",
+    "lat": 38.9482803,
+    "lon": 30.8809242,
+    "srLabel": null,
+    "localLabel": "Köroğlu Kalesi, Bayat",
+    "enLabel": "Köroğlu Castle (Bayat)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902067",
+    "lat": 39.9648018,
+    "lon": 26.7595005,
+    "srLabel": null,
+    "localLabel": "Asartepe Kale Yerleşimi",
+    "enLabel": "Asartepe Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902066",
+    "lat": 41.9136086,
+    "lon": 27.1142368,
+    "srLabel": null,
+    "localLabel": "Erikler Hisar Kale, Kırklareli",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902047",
+    "lat": 38.2996407,
+    "lon": 28.1235714,
+    "srLabel": null,
+    "localLabel": "Yılanlı Kale, Ödemiş",
+    "enLabel": "Yılanlı Castle (Ödemiş)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901973",
+    "lat": 41.2081472,
+    "lon": 29.130701,
+    "srLabel": null,
+    "localLabel": "Poyrazköy Kalesi",
+    "enLabel": "Poyrazköy Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902069",
+    "lat": 41.6261253,
+    "lon": 27.9338779,
+    "srLabel": null,
+    "localLabel": "Kömürköy Osmançe Kalesi",
+    "enLabel": "Kömürköy Osmançe Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902091",
+    "lat": 40.0469894,
+    "lon": 26.5606136,
+    "srLabel": null,
+    "localLabel": "Madenkaya Kalesi, Çanakkale",
+    "enLabel": "Madenkaya Castle (Çanakkale)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901974",
+    "lat": 41.2076588,
+    "lon": 29.135179,
+    "srLabel": null,
+    "localLabel": "Poyrazköy Kulesi",
+    "enLabel": "Poyrazköy Tower",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902068",
+    "lat": 41.6036186,
+    "lon": 27.8671799,
+    "srLabel": null,
+    "localLabel": "Akpınar Yoztarla Kalesi",
+    "enLabel": "Akpınar Yoztarla Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902087",
+    "lat": 41.807354,
+    "lon": 27.9262924,
+    "srLabel": null,
+    "localLabel": "Sivriler Sakırga Tepe Kalesi, Kırklareli",
+    "enLabel": "Sivriler Sakırga Hill Castle (Kırklareli)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901914",
+    "lat": 36.334807,
+    "lon": 29.814996,
+    "srLabel": null,
+    "localLabel": "Dereağzı Kalesi",
+    "enLabel": "Dereağzı Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901868",
+    "lat": 41.145634,
+    "lon": 28.458479,
+    "srLabel": null,
+    "localLabel": "Çatalca Kaleiçi Surları",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901871",
+    "lat": 40.412303,
+    "lon": 27.324114,
+    "srLabel": null,
+    "localLabel": "Karabiga Surlar",
+    "enLabel": "Karabiga Surlar",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901838",
+    "lat": 37.030701,
+    "lon": 27.419871,
+    "srLabel": null,
+    "localLabel": "Kaplan Kalesi",
+    "enLabel": "Kaplan Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901870",
+    "lat": 39.713047,
+    "lon": 26.272082,
+    "srLabel": null,
+    "localLabel": "Naendria Kalesi",
+    "enLabel": "Naendria Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901915",
+    "lat": 36.7014961,
+    "lon": 28.1020985,
+    "srLabel": null,
+    "localLabel": "Selimiye Kalesi",
+    "enLabel": "Selimiye Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901950",
+    "lat": 41.408078,
+    "lon": 27.3471433,
+    "srLabel": null,
+    "localLabel": "Lüleburgaz Kalesi",
+    "enLabel": "Lüleburgaz City Walls",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901936",
+    "lat": 40.528604,
+    "lon": 30.10182,
+    "srLabel": null,
+    "localLabel": "Paşalar Kalesi",
+    "enLabel": "Paşalar Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901885",
+    "lat": 36.282509,
+    "lon": 30.036718,
+    "srLabel": null,
+    "localLabel": "Issium Kalesi",
+    "enLabel": "Issium Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901836",
+    "lat": 38.024616,
+    "lon": 27.422058,
+    "srLabel": null,
+    "localLabel": "Keçi Kalesi",
+    "enLabel": "Keçi Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901874",
+    "lat": 38.07269,
+    "lon": 30.469841,
+    "srLabel": null,
+    "localLabel": "Uluborlu Kalesi",
+    "enLabel": "Uluborlu Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901854",
+    "lat": 40.201805,
+    "lon": 29.215584,
+    "srLabel": null,
+    "localLabel": "Kestel Kalesi",
+    "enLabel": "Kestel Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901928",
+    "lat": 38.242183,
+    "lon": 28.189995,
+    "srLabel": null,
+    "localLabel": "Hisarköy Kalesi, Kiraz",
+    "enLabel": "Hisarköy Castle (Kiraz)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901954",
+    "lat": 39.38265887,
+    "lon": 26.584845768,
+    "srLabel": null,
+    "localLabel": "Kule, Maden Adası",
+    "enLabel": "Maden Island Kule",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901946",
+    "lat": 37.4938622,
+    "lon": 28.5491753,
+    "srLabel": null,
+    "localLabel": "Körteke Kalesi",
+    "enLabel": "Körteke Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901951",
+    "lat": 41.6337037,
+    "lon": 28.092674,
+    "srLabel": null,
+    "localLabel": "Kıyıköy Kalesi",
+    "enLabel": "Kıyıköy Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901911",
+    "lat": 40.169811,
+    "lon": 26.369205,
+    "srLabel": null,
+    "localLabel": "Çamburnu Kalesi",
+    "enLabel": "Çamburnu Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901930",
+    "lat": 38.47471,
+    "lon": 28.04462,
+    "srLabel": null,
+    "localLabel": "Sardes Kalesi",
+    "enLabel": "Sardes Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901927",
+    "lat": 37.735019,
+    "lon": 27.756958,
+    "srLabel": null,
+    "localLabel": "Cincin Kalesi",
+    "enLabel": "Cincin Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901872",
+    "lat": 39.492815,
+    "lon": 26.332566,
+    "srLabel": null,
+    "localLabel": "Behram Kale",
+    "enLabel": "Behram Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901910",
+    "lat": 37.45281,
+    "lon": 27.53566,
+    "srLabel": null,
+    "localLabel": "Kadı Kalesi",
+    "enLabel": "Kadı Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901929",
+    "lat": 38.032087,
+    "lon": 27.555149,
+    "srLabel": null,
+    "localLabel": "Büyükkale, Tire",
+    "enLabel": "Büyükkale (Tire)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901912",
+    "lat": 40.006526,
+    "lon": 26.198691,
+    "srLabel": null,
+    "localLabel": "Kumkale Kalesi",
+    "enLabel": "Kumkale Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901919",
+    "lat": 41.249217,
+    "lon": 29.035621,
+    "srLabel": null,
+    "localLabel": "Kilyos Kalesi",
+    "enLabel": "Kilyos Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901856",
+    "lat": 36.19133,
+    "lon": 29.862084,
+    "srLabel": null,
+    "localLabel": "Simena Kalesi",
+    "enLabel": "Simena Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901955",
+    "lat": 39.282925,
+    "lon": 26.598206,
+    "srLabel": null,
+    "localLabel": "Çıplak Ada Kalesi",
+    "enLabel": "Çıplak Ada Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6033070",
+    "lat": 38.614166666,
+    "lon": 27.25,
+    "srLabel": null,
+    "localLabel": "Yoğurtçu Kalesi",
+    "enLabel": "Yoğurtçu Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Yo%C4%9Furt%C3%A7u_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q131858049",
+    "lat": 41.1820279,
+    "lon": 29.0746658,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Rumelikavağı Fort",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q20045668",
+    "lat": 37.7917,
+    "lon": 27.27028,
+    "srLabel": null,
+    "localLabel": "Kadıkalesi",
+    "enLabel": "Kadıkalesi",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q6063376",
+    "lat": 38.417222222,
+    "lon": 27.017777777,
+    "srLabel": null,
+    "localLabel": "Sancakburnu Kalesi",
+    "enLabel": "Sancakburnu Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Sancakburnu_Kalesi",
+    "inceptionYear": 1666,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q126915860",
+    "lat": 37.863638888,
+    "lon": 27.247666666,
+    "srLabel": null,
+    "localLabel": "Güvercinada Kalesi",
+    "enLabel": "Güvercinada Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/G%C3%BCvercinada_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/G%C3%BCvercinada_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "fort",
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6045692",
+    "lat": 38.194444444,
+    "lon": 26.784444444,
+    "srLabel": null,
+    "localLabel": "Sığacık Kalesi",
+    "enLabel": "Sığacık Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/S%C4%B1%C4%9Fac%C4%B1k_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q6029863",
+    "lat": 38.606861111,
+    "lon": 27.431027777,
+    "srLabel": null,
+    "localLabel": "Manisa Kalesi",
+    "enLabel": "Manisa Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Manisa_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q20473200",
+    "lat": 39.479444444,
+    "lon": 26.064166666,
+    "srLabel": null,
+    "localLabel": "Babakale Kalesi",
+    "enLabel": "Babakale Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Babakale_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Babakale_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q135430032",
+    "lat": 41.070524779,
+    "lon": 28.609700682,
+    "srLabel": null,
+    "localLabel": "Akçaburgaz Çiftliği Bizans Kulesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "defensive tower"
+    ]
+  },
+  {
+    "qid": "Q135430033",
+    "lat": 41.0383949,
+    "lon": 28.9405346,
+    "srLabel": null,
+    "localLabel": "İsaakios Angelos Kulesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "defensive tower"
+    ]
+  },
+  {
+    "qid": "Q139435314",
+    "lat": 38.2991638,
+    "lon": 26.5785103,
+    "srLabel": null,
+    "localLabel": "Hacı Memiş Ağa Kulesi",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "defensive tower"
+    ]
+  },
+  {
+    "qid": "Q136709494",
+    "lat": 36.990956,
+    "lon": 30.984393,
+    "srLabel": null,
+    "localLabel": "Sillyon Helenistik Kule",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "defensive tower"
+    ]
+  },
+  {
+    "qid": "Q134728646",
+    "lat": 37.859108,
+    "lon": 27.2582703,
+    "srLabel": null,
+    "localLabel": "Kale Kapısı, Kuşadası",
+    "enLabel": "Kale Gate (Kuşadası)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "defensive tower"
+    ]
+  },
+  {
+    "qid": "Q133236731",
+    "lat": 37.8604012,
+    "lon": 27.2599659,
+    "srLabel": null,
+    "localLabel": "Kuşadası Kale Kalıntıları 1",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "defensive tower"
+    ]
+  },
+  {
+    "qid": "Q206257",
+    "lat": 37.95555556,
+    "lon": 27.36805556,
+    "srLabel": null,
+    "localLabel": "Ayasuluk Kalesi",
+    "enLabel": "Ayasuluk Citadel",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "citadel"
+    ]
+  },
+  {
+    "qid": "Q6005930",
+    "lat": 40.213398,
+    "lon": 26.389263,
+    "srLabel": null,
+    "localLabel": "Bigalı Kalesi",
+    "enLabel": "Bigalı Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Bigal%C4%B1_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q1014724",
+    "lat": 40.950056076,
+    "lon": 29.258625349,
+    "srLabel": null,
+    "localLabel": "Aydos Kalesi",
+    "enLabel": "Aydos Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Aydos_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin",
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1015617",
+    "lat": 41.17861111,
+    "lon": 29.09444444,
+    "srLabel": null,
+    "localLabel": "Yoros Kalesi",
+    "enLabel": "Yoros Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Yoros_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Yoros_Kalesi",
+    "inceptionYear": 1262,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q89917",
+    "lat": 41.01805556,
+    "lon": 28.92333333,
+    "srLabel": "Цариградски бедеми",
+    "localLabel": "Konstantinopolis Surları",
+    "enLabel": "Walls of Constantinople",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A6%D0%B0%D1%80%D0%B8%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8_%D0%B1%D0%B5%D0%B4%D0%B5%D0%BC%D0%B8",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Walls_of_Constantinople",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Konstantinopolis_Surlar%C4%B1",
+    "inceptionYear": null,
+    "types": [
+      "city walls"
+    ]
+  },
+  {
+    "qid": "Q24040718",
+    "lat": 41.237831804,
+    "lon": 29.110955589,
+    "srLabel": null,
+    "localLabel": "Rumelifeneri Kalesi",
+    "enLabel": "Rumelifeneri Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Rumeli_Feneri_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle ruin"
+    ]
+  },
+  {
+    "qid": "Q5994756",
+    "lat": 39.7328,
+    "lon": 30.4474,
+    "srLabel": null,
+    "localLabel": "Karacahisar Kalesi",
+    "enLabel": "Karacahisar Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Karacahisar_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Karacahisar_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q28196026",
+    "lat": 37.275,
+    "lon": 27.78916667,
+    "srLabel": null,
+    "localLabel": "Beçin Kalesi",
+    "enLabel": "Beçin",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Be%C3%A7in",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Be%C3%A7in_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q6043340",
+    "lat": 40.146361111,
+    "lon": 26.399138888,
+    "srLabel": null,
+    "localLabel": "Kale-i Sultaniye",
+    "enLabel": "Çimenlik Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/%C3%87imenlik_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Kale-i_Sultaniye",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q6015922",
+    "lat": 38.082166666,
+    "lon": 28.209,
+    "srLabel": null,
+    "localLabel": "Beydağ Kalesi",
+    "enLabel": "Beydağ Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Beyda%C4%9F_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q4188870",
+    "lat": 40.6444473,
+    "lon": 27.0113297,
+    "srLabel": null,
+    "localLabel": "Çimpe Kalesi",
+    "enLabel": "Çimpe Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/%C3%87impe_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/%C3%87impe_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "fortification",
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q81650",
+    "lat": 41.082138888,
+    "lon": 29.067027777,
+    "srLabel": "Анадолијски хисар",
+    "localLabel": "Anadolu Hisarı",
+    "enLabel": "Anadoluhisarı",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D0%B4%D0%BE%D0%BB%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D1%85%D0%B8%D1%81%D0%B0%D1%80",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Anadoluhisar%C4%B1",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Anadolu_Hisar%C4%B1",
+    "inceptionYear": 1393,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q134728636",
+    "lat": 37.8351746,
+    "lon": 29.1111946,
+    "srLabel": null,
+    "localLabel": "Laodikeia Doğu Bizans Kapısı ve Kuleleri",
+    "enLabel": "Laodikeia East Byzantine Gate",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": 390,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q20471785",
+    "lat": 41.077546658,
+    "lon": 30.64151388,
+    "srLabel": null,
+    "localLabel": "Karasu Kalesi",
+    "enLabel": "Karasu Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Karasu_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21523967",
+    "lat": 41.0861,
+    "lon": 31.0928,
+    "srLabel": null,
+    "localLabel": "Akçakoca Kalesi",
+    "enLabel": "Akçakoca Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ak%C3%A7akoca_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Ak%C3%A7akoca_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6772114",
+    "lat": 36.8506,
+    "lon": 28.2744,
+    "srLabel": null,
+    "localLabel": "Marmaris Kalesi",
+    "enLabel": "Marmaris Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Marmaris_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Marmaris_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q1113602",
+    "lat": 37.031666666,
+    "lon": 27.429444444,
+    "srLabel": null,
+    "localLabel": "Bodrum Kalesi",
+    "enLabel": "Bodrum Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bodrum_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Bodrum_Kalesi",
+    "inceptionYear": 1522,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q52791236",
+    "lat": 41.57727,
+    "lon": 27.7679,
+    "srLabel": null,
+    "localLabel": "Vize Kalesi",
+    "enLabel": "Vize City Wall",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6050068",
+    "lat": 39.83333333,
+    "lon": 26.06666667,
+    "srLabel": null,
+    "localLabel": "Bozcaada Kalesi",
+    "enLabel": "Bozcaada Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Bozcaada_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Bozcaada_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q106858944",
+    "lat": 40.78424,
+    "lon": 29.612868,
+    "srLabel": null,
+    "localLabel": "Hereke Kalesi",
+    "enLabel": "Hereke Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Hereke_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q90801",
+    "lat": 41.084722222,
+    "lon": 29.056111111,
+    "srLabel": "Румели хисар",
+    "localLabel": "Rumeli Hisarı",
+    "enLabel": "Rumeli Hisarı",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A0%D1%83%D0%BC%D0%B5%D0%BB%D0%B8_%D1%85%D0%B8%D1%81%D0%B0%D1%80",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Rumelihisar%C4%B1",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Rumeli_Hisar%C4%B1",
+    "inceptionYear": 1451,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q20474472",
+    "lat": 40.891205555,
+    "lon": 30.436061111,
+    "srLabel": null,
+    "localLabel": "Harmantepe Kalesi",
+    "enLabel": "Harmantepe Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Harmantepe_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q66686334",
+    "lat": 37.875833333,
+    "lon": 30.853333333,
+    "srLabel": null,
+    "localLabel": "Eğirdir Kalesi",
+    "enLabel": "Eğirdir Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/E%C4%9Firdir_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/E%C4%9Firdir_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902412",
+    "lat": 40.2007828,
+    "lon": 26.3570328,
+    "srLabel": null,
+    "localLabel": "Kilye Kalesi",
+    "enLabel": "Kilye Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Kilye_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q28221175",
+    "lat": 38.323611111,
+    "lon": 26.303611111,
+    "srLabel": null,
+    "localLabel": "Çeşme Kalesi",
+    "enLabel": "Çeşme Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/%C3%87e%C5%9Fme_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/%C3%87e%C5%9Fme_Kalesi",
+    "inceptionYear": 1508,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131901869",
+    "lat": 40.1187363,
+    "lon": 26.5293121,
+    "srLabel": null,
+    "localLabel": "Çanakkale Hisarı",
+    "enLabel": "Atikhisar Castle (Çanakkale)",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Atikhisar_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6058053",
+    "lat": 40.147656,
+    "lon": 26.379565,
+    "srLabel": null,
+    "localLabel": "Kilitbahir Kalesi",
+    "enLabel": "Kilitbahir Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Kilitbahir_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Kilitbahir_Kalesi",
+    "inceptionYear": 1452,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6022256",
+    "lat": 39.419472222,
+    "lon": 29.969666666,
+    "srLabel": null,
+    "localLabel": "Kütahya Kalesi",
+    "enLabel": "Kutahya Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/K%C3%BCtahya_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q91682094",
+    "lat": 41.18144,
+    "lon": 29.60912,
+    "srLabel": null,
+    "localLabel": "Şile Kalesi",
+    "enLabel": "Şile Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/%C5%9Eile_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/%C5%9Eile_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q20472767",
+    "lat": 38.669218,
+    "lon": 26.750818,
+    "srLabel": null,
+    "localLabel": "Foça Kalesi",
+    "enLabel": "Foça Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Fo%C3%A7a_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Fo%C3%A7a_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q70758974",
+    "lat": 37.639194444,
+    "lon": 27.246138888,
+    "srLabel": null,
+    "localLabel": "Atburgazı Kalesi",
+    "enLabel": "Asartepe Castle,  Atburgazı, Söke",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q6050764",
+    "lat": 40.968888888,
+    "lon": 30.499444444,
+    "srLabel": null,
+    "localLabel": "Seyifler Kalesi",
+    "enLabel": "Seyifler Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Seyifler_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q8043784",
+    "lat": 40.3925,
+    "lon": 29.804166666,
+    "srLabel": null,
+    "localLabel": "Kserigordos",
+    "enLabel": "Xerigordos",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Xerigordos",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Kserigordos",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21523779",
+    "lat": 38.933805555,
+    "lon": 26.933694444,
+    "srLabel": null,
+    "localLabel": "Çandarlı Kalesi",
+    "enLabel": "Çandarlı Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/%C3%87andarl%C4%B1_Castle",
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/%C3%87andarl%C4%B1_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131902334",
+    "lat": 40.1988258,
+    "lon": 28.8783493,
+    "srLabel": null,
+    "localLabel": "Kite Kalesi",
+    "enLabel": "Kite Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://tr.wikipedia.org/wiki/Kite_Kalesi",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  }
+]

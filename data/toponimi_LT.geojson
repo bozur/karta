@@ -1,0 +1,7293 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.395484,
+          54.160164
+        ]
+      },
+      "properties": {
+        "opis": "Winda",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://pl.wikipedia.org/wiki/Winda_(wojew%C3%B3dztwo_warmi%C5%84sko-mazurskie)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.869048,
+          54.297905
+        ]
+      },
+      "properties": {
+        "opis": "Ługiele",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://pl.wikipedia.org/wiki/%C5%81ugiele",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.567372,
+          54.212176
+        ]
+      },
+      "properties": {
+        "opis": "Варена",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B5%D0%BD%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.546689,
+          54.251295
+        ]
+      },
+      "properties": {
+        "opis": "Senoji Varėna",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Senoji_Var%C4%97na",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.958152,
+          55.117577
+        ]
+      },
+      "properties": {
+        "opis": "Vandžiogala",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Vand%C5%BEiogala",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.898383,
+          54.071483
+        ]
+      },
+      "properties": {
+        "opis": "Сербінішкі",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B1%D1%96%D0%BD%D1%96%D1%88%D0%BA%D1%96",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.396191,
+          54.271091
+        ]
+      },
+      "properties": {
+        "opis": "Варнакелі",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BD%D0%B0%D0%BA%D0%B5%D0%BB%D1%96",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.32872,
+          54.157791
+        ]
+      },
+      "properties": {
+        "opis": "Вараноўка",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B0%D0%BD%D0%BE%D1%9E%D0%BA%D0%B0_(%D0%9F%D0%B5%D1%80%D0%B0%D0%B3%D0%B0%D0%BD%D1%86%D0%B0%D1%9E%D1%81%D0%BA%D1%96_%D1%81%D0%B5%D0%BB%D1%8C%D1%81%D0%B0%D0%B2%D0%B5%D1%82)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.95778,
+          53.89463
+        ]
+      },
+      "properties": {
+        "opis": "Лугамавічы",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3%D0%B0%D0%BC%D0%B0%D0%B2%D1%96%D1%87%D1%8B",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.78294,
+          54.442921
+        ]
+      },
+      "properties": {
+        "opis": "Варні",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BD%D1%96_(%D0%90%D1%88%D0%BC%D1%8F%D0%BD%D1%81%D0%BA%D1%96_%D1%80%D0%B0%D1%91%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.107496,
+          54.12535
+        ]
+      },
+      "properties": {
+        "opis": "Чорны Луг",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%A7%D0%BE%D1%80%D0%BD%D1%8B_%D0%9B%D1%83%D0%B3",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.005412,
+          54.726388
+        ]
+      },
+      "properties": {
+        "opis": "Варняны",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BD%D1%8F%D0%BD%D1%8B",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.959802,
+          54.756106
+        ]
+      },
+      "properties": {
+        "opis": "Варона",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BE%D0%BD%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.99297,
+          54.903831
+        ]
+      },
+      "properties": {
+        "opis": "Варзяны",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B7%D1%8F%D0%BD%D1%8B",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.32076,
+          54.168591
+        ]
+      },
+      "properties": {
+        "opis": "Вароні",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%BE%D0%BD%D1%96",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.200232,
+          54.598682
+        ]
+      },
+      "properties": {
+        "opis": "Варакумшчына",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B0%D0%BA%D1%83%D0%BC%D1%88%D1%87%D1%8B%D0%BD%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.421261,
+          54.894131
+        ]
+      },
+      "properties": {
+        "opis": "Варашылкі",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B0%D1%88%D1%8B%D0%BB%D0%BA%D1%96",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.740814,
+          54.915974
+        ]
+      },
+      "properties": {
+        "opis": "Варанцы",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B0%D0%BD%D1%86%D1%8B_(%D0%9C%D1%8F%D0%B4%D0%B7%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D1%96_%D1%80%D0%B0%D1%91%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.784965,
+          55.207048
+        ]
+      },
+      "properties": {
+        "opis": "Varinė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varin%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.157476,
+          56.332401
+        ]
+      },
+      "properties": {
+        "opis": "Vandāni",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/571922444",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.371322,
+          54.043819
+        ]
+      },
+      "properties": {
+        "opis": "Windykajmy",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://pl.wikipedia.org/wiki/Windykajmy",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.584917,
+          55.448649
+        ]
+      },
+      "properties": {
+        "opis": "Vareikiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vareikiai_(Utena)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.660534,
+          55.405295
+        ]
+      },
+      "properties": {
+        "opis": "Varkališkės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varkali%C5%A1k%C4%97s_(Utena)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.563461,
+          55.385875
+        ]
+      },
+      "properties": {
+        "opis": "Vareikiškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vareiki%C5%A1k%C4%97s",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.373486,
+          55.483589
+        ]
+      },
+      "properties": {
+        "opis": "Vareikiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vareikiai_(Leli%C5%ABnai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.412277,
+          55.472733
+        ]
+      },
+      "properties": {
+        "opis": "Varnaraistis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnaraistis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.716487,
+          55.91431
+        ]
+      },
+      "properties": {
+        "opis": "Serbentiškis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://lt.wikipedia.org/wiki/Serbenti%C5%A1kis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.023342,
+          55.94708
+        ]
+      },
+      "properties": {
+        "opis": "Lugariškis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://lt.wikipedia.org/wiki/Lugari%C5%A1kis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.396578,
+          55.612341
+        ]
+      },
+      "properties": {
+        "opis": "Varkujai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varkujai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.379947,
+          55.497635
+        ]
+      },
+      "properties": {
+        "opis": "Varsėdžiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vars%C4%97d%C5%BEiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.802981,
+          54.996403
+        ]
+      },
+      "properties": {
+        "opis": "Vindeikiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Vindeikiai_(%C5%A0irvintos)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.451155,
+          55.131956
+        ]
+      },
+      "properties": {
+        "opis": "Varlynė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varlyn%C4%97_(Mol%C4%97tai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.434742,
+          55.104696
+        ]
+      },
+      "properties": {
+        "opis": "Varniškiai II",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1kiai_II",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.320441,
+          55.382963
+        ]
+      },
+      "properties": {
+        "opis": "Varnasalis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnasalis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.330509,
+          55.100732
+        ]
+      },
+      "properties": {
+        "opis": "Varniškiai I",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1kiai_I",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.259705,
+          55.064772
+        ]
+      },
+      "properties": {
+        "opis": "Varijatka",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varijatka",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.470238,
+          55.275624
+        ]
+      },
+      "properties": {
+        "opis": "Varniškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1kiai_(%C4%8Ciul%C4%97nai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.263831,
+          55.241925
+        ]
+      },
+      "properties": {
+        "opis": "Varniškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1kiai_(Videni%C5%A1kiai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.116568,
+          55.32919
+        ]
+      },
+      "properties": {
+        "opis": "Varguliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varguliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.933628,
+          55.476519
+        ]
+      },
+      "properties": {
+        "opis": "Varneliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varneliai_(Anyk%C5%A1%C4%8Diai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.956371,
+          54.645769
+        ]
+      },
+      "properties": {
+        "opis": "Varnikai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnikai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.370732,
+          55.742903
+        ]
+      },
+      "properties": {
+        "opis": "Varniai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varniai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.141298,
+          55.893379
+        ]
+      },
+      "properties": {
+        "opis": "Varnaičiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnai%C4%8Diai_(Plung%C4%97)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.970316,
+          55.746674
+        ]
+      },
+      "properties": {
+        "opis": "Lozoriai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://lt.wikipedia.org/wiki/Lozoriai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.804646,
+          55.890158
+        ]
+      },
+      "properties": {
+        "opis": "Varkaliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varkaliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.263155,
+          55.739389
+        ]
+      },
+      "properties": {
+        "opis": "Varneliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varneliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.927893,
+          54.988638
+        ]
+      },
+      "properties": {
+        "opis": "Varluva",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varluva",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.885289,
+          55.879894
+        ]
+      },
+      "properties": {
+        "opis": "Varputėnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varput%C4%97nai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.977468,
+          54.632827
+        ]
+      },
+      "properties": {
+        "opis": "Varnikėliai II",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnik%C4%97liai_II",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.09397,
+          54.46466
+        ]
+      },
+      "properties": {
+        "opis": "Луговое",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/1285106085",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.239048,
+          55.715968
+        ]
+      },
+      "properties": {
+        "opis": "Varpučiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varpu%C4%8Diai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.838391,
+          54.58798
+        ]
+      },
+      "properties": {
+        "opis": "Vartai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vartai_(Prienai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.948089,
+          54.654472
+        ]
+      },
+      "properties": {
+        "opis": "Лозовое",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%BE%D0%B2%D0%BE%D0%B5_(%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.996406,
+          56.199635
+        ]
+      },
+      "properties": {
+        "opis": "Slate",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "6",
+        "izvor": "https://www.openstreetmap.org/node/1391920562",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.15713,
+          56.411695
+        ]
+      },
+      "properties": {
+        "opis": "Vīndedži",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1550791184",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.061705,
+          54.652878
+        ]
+      },
+      "properties": {
+        "opis": "Varpininkai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varpininkai_(Vilkavi%C5%A1kis)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.774523,
+          55.07478
+        ]
+      },
+      "properties": {
+        "opis": "Вараноўшчына",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B0%D0%BD%D0%BE%D1%9E%D1%88%D1%87%D1%8B%D0%BD%D0%B0",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.80255,
+          54.079779
+        ]
+      },
+      "properties": {
+        "opis": "Varnėnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varn%C4%97nai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.177236,
+          54.760951
+        ]
+      },
+      "properties": {
+        "opis": "Varkališkės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varkali%C5%A1k%C4%97s_(Kai%C5%A1iadorys)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.409817,
+          54.688656
+        ]
+      },
+      "properties": {
+        "opis": "Varkalės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varkal%C4%97s",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.520314,
+          54.487609
+        ]
+      },
+      "properties": {
+        "opis": "Varnupiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnupiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.794444,
+          54.391814
+        ]
+      },
+      "properties": {
+        "opis": "Varteliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varteliai_(Vi%C5%A1tytis)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.13691,
+          55.14739
+        ]
+      },
+      "properties": {
+        "opis": "Vartūliškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vart%C5%ABli%C5%A1kiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.549722,
+          56.183333
+        ]
+      },
+      "properties": {
+        "opis": "Lozdas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/2069390191",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.383611,
+          55.891945
+        ]
+      },
+      "properties": {
+        "opis": "Lugovaja",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/2069390225",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.051223,
+          56.443785
+        ]
+      },
+      "properties": {
+        "opis": "Luģenieki",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/2073640045",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.557702,
+          56.333098
+        ]
+      },
+      "properties": {
+        "opis": "Seglinieki",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/2073724071",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.574886,
+          56.353262
+        ]
+      },
+      "properties": {
+        "opis": "Segliņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/2073724072",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.390727,
+          55.818866
+        ]
+      },
+      "properties": {
+        "opis": "Varavīksnes",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745801",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.776506,
+          56.337691
+        ]
+      },
+      "properties": {
+        "opis": "Varavīksnes",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745802",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.161182,
+          56.30689
+        ]
+      },
+      "properties": {
+        "opis": "Vareļi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745810",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.357711,
+          55.795883
+        ]
+      },
+      "properties": {
+        "opis": "Varoņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745825",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.032892,
+          56.0272
+        ]
+      },
+      "properties": {
+        "opis": "Varoņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745826",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.199662,
+          56.053187
+        ]
+      },
+      "properties": {
+        "opis": "Varoņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745827",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.377798,
+          56.348366
+        ]
+      },
+      "properties": {
+        "opis": "Varoņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745828",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.106324,
+          56.181013
+        ]
+      },
+      "properties": {
+        "opis": "Varslavāni",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073745852",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.940238,
+          55.990327
+        ]
+      },
+      "properties": {
+        "opis": "Vendeļi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2073749599",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.760927,
+          56.199562
+        ]
+      },
+      "properties": {
+        "opis": "Vendeļi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2073749607",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.856291,
+          56.350208
+        ]
+      },
+      "properties": {
+        "opis": "Vārkavāni",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752250",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.56713,
+          55.71568
+        ]
+      },
+      "properties": {
+        "opis": "Vārnas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752255",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.837021,
+          55.833494
+        ]
+      },
+      "properties": {
+        "opis": "Vārnas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752256",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.741686,
+          56.092961
+        ]
+      },
+      "properties": {
+        "opis": "Vārnas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752257",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.065992,
+          56.307695
+        ]
+      },
+      "properties": {
+        "opis": "Vārnas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752258",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.195208,
+          56.430971
+        ]
+      },
+      "properties": {
+        "opis": "Vārnas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752259",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.462878,
+          56.43719
+        ]
+      },
+      "properties": {
+        "opis": "Vārnas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752260",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.94409,
+          56.43778
+        ]
+      },
+      "properties": {
+        "opis": "Vārnas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752261",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.544208,
+          56.427345
+        ]
+      },
+      "properties": {
+        "opis": "Vārnavas skola",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752279",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.282702,
+          56.073141
+        ]
+      },
+      "properties": {
+        "opis": "Vārnkalni",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752282",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.182244,
+          56.431088
+        ]
+      },
+      "properties": {
+        "opis": "Vārnu pārceltuve",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752284",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.631978,
+          56.214617
+        ]
+      },
+      "properties": {
+        "opis": "Vārpa",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752289",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.632541,
+          55.712344
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752291",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.451102,
+          55.763218
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752292",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.253848,
+          55.840627
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752294",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.276356,
+          55.921799
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752296",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.927132,
+          55.996695
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752297",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.833264,
+          56.126682
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752298",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.97505,
+          56.16092
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752299",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.141093,
+          56.327982
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752300",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.494483,
+          56.350409
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752301",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.297345,
+          56.366533
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752302",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.626311,
+          56.387326
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752303",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.189013,
+          56.416154
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752304",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.381115,
+          56.445526
+        ]
+      },
+      "properties": {
+        "opis": "Vārpas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752306",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.917251,
+          56.297194
+        ]
+      },
+      "properties": {
+        "opis": "Vārpiņas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752424",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.123859,
+          56.218467
+        ]
+      },
+      "properties": {
+        "opis": "Vārpāni",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752512",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.234771,
+          56.240898
+        ]
+      },
+      "properties": {
+        "opis": "Vārpāni",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752516",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.964808,
+          56.437541
+        ]
+      },
+      "properties": {
+        "opis": "Vārtu Sargi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752573",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.060569,
+          56.381735
+        ]
+      },
+      "properties": {
+        "opis": "Vārtu Splītes",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752577",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.050312,
+          56.430622
+        ]
+      },
+      "properties": {
+        "opis": "Vārtūni",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752602",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.893461,
+          56.385042
+        ]
+      },
+      "properties": {
+        "opis": "Vārzgūnes",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/2073752626",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.867704,
+          56.074386
+        ]
+      },
+      "properties": {
+        "opis": "Vīndedži",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2073754236",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.90893,
+          56.393301
+        ]
+      },
+      "properties": {
+        "opis": "Vīndedži",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2073754237",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.996095,
+          56.401501
+        ]
+      },
+      "properties": {
+        "opis": "Vīndedži",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2073754238",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.040997,
+          56.4357
+        ]
+      },
+      "properties": {
+        "opis": "Vīndedži",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2073754239",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.774753,
+          55.104009
+        ]
+      },
+      "properties": {
+        "opis": "Vareikoniai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vareikoniai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.865021,
+          54.771494
+        ]
+      },
+      "properties": {
+        "opis": "Varliškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varli%C5%A1k%C4%97s",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.023629,
+          54.466724
+        ]
+      },
+      "properties": {
+        "opis": "Vartai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vartai_(Vilkavi%C5%A1kis)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.808847,
+          55.257488
+        ]
+      },
+      "properties": {
+        "opis": "Varkališkiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varkali%C5%A1kiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.69538,
+          56.131658
+        ]
+      },
+      "properties": {
+        "opis": "Vindeikiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Vindeikiai_(Skuodas)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.673888,
+          55.321781
+        ]
+      },
+      "properties": {
+        "opis": "Varlaukis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varlaukis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.343769,
+          54.165134
+        ]
+      },
+      "properties": {
+        "opis": "Вараноўка",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D0%B0%D0%BD%D0%BE%D1%9E%D0%BA%D0%B0_(%D0%91%D0%B5%D0%BD%D1%8F%D0%BA%D0%BE%D0%BD%D1%81%D0%BA%D1%96_%D1%81%D0%B5%D0%BB%D1%8C%D1%81%D0%B0%D0%B2%D0%B5%D1%82)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.836359,
+          55.983435
+        ]
+      },
+      "properties": {
+        "opis": "Sigutėnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://lt.wikipedia.org/wiki/Sigut%C4%97nai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.813566,
+          54.387564
+        ]
+      },
+      "properties": {
+        "opis": "Varanauskas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varanauskas",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.775908,
+          54.383331
+        ]
+      },
+      "properties": {
+        "opis": "Varnagiriai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnagiriai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.495392,
+          54.399709
+        ]
+      },
+      "properties": {
+        "opis": "Vartai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vartai_(Lazdijai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.181451,
+          55.040602
+        ]
+      },
+      "properties": {
+        "opis": "Луговое",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/2364271379",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.999607,
+          54.933465
+        ]
+      },
+      "properties": {
+        "opis": "Луганское",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/2367820009",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.902614,
+          55.697336
+        ]
+      },
+      "properties": {
+        "opis": "Varvaliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varvaliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.613652,
+          55.596409
+        ]
+      },
+      "properties": {
+        "opis": "Serbiejiškė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://lt.wikipedia.org/wiki/Serbieji%C5%A1k%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.550339,
+          55.858152
+        ]
+      },
+      "properties": {
+        "opis": "Lūgnaliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://lt.wikipedia.org/wiki/L%C5%ABgnaliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.723292,
+          54.564487
+        ]
+      },
+      "properties": {
+        "opis": "Vindžiūnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Vind%C5%BEi%C5%ABnai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.592857,
+          55.48351
+        ]
+      },
+      "properties": {
+        "opis": "Varniškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1kiai_(%C5%A0ilut%C4%97)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.113947,
+          55.120569
+        ]
+      },
+      "properties": {
+        "opis": "Varpėnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varp%C4%97nai_(%C5%BDeimiai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.721515,
+          54.575949
+        ]
+      },
+      "properties": {
+        "opis": "Serbentinė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://lt.wikipedia.org/wiki/Serbentin%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.379014,
+          54.967704
+        ]
+      },
+      "properties": {
+        "opis": "Varniškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97s_(Paber%C5%BE%C4%97)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.686534,
+          54.671694
+        ]
+      },
+      "properties": {
+        "opis": "Луговое",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://ru.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3%D0%BE%D0%B2%D0%BE%D0%B5_(%D0%9D%D0%B5%D1%81%D1%82%D0%B5%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.583677,
+          56.366182
+        ]
+      },
+      "properties": {
+        "opis": "Varninė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnin%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.940386,
+          55.67861
+        ]
+      },
+      "properties": {
+        "opis": "Vargeniškė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vargeni%C5%A1k%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.960131,
+          55.626032
+        ]
+      },
+      "properties": {
+        "opis": "Varės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Var%C4%97s",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.976318,
+          54.402762
+        ]
+      },
+      "properties": {
+        "opis": "Varteliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varteliai_(Gra%C5%BEi%C5%A1kiai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.715818,
+          54.836675
+        ]
+      },
+      "properties": {
+        "opis": "Varniškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97s_(Kai%C5%A1iadorys)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.169959,
+          54.820101
+        ]
+      },
+      "properties": {
+        "opis": "Луговое",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/2484170988",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.467173,
+          55.63744
+        ]
+      },
+      "properties": {
+        "opis": "Varsneliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varsneliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.120775,
+          55.375796
+        ]
+      },
+      "properties": {
+        "opis": "Vartulėnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vartul%C4%97nai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.239069,
+          55.054346
+        ]
+      },
+      "properties": {
+        "opis": "Varpiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varpiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.941086,
+          55.285811
+        ]
+      },
+      "properties": {
+        "opis": "Varėnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Var%C4%97nai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.577217,
+          55.284002
+        ]
+      },
+      "properties": {
+        "opis": "Varnaičiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnai%C4%8Diai_(Jurbarkas)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.945816,
+          55.201421
+        ]
+      },
+      "properties": {
+        "opis": "Serbinai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://lt.wikipedia.org/wiki/Serbinai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.656674,
+          55.108528
+        ]
+      },
+      "properties": {
+        "opis": "Лозняки",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/node/2513357886",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.707924,
+          54.626789
+        ]
+      },
+      "properties": {
+        "opis": "Varnakė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnak%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.708834,
+          54.884168
+        ]
+      },
+      "properties": {
+        "opis": "Vareikonys",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vareikonys",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.010523,
+          55.383204
+        ]
+      },
+      "properties": {
+        "opis": "Varnėnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varn%C4%97nai_(Raseiniai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.459371,
+          55.071921
+        ]
+      },
+      "properties": {
+        "opis": "Vareikiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vareikiai_(Jonava)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.906883,
+          55.333798
+        ]
+      },
+      "properties": {
+        "opis": "Varniškė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97_(Linkmenys)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.229093,
+          55.501784
+        ]
+      },
+      "properties": {
+        "opis": "Varkaliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varkaliai_(Raseiniai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.255642,
+          55.090156
+        ]
+      },
+      "properties": {
+        "opis": "Varnutė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnut%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.47995,
+          54.448147
+        ]
+      },
+      "properties": {
+        "opis": "Varliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.870662,
+          54.657378
+        ]
+      },
+      "properties": {
+        "opis": "Varatniškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varatni%C5%A1k%C4%97s",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.41653,
+          55.304327
+        ]
+      },
+      "properties": {
+        "opis": "Vandžiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Vand%C5%BEiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.047124,
+          55.311456
+        ]
+      },
+      "properties": {
+        "opis": "Serbentai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://lt.wikipedia.org/wiki/Serbentai_(Raseiniai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.659567,
+          55.717909
+        ]
+      },
+      "properties": {
+        "opis": "Varmikė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varmik%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.668232,
+          55.61743
+        ]
+      },
+      "properties": {
+        "opis": "Varlakojai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varlakojai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.088716,
+          55.152642
+        ]
+      },
+      "properties": {
+        "opis": "Varakaliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varakaliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.172685,
+          55.056261
+        ]
+      },
+      "properties": {
+        "opis": "Varniškė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97_(%C5%A0ven%C4%8Dionys)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.785718,
+          55.282757
+        ]
+      },
+      "properties": {
+        "opis": "Varnupė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnup%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.169071,
+          54.996377
+        ]
+      },
+      "properties": {
+        "opis": "Lugiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://lt.wikipedia.org/wiki/Lugiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.392078,
+          54.703598
+        ]
+      },
+      "properties": {
+        "opis": "Vindžiuliškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Vind%C5%BEiuli%C5%A1k%C4%97s",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.848916,
+          55.701656
+        ]
+      },
+      "properties": {
+        "opis": "Vardukšniai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varduk%C5%A1niai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.527523,
+          55.731381
+        ]
+      },
+      "properties": {
+        "opis": "Varnioniai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnioniai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.33915,
+          55.758384
+        ]
+      },
+      "properties": {
+        "opis": "Vendrė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Vendr%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.84054,
+          56.14075
+        ]
+      },
+      "properties": {
+        "opis": "Varnupis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnupis_(%C5%A0irv%C4%97na)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.796257,
+          56.239686
+        ]
+      },
+      "properties": {
+        "opis": "Varnupis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnupis_(Parov%C4%97ja)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.553277,
+          55.856014
+        ]
+      },
+      "properties": {
+        "opis": "Varliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varliai_(Roki%C5%A1kis)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.506659,
+          54.53624
+        ]
+      },
+      "properties": {
+        "opis": "Varkalabiškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varkalabi%C5%A1k%C4%97s",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.79992,
+          54.661717
+        ]
+      },
+      "properties": {
+        "opis": "Varpučiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varpu%C4%8Diai_(Vilkavi%C5%A1kis)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.270329,
+          54.717747
+        ]
+      },
+      "properties": {
+        "opis": "Varakiškė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varaki%C5%A1k%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.458507,
+          54.835837
+        ]
+      },
+      "properties": {
+        "opis": "Vandeniai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Vandeniai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.522617,
+          54.616718
+        ]
+      },
+      "properties": {
+        "opis": "Varnabūdė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnab%C5%ABd%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.004147,
+          56.429936
+        ]
+      },
+      "properties": {
+        "opis": "Pērkones Vārpiņas",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3274340371",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.955725,
+          56.180079
+        ]
+      },
+      "properties": {
+        "opis": "Serbentiškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://lt.wikipedia.org/wiki/Serbenti%C5%A1kiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.897617,
+          54.486892
+        ]
+      },
+      "properties": {
+        "opis": "Varniškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97s_(Trakai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.876425,
+          54.503883
+        ]
+      },
+      "properties": {
+        "opis": "Varšuvėlė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Var%C5%A1uv%C4%97l%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.81204,
+          56.171972
+        ]
+      },
+      "properties": {
+        "opis": "Varniūnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%ABnai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.556981,
+          54.648643
+        ]
+      },
+      "properties": {
+        "opis": "Varkutonys",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varkutonys_(Trakai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.262647,
+          55.115109
+        ]
+      },
+      "properties": {
+        "opis": "Varpėnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varp%C4%97nai_(Jonava)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.076751,
+          54.29425
+        ]
+      },
+      "properties": {
+        "opis": "Serbentai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://lt.wikipedia.org/wiki/Serbentai_(%C5%A0al%C4%8Dininkai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.777307,
+          55.172947
+        ]
+      },
+      "properties": {
+        "opis": "Varkalės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varkal%C4%97s_(Ukmerg%C4%97)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.797107,
+          55.851847
+        ]
+      },
+      "properties": {
+        "opis": "Varaniškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varani%C5%A1kiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.710538,
+          55.300563
+        ]
+      },
+      "properties": {
+        "opis": "Vareikiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vareikiai_(Ukmerg%C4%97)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.714662,
+          55.317595
+        ]
+      },
+      "properties": {
+        "opis": "Varžgaliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Var%C5%BEgaliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.693186,
+          55.326052
+        ]
+      },
+      "properties": {
+        "opis": "Varžos",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Var%C5%BEos",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.692235,
+          55.44855
+        ]
+      },
+      "properties": {
+        "opis": "Varlėnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varl%C4%97nai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.707502,
+          55.447125
+        ]
+      },
+      "properties": {
+        "opis": "Varnėnai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varn%C4%97nai_(Ukmerg%C4%97)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.87851,
+          55.074754
+        ]
+      },
+      "properties": {
+        "opis": "Varanava",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varanava",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.680505,
+          56.006316
+        ]
+      },
+      "properties": {
+        "opis": "Varteliškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varteli%C5%A1kiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.176289,
+          54.771867
+        ]
+      },
+      "properties": {
+        "opis": "Varnalaukis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnalaukis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.01209,
+          54.917082
+        ]
+      },
+      "properties": {
+        "opis": "Varieka",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varieka",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.831581,
+          54.961912
+        ]
+      },
+      "properties": {
+        "opis": "Varnalėšai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnal%C4%97%C5%A1ai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.671729,
+          54.859849
+        ]
+      },
+      "properties": {
+        "opis": "Varapniškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varapni%C5%A1k%C4%97s",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.62649,
+          54.849598
+        ]
+      },
+      "properties": {
+        "opis": "Lozoriškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://lt.wikipedia.org/wiki/Lozori%C5%A1k%C4%97s",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.591591,
+          54.491788
+        ]
+      },
+      "properties": {
+        "opis": "Varniškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97s_(Medininkai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.31748,
+          54.885078
+        ]
+      },
+      "properties": {
+        "opis": "Varniškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97s_(Rie%C5%A1%C4%97)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.865405,
+          54.390224
+        ]
+      },
+      "properties": {
+        "opis": "Varda",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varda",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.551861,
+          54.65516
+        ]
+      },
+      "properties": {
+        "opis": "Varkutonys",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varkutonys_(Elektr%C4%97nai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.229005,
+          55.500658
+        ]
+      },
+      "properties": {
+        "opis": "Vardžiukiemis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vard%C5%BEiukiemis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.607366,
+          54.711211
+        ]
+      },
+      "properties": {
+        "opis": "Vindžiuliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Vind%C5%BEiuliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.515277,
+          55.205001
+        ]
+      },
+      "properties": {
+        "opis": "Vartiškė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varti%C5%A1k%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.689449,
+          55.727655
+        ]
+      },
+      "properties": {
+        "opis": "Vandinava",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Vandinava",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.798077,
+          53.906587
+        ]
+      },
+      "properties": {
+        "opis": "Varviškė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varvi%C5%A1k%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.947144,
+          55.420441
+        ]
+      },
+      "properties": {
+        "opis": "Varniškės I",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97s_I",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.260839,
+          55.392237
+        ]
+      },
+      "properties": {
+        "opis": "Varnupys",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnupys_(Anyk%C5%A1%C4%8Diai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.967682,
+          56.190127
+        ]
+      },
+      "properties": {
+        "opis": "Variakojiškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Variakoji%C5%A1kiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.653886,
+          55.945147
+        ]
+      },
+      "properties": {
+        "opis": "Varaščina",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vara%C5%A1%C4%8Dina",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.966835,
+          55.433649
+        ]
+      },
+      "properties": {
+        "opis": "Varniškės II",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97s_II",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.951899,
+          55.428336
+        ]
+      },
+      "properties": {
+        "opis": "Varniškės III",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97s_III",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.916765,
+          55.472457
+        ]
+      },
+      "properties": {
+        "opis": "Varpiškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varpi%C5%A1k%C4%97s",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.083791,
+          55.011374
+        ]
+      },
+      "properties": {
+        "opis": "Vargšai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varg%C5%A1ai_(%C5%A0akiai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.636971,
+          55.733157
+        ]
+      },
+      "properties": {
+        "opis": "Vareikiai I",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vareikiai_I",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.841356,
+          55.843291
+        ]
+      },
+      "properties": {
+        "opis": "Varniškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1kiai_(Kupi%C5%A1kis)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.286425,
+          54.89434
+        ]
+      },
+      "properties": {
+        "opis": "Varniškė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97_(%C5%A0akiai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.58097,
+          55.565667
+        ]
+      },
+      "properties": {
+        "opis": "Varniškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1kiai_(Ignalina)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.363261,
+          54.237547
+        ]
+      },
+      "properties": {
+        "opis": "Vartavalakis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vartavalakis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.531671,
+          54.282146
+        ]
+      },
+      "properties": {
+        "opis": "Lozarka",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://lt.wikipedia.org/wiki/Lozarka",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.365284,
+          54.605377
+        ]
+      },
+      "properties": {
+        "opis": "Lūginė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://lt.wikipedia.org/wiki/L%C5%ABgin%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.403314,
+          56.031676
+        ]
+      },
+      "properties": {
+        "opis": "Varlynė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varlyn%C4%97_(Pasvalys)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.349968,
+          54.287661
+        ]
+      },
+      "properties": {
+        "opis": "Varnakampis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnakampis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.083576,
+          55.603096
+        ]
+      },
+      "properties": {
+        "opis": "Varniškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97s_(Zarasai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.615085,
+          56.052813
+        ]
+      },
+      "properties": {
+        "opis": "Varžai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Var%C5%BEai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.667813,
+          55.859732
+        ]
+      },
+      "properties": {
+        "opis": "Vareikiai II",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vareikiai_II",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.409084,
+          55.696492
+        ]
+      },
+      "properties": {
+        "opis": "Varugiškės",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varugi%C5%A1k%C4%97s",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          22.911498,
+          55.011202
+        ]
+      },
+      "properties": {
+        "opis": "Varčiuliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Var%C4%8Diuliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.846211,
+          55.576841
+        ]
+      },
+      "properties": {
+        "opis": "Varšauka",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Var%C5%A1auka_(Anyk%C5%A1%C4%8Diai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.189185,
+          56.072772
+        ]
+      },
+      "properties": {
+        "opis": "Varneliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varneliai_(Roki%C5%A1kis)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.493509,
+          55.390338
+        ]
+      },
+      "properties": {
+        "opis": "Varniškė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97_(Daug%C4%97li%C5%A1kis)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.23954,
+          55.642737
+        ]
+      },
+      "properties": {
+        "opis": "Varupis",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varupis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.270472,
+          55.834202
+        ]
+      },
+      "properties": {
+        "opis": "Varakiškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varaki%C5%A1kiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.423205,
+          55.510483
+        ]
+      },
+      "properties": {
+        "opis": "Varginiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varginiai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.007353,
+          55.726996
+        ]
+      },
+      "properties": {
+        "opis": "Varneliškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varneli%C5%A1kiai_(Anyk%C5%A1%C4%8Diai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.347347,
+          55.24456
+        ]
+      },
+      "properties": {
+        "opis": "Varniškė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varni%C5%A1k%C4%97_(Ceikiniai)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.355211,
+          55.506902
+        ]
+      },
+      "properties": {
+        "opis": "Varnos",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnos_(Ignalina)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.468664,
+          55.544965
+        ]
+      },
+      "properties": {
+        "opis": "Vendžioniškė",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Vend%C5%BEioni%C5%A1k%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.293133,
+          55.634426
+        ]
+      },
+      "properties": {
+        "opis": "Lūgeliai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://lt.wikipedia.org/wiki/L%C5%ABgeliai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.943781,
+          55.656024
+        ]
+      },
+      "properties": {
+        "opis": "Vartišiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varti%C5%A1iai",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.649393,
+          55.74829
+        ]
+      },
+      "properties": {
+        "opis": "Vareikiai III",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Vareikiai_III",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.147489,
+          55.612162
+        ]
+      },
+      "properties": {
+        "opis": "Varyklos",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varyklos",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.024692,
+          54.873304
+        ]
+      },
+      "properties": {
+        "opis": "Varniai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/3997716725",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.529328,
+          55.586876
+        ]
+      },
+      "properties": {
+        "opis": "Varčios",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Var%C4%8Dios",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.500808,
+          55.601348
+        ]
+      },
+      "properties": {
+        "opis": "Varšauka",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Var%C5%A1auka_(Panev%C4%97%C5%BEys)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.049604,
+          54.829732
+        ]
+      },
+      "properties": {
+        "opis": "Вартачы",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://be.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D1%82%D0%B0%D1%87%D1%8B",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.47685,
+          55.08189
+        ]
+      },
+      "properties": {
+        "opis": "Vareikiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/4345741418",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.026761,
+          55.351622
+        ]
+      },
+      "properties": {
+        "opis": "Siūrio vartai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/5024015833",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.269367,
+          53.964283
+        ]
+      },
+      "properties": {
+        "opis": "Конскі Луг",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/node/5737796416",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.38043,
+          55.832213
+        ]
+      },
+      "properties": {
+        "opis": "Varavīksne",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/7034567731",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.675218,
+          55.170733
+        ]
+      },
+      "properties": {
+        "opis": "Variškiai",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/7343688840",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.307289,
+          55.753577
+        ]
+      },
+      "properties": {
+        "opis": "Varavīksne",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/8615919631",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.039802,
+          56.363621
+        ]
+      },
+      "properties": {
+        "opis": "Vārpaiņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/9230645004",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.534221,
+          56.299176
+        ]
+      },
+      "properties": {
+        "opis": "Segliņi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "5",
+        "izvor": "https://www.openstreetmap.org/node/9320535807",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.567345,
+          56.246498
+        ]
+      },
+      "properties": {
+        "opis": "Vārkava",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/12478668561",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.355907,
+          56.128037
+        ]
+      },
+      "properties": {
+        "opis": "Vārkavieši",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/13437574924",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.347529,
+          56.441516
+        ]
+      },
+      "properties": {
+        "opis": "Vārpsala",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/13437575905",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.473588,
+          55.122908
+        ]
+      },
+      "properties": {
+        "opis": "Варкацішкі",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://pl.wikipedia.org/wiki/Warkaciszki_(rejon_postawski)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              26.818332,
+              55.031192
+            ],
+            [
+              26.817751,
+              55.032271
+            ],
+            [
+              26.818526,
+              55.033608
+            ],
+            [
+              26.819293,
+              55.033564
+            ],
+            [
+              26.82037,
+              55.03223
+            ],
+            [
+              26.819756,
+              55.030986
+            ],
+            [
+              26.818332,
+              55.031192
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "возера Варверава",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/25188295",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.915618,
+              55.512195
+            ],
+            [
+              25.916504,
+              55.512512
+            ],
+            [
+              25.917986,
+              55.511537
+            ],
+            [
+              25.915349,
+              55.510785
+            ],
+            [
+              25.915618,
+              55.512195
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varlys",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varlys",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.139272,
+              54.835106
+            ],
+            [
+              25.139895,
+              54.836103
+            ],
+            [
+              25.141375,
+              54.835602
+            ],
+            [
+              25.140128,
+              54.834675
+            ],
+            [
+              25.139272,
+              54.835106
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varlinis",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varlinka",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              23.140561,
+              54.40153
+            ],
+            [
+              23.140393,
+              54.402651
+            ],
+            [
+              23.141671,
+              54.402696
+            ],
+            [
+              23.140561,
+              54.40153
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varlinis",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varlinis_(Kalvarijos_sav.)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.678839,
+              55.238032
+            ],
+            [
+              25.680606,
+              55.237279
+            ],
+            [
+              25.678053,
+              55.237258
+            ],
+            [
+              25.678839,
+              55.238032
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varnakis",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/69227343",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.47689,
+              54.995738
+            ],
+            [
+              24.4773,
+              54.995267
+            ],
+            [
+              24.475063,
+              54.995409
+            ],
+            [
+              24.47689,
+              54.995738
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varležeris",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varle%C5%BEeris_(Kai%C5%A1iadori%C5%B3_r.)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22.162808,
+              55.745519
+            ],
+            [
+              22.161232,
+              55.744913
+            ],
+            [
+              22.160161,
+              55.745382
+            ],
+            [
+              22.163077,
+              55.7468
+            ],
+            [
+              22.165179,
+              55.746045
+            ],
+            [
+              22.162808,
+              55.745519
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varleistis",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varleistis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.777601,
+              55.02781
+            ],
+            [
+              25.772765,
+              55.029423
+            ],
+            [
+              25.773989,
+              55.030103
+            ],
+            [
+              25.779598,
+              55.030367
+            ],
+            [
+              25.784969,
+              55.028381
+            ],
+            [
+              25.7839,
+              55.027752
+            ],
+            [
+              25.777601,
+              55.02781
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varnakis",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varnakis",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.528567,
+              55.258489
+            ],
+            [
+              25.527034,
+              55.259533
+            ],
+            [
+              25.529335,
+              55.259666
+            ],
+            [
+              25.529485,
+              55.258769
+            ],
+            [
+              25.528567,
+              55.258489
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varliukas",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/127216502",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              23.207887,
+              55.592126
+            ],
+            [
+              23.205539,
+              55.591819
+            ],
+            [
+              23.207434,
+              55.591435
+            ],
+            [
+              23.207887,
+              55.592126
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varlynė",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varlyn%C4%97_(e%C5%BEeras)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22.214487,
+              55.976197
+            ],
+            [
+              22.212687,
+              55.974511
+            ],
+            [
+              22.21173,
+              55.975949
+            ],
+            [
+              22.214487,
+              55.976197
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Telšių miesto vandenvietės tv.",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "2",
+        "izvor": "https://lt.wikipedia.org/wiki/Tel%C5%A1i%C5%B3_miesto_vandenviet%C4%97s_tvenkinys",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.648853,
+              55.218021
+            ],
+            [
+              25.647415,
+              55.21851
+            ],
+            [
+              25.649609,
+              55.218684
+            ],
+            [
+              25.648853,
+              55.218021
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varliukas",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/156087359",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.646752,
+              55.284735
+            ],
+            [
+              25.645965,
+              55.28535
+            ],
+            [
+              25.647426,
+              55.285221
+            ],
+            [
+              25.646752,
+              55.284735
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varliukas",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varliukas_(Mol%C4%97t%C5%B3_r.,_%C4%8Ciul%C4%97n%C5%B3_sen.,_Aln%C4%97s_k.)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.933899,
+              55.657568
+            ],
+            [
+              25.931793,
+              55.657401
+            ],
+            [
+              25.930667,
+              55.65573
+            ],
+            [
+              25.937377,
+              55.653739
+            ],
+            [
+              25.940245,
+              55.653661
+            ],
+            [
+              25.943604,
+              55.651667
+            ],
+            [
+              25.945975,
+              55.652334
+            ],
+            [
+              25.945644,
+              55.654079
+            ],
+            [
+              25.942688,
+              55.655441
+            ],
+            [
+              25.940764,
+              55.655051
+            ],
+            [
+              25.939493,
+              55.656463
+            ],
+            [
+              25.933899,
+              55.657568
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Vartišys",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varti%C5%A1ys",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22.708664,
+              55.677563
+            ],
+            [
+              22.710034,
+              55.676687
+            ],
+            [
+              22.707734,
+              55.67717
+            ],
+            [
+              22.708664,
+              55.677563
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varmė",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varm%C4%97_(e%C5%BEeras)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.019394,
+              54.925736
+            ],
+            [
+              25.018018,
+              54.925453
+            ],
+            [
+              25.017225,
+              54.92378
+            ],
+            [
+              25.019462,
+              54.923659
+            ],
+            [
+              25.019983,
+              54.924919
+            ],
+            [
+              25.019394,
+              54.925736
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varieka",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varieka_(e%C5%BEeras)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22.892198,
+              55.691694
+            ],
+            [
+              22.891621,
+              55.690503
+            ],
+            [
+              22.893288,
+              55.690466
+            ],
+            [
+              22.894364,
+              55.691442
+            ],
+            [
+              22.892198,
+              55.691694
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varvalio ež.",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varvalio_e%C5%BEeras",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.053659,
+              54.022512
+            ],
+            [
+              24.052834,
+              54.022485
+            ],
+            [
+              24.055003,
+              54.023989
+            ],
+            [
+              24.053659,
+              54.022512
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varlinis",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varlinis_(Druskinink%C5%B3_sav.)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.612221,
+              54.215924
+            ],
+            [
+              24.610536,
+              54.21678
+            ],
+            [
+              24.613084,
+              54.217106
+            ],
+            [
+              24.612761,
+              54.217625
+            ],
+            [
+              24.613564,
+              54.218233
+            ],
+            [
+              24.614807,
+              54.218039
+            ],
+            [
+              24.613656,
+              54.217178
+            ],
+            [
+              24.614932,
+              54.217117
+            ],
+            [
+              24.612221,
+              54.215924
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varėnos m. III tv.",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/262590114",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.42782,
+              56.036891
+            ],
+            [
+              25.428627,
+              56.036351
+            ],
+            [
+              25.42663,
+              56.036444
+            ],
+            [
+              25.42782,
+              56.036891
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varlių ež.",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varli%C5%B3_e%C5%BEeras",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              24.651244,
+              54.722462
+            ],
+            [
+              24.65082,
+              54.721482
+            ],
+            [
+              24.652998,
+              54.721793
+            ],
+            [
+              24.651244,
+              54.722462
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varliukas",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varliukas_(Elektr%C4%97n%C5%B3_sav.,_Pastr%C4%97vio_sen.)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.86804,
+              55.713099
+            ],
+            [
+              25.867067,
+              55.713237
+            ],
+            [
+              25.86859,
+              55.713173
+            ],
+            [
+              25.86804,
+              55.713099
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Lūgas",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "9",
+        "izvor": "https://lt.wikipedia.org/wiki/L%C5%ABgas_(e%C5%BEeras)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              22.157269,
+              55.976156
+            ],
+            [
+              22.15669,
+              55.975379
+            ],
+            [
+              22.157611,
+              55.97575
+            ],
+            [
+              22.157269,
+              55.976156
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "ež. Varlakaušis",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/448829035",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              25.932306,
+              56.07242
+            ],
+            [
+              25.933038,
+              56.072392
+            ],
+            [
+              25.933459,
+              56.070766
+            ],
+            [
+              25.93266,
+              56.069891
+            ],
+            [
+              25.931429,
+              56.069928
+            ],
+            [
+              25.931052,
+              56.071355
+            ],
+            [
+              25.932306,
+              56.07242
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Vārkavas ezers",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/906839127",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.39208,
+            56.490568
+          ],
+          [
+            21.388679,
+            56.488181
+          ],
+          [
+            21.389545,
+            56.486191
+          ],
+          [
+            21.387245,
+            56.483448
+          ],
+          [
+            21.388367,
+            56.480982
+          ],
+          [
+            21.383992,
+            56.479046
+          ],
+          [
+            21.386387,
+            56.477047
+          ],
+          [
+            21.385351,
+            56.474169
+          ],
+          [
+            21.390298,
+            56.47298
+          ],
+          [
+            21.390248,
+            56.471012
+          ],
+          [
+            21.388438,
+            56.469746
+          ],
+          [
+            21.390583,
+            56.467561
+          ],
+          [
+            21.387615,
+            56.466477
+          ],
+          [
+            21.393987,
+            56.462835
+          ],
+          [
+            21.394909,
+            56.460249
+          ],
+          [
+            21.398555,
+            56.458042
+          ],
+          [
+            21.402148,
+            56.458376
+          ],
+          [
+            21.406315,
+            56.451115
+          ],
+          [
+            21.408383,
+            56.450317
+          ],
+          [
+            21.409168,
+            56.447234
+          ],
+          [
+            21.414059,
+            56.445386
+          ],
+          [
+            21.414714,
+            56.443584
+          ],
+          [
+            21.422442,
+            56.439095
+          ],
+          [
+            21.428486,
+            56.433764
+          ],
+          [
+            21.42747,
+            56.431768
+          ],
+          [
+            21.430006,
+            56.431056
+          ],
+          [
+            21.428105,
+            56.429789
+          ],
+          [
+            21.431458,
+            56.425882
+          ],
+          [
+            21.432605,
+            56.425969
+          ],
+          [
+            21.431867,
+            56.424987
+          ],
+          [
+            21.43402,
+            56.424285
+          ],
+          [
+            21.435153,
+            56.422813
+          ],
+          [
+            21.434387,
+            56.422383
+          ],
+          [
+            21.437492,
+            56.419779
+          ],
+          [
+            21.4386,
+            56.420634
+          ],
+          [
+            21.442211,
+            56.418436
+          ],
+          [
+            21.44392,
+            56.41555
+          ],
+          [
+            21.44213,
+            56.414325
+          ],
+          [
+            21.443092,
+            56.413601
+          ],
+          [
+            21.441643,
+            56.413452
+          ],
+          [
+            21.444476,
+            56.411341
+          ],
+          [
+            21.443073,
+            56.411039
+          ],
+          [
+            21.443527,
+            56.410163
+          ],
+          [
+            21.445659,
+            56.409261
+          ],
+          [
+            21.444382,
+            56.408292
+          ],
+          [
+            21.44541,
+            56.40773
+          ],
+          [
+            21.444374,
+            56.405884
+          ],
+          [
+            21.445824,
+            56.405221
+          ],
+          [
+            21.443191,
+            56.404683
+          ],
+          [
+            21.443728,
+            56.403211
+          ],
+          [
+            21.441879,
+            56.402949
+          ],
+          [
+            21.441804,
+            56.401578
+          ],
+          [
+            21.437645,
+            56.401083
+          ],
+          [
+            21.438213,
+            56.4021
+          ],
+          [
+            21.436862,
+            56.40203
+          ],
+          [
+            21.434603,
+            56.398749
+          ],
+          [
+            21.43685,
+            56.394973
+          ],
+          [
+            21.440693,
+            56.392161
+          ],
+          [
+            21.440002,
+            56.389808
+          ],
+          [
+            21.434703,
+            56.385549
+          ],
+          [
+            21.437405,
+            56.381886
+          ],
+          [
+            21.435003,
+            56.379956
+          ],
+          [
+            21.428982,
+            56.378201
+          ],
+          [
+            21.428835,
+            56.37627
+          ],
+          [
+            21.423454,
+            56.372513
+          ],
+          [
+            21.427111,
+            56.368238
+          ],
+          [
+            21.424626,
+            56.365704
+          ],
+          [
+            21.4291,
+            56.36271
+          ],
+          [
+            21.426043,
+            56.362982
+          ],
+          [
+            21.42596,
+            56.361051
+          ],
+          [
+            21.42688,
+            56.359561
+          ],
+          [
+            21.432537,
+            56.357444
+          ],
+          [
+            21.426011,
+            56.357562
+          ],
+          [
+            21.424599,
+            56.356278
+          ],
+          [
+            21.425514,
+            56.354564
+          ],
+          [
+            21.422627,
+            56.355623
+          ],
+          [
+            21.419973,
+            56.354453
+          ],
+          [
+            21.422899,
+            56.351972
+          ],
+          [
+            21.414982,
+            56.348789
+          ],
+          [
+            21.41715,
+            56.34743
+          ],
+          [
+            21.415741,
+            56.343625
+          ],
+          [
+            21.407852,
+            56.344271
+          ],
+          [
+            21.407662,
+            56.341346
+          ],
+          [
+            21.402481,
+            56.3395
+          ],
+          [
+            21.403638,
+            56.338206
+          ],
+          [
+            21.396463,
+            56.335899
+          ],
+          [
+            21.398288,
+            56.337471
+          ],
+          [
+            21.396599,
+            56.338535
+          ],
+          [
+            21.38447,
+            56.331646
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Vārtāja",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/123086306",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            24.550184,
+            54.290889
+          ],
+          [
+            24.549701,
+            54.289389
+          ],
+          [
+            24.543462,
+            54.288274
+          ],
+          [
+            24.542165,
+            54.285512
+          ],
+          [
+            24.547532,
+            54.280906
+          ],
+          [
+            24.545007,
+            54.279052
+          ],
+          [
+            24.54667,
+            54.277731
+          ],
+          [
+            24.543606,
+            54.277511
+          ],
+          [
+            24.545976,
+            54.276435
+          ],
+          [
+            24.544981,
+            54.275025
+          ],
+          [
+            24.546102,
+            54.274795
+          ],
+          [
+            24.544717,
+            54.274134
+          ],
+          [
+            24.546065,
+            54.274081
+          ],
+          [
+            24.54556,
+            54.2733
+          ],
+          [
+            24.547573,
+            54.271735
+          ],
+          [
+            24.549234,
+            54.271816
+          ],
+          [
+            24.548807,
+            54.270046
+          ],
+          [
+            24.546423,
+            54.269573
+          ],
+          [
+            24.545364,
+            54.26708
+          ],
+          [
+            24.546461,
+            54.26425
+          ],
+          [
+            24.544291,
+            54.262532
+          ],
+          [
+            24.54226,
+            54.257986
+          ],
+          [
+            24.550399,
+            54.257719
+          ],
+          [
+            24.55024,
+            54.255934
+          ],
+          [
+            24.553278,
+            54.256303
+          ],
+          [
+            24.553864,
+            54.253487
+          ],
+          [
+            24.551522,
+            54.253023
+          ],
+          [
+            24.554489,
+            54.25165
+          ],
+          [
+            24.556187,
+            54.24845
+          ],
+          [
+            24.552566,
+            54.247324
+          ],
+          [
+            24.55359,
+            54.245908
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varėnė",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Var%C4%97n%C4%97",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            22.03977,
+            56.124217
+          ],
+          [
+            22.063489,
+            56.139459
+          ],
+          [
+            22.063028,
+            56.146611
+          ],
+          [
+            22.07986,
+            56.14898
+          ],
+          [
+            22.095221,
+            56.156702
+          ],
+          [
+            22.079432,
+            56.168664
+          ],
+          [
+            22.097117,
+            56.172146
+          ],
+          [
+            22.086267,
+            56.176378
+          ],
+          [
+            22.091403,
+            56.18009
+          ],
+          [
+            22.086039,
+            56.184201
+          ],
+          [
+            22.089902,
+            56.189467
+          ],
+          [
+            22.076865,
+            56.190319
+          ],
+          [
+            22.072425,
+            56.180405
+          ],
+          [
+            22.066902,
+            56.182888
+          ],
+          [
+            22.071671,
+            56.188049
+          ],
+          [
+            22.058159,
+            56.189268
+          ],
+          [
+            22.069239,
+            56.192651
+          ],
+          [
+            22.06444,
+            56.196678
+          ],
+          [
+            22.054579,
+            56.195651
+          ],
+          [
+            22.058597,
+            56.202743
+          ],
+          [
+            22.050969,
+            56.206879
+          ],
+          [
+            22.071976,
+            56.209066
+          ],
+          [
+            22.05528,
+            56.216668
+          ],
+          [
+            22.057003,
+            56.220731
+          ],
+          [
+            22.05081,
+            56.226322
+          ],
+          [
+            22.072567,
+            56.2222
+          ],
+          [
+            22.072888,
+            56.226753
+          ],
+          [
+            22.063194,
+            56.229332
+          ],
+          [
+            22.077202,
+            56.232474
+          ],
+          [
+            22.069239,
+            56.237546
+          ],
+          [
+            22.072046,
+            56.240435
+          ],
+          [
+            22.081095,
+            56.23457
+          ],
+          [
+            22.089386,
+            56.236016
+          ],
+          [
+            22.08985,
+            56.240291
+          ],
+          [
+            22.082328,
+            56.242142
+          ],
+          [
+            22.091226,
+            56.247875
+          ],
+          [
+            22.078705,
+            56.251394
+          ],
+          [
+            22.079992,
+            56.258512
+          ],
+          [
+            22.08768,
+            56.258957
+          ],
+          [
+            22.083341,
+            56.260675
+          ],
+          [
+            22.084814,
+            56.264955
+          ],
+          [
+            22.076236,
+            56.267182
+          ],
+          [
+            22.080108,
+            56.274152
+          ],
+          [
+            22.074841,
+            56.275499
+          ],
+          [
+            22.082011,
+            56.283391
+          ],
+          [
+            22.086984,
+            56.277144
+          ],
+          [
+            22.100572,
+            56.276178
+          ],
+          [
+            22.097323,
+            56.282402
+          ],
+          [
+            22.089956,
+            56.282523
+          ],
+          [
+            22.094574,
+            56.284829
+          ],
+          [
+            22.095698,
+            56.290893
+          ],
+          [
+            22.09113,
+            56.291862
+          ],
+          [
+            22.093244,
+            56.297416
+          ],
+          [
+            22.120754,
+            56.305041
+          ],
+          [
+            22.11628,
+            56.305536
+          ],
+          [
+            22.120226,
+            56.308211
+          ],
+          [
+            22.11864,
+            56.312666
+          ],
+          [
+            22.131021,
+            56.321219
+          ],
+          [
+            22.134712,
+            56.329485
+          ],
+          [
+            22.141169,
+            56.330449
+          ],
+          [
+            22.136828,
+            56.333751
+          ],
+          [
+            22.153327,
+            56.336166
+          ],
+          [
+            22.148625,
+            56.344352
+          ],
+          [
+            22.157908,
+            56.350495
+          ],
+          [
+            22.173202,
+            56.352499
+          ],
+          [
+            22.169425,
+            56.359591
+          ],
+          [
+            22.175029,
+            56.368687
+          ],
+          [
+            22.194518,
+            56.378155
+          ],
+          [
+            22.195369,
+            56.385866
+          ],
+          [
+            22.208634,
+            56.389923
+          ],
+          [
+            22.20615,
+            56.393576
+          ],
+          [
+            22.214798,
+            56.398776
+          ],
+          [
+            22.210437,
+            56.40305
+          ],
+          [
+            22.199961,
+            56.403601
+          ],
+          [
+            22.204785,
+            56.407152
+          ],
+          [
+            22.200457,
+            56.414619
+          ],
+          [
+            22.20358,
+            56.418186
+          ],
+          [
+            22.199484,
+            56.419362
+          ],
+          [
+            22.208392,
+            56.424207
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varduva",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://lt.wikipedia.org/wiki/Varduva",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.486406,
+            55.080744
+          ],
+          [
+            21.485921,
+            55.079303
+          ],
+          [
+            21.483013,
+            55.078739
+          ],
+          [
+            21.480953,
+            55.07647
+          ],
+          [
+            21.482379,
+            55.074863
+          ],
+          [
+            21.481724,
+            55.071189
+          ],
+          [
+            21.477318,
+            55.068812
+          ],
+          [
+            21.477467,
+            55.067354
+          ],
+          [
+            21.47363,
+            55.063286
+          ],
+          [
+            21.468767,
+            55.062056
+          ],
+          [
+            21.471565,
+            55.061405
+          ],
+          [
+            21.472106,
+            55.060079
+          ],
+          [
+            21.471899,
+            55.058694
+          ],
+          [
+            21.468062,
+            55.058703
+          ],
+          [
+            21.466498,
+            55.056761
+          ],
+          [
+            21.469427,
+            55.055396
+          ],
+          [
+            21.46303,
+            55.053089
+          ],
+          [
+            21.462763,
+            55.050711
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Варжа",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/222637172",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.518536,
+            54.927648
+          ],
+          [
+            21.512051,
+            54.929648
+          ],
+          [
+            21.509939,
+            54.932553
+          ],
+          [
+            21.510657,
+            54.933909
+          ],
+          [
+            21.507113,
+            54.935929
+          ],
+          [
+            21.505147,
+            54.939079
+          ],
+          [
+            21.509903,
+            54.942036
+          ],
+          [
+            21.511776,
+            54.944802
+          ],
+          [
+            21.515543,
+            54.945885
+          ],
+          [
+            21.516402,
+            54.947751
+          ],
+          [
+            21.514412,
+            54.949148
+          ],
+          [
+            21.513662,
+            54.951856
+          ],
+          [
+            21.508147,
+            54.951869
+          ],
+          [
+            21.509773,
+            54.954555
+          ],
+          [
+            21.507859,
+            54.956254
+          ],
+          [
+            21.504069,
+            54.956589
+          ],
+          [
+            21.498798,
+            54.96041
+          ],
+          [
+            21.495014,
+            54.960176
+          ],
+          [
+            21.49408,
+            54.962421
+          ],
+          [
+            21.491575,
+            54.96377
+          ],
+          [
+            21.493244,
+            54.965762
+          ],
+          [
+            21.492756,
+            54.969522
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Луговая",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "9",
+        "izvor": "https://www.openstreetmap.org/way/638693369",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            21.755857,
+            56.43736
+          ],
+          [
+            21.75929,
+            56.435904
+          ],
+          [
+            21.758469,
+            56.435406
+          ],
+          [
+            21.759921,
+            56.43222
+          ],
+          [
+            21.758396,
+            56.431132
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Varķe",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/1395545962",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    }
+  ]
+}

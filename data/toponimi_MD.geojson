@@ -1,0 +1,1163 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.183195,
+          47.105084
+        ]
+      },
+      "properties": {
+        "opis": "Vărzărești",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ro.wikipedia.org/wiki/V%C4%83rz%C4%83re%C8%99ti%2C_Nisporeni",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.475853,
+          46.865138
+        ]
+      },
+      "properties": {
+        "opis": "Varnița",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ro.wikipedia.org/wiki/Varni%C8%9Ba,_Anenii_Noi",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.379471,
+          47.135398
+        ]
+      },
+      "properties": {
+        "opis": "Лозова",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "8",
+        "izvor": "https://ro.wikipedia.org/wiki/Lozova,_Str%C4%83%C8%99eni",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.064031,
+          46.809128
+        ]
+      },
+      "properties": {
+        "opis": "Văratic",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ro.wikipedia.org/wiki/V%C4%83ratic%2C_Ialoveni",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.300871,
+          46.164756
+        ]
+      },
+      "properties": {
+        "opis": "Șerbănești",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/%C8%98erb%C4%83ne%C8%99ti%2C_Vrancea",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.326677,
+          47.800596
+        ]
+      },
+      "properties": {
+        "opis": "Sîrbești",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/S%C3%AErbe%C8%99ti,_Flore%C8%99ti",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.311387,
+          47.879862
+        ]
+      },
+      "properties": {
+        "opis": "Vărvăreuca",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ro.wikipedia.org/wiki/V%C4%83rv%C4%83reuca%2C_Flore%C8%99ti",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.466876,
+          48.066893
+        ]
+      },
+      "properties": {
+        "opis": "Slobozia-Vărăncău",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ro.wikipedia.org/wiki/Slobozia-V%C4%83r%C4%83nc%C4%83u%2C_Soroca",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.510391,
+          48.065485
+        ]
+      },
+      "properties": {
+        "opis": "Vărăncău",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ro.wikipedia.org/wiki/V%C4%83r%C4%83nc%C4%83u%2C_Soroca",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.791904,
+          48.437031
+        ]
+      },
+      "properties": {
+        "opis": "Вартиківці",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D1%80%D1%82%D0%B8%D0%BA%D1%96%D0%B2%D1%86%D1%96",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.262046,
+          47.915943
+        ]
+      },
+      "properties": {
+        "opis": "Văratic",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ro.wikipedia.org/wiki/V%C4%83ratic%2C_R%C3%AE%C8%99cani",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.250522,
+          48.048814
+        ]
+      },
+      "properties": {
+        "opis": "Terebna",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://ro.wikipedia.org/wiki/Terebna,_Edine%C8%9B",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.899191,
+          48.389622
+        ]
+      },
+      "properties": {
+        "opis": "Тернівка",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://uk.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BD%D1%96%D0%B2%D0%BA%D0%B0_(%D0%9A%D1%80%D0%B8%D0%B6%D0%BE%D0%BF%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.141581,
+          48.222431
+        ]
+      },
+      "properties": {
+        "opis": "Луги",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://uk.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3%D0%B8_(%D0%A7%D0%B5%D1%87%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.065865,
+          48.102061
+        ]
+      },
+      "properties": {
+        "opis": "Серби",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://uk.wikipedia.org/wiki/%D0%A1%D0%B5%D1%80%D0%B1%D0%B8_(%D0%9F%D0%BE%D0%B4%D1%96%D0%BB%D1%8C%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.824789,
+          46.252781
+        ]
+      },
+      "properties": {
+        "opis": "Лугове",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://uk.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3%D0%BE%D0%B2%D0%B5_(%D0%91%D1%96%D0%BB%D0%B3%D0%BE%D1%80%D0%BE%D0%B4-%D0%94%D0%BD%D1%96%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.964016,
+          45.922669
+        ]
+      },
+      "properties": {
+        "opis": "Șerbești",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/%C8%98erbe%C8%99ti%2C_Vrancea",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.959804,
+          45.975023
+        ]
+      },
+      "properties": {
+        "opis": "Varnița",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ro.wikipedia.org/wiki/Varni%C8%9Ba%2C_Vrancea",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.639676,
+          46.426143
+        ]
+      },
+      "properties": {
+        "opis": "Alexandru Vlahuță",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://ro.wikipedia.org/wiki/Alexandru_Vlahu%C8%9B%C4%83%2C_Vaslui",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.338047,
+          46.230493
+        ]
+      },
+      "properties": {
+        "opis": "Sârbi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/S%C3%A2rbi%2C_Bac%C4%83u",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.924981,
+          46.701873
+        ]
+      },
+      "properties": {
+        "opis": "Șerbești",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/%C8%98erbe%C8%99ti%2C_Bac%C4%83u",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.887882,
+          47.936594
+        ]
+      },
+      "properties": {
+        "opis": "Vlăsinești",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://ro.wikipedia.org/wiki/Vl%C4%83sine%C8%99ti%2C_Boto%C8%99ani",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.917835,
+          47.9426
+        ]
+      },
+      "properties": {
+        "opis": "Sârbi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/S%C3%A2rbi%2C_Boto%C8%99ani",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.703154,
+          45.47685
+        ]
+      },
+      "properties": {
+        "opis": "Sârbești",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/S%C3%A2rbe%C8%99ti%2C_Buz%C4%83u",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.32722,
+          45.927118
+        ]
+      },
+      "properties": {
+        "opis": "Sârbi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/S%C3%A2rbi%2C_Gala%C8%9Bi",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.84797,
+          45.901747
+        ]
+      },
+      "properties": {
+        "opis": "Vărlezi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/node/461622668",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.846,
+          46.877659
+        ]
+      },
+      "properties": {
+        "opis": "Șerbești",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/%C8%98erbe%C8%99ti%2C_Ia%C8%99i",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.097799,
+          45.563465
+        ]
+      },
+      "properties": {
+        "opis": "Alexandru Vlahuță",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://ro.wikipedia.org/wiki/Alexandru_Vlahu%C8%9B%C4%83%2C_Vrancea",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.041746,
+          45.786741
+        ]
+      },
+      "properties": {
+        "opis": "Vărsătura",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ro.wikipedia.org/wiki/V%C4%83rs%C4%83tura%2C_Vrancea",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.065269,
+          45.869684
+        ]
+      },
+      "properties": {
+        "opis": "Sârbi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/S%C3%A2rbi%2C_Vrancea",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.052048,
+          45.584327
+        ]
+      },
+      "properties": {
+        "opis": "Terchești",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://ro.wikipedia.org/wiki/Terche%C8%99ti%2C_Vrancea",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.804695,
+          46.393369
+        ]
+      },
+      "properties": {
+        "opis": "Sârbi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/S%C3%A2rbi%2C_Vaslui",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.77763,
+          46.809623
+        ]
+      },
+      "properties": {
+        "opis": "Șerbotești",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://ro.wikipedia.org/wiki/%C8%98erbote%C8%99ti%2C_Vaslui",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.815353,
+          46.150718
+        ]
+      },
+      "properties": {
+        "opis": "Vinderei",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://ro.wikipedia.org/wiki/Vinderei%2C_Vaslui",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.739591,
+          48.366244
+        ]
+      },
+      "properties": {
+        "opis": "Лугова",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://uk.wikipedia.org/wiki/%D0%9B%D1%83%D0%B3%D0%BE%D0%B2%D0%B0_(%D0%91%D0%B5%D1%80%D1%88%D0%B0%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.552568,
+          46.815264
+        ]
+      },
+      "properties": {
+        "opis": "Терновка",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "10",
+        "izvor": "https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D1%80%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0_(%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B7%D0%B5%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.44408,
+          47.232881
+        ]
+      },
+      "properties": {
+        "opis": "Vărzăreștii Noi",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "7",
+        "izvor": "https://ro.wikipedia.org/wiki/V%C4%83rz%C4%83re%C8%99tii_Noi%2C_C%C4%83l%C4%83ra%C8%99i",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.181241,
+          48.070011
+        ]
+      },
+      "properties": {
+        "opis": "Lugovoe",
+        "vrsta": "1",
+        "podvrsta": "0",
+        "razred": "9",
+        "izvor": "https://ro.wikipedia.org/wiki/Lugovoe,_Soroca",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.223657,
+          48.051998
+        ]
+      },
+      "properties": {
+        "opis": "Movila Terebnei",
+        "vrsta": "2",
+        "podvrsta": "5",
+        "razred": "10",
+        "izvor": "https://www.openstreetmap.org/node/8934134060",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              27.615787,
+              47.166045
+            ],
+            [
+              27.617877,
+              47.166432
+            ],
+            [
+              27.617526,
+              47.167553
+            ],
+            [
+              27.610759,
+              47.174033
+            ],
+            [
+              27.612304,
+              47.172051
+            ],
+            [
+              27.612994,
+              47.169359
+            ],
+            [
+              27.615787,
+              47.166045
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Lacul Veneția",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/27160003",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              29.086866,
+              46.785469
+            ],
+            [
+              29.083972,
+              46.784901
+            ],
+            [
+              29.082322,
+              46.787427
+            ],
+            [
+              29.08321,
+              46.788345
+            ],
+            [
+              29.082292,
+              46.791623
+            ],
+            [
+              29.083049,
+              46.791908
+            ],
+            [
+              29.086337,
+              46.788307
+            ],
+            [
+              29.086866,
+              46.785469
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Iazul „Văratic”",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "7",
+        "izvor": "https://www.openstreetmap.org/way/36393513",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              26.805358,
+              48.426214
+            ],
+            [
+              26.803757,
+              48.42828
+            ],
+            [
+              26.802257,
+              48.427645
+            ],
+            [
+              26.805358,
+              48.426214
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Лози",
+        "vrsta": "0",
+        "podvrsta": "2",
+        "razred": "8",
+        "izvor": "https://www.openstreetmap.org/way/316806789",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            28.012351,
+            48.621989
+          ],
+          [
+            28.011357,
+            48.620464
+          ],
+          [
+            28.013357,
+            48.616552
+          ],
+          [
+            28.011666,
+            48.609797
+          ],
+          [
+            28.013168,
+            48.606119
+          ],
+          [
+            28.012599,
+            48.599446
+          ],
+          [
+            28.015223,
+            48.595793
+          ],
+          [
+            28.014135,
+            48.594375
+          ],
+          [
+            28.01592,
+            48.593662
+          ],
+          [
+            28.014301,
+            48.587658
+          ],
+          [
+            28.017001,
+            48.584212
+          ],
+          [
+            28.01672,
+            48.582282
+          ],
+          [
+            28.01533,
+            48.581614
+          ],
+          [
+            28.016495,
+            48.580668
+          ],
+          [
+            28.016229,
+            48.576699
+          ],
+          [
+            28.018187,
+            48.572515
+          ],
+          [
+            28.013918,
+            48.559711
+          ],
+          [
+            28.015412,
+            48.556475
+          ],
+          [
+            28.014557,
+            48.549321
+          ],
+          [
+            28.019007,
+            48.543091
+          ],
+          [
+            28.018017,
+            48.540177
+          ],
+          [
+            28.0196,
+            48.536254
+          ],
+          [
+            28.018486,
+            48.532684
+          ],
+          [
+            28.019952,
+            48.530217
+          ],
+          [
+            28.018584,
+            48.530262
+          ],
+          [
+            28.018527,
+            48.529145
+          ],
+          [
+            28.027429,
+            48.521239
+          ],
+          [
+            28.027318,
+            48.519153
+          ],
+          [
+            28.032202,
+            48.516245
+          ],
+          [
+            28.036506,
+            48.511325
+          ],
+          [
+            28.037384,
+            48.50628
+          ],
+          [
+            28.032796,
+            48.503149
+          ],
+          [
+            28.027989,
+            48.5042
+          ],
+          [
+            28.02614,
+            48.502059
+          ],
+          [
+            28.027226,
+            48.500405
+          ],
+          [
+            28.026256,
+            48.499148
+          ],
+          [
+            28.020031,
+            48.495579
+          ],
+          [
+            28.020079,
+            48.493802
+          ],
+          [
+            28.02148,
+            48.493352
+          ],
+          [
+            28.02002,
+            48.490114
+          ],
+          [
+            28.020529,
+            48.4853
+          ],
+          [
+            28.01729,
+            48.485628
+          ],
+          [
+            28.016383,
+            48.484681
+          ],
+          [
+            28.016235,
+            48.481407
+          ],
+          [
+            28.01329,
+            48.478573
+          ],
+          [
+            28.011176,
+            48.47356
+          ],
+          [
+            28.010986,
+            48.467941
+          ],
+          [
+            28.015363,
+            48.464774
+          ],
+          [
+            28.017107,
+            48.461119
+          ],
+          [
+            28.020909,
+            48.457679
+          ],
+          [
+            28.022786,
+            48.454903
+          ],
+          [
+            28.022279,
+            48.45298
+          ],
+          [
+            28.025339,
+            48.452998
+          ],
+          [
+            28.028462,
+            48.451133
+          ],
+          [
+            28.026919,
+            48.449756
+          ],
+          [
+            28.030382,
+            48.44365
+          ]
+        ]
+      },
+      "properties": {
+        "opis": "Лозова",
+        "vrsta": "0",
+        "podvrsta": "1",
+        "razred": "8",
+        "izvor": "https://uk.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B7%D0%BE%D0%B2%D0%B0_(%D0%BF%D1%80%D0%B8%D1%82%D0%BE%D0%BA%D0%B0_%D0%9C%D1%83%D1%80%D0%B0%D1%84%D0%B8)",
+        "stanje": "1",
+        "dodao": 1,
+        "tv": "0"
+      }
+    }
+  ]
+}

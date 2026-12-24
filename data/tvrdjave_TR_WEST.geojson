@@ -1,0 +1,7045 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0560944,
+          41.0849152
+        ]
+      },
+      "properties": {
+        "opis": "Румели хисар",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A0%D1%83%D0%BC%D0%B5%D0%BB%D0%B8_%D1%85%D0%B8%D1%81%D0%B0%D1%80",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0670194,
+          41.0820916
+        ]
+      },
+      "properties": {
+        "opis": "Анадолијски хисар",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D0%BD%D0%B0%D0%B4%D0%BE%D0%BB%D0%B8%D1%98%D1%81%D0%BA%D0%B8_%D1%85%D0%B8%D1%81%D0%B0%D1%80",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1843188,
+          39.1321314
+        ]
+      },
+      "properties": {
+        "opis": "Pergamon Akropolü",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://sr.wikipedia.org/wiki/Pergam",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9232092,
+          40.9930397
+        ]
+      },
+      "properties": {
+        "opis": "Yedikule Zindanları",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Yedikule_Zindanlar%C4%B1",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3796166,
+          40.1477785
+        ]
+      },
+      "properties": {
+        "opis": "Kilitbahir Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Kilitbahir_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0178887,
+          38.4171639
+        ]
+      },
+      "properties": {
+        "opis": "Sancakburnu Kalesi",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://tr.wikipedia.org/wiki/Sancakburnu_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4292652,
+          37.0318147
+        ]
+      },
+      "properties": {
+        "opis": "Bodrum Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Bodrum_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.256589,
+          37.8602167
+        ]
+      },
+      "properties": {
+        "opis": "Öküz Mehmet Paşa Kervansarayı",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://en.wikipedia.org/wiki/%C3%96k%C3%BCz_Mehmed_Pasha_Caravanserai",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.531666,
+          38.7567267
+        ]
+      },
+      "properties": {
+        "opis": "Afyonkarahisar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Afyonkarahisar_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6128694,
+          40.7843269
+        ]
+      },
+      "properties": {
+        "opis": "Tarihi Hereke Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Hereke_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3035613,
+          38.3235507
+        ]
+      },
+      "properties": {
+        "opis": "Çeşme Kalesi",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://tr.wikipedia.org/wiki/%C3%87e%C5%9Fme_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0626105,
+          41.8362643
+        ]
+      },
+      "properties": {
+        "opis": "Polos Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Polos_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.399107,
+          40.1463739
+        ]
+      },
+      "properties": {
+        "opis": "Çimenlik Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/%C3%87imenlik_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1106021,
+          41.2140768
+        ]
+      },
+      "properties": {
+        "opis": "Garipçe Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Garip%C3%A7e_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0261277,
+          41.1191757
+        ]
+      },
+      "properties": {
+        "opis": "Maslak Kasrı",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://tr.wikipedia.org/wiki/Maslak_Kasr%C4%B1",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.4320453,
+          40.7710045
+        ]
+      },
+      "properties": {
+        "opis": "Eskihisar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Eskihisar_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4362461,
+          40.8906414
+        ]
+      },
+      "properties": {
+        "opis": "Harmantepe Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Harmantepe_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2171795,
+          41.2239408
+        ]
+      },
+      "properties": {
+        "opis": "Riva Kalesi",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://tr.wikipedia.org/wiki/Riva_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6091743,
+          41.1815938
+        ]
+      },
+      "properties": {
+        "opis": "Şile Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/%C5%9Eile_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1449561,
+          38.4137835
+        ]
+      },
+      "properties": {
+        "opis": "Kadifekale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Kadifekale",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7844611,
+          38.1945123
+        ]
+      },
+      "properties": {
+        "opis": "Sığacık Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/S%C4%B1%C4%9Fac%C4%B1k_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9337331,
+          38.9338062
+        ]
+      },
+      "properties": {
+        "opis": "Çandarlı Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/%C3%87andarl%C4%B1_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2476785,
+          37.8635726
+        ]
+      },
+      "properties": {
+        "opis": "Güvercinada Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/G%C3%BCvercinada_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2742596,
+          36.8505637
+        ]
+      },
+      "properties": {
+        "opis": "Marmaris Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Marmaris_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7508426,
+          38.6692199
+        ]
+      },
+      "properties": {
+        "opis": "Beş Kapılar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Fo%C3%A7a_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.853078,
+          37.8760737
+        ]
+      },
+      "properties": {
+        "opis": "Eğirdir Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/E%C4%9Firdir_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.92333333,
+          41.01805556
+        ]
+      },
+      "properties": {
+        "opis": "Цариградски бедеми",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A6%D0%B0%D1%80%D0%B8%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8_%D0%B1%D0%B5%D0%B4%D0%B5%D0%BC%D0%B8",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0355421,
+          41.249138
+        ]
+      },
+      "properties": {
+        "opis": "Kilyos Kalesi",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/relation/13864528",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5661188,
+          41.6297463
+        ]
+      },
+      "properties": {
+        "opis": "Erenler Tavşanhisar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6630397322",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5156236,
+          41.6953629
+        ]
+      },
+      "properties": {
+        "opis": "Çayırdere Badem Tepe Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6630397324",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5131506,
+          41.7552023
+        ]
+      },
+      "properties": {
+        "opis": "Kurudere Çayırköy Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6630397598",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4127394,
+          40.8498354
+        ]
+      },
+      "properties": {
+        "opis": "Naip Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/12308810835",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6669217,
+          41.6813007
+        ]
+      },
+      "properties": {
+        "opis": "Kazandere Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13923147620",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3048129,
+          41.7595222
+        ]
+      },
+      "properties": {
+        "opis": "Yündalan Büyük Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13923188160",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8261872,
+          41.7069514
+        ]
+      },
+      "properties": {
+        "opis": "Korualtı Çingene Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13926209963",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5106453,
+          41.8676092
+        ]
+      },
+      "properties": {
+        "opis": "Mermer Ocağı Üstü Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13926228322",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.475937,
+          41.8603846
+        ]
+      },
+      "properties": {
+        "opis": "Çukurpınar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13926237147",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9608724,
+          41.6839011
+        ]
+      },
+      "properties": {
+        "opis": "Hamidiye Yanık Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13926245118",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4035474,
+          41.8673886
+        ]
+      },
+      "properties": {
+        "opis": "Armağan Dolapdere Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13926245125",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4264646,
+          41.9062247
+        ]
+      },
+      "properties": {
+        "opis": "Karadere Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13926261844",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8670169,
+          41.6036948
+        ]
+      },
+      "properties": {
+        "opis": "Akpınar Yoztarla Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13928811793",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3541207,
+          41.8756351
+        ]
+      },
+      "properties": {
+        "opis": "Koruköy Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13928877354",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3993064,
+          41.8318124
+        ]
+      },
+      "properties": {
+        "opis": "Çukurpınar Kışlalar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13928910947",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3943627,
+          41.835975
+        ]
+      },
+      "properties": {
+        "opis": "Düzorman Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13928919033",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3428066,
+          41.8082056
+        ]
+      },
+      "properties": {
+        "opis": "Kızılcageren Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13928919034",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3432091,
+          41.7826184
+        ]
+      },
+      "properties": {
+        "opis": "Gürgendere Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13929251868",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2825369,
+          41.9009205
+        ]
+      },
+      "properties": {
+        "opis": "Kuzulu Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13938747778",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5258482,
+          41.6968811
+        ]
+      },
+      "properties": {
+        "opis": "Çayırdere Taşağıl Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/705649458",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6367468,
+          41.7584097
+        ]
+      },
+      "properties": {
+        "opis": "Yenice Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/705649459",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5795218,
+          41.7283573
+        ]
+      },
+      "properties": {
+        "opis": "Evciler Viran Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/705649461",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6062688,
+          41.7743102
+        ]
+      },
+      "properties": {
+        "opis": "Evciler Mayadağ Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/705649462",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9339048,
+          41.6261343
+        ]
+      },
+      "properties": {
+        "opis": "Osmançe Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/706728513",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3270823,
+          40.5954964
+        ]
+      },
+      "properties": {
+        "opis": "Karaincirli Gözetleme Kulesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1026113981",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3471086,
+          41.4077815
+        ]
+      },
+      "properties": {
+        "opis": "Lüleburgaz Kalesi Kalıntıları",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1415468390",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2144129,
+          41.8086471
+        ]
+      },
+      "properties": {
+        "opis": "Keçikale Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1466021504",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.0643072,
+          39.4793596
+        ]
+      },
+      "properties": {
+        "opis": "Babakale Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Babakale_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.236146,
+          39.4072264
+        ]
+      },
+      "properties": {
+        "opis": "Eğrigöz Kalesi",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/7426511271",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.6458173,
+          41.0185817
+        ]
+      },
+      "properties": {
+        "opis": "Sarıkavak Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7816988589",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0151496,
+          41.0442707
+        ]
+      },
+      "properties": {
+        "opis": "Çırağan Sarayı Geçidi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/895150392",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3754484,
+          38.3366714
+        ]
+      },
+      "properties": {
+        "opis": "Ballıcaoluk Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13630804669",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3681009,
+          37.955461
+        ]
+      },
+      "properties": {
+        "opis": "Ayasolouk",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/186411898",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2461666,
+          37.6390592
+        ]
+      },
+      "properties": {
+        "opis": "Atburgazı Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/223179455",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4222807,
+          38.0244621
+        ]
+      },
+      "properties": {
+        "opis": "Keçikalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/243323517",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1129732,
+          36.6182365
+        ]
+      },
+      "properties": {
+        "opis": "Fethiye Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1904145303",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7894462,
+          40.4499116
+        ]
+      },
+      "properties": {
+        "opis": "Muhla Kalesi",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/11649816898",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9155125,
+          41.9621479
+        ]
+      },
+      "properties": {
+        "opis": "Sislioba Kalesi",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/13339262390",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5599577,
+          37.4765193
+        ]
+      },
+      "properties": {
+        "opis": "Yılanlı Kale",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1278897934",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.09444444,
+          41.17861111
+        ]
+      },
+      "properties": {
+        "opis": "Yoros Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Yoros_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1111946,
+          37.8351746
+        ]
+      },
+      "properties": {
+        "opis": "Laodikeia Doğu Bizans Kapısı ve Kuleleri",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.wikidata.org/wiki/Q134728636",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9710572,
+          39.4191037
+        ]
+      },
+      "properties": {
+        "opis": "Kütahya Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/K%C3%BCtahya_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4755993,
+          37.9132004
+        ]
+      },
+      "properties": {
+        "opis": "Balatçık Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902402",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8911915,
+          37.5018425
+        ]
+      },
+      "properties": {
+        "opis": "Sığırlık-II Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902312",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1487446,
+          41.7668686
+        ]
+      },
+      "properties": {
+        "opis": "Çayırlar Kalesi, Kırklareli",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902378",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.444367315,
+          39.106268379
+        ]
+      },
+      "properties": {
+        "opis": "Kırkmerdiven Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902352",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8502789,
+          36.1972198
+        ]
+      },
+      "properties": {
+        "opis": "Teimiussa Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902367",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4188995,
+          37.7710991
+        ]
+      },
+      "properties": {
+        "opis": "Asarkale, Söke",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902340",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3107929,
+          40.6032753
+        ]
+      },
+      "properties": {
+        "opis": "Elmalık Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902316",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9464512,
+          36.2230873
+        ]
+      },
+      "properties": {
+        "opis": "Andriake Helenistik Garnizon",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902348",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0721779,
+          38.7840919
+        ]
+      },
+      "properties": {
+        "opis": "Sarıkale, Aliağa",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Sarikal",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9285126,
+          38.9117393
+        ]
+      },
+      "properties": {
+        "opis": "Durasıl Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902325",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3510838,
+          37.9571953
+        ]
+      },
+      "properties": {
+        "opis": "Mastaura Bizans Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902360",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6131897,
+          37.6264267
+        ]
+      },
+      "properties": {
+        "opis": "Kaygıllı Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902331",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3057117,
+          40.809597
+        ]
+      },
+      "properties": {
+        "opis": "Ganos Dağları Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902362",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9723263,
+          39.0777779
+        ]
+      },
+      "properties": {
+        "opis": "Kocaoba Kalesi, Dikili",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902330",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1254997,
+          38.9996986
+        ]
+      },
+      "properties": {
+        "opis": "Büyüksofulu Tepe Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902333",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6042519,
+          36.8131561
+        ]
+      },
+      "properties": {
+        "opis": "Kızılkaya Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902338",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6607456,
+          36.7321358
+        ]
+      },
+      "properties": {
+        "opis": "Eski Datça Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902339",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2622643,
+          38.0302696
+        ]
+      },
+      "properties": {
+        "opis": "Gölova Savunma Yapısı, Menderes",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902328",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8856831,
+          37.1776276
+        ]
+      },
+      "properties": {
+        "opis": "Bozdağ Savunma Yapısı, Karacaağaç",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902336",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8001003,
+          37.0769997
+        ]
+      },
+      "properties": {
+        "opis": "Asartepe, Fesleğen",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902375",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6056614,
+          41.3089256
+        ]
+      },
+      "properties": {
+        "opis": "Misinli Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902308",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8492947,
+          37.1353035
+        ]
+      },
+      "properties": {
+        "opis": "Diş Dağı Savunma Yapısı, Bağdamları",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902337",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0725555,
+          40.1743393
+        ]
+      },
+      "properties": {
+        "opis": "Balabanbey Hisarı",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902335",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4557343,
+          37.5333557
+        ]
+      },
+      "properties": {
+        "opis": "Sobran Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902372",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7885647,
+          37.270256
+        ]
+      },
+      "properties": {
+        "opis": "Emir Avlusu, Beçin",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902364",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3140068,
+          36.2637367
+        ]
+      },
+      "properties": {
+        "opis": "Patara Bizans Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902377",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3328648,
+          38.3179512
+        ]
+      },
+      "properties": {
+        "opis": "Kırıklar Kalesi, Buca",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902332",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3257141,
+          37.4929924
+        ]
+      },
+      "properties": {
+        "opis": "Asarcık Tepe",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902363",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2681484,
+          37.2275543
+        ]
+      },
+      "properties": {
+        "opis": "Aldıran Asarı",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902374",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0839691,
+          37.0512962
+        ]
+      },
+      "properties": {
+        "opis": "Datçağız Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902368",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8518734,
+          37.520504
+        ]
+      },
+      "properties": {
+        "opis": "Sığırlık-I Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902311",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7608795,
+          37.1787338
+        ]
+      },
+      "properties": {
+        "opis": "Manastır Dağı, Milas",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902317",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5507088,
+          37.5699959
+        ]
+      },
+      "properties": {
+        "opis": "Karakaya Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902373",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4493999,
+          37.7953987
+        ]
+      },
+      "properties": {
+        "opis": "Sugözü Kalesi, Söke",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902327",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.5200996,
+          37.9590988
+        ]
+      },
+      "properties": {
+        "opis": "Kalabak Kalesi, Kuyucak",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902341",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.877466,
+          39.300754
+        ]
+      },
+      "properties": {
+        "opis": "Asartepe, Çamoba",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902407",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2716064,
+          39.5091743
+        ]
+      },
+      "properties": {
+        "opis": "Kayzer Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902357",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.134131,
+          39.450086
+        ]
+      },
+      "properties": {
+        "opis": "Asarkaya",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902408",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4458008,
+          38.0779991
+        ]
+      },
+      "properties": {
+        "opis": "Taşatacak Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902211",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.4797001,
+          37.6030006
+        ]
+      },
+      "properties": {
+        "opis": "Amasya Kalesi, Bozdoğan",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902204",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0440617,
+          36.6827393
+        ]
+      },
+      "properties": {
+        "opis": "Yeşil Ada Kalesi, Bozburun",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902286",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7293625,
+          37.6809998
+        ]
+      },
+      "properties": {
+        "opis": "Teylimasar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902279",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.952795,
+          38.0490952
+        ]
+      },
+      "properties": {
+        "opis": "Tripolis Yukarı Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902203",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.248745,
+          41.0698624
+        ]
+      },
+      "properties": {
+        "opis": "Selymbria Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902232",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1017151,
+          40.9285011
+        ]
+      },
+      "properties": {
+        "opis": "Kermeyan Kalesi, Malkara",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902305",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7147388,
+          39.2290955
+        ]
+      },
+      "properties": {
+        "opis": "Akpara Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902215",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0133495,
+          36.5889587
+        ]
+      },
+      "properties": {
+        "opis": "Loryma Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902219",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5918655,
+          40.6252975
+        ]
+      },
+      "properties": {
+        "opis": "Marmara Adası Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902289",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1372623,
+          36.7028542
+        ]
+      },
+      "properties": {
+        "opis": "Asarkale, Selimiye",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902293",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7220993,
+          37.8801994
+        ]
+      },
+      "properties": {
+        "opis": "Çataloluk Leleg Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902208",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7727947,
+          37.5069695
+        ]
+      },
+      "properties": {
+        "opis": "Atavlusu Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902280",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.043423846,
+          36.863584571
+        ]
+      },
+      "properties": {
+        "opis": "Gilevgi Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902276",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6170921,
+          40.1510963
+        ]
+      },
+      "properties": {
+        "opis": "Babayaka Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902261",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.287899,
+          36.8037987
+        ]
+      },
+      "properties": {
+        "opis": "Cennet Ada Garnizon Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902287",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.352747,
+          37.8022385
+        ]
+      },
+      "properties": {
+        "opis": "Arpaz Bizans Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902221",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6537533,
+          36.7413216
+        ]
+      },
+      "properties": {
+        "opis": "Hızırşah Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902222",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1267624,
+          36.6275864
+        ]
+      },
+      "properties": {
+        "opis": "Taşlıca Kalesi, Marmaris",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902291",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.5252991,
+          40.3523445
+        ]
+      },
+      "properties": {
+        "opis": "Hisarkale, Müşküle",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902255",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.3591309,
+          40.6522522
+        ]
+      },
+      "properties": {
+        "opis": "Adliye Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902263",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6499004,
+          37.8454018
+        ]
+      },
+      "properties": {
+        "opis": "Karacaören Roma Garnizonu, Karacasu",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902207",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0157375,
+          36.5659447
+        ]
+      },
+      "properties": {
+        "opis": "Bozukkale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902218",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7597885,
+          38.3835335
+        ]
+      },
+      "properties": {
+        "opis": "Dubatepe Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902224",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.4466362,
+          36.7783051
+        ]
+      },
+      "properties": {
+        "opis": "Manavgat Hisar",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902227",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1003094,
+          36.6881065
+        ]
+      },
+      "properties": {
+        "opis": "Kaletepe Kalesi, Selimiye",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902290",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7250214,
+          39.2202339
+        ]
+      },
+      "properties": {
+        "opis": "Gökgöz Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902214",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.000096112,
+          36.669408562
+        ]
+      },
+      "properties": {
+        "opis": "Asarlık Tepesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902277",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.562748,
+          37.6230659
+        ]
+      },
+      "properties": {
+        "opis": "Güzeltepe Kalesi, Söke",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902201",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7135582,
+          39.1992378
+        ]
+      },
+      "properties": {
+        "opis": "Midas Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902284",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4670982,
+          36.3174286
+        ]
+      },
+      "properties": {
+        "opis": "Adrasan Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902235",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7348633,
+          38.6666985
+        ]
+      },
+      "properties": {
+        "opis": "Cedit Kale, Foça",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902217",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5015011,
+          37.4686546
+        ]
+      },
+      "properties": {
+        "opis": "Zeytin Tepe Leleg Savunma Yapısı, Pınarcık",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902200",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2891102,
+          36.9974937
+        ]
+      },
+      "properties": {
+        "opis": "Çetibeli Asarı",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902226",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2764893,
+          37.5309639
+        ]
+      },
+      "properties": {
+        "opis": "Milet Bizans Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902283",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3108177,
+          40.3681679
+        ]
+      },
+      "properties": {
+        "opis": "Çingene Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902257",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7441006,
+          37.6470985
+        ]
+      },
+      "properties": {
+        "opis": "Sarnıçgediği Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902205",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.2123032,
+          39.5606918
+        ]
+      },
+      "properties": {
+        "opis": "Fındık Asar Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902294",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0028,
+          37.6931
+        ]
+      },
+      "properties": {
+        "opis": "Altınova Kalesi, Çine",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902220",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.125857728,
+          36.761226178
+        ]
+      },
+      "properties": {
+        "opis": "Kızkumu Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902262",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.7324715,
+          37.6235123
+        ]
+      },
+      "properties": {
+        "opis": "Yeltepe Garnizon Yerleşimi, Karacasu",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902206",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9400158,
+          40.7698746
+        ]
+      },
+      "properties": {
+        "opis": "Elmalı Kalesi, Malkara",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902304",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9225311,
+          36.2689285
+        ]
+      },
+      "properties": {
+        "opis": "Kocagedik Tepe Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902237",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1737556,
+          36.3469048
+        ]
+      },
+      "properties": {
+        "opis": "Limyra Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902236",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8002262,
+          40.6931992
+        ]
+      },
+      "properties": {
+        "opis": "Kalealtı Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902307",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1340809,
+          36.6579132
+        ]
+      },
+      "properties": {
+        "opis": "Bağgediği Kalesi, Marmaris",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902292",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.317522643,
+          36.980547199
+        ]
+      },
+      "properties": {
+        "opis": "Aspat Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902264",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4475079,
+          36.7776566
+        ]
+      },
+      "properties": {
+        "opis": "Hisarçandır Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902223",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.1817493,
+          39.5398064
+        ]
+      },
+      "properties": {
+        "opis": "Doğuluşah Asarkaya",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902295",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5899963,
+          37.7503052
+        ]
+      },
+      "properties": {
+        "opis": "Bıyıklı Kalesi, Koçarlı",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902234",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.969244449,
+          36.302282949
+        ]
+      },
+      "properties": {
+        "opis": "Belören Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902274",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3400269,
+          37.0557404
+        ]
+      },
+      "properties": {
+        "opis": "Akyaka Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902147",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3857117,
+          36.689518
+        ]
+      },
+      "properties": {
+        "opis": "Kumyer Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902198",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.9518623,
+          39.1784668
+        ]
+      },
+      "properties": {
+        "opis": "Kılıçtepe Kalesi, Dikili",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902165",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3111649,
+          37.698719
+        ]
+      },
+      "properties": {
+        "opis": "Fındıkkale, Aydın",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902144",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6378822,
+          36.9234772
+        ]
+      },
+      "properties": {
+        "opis": "Hapishane Ada Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902105",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9139805,
+          37.7917137
+        ]
+      },
+      "properties": {
+        "opis": "Gölhisar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902155",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3234272,
+          38.1255417
+        ]
+      },
+      "properties": {
+        "opis": "Metropolis Bizans Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902148",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0706005,
+          37.5383987
+        ]
+      },
+      "properties": {
+        "opis": "Eski Çine Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902156",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8337765,
+          37.3094597
+        ]
+      },
+      "properties": {
+        "opis": "Kuyruklu Kale, Milas",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902158",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4781799,
+          36.3946304
+        ]
+      },
+      "properties": {
+        "opis": "Olympos Ceneviz Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902104",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1565361,
+          40.9574509
+        ]
+      },
+      "properties": {
+        "opis": "Maltepe Ceneviz Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902140",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.585125,
+          37.2772713
+        ]
+      },
+      "properties": {
+        "opis": "Iasos Akropolis Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902167",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4429836,
+          37.7866058
+        ]
+      },
+      "properties": {
+        "opis": "Söke Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902143",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.725702,
+          39.215775
+        ]
+      },
+      "properties": {
+        "opis": "Pişmiş Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902127",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6816998,
+          37.7450981
+        ]
+      },
+      "properties": {
+        "opis": "Çulhalar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902157",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.1221695,
+          37.924633
+        ]
+      },
+      "properties": {
+        "opis": "Selçuklu Kalesi, Hierapolis",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902160",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5546398,
+          40.1742897
+        ]
+      },
+      "properties": {
+        "opis": "Damyeri Kale Yerleşimi, Çanakkale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902089",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.5857391,
+          39.9624367
+        ]
+      },
+      "properties": {
+        "opis": "Kestelek Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902139",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5282421,
+          37.6139717
+        ]
+      },
+      "properties": {
+        "opis": "Asarkale, Sayrakçı",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902202",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.5174522,
+          41.1210785
+        ]
+      },
+      "properties": {
+        "opis": "Heciz Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902182",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.525003,
+          39.049335
+        ]
+      },
+      "properties": {
+        "opis": "Göynüş Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902128",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4482002,
+          36.6883621
+        ]
+      },
+      "properties": {
+        "opis": "Yazıköy Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902115",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1354599,
+          39.3958092
+        ]
+      },
+      "properties": {
+        "opis": "Bigadiç Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902095",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6357651,
+          37.5279465
+        ]
+      },
+      "properties": {
+        "opis": "Çörlenasar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902117",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4258633,
+          37.5987244
+        ]
+      },
+      "properties": {
+        "opis": "Myus Bizans Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902191",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4917202,
+          37.5059204
+        ]
+      },
+      "properties": {
+        "opis": "Büyük İkiz Ada Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902146",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1036167,
+          39.5572472
+        ]
+      },
+      "properties": {
+        "opis": "Ovabayındır Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902116",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5847073,
+          37.2805252
+        ]
+      },
+      "properties": {
+        "opis": "Iasos Kıstak Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902166",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5165653,
+          37.6219521
+        ]
+      },
+      "properties": {
+        "opis": "Sayrakçı Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902199",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1704674,
+          40.2239265
+        ]
+      },
+      "properties": {
+        "opis": "Tophisar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902138",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6331768,
+          40.0464096
+        ]
+      },
+      "properties": {
+        "opis": "Sivricetepe Kalesi, Çanakkale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902088",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.3924999,
+          37.7340012
+        ]
+      },
+      "properties": {
+        "opis": "Asar Kale, Yazıkent",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902162",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2991943,
+          37.6723824
+        ]
+      },
+      "properties": {
+        "opis": "Bozdoğan Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902163",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.7057247,
+          36.8840828
+        ]
+      },
+      "properties": {
+        "opis": "Balıkpazarı Kapı Burcu, Antalya",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902141",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.6179199,
+          39.2260208
+        ]
+      },
+      "properties": {
+        "opis": "Kümbet Asar Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902136",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9695721,
+          39.9287415
+        ]
+      },
+      "properties": {
+        "opis": "Adranos Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902183",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.649929,
+          39.1695442
+        ]
+      },
+      "properties": {
+        "opis": "Yapıldak Asar Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902153",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.383727,
+          40.7573475
+        ]
+      },
+      "properties": {
+        "opis": "Darıca Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901972",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6789494,
+          40.0964813
+        ]
+      },
+      "properties": {
+        "opis": "Osmanlar Köyü Asarlıktepe Kale Yerleşimi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902090",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0916595,
+          38.6594696
+        ]
+      },
+      "properties": {
+        "opis": "Neon Teikhos Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902046",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.441671,
+          36.613621
+        ]
+      },
+      "properties": {
+        "opis": "Gedelme Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901979",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1520004,
+          38.5229988
+        ]
+      },
+      "properties": {
+        "opis": "Sancaklı Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902045",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.895052777,
+          39.014263888
+        ]
+      },
+      "properties": {
+        "opis": "Hatipler Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901956",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5717697,
+          39.6380348
+        ]
+      },
+      "properties": {
+        "opis": "Gömeniç Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902044",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.2064362,
+          39.6639709
+        ]
+      },
+      "properties": {
+        "opis": "Tavaklı Sakar Dağı Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902070",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.940367,
+          39.49242
+        ]
+      },
+      "properties": {
+        "opis": "Chyraous",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901978",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8809242,
+          38.9482803
+        ]
+      },
+      "properties": {
+        "opis": "Köroğlu Kalesi, Bayat",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902001",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7595005,
+          39.9648018
+        ]
+      },
+      "properties": {
+        "opis": "Asartepe Kale Yerleşimi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902067",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1142368,
+          41.9136086
+        ]
+      },
+      "properties": {
+        "opis": "Erikler Hisar Kale, Kırklareli",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902066",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1235714,
+          38.2996407
+        ]
+      },
+      "properties": {
+        "opis": "Yılanlı Kale, Ödemiş",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902047",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.130701,
+          41.2081472
+        ]
+      },
+      "properties": {
+        "opis": "Poyrazköy Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901973",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5606136,
+          40.0469894
+        ]
+      },
+      "properties": {
+        "opis": "Madenkaya Kalesi, Çanakkale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902091",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.135179,
+          41.2076588
+        ]
+      },
+      "properties": {
+        "opis": "Poyrazköy Kulesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901974",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9262924,
+          41.807354
+        ]
+      },
+      "properties": {
+        "opis": "Sivriler Sakırga Tepe Kalesi, Kırklareli",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131902087",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.814996,
+          36.334807
+        ]
+      },
+      "properties": {
+        "opis": "Dereağzı Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901914",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.458479,
+          41.145634
+        ]
+      },
+      "properties": {
+        "opis": "Çatalca Kaleiçi Surları",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901868",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.324114,
+          40.412303
+        ]
+      },
+      "properties": {
+        "opis": "Karabiga Surlar",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901871",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.419871,
+          37.030701
+        ]
+      },
+      "properties": {
+        "opis": "Kaplan Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901838",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.272082,
+          39.713047
+        ]
+      },
+      "properties": {
+        "opis": "Naendria Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901870",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.1020985,
+          36.7014961
+        ]
+      },
+      "properties": {
+        "opis": "Selimiye Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901915",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.10182,
+          40.528604
+        ]
+      },
+      "properties": {
+        "opis": "Paşalar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901936",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.036718,
+          36.282509
+        ]
+      },
+      "properties": {
+        "opis": "Issium Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901885",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.469841,
+          38.07269
+        ]
+      },
+      "properties": {
+        "opis": "Uluborlu Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901874",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.215584,
+          40.201805
+        ]
+      },
+      "properties": {
+        "opis": "Kestel Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901854",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.189995,
+          38.242183
+        ]
+      },
+      "properties": {
+        "opis": "Hisarköy Kalesi, Kiraz",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901928",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.584845768,
+          39.38265887
+        ]
+      },
+      "properties": {
+        "opis": "Kule, Maden Adası",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901954",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.5491753,
+          37.4938622
+        ]
+      },
+      "properties": {
+        "opis": "Körteke Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901946",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.092674,
+          41.6337037
+        ]
+      },
+      "properties": {
+        "opis": "Kıyıköy Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901951",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.369205,
+          40.169811
+        ]
+      },
+      "properties": {
+        "opis": "Çamburnu Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901911",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.04462,
+          38.47471
+        ]
+      },
+      "properties": {
+        "opis": "Sardes Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901930",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.756958,
+          37.735019
+        ]
+      },
+      "properties": {
+        "opis": "Cincin Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901927",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.332566,
+          39.492815
+        ]
+      },
+      "properties": {
+        "opis": "Behram Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901872",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.53566,
+          37.45281
+        ]
+      },
+      "properties": {
+        "opis": "Kadı Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901910",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.555149,
+          38.032087
+        ]
+      },
+      "properties": {
+        "opis": "Büyükkale, Tire",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901929",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.198691,
+          40.006526
+        ]
+      },
+      "properties": {
+        "opis": "Kumkale Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901912",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.862084,
+          36.19133
+        ]
+      },
+      "properties": {
+        "opis": "Simena Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901856",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.598206,
+          39.282925
+        ]
+      },
+      "properties": {
+        "opis": "Çıplak Ada Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131901955",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.25,
+          38.614166666
+        ]
+      },
+      "properties": {
+        "opis": "Yoğurtçu Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Yo%C4%9Furt%C3%A7u_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0746658,
+          41.1820279
+        ]
+      },
+      "properties": {
+        "opis": "Румеликаваğı Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q131858049",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.27028,
+          37.7917
+        ]
+      },
+      "properties": {
+        "opis": "Kadıkalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q20045668",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.431027777,
+          38.606861111
+        ]
+      },
+      "properties": {
+        "opis": "Manisa Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Manisa_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.609700682,
+          41.070524779
+        ]
+      },
+      "properties": {
+        "opis": "Akçaburgaz Çiftliği Bizans Kulesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q135430032",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9405346,
+          41.0383949
+        ]
+      },
+      "properties": {
+        "opis": "İsaakios Angelos Kulesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q135430033",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5785103,
+          38.2991638
+        ]
+      },
+      "properties": {
+        "opis": "Hacı Memiş Ağa Kulesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q139435314",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.984393,
+          36.990956
+        ]
+      },
+      "properties": {
+        "opis": "Sillyon Helenistik Kule",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q136709494",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2599659,
+          37.8604012
+        ]
+      },
+      "properties": {
+        "opis": "Kuşadası Kale Kalıntıları 1",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q133236731",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.389263,
+          40.213398
+        ]
+      },
+      "properties": {
+        "opis": "Bigalı Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Bigal%C4%B1_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.258625349,
+          40.950056076
+        ]
+      },
+      "properties": {
+        "opis": "Aydos Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Aydos_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.110955589,
+          41.237831804
+        ]
+      },
+      "properties": {
+        "opis": "Rumelifeneri Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Rumeli_Feneri_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4474,
+          39.7328
+        ]
+      },
+      "properties": {
+        "opis": "Karacahisar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Karacahisar_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.78916667,
+          37.275
+        ]
+      },
+      "properties": {
+        "opis": "Beçin Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Be%C3%A7in_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.209,
+          38.082166666
+        ]
+      },
+      "properties": {
+        "opis": "Beydağ Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Beyda%C4%9F_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0113297,
+          40.6444473
+        ]
+      },
+      "properties": {
+        "opis": "Çimpe Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/%C3%87impe_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.64151388,
+          41.077546658
+        ]
+      },
+      "properties": {
+        "opis": "Karasu Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Karasu_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.0928,
+          41.0861
+        ]
+      },
+      "properties": {
+        "opis": "Akçakoca Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Ak%C3%A7akoca_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.7679,
+          41.57727
+        ]
+      },
+      "properties": {
+        "opis": "Vize Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q52791236",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.06666667,
+          39.83333333
+        ]
+      },
+      "properties": {
+        "opis": "Bozcaada Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Bozcaada_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3570328,
+          40.2007828
+        ]
+      },
+      "properties": {
+        "opis": "Kilye Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Kilye_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5293121,
+          40.1187363
+        ]
+      },
+      "properties": {
+        "opis": "Çanakkale Hisarı",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Atikhisar_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.499444444,
+          40.968888888
+        ]
+      },
+      "properties": {
+        "opis": "Seyifler Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Seyifler_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.804166666,
+          40.3925
+        ]
+      },
+      "properties": {
+        "opis": "Kserigordos",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Kserigordos",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8783493,
+          40.1988258
+        ]
+      },
+      "properties": {
+        "opis": "Kite Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://tr.wikipedia.org/wiki/Kite_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2277963,
+          39.8871651
+        ]
+      },
+      "properties": {
+        "opis": "Asar Kalesi",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://tr.wikipedia.org/wiki/Asar_Kalesi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7605057,
+          38.663518
+        ]
+      },
+      "properties": {
+        "opis": "Archaic City Wall (Herodotean Wall)",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/node/11186590328",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7342384,
+          40.4964979
+        ]
+      },
+      "properties": {
+        "opis": "Çimpe Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/4353187835",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4376742,
+          40.2320529
+        ]
+      },
+      "properties": {
+        "opis": "Akbaş Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/4855762130",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9450452,
+          41.7740882
+        ]
+      },
+      "properties": {
+        "opis": "Bezirgan Tepe Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6240703106",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.3273754,
+          42.0312211
+        ]
+      },
+      "properties": {
+        "opis": "Çağlayık Ayazma Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6629594778",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.189778,
+          41.419602
+        ]
+      },
+      "properties": {
+        "opis": "Binkılıç Bizans Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7177998220",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9957822,
+          40.8647943
+        ]
+      },
+      "properties": {
+        "opis": "Henry Bulwer Şatosu",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9252958337",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6298674,
+          41.0721481
+        ]
+      },
+      "properties": {
+        "opis": "tab ilaç",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9708710318",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.833975,
+          41.8275028
+        ]
+      },
+      "properties": {
+        "opis": "Kale Harabeleri",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11610444120",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.276307,
+          39.7470823
+        ]
+      },
+      "properties": {
+        "opis": "Astisyon Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/12468795329",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.9727768,
+          41.0168929
+        ]
+      },
+      "properties": {
+        "opis": "Padişah Mahfili - Yeni Cami",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/12768472401",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.7270704,
+          39.3784785
+        ]
+      },
+      "properties": {
+        "opis": "Daskaleio Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/14165459569",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1719655,
+          41.9573938
+        ]
+      },
+      "properties": {
+        "opis": "Kale Harabeleri",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/724201508",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.1876363,
+          40.0423848
+        ]
+      },
+      "properties": {
+        "opis": "Seddülbahir Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/844800281",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.514991,
+          41.6293813
+        ]
+      },
+      "properties": {
+        "opis": "Pınarhisar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1022109885",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.5204283,
+          41.0906365
+        ]
+      },
+      "properties": {
+        "opis": "Episkopeia Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1193101391",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.3340939,
+          39.4897555
+        ]
+      },
+      "properties": {
+        "opis": "Batı Kapısı",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1585463219",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.4195907,
+          41.2886988
+        ]
+      },
+      "properties": {
+        "opis": "Ereğli Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2418361093",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.0987069,
+          41.139888
+        ]
+      },
+      "properties": {
+        "opis": "Seyrek Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3856203232",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2965994,
+          40.4800703
+        ]
+      },
+      "properties": {
+        "opis": "Orhangazi Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/157107271",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.9901562,
+          40.144047
+        ]
+      },
+      "properties": {
+        "opis": "Belekoma",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/191927817",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2000362,
+          41.2118807
+        ]
+      },
+      "properties": {
+        "opis": "İnegöl Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/717160694",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.0942693,
+          36.6573322
+        ]
+      },
+      "properties": {
+        "opis": "Thyssanos",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1717798729",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0935684,
+          38.4886293
+        ]
+      },
+      "properties": {
+        "opis": "Kaya Prestij Konutları A Blok",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/4489983791",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.9826599,
+          36.574442
+        ]
+      },
+      "properties": {
+        "opis": "Wind Mill",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/4536308344",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1483799,
+          38.4787237
+        ]
+      },
+      "properties": {
+        "opis": "Felswarte",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7266884682",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.077324,
+          38.342194
+        ]
+      },
+      "properties": {
+        "opis": "Çatalkaya",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7294995710",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.0950967,
+          38.3319743
+        ]
+      },
+      "properties": {
+        "opis": "Akçakaya",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7294995712",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5334388,
+          37.513413
+        ]
+      },
+      "properties": {
+        "opis": "Surlar",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/8464043793",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.8582705,
+          36.6112316
+        ]
+      },
+      "properties": {
+        "opis": "Kapıdağ Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11365986797",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6918766,
+          38.2428661
+        ]
+      },
+      "properties": {
+        "opis": "Bayındır Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/206898939",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1539623,
+          38.4865905
+        ]
+      },
+      "properties": {
+        "opis": "Büyükkale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/778608984",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5262708,
+          37.4968774
+        ]
+      },
+      "properties": {
+        "opis": "Asarburnu Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/884654312",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.2859514,
+          37.7059137
+        ]
+      },
+      "properties": {
+        "opis": "Fındıklı Kale",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1076376138",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.8123427,
+          38.917625
+        ]
+      },
+      "properties": {
+        "opis": "Kız Kulesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1164617779",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5301986,
+          37.5027101
+        ]
+      },
+      "properties": {
+        "opis": "Burç",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1235135357",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.6214179,
+          37.5413072
+        ]
+      },
+      "properties": {
+        "opis": "Bagarcik Тврђава/Upper Settlement",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1330876016",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.88834,
+          38.9195662
+        ]
+      },
+      "properties": {
+        "opis": "Akhisar Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1368675873",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4070813,
+          36.2550209
+        ]
+      },
+      "properties": {
+        "opis": "Melanippe",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6312687088",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.8870997,
+          36.1991092
+        ]
+      },
+      "properties": {
+        "opis": "Римска Тврђава",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.openstreetmap.org/node/6392911387",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0678836,
+          38.5383564
+        ]
+      },
+      "properties": {
+        "opis": "Mesotimelos Antik Kenti",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6977531685",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.184162,
+          36.4105578
+        ]
+      },
+      "properties": {
+        "opis": "Sidyma Acropolis",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9392171236",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4692635,
+          36.2915768
+        ]
+      },
+      "properties": {
+        "opis": "Duvarların ve tapınağın kalıntıları",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10302113610",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.4821488,
+          38.5046509
+        ]
+      },
+      "properties": {
+        "opis": "Aydin Köyü Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/12919003619",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.5601018,
+          36.6654476
+        ]
+      },
+      "properties": {
+        "opis": "Магиц Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/724390899",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.7642351,
+          36.186513
+        ]
+      },
+      "properties": {
+        "opis": "Apollonia Citadel",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1090758386",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.9016517,
+          37.4368483
+        ]
+      },
+      "properties": {
+        "opis": "Şahinkaya Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1098509748",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.8731196,
+          40.3856246
+        ]
+      },
+      "properties": {
+        "opis": "Kyzikos Altıgen Kule",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/11649816899",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.5875916,
+          40.1629593
+        ]
+      },
+      "properties": {
+        "opis": "Dereköy Kalesi",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/13700786595",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.4977293,
+          41.6569494
+        ]
+      },
+      "properties": {
+        "opis": "Arda (Maraş) Tabyası",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/383742910",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5019792,
+          41.703738
+        ]
+      },
+      "properties": {
+        "opis": "Aynalı Tabyası",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/846780662",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.1860813,
+          39.9925958
+        ]
+      },
+      "properties": {
+        "opis": "Orhaniye Tabyası",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1135419612",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6986967,
+          39.3261638
+        ]
+      },
+      "properties": {
+        "opis": "Ayvalık Kalesi",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1449612725",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.0723685,
+          39.8361663
+        ]
+      },
+      "properties": {
+        "opis": "Bozcaada Kalesi",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1536604394",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.0106977,
+          41.1085896
+        ]
+      },
+      "properties": {
+        "opis": "Süvari Birliği Nalbanthanesi",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/3842144057",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.4263268,
+          41.0372311
+        ]
+      },
+      "properties": {
+        "opis": "Karakaya Kalesi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/12308810122",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.8543966,
+          36.9695138
+        ]
+      },
+      "properties": {
+        "opis": "Acropolis",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/321309346",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.2258954,
+          36.8855581
+        ]
+      },
+      "properties": {
+        "opis": "Yeşilbelde kalesi kalıntıları",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11901330957",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    }
+  ]
+}

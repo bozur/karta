@@ -1,0 +1,3239 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6121361,
+          42.1267222
+        ]
+      },
+      "properties": {
+        "opis": "Дриваст",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D1%80%D0%B8%D0%B2%D0%B0%D1%81%D1%82",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4935574,
+          42.046526
+        ]
+      },
+      "properties": {
+        "opis": "Скадар на Бојани",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B7%D0%B0%D1%84%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2655294,
+          40.0314178
+        ]
+      },
+      "properties": {
+        "opis": "Либоховска тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B8%D0%B1%D0%BE%D1%85%D0%BE%D0%B2%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0200227,
+          39.7425093
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja Trekëndore",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Venetian_Triangular_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7906954,
+          40.0621741
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Porto Palermos",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Porto_Palermos",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8545611,
+          41.2548491
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Petrelës",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://en.wikipedia.org/wiki/Petrel%C3%AB_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8225747,
+          41.3265451
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Tiranës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Tiran%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4462144,
+          41.3102999
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Durrësit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Durr%C3%ABs_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7434332,
+          41.2263251
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Dorëzit",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://en.wikipedia.org/wiki/Dor%C3%ABzi_Fortress",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6722968,
+          41.431498
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Prezës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Prez%C3%AB_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0293179,
+          40.1248434
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Kardhiqit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Kardhiq_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1597647,
+          40.1030842
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Shën Triadhës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Sh%C3%ABn_Triadh%C3%ABs_(Gjirokast%C3%ABr)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2071014,
+          40.4964679
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Skraparit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Skrapar_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8793911,
+          41.1641479
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Bodinit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Bodinit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.289138,
+          41.8210065
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Lashkizës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Lashkiz%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8468997,
+          40.6944467
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Xhaxhaj (Mbjeshovë)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Xhaxhaj",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8993601,
+          40.6588675
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Mbolanit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Mbolanit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.9800136,
+          40.6712278
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Ventrokut",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Ventrokut",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9924637,
+          39.7415979
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Ali Pashë Tepelenës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Ali_Pasha_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7497898,
+          41.0448658
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Peqinit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Peqin_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0257478,
+          39.8658576
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Lëkurësit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/L%C3%ABkur%C3%ABsi_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6500596,
+          41.7836958
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Lezhës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Lezh%C3%AB_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5216607,
+          40.4446705
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Kaninës",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://en.wikipedia.org/wiki/Kanin%C3%AB_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5024305,
+          40.3112499
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Gjon Boçarit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Castle_of_Gjon_Bo%C3%A7ari",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0200391,
+          39.7460594
+        ]
+      },
+      "properties": {
+        "opis": "Млетачка Ацрополис Тврђава",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://en.wikipedia.org/wiki/Venetian_Acropolis_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8561118,
+          40.0697938
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Borshit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Borsh_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0212941,
+          40.2991185
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Tepelenës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Tepelena_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5953084,
+          41.5392745
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Ishmit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Ish%C3%ABm_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9439732,
+          40.7003876
+        ]
+      },
+      "properties": {
+        "opis": "Fortifikimi i Goricës",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Gorices",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9455267,
+          40.7084418
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Beratit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Beratit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6532109,
+          42.0696402
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Shurdhahut",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Shurdhah_Island",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6238618,
+          42.0131685
+        ]
+      },
+      "properties": {
+        "opis": "Дањ",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D0%B0%D1%9A",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0908414,
+          39.946797
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Delvinës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Delvin%C3%AB_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0978193,
+          40.1638259
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Paleokastrës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/K%C3%ABshtjella_e_Paleokastr%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.490282,
+          40.4703727
+        ]
+      },
+      "properties": {
+        "opis": "Muret e Aulonës Antike",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hu.wikipedia.org/wiki/Aul%C3%B3n_(Ill%C3%ADria)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0816304,
+          41.1133199
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Elbasanit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Elbasan_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4964875,
+          41.0469253
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Bashtovës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Fortress_of_Bashtov%C3%AB",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.4233105,
+          42.0970647
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Pecës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Peca_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4480623,
+          41.5858501
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Rodonit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Castle_of_Rodon",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4220795,
+          41.37415
+        ]
+      },
+      "properties": {
+        "opis": "Muret e Portës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Muret_e_Port%C3%ABs_(Porto_Romano)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1075665,
+          40.8513022
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Prrenjasit",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Prrenjasit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7316719,
+          40.117779
+        ]
+      },
+      "properties": {
+        "opis": "Kështjella e Himarës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Himar%C3%AB_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7939936,
+          41.5068734
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Krujës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Castle_of_Kruj%C3%AB",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1401089,
+          40.0732053
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Gjirokastrës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Gjirokast%C3%ABr_Fortress",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7161235,
+          40.2287145
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja në Vranisht",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/K%C3%ABshtjella_n%C3%AB_Vranisht",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.177093,
+          40.308471
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Këlcyrës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Kelcyre_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6673431,
+          40.3761217
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja në Kodrën e Hollmit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/5304404281",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3879465,
+          41.96027
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja Hisari në Domaj",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10202047552",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4420075,
+          41.1459436
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Turrës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10620289216",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1111236,
+          40.7047077
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Tomorrit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Tomorrit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9007566,
+          40.2357053
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Nivicës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1220377904",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.109211,
+          40.702668
+        ]
+      },
+      "properties": {
+        "opis": "Прониште",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%BD%D0%B8%D1%88%D1%82%D0%B5",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7769675,
+          41.6131036
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Daulit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10049744810",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6674775,
+          40.6710535
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Margëlliçit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10584491538",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7462128,
+          41.9419485
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Vigut",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/363523326",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6647693,
+          40.3537611
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Bejkovës",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/way/457459228",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.172389,
+          41.05575
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Gurit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Gurit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.065056,
+          41.035472
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja në Llixhat e Elbasanit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_n%C3%AB_Llixhat_e_Elbasanit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.959876,
+          40.641298
+        ]
+      },
+      "properties": {
+        "opis": "Pelioni",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Pelioni",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.375944,
+          40.7725
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Grabovës së Poshtme",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42683510",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.186836,
+          41.006225
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Valëshit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Valeshit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.049611,
+          40.854667
+        ]
+      },
+      "properties": {
+        "opis": "Fortifikim mesjetar (Gramsh)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42683383",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.006361,
+          41.104583
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja në vendin Shkëmbi i Skënderbeut",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_n%C3%AB_vendin_Shk%C3%ABmbi_i_Sk%C3%ABnderbeut_(Sh%C3%ABn_Lliut)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.125556,
+          41.129972
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Menglit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Menglit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.230035852,
+          40.924045933
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Tërvolit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_T%C3%ABrvolit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.66154194,
+          41.254406253
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Ndroqit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Ndroqit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.485277777,
+          40.455
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Sklelës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Skel%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6462,
+          40.9084
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Pogradecit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Pogradecit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.354619,
+          40.489744
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja në majën e Gorës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42752691",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.828691526,
+          42.093919467
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Dalmacës në Koman",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42695460",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.61989,
+          40.2815209
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Gradishtes",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Gradisht%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.648283,
+          41.247314
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Varoshit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42757190",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8101719,
+          40.8199331
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Podgories",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Podgories",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.663811,
+          40.361724
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Gradecit në Bejkovë",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42680716",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2798759,
+          39.9886873
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Melanit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Melanit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.92222222,
+          41.35361111
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Dajtit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Dajtit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.960278,
+          40.015278
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja Mesjetare e Kalasës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Kalas%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8732981,
+          40.7368408
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Zvezdës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Zvezd%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.506439,
+          42.131764
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Gradishta e Bardhocit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42688089",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.635,
+          40.608333333
+        ]
+      },
+      "properties": {
+        "opis": "Gurëzeza",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Gur%C3%ABzeza",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.850047,
+          40.674395
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Kuçit të zi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Ku%C3%A7it_t%C3%AB_Zi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.978333,
+          42.269722
+        ]
+      },
+      "properties": {
+        "opis": "Kështjella e Breglumit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42667544",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0699599,
+          40.5303713
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Vokopolës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Vokopol%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.772708,
+          41.763317
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja Antike e Rubikut",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42691521",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0567292,
+          40.5207343
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Planckes",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Planckes",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.689893,
+          40.519759
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Bellovodës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Bellovod%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.074217,
+          40.196049
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Shtëpezës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Sht%C3%ABpez%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.727581,
+          41.628475
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Sebastës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42688512",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.777347,
+          41.47575
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Zgerdheshit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42687414",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6012,
+          40.199508
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Gradecit në Vrepske",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42680753",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.728611111,
+          41.304444444
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja në fshatin Lalm",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_n%C3%AB_fshatin_Lalm",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.756061,
+          40.527806
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Klosit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42690930",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3025,
+          42.467778
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Lekës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42667432",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.224119,
+          40.648706
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Tomorricës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42752635",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.408547,
+          42.013675
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Bushatit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42688057",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.000087,
+          40.685464
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Gradishtes",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Gradishta_e_Shuecit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.934183,
+          40.319533
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Qytezes",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42754898",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.876483,
+          41.374069
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Tujanit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42757153",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.999827,
+          40.672333
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Trajanit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Trajanit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.470676,
+          41.607019
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Grazhdanit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Grazhdanit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6955486,
+          40.8175801
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Kakaçit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Kaka%C3%A7it",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.338333333,
+          39.845555555
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Selos",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Selos",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.991622,
+          40.636557
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Bilishtit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Bilishtit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.787731098,
+          40.749264897
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Krotit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Krotin%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.331623,
+          39.873147
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Pepelit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Pepelit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.083611,
+          42.326389
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Cernicës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42667393",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.156386,
+          41.962483
+        ]
+      },
+      "properties": {
+        "opis": "Gradishta e Domgjonit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42691477",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.520372,
+          40.949248
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Zemçes",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42693169",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.6902757,
+          40.7223498
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Symizës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Gradishta_e_Symiz%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.006389,
+          39.874722
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja Ne Qytetin e Sarandes",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42753296",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.82344,
+          40.643036
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Dishnicës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Dishnic%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.373628,
+          40.406486
+        ]
+      },
+      "properties": {
+        "opis": "Fortifikim Antik në Qeshibesh",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42699832",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.226889,
+          40.924444
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Tervolit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42683440",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.569919,
+          40.413013
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Gurit të Nines në Luaras",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42680840",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.915417,
+          41.359778
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Dajtit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42757019",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.959512,
+          40.518347
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Menkulasit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Menkulasit",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.071389,
+          42.390556
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja në Fshatin Shoshan",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42667507",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5966834,
+          40.4109591
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Mavrovës (Olympe)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q10671617",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.022611,
+          40.009389
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Skllapuas",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Skllapuas",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.22255,
+          40.08732
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Jermës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Jerm%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.594292,
+          42.017003
+        ]
+      },
+      "properties": {
+        "opis": "Qyteza e Ganjollës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42699290",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.447119,
+          41.845083
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Dodes",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Dod%C3%ABs",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.760894,
+          40.845786
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Bllaces",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42693125",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1216206,
+          42.1152374
+        ]
+      },
+      "properties": {
+        "opis": "Kështjella e Fletit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q42695529",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.2923082,
+          40.068156
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Labovës së Kryqit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sq.wikipedia.org/wiki/Kalaja_e_Labov%C3%ABs_s%C3%AB_Vog%C3%ABl",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4827837,
+          42.2484552
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Marshejt",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3940465261",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5531718,
+          42.2097184
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Ballezës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3940465262",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4961122,
+          42.0154924
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Beltojës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3940465263",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4039066,
+          40.5017076
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Treportit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/5188597284",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.3758757,
+          41.5823611
+        ]
+      },
+      "properties": {
+        "opis": "Kulla Salë e Markes",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9481427893",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0455827,
+          41.3106081
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Shëngjinit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10047757548",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1056853,
+          41.3320108
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Skrepit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10047815799",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0794016,
+          41.4746643
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Petralbës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10047826005",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9881491,
+          40.3000429
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Zharës",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10049715760",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.4129514,
+          40.5013926
+        ]
+      },
+      "properties": {
+        "opis": "Muret e Kalasë së Triportit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10079881847",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1880791,
+          41.6492199
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Skënderbeut (Petralba) në fshatin Gur i Bardhë",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10201998006",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.7791513,
+          41.5279501
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Irmajt",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10202038478",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0348341,
+          40.9475418
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Dragotit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11704864585",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.5770333,
+          42.0619203
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Gajtanit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11708106624",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1050341,
+          39.6987288
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Malathrese",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11725450951",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1224072,
+          39.7279824
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Vagalatit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11725494882",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8085341,
+          40.6367215
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Cfirit",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/node/11796138705",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.7774875,
+          40.6169102
+        ]
+      },
+      "properties": {
+        "opis": "Vendodhja e Kalase se Korces",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/13821765342",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.8085649,
+          40.6218659
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Barcit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13821765343",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8095175,
+          40.7205392
+        ]
+      },
+      "properties": {
+        "opis": "Dimali (Kalaja e Krotinës)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/460101750",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1988602,
+          39.7610281
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Allamanit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/539839576",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1597361,
+          40.2544126
+        ]
+      },
+      "properties": {
+        "opis": "Kalaja e Limarit",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/5251967745",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "qid": "Q20567894",
+    "lat": 41.027833333,
+    "lon": 21.3265,
+    "srLabel": null,
+    "localLabel": "Зандан куле - Битола",
+    "enLabel": "Zandan Tower",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Zandan_Tower",
+    "localWikiUrl": "https://mk.wikipedia.org/wiki/%D0%97%D0%B0%D0%BD%D0%B4%D0%B0%D0%BD_%D0%BA%D1%83%D0%BB%D0%B5_-_%D0%91%D0%B8%D1%82%D0%BE%D0%BB%D0%B0",
+    "inceptionYear": null,
+    "types": [
+      "defensive tower"
+    ]
+  },
+  {
+    "qid": "Q3078416",
+    "lat": 41.0155,
+    "lon": 21.3313,
+    "srLabel": null,
+    "localLabel": "Битолска тврдина",
+    "enLabel": "Bitola Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://mk.wikipedia.org/wiki/%D0%91%D0%B8%D1%82%D0%BE%D0%BB%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q3078451",
+    "lat": 41.8777,
+    "lon": 22.5021,
+    "srLabel": null,
+    "localLabel": "Виничко Кале",
+    "enLabel": "Vinica Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Vini%C4%8Dko_Kale",
+    "localWikiUrl": "https://mk.wikipedia.org/wiki/%D0%92%D0%B8%D0%BD%D0%B8%D1%87%D0%BA%D0%BE_%D0%9A%D0%B0%D0%BB%D0%B5",
+    "inceptionYear": null,
+    "types": [
+      "fort"
+    ]
+  },
+  {
+    "qid": "Q20567156",
+    "lat": 41.701683553,
+    "lon": 21.790029833,
+    "srLabel": null,
+    "localLabel": "Велешка тврдина",
+    "enLabel": "Veles Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://mk.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B5%D1%88%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0",
+    "inceptionYear": null,
+    "types": [
+      "hillfort"
+    ]
+  },
+  {
+    "qid": "Q1262367",
+    "lat": 42,
+    "lon": 21.434444444,
+    "srLabel": "Skopsko kale",
+    "localLabel": "Скопско кале",
+    "enLabel": "Skopje Fortress",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/Skopsko_kale",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Skopje_Fortress",
+    "localWikiUrl": "https://mk.wikipedia.org/wiki/%D0%A1%D0%BA%D0%BE%D0%BF%D1%81%D0%BA%D0%BE_%D0%9A%D0%B0%D0%BB%D0%B5",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q3657715",
+    "lat": 41.408111111,
+    "lon": 22.261555555,
+    "srLabel": "Просек (тврђава)",
+    "localLabel": "Просек",
+    "enLabel": "Prosek",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D0%B5%D0%BA_(%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0)",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Prosek,_North_Macedonia",
+    "localWikiUrl": "https://mk.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D1%81%D0%B5%D0%BA_(%D1%82%D0%B2%D1%80%D0%B4%D0%B8%D0%BD%D0%B0)",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q61121392",
+    "lat": 41.6947,
+    "lon": 21.628,
+    "srLabel": null,
+    "localLabel": "Бањичко Кале (Бањица)",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://mk.wikipedia.org/wiki/%D0%91%D0%B0%D1%9A%D0%B8%D1%87%D0%BA%D0%BE_%D0%9A%D0%B0%D0%BB%D0%B5",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  }
+]

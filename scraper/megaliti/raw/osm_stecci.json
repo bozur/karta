@@ -1,0 +1,3222 @@
+[
+  {
+    "type": "node",
+    "id": 1405238268,
+    "lat": 43.8259298,
+    "lon": 18.3049017,
+    "tags": {
+      "historic": "stećak",
+      "name": "Stećci",
+      "name:sr": "Стећци",
+      "stećak": "necropolis",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1941496445,
+    "lat": 43.5006245,
+    "lon": 18.2434856,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landcover": "trees;grass",
+      "landuse": "cemetery",
+      "name": "Križevac stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima Križevac",
+      "name:sr": "Некропола са стећцима Крижевац",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "site",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2134785990,
+    "lat": 43.8547972,
+    "lon": 18.4030061,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2134785997,
+    "lat": 43.8552088,
+    "lon": 18.4022133,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2134786001,
+    "lat": 43.8552301,
+    "lon": 18.4032769,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2881261717,
+    "lat": 43.5785125,
+    "lon": 18.2370907,
+    "tags": {
+      "description": "stećci",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "stećak:stećak_count": "52",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4810589583,
+    "lat": 43.8551942,
+    "lon": 18.4020011,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4810589584,
+    "lat": 43.8552339,
+    "lon": 18.4022706,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4810589585,
+    "lat": 43.8552411,
+    "lon": 18.4024301,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4810589586,
+    "lat": 43.8553006,
+    "lon": 18.4034441,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4810589587,
+    "lat": 43.855261,
+    "lon": 18.4033811,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4810589588,
+    "lat": 43.8552823,
+    "lon": 18.4033073,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4810589589,
+    "lat": 43.8552648,
+    "lon": 18.4032188,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4810589590,
+    "lat": 43.8552436,
+    "lon": 18.4031182,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4810589591,
+    "lat": 43.8552552,
+    "lon": 18.4030525,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4810589592,
+    "lat": 43.8552136,
+    "lon": 18.4029975,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5354644196,
+    "lat": 43.829297,
+    "lon": 17.0038502,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "name": "Firdusov mezaristan",
+      "name:sr": "Фирдусов мезаристан",
+      "opening_hours": "24/7"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5759975433,
+    "lat": 43.6238997,
+    "lon": 18.850142,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "historic:civilization": "middle-ages",
+      "name": "Nekropola stećaka Kosače",
+      "name:sr": "Некропола стећака Косаче"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6402812094,
+    "lat": 43.3538994,
+    "lon": 18.2813131,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "name": "Nekropola stećaka",
+      "name:sr": "Некропола стећака"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6446835327,
+    "lat": 43.6755775,
+    "lon": 17.0706886,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "heritage": "1",
+      "historic": "archaeological_site",
+      "name": "Nekropola stećaka Naklo",
+      "name:en": "Necropolis Naklo",
+      "name:sr": "Некропола стећака Накло",
+      "opening_hours": "24/7"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6564850086,
+    "lat": 43.3416718,
+    "lon": 18.8573178,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "name": "Stećci",
+      "name:cnr": "Stećci",
+      "name:cnr-Cyrl": "Стећци",
+      "name:cnr-Latn": "Stećci",
+      "name:sr": "Стећци",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6918538857,
+    "lat": 42.9814569,
+    "lon": 17.8553352,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6986483042,
+    "lat": 43.8633231,
+    "lon": 16.9022995,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "heritage": "1",
+      "historic": "archaeological_site",
+      "name": "Nekropola stećaka Grepci",
+      "name:en": "Necropolis Grepci",
+      "name:sr": "Некропола стећака Грепци",
+      "opening_hours": "24/7"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7610485653,
+    "lat": 43.2915174,
+    "lon": 17.7485043,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "name": "Nekropola",
+      "name:sr": "Некропола"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7688179045,
+    "lat": 43.517871,
+    "lon": 18.2822029,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "historic:civilization": "medieval",
+      "name": "Nekropola sa stećcima i nišanima Muzge (Argud)",
+      "name:sr": "Некропола са стећцима и нишанима Музге (Аргуд)",
+      "source": "survey;local knowledge"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7976163985,
+    "lat": 43.9456909,
+    "lon": 19.353273,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "heritage": "1",
+      "historic": "archaeological_site",
+      "int_name": "Nekropola stecaka Donje Mramorje",
+      "name": "Некропола стећака Доње Мраморје",
+      "name:en": "Stecci Necropolis Rastiste, Locality Urosevine",
+      "ref:RS:nkd": "AN168",
+      "ref:whc": "1504-027",
+      "tourism": "attraction",
+      "whc:criteria": "(iii)(vi)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9635618886,
+    "lat": 44.9510262,
+    "lon": 19.8467805,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "description": "Локалитет Хумка код Врцалове воденице, на потесу Старе кудошке ливаде, удаљеном 2 км од Руме, мање је природно узвишење на коме се налази средњовековна некропола са, вероватно, гробљанском црквом. Због изградње ауто-пута кроз Срем 1983. спроведена су зашт",
+      "heritage": "2",
+      "heritage:RS:criteria": "great",
+      "heritage:RS:inscription_date": "1995-12-08",
+      "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Сремска Митровица",
+      "heritage:RS:jurisdiction:ref": "zzsksm",
+      "heritage:RS:name": "Хумка код Варцалове воденице",
+      "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=108946",
+      "historic": "archaeological_site",
+      "historic:civilization": "medieval",
+      "int_name": "Humka kod Varcalove vodenice",
+      "name": "Хумка код Варцалове воденице",
+      "name:en": "Burial mound at the Varcal's mill",
+      "name:sr": "Хумка код Варцалове воденице",
+      "name:sr-Latn": "Humka kod Varcalove vodenice",
+      "protect_class": "22",
+      "ref:RS:nkd": "AN115",
+      "website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=108946",
+      "wikidata": "Q12760975",
+      "wikipedia": "sr:Хумка код Варцалове воденице"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9744997393,
+    "lat": 44.4936408,
+    "lon": 18.6873937,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "historic:civilization": "medieval",
+      "name": "Nekropola stećaka",
+      "name:sr": "Некропола стећака",
+      "tomb": "tombstone"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9825207108,
+    "lat": 45.127545,
+    "lon": 19.2377639,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "description": "Археолошко налазиште - некропола \"Бељњача\" налази се на узвишењу око 2,5-3 метра у односу на околни терен. Пре Другог светског рата део овог терена је коришћен као позајмиште за циглану и том приликом су откривена два саркофага",
+      "heritage": "2",
+      "heritage:RS:inscription_date": "2004-04-24",
+      "heritage:RS:jurisdiction": "Завод за заштиту споменика културе Сремска Митровица",
+      "heritage:RS:jurisdiction:ref": "zzsksm",
+      "heritage:RS:name": "Некропола \"Бељњача\"",
+      "heritage:website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=108601",
+      "historic": "archaeological_site",
+      "historic:civilization": "ancient_roman",
+      "int_name": "Nekropola Beljnjaca",
+      "name": "Некропола Бељњача",
+      "name:sr": "Некропола Бељњача",
+      "name:sr-Latn": "Nekropola Beljnjača",
+      "protect_class": "22",
+      "ref:RS:nkd": "AN139",
+      "website": "https://nasledje.gov.rs/index.cfm/spomenici/pregled_spomenika?spomenik_id=108601",
+      "wikidata": "Q61129041",
+      "wikipedia": "sr:Некропола „Бељњача”"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10880648791,
+    "lat": 44.1224128,
+    "lon": 16.7995232,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "historic:civilization": "middle-ages",
+      "name": "Ploče",
+      "name:sr": "Плоче"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11146177752,
+    "lat": 44.3964436,
+    "lon": 18.661596,
+    "tags": {
+      "access": "permissive",
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "historic:civilization": "medieval",
+      "name": "Nekropola stećaka",
+      "name:sr": "Некропола стећака"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11151711086,
+    "lat": 43.1171445,
+    "lon": 17.8144292,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "historic:civilization": "medieval",
+      "name": "Nekropola Stećak Opličići",
+      "name:sr": "Некропола стећака Опличићи"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11308125111,
+    "lat": 43.8548106,
+    "lon": 18.4031328,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11308125112,
+    "lat": 43.8547916,
+    "lon": 18.4030753,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11308125113,
+    "lat": 43.8547762,
+    "lon": 18.4030364,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11308125114,
+    "lat": 43.854732,
+    "lon": 18.4030676,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11308125115,
+    "lat": 43.8547082,
+    "lon": 18.403123,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11308125116,
+    "lat": 43.8546534,
+    "lon": 18.4030802,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11308125117,
+    "lat": 43.8547768,
+    "lon": 18.4025673,
+    "tags": {
+      "alt_name": "Zgošća's stećak",
+      "heritage": "2",
+      "historic": "stećak",
+      "moved": "yes",
+      "name": "Stećak of Zgošća",
+      "name:sr": "Стећак Згошћа",
+      "stećak:relocated": "yes",
+      "stećak:stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11308125118,
+    "lat": 43.8552099,
+    "lon": 18.4019438,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11308125119,
+    "lat": 43.8552664,
+    "lon": 18.402364,
+    "tags": {
+      "historic": "stećak",
+      "moved": "yes",
+      "stećak": "stećak_count",
+      "stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11308713380,
+    "lat": 43.5710264,
+    "lon": 18.0167167,
+    "tags": {
+      "access": "yes",
+      "historic": "stećak",
+      "name": "Laziar Drljača's memorial stećak",
+      "stećak:replica": "yes",
+      "stećak:stećak_count": "1",
+      "tombstone": "stecak",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11310945710,
+    "lat": 44.0040734,
+    "lon": 18.3450167,
+    "tags": {
+      "historic": "stećak",
+      "inscription": "Va ime otca i sina i svetoga Duha amin. Se leži knez Batić na svojoj zemlji na plemenitoj, milostju božjom i slavnoga gospodina kralja Tvrtka knez bosanski. Na Visokom se pobolih, na Duboku me dan dojde. Si bilig postavi gospoja Vukava s mojimi dobrim i ž",
+      "name": "Stećak Batića Mirkovića",
+      "name:sr": "Стећак Батића Мирковића",
+      "stećak:stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11347176784,
+    "lat": 43.7083525,
+    "lon": 17.9752184,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis:megaliths",
+      "area": "yes",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery",
+      "name": "Vrbljani stećaks necropolis",
+      "name:bs": "Nekropola stecaka Vrbljani",
+      "name:sr": "Некропола стећака Врбљани",
+      "natural": "scree;grass",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "site",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11407370647,
+    "lat": 43.31859,
+    "lon": 18.3657449,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "name": "Nekropola stećaka Kalupi Brnjac",
+      "name:sr": "Некропола стећака Калупи Брњац"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11465683912,
+    "lat": 43.3331434,
+    "lon": 17.7369784,
+    "tags": {
+      "area": "yes",
+      "denomination": "bosnian_church",
+      "historic": "stećak",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Troskoti",
+      "religion": "christian",
+      "source_ref": "https://stecakmap.info/nekropola/troskoti/",
+      "stećak": "necropolis",
+      "stećak:stećak_count": "3",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11504249611,
+    "lat": 43.6703918,
+    "lon": 17.8077199,
+    "tags": {
+      "historic": "stećak",
+      "name": "Kamen stećak",
+      "stećak": "yes",
+      "stećak:format": "gable with pedestal",
+      "stećak:stećak_count": "1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12036234846,
+    "lat": 43.1004879,
+    "lon": 17.6988151,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "historic:civilization": "medieval",
+      "name": "Nekropola stećaka"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12542793941,
+    "lat": 44.6587694,
+    "lon": 18.2853545,
+    "tags": {
+      "access": "permit",
+      "archaeological_site": "necropolis",
+      "description": "Monumental medieval tombstones, that lie scattered across Bosnia and Herzegovina, and the border parts of Croatia, Montenegro and Serbia. An estimated 60,000 are found within the borders of modern Bosnia and Herzegovina and the rest of 10,000 are found in",
+      "historic": "archaeological_site",
+      "historic:civilization": "medieval",
+      "name": "Stecak"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12860938778,
+    "lat": 42.1232761,
+    "lon": 15.5087604,
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "historic:civilization": "bronze-age",
+      "name": "Necropoli di San Nicola"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12909660798,
+    "lat": 43.4922752,
+    "lon": 18.206508,
+    "tags": {
+      "cemetery": "sector",
+      "historic": "stećak",
+      "name": "Stečki"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13483263044,
+    "lat": 43.4726202,
+    "lon": 17.0303722,
+    "tags": {
+      "historic": "tomb",
+      "material": "stone",
+      "name": "Stećak",
+      "period": "medieval",
+      "tomb": "stećak"
+    }
+  },
+  {
+    "type": "way",
+    "id": 207938308,
+    "center": {
+      "lat": 42.955281,
+      "lon": 17.5576125
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "name": "Greblje u Proviću",
+      "wikidata": "Q86079580",
+      "wikipedia": "hr:Greblje (nekropola stećaka)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 218636022,
+    "center": {
+      "lat": 44.0504195,
+      "lon": 17.6752536
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "stećak_necropolis",
+      "name": "Nekropola sa stećcima Maculje",
+      "official_name": "Maculje necropolis with stećak tombstones, the historic site",
+      "stećak": "stećak_necropolis",
+      "wikidata": "Q13085327",
+      "wikimedia_commons": "Category:Maculje necropolis",
+      "wikipedia": "bs:Nekropola Maculje"
+    }
+  },
+  {
+    "type": "way",
+    "id": 233635947,
+    "center": {
+      "lat": 43.8195898,
+      "lon": 18.2759181
+    },
+    "tags": {
+      "area": "yes",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "http://aplikacija.kons.gov.ba/",
+      "historic": "stećak",
+      "historic:civilization": "roman;medieval",
+      "kons:decision_number": "05.1-02-203/04-2",
+      "kons:inscription_date": "September 1, 2004",
+      "name": "Crkvina stećak necropolis and church ruins",
+      "official_name": "Crkvina near the village of Vrutci, the remains of a pre-romanesque church and mediaeval burial ground - the historic site",
+      "ref:kons": "2497",
+      "ruins": "church",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2497",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "80",
+      "wikidata": "Q43955714",
+      "wikimedia_commons": "Category:Vrutci necropolis",
+      "wikipedia": "bs:Crkvina kod Vrutaka (Ilidža)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 296660137,
+    "center": {
+      "lat": 43.6553316,
+      "lon": 18.2361253
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "description": "Stećak necropolis with 47 stećak tombstones and 11 stećak-nišan tombstones; zone of protection include remains of medieval church.",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:ref": "https://www.stecciwh.org/dolovi-in-the-village-of-umoljani-trnovo-fbih/",
+      "heritage:since": "2016;May 13, 2009",
+      "heritage:website": "https://www.stecciwh.org/dolovi-in-the-village-of-umoljani-trnovo-fbih/",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "medieval",
+      "historic:era": "middle-ages",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "02-2-40/2009-28",
+      "kons:inscription_date": "May 13, 2009",
+      "landcover": "grass",
+      "name": "Dolovi cultural landscape with stećak and nišan necropolis in Umoljani",
+      "official_name": "Cultural landscape of the necropolis with stećak tombstones at Dolovi, the nišan tombstones above Dolovi, the remains of the building at Crkvina, an isolated stećak, and the necropolis with six stećak tombstones at the foot of the village of Umoljani",
+      "ref:kons": "3222",
+      "ref:whc": "1504-014",
+      "religion": "christian",
+      "source": "https://whc.unesco.org/en/list/1504/maps/",
+      "source:heritage": "https://www.stecciwh.org/dolovi-in-the-village-of-umoljani-trnovo-fbih/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3222",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "47+11",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q19407124",
+      "wikimedia_commons": "Category:Dolovi (Umoljani) necropolis",
+      "wikipedia": "sh:Nekropola Umoljani"
+    }
+  },
+  {
+    "type": "way",
+    "id": 477449270,
+    "center": {
+      "lat": 43.4207337,
+      "lon": 18.4019912
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:since": "2016;26 October 2010",
+      "heritage:website": "https://www.stecciwh.org/borak-in-the-village-of-burati-rogatica-rs/",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "medieval",
+      "historic:era": "middle-ages",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "03.2-02.3-71/10-30",
+      "kons:inscription_date": "26 October 2010",
+      "landcover": "grass",
+      "name": "Stećak necropolis Čengića Bare",
+      "official_name": "Čengića Bare necropolis with stećak tombstones, the historic site",
+      "ref:kons": "3317",
+      "ref:whc": "1504-019",
+      "religion": "christian",
+      "source": "https://whc.unesco.org/en/list/1504/maps/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3317",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "52",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q31365089",
+      "wikimedia_commons": "Category:Čengića Bare",
+      "wikipedia": "bs:Nekropola Čengića Bara"
+    }
+  },
+  {
+    "type": "way",
+    "id": 477449463,
+    "center": {
+      "lat": 43.5576256,
+      "lon": 18.4381614
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:since": "2016;November 9, 2005",
+      "heritage:website": "https://www.stecciwh.org/gvozno-kalinovik-rs/",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "medieval",
+      "historic:era": "middle-ages",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "05.1-02-228/05-5",
+      "kons:inscription_date": "November 9, 2005",
+      "landcover": "grass",
+      "name": "Gvozno stećak necropolis",
+      "name:sr": "Некропола са стећцима Гвозно",
+      "official_name": "Gvozno necropolis with stećak tombstones, the historic site",
+      "ref:kons": "2727",
+      "ref:whc": "1504-007",
+      "religion": "christian",
+      "source": "https://whc.unesco.org/en/list/1504/maps/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2727",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "87",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q31082615",
+      "wikimedia_commons": "Category:Stećci in Gvozno Polje",
+      "wikipedia": "bs:Nekropola Gvozno"
+    }
+  },
+  {
+    "type": "way",
+    "id": 477450411,
+    "center": {
+      "lat": 43.7075866,
+      "lon": 18.3379012
+    },
+    "tags": {
+      "alt_name": "Kaursko groblje u Prečanima",
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "description": "Stećak necropolis with 184 stećaks and 13 stećak-nišan tombstones (nekropola stećaka sa 13 nišana)",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:since": "July 7, 2004",
+      "heritage:website": "https://stecakmap.info/op_ina_op_tina/trnovo/",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "medieval",
+      "historic:era": "middle-ages",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "05.1-02-111/04-4",
+      "kons:inscription_date": "July 7, 2004",
+      "landcover": "grass",
+      "name": "Kaursko Groblje stećak necropolis in Prečani",
+      "official_name": "Nekropola sa stećcima Kaursko groblje u Prečanima, povijesno područje",
+      "official_name:en": "Necropolis with stećak tombstones in Prečani, the historic site",
+      "ref:kons": "2480",
+      "religion": "christian;muslim",
+      "source": "https://stecakmap.info/nekropola/kaursko-groblje/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2480",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "184+13",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q54831981",
+      "wikimedia_commons": "Category:Kaursko necropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 477450412,
+    "center": {
+      "lat": 43.6997758,
+      "lon": 18.3399917
+    },
+    "tags": {
+      "alt_name:en": "Jelišin Bor necropolis with stećci and stećci-nišani",
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "description": "Stećak necropolis with 47 stećaks, including stećak-nišan tombstones (nekropola 47 stećaka sa nišana)",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "medieval;Ottoman",
+      "historic:era": "middle-ages",
+      "historic:period": "Middle Ages",
+      "landcover": "grass",
+      "name": "Jelašin Bor necropolis with stećci and stećci-nišani",
+      "religion": "christian;muslim",
+      "source": "https://stecakmap.info/nekropola/jelasin-bor/",
+      "source_ref": "https://stecakmap.info/nekropola/jelasin-bor/",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "47",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q136091997"
+    }
+  },
+  {
+    "type": "way",
+    "id": 477457535,
+    "center": {
+      "lat": 43.9565481,
+      "lon": 18.8457594
+    },
+    "tags": {
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "landuse": "cemetery",
+      "location": "Luburića polje",
+      "name": "Stećak necropolis Bare 1",
+      "stećak": "stećak_necropolis",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 477460815,
+    "center": {
+      "lat": 43.0280949,
+      "lon": 17.8745445
+    },
+    "tags": {
+      "access": "yes",
+      "area": "yes",
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "description": "Bosnian medieval stećak necroplis",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "historic": "stećak",
+      "historic:civilization": "medieval_christianity",
+      "historic:period": "medieval",
+      "landcover": "grass",
+      "name": "Nekropola stećaka Boljuni II",
+      "name:bs": "Nekropola stećaka Boljuni II",
+      "name:en": "Stećak necropolis Boljuni II",
+      "name:hr": "Nekropola stećaka Boljuni II",
+      "name:sr": "Некропола стећака Boljuni II",
+      "ref:kons": "599",
+      "religion": "multifaith",
+      "source": "https://www.stecciwh.org/boljuni-stolac-fbih/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/599?return=&search=idgrad:undefined:91|",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": ">2",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary"
+    }
+  },
+  {
+    "type": "way",
+    "id": 477460816,
+    "center": {
+      "lat": 43.0274411,
+      "lon": 17.8748325
+    },
+    "tags": {
+      "access": "yes",
+      "area": "yes",
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "description": "Bosnian medieval stećak necroplis",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "historic": "stećak",
+      "historic:civilization": "medieval_christianity",
+      "historic:period": "medieval",
+      "landcover": "grass",
+      "name": "Nekropola stećaka Boljuni I",
+      "name:bs": "Nekropola stećaka Boljuni I",
+      "name:en": "Stećak necropolis Boljuni I",
+      "name:hr": "Nekropola stećaka Boljuni I",
+      "name:sr": "Некропола стећака Boljuni I",
+      "ref:kons": "599",
+      "religion": "multifaith",
+      "source": "https://www.stecciwh.org/boljuni-stolac-fbih/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/599?return=&search=idgrad:undefined:91|",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": ">2",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary"
+    }
+  },
+  {
+    "type": "way",
+    "id": 481289575,
+    "center": {
+      "lat": 43.6766465,
+      "lon": 17.5857091
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "category": "Category III monument",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:since": "2000 as Category III monument",
+      "heritage:website": "http://aplikacija.kons.gov.ba",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "medieval",
+      "historic:era": "middle-ages",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "05.1-02-231/05-4",
+      "kons:inscription_date": "9 November 2005",
+      "landcover": "grass",
+      "name": "Risovac stećak necropolis",
+      "official_name": "Risovac necropolis with stećak tombstones, the historic site",
+      "ref:kons": "2724",
+      "religion": "christian",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2724",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "41",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q19951184",
+      "wikimedia_commons": "Category:Risovac necropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 486390290,
+    "center": {
+      "lat": 44.2417179,
+      "lon": 17.5811212
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "name": "Turbe stećak necropolis",
+      "stećak": "stećak_necropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 665997556,
+    "center": {
+      "lat": 43.6833909,
+      "lon": 18.7590705
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "description": "U hladu vjekovne šume, na lokalitetu Goršić polje ili Kučarin, u zaseoku Vranci sela Hrančići, udaljenog nekih 15 kilometara zračne linije zapadno od Goražda, smjestila se jedna od najvećih nekropola stećaka. Danas ih ovdje ima 325 iako ih je ranije vjero",
+      "historic": "archaeological_site",
+      "historic:civilization": "middle-ages",
+      "image": "https://www.nekropola.ba/assets/featured_necropolises/gorsic_polje/img1-7d53fd174420a57d3673467796a7863af30c36c03bd1061ba4010fd8d5cacccc.png",
+      "inscription": "† Se leži Njegoš (?) Vidojević, zemlja mu na Obrju. Počrljeno Mastanom (?).",
+      "name": "Nekropola Grošić Polje - Hrančići",
+      "name:en": "Grosic Polje"
+    }
+  },
+  {
+    "type": "way",
+    "id": 697402479,
+    "center": {
+      "lat": 43.4836681,
+      "lon": 17.3003659
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "medieval_christianity",
+      "kons:decision_number": "03-2.3-42/19-5",
+      "kons:inscription_date": "17 April 2019",
+      "name": "Ričina stećak necropolis",
+      "name:bs": "Stećci na Ričini",
+      "name:sr": "Стећци на Ричини",
+      "ref:kons": "7043",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/7043",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "6",
+      "stećak:stećak_necropolis": "yes",
+      "stećak_necropolis": "yes",
+      "wikidata": "Q97254266",
+      "wikimedia_commons": "Category:Ričina necropolis",
+      "wikipedia": "en:Stećak necropolis Ričina (Posušje)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 808663080,
+    "center": {
+      "lat": 43.6622715,
+      "lon": 16.9214351
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "boundary": "protected_area",
+      "historic": "archaeological_site"
+    }
+  },
+  {
+    "type": "way",
+    "id": 817664892,
+    "center": {
+      "lat": 43.2406473,
+      "lon": 17.4685327
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "denomination": "roman_catholic",
+      "historic": "archaeological_site",
+      "landuse": "cemetery",
+      "name": "Staro groblje na Mladima",
+      "religion": "christian"
+    }
+  },
+  {
+    "type": "way",
+    "id": 901995169,
+    "center": {
+      "lat": 43.0920645,
+      "lon": 17.9238139
+    },
+    "tags": {
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:website": "https://whc.unesco.org/en/list/1504/;https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval;modern",
+      "inscription": "A se kami na Vukcu na Pet[r]oviču;A se pisa Bolašin Bogačić;Sije leži dobri Radoje, sin vojevode Stipana, n[a] svoj baštini na Batnogah. Si bilig postavi na me brat moj vojevoda Petar;A se leži Stjepan. A činio ka[mi] Miogost kovač;",
+      "landcover": "grass",
+      "name": "Nekropola Radimlja",
+      "name:bs": "Nekropola Radimlja",
+      "name:en": "Necropolis Radimlja",
+      "name:hr": "Nekropola Radimlja",
+      "name:sr": "Некропола Радимља",
+      "operator": "JU Radimlja Stolac",
+      "religion": "christian",
+      "stećak": "stećak_necropolis",
+      "stećak_necropolis": "yes",
+      "tomb": "tombstone",
+      "tourism": "attraction",
+      "website": "https://www.radimlja.ba/index.php?option=com_content&view=article&id=18:radimlja&catid=25:znamenitosti&Itemid=174"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1058118347,
+    "center": {
+      "lat": 43.8289779,
+      "lon": 17.0037114
+    },
+    "tags": {
+      "access": "yes",
+      "amenity": "grave_yard",
+      "archaeological_site": "necropolis",
+      "heritage": "2",
+      "historic": "archaeological_site",
+      "historic:civilization": "ottoman",
+      "kons:decision_number": "02-02-189/04-3",
+      "kons:inscription_date": "6 July 2004",
+      "name": "Firdusov mezaristan",
+      "name:bs": "Firdusov mezaristan",
+      "name:en": "Firduz cemetery, the burial ground",
+      "name:hr": "Firdusovo groblje",
+      "name:sr": "Фирдусов мезаристан",
+      "opening_hours": "24/7",
+      "ref:kons": "2489",
+      "religion": "muslim",
+      "wikidata": "Q126360461"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1193558082,
+    "center": {
+      "lat": 43.0927442,
+      "lon": 17.9244151
+    },
+    "tags": {
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:website": "https://whc.unesco.org/en/list/1504/;https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "inscription": "A se kami na Vukcu na Pet[r]oviču;A se pisa Bolašin Bogačić;Sije leži dobri Radoje, sin vojevode Stipana, n[a] svoj baštini na Batnogah. Si bilig postavi na me brat moj vojevoda Petar;A se leži Stjepan. A činio ka[mi] Miogost kovač;",
+      "landcover": "grass",
+      "name": "Nekropola Radimlja",
+      "name:bs": "Nekropola Radimlja",
+      "name:en": "Necropolis Radimlja",
+      "name:hr": "Nekropola Radimlja",
+      "name:sr": "Некропола Радимља",
+      "operator": "JU Radimlja Stolac",
+      "religion": "christian",
+      "stećak": "stećak_necropolis",
+      "stećak_necropolis": "yes",
+      "tomb": "tombstone",
+      "tourism": "attraction",
+      "website": "https://www.radimlja.ba/index.php?option=com_content&view=article&id=18:radimlja&catid=25:znamenitosti&Itemid=174"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1196911535,
+    "center": {
+      "lat": 44.3350311,
+      "lon": 17.2749258
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "kons.gov.ba",
+      "historic": "tomb",
+      "historic:civilization": "medieval",
+      "kons:inscription_date": "6 July 2004",
+      "material": "brick;marble",
+      "name": "Kraljev grob",
+      "name:en": "Kings Tomb",
+      "name:sh": "Kraljev grob",
+      "name:sr": "Краљев гроб",
+      "official_name": "The historic monument known as the King’s Tomb in Zastinje near Jajce",
+      "operator": "JU Agency Jajce",
+      "operator:type": "public/government",
+      "operator:wikidata": "Q121294768",
+      "ref:kons": "2475",
+      "source": "http://old.kons.gov.ba/main.php?id_struct=50&lang=4&action=view&id=2475;https://www.opcina-jajce.ba/aktuelnosti/vijestinove/3418-u-jajcu-svecano-otvoren-kraljev-grob-nacionalni-spomenik-bosne-i-hercegovine.html",
+      "source_ref": "https://www.opcina-jajce.ba/aktuelnosti/vijestinove/3418-u-jajcu-svecano-otvoren-kraljev-grob-nacionalni-spomenik-bosne-i-hercegovine.html;https://www.agencija-jajce.ba/wp-content/uploads/2023/06/347413264_947047726539351_9156952055526294357_n.jpg",
+      "surface": "paving_stones",
+      "tomb": "tombstone",
+      "usage": "tourism",
+      "wikidata": "Q43947954"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1215838902,
+    "center": {
+      "lat": 43.8352378,
+      "lon": 18.1102017
+    },
+    "tags": {
+      "cemetery": "grave",
+      "historic": "stećak",
+      "inscription": "In Bosnian Cyrillic: „чѣє ӡɖʌʍєɴнѣє кɴєӡɖ ϸɖΔоѣɖ Вєʌнкогɖ кɴєӡɖ босɖɴског ɖ посmɖВнѣєгɖ чнɴ ɴѣєгоВ кɴєӡ ϸɖΔнω ӡ божнѣоʍ поʍоvɣ н с□онѣχ Вѣєϸɴнχ ɖ с нɴоʍ ɴнѣєΔɴоʍ поʍоvɣ ɴєго сɖʍ оɴ“",
+      "name": "Radoje Radosalić's stećak",
+      "name:bs": "stećak Radoja Radosalića"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1217228101,
+    "center": {
+      "lat": 43.5081893,
+      "lon": 17.2125452
+    },
+    "tags": {
+      "denomination": "bosnian_church",
+      "historic": "stećak",
+      "landuse": "cemetery",
+      "name": "Kadim stećak necropolis",
+      "religion": "christian",
+      "source": "https://stecakmap.info/nekropola/kadim/",
+      "stećak": "necropolis",
+      "stećak:stećak_count": "3",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1217229184,
+    "center": {
+      "lat": 43.8118234,
+      "lon": 18.3812863
+    },
+    "tags": {
+      "historic": "stećak",
+      "name": "Pavle Radinovoć's stećak",
+      "name:bs": "stećak kneza Pavla Radinovića",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1217232486,
+    "center": {
+      "lat": 43.7524302,
+      "lon": 18.7846578
+    },
+    "tags": {
+      "area": "yes",
+      "description": "Nekropola srednjovjekovnih bosanskih stećaka",
+      "historic": "stećak",
+      "name": "Nekropola stećaka",
+      "stećak": "stećak_necropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1217839596,
+    "center": {
+      "lat": 43.1241492,
+      "lon": 17.5897647
+    },
+    "tags": {
+      "historic": "stećak",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Bijača",
+      "name:bs": "Nekropola Bijača",
+      "stećak": "stećak_necropolis",
+      "stećak_count": "10",
+      "wikidata": "Q19407127",
+      "wikimedia_commons": "Category:Bijača necropolis",
+      "wikipedia": "bs:Nekropola Bijača"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1217842476,
+    "center": {
+      "lat": 44.2385466,
+      "lon": 17.5720381
+    },
+    "tags": {
+      "historic": "stećak",
+      "name": "Stećak marking enterance to Batalo's Tomb",
+      "name:bs": "stećak na Batalovoj grobnici",
+      "tomb": "tombstone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1217869583,
+    "center": {
+      "lat": 43.3891145,
+      "lon": 17.4844718
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "stećak",
+      "name": "Kočerin stećak necropolis",
+      "stećak": "stećak_necropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1217910253,
+    "center": {
+      "lat": 44.2416762,
+      "lon": 17.5807965
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "name": "Turbe stećak necropolis",
+      "stećak": "stećak_necropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1218009104,
+    "center": {
+      "lat": 44.2677349,
+      "lon": 17.5034389
+    },
+    "tags": {
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Bare",
+      "stećak": "stećak_necropolis",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1219115811,
+    "center": {
+      "lat": 43.9578852,
+      "lon": 18.8430153
+    },
+    "tags": {
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "landuse": "cemetery",
+      "location": "Luburića polje",
+      "name": "Stećak necropolis Bare 2",
+      "stećak": "stećak_necropolis",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1219116842,
+    "center": {
+      "lat": 43.9110178,
+      "lon": 19.1128117
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "landuse": "cemetery",
+      "location": "Sjeversko",
+      "name": "Stećak necropolis Podilijak",
+      "stećak": "stećak_necropolis",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1219117656,
+    "center": {
+      "lat": 43.7421236,
+      "lon": 19.0172325
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "landuse": "cemetery",
+      "location": "Borač",
+      "name": "Stećak necropolis Borač",
+      "stećak": "stećak_necropolis",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1219118599,
+    "center": {
+      "lat": 43.4959804,
+      "lon": 18.7706548
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "landuse": "cemetery",
+      "location": "Zubovići",
+      "name": "Stećak necropolis Zubovići",
+      "stećak": "stećak_necropolis",
+      "stećak_count": "2",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1219119658,
+    "center": {
+      "lat": 43.797875,
+      "lon": 18.6313726
+    },
+    "tags": {
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "landuse": "cemetery",
+      "location": "Stambolčić",
+      "name": "Stećak necropolis Piskavac 1",
+      "stećak": "stećak_necropolis",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1219120590,
+    "center": {
+      "lat": 43.7973176,
+      "lon": 18.6330261
+    },
+    "tags": {
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "landuse": "cemetery",
+      "location": "Stambolčić",
+      "name": "Stećak necropolis Piskavac 2",
+      "stećak": "stećak_necropolis",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1219120934,
+    "center": {
+      "lat": 43.8181245,
+      "lon": 18.7604839
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "landuse": "cemetery",
+      "location": "Buđ",
+      "name": "Stećak necropolis Mramorje",
+      "stećak": "stećak_necropolis",
+      "stećak_count": "127",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1220301804,
+    "center": {
+      "lat": 43.8114947,
+      "lon": 18.3809451
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "historic": "archaeological_site",
+      "historic:civilization": "medieval",
+      "name": "Nekropola Pavlovac"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1220573222,
+    "center": {
+      "lat": 44.0041787,
+      "lon": 18.3451057
+    },
+    "tags": {
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/1843",
+      "heritage:website": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/1843",
+      "historic": "stećak",
+      "kons:decision_number": "06-6-14/03-3",
+      "kons:inscription_date": "3 October 2003",
+      "name": "Kopošići stećak necropolis",
+      "name:bs": "Nekropola stećaka u Kopošićima",
+      "official_name": "Necropolis with stećak tombstones in Kopošići, the historic site",
+      "ref:kons": "1843",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/1843",
+      "source:heritage": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/1843",
+      "source_ref": "https://stecakmap.info/nekropola/koposici/",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "14",
+      "stećak:stećak_necropolis": "yes",
+      "stećak_count": "14",
+      "wikidata": "Q136087237",
+      "wikimedia_commons": "Category:Kopošići necropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1221880434,
+    "center": {
+      "lat": 44.0301313,
+      "lon": 17.1811887
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages",
+      "name": "Rastičevska Mašeta stećak necropolis",
+      "stećak": "stećak_necropolis",
+      "stećak_count": "240"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1221880576,
+    "center": {
+      "lat": 44.0301313,
+      "lon": 17.1811887
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages",
+      "name": "Rastičevska Mašeta stećak necropolis",
+      "source": "https://books.google.ba/books?id=8gcuAAAAMAAJ&dq=inauthor:%22%C5%A0efik+Be%C5%A1lagi%C4%87%22&hl=en&newbks=1&newbks_redir=0&sa=X&redir_esc=y",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "240",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1222067331,
+    "center": {
+      "lat": 43.8555125,
+      "lon": 18.4063286
+    },
+    "tags": {
+      "access": "yes",
+      "area": "yes",
+      "historic": "stećak",
+      "name": "Stećak of Zgošća replica",
+      "name:hr": "Replika zgošćanskog stećka",
+      "stećak:replica": "yes",
+      "stećak:stećak_count": "1",
+      "tombstone": "stecak",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1222316496,
+    "center": {
+      "lat": 43.8379081,
+      "lon": 18.8845873
+    },
+    "tags": {
+      "alt_name": "Stećak necropolis of Borak",
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:since": "2016;26 October 2010",
+      "heritage:website": "https://www.stecciwh.org/ravanjska-vrata-kupres-fbih/",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "05.1-02.3-71/10-37",
+      "kons:inscription_date": "October 26, 2010",
+      "landcover": "trees",
+      "name": "Prehistoric hill fort and Ravanjska Vrata necropolis",
+      "official_name": "Prehistoric hill fort and Ravanjska Vrata necropolis with stećak tombstones (the lower and upper necropolises), Municipality Kupres, the historic site",
+      "ref:kons": "3324",
+      "ref:whc": "1504-020",
+      "religion": "christian",
+      "source": "https://whc.unesco.org/en/list/1504/maps/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3324",
+      "stećak": "yes",
+      "stećak:stećak_count": "68",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q19407129",
+      "wikimedia_commons": "Category:Borak necropolis",
+      "wikipedia": "bs:Nekropola Borak"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1222845923,
+    "center": {
+      "lat": 43.4966954,
+      "lon": 18.1220148
+    },
+    "tags": {
+      "alt_name": "Stećak necropolis in Biskup",
+      "boundary": "protected_area",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:since": "2016;November 5, 2008",
+      "heritage:website": "https://whc.unesco.org/en/list/1502/;https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "05.1-02-1023/03-1",
+      "kons:inscription_date": "May 7, 2004",
+      "landcover": "trees;grass",
+      "name": "Grčka Glavica stećaks necropolis",
+      "official_name": "Grčka Glavica – necropolis with stećak tombstones and the ruins of a church in the village of Biskup, the historic area",
+      "ref:kons": "2415",
+      "ref:whc": "1504",
+      "religion": "multifaith",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2415?return=&search=imeSpomenika:undefined:Gr%C4%8Dka%20glavica|",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/uploads/spomenici/1092989667.jpg",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "172",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "website": "https://www.stecciwh.org/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1223200555,
+    "center": {
+      "lat": 43.489746,
+      "lon": 18.2640759
+    },
+    "tags": {
+      "access": "yes",
+      "alt_name": "Stećak necropolis in Ocrkavlje",
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landcover": "trees;grass",
+      "landuse": "cemetery",
+      "name": "Veletin stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima Veletin (Ocrkavlje)",
+      "official_name": "Veletin – necropolis with stećak tombstones and the ruins of Veletin fortress Ocrkavlje, the historic area",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1223208628,
+    "center": {
+      "lat": 43.5490908,
+      "lon": 18.1555367
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery",
+      "name": "Bare-Krstac stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima Bare-Krstac",
+      "natural": "scree;grass",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1223208629,
+    "center": {
+      "lat": 43.5491117,
+      "lon": 18.155711
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery",
+      "name": "Bare-Krstac stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima Bare-Krstac",
+      "natural": "scree;grass",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1223215118,
+    "center": {
+      "lat": 43.5121065,
+      "lon": 18.2570839
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery",
+      "name": "Bare-Sopot stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima Bare (Sopot)",
+      "natural": "scree;grass",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2415",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1223215751,
+    "center": {
+      "lat": 43.522379,
+      "lon": 18.288945
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery",
+      "name": "Kunja-Argud stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima Kunja-Argud",
+      "natural": "scree;grass",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2415",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1223215979,
+    "center": {
+      "lat": 43.5137156,
+      "lon": 18.2633505
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery",
+      "name": "Visoča-Vojle stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima Visoča-Vojle",
+      "natural": "scree;grass",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2415",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1223218437,
+    "center": {
+      "lat": 43.4920046,
+      "lon": 18.2067565
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis:megaliths",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery",
+      "name": "Branjovčići-Zabrđani stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima Branjovčići-Zabrđani",
+      "natural": "scree;grass",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2415",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1223218940,
+    "center": {
+      "lat": 43.5030387,
+      "lon": 18.1881683
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis:megaliths",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery",
+      "name": "Tinje stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima Tinje",
+      "natural": "scree;grass",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2415",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1223228874,
+    "center": {
+      "lat": 43.6537907,
+      "lon": 17.9604153
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis:megaliths",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery;park",
+      "name": "Varda stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima na Vardi",
+      "natural": "trees;grass",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2415",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "5",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1223233694,
+    "center": {
+      "lat": 43.7474943,
+      "lon": 17.9458352
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis:megaliths",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery",
+      "name": "Dub stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima Dub",
+      "natural": "scree;grass",
+      "official_name": "Necropolis with stećci, in the locality Dub, Bulatovići village, historical area",
+      "official_name:bs": "Nekropola sa stećcima, na lokalitetu Dub, selo Bulatovići, historijsko područje",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2415",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1223306484,
+    "center": {
+      "lat": 43.762357,
+      "lon": 17.9251405
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis:megaliths",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery",
+      "name": "Nekropola stećaka Grebine",
+      "name:en": "Grebine stećak necropolis",
+      "natural": "scree;grass",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1230213166,
+    "center": {
+      "lat": 43.5766246,
+      "lon": 18.2386764
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "description": "Broj stećaka - 52 (24 ploče, 22 sanduka, 2 sljemenjaka i 4 krstače) Number of stećaks - 52 (24 slabs, 22 chests, 2 gables and 4 crosses)",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "inscription": "1) A SE LEŽI NA POKON I RABRENЬ VUKIĆЬ DOLINOVIĆЬ2) † VA IME OCA I SINA, SVETOGA DUHA A SE LEŽI VUKOSAVЬ LUPČIĆЬ (LUPOVČIĆЬ) †",
+      "kons:decision_number": "05.2-2.3-59/14-4",
+      "kons:inscription_date": "February 3, 2014",
+      "name": "Kulturni pejzaž Dolovi - Poljice",
+      "name:bs": "Kulturni pejzaž Dolovi - Poljice",
+      "name:en": "Dolovi-Poljice, cultural landscape (with stećaks)",
+      "name:sr": "Културни пејзаж Долови - Пољице",
+      "official_name": "Dolovi-Poljice, cultural landscape",
+      "protect_class": "22",
+      "protected": "yes",
+      "protection_status": "state",
+      "ref:kons": "3818",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3818?return=&search=idgrad:undefined:53|",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/uploads/zone/Konjic,%20Visocca,%20Dolovi,%20Police,%20zona%20zastite.jpg",
+      "stećak": "yes",
+      "stećak:stećak_count": "52",
+      "stećak:stećak_necropolis": "yes",
+      "wikidata": "Q54958692",
+      "wikimedia_commons": "Category:Poljice necropolis",
+      "wikipedia": "bs:Nekropole stećaka Poljice"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1230721672,
+    "center": {
+      "lat": 43.5802483,
+      "lon": 18.2114936
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "description": "Broj stećaka - 49 (33 ploče, 10 sanduka i 6 sljemenjaka)\nNumber of stećaks - 49 (33 slabs, 102 chests, 6 gables)",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "kons:decision_number": "02-02-64/08-3",
+      "kons:inscription_date": "May 28, 2008",
+      "name": "Necropolis with stećak tombstones at Poljice, Veliko Jezero, the historic site",
+      "name:bs": "Nekropola sa stećcima Veliko Jezero - Poljice",
+      "name:sr": "Некропола са стећцима Велико Језеро",
+      "official_name": "Necropolis with stećak tombstones at Poljice, Veliko Jezero, the historic site",
+      "protect_class": "22",
+      "protected": "yes",
+      "protection_status": "state",
+      "ref:kons": "3029",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3029?return=&search=idgrad:undefined:53|",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/uploads/zone/Konjic,%20Visocca,%20Dolovi,%20Police,%20zona%20zastite.jpg",
+      "stećak": "yes",
+      "stećak:stećak_count": "49",
+      "stećak:stećak_necropolis": "yes",
+      "wikidata": "Q43953629",
+      "wikipedia": "bs:Nekropole stećaka Poljice"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1234886112,
+    "center": {
+      "lat": 43.1146364,
+      "lon": 17.4444398
+    },
+    "tags": {
+      "area": "yes",
+      "heritage": "2",
+      "heritage:operator": "uzkb",
+      "historic": "stećak",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Grebina",
+      "name:hr": "Nekropola stećaka Grebine",
+      "ref:hr:uzkb": "N-",
+      "stećak": "yes",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1234890875,
+    "center": {
+      "lat": 43.5168725,
+      "lon": 17.3673901
+    },
+    "tags": {
+      "denomination": "bosnian_church",
+      "historic": "stećak",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Tribistovo III",
+      "religion": "christian",
+      "source_ref": "https://stecakmap.info/nekropola/tribistovo-iii/",
+      "stećak": "necropolis",
+      "stećak:stećak_count": ">30",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1234890876,
+    "center": {
+      "lat": 43.512035,
+      "lon": 17.3737036
+    },
+    "tags": {
+      "denomination": "bosnian_church",
+      "historic": "stećak",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Tribistovo I",
+      "religion": "christian",
+      "source_ref": "https://stecakmap.info/nekropola/tribistovo-i/",
+      "stećak": "necropolis",
+      "stećak:stećak_count": "5",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1234991665,
+    "center": {
+      "lat": 43.539397,
+      "lon": 17.4037033
+    },
+    "tags": {
+      "area": "yes",
+      "denomination": "bosnian_church",
+      "historic": "stećak",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Podi",
+      "religion": "christian",
+      "source_ref": "https://stecakmap.info/nekropola/podi/",
+      "stećak": "necropolis",
+      "stećak:stećak_count": ">200",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1234997681,
+    "center": {
+      "lat": 43.5260974,
+      "lon": 17.4328458
+    },
+    "tags": {
+      "area": "yes",
+      "denomination": "bosnian_church",
+      "historic": "stećak",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Dupovci",
+      "religion": "christian",
+      "source_ref": "https://stecakmap.info/nekropola/podi/",
+      "stećak": "necropolis",
+      "stećak:stećak_count": ">40",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1235063460,
+    "center": {
+      "lat": 43.5359398,
+      "lon": 17.4426471
+    },
+    "tags": {
+      "denomination": "bosnian_church",
+      "historic": "stećak",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Grudine",
+      "religion": "christian",
+      "source_ref": "https://stecakmap.info/nekropola/grudine/",
+      "stećak": "necropolis",
+      "stećak:stećak_count": ">30",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1235086950,
+    "center": {
+      "lat": 43.4632889,
+      "lon": 17.3642782
+    },
+    "tags": {
+      "area": "yes",
+      "denomination": "bosnian_church",
+      "historic": "stećak",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Brigovi",
+      "religion": "christian",
+      "source_ref": "https://stecakmap.info/nekropola/brigovi/#",
+      "stećak": "necropolis",
+      "stećak:stećak_count": "18",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1235111908,
+    "center": {
+      "lat": 43.5369076,
+      "lon": 17.2149928
+    },
+    "tags": {
+      "area": "yes",
+      "denomination": "bosnian_church",
+      "historic": "stećak",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Slavić",
+      "religion": "christian",
+      "source_ref": "https://stecakmap.info/nekropola/slavic/",
+      "stećak": "necropolis",
+      "stećak:stećak_count": "12",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1235111909,
+    "center": {
+      "lat": 43.3690272,
+      "lon": 17.7084403
+    },
+    "tags": {
+      "area": "yes",
+      "boundary": "protected_area",
+      "denomination": "bosnian_church",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:since": "2016;6 November 2002",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "kons:decision_number": "06-2.3-81/20-4",
+      "kons:inscription_date": "August 4, 2020",
+      "landuse": "cemetery",
+      "name": "Stećak necropolis Gornji Polog",
+      "official_name": "Necropolis with stećci in Polog",
+      "ref:kons": "7062",
+      "religion": "christian",
+      "source:geometry": "http://aplikacija.kons.gov.ba/kons/public/uploads/zone/polog.jpg",
+      "source:ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/7062?return=&search=idgrad:undefined:65|",
+      "source_ref": "https://stecakmap.info/nekropola/gornji-polog/",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "75",
+      "stećak:stećak_necropolis": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1370360049,
+    "center": {
+      "lat": 43.8635488,
+      "lon": 17.3127219
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:since": "2016;26 October 2010",
+      "heritage:website": "https://www.stecciwh.org/borak-in-the-village-of-burati-rogatica-rs/",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "medieval",
+      "historic:era": "middle-ages",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "03.2-02.3-71/10-30",
+      "kons:inscription_date": "26 October 2010",
+      "landcover": "grass",
+      "name": "Stećak necropolis Ravanjska Vrata",
+      "name:en": "Stecci Necropolis Ravanjska Vrata",
+      "official_name": "Ravanjska Vrata necropolis with stećak tombstones, the historic site",
+      "ref:kons": "3317",
+      "ref:whc": "1504-020",
+      "religion": "christian",
+      "source": "https://whc.unesco.org/en/list/1504/maps/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3317",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "68",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q19407156",
+      "wikimedia_commons": "Category:Ravanjska Vrata",
+      "wikipedia": "bs:Nekropola Ravanjska Vrata"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1388319249,
+    "center": {
+      "lat": 43.6930744,
+      "lon": 18.5355227
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "description": "Stecci",
+      "historic": "archaeological_site"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1424513927,
+    "center": {
+      "lat": 43.3136849,
+      "lon": 18.1958683
+    },
+    "tags": {
+      "access": "yes",
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:since": "2016;6 November 2002",
+      "heritage:website": "https://whc.unesco.org/en/list/1504/;https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "medieval_christianity",
+      "historic:period": "medieval",
+      "kons:decision_number": "05.2-2-21/04-6",
+      "kons:inscription_date": "March 2, 2004",
+      "landcover": "grass",
+      "name": "Nekropola stećaka Kalufi",
+      "name:bs": "Nekropola stećaka Kalufi",
+      "name:en": "Stećak necropolis Kalufi",
+      "name:hr": "Nekropola stećaka Kalufi",
+      "name:sr": "Некропола стећака Калуфи",
+      "ref:kons": "2408",
+      "ref:whc": "1504",
+      "religion": "multifaith",
+      "source": "https://whc.unesco.org/en/list/1504/documents/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/uploads/zone/Radimlja_zona%20zastite_katastarska%20podloga.png;https://stecakmap.info/nekropola/radimlja/",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "462",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "website": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2408",
+      "wikidata": "Q19407134",
+      "wikimedia_commons": "Category:Kalufi necropolis",
+      "wikipedia": "bs:Nekropola Kalufi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1424918582,
+    "center": {
+      "lat": 42.941634,
+      "lon": 17.8450887
+    },
+    "tags": {
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "heritage": "2",
+      "heritage:operator": "whc;kons",
+      "heritage:since": "September 5, 2006",
+      "heritage:website": "https://whc.unesco.org/en/list/1504/;https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "historic:period": "middle-ages",
+      "kons:decision_number": "05.2-2-135/06-2",
+      "kons:inscription_date": "September 5, 2006",
+      "landcover": "shrub",
+      "location": "Neum",
+      "name": "Necropolis Međugorije Glumina",
+      "name:bs": "Nekropola sa stećcima na lokalitetu Međugorje u Glumini, arheološko područje",
+      "name:en": "Necropolis with stećak tombstones in Međugorje in Glumina, the archaeological site",
+      "name:hr": "Nekropola sa stećcima na lokalitetu Međugorje u Glumini, arheološko područje",
+      "ref:kons": "2853",
+      "ref:whc": "1504",
+      "religion": "christian",
+      "source": "https://stecakmap.info/nekropola/glumina/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2853",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "62",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "website": "https://www.nekropola.ba/en",
+      "wikidata": "Q135972639",
+      "wikimedia_commons": "Category:Međugorje necropolis near Glumina (Neum)",
+      "wikipedia": "hr:Stećak necropolis Radimlja"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1424976547,
+    "center": {
+      "lat": 42.9520795,
+      "lon": 17.8157448
+    },
+    "tags": {
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "heritage": "2",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "historic:period": "middle-ages",
+      "landcover": "shrub",
+      "location": "Neum",
+      "name": "Nekropola Karasivice, Drijenjak",
+      "name:en": "Necropolis Karasivice, Drijenjak",
+      "religion": "christian",
+      "source": "https://stecakmap.info/nekropola/glumina/",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": ">2",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q135974386"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1424977144,
+    "center": {
+      "lat": 42.9519849,
+      "lon": 17.8188232
+    },
+    "tags": {
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "heritage": "2",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "historic:period": "middle-ages",
+      "landcover": "shrub",
+      "location": "Neum",
+      "name": "Nekropola Crkvina",
+      "name:en": "Necropolis Crkvina",
+      "religion": "christian",
+      "source": "https://stecakmap.info/nekropola/glumina/",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": ">2",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1425091993,
+    "center": {
+      "lat": 43.3549992,
+      "lon": 18.2711778
+    },
+    "tags": {
+      "access": "yes",
+      "area": "yes",
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "description": "Bosnian Medieval Tombstones Necroplis",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "historic": "stećak",
+      "historic:civilization": "medieval_christianity",
+      "historic:period": "medieval",
+      "landcover": "grass",
+      "name": "Nekropola stećaka Morine",
+      "name:bs": "Nekropola stećaka Morine",
+      "name:en": "Stećak necropolis Morine",
+      "name:hr": "Nekropola stećaka Morine",
+      "name:sr": "Некропола стећака Морине",
+      "ref:kons": "3599",
+      "religion": "multifaith",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/listapeticija/show/3599",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": ">2",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q135976913",
+      "wikimedia_commons": "Category:Morine necropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1425091994,
+    "center": {
+      "lat": 43.3548862,
+      "lon": 18.2715966
+    },
+    "tags": {
+      "access": "yes",
+      "area": "yes",
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "description": "Bosnian Medieval Tombstones Necroplis",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "historic": "stećak",
+      "historic:civilization": "medieval_christianity",
+      "historic:period": "medieval",
+      "landcover": "grass",
+      "name": "Nekropola stećaka Morine",
+      "name:bs": "Nekropola stećaka Morine",
+      "name:en": "Stećak necropolis Morine",
+      "name:hr": "Nekropola stećaka Morine",
+      "name:sr": "Некропола стећака Морине",
+      "ref:kons": "3599",
+      "religion": "multifaith",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/listapeticija/show/3599",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": ">2",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q135976913",
+      "wikimedia_commons": "Category:Morine necropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1426790935,
+    "center": {
+      "lat": 43.6736713,
+      "lon": 17.5592447
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:since": "2000 as Category III monument",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "medieval",
+      "historic:era": "middle-ages",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "05.1-02-245/05-3",
+      "kons:inscription_date": "November 9, 2005",
+      "landcover": "grass",
+      "name": "Stećak necropolis Ponor",
+      "official_name": "Ponor necropolis with stećak tombstones, the historic site",
+      "ref:kons": "2725",
+      "religion": "christian",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2725",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "21",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q136087221"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1427036651,
+    "center": {
+      "lat": 43.6688846,
+      "lon": 18.3432522
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "boundary": "protected_area",
+      "description": "Stećak necropolis with 117 stećak tombstones (3 krstovi, 12 sljemenjaci, 102 sanduci)",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3330",
+      "heritage:since": "March 11, 2011",
+      "heritage:website": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3330",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "medieval",
+      "historic:era": "middle-ages",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "05.2-2.3-77/11-3",
+      "kons:inscription_date": "March 11, 2011",
+      "landcover": "grass",
+      "name": "Stećak necropolis Kapova selišta (Borija) in Ledići",
+      "official_name": "Nekropola sa stećcima na lokalitetu Kapova selišta (Borija) u Ledićima, historijsko područje",
+      "official_name:en": "Necropolis with stećak tombstones at Kapova selišta (Borija) in Ledići, the historic site",
+      "ref:kons": "3330",
+      "religion": "christian;muslim",
+      "source": "https://stecakproject.wordpress.com/",
+      "source:heritage": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3330",
+      "source_ref": "https://web.archive.org/web/20210411184615/https://trnovo.org/spomenici/",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "117",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q136095288"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1427037400,
+    "center": {
+      "lat": 43.6688846,
+      "lon": 18.3432522
+    },
+    "tags": {
+      "alt_name": "Kaursko groblje u Prečanima",
+      "archaeological_site": "necropolis",
+      "boundary": "protected_area",
+      "description": "Stećak necropolis with 184 stećaks and 13 stećak-nišan tombstones (nekropola stećaka sa 13 nišana)",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:since": "July 7, 2004",
+      "heritage:website": "https://www.stecciwh.org/gvozno-kalinovik-rs/",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "medieval",
+      "historic:era": "middle-ages",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "05.1-02-111/04-4",
+      "kons:inscription_date": "July 7, 2004",
+      "landcover": "grass",
+      "name": "Kaursko Groblje stećak necropolis in Prečani",
+      "official_name": "Nekropola sa stećcima na lokalitetu Kapova selišta (Borija) u Ledićima, historijsko područje",
+      "official_name:en": "Necropolis with stećak tombstones at Kapova selišta (Borija) in Ledići, the historic site",
+      "ref:kons": "2480",
+      "religion": "christian;muslim",
+      "source": "https://stecakmap.info/nekropola/kaursko-groblje/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2480",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "184+13",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q54831981",
+      "wikimedia_commons": "Category:Kaursko necropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1427045283,
+    "center": {
+      "lat": 43.6773094,
+      "lon": 18.345543
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "description": "Stećak necropolis with 73 stećak tombstones",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3331",
+      "heritage:since": "March 11, 2011",
+      "heritage:website": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3331",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "medieval",
+      "historic:era": "middle-ages",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "05.2-2.3-77/11-4",
+      "kons:inscription_date": "March 11, 2011",
+      "landcover": "grass",
+      "name": "Stećak necropolis Zlatarić in Ledići",
+      "official_name": "Nekropola sa stećcima na lokalitetu Zlatarić u Ledićima, historijsko područje",
+      "official_name:en": "Necropolis with stećak tombstones at Zlatarić in Ledići, the historic site",
+      "ref:kons": "3331",
+      "religion": "christian",
+      "source": "https://stecakproject.wordpress.com/",
+      "source:heritage": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/3331",
+      "source_ref": "https://web.archive.org/web/20210411184615/https://trnovo.org/spomenici/",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "73",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q136092184"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1427403138,
+    "center": {
+      "lat": 42.5418131,
+      "lon": 18.4223647
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "heritage:website": "https://www.stecciwh.org/dubravka-sv-barbara-konavle/",
+      "historic": "stećak_necropolis",
+      "name": "Stecci Necropolis Dubravka",
+      "source": "https://www.stecciwh.org/dubravka-sv-barbara-konavle/",
+      "stećak": "stećak_necropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1428782902,
+    "center": {
+      "lat": 42.9239833,
+      "lon": 17.6383195
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "historic": "stećak_necropolis",
+      "name": "Archaeological site Vranjevo Selo, Neum",
+      "official_name": "Remains of a Roman settlement and a mediaeval necropolis with stećak tombstones in Vranjevo Selo, the archaeological site",
+      "stećak": "stećak_necropolis",
+      "wikidata": "Q65152439",
+      "wikimedia_commons": "Category:Archaeological site Vranjevo Selo",
+      "wikipedia": "bs:Arheološko nalazište Vranjevo selo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1428785438,
+    "center": {
+      "lat": 42.9528727,
+      "lon": 17.8492968
+    },
+    "tags": {
+      "cemetery": "sector",
+      "historic": "stećak",
+      "name": "Stećci in village cemetery in Glumina (Neum)",
+      "sector": "historic",
+      "stećak": "stećak_necropolis",
+      "wikidata": "Q136206741",
+      "wikimedia_commons": "Category:Stećci in village cemetery in Glumina (Neum)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1470191308,
+    "center": {
+      "lat": 43.4727184,
+      "lon": 17.0301561
+    },
+    "tags": {
+      "area": "yes",
+      "cemetery": "historic",
+      "historic": "tomb",
+      "material": "stone",
+      "period": "medieval",
+      "tomb": "stećak"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1540821197,
+    "center": {
+      "lat": 43.1075033,
+      "lon": 19.1679552
+    },
+    "tags": {
+      "alt_name": "Stećci;Bare Žugića;Bara Žugića",
+      "archaeological_site": "necropolis",
+      "heritage": "1",
+      "heritage:operator": "whc",
+      "historic": "archaeological_site",
+      "name": "Nekropola Žugića Bare",
+      "name:cnr-Cyrl": "Некропола Жугића Баре",
+      "name:en": "Stećak necropolis Žugića Bare",
+      "note": "historic=archaeological_site used instead of historic=stećak, which no major renderer supports (2026-07). Switch back if support arrives.",
+      "ref:whc": "1504-024",
+      "stećak": "stećak_necropolis",
+      "stećak:format": "slabs;chests;gables",
+      "stećak:stećak_count": "300",
+      "tourism": "attraction",
+      "whc:inscription_date": "2016",
+      "wikidata": "Q111336262",
+      "wikipedia": "sh:Nekropola Žugića Bare"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1540827023,
+    "center": {
+      "lat": 43.0946399,
+      "lon": 19.1491584
+    },
+    "tags": {
+      "alt_name": "Stećci;Grčko groblje",
+      "archaeological_site": "necropolis",
+      "heritage": "1",
+      "heritage:operator": "whc",
+      "historic": "archaeological_site",
+      "name": "Nekropola Grčko groblje u Novakovićima",
+      "name:cnr-Cyrl": "Некропола Грчко гробље у Новаковићима",
+      "name:en": "Stećak necropolis Grčko groblje",
+      "note": "historic=archaeological_site used instead of historic=stećak, which no major renderer supports (2026-07). Switch back if support arrives.",
+      "ref:whc": "1504-023",
+      "stećak": "stećak_necropolis",
+      "stećak:format": "slabs;chests;gables",
+      "stećak:stećak_count": "49",
+      "tourism": "attraction",
+      "website": "https://www.stecciwh.org/grcko-groblje-zabljak/",
+      "whc:inscription_date": "2016",
+      "wikidata": "Q113571131",
+      "wikipedia": "sh:Nekropola Grčko groblje u Novakovićima"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 11146921,
+    "center": {
+      "lat": 43.6623687,
+      "lon": 16.9222038
+    },
+    "tags": {
+      "archaeological_site": "necropolis",
+      "boundary": "protected_area",
+      "historic": "archaeological_site",
+      "name": "Stećci",
+      "name:sr": "Стећци",
+      "type": "boundary"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 16145675,
+    "center": {
+      "lat": 43.0922784,
+      "lon": 17.9239488
+    },
+    "tags": {
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:since": "2016;6 November 2002",
+      "heritage:website": "https://whc.unesco.org/en/list/1504/;https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:period": "medieval;modern",
+      "inscription": "A se kami na Vukcu na Pet[r]oviču;A se pisa Bolašin Bogačić;Sije leži dobri Radoje, sin vojevode Stipana, n[a] svoj baštini na Batnogah. Si bilig postavi na me brat moj vojevoda Petar;A se leži Stjepan. A činio ka[mi] Miogost kovač;",
+      "kons:decision_number": "01-275/02",
+      "kons:inscription_date": "November 6, 2002",
+      "landcover": "grass",
+      "landuse": "cemetery",
+      "name": "Nekropola Radimlja",
+      "name:bs": "Nekropola Radimlja",
+      "name:en": "Stećak necropolis Radimlja",
+      "name:hr": "Nekropola Radimlja",
+      "name:sr": "Некропола Радимља",
+      "operator": "JU Radimlja Stolac",
+      "ref:kons": "607",
+      "ref:whc": "1504-001",
+      "religion": "christian",
+      "source": "https://stecakmap.info/nekropola/radimlja/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/uploads/zone/Radimlja_zona%20zastite_katastarska%20podloga.png;https://stecakmap.info/nekropola/radimlja/",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "133",
+      "stećak:stećak_necropolis": "yes",
+      "stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://www.radimlja.ba/index.php?option=com_content&view=article&id=18:radimlja&catid=25:znamenitosti&Itemid=174",
+      "wikidata": "Q43951677",
+      "wikipedia": "en:Stećak necropolis Radimlja"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 16495354,
+    "center": {
+      "lat": 43.835274,
+      "lon": 18.1102174
+    },
+    "tags": {
+      "access": "yes",
+      "alt_name": "Necropolis of stećaks Zabrđe with Radoje Radosalić's stećak",
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "historic",
+      "heritage": "2",
+      "historic": "stećak_necropolis",
+      "historic:civilization": "middle-ages",
+      "kons:inscription_date": "6 July 2004",
+      "name": "Necropolis of stećaks Zabrđe",
+      "name:bs": "Nekropola stećaka Zabrđe",
+      "official_name": "Mediaeval necropolis between the villages of Zabrđe and Toplica, the historic site",
+      "ref:kons": "2476",
+      "source_ref": "http://old.kons.gov.ba/main.php?id_struct=6&lang=4&action=view&id=2476",
+      "type": "boundary",
+      "wikidata": "Q123054128"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 16538454,
+    "center": {
+      "lat": 43.0277217,
+      "lon": 17.8747659
+    },
+    "tags": {
+      "access": "yes",
+      "area": "yes",
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "description": "Bosnian medieval stećak necroplis",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:since": "22 June 1971",
+      "historic": "stećak",
+      "historic:civilization": "medieval_christianity",
+      "historic:period": "medieval",
+      "kons:decision_number": "01-276/02",
+      "kons:inscription_date": "6 November 2002",
+      "landcover": "grass",
+      "name": "Nekropola stećaka Boljuni",
+      "name:bs": "Nekropola stećaka Boljuni",
+      "name:en": "Stećak necropolis Boljuni",
+      "name:hr": "Nekropola stećaka Boljuni",
+      "name:sr": "Некропола стећака Boljuni",
+      "ref:kons": "599",
+      "ref:whc": "1504",
+      "religion": "multifaith",
+      "source": "https://www.stecciwh.org/boljuni-stolac-fbih/",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/599?return=&search=idgrad:undefined:91|",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "274",
+      "stećak:stećak_necropolis": "yes",
+      "stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q43951654"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 16550648,
+    "center": {
+      "lat": 44.2417004,
+      "lon": 17.5809724
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "stećak",
+      "historic:civilization": "medieval",
+      "name": "Turbe stećak necropolis",
+      "stećak": "stećak_necropolis",
+      "type": "site"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 16683630,
+    "center": {
+      "lat": 43.4965049,
+      "lon": 18.1219244
+    },
+    "tags": {
+      "alt_name:en": "Biskup Necropolis",
+      "boundary": "protected_area",
+      "heritage": "1;2",
+      "heritage:operator": "whc;kons",
+      "heritage:since": "2016;November 5, 2008",
+      "heritage:website": "https://whc.unesco.org/en/list/1504/;https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "medieval_christianity",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "05.1-02-1023/03-1",
+      "kons:inscription_date": "May 7, 2004",
+      "landcover": "trees;grass",
+      "name": "Grčka Glavica stećaks necropolis",
+      "official_name": "Grčka Glavica – necropolis with stećak tombstones and the ruins of a church in the village of Biskup, the historic area",
+      "ref:kons": "2415",
+      "ref:whc": "1504",
+      "religion": "multifaith",
+      "source": "http://aplikacija.kons.gov.ba/kons/public/nacionalnispomenici/show/2415?return=&search=imeSpomenika:undefined:Gr%C4%8Dka%20glavica|",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/uploads/spomenici/1092989667.jpg",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": "172",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://www.stecciwh.org/grcka-glavica-in-the-village-of-biskup-konjic-fbih/",
+      "wikidata": "Q19407128",
+      "wikipedia": "en:Grčka Glavica necropolis"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 16692800,
+    "center": {
+      "lat": 43.5490963,
+      "lon": 18.1556405
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "necropolis",
+      "area": "yes",
+      "boundary": "protected_area",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "heritage:website": "https://kons.gov.ba",
+      "historic": "stećak",
+      "historic:civilization": "middle-ages;ottoman",
+      "historic:era": "medieval",
+      "historic:period": "Middle Ages",
+      "kons:decision_number": "-",
+      "landuse": "cemetery",
+      "name": "Bare-Krstac stećaks necropolis",
+      "name:bs": "Nekropola sa stećcima Bare-Krstac",
+      "natural": "scree;grass",
+      "ref:kons": "-",
+      "religion": "christian",
+      "source": "http://aplikacija.kons.gov.ba/",
+      "source_ref": "-",
+      "stećak": "yes",
+      "stećak:stećak_count": "-",
+      "stećak:stećak_necropolis": "yes",
+      "tourism": "attraction",
+      "type": "boundary",
+      "website": "https://stecakmap.info/"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 19528448,
+    "center": {
+      "lat": 43.3549617,
+      "lon": 18.2714219
+    },
+    "tags": {
+      "access": "yes",
+      "area": "yes",
+      "boundary": "protected_area",
+      "denomination": "bosnian_church;catholic;orthodox",
+      "description": "Bosnian Medieval Tombstones Necroplis",
+      "heritage": "2",
+      "heritage:operator": "kons",
+      "historic": "stećak",
+      "historic:civilization": "medieval_christianity",
+      "historic:period": "medieval",
+      "landcover": "grass",
+      "name": "Nekropola stećaka Morine",
+      "name:bs": "Nekropola stećaka Morine",
+      "name:en": "Stećak necropolis Morine",
+      "name:hr": "Nekropola stećaka Morine",
+      "name:sr": "Некропола стећака Морине",
+      "ref:kons": "3599",
+      "religion": "multifaith",
+      "source_ref": "http://aplikacija.kons.gov.ba/kons/public/listapeticija/show/3599",
+      "stećak": "stećak_necropolis",
+      "stećak:stećak_count": ">2",
+      "stećak:stećak_necropolis": "yes",
+      "type": "boundary",
+      "wikidata": "Q135976913"
+    }
+  }
+]

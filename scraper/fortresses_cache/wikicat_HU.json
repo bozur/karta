@@ -1,0 +1,658 @@
+[
+  {
+    "lang": "sr",
+    "title": "Диошђерска тврђава",
+    "url": "https://sr.wikipedia.org/wiki/%D0%94%D0%B8%D0%BE%D1%88%D1%92%D0%B5%D1%80%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0",
+    "lat": 48.0925,
+    "lon": 20.70444444,
+    "qid": "Q647886"
+  },
+  {
+    "lang": "sr",
+    "title": "Тврђава Моноштор",
+    "url": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%9C%D0%BE%D0%BD%D0%BE%D1%88%D1%82%D0%BE%D1%80",
+    "lat": 47.75111111,
+    "lon": 18.09569444,
+    "qid": "Q22712304"
+  },
+  {
+    "lang": "sr",
+    "title": "Тврђава Комарно",
+    "url": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%9A%D0%BE%D0%BC%D0%B0%D1%80%D0%BD%D0%BE",
+    "lat": 47.7533,
+    "lon": 18.1375,
+    "qid": "Q897468"
+  },
+  {
+    "lang": "sr",
+    "title": "Замак Река",
+    "url": "https://sr.wikipedia.org/wiki/%D0%97%D0%B0%D0%BC%D0%B0%D0%BA_%D0%A0%D0%B5%D0%BA%D0%B0",
+    "lat": 46.2221,
+    "lon": 18.4313,
+    "qid": "Q5050285"
+  },
+  {
+    "lang": "hu",
+    "title": "Budai Várnegyed",
+    "url": "https://hu.wikipedia.org/wiki/Budai_V%C3%A1rnegyed",
+    "lat": 47.5017,
+    "lon": 19.0333,
+    "qid": "Q463332"
+  },
+  {
+    "lang": "hu",
+    "title": "Citadella (Budapest)",
+    "url": "https://hu.wikipedia.org/wiki/Citadella_(Budapest)",
+    "lat": 47.48694,
+    "lon": 19.04639,
+    "qid": "Q206170"
+  },
+  {
+    "lang": "hu",
+    "title": "Kutyavár",
+    "url": "https://hu.wikipedia.org/wiki/Kutyav%C3%A1r",
+    "lat": 47.39827586,
+    "lon": 18.92927072,
+    "qid": "Q1122457"
+  },
+  {
+    "lang": "hu",
+    "title": "Bory-vár",
+    "url": "https://hu.wikipedia.org/wiki/Bory-v%C3%A1r",
+    "lat": 47.21075,
+    "lon": 18.45151944,
+    "qid": "Q848109"
+  },
+  {
+    "lang": "hu",
+    "title": "Komáromi erődrendszer",
+    "url": "https://hu.wikipedia.org/wiki/Kom%C3%A1romi_er%C5%91drendszer",
+    "lat": 47.75333333,
+    "lon": 18.1375,
+    "qid": "Q897468"
+  },
+  {
+    "lang": "hu",
+    "title": "Cseszneki vár",
+    "url": "https://hu.wikipedia.org/wiki/Cseszneki_v%C3%A1r",
+    "lat": 47.35111111,
+    "lon": 17.88138889,
+    "qid": "Q872569"
+  },
+  {
+    "lang": "hu",
+    "title": "Csókakő vára",
+    "url": "https://hu.wikipedia.org/wiki/Cs%C3%B3kak%C5%91_v%C3%A1ra",
+    "lat": 47.36027778,
+    "lon": 18.27666667,
+    "qid": "Q876201"
+  },
+  {
+    "lang": "hu",
+    "title": "Kisvárdai vár",
+    "url": "https://hu.wikipedia.org/wiki/Kisv%C3%A1rdai_v%C3%A1r",
+    "lat": 48.23055556,
+    "lon": 22.07194444,
+    "qid": "Q1112517"
+  },
+  {
+    "lang": "hu",
+    "title": "Kőszegi vár",
+    "url": "https://hu.wikipedia.org/wiki/K%C5%91szegi_v%C3%A1r",
+    "lat": 47.38958,
+    "lon": 16.53887,
+    "qid": "Q944804"
+  },
+  {
+    "lang": "hu",
+    "title": "Kinizsi-vár",
+    "url": "https://hu.wikipedia.org/wiki/Kinizsi-v%C3%A1r",
+    "lat": 46.98487,
+    "lon": 17.69568,
+    "qid": "Q1108883"
+  },
+  {
+    "lang": "hu",
+    "title": "Esztergomi vár",
+    "url": "https://hu.wikipedia.org/wiki/Esztergomi_v%C3%A1r",
+    "lat": 47.79833333,
+    "lon": 18.73611111,
+    "qid": "Q635033"
+  },
+  {
+    "lang": "hu",
+    "title": "Devecseri vár",
+    "url": "https://hu.wikipedia.org/wiki/Devecseri_v%C3%A1r",
+    "lat": 47.10606,
+    "lon": 17.43793,
+    "qid": "Q904581"
+  },
+  {
+    "lang": "hu",
+    "title": "Gesztesi vár",
+    "url": "https://hu.wikipedia.org/wiki/Gesztesi_v%C3%A1r",
+    "lat": 47.46805556,
+    "lon": 18.39583333,
+    "qid": "Q1010065"
+  },
+  {
+    "lang": "hu",
+    "title": "Gerencsérvár",
+    "url": "https://hu.wikipedia.org/wiki/Gerencs%C3%A9rv%C3%A1r",
+    "lat": 47.43166667,
+    "lon": 18.28472222,
+    "qid": "Q1009686"
+  },
+  {
+    "lang": "hu",
+    "title": "Csobánc vára",
+    "url": "https://hu.wikipedia.org/wiki/Csob%C3%A1nc_v%C3%A1ra",
+    "lat": 46.87361111,
+    "lon": 17.50611111,
+    "qid": "Q784297"
+  },
+  {
+    "lang": "hu",
+    "title": "Csővár vára",
+    "url": "https://hu.wikipedia.org/wiki/Cs%C5%91v%C3%A1r_v%C3%A1ra",
+    "lat": 47.82166667,
+    "lon": 19.30722222,
+    "qid": "Q1506786"
+  },
+  {
+    "lang": "hu",
+    "title": "Büdy-vár",
+    "url": "https://hu.wikipedia.org/wiki/B%C3%BCdy-v%C3%A1r",
+    "lat": 48.19583333,
+    "lon": 22.42388889,
+    "qid": "Q855444"
+  },
+  {
+    "lang": "hu",
+    "title": "Erdődy-kastély (Vép)",
+    "url": "https://hu.wikipedia.org/wiki/Erd%C5%91dy-kast%C3%A9ly_(V%C3%A9p)",
+    "lat": 47.23055556,
+    "lon": 16.71722222,
+    "qid": "Q990405"
+  },
+  {
+    "lang": "hu",
+    "title": "Kula-vár",
+    "url": "https://hu.wikipedia.org/wiki/Kula-v%C3%A1r",
+    "lat": 47.12166667,
+    "lon": 18.37611111,
+    "qid": "Q1121733"
+  },
+  {
+    "lang": "hu",
+    "title": "Csákánydoroszlói várkastély",
+    "url": "https://hu.wikipedia.org/wiki/Cs%C3%A1k%C3%A1nydoroszl%C3%B3i_v%C3%A1rkast%C3%A9ly",
+    "lat": 46.9701,
+    "lon": 16.5031,
+    "qid": "Q875240"
+  },
+  {
+    "lang": "hu",
+    "title": "Csonka-torony (Dunaföldvár)",
+    "url": "https://hu.wikipedia.org/wiki/Csonka-torony_(Dunaf%C3%B6ldv%C3%A1r)",
+    "lat": 46.80833333,
+    "lon": 18.92805556,
+    "qid": "Q874211"
+  },
+  {
+    "lang": "hu",
+    "title": "Hegyesdi vár",
+    "url": "https://hu.wikipedia.org/wiki/Hegyesdi_v%C3%A1r",
+    "lat": 46.91388889,
+    "lon": 17.50944444,
+    "qid": "Q1034849"
+  },
+  {
+    "lang": "hu",
+    "title": "Körmendi várkastély",
+    "url": "https://hu.wikipedia.org/wiki/K%C3%B6rmendi_v%C3%A1rkast%C3%A9ly",
+    "lat": 47.00929,
+    "lon": 16.606649,
+    "qid": "Q1125474"
+  },
+  {
+    "lang": "hu",
+    "title": "Márévár",
+    "url": "https://hu.wikipedia.org/wiki/M%C3%A1r%C3%A9v%C3%A1r",
+    "lat": 46.225,
+    "lon": 18.32222222,
+    "qid": "Q1212476"
+  },
+  {
+    "lang": "hu",
+    "title": "Barbakán (Pécs)",
+    "url": "https://hu.wikipedia.org/wiki/Barbak%C3%A1n_(P%C3%A9cs)",
+    "lat": 46.07777778,
+    "lon": 18.22138889,
+    "qid": "Q790272"
+  },
+  {
+    "lang": "hu",
+    "title": "Egervári várkastély",
+    "url": "https://hu.wikipedia.org/wiki/Egerv%C3%A1ri_v%C3%A1rkast%C3%A9ly",
+    "lat": 46.93868056,
+    "lon": 16.86189444,
+    "qid": "Q987862"
+  },
+  {
+    "lang": "hu",
+    "title": "Kemend vára",
+    "url": "https://hu.wikipedia.org/wiki/Kemend_v%C3%A1ra",
+    "lat": 46.89613611,
+    "lon": 16.96106111,
+    "qid": "Q1106624"
+  },
+  {
+    "lang": "hu",
+    "title": "Bátorkő",
+    "url": "https://hu.wikipedia.org/wiki/B%C3%A1tork%C5%91",
+    "lat": 47.22688889,
+    "lon": 18.09386389,
+    "qid": "Q853797"
+  },
+  {
+    "lang": "hu",
+    "title": "Gyulai vár",
+    "url": "https://hu.wikipedia.org/wiki/Gyulai_v%C3%A1r",
+    "lat": 46.64583333,
+    "lon": 21.28583333,
+    "qid": "Q47002801"
+  },
+  {
+    "lang": "hu",
+    "title": "Essegvár",
+    "url": "https://hu.wikipedia.org/wiki/Essegv%C3%A1r",
+    "lat": 47.12111111,
+    "lon": 17.78055556,
+    "qid": "Q991348"
+  },
+  {
+    "lang": "hu",
+    "title": "Egri vár (Pilis)",
+    "url": "https://hu.wikipedia.org/wiki/Egri_v%C3%A1r_(Pilis)",
+    "lat": 47.6185294,
+    "lon": 18.9699056,
+    "qid": "Q987961"
+  },
+  {
+    "lang": "hu",
+    "title": "Domahidy-hegy",
+    "url": "https://hu.wikipedia.org/wiki/Domahidy-hegy",
+    "lat": 47.874225,
+    "lon": 22.65179167,
+    "qid": "Q908033"
+  },
+  {
+    "lang": "hu",
+    "title": "Jakab-hegyi őskori földvár",
+    "url": "https://hu.wikipedia.org/wiki/Jakab-hegyi_%C5%91skori_f%C3%B6ldv%C3%A1r",
+    "lat": 46.09521389,
+    "lon": 18.14220278,
+    "qid": "Q1099317"
+  },
+  {
+    "lang": "hu",
+    "title": "Damásd vára",
+    "url": "https://hu.wikipedia.org/wiki/Dam%C3%A1sd_v%C3%A1ra",
+    "lat": 47.84611111,
+    "lon": 18.82305556,
+    "qid": "Q18289586"
+  },
+  {
+    "lang": "hu",
+    "title": "Hölgykő vára",
+    "url": "https://hu.wikipedia.org/wiki/H%C3%B6lgyk%C5%91_v%C3%A1ra",
+    "lat": 47.16,
+    "lon": 17.67611111,
+    "qid": "Q20439732"
+  },
+  {
+    "lang": "hu",
+    "title": "Árpádvár (Dömös)",
+    "url": "https://hu.wikipedia.org/wiki/%C3%81rp%C3%A1dv%C3%A1r_(D%C3%B6m%C3%B6s)",
+    "lat": 47.73972222,
+    "lon": 18.8875,
+    "qid": "Q31094616"
+  },
+  {
+    "lang": "hu",
+    "title": "Ilonavár (Tömörd)",
+    "url": "https://hu.wikipedia.org/wiki/Ilonav%C3%A1r_(T%C3%B6m%C3%B6rd)",
+    "lat": 47.35916667,
+    "lon": 16.66361111,
+    "qid": "Q31094636"
+  },
+  {
+    "lang": "hu",
+    "title": "Kantavár",
+    "url": "https://hu.wikipedia.org/wiki/Kantav%C3%A1r",
+    "lat": 46.11286667,
+    "lon": 18.2171,
+    "qid": "Q56388858"
+  },
+  {
+    "lang": "hu",
+    "title": "Jászberényi palánkvár",
+    "url": "https://hu.wikipedia.org/wiki/J%C3%A1szber%C3%A9nyi_pal%C3%A1nkv%C3%A1r",
+    "lat": 47.50361111,
+    "lon": 19.90277778,
+    "qid": "Q118287193"
+  },
+  {
+    "lang": "hu",
+    "title": "Tatai vár",
+    "url": "https://hu.wikipedia.org/wiki/Tatai_v%C3%A1r",
+    "lat": 47.64888889,
+    "lon": 18.31944444,
+    "qid": "Q1317190"
+  },
+  {
+    "lang": "hu",
+    "title": "Sípoló-hegy",
+    "url": "https://hu.wikipedia.org/wiki/S%C3%ADpol%C3%B3-hegy",
+    "lat": 47.79027778,
+    "lon": 18.76333333,
+    "qid": "Q1315289"
+  },
+  {
+    "lang": "hu",
+    "title": "Somlói vár",
+    "url": "https://hu.wikipedia.org/wiki/Soml%C3%B3i_v%C3%A1r",
+    "lat": 47.15066111,
+    "lon": 17.37007222,
+    "qid": "Q127028"
+  },
+  {
+    "lang": "hu",
+    "title": "Püspökvár",
+    "url": "https://hu.wikipedia.org/wiki/P%C3%BCsp%C3%B6kv%C3%A1r",
+    "lat": 47.68915,
+    "lon": 17.63038,
+    "qid": "Q1243488"
+  },
+  {
+    "lang": "hu",
+    "title": "Vitányvár",
+    "url": "https://hu.wikipedia.org/wiki/Vit%C3%A1nyv%C3%A1r",
+    "lat": 47.51514167,
+    "lon": 18.41456667,
+    "qid": "Q1460510"
+  },
+  {
+    "lang": "hu",
+    "title": "Mosonmagyaróvári vár",
+    "url": "https://hu.wikipedia.org/wiki/Mosonmagyar%C3%B3v%C3%A1ri_v%C3%A1r",
+    "lat": 47.880298,
+    "lon": 17.273043,
+    "qid": "Q1179344"
+  },
+  {
+    "lang": "hu",
+    "title": "Pécsi vár",
+    "url": "https://hu.wikipedia.org/wiki/P%C3%A9csi_v%C3%A1r",
+    "lat": 46.078333,
+    "lon": 18.221389,
+    "qid": "Q1242857"
+  },
+  {
+    "lang": "hu",
+    "title": "Sárvári vár",
+    "url": "https://hu.wikipedia.org/wiki/S%C3%A1rv%C3%A1ri_v%C3%A1r",
+    "lat": 47.25161111,
+    "lon": 16.93762222,
+    "qid": "Q1315082"
+  },
+  {
+    "lang": "hu",
+    "title": "Simontornyai vár",
+    "url": "https://hu.wikipedia.org/wiki/Simontornyai_v%C3%A1r",
+    "lat": 46.75277778,
+    "lon": 18.5525,
+    "qid": "Q1288738"
+  },
+  {
+    "lang": "hu",
+    "title": "Siklósi vár",
+    "url": "https://hu.wikipedia.org/wiki/Sikl%C3%B3si_v%C3%A1r",
+    "lat": 45.85222222,
+    "lon": 18.29583333,
+    "qid": "Q666402"
+  },
+  {
+    "lang": "hu",
+    "title": "Sümegi vár",
+    "url": "https://hu.wikipedia.org/wiki/S%C3%BCmegi_v%C3%A1r",
+    "lat": 46.98222222,
+    "lon": 17.28222222,
+    "qid": "Q264599"
+  },
+  {
+    "lang": "hu",
+    "title": "Szigetvári vár",
+    "url": "https://hu.wikipedia.org/wiki/Szigetv%C3%A1ri_v%C3%A1r",
+    "lat": 46.05111111,
+    "lon": 17.79583333,
+    "qid": "Q1298163"
+  },
+  {
+    "lang": "hu",
+    "title": "Visegrádi vár",
+    "url": "https://hu.wikipedia.org/wiki/Visegr%C3%A1di_v%C3%A1r",
+    "lat": 47.79361111,
+    "lon": 18.98055556,
+    "qid": "Q1460281"
+  },
+  {
+    "lang": "hu",
+    "title": "Oroszlánkő vára (Magyarország)",
+    "url": "https://hu.wikipedia.org/wiki/Oroszl%C3%A1nk%C5%91_v%C3%A1ra_(Magyarorsz%C3%A1g)",
+    "lat": 47.44138889,
+    "lon": 18.35611111,
+    "qid": "Q1225856"
+  },
+  {
+    "lang": "hu",
+    "title": "Sibrik-vár",
+    "url": "https://hu.wikipedia.org/wiki/Sibrik-v%C3%A1r",
+    "lat": 47.32996,
+    "lon": 16.491877,
+    "qid": "Q1287689"
+  },
+  {
+    "lang": "hu",
+    "title": "Salgóvár",
+    "url": "https://hu.wikipedia.org/wiki/Salg%C3%B3v%C3%A1r",
+    "lat": 47.95638889,
+    "lon": 18.87888889,
+    "qid": "Q3392874"
+  },
+  {
+    "lang": "hu",
+    "title": "Szabolcsi földvár",
+    "url": "https://hu.wikipedia.org/wiki/Szabolcsi_f%C3%B6ldv%C3%A1r",
+    "lat": 48.171389,
+    "lon": 21.489722,
+    "qid": "Q1293329"
+  },
+  {
+    "lang": "hu",
+    "title": "Vaja várkastélya",
+    "url": "https://hu.wikipedia.org/wiki/Vaja_v%C3%A1rkast%C3%A9lya",
+    "lat": 47.99741667,
+    "lon": 22.16785,
+    "qid": "Q1400920"
+  },
+  {
+    "lang": "hu",
+    "title": "Várpalotai vár",
+    "url": "https://hu.wikipedia.org/wiki/V%C3%A1rpalotai_v%C3%A1r",
+    "lat": 47.20111111,
+    "lon": 18.13861111,
+    "qid": "Q1462232"
+  },
+  {
+    "lang": "hu",
+    "title": "Solymári vár",
+    "url": "https://hu.wikipedia.org/wiki/Solym%C3%A1ri_v%C3%A1r",
+    "lat": 47.5927,
+    "lon": 18.94935,
+    "qid": "Q1294887"
+  },
+  {
+    "lang": "hu",
+    "title": "Szarvaskő vára",
+    "url": "https://hu.wikipedia.org/wiki/Szarvask%C5%91_v%C3%A1ra",
+    "lat": 47.23027778,
+    "lon": 17.54833333,
+    "qid": "Q1295003"
+  },
+  {
+    "lang": "hu",
+    "title": "Veszprém vára",
+    "url": "https://hu.wikipedia.org/wiki/Veszpr%C3%A9m_v%C3%A1ra",
+    "lat": 47.09694444,
+    "lon": 17.90305556,
+    "qid": "Q1425820"
+  },
+  {
+    "lang": "hu",
+    "title": "Ozorai Pipó vára",
+    "url": "https://hu.wikipedia.org/wiki/Ozorai_Pip%C3%B3_v%C3%A1ra",
+    "lat": 46.75268,
+    "lon": 18.40112,
+    "qid": "Q1227304"
+  },
+  {
+    "lang": "hu",
+    "title": "Zádor-vár",
+    "url": "https://hu.wikipedia.org/wiki/Z%C3%A1dor-v%C3%A1r",
+    "lat": 46.97277778,
+    "lon": 17.77166667,
+    "qid": "Q1374147"
+  },
+  {
+    "lang": "hu",
+    "title": "Pécsváradi bencés kolostor",
+    "url": "https://hu.wikipedia.org/wiki/P%C3%A9csv%C3%A1radi_benc%C3%A9s_kolostor",
+    "lat": 46.15951111,
+    "lon": 18.41243333,
+    "qid": "Q1242874"
+  },
+  {
+    "lang": "hu",
+    "title": "Rezi vár",
+    "url": "https://hu.wikipedia.org/wiki/Rezi_v%C3%A1r",
+    "lat": 46.86594,
+    "lon": 17.24149,
+    "qid": "Q1248740"
+  },
+  {
+    "lang": "hu",
+    "title": "Szigligeti vár",
+    "url": "https://hu.wikipedia.org/wiki/Szigligeti_v%C3%A1r",
+    "lat": 46.8048481,
+    "lon": 17.4362256,
+    "qid": "Q644594"
+  },
+  {
+    "lang": "hu",
+    "title": "Tátika-vár",
+    "url": "https://hu.wikipedia.org/wiki/T%C3%A1tika-v%C3%A1r",
+    "lat": 46.90611111,
+    "lon": 17.25972222,
+    "qid": "Q1326433"
+  },
+  {
+    "lang": "hu",
+    "title": "Taródi-vár",
+    "url": "https://hu.wikipedia.org/wiki/Tar%C3%B3di-v%C3%A1r",
+    "lat": 47.67716667,
+    "lon": 16.56111667,
+    "qid": "Q659827"
+  },
+  {
+    "lang": "hu",
+    "title": "Szombathely vára",
+    "url": "https://hu.wikipedia.org/wiki/Szombathely_v%C3%A1ra",
+    "lat": 47.23138889,
+    "lon": 16.61666667,
+    "qid": "Q1299871"
+  },
+  {
+    "lang": "hu",
+    "title": "Szolnoki vár",
+    "url": "https://hu.wikipedia.org/wiki/Szolnoki_v%C3%A1r",
+    "lat": 47.1738,
+    "lon": 20.2043,
+    "qid": "Q1299808"
+  },
+  {
+    "lang": "hu",
+    "title": "Óbudai királyi vár",
+    "url": "https://hu.wikipedia.org/wiki/%C3%93budai_kir%C3%A1lyi_v%C3%A1r",
+    "lat": 47.53944444,
+    "lon": 19.04166667,
+    "qid": "Q1471585"
+  },
+  {
+    "lang": "hu",
+    "title": "Vársziget (Beszterec)",
+    "url": "https://hu.wikipedia.org/wiki/V%C3%A1rsziget_(Beszterec)",
+    "lat": 48.17130556,
+    "lon": 21.83302778,
+    "qid": "Q1462237"
+  },
+  {
+    "lang": "hu",
+    "title": "Márványkő vára",
+    "url": "https://hu.wikipedia.org/wiki/M%C3%A1rv%C3%A1nyk%C5%91_v%C3%A1ra",
+    "lat": 46.97888889,
+    "lon": 16.78805556,
+    "qid": "Q28723341"
+  },
+  {
+    "lang": "hu",
+    "title": "Neszmélyi vár",
+    "url": "https://hu.wikipedia.org/wiki/Neszm%C3%A9lyi_v%C3%A1r",
+    "lat": 47.73055556,
+    "lon": 18.36694444,
+    "qid": "Q31091498"
+  },
+  {
+    "lang": "hu",
+    "title": "Zalavári vár",
+    "url": "https://hu.wikipedia.org/wiki/Zalav%C3%A1ri_v%C3%A1r",
+    "lat": 46.66113889,
+    "lon": 17.13741667,
+    "qid": "Q31092041"
+  },
+  {
+    "lang": "hu",
+    "title": "Várkesző vára",
+    "url": "https://hu.wikipedia.org/wiki/V%C3%A1rkesz%C5%91_v%C3%A1ra",
+    "lat": 47.43833333,
+    "lon": 17.33166667,
+    "qid": "Q31092751"
+  },
+  {
+    "lang": "hu",
+    "title": "Salamon-torony",
+    "url": "https://hu.wikipedia.org/wiki/Salamon-torony",
+    "lat": 47.79633333,
+    "lon": 18.97727778,
+    "qid": "Q2214925"
+  },
+  {
+    "lang": "hu",
+    "title": "Szegedi vár",
+    "url": "https://hu.wikipedia.org/wiki/Szegedi_v%C3%A1r",
+    "lat": 46.2525,
+    "lon": 20.15027778,
+    "qid": "Q1735425"
+  }
+]

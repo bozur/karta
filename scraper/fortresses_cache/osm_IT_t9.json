@@ -1,0 +1,1046 @@
+[
+  {
+    "type": "node",
+    "id": 525793484,
+    "lat": 41.1848176,
+    "lon": 9.3631283,
+    "tags": {
+      "access": "yes",
+      "addr:city": "Palau",
+      "castle_type": "fortress",
+      "email": "info@itinerepalau.it",
+      "historic": "castle",
+      "name": "Fortezza Monte Altura",
+      "opening_hours": "Apr 01-May 31: Mo-Su 10:15-17:15; Jun 01-Aug 31: Mo-Su 10:15-19:15; Sep 01-Oct 15: Mo-Su 10:15-17:15; Oct 16-Mar 25: \"by appointment\"",
+      "phone": "+39 329 6041373",
+      "website": "https://fortezzamontealtura.com/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 871774666,
+    "lat": 41.1720984,
+    "lon": 9.4703262,
+    "tags": {
+      "historic": "fort",
+      "name": "Batteria Punta Rossa",
+      "ruins": "yes",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1900945849,
+    "lat": 40.9155927,
+    "lon": 8.7122838,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Castello dei Doria",
+      "start_date": "1102",
+      "tourism": "museum"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1969034594,
+    "lat": 40.4720061,
+    "lon": 8.5624585,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Monteleone Rocca Doria",
+      "ruins": "yes",
+      "wikidata": "Q52838716"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2522344070,
+    "lat": 39.3638306,
+    "lon": 9.0664535,
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Baratuli",
+      "ruins": "yes",
+      "wikidata": "Q24933950",
+      "wikipedia": "it:Castello di Baratuli"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2732140643,
+    "lat": 39.8909065,
+    "lon": 8.9582014,
+    "tags": {
+      "addr:city": "Samugheo",
+      "addr:country": "IT",
+      "addr:postcode": "08040",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Castello di Medusa",
+      "ruins": "yes",
+      "wikidata": "Q3662685"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3168773053,
+    "lat": 41.2177597,
+    "lon": 9.3785024,
+    "tags": {
+      "historic": "fort",
+      "name": "Batteria Nido d'Aquila",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3219476307,
+    "lat": 41.1965571,
+    "lon": 9.4471199,
+    "tags": {
+      "historic": "fort",
+      "name": "Poggio Baccà"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3626089660,
+    "lat": 39.3445939,
+    "lon": 8.8389185,
+    "tags": {
+      "historic": "castle",
+      "name": "Casteddu de Fanaris",
+      "ruins": "yes",
+      "website": "https://www.comune.decimoputzu.ca.it/index.php/conoscere-il-paese/risorse-archeologiche/2-non-categorizzato/67-su-casteddu-de-fanaris",
+      "wikidata": "Q18416875",
+      "wikipedia": "it:Casteddu de Fanaris"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6855708785,
+    "lat": 39.1381841,
+    "lon": 8.9842222,
+    "tags": {
+      "historic": "fort",
+      "name": "Fortino seconda guerra mondiale"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8985310619,
+    "lat": 39.093745,
+    "lon": 8.6891642,
+    "tags": {
+      "historic": "castle",
+      "name": "Area archeologica di Pani Lorgia (nuragica)",
+      "name:en": "Archeological site (1h30m)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12534238623,
+    "lat": 40.059178,
+    "lon": 8.7509915,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "fortification",
+      "fortification_type": "nuraghe",
+      "historic": "archaeological_site",
+      "historic:civilization": "neolithic",
+      "name": "Nuraghe Oschina"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12534242353,
+    "lat": 40.1176629,
+    "lon": 8.7329346,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "fortification",
+      "fortification_type": "nuraghe",
+      "historic": "archaeological_site",
+      "historic:civilization": "neolithic",
+      "name": "Nuraghe Cogotti"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12851504208,
+    "lat": 39.8749209,
+    "lon": 9.682948,
+    "tags": {
+      "archaeological_site": "fortification",
+      "description": "The wall is adjancent to the southern side of the rocky ridge, forming the shape of an elongated arc. The middle part of the wall is collapsed.",
+      "fortification_type": "wall",
+      "historic": "archaeological_site",
+      "historic:civilization": "nuragic",
+      "name": "Struttura muraria di Punta Cea"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13725363876,
+    "lat": 39.4798353,
+    "lon": 8.399135,
+    "tags": {
+      "historic": "fort",
+      "name": "Capo Panizza"
+    }
+  },
+  {
+    "type": "way",
+    "id": 58244093,
+    "center": {
+      "lat": 40.2975101,
+      "lon": 8.5046764
+    },
+    "tags": {
+      "access": "customers",
+      "alt_name": "Castello dei Malaspina",
+      "build_year": "1112",
+      "castle_type": "defensive",
+      "email": "info@castellodibosa.it",
+      "fee": "yes",
+      "historic": "castle",
+      "name": "Castello di Serravalle",
+      "phone": "+39 040 395 5048",
+      "ruins": "yes",
+      "tourism": "museum",
+      "website": "https://www.castellodibosa.com/",
+      "wikidata": "Q3662893",
+      "wikipedia": "it:Castello di Serravalle (Bosa)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 114730204,
+    "center": {
+      "lat": 40.1766707,
+      "lon": 8.5809673
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Casteddu Etzu",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wikidata": "Q20009152",
+      "wikipedia": "it:Castello del Montiferru"
+    }
+  },
+  {
+    "type": "way",
+    "id": 117994438,
+    "center": {
+      "lat": 41.1740702,
+      "lon": 9.4178822
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 146254555,
+    "center": {
+      "lat": 41.0701753,
+      "lon": 9.2255318
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Baldu",
+      "ruins": "yes",
+      "website": "https://www.beniculturali.it/luogo/palazzo-di-baldu",
+      "wikidata": "Q18005276",
+      "wikimedia_commons": "Category:Palazzo di Baldu (Luogosanto)",
+      "wikipedia": "it:Palazzo di Baldu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 147467110,
+    "center": {
+      "lat": 40.3884513,
+      "lon": 8.9987839
+    },
+    "tags": {
+      "alt_name": "Castello del Goceano",
+      "historic": "castle",
+      "name": "Castello di Burgos",
+      "opening_hours": "Tu-Su 09:00-12:30,14:30-18:00",
+      "phone": "+39 347 9018930",
+      "website": "https://musei.beniculturali.it/musei?mid=948&nome=castello-del-goceano",
+      "wikidata": "Q16538051",
+      "wikipedia": "it:Castello di Burgos"
+    }
+  },
+  {
+    "type": "way",
+    "id": 158369887,
+    "center": {
+      "lat": 39.8553787,
+      "lon": 9.0551805
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Laconi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 158740850,
+    "center": {
+      "lat": 39.5949839,
+      "lon": 8.7931729
+    },
+    "tags": {
+      "addr:city": "Sardara",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Monreale",
+      "wikidata": "Q20009105",
+      "wikipedia": "it:Castello di Monreale (Sardara)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 165758990,
+    "center": {
+      "lat": 39.6826403,
+      "lon": 8.9797481
+    },
+    "tags": {
+      "area": "yes",
+      "barrier": "wall",
+      "castle_type": "defensive",
+      "heritage": "2",
+      "historic": "castle",
+      "material": "stone",
+      "name": "Castello di Las Plassas",
+      "ruins": "yes",
+      "source": "Bing 2012",
+      "source:start_date": "https://it.wikipedia.org/wiki/Castello_di_Las_Plassas",
+      "start_date": "before 1164",
+      "tourism": "attraction",
+      "wall": "castle_wall",
+      "wikidata": "Q3662649",
+      "wikipedia": "it:Castello di Las Plassas"
+    }
+  },
+  {
+    "type": "way",
+    "id": 195983607,
+    "center": {
+      "lat": 40.7452712,
+      "lon": 8.6722093
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Malaspina"
+    }
+  },
+  {
+    "type": "way",
+    "id": 229665745,
+    "center": {
+      "lat": 40.3836387,
+      "lon": 9.6115753
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "manor",
+      "historic": "castle",
+      "name": "Castello Guzzetti o di Malicas"
+    }
+  },
+  {
+    "type": "way",
+    "id": 243183285,
+    "center": {
+      "lat": 39.3789995,
+      "lon": 8.9413063
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Siviller",
+      "wikidata": "Q3662962",
+      "wikipedia": "it:Castello di Villasor"
+    }
+  },
+  {
+    "type": "way",
+    "id": 276936414,
+    "center": {
+      "lat": 39.2369141,
+      "lon": 9.2114471
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 276936901,
+    "center": {
+      "lat": 39.2368387,
+      "lon": 9.2120948
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 276946960,
+    "center": {
+      "lat": 39.2371565,
+      "lon": 9.2116625
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 277195853,
+    "center": {
+      "lat": 39.2447613,
+      "lon": 9.1097092
+    },
+    "tags": {
+      "building": "castle",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "modern",
+      "name": "Castello San Michele",
+      "wikidata": "Q3662867",
+      "wikipedia": "it:Castello di San Michele (Cagliari)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 277777322,
+    "center": {
+      "lat": 41.2153776,
+      "lon": 9.4223655
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Forte Carlo Felice",
+      "ruins": "yes",
+      "wikidata": "Q113577561"
+    }
+  },
+  {
+    "type": "way",
+    "id": 277838086,
+    "center": {
+      "lat": 39.531304,
+      "lon": 9.3234479
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Sassai",
+      "tourism": "attraction",
+      "wikidata": "Q29382989"
+    }
+  },
+  {
+    "type": "way",
+    "id": 280163109,
+    "center": {
+      "lat": 41.185504,
+      "lon": 9.362828
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 280163672,
+    "center": {
+      "lat": 41.1745729,
+      "lon": 9.4188658
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 280163677,
+    "center": {
+      "lat": 41.1743735,
+      "lon": 9.4189105
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 280164448,
+    "center": {
+      "lat": 41.1844982,
+      "lon": 9.3631091
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 280164579,
+    "center": {
+      "lat": 41.1741715,
+      "lon": 9.4187414
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 280702540,
+    "center": {
+      "lat": 41.2386372,
+      "lon": 9.1964058
+    },
+    "tags": {
+      "alt_name": "Castello di Eleonora d'Arborea",
+      "area": "yes",
+      "historic": "ruins",
+      "name": "Castello di Longonsardo",
+      "ruins": "castle",
+      "seamark:landmark:category": "monument",
+      "seamark:type": "landmark"
+    }
+  },
+  {
+    "type": "way",
+    "id": 283693537,
+    "center": {
+      "lat": 39.1367265,
+      "lon": 8.9829487
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Fortino seconda guerra mondiale"
+    }
+  },
+  {
+    "type": "way",
+    "id": 295501395,
+    "center": {
+      "lat": 39.1161532,
+      "lon": 9.5037054
+    },
+    "tags": {
+      "building": "fort",
+      "historic": "fort",
+      "historic:civilization": "middle-ages",
+      "name": "Fortezza Vecchia",
+      "seamark:landmark:category": "tower",
+      "seamark:type": "landmark",
+      "wikidata": "Q43569966",
+      "wikipedia": "it:Fortezza Vecchia (Villasimius)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 297852639,
+    "center": {
+      "lat": 39.9645027,
+      "lon": 9.6566959
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Castello di Medusa",
+      "wikidata": "Q3662685",
+      "wikipedia": "it:Castello di Medusa"
+    }
+  },
+  {
+    "type": "way",
+    "id": 304539381,
+    "center": {
+      "lat": 40.8974018,
+      "lon": 8.8951313
+    },
+    "tags": {
+      "access": "permissive",
+      "historic": "castle",
+      "name": "Castel Doria",
+      "ruins": "yes",
+      "tourism": "viewpoint",
+      "wikidata": "Q23928452",
+      "wikipedia": "it:Castello di Casteldoria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 315814410,
+    "center": {
+      "lat": 41.2010158,
+      "lon": 9.469325
+    },
+    "tags": {
+      "alt_name": "Le Fortificatione Di Capera",
+      "area": "yes",
+      "historic": "ruins",
+      "name": "Batteria Poggiu Rasu Inferiore",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 321258097,
+    "center": {
+      "lat": 40.8765748,
+      "lon": 9.4872411
+    },
+    "tags": {
+      "alt_name": "Castello di Pedes",
+      "alt_name_1": "Castello di Pedres",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castel Pedreso",
+      "phone": "+39 079 231560",
+      "ruins": "yes",
+      "wikidata": "Q3662788",
+      "wikipedia": "it:Castello di Pedes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 321258098,
+    "center": {
+      "lat": 39.3148551,
+      "lon": 8.5356294
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello Salvaterra",
+      "wikidata": "Q16538144",
+      "wikipedia": "it:Castello di Salvaterra (Iglesias)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 321258099,
+    "center": {
+      "lat": 39.2599728,
+      "lon": 8.6731408
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Gioiosa Guardia",
+      "ruins": "yes",
+      "wikidata": "Q3662620",
+      "wikipedia": "it:Castello di Gioiosa Guardia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 332915305,
+    "center": {
+      "lat": 39.6200866,
+      "lon": 8.997041
+    },
+    "tags": {
+      "area": "yes",
+      "collapsed": "yes",
+      "historic": "castle",
+      "name": "Castello"
+    }
+  },
+  {
+    "type": "way",
+    "id": 355176824,
+    "center": {
+      "lat": 41.1848953,
+      "lon": 9.3625804
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 385424296,
+    "center": {
+      "lat": 40.6379824,
+      "lon": 9.7237433
+    },
+    "tags": {
+      "access": "yes",
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Castello della Fava",
+      "phone": "+39 347 4801421",
+      "wikidata": "Q47008859",
+      "wikipedia": "it:Castello della Fava"
+    }
+  },
+  {
+    "type": "way",
+    "id": 444487761,
+    "center": {
+      "lat": 41.2289036,
+      "lon": 9.3867305
+    },
+    "tags": {
+      "building": "public",
+      "historic": "castle",
+      "name": "Fortezza dei Colmi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 488070189,
+    "center": {
+      "lat": 41.0475668,
+      "lon": 9.3622651
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "castle",
+      "ruins": "yes",
+      "wall": "castle_wall"
+    }
+  },
+  {
+    "type": "way",
+    "id": 515271876,
+    "center": {
+      "lat": 40.5599074,
+      "lon": 8.3144383
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Bastione della Maddalena",
+      "panoramax": "97c84b34-8fff-4998-a74e-2153bb42c86c",
+      "ruins": "yes",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 539099278,
+    "center": {
+      "lat": 39.2626929,
+      "lon": 8.8198623
+    },
+    "tags": {
+      "addr:city": "Siliqua",
+      "castle_type": "defensive",
+      "email": "antarias@tiscali.it",
+      "historic": "castle",
+      "name": "Castello di Acquafredda",
+      "opening_hours": "Mo-Su 10:00-18:00",
+      "phone": "+39 349 1564023",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "website": "https://castellodiacquafredda.com",
+      "wikidata": "Q3662455",
+      "wikipedia": "it:Castello di Acquafredda"
+    }
+  },
+  {
+    "type": "way",
+    "id": 541546610,
+    "center": {
+      "lat": 40.3939647,
+      "lon": 9.6410166
+    },
+    "tags": {
+      "alt_name": "Castello di Galtellì",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Castello di Pontes",
+      "wikidata": "Q48703106"
+    }
+  },
+  {
+    "type": "way",
+    "id": 545807888,
+    "center": {
+      "lat": 39.5469321,
+      "lon": 8.9778444
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Su Casteddu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 686292555,
+    "center": {
+      "lat": 40.7506073,
+      "lon": 8.8167795
+    },
+    "tags": {
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "Castello dei Doria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 827846027,
+    "center": {
+      "lat": 39.5307874,
+      "lon": 9.6028182
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 871160976,
+    "center": {
+      "lat": 38.957345,
+      "lon": 8.5880685
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Batteria Antinave Camillo Candiani",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1020297417,
+    "center": {
+      "lat": 41.1742992,
+      "lon": 9.4197103
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1024953998,
+    "center": {
+      "lat": 39.1916011,
+      "lon": 9.1448234
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Fortino di Sant'Ignazio"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1113474069,
+    "center": {
+      "lat": 39.134934,
+      "lon": 8.5308503
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Batteria antiaerea D.I.C.A.T.",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1120676251,
+    "center": {
+      "lat": 39.2601065,
+      "lon": 8.673471
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Castello di Gioiosa Guardia",
+      "ruins": "yes",
+      "wikidata": "Q3662620",
+      "wikipedia": "it:Castello di Gioiosa Guardia"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1152883710,
+    "center": {
+      "lat": 39.2293382,
+      "lon": 8.371287
+    },
+    "tags": {
+      "historic": "fort",
+      "name": "Batteria Antinave e Antiaerea SR 310 Capo Altano",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1153365757,
+    "center": {
+      "lat": 39.8620656,
+      "lon": 9.2299922
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "building": "yes",
+      "building:levels": "1",
+      "historic": "fort",
+      "historic:civilization": "nuragic",
+      "name": "Nuraghe Su Nuraxi 'e Pauli",
+      "roof:colour": "Non ha il tetto è un nuraghe"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1153482444,
+    "center": {
+      "lat": 39.8591735,
+      "lon": 9.2329437
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "building": "yes",
+      "historic": "fort",
+      "historic:civilization": "nuragic",
+      "name": "Nuraghe Su Nuraxeddu"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1271190214,
+    "center": {
+      "lat": 41.0047492,
+      "lon": 9.6170641
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1271190224,
+    "center": {
+      "lat": 41.0028089,
+      "lon": 9.616837
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1340048297,
+    "center": {
+      "lat": 39.1487179,
+      "lon": 8.307836
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Forte Santa Teresa",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1459066886,
+    "center": {
+      "lat": 40.3994082,
+      "lon": 8.6310607
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "Castello Su Palattu",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 4599372,
+    "center": {
+      "lat": 39.7059298,
+      "lon": 8.9906576
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "building": "yes",
+      "ele": "220",
+      "heritage": "1",
+      "historic": "fort",
+      "historic:civilization": "nuragic",
+      "historic:period": "nuragic",
+      "material": "stone",
+      "megalith_type": "nuraghe",
+      "ruins": "yes",
+      "type": "multipolygon",
+      "wall": "dry_stone"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 11492853,
+    "center": {
+      "lat": 39.5632783,
+      "lon": 8.8978576
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Castello di Sanluri",
+      "type": "multipolygon",
+      "wikidata": "Q3662874",
+      "wikipedia": "it:Castello di Sanluri"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 20344667,
+    "center": {
+      "lat": 40.9155631,
+      "lon": 8.7125789
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "charge": "5.00 EUR",
+      "charge:conditional": "4.00 EUR @ \"reduced fare\"",
+      "fee": "yes",
+      "historic": "castle",
+      "name": "Castello dei Doria",
+      "opening_hours": "Mo-Su 09:00-24:00",
+      "start_date": "1102",
+      "type": "multipolygon"
+    }
+  }
+]

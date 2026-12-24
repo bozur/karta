@@ -1,0 +1,386 @@
+[
+  {
+    "type": "node",
+    "id": 1999950887,
+    "lat": 41.4056225,
+    "lon": 22.2491215,
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5932385385,
+    "lat": 41.958616,
+    "lon": 21.4422187,
+    "tags": {
+      "addr:housenumber": "292 А",
+      "addr:postcode": "1000",
+      "addr:street": "Христо Татарчев",
+      "email": "aleksglavinov@gmail.com",
+      "historic": "castle",
+      "name": "Резиденцијата Главинов",
+      "name:en": "Residence Glavinov",
+      "name:mk": "Резиденција Главинов",
+      "opening_hours": "24/7",
+      "phone": "+38970403406"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10173766195,
+    "lat": 41.8768098,
+    "lon": 22.5027575,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ancient_roman",
+      "name": "Viničko Kale"
+    }
+  },
+  {
+    "type": "way",
+    "id": 33100249,
+    "center": {
+      "lat": 42.0193826,
+      "lon": 20.960082
+    },
+    "tags": {
+      "historic": "castle",
+      "int_name": "Tetovsko Kale",
+      "name": "Тетовско Кале",
+      "name:en": "Tetovo Fortress"
+    }
+  },
+  {
+    "type": "way",
+    "id": 34093752,
+    "center": {
+      "lat": 41.1152413,
+      "lon": 20.7910898
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "int_name": "Samuilova tvrdina",
+      "name": "Самуилова тврдина",
+      "name:en": "Samuil's Fortress",
+      "name:it": "Fortezza di Samuele",
+      "name:pl": "Twierdza Samuela",
+      "opening_hours": "Tu-Su 09:00-15:00",
+      "tourism": "attraction",
+      "wheelchair": "no",
+      "wikidata": "Q1283801",
+      "wikimedia_commons": "Category:Samuil's Fortress, Ohrid",
+      "wikipedia": "mk:Самуилова тврдина"
+    }
+  },
+  {
+    "type": "way",
+    "id": 34321902,
+    "center": {
+      "lat": 42.0001398,
+      "lon": 21.433581
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "building:material": "stone",
+      "castle_type": "defensive",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 172158102,
+    "center": {
+      "lat": 42.000941,
+      "lon": 21.4338738
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "building:material": "stone",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "wikidata": "Q1262367"
+    }
+  },
+  {
+    "type": "way",
+    "id": 177144178,
+    "center": {
+      "lat": 41.5507844,
+      "lon": 21.9756321
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 177144179,
+    "center": {
+      "lat": 41.5511227,
+      "lon": 21.9738243
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 194459408,
+    "center": {
+      "lat": 41.1151191,
+      "lon": 20.790625
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "limestone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 194640359,
+    "center": {
+      "lat": 40.9965933,
+      "lon": 20.7973203
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 212703196,
+    "center": {
+      "lat": 41.4324514,
+      "lon": 22.6300225
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "int_name": "Carevi Kuli",
+      "name": "Цареви Кули",
+      "name:en": "Czar’s Towers",
+      "tourism": "attraction",
+      "wikidata": "Q7625334",
+      "wikipedia": "mk:Цареви Кули"
+    }
+  },
+  {
+    "type": "way",
+    "id": 422287440,
+    "center": {
+      "lat": 41.5530794,
+      "lon": 21.9735964
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "citywalls"
+    }
+  },
+  {
+    "type": "way",
+    "id": 474873958,
+    "center": {
+      "lat": 42.0008134,
+      "lon": 21.4335243
+    },
+    "tags": {
+      "alt_name": "Тврдина Кале",
+      "alt_name:mk": "Скопска тврдина",
+      "alt_name:sr": "Скопска тврђава",
+      "area": "yes",
+      "fee": "no",
+      "historic": "castle",
+      "int_name": "Skopsko Kale",
+      "name": "Скопско кале",
+      "name:en": "Skopje Fortress",
+      "name:it": "Fortezza di Kale",
+      "name:ru": "Крепость Скопье",
+      "name:sq": "Kalaja e Shkupit",
+      "name:sr": "Скопско кале",
+      "name:tr": "Üsküp Kalesi",
+      "opening_hours": "07:00-18:00",
+      "ruins": "yes",
+      "tourism": "attraction",
+      "wheelchair": "limited",
+      "wikidata": "Q1262367",
+      "wikimedia_commons": "Category:Skopje Fortress",
+      "wikipedia": "mk:Скопско Кале"
+    }
+  },
+  {
+    "type": "way",
+    "id": 899461223,
+    "center": {
+      "lat": 41.29937,
+      "lon": 21.5896205
+    },
+    "tags": {
+      "access": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Марков Ѕид",
+      "name:en": "Marko's Wall",
+      "wikidata": "Q123035162",
+      "wikipedia": "mk:Марков Ѕид (Прилепец)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1109661815,
+    "center": {
+      "lat": 41.877182,
+      "lon": 22.5026473
+    },
+    "tags": {
+      "access": "yes",
+      "historic": "ruins",
+      "historic:civilization": "ancient_roman",
+      "name": "Viničko Kale",
+      "ruins": "castle",
+      "wikidata": "Q3078451",
+      "wikipedia": "en:Viničko Kale"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1127758201,
+    "center": {
+      "lat": 41.0155657,
+      "lon": 21.3312769
+    },
+    "tags": {
+      "access": "unknown",
+      "barrier": "city_wall",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Битолска Тврдина",
+      "name:en": "Fortress of Bitola",
+      "name:mk": "Битолска Тврдина",
+      "wikidata": "Q3078416",
+      "wikipedia": "mk:Битолска тврдина"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1303719327,
+    "center": {
+      "lat": 41.8381737,
+      "lon": 21.6992332
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Маркови Кули",
+      "name:en": "Marko's Towers",
+      "name:mk": "Маркови Кули",
+      "wikidata": "Q15726665",
+      "wikipedia": "mk:Маркови Кули (Летевци)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1312594768,
+    "center": {
+      "lat": 41.4481748,
+      "lon": 20.5932989
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Свети Град",
+      "name:en": "Sveti Grad",
+      "name:mk": "Свети Град",
+      "wikidata": "Q12906904",
+      "wikipedia": "mk:Кале (Коџаџик)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1485487440,
+    "center": {
+      "lat": 41.1152019,
+      "lon": 20.791346
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "citywalls",
+      "material": "limestone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1495464946,
+    "center": {
+      "lat": 41.1146015,
+      "lon": 20.7910283
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "height": "10",
+      "historic": "citywalls",
+      "material": "limestone"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1558101510,
+    "center": {
+      "lat": 41.7012766,
+      "lon": 21.7893999
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "wikidata": "Q20567156",
+      "wikipedia": "mk:Велешка тврдина"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1562527600,
+    "center": {
+      "lat": 42.0010803,
+      "lon": 21.4320942
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "building:material": "stone",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "wikidata": "Q1262367"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 6620184,
+    "center": {
+      "lat": 41.361658,
+      "lon": 21.5385014
+    },
+    "tags": {
+      "access": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "landuse": "meadow",
+      "name": "Маркови Кули",
+      "name:en": "Marko's Towers",
+      "name:mk": "Маркови Кули",
+      "ruins": "wall",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q1283784",
+      "wikipedia": "en:Markovi Kuli"
+    }
+  }
+]

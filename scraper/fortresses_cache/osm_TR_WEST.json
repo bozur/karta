@@ -1,0 +1,2771 @@
+[
+  {
+    "type": "node",
+    "id": 4353187835,
+    "lat": 40.4964979,
+    "lon": 26.7342384,
+    "tags": {
+      "historic": "castle",
+      "name": "Çimpe Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4855762130,
+    "lat": 40.2320529,
+    "lon": 26.4376742,
+    "tags": {
+      "historic": "castle",
+      "name": "Akbaş Kalesi",
+      "name:en": "Akbaş Castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6240703106,
+    "lat": 41.7740882,
+    "lon": 27.9450452,
+    "tags": {
+      "historic": "castle",
+      "name": "Bezirgan Tepe Kalesi",
+      "ruins": "yes",
+      "website": "https://kirklarelienvanteri.gov.tr/bezirgan-tepe-kalesi-567"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6629594778,
+    "lat": 42.0312211,
+    "lon": 27.3273754,
+    "tags": {
+      "historic": "castle",
+      "name": "Çağlayık Ayazma Kalesi",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6630397322,
+    "lat": 41.6297463,
+    "lon": 27.5661188,
+    "tags": {
+      "historic": "castle",
+      "name": "Erenler Tavşanhisar Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902400"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6630397324,
+    "lat": 41.6953629,
+    "lon": 27.5156236,
+    "tags": {
+      "historic": "castle",
+      "name": "Çayırdere Badem Tepe Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902387"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6630397598,
+    "lat": 41.7552023,
+    "lon": 27.5131506,
+    "tags": {
+      "historic": "castle",
+      "name": "Kurudere Çayırköy Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902386"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7177998220,
+    "lat": 41.419602,
+    "lon": 28.189778,
+    "tags": {
+      "historic": "castle",
+      "name": "Binkılıç Bizans Kalesi",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9252958337,
+    "lat": 40.8647943,
+    "lon": 28.9957822,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Henry Bulwer Şatosu"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9708710318,
+    "lat": 41.0721481,
+    "lon": 28.6298674,
+    "tags": {
+      "addr:housenumber": "42",
+      "addr:street": "Akçaburgaz Caddesi",
+      "historic": "castle",
+      "name": "tab ilaç"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11476324448,
+    "lat": 39.8871651,
+    "lon": 27.2277963,
+    "tags": {
+      "access": "yes",
+      "historic": "ruins",
+      "historic:civilization": "roman",
+      "name": "Asar Kalesi",
+      "ruins": "castle",
+      "wikipedia": "tr:Asar Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11610444120,
+    "lat": 41.8275028,
+    "lon": 27.833975,
+    "tags": {
+      "historic": "castle",
+      "name": "Kale Harabeleri",
+      "name:tr": "Tepebaşı Kalesi",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11649816898,
+    "lat": 40.4499116,
+    "lon": 27.7894462,
+    "tags": {
+      "access": "no",
+      "alt_name": "Dydema Kalesi;Moukhlia;Moukhlies",
+      "historic": "fort",
+      "name": "Muhla Kalesi",
+      "wikidata": "Q133236652"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11649816899,
+    "lat": 40.3856246,
+    "lon": 27.8731196,
+    "tags": {
+      "access": "no",
+      "historic": "fort",
+      "name": "Kyzikos Altıgen Kule",
+      "name:en": "Kyzikos Hexagon Tower",
+      "name:es": "Torre hexagonal de Cícico",
+      "name:fr": "Tour hexagonale de Cyzique"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12184091750,
+    "lat": 41.8362643,
+    "lon": 27.0626105,
+    "tags": {
+      "alt_name": "Yoğuntaş Kalesi; Poloz Kalesi; Skopelos",
+      "historic": "castle",
+      "name": "Polos Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q123912868",
+      "wikipedia": "tr:Polos Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12308810122,
+    "lat": 41.0372311,
+    "lon": 27.4263268,
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "motte",
+      "historic": "archaeological_site",
+      "name": "Karakaya Kalesi",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12308810835,
+    "lat": 40.8498354,
+    "lon": 27.4127394,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Naip Kalesi",
+      "ruins": "yes",
+      "website": "https://www.kulturportali.gov.tr/turkiye/tekirdag/gezilecekyer/naip-kalesi",
+      "wikidata": "Q131902361"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12468795329,
+    "lat": 39.7470823,
+    "lon": 26.276307,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Astisyon Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12480123201,
+    "lat": 40.9892768,
+    "lon": 27.859531,
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12647689269,
+    "lat": 39.3826549,
+    "lon": 26.5850214,
+    "tags": {
+      "historic": "fort",
+      "name": "Pordoselene Kulesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12768472401,
+    "lat": 41.0168929,
+    "lon": 28.9727768,
+    "tags": {
+      "addr:street": "Bankacilar 1",
+      "fee": "no",
+      "historic": "castle",
+      "name": "Padişah Mahfili - Yeni Cami",
+      "name:en": "Sultans Pavillion - the new Mosque"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13339262390,
+    "lat": 41.9621479,
+    "lon": 27.9155125,
+    "tags": {
+      "historic": "fort",
+      "name": "Sislioba Kalesi",
+      "wikidata": "Q131902391"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13700786595,
+    "lat": 40.1629593,
+    "lon": 27.5875916,
+    "tags": {
+      "historic": "fort",
+      "name": "Dereköy Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13923147620,
+    "lat": 41.6813007,
+    "lon": 27.6669217,
+    "tags": {
+      "historic": "castle",
+      "name": "Kazandere Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q139429188"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13923188160,
+    "lat": 41.7595222,
+    "lon": 27.3048129,
+    "tags": {
+      "historic": "castle",
+      "name": "Yündalan Büyük Kale",
+      "ruins": "yes",
+      "wikidata": "Q131902384"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13926209963,
+    "lat": 41.7069514,
+    "lon": 27.8261872,
+    "tags": {
+      "historic": "castle",
+      "name": "Korualtı Çingene Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902393"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13926228322,
+    "lat": 41.8676092,
+    "lon": 27.5106453,
+    "tags": {
+      "historic": "castle",
+      "name": "Mermer Ocağı Üstü Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902395"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13926237147,
+    "lat": 41.8603846,
+    "lon": 27.475937,
+    "tags": {
+      "historic": "castle",
+      "name": "Çukurpınar Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902380"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13926245118,
+    "lat": 41.6839011,
+    "lon": 27.9608724,
+    "tags": {
+      "historic": "castle",
+      "name": "Hamidiye Yanık Kale",
+      "ruins": "yes",
+      "wikidata": "Q131902392"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13926245125,
+    "lat": 41.8673886,
+    "lon": 27.4035474,
+    "tags": {
+      "historic": "castle",
+      "name": "Armağan Dolapdere Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902394"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13926261844,
+    "lat": 41.9062247,
+    "lon": 27.4264646,
+    "tags": {
+      "historic": "castle",
+      "name": "Karadere Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902399"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13928811793,
+    "lat": 41.6036948,
+    "lon": 27.8670169,
+    "tags": {
+      "historic": "castle",
+      "name": "Akpınar Yoztarla Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902068"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13928877354,
+    "lat": 41.8756351,
+    "lon": 27.3541207,
+    "tags": {
+      "historic": "castle",
+      "name": "Koruköy Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902383"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13928910947,
+    "lat": 41.8318124,
+    "lon": 27.3993064,
+    "tags": {
+      "historic": "castle",
+      "name": "Çukurpınar Kışlalar Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902385"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13928919033,
+    "lat": 41.835975,
+    "lon": 27.3943627,
+    "tags": {
+      "historic": "castle",
+      "name": "Düzorman Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902382"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13928919034,
+    "lat": 41.8082056,
+    "lon": 27.3428066,
+    "tags": {
+      "historic": "castle",
+      "name": "Kızılcageren Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902342"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13929251868,
+    "lat": 41.7826184,
+    "lon": 27.3432091,
+    "tags": {
+      "historic": "castle",
+      "name": "Gürgendere Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902381"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13938747778,
+    "lat": 41.9009205,
+    "lon": 27.2825369,
+    "tags": {
+      "historic": "castle",
+      "name": "Kuzulu Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902379"
+    }
+  },
+  {
+    "type": "node",
+    "id": 14165459569,
+    "lat": 39.3784785,
+    "lon": 26.7270704,
+    "tags": {
+      "historic": "castle",
+      "name": "Daskaleio Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 220481156,
+    "center": {
+      "lat": 39.1321314,
+      "lon": 27.1843188
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "citadel",
+      "historic": "archaeological_site",
+      "historic:civilization": "ancient_greek",
+      "name": "Pergamon Akropolü",
+      "name:de": "Akropolis von Pergamon",
+      "name:el": "Ακρόπολη Περγάμου",
+      "name:en": "Pergamon Acropolis",
+      "name:es": "Acrópolis de Pérgamo",
+      "name:fr": "Acropole de Pergame",
+      "name:la": "Acropolis Pergami",
+      "name:pt": "Acrópole de Pérgamo",
+      "name:ru": "Акрополь Пергама",
+      "name:tr": "Pergamon Akropolü",
+      "tourism": "attraction",
+      "wikidata": "Q18986",
+      "wikimedia_commons": "Category:Pergamon",
+      "wikipedia": "es:Pérgamo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 235113134,
+    "center": {
+      "lat": 40.1463739,
+      "lon": 26.399107
+    },
+    "tags": {
+      "alt_name": "Kale-i Sultaniye;Kal'a-i Sultaniye",
+      "historic": "castle",
+      "name": "Çimenlik Kalesi",
+      "name:el": "Φρούριο Τσιμενλίκ",
+      "name:en": "Çimenlik Fortress",
+      "wikidata": "Q6043340",
+      "wikimedia_commons": "File:Çanakkale, Turkey. Cimenlik Castle, now military museum - panoramio.jpg",
+      "wikipedia": "en:Çimenlik Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 261912752,
+    "center": {
+      "lat": 40.1463268,
+      "lon": 26.399213
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 335415778,
+    "center": {
+      "lat": 41.01281,
+      "lon": 28.9840154
+    },
+    "tags": {
+      "architect": "Mimar Sinan",
+      "castle_type": "palace",
+      "email": "contact@muze.gen.tr",
+      "historic": "castle",
+      "name": "Topkapı Sarayı",
+      "name:ar": "قصر طوب قابي",
+      "name:ckb": "کۆشکی تۆپقاپی",
+      "name:da": "Topkapi-paladset",
+      "name:de": "Topkapi-Palast",
+      "name:el": "Τοπ Καπί",
+      "name:en": "Topkapı Palace",
+      "name:es": "Palacio de Topkapı",
+      "name:fa": "کاخ توپ‌قاپی",
+      "name:fr": "Palais de Topkapı",
+      "name:hi": "टोपकापी महल",
+      "name:it": "Palazzo Topkapı",
+      "name:kk-Arab": "توپقاپى",
+      "name:ko": "톱카프 궁전",
+      "name:ml": "ടോപ്കാപി കൊട്ടാരം",
+      "name:pnb": "توپ قاپی محل",
+      "name:ru": "дворец Топкапы",
+      "name:sv": "Topkapipalatset",
+      "name:ta": "தொப்காப்பி மாளிகை",
+      "name:tr": "Topkapı Sarayı",
+      "name:uk": "Палац Топкапи",
+      "name:ur": "توپ قاپی محل",
+      "start_date": "1545",
+      "tourism": "attraction",
+      "website": "https://muze.gen.tr/",
+      "wheelchair": "limited",
+      "wikidata": "Q170495",
+      "wikimedia_commons": "Category:Topkapı Palace",
+      "wikipedia": "tr:Topkapı Sarayı"
+    }
+  },
+  {
+    "type": "way",
+    "id": 383742910,
+    "center": {
+      "lat": 41.6569494,
+      "lon": 26.4977293
+    },
+    "tags": {
+      "area": "yes",
+      "historic": "fort",
+      "name": "Arda (Maraş) Tabyası"
+    }
+  },
+  {
+    "type": "way",
+    "id": 500237751,
+    "center": {
+      "lat": 40.1466478,
+      "lon": 26.3802938
+    },
+    "tags": {
+      "alt_name": "Σαρί Κουλέ",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Sarı Kule",
+      "name:el": "Κίτρινος Πύργος",
+      "name:en": "Yellow Tower",
+      "source": "bing",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "way",
+    "id": 705649458,
+    "center": {
+      "lat": 41.6968811,
+      "lon": 27.5258482
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Çayırdere Taşağıl Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902396"
+    }
+  },
+  {
+    "type": "way",
+    "id": 705649459,
+    "center": {
+      "lat": 41.7584097,
+      "lon": 27.6367468
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Yenice Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902390"
+    }
+  },
+  {
+    "type": "way",
+    "id": 705649461,
+    "center": {
+      "lat": 41.7283573,
+      "lon": 27.5795218
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Evciler Viran Kale",
+      "ruins": "yes",
+      "wikidata": "Q131902388"
+    }
+  },
+  {
+    "type": "way",
+    "id": 705649462,
+    "center": {
+      "lat": 41.7743102,
+      "lon": 27.6062688
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Evciler Mayadağ Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902389"
+    }
+  },
+  {
+    "type": "way",
+    "id": 706728513,
+    "center": {
+      "lat": 41.6261343,
+      "lon": 27.9339048
+    },
+    "tags": {
+      "alt_name": "Cenevizliler Kalesi",
+      "building": "yes",
+      "historic": "castle",
+      "name": "Osmançe Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902069"
+    }
+  },
+  {
+    "type": "way",
+    "id": 724201508,
+    "center": {
+      "lat": 41.9573938,
+      "lon": 27.1719655
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Kale Harabeleri",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 844800281,
+    "center": {
+      "lat": 40.0423848,
+      "lon": 26.1876363
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Seddülbahir Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 844800282,
+    "center": {
+      "lat": 40.0413851,
+      "lon": 26.1886789
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Seddülbahir Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 846780662,
+    "center": {
+      "lat": 41.703738,
+      "lon": 26.5019792
+    },
+    "tags": {
+      "barrier": "fence",
+      "historic": "fort",
+      "name": "Aynalı Tabyası",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1002590664,
+    "center": {
+      "lat": 40.8647349,
+      "lon": 28.9956932
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "man_made": "tower",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1002590665,
+    "center": {
+      "lat": 40.8647858,
+      "lon": 28.9957681
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "man_made": "tower",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1022109885,
+    "center": {
+      "lat": 41.6293813,
+      "lon": 27.514991
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "name": "Pınarhisar Kalesi",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1026113981,
+    "center": {
+      "lat": 40.5954964,
+      "lon": 26.3270823
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "height": "5",
+      "historic": "castle",
+      "name": "Karaincirli Gözetleme Kulesi",
+      "wikidata": "Q133236050"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1035943038,
+    "center": {
+      "lat": 40.9930397,
+      "lon": 28.9232092
+    },
+    "tags": {
+      "alt_name": "Yedikule Hısarı",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Yedikule Zindanları",
+      "name:en": "Yedikule Fortress",
+      "wikidata": "Q632795",
+      "wikimedia_commons": "Category:Yedikule Fortress",
+      "wikipedia": "tr:Yedikule Zindanları"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1135419612,
+    "center": {
+      "lat": 39.9925958,
+      "lon": 26.1860813
+    },
+    "tags": {
+      "access": "yes",
+      "building": "yes",
+      "historic": "fort",
+      "layer": "1",
+      "name": "Orhaniye Tabyası",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1193101391,
+    "center": {
+      "lat": 41.0906365,
+      "lon": 28.5204283
+    },
+    "tags": {
+      "access": "unknown",
+      "alt_name": "Ahmediye Kalesi",
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Episkopeia Kalesi",
+      "website": "https://kulturenvanteri.com/yer/episkopeia-kalesi/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1316378521,
+    "center": {
+      "lat": 41.8360472,
+      "lon": 27.0622806
+    },
+    "tags": {
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1316378524,
+    "center": {
+      "lat": 41.8363493,
+      "lon": 27.0625907
+    },
+    "tags": {
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1393680171,
+    "center": {
+      "lat": 41.6287655,
+      "lon": 27.5147887
+    },
+    "tags": {
+      "building": "ruins",
+      "castle_type": "castle",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1415468390,
+    "center": {
+      "lat": 41.4077815,
+      "lon": 27.3471086
+    },
+    "tags": {
+      "access": "yes",
+      "building": "ruins",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "name": "Lüleburgaz Kalesi Kalıntıları",
+      "ruins": "yes",
+      "wikidata": "Q131901950",
+      "wikimedia_commons": "Category:Lüleburgaz Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1449612725,
+    "center": {
+      "lat": 39.3261638,
+      "lon": 26.6986967
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Ayvalık Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1466021504,
+    "center": {
+      "lat": 41.8086471,
+      "lon": 27.2144129
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Keçikale Kalesi",
+      "ruins": "yes",
+      "wikidata": "Q131902258"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1495846141,
+    "center": {
+      "lat": 40.1464259,
+      "lon": 26.3996666
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "name": "Baruthane"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1536604394,
+    "center": {
+      "lat": 39.8361663,
+      "lon": 26.0723685
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Bozcaada Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1584591020,
+    "center": {
+      "lat": 40.1698212,
+      "lon": 26.36907
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "name": "Çamburnu Kalesi",
+      "start_date": "1807-1820"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1585463219,
+    "center": {
+      "lat": 39.4897555,
+      "lon": 26.3340939
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "layer": "1",
+      "name": "Batı Kapısı"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 7330312,
+    "center": {
+      "lat": 40.1477785,
+      "lon": 26.3796166
+    },
+    "tags": {
+      "building": "ruins",
+      "historic": "castle",
+      "image": "https://www.kulturportali.gov.tr/contents/images/%c3%87ANAKKALE_%20kilitbahir%20kalesi%20yandan%20g%c3%b6r%c3%bcn%c3%bcm.jpg",
+      "name": "Kilitbahir Kalesi",
+      "name:el": "Κάστρο Κιλιτμπαχίρ",
+      "source": "bing",
+      "type": "multipolygon",
+      "website": "https://www.kulturportali.gov.tr/turkiye/canakkale/gezilecekyer/kilitbahir-kalesi",
+      "wikidata": "Q6058053",
+      "wikimedia_commons": "Category:Kilitbahir Castle",
+      "wikipedia": "tr:Kilitbahir Kalesi"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 8120955,
+    "center": {
+      "lat": 41.0063974,
+      "lon": 28.9748082
+    },
+    "tags": {
+      "building": "museum",
+      "castle_type": "palace",
+      "historic": "castle",
+      "name": "İbrahim Paşa Sarayı",
+      "name:ar": "قصر ابراهيم باشا",
+      "name:de": "Ibrahim Pascha Palast",
+      "name:en": "Ibrahim Pasha Palace",
+      "name:fa": "کاخ ابراهیم پاشا",
+      "type": "multipolygon",
+      "wheelchair": "limited",
+      "wikidata": "Q1655940"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 10311636,
+    "center": {
+      "lat": 39.4793596,
+      "lon": 26.0643072
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Babakale Kalesi",
+      "name:en": "Babakale Castle",
+      "type": "multipolygon",
+      "wikidata": "Q20473200"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1581236397,
+    "lat": 41.0861328,
+    "lon": 31.0924927,
+    "tags": {
+      "historic": "castle",
+      "name": "Ceneviz Kalesi",
+      "seamark:light:character": "Fl",
+      "seamark:light:colour": "white",
+      "seamark:light:height": "15",
+      "seamark:light:period": "5",
+      "seamark:light:range": "10",
+      "seamark:light:reference": "E 5829.3",
+      "seamark:light:sequence": "0.5+(4.5)",
+      "seamark:name": "Akckoca Kale",
+      "seamark:type": "light_minor",
+      "source": "US NGA Pub. 113. 2011-10-20."
+    }
+  },
+  {
+    "type": "node",
+    "id": 2201713283,
+    "lat": 41.2140768,
+    "lon": 29.1106021,
+    "tags": {
+      "historic": "castle",
+      "name": "Garipçe Kalesi",
+      "tourism": "viewpoint",
+      "wikidata": "Q19611309",
+      "wikimedia_commons": "Category:Garipçe Castle",
+      "wikipedia": "tr:Garipçe Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2201720559,
+    "lat": 41.1820279,
+    "lon": 29.0746658,
+    "tags": {
+      "historic": "castle",
+      "name": "Rumeli Kavağı Tabyaları"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2418361093,
+    "lat": 41.2886988,
+    "lon": 31.4195907,
+    "tags": {
+      "historic": "castle",
+      "name": "Ereğli Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3842144057,
+    "lat": 41.1085896,
+    "lon": 29.0106977,
+    "tags": {
+      "historic": "fort",
+      "name": "Süvari Birliği Nalbanthanesi",
+      "note": "Forbidden to enter",
+      "wheelchair": "no"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3856203232,
+    "lat": 41.139888,
+    "lon": 30.0987069,
+    "tags": {
+      "historic": "castle",
+      "name": "Seyrek Castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7426511271,
+    "lat": 39.4072264,
+    "lon": 29.236146,
+    "tags": {
+      "alt_name": "Acrocus",
+      "castle_type": "fortress",
+      "description": "Ottoman Castle; Vlad Tepes, the Prince of Wallachia, called the Impaler (Dracula), was imprisoned in the castle.",
+      "historic": "castle",
+      "name": "Eğrigöz Kalesi",
+      "name:en": "Eğrigöz Castle",
+      "name:tr": "Eğrigöz Kalesi",
+      "source": "https://tr.wikipedia.org/wiki/Emet;https://www.dailysabah.com/feature/2019/06/21/memories-of-vlad-the-impaler-the-most-brutal-man-of-the-past-millennium;http://www.kutahyaarsiv.com/haber-bu_kaleden_sadece_drakula_kacabildi-3951.html",
+      "wikidata": "Q131902253"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7816988589,
+    "lat": 41.0185817,
+    "lon": 29.6458173,
+    "tags": {
+      "historic": "castle",
+      "name": "Sarıkavak Kalesi",
+      "website": "https://aktuelarkeoloji.com.tr/kategori/blog-yazarligi/santorini-volkani-ve-minoan-puskurmesinin-turkiye-deki-izleri",
+      "wikidata": "Q131902164"
+    }
+  },
+  {
+    "type": "way",
+    "id": 48733129,
+    "center": {
+      "lat": 41.1191757,
+      "lon": 29.0261277
+    },
+    "tags": {
+      "addr:city": "İstanbul",
+      "addr:district": "Sarıyer",
+      "addr:housenumber": "194",
+      "addr:neighbourhood": "Darüşşafaka Mahallesi",
+      "addr:postcode": "34398",
+      "addr:street": "Büyükdere Caddesi",
+      "alt_name": "Maslak Kasırları",
+      "email": "info@millisaraylar.gov.tr",
+      "fax": "+90 212 259 3292",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "name": "Maslak Kasrı",
+      "name:en": "Maslak Pavilion",
+      "name:ru": "Маслак касры",
+      "opening_hours": "Tu-Su 09:00-17:00",
+      "phone": "+90 212 346 1907",
+      "tourism": "museum",
+      "website": "https://millisaraylar.gov.tr/Lokasyon/10/maslak-kasri",
+      "wikidata": "Q6783457",
+      "wikimedia_commons": "Category:Maslak Pavilion",
+      "wikipedia": "tr:Maslak Kasrı"
+    }
+  },
+  {
+    "type": "way",
+    "id": 157107271,
+    "center": {
+      "lat": 40.4800703,
+      "lon": 29.2965994
+    },
+    "tags": {
+      "barrier": "wall",
+      "historic": "castle",
+      "name": "Orhangazi Kalesi",
+      "source": "Bing",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 191927817,
+    "center": {
+      "lat": 40.144047,
+      "lon": 29.9901562
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Belekoma",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 192214684,
+    "center": {
+      "lat": 39.4191037,
+      "lon": 29.9710572
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Kütahya Kalesi",
+      "name:en": "Kütahya Castle",
+      "name:tr": "Kütahya Kalesi",
+      "source": "bing",
+      "tourism": "attraction",
+      "wikipedia": "tr:Kütahya Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 323608592,
+    "center": {
+      "lat": 40.2017107,
+      "lon": 29.215722
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Kestel Kalesi",
+      "wheelchair": "limited"
+    }
+  },
+  {
+    "type": "way",
+    "id": 347505178,
+    "center": {
+      "lat": 41.1260855,
+      "lon": 29.0703202
+    },
+    "tags": {
+      "addr:city": "Istanbul",
+      "addr:district": "Sarıyer",
+      "addr:housenumber": "46",
+      "addr:neighbourhood": "Yeniköy",
+      "addr:postcode": "34464",
+      "addr:street": "Köybaşı Caddesi",
+      "building": "yes",
+      "castle_type": "palace",
+      "contact:website": "https://www.bmeia.gv.at/kf-istanbul/ueber-uns/geschichte/",
+      "historic": "castle",
+      "name": "Palais Yeniköy",
+      "name:en": "Palais Yeniköy",
+      "wikimedia_commons": "File:Csm Palais Yenikoy 1 247e989bf0.jpg"
+    }
+  },
+  {
+    "type": "way",
+    "id": 372680297,
+    "center": {
+      "lat": 40.7710045,
+      "lon": 29.4320453
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "image": "https://www.kulturportali.gov.tr/repoKulturPortali/large/18072014/c70b1da2-19f6-47e4-abe1-362333975926.jpg?format=jpg&quality=50",
+      "name": "Eskihisar Kalesi",
+      "tourism": "attraction",
+      "website": "https://www.gebze.gov.tr/eskihisar-kalesi",
+      "wikidata": "Q114742350",
+      "wikimedia_commons": "Category:Eskihisar Castle",
+      "wikipedia": "tr:Eskihisar Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 372688942,
+    "center": {
+      "lat": 40.7706513,
+      "lon": 29.4312773
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 385427434,
+    "center": {
+      "lat": 41.1399691,
+      "lon": 30.098709
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Seyrek Ceneviz Kalesi",
+      "name:en": "Seyrek Geneose Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 471559737,
+    "center": {
+      "lat": 40.8906414,
+      "lon": 30.4362461
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "byzantine",
+      "historic:period": "byzantine",
+      "name": "Harmantepe Kalesi",
+      "name:en": "Harmantepe Castle",
+      "name:tr": "Harmantepe Kalesi",
+      "ruins": "yes",
+      "source": "mapbox",
+      "tourism": "attraction",
+      "wikidata": "Q20474472",
+      "wikimedia_commons": "Category:Harmantepe Castle",
+      "wikipedia": "tr:Harmantepe Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 498861861,
+    "center": {
+      "lat": 41.0434656,
+      "lon": 29.01531
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "palace",
+      "historic": "castle",
+      "image": "https://photos.app.goo.gl/3aPXMosChq29a9w68",
+      "name": "Çırağan Sarayı",
+      "name:de": "Ciragan-Palast",
+      "name:en": "Ciragan Palace",
+      "name:it": "Palazzo di Çırağan",
+      "name:ru": "Дворец Чыраган",
+      "wikidata": "Q273225",
+      "wikimedia_commons": "Category:Çırağan Palace",
+      "wikipedia": "tr:Çırağan Sarayı"
+    }
+  },
+  {
+    "type": "way",
+    "id": 582310548,
+    "center": {
+      "lat": 41.2239408,
+      "lon": 29.2171795
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "name": "Riva Kalesi",
+      "wikidata": "Q23586307",
+      "wikimedia_commons": "Category:Riva Castle",
+      "wikipedia": "tr:Riva Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 643467902,
+    "center": {
+      "lat": 41.1815938,
+      "lon": 29.6091743
+    },
+    "tags": {
+      "alt_name": "Ocaklı Ada Kalesi",
+      "building": "yes",
+      "castle_type": "tower",
+      "historic": "castle",
+      "historic:civilization": "middle-ages",
+      "image": "https://www.gezginrehberler.com/wp-content/uploads/2018/05/ocakli-ada-kalesi-2.jpg",
+      "name": "Şile Kalesi",
+      "name:en": "Şile Castle",
+      "name:it": "Castello di Şile",
+      "name:tr": "Şile Kalesi",
+      "wikidata": "Q91682094",
+      "wikimedia_commons": "Category:Şile Castle",
+      "wikipedia": "tr:Şile Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 688720068,
+    "center": {
+      "lat": 41.1785865,
+      "lon": 29.0948099
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Yoros Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 717160694,
+    "center": {
+      "lat": 41.2118807,
+      "lon": 29.2000362
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "İnegöl Fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 895150392,
+    "center": {
+      "lat": 41.0442707,
+      "lon": 29.0151496
+    },
+    "tags": {
+      "access": "private",
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Çırağan Sarayı Geçidi",
+      "wikidata": "Q122987748",
+      "wikimedia_commons": "Category:Çırağan Sarayı Geçidi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1009073883,
+    "center": {
+      "lat": 40.8068833,
+      "lon": 29.7835305
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1291245620,
+    "center": {
+      "lat": 40.7843269,
+      "lon": 29.6128694
+    },
+    "tags": {
+      "access": "permissive",
+      "building": "yes",
+      "check_date": "2024-06-11",
+      "description": "Hereke Kalesi, Kocaeli'nin Körfez ilçesinde bulunan, 640'lı yıllarda Roma İmparatorluğu döneminde yapıldığı tahmin edilen bir kaledir.İzmit'in fethi sırasında İzmit'ten kaçanlar Hereke Kalesi'ne sığınır ve durumu öğrenen Orhan Gazi, Ali Bey'i başbuğ olara",
+      "fixme": "Hereke Kalesi Kültür Turizm Bakanlığı ve Kocaeli Büyükşehir Belediyesinin ortak çalışmalarıyla restore edilmiştir.",
+      "historic": "fort",
+      "image": "https://tr.wikipedia.org/wiki/Hereke_Kalesi#/media/Dosya:Hereke_kalesi_(1)_01.jpg",
+      "name": "Tarihi Hereke Kalesi",
+      "note": "Kocaeli ilinin günümüze kadar sağlam yapıda kalmış bir kültür mirasıdır.",
+      "source": "local knowledge;aerial imagery;gps;survey",
+      "start_date": "1326",
+      "website": "https://herekeli.com/hereke/",
+      "wikidata": "Q106858944",
+      "wikimedia_commons": "File:Hereke kalesi (1) 01.jpg",
+      "wikipedia": "tr:Hereke Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1460835621,
+    "center": {
+      "lat": 40.9851702,
+      "lon": 29.2275674
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "source": "microsoft/BuildingFootprints"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1526838047,
+    "center": {
+      "lat": 41.214184,
+      "lon": 29.110437
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 7318154,
+    "center": {
+      "lat": 41.0849152,
+      "lon": 29.0560944
+    },
+    "tags": {
+      "addr:postcode": "34470",
+      "alt_name": "Rumeli Hisar;Rumelihisarı;Rumelihisarıı",
+      "building": "castle",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ottoman",
+      "museum": "history",
+      "name": "Rumeli Hisarı",
+      "name:en": "Rumeli Fortress",
+      "name:ru": "Крепость Румелихисар",
+      "name:uk": "Румелі Хісари",
+      "opening_hours": "Th-Tu 09:00-17:00",
+      "source": "bing",
+      "tourism": "museum",
+      "type": "multipolygon",
+      "website": "https://muze.gen.tr/muze-detay/rumeli",
+      "wikidata": "Q90801",
+      "wikimedia_commons": "Category:Rumeli Hisarı",
+      "wikipedia": "tr:Rumeli Hisarı"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13234926,
+    "center": {
+      "lat": 41.0820916,
+      "lon": 29.0670194
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "description": "Anadolu Hisarı (Güzelce Hisarı olarak da bilinir), İstanbul'un Anadoluhisarı semtinde, Göksu Deresi'nin İstanbul Boğazı'na döküldüğü yerdedir.",
+      "historic": "castle",
+      "layer": "1",
+      "museum": "history",
+      "name": "Anadolu Hisarı",
+      "name:ar": "قلعة الأناضول",
+      "name:en": "Anadoluhisarı",
+      "name:ru": "Анадолухисар",
+      "name:ur": "اناضول حصار",
+      "name:zh": "安纳托利亚堡垒",
+      "start_date": "1393",
+      "type": "multipolygon",
+      "wikidata": "Q81650",
+      "wikimedia_commons": "Category:Anadolu Hisarı",
+      "wikipedia": "tr:Anadolu Hisarı",
+      "wikipedia:en": "en:Anadoluhisarı"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 13864528,
+    "center": {
+      "lat": 41.249138,
+      "lon": 29.0355421
+    },
+    "tags": {
+      "access": "unknown",
+      "historic": "fort",
+      "historic:civilization": "byzantine",
+      "name": "Kilyos Kalesi",
+      "start_date": "500s",
+      "type": "multipolygon",
+      "wikidata": "Q131901919"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1717798729,
+    "lat": 36.6573322,
+    "lon": 28.0942693,
+    "tags": {
+      "historic": "castle",
+      "name": "Thyssanos",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1936293144,
+    "lat": 38.4137835,
+    "lon": 27.1449561,
+    "tags": {
+      "castle_type": "citadel",
+      "ele": "186",
+      "historic": "castle",
+      "name": "Kadifekale",
+      "name:ru": "Бархатный замок Кадифекале",
+      "wikidata": "Q4810717",
+      "wikimedia_commons": "Category:Kadifekale",
+      "wikipedia": "tr:Kadifekale"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2117857604,
+    "lat": 38.1945123,
+    "lon": 26.7844611,
+    "tags": {
+      "historic": "castle",
+      "name": "Sığacık Kalesi",
+      "wikidata": "Q6045692",
+      "wikimedia_commons": "Category:Sığacık Castle",
+      "wikipedia": "tr:Sığacık Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2871086535,
+    "lat": 38.6062855,
+    "lon": 27.4331354,
+    "tags": {
+      "historic": "castle",
+      "name": "Sandikkale"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4489983791,
+    "lat": 38.4886293,
+    "lon": 27.0935684,
+    "tags": {
+      "addr:housenumber": "3J",
+      "addr:postcode": "35570",
+      "addr:street": "İnönü Mh. 6732/3. Sokak",
+      "historic": "castle",
+      "name": "Kaya Prestij Konutları A Blok"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4536308344,
+    "lat": 36.574442,
+    "lon": 27.9826599,
+    "tags": {
+      "historic": "castle",
+      "name": "Wind Mill"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4687691340,
+    "lat": 37.0515284,
+    "lon": 28.0843759,
+    "tags": {
+      "historic": "fort",
+      "name": "Datçağız Kalesi",
+      "name:en": "Datcagiz Fortress"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5486051440,
+    "lat": 36.7029097,
+    "lon": 28.1393514,
+    "tags": {
+      "historic": "castle",
+      "name": "Kızılköy",
+      "name:ru": "Кизил Кёй",
+      "old_name": "Hygassos"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7197709875,
+    "lat": 38.375384,
+    "lon": 27.3221076,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "historic:civilization": "ancient_greek"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7266884682,
+    "lat": 38.4787237,
+    "lon": 27.1483799,
+    "tags": {
+      "access": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "ancient_greek",
+      "name": "Felswarte"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7294995710,
+    "lat": 38.342194,
+    "lon": 27.077324,
+    "tags": {
+      "castle_type": "fortification",
+      "historic": "castle",
+      "name": "Çatalkaya"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7294995712,
+    "lat": 38.3319743,
+    "lon": 27.0950967,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Akçakaya"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8440810079,
+    "lat": 38.4171639,
+    "lon": 27.0178887,
+    "tags": {
+      "historic": "castle",
+      "name": "Sancakburnu Kalesi",
+      "wikidata": "Q6063376",
+      "wikipedia": "tr:Sancakburnu Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8464043793,
+    "lat": 37.513413,
+    "lon": 27.5334388,
+    "tags": {
+      "historic": "castle",
+      "name": "Surlar",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11186590328,
+    "lat": 38.663518,
+    "lon": 26.7605057,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "historic:civilization": "ancient_greek",
+      "name": "Archaic City Wall (Herodotean Wall)",
+      "name:tr": "Arkaik Dönem Kent Duvarı (Herodot Duvarı)",
+      "start_date": "590 BC"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11365986797,
+    "lat": 36.6112316,
+    "lon": 28.8582705,
+    "tags": {
+      "historic": "castle",
+      "name": "Kapıdağ Kale"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11901330957,
+    "lat": 36.8855581,
+    "lon": 28.2258954,
+    "tags": {
+      "historic": "ruins",
+      "name": "Yeşilbelde kalesi kalıntıları",
+      "name:en": "Yeşilbelde castle ruins",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13630804669,
+    "lat": 38.3366714,
+    "lon": 27.3754484,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "hellenistic",
+      "name": "Ballıcaoluk Kalesi",
+      "wikidata": "Q131902184"
+    }
+  },
+  {
+    "type": "way",
+    "id": 29094795,
+    "center": {
+      "lat": 37.0318147,
+      "lon": 27.4292652
+    },
+    "tags": {
+      "access": "customers",
+      "barrier": "wall",
+      "castle_type": "castle",
+      "fee": "yes",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Bodrum Kalesi",
+      "name:en": "Bodrum Castle",
+      "name:it": "Castello San Pietro",
+      "name:pl": "Zamek św. Piotra",
+      "name:ru": "Замок святого Петра",
+      "name:zh": "圣彼得城堡",
+      "opening_hours": "09:00-18:30",
+      "source": "bing",
+      "start_date": "1402",
+      "tourism": "attraction",
+      "wikidata": "Q1113602",
+      "wikipedia": "tr:Bodrum Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 116588744,
+    "center": {
+      "lat": 37.7346842,
+      "lon": 27.756917
+    },
+    "tags": {
+      "barrier": "city_wall",
+      "historic": "castle",
+      "name": "Cihanbey Kalesi",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 159555004,
+    "center": {
+      "lat": 36.6275176,
+      "lon": 28.12661
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Asarlik Kale",
+      "ruins": "yes",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 171686486,
+    "center": {
+      "lat": 38.9338062,
+      "lon": 26.9337331
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Çandarlı Kalesi",
+      "wikidata": "Q21523779",
+      "wikimedia_commons": "Category:Çandarlı Castle",
+      "wikipedia": "en:Çandarlı Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 179745298,
+    "center": {
+      "lat": 37.2747802,
+      "lon": 27.7892548
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Beçin Kalesi",
+      "name:en": "Beçin Castle",
+      "name:tr": "Beçin Kalesi",
+      "source": "bing",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 186411898,
+    "center": {
+      "lat": 37.955461,
+      "lon": 27.3681009
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Ayasolouk",
+      "name:en": "The Grand Fortress of Selçuk",
+      "name:zh": "艾亚素鲁克城堡",
+      "opening_hours": "08:30-17:00",
+      "tourism": "attraction",
+      "wikidata": "Q206257",
+      "wikimedia_commons": "Category:Selçuk Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 188785645,
+    "center": {
+      "lat": 38.6142298,
+      "lon": 27.2500216
+    },
+    "tags": {
+      "alt_name": "Sosandra Manastırı;Yoğurtçu Kalesi",
+      "barrier": "wall",
+      "historic": "castle",
+      "name": "Sosandra Kalesi",
+      "name:en": "Yogurtcu Citadel",
+      "source": "bing",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 206898939,
+    "center": {
+      "lat": 38.2428661,
+      "lon": 27.6918766
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Bayındır Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 223179455,
+    "center": {
+      "lat": 37.6390592,
+      "lon": 27.2461666
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Atburgazı Kalesi",
+      "name:en": "Atburgazı Castle",
+      "source": "bing",
+      "tourism": "attraction",
+      "wikidata": "Q126910667",
+      "wikimedia_commons": "Category:Asartepe Castle, Atburgazı"
+    }
+  },
+  {
+    "type": "way",
+    "id": 243323517,
+    "center": {
+      "lat": 38.0244621,
+      "lon": 27.4222807
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Keçikalesi",
+      "source": "bing",
+      "tourism": "attraction",
+      "wikidata": "Q131901836"
+    }
+  },
+  {
+    "type": "way",
+    "id": 245151340,
+    "center": {
+      "lat": 38.2991843,
+      "lon": 28.1236913
+    },
+    "tags": {
+      "historic": "castle",
+      "man_made": "mound",
+      "name": "Yılanlı Kalesi",
+      "source": "bing"
+    }
+  },
+  {
+    "type": "way",
+    "id": 257957616,
+    "center": {
+      "lat": 37.8024666,
+      "lon": 28.3527354
+    },
+    "tags": {
+      "alt_name": "Harpasa;Arpasa;Arpaz",
+      "historic": "castle",
+      "name": "Harpasa Kalesi",
+      "source": "bing",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 330824982,
+    "center": {
+      "lat": 36.6579355,
+      "lon": 28.1339925
+    },
+    "tags": {
+      "historic": "castle",
+      "name": "Bağgediği Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 510792028,
+    "center": {
+      "lat": 37.0318884,
+      "lon": 27.4292668
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "source": "bing"
+    }
+  },
+  {
+    "type": "way",
+    "id": 740168986,
+    "center": {
+      "lat": 37.8635726,
+      "lon": 27.2476785
+    },
+    "tags": {
+      "alt_name": "Kuşadası Kalesi",
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Güvercinada Kalesi",
+      "opening_hours": "Mo-Su 09:00-17:00",
+      "wikidata": "Q126915860",
+      "wikimedia_commons": "Category:Güvercinada",
+      "wikipedia": "en:Güvercinada Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 778608984,
+    "center": {
+      "lat": 38.4865905,
+      "lon": 27.1539623
+    },
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Büyükkale"
+    }
+  },
+  {
+    "type": "way",
+    "id": 884654312,
+    "center": {
+      "lat": 37.4968774,
+      "lon": 27.5262708
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Asarburnu Kalesi",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1076376138,
+    "center": {
+      "lat": 37.7059137,
+      "lon": 27.2859514
+    },
+    "tags": {
+      "alt_name": "Fındıkkale; Fındık Kale; Fındıkkalesi",
+      "building": "ruins",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Fındıklı Kale",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1160672007,
+    "center": {
+      "lat": 38.2421111,
+      "lon": 28.1895262
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Hisar Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1163022158,
+    "center": {
+      "lat": 38.4924174,
+      "lon": 27.1886802
+    },
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "ancient_greek",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1164617779,
+    "center": {
+      "lat": 38.917625,
+      "lon": 26.8123427
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Kız Kulesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1235135357,
+    "center": {
+      "lat": 37.5027101,
+      "lon": 27.5301986
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "man_made": "tower",
+      "name": "Burç",
+      "ruins": "yes",
+      "tower:type": "defensive"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1278897871,
+    "center": {
+      "lat": 37.4528185,
+      "lon": 27.5357434
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Kadi Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1278897934,
+    "center": {
+      "lat": 37.4765193,
+      "lon": 27.5599577
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "fort",
+      "historic:civilization": "byzantine",
+      "name": "Yılanlı Kale",
+      "ruins": "yes",
+      "wikidata": "Q131902192"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1330876016,
+    "center": {
+      "lat": 37.5413072,
+      "lon": 27.6214179
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "historic:civilization": "ancient_greek",
+      "layer": "-1",
+      "name": "Bagarcik Fortress/Upper Settlement",
+      "name:tr": "Bağarcık Kalesi/Yukarı Yerleşke",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1368675873,
+    "center": {
+      "lat": 38.9195662,
+      "lon": 27.88834
+    },
+    "tags": {
+      "access": "yes",
+      "area": "yes",
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Akhisar Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1453350624,
+    "center": {
+      "lat": 37.6474448,
+      "lon": 28.7445528
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Sarnıçgediği Kalesi"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 9664338,
+    "center": {
+      "lat": 36.8505637,
+      "lon": 28.2742596
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "image": "https://muze.gov.tr/s3/SectionPicture/SP_9e231681-aa80-4e5e-8126-054e4a717efc.jpg",
+      "name": "Marmaris Kalesi",
+      "name:en": "Marmaris Castle",
+      "name:ru": "Крепость Мармариса",
+      "type": "multipolygon",
+      "wikidata": "Q6772114",
+      "wikimedia_commons": "Category:Marmaris Castle",
+      "wikipedia": "tr:Marmaris Kalesi"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 10232383,
+    "center": {
+      "lat": 37.8602167,
+      "lon": 27.256589
+    },
+    "tags": {
+      "access": "yes",
+      "building": "commercial",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Öküz Mehmet Paşa Kervansarayı",
+      "start_date": "1618",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q16896105",
+      "wikimedia_commons": "Category:Öküz Mehmed Pasha Caravanserai",
+      "wikipedia": "en:Öküz Mehmed Pasha Caravanserai"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 15582854,
+    "center": {
+      "lat": 38.6692199,
+      "lon": 26.7508426
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Beş Kapılar Kalesi",
+      "name:en": "Five Gates",
+      "tourism": "attraction",
+      "type": "multipolygon",
+      "wikidata": "Q20472767",
+      "wikimedia_commons": "Category:Foça Castle",
+      "wikipedia": "tr:Foça Kalesi"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 15606421,
+    "center": {
+      "lat": 38.3235507,
+      "lon": 26.3035613
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "fort",
+      "name": "Çeşme Kalesi",
+      "type": "multipolygon",
+      "wikidata": "Q28221175",
+      "wikimedia_commons": "Category:Çeşme Castle",
+      "wikipedia": "tr:Çeşme Kalesi"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 17295472,
+    "center": {
+      "lat": 37.5280493,
+      "lon": 27.6357061
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Çörlen Asarı",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 17471386,
+    "center": {
+      "lat": 37.5059856,
+      "lon": 27.4886709
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 17471387,
+    "center": {
+      "lat": 37.5055005,
+      "lon": 27.4917801
+    },
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "type": "multipolygon"
+    }
+  },
+  {
+    "type": "node",
+    "id": 903467204,
+    "lat": 36.423269,
+    "lon": 30.4494454,
+    "tags": {
+      "historic": "ruins",
+      "name": "Ruins",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1904145303,
+    "lat": 36.6182365,
+    "lon": 29.1129732,
+    "tags": {
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "medieval",
+      "name": "Fethiye Kalesi",
+      "name:en": "Castle of Fethiye",
+      "name:it": "Castello di Fethiye",
+      "name:tr": "Fethiye Kalesi",
+      "name:uk": "Фортеця Фетхіє",
+      "wikidata": "Q131902109"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2063865251,
+    "lat": 36.3951807,
+    "lon": 30.4759763,
+    "tags": {
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4704938326,
+    "lat": 36.7775646,
+    "lon": 30.4473271,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "byzantine",
+      "name": "Çandır Kalesi",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6312687088,
+    "lat": 36.2550209,
+    "lon": 30.4070813,
+    "tags": {
+      "historic": "castle",
+      "name:en": "Melanippe",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6392911387,
+    "lat": 36.1991092,
+    "lon": 29.8870997,
+    "tags": {
+      "historic": "castle",
+      "historic:civilization": "roman",
+      "name": "Roman Castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6456126790,
+    "lat": 36.1703287,
+    "lon": 29.7329094,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "ancient_roman",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6977531685,
+    "lat": 38.5383564,
+    "lon": 29.0678836,
+    "tags": {
+      "addr:postcode": "64600",
+      "addr:street": "Düzköy, Eşme",
+      "historic": "castle",
+      "name": "Mesotimelos Antik Kenti",
+      "opening_hours": "24/7"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7410863285,
+    "lat": 36.2236808,
+    "lon": 29.9533788,
+    "tags": {
+      "historic": "castle",
+      "name:en": "Ruins"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7413409985,
+    "lat": 36.222786,
+    "lon": 29.9463759,
+    "tags": {
+      "historic": "castle",
+      "name:en": "Andriake Ancient Settlement"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7418938186,
+    "lat": 36.227545,
+    "lon": 29.9060928,
+    "tags": {
+      "historic": "ruins",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8830796817,
+    "lat": 36.1665775,
+    "lon": 29.7270885,
+    "tags": {
+      "historic": "ruins",
+      "historic:civilization": "ancient_roman",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9392171236,
+    "lat": 36.4105578,
+    "lon": 29.184162,
+    "tags": {
+      "historic": "castle",
+      "name": "Sidyma Acropolis"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9766455960,
+    "lat": 37.8760737,
+    "lon": 30.853078,
+    "tags": {
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Eğirdir Kalesi",
+      "wikidata": "Q66686334",
+      "wikimedia_commons": "Category:Eğirdir Castle",
+      "wikipedia": "tr:Eğirdir Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10302113610,
+    "lat": 36.2915768,
+    "lon": 30.4692635,
+    "tags": {
+      "historic": "castle",
+      "name": "Duvarların ve tapınağın kalıntıları",
+      "name:ru": "Руины стен и храма",
+      "name:uk": "Руїни мурів та храму"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10744654405,
+    "lat": 36.3223685,
+    "lon": 30.4469763,
+    "tags": {
+      "historic": "castle",
+      "name:ru": "развалины древнего храма, крепости"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12919003619,
+    "lat": 38.5046509,
+    "lon": 30.4821488,
+    "tags": {
+      "historic": "castle",
+      "name": "Aydin Köyü Kalesi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13190451704,
+    "lat": 36.276655,
+    "lon": 30.1169782,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "fortification",
+      "fortification_type": "hill_fort",
+      "historic": "archaeological_site",
+      "historic:civilization": "ancient_roman",
+      "inscription": "hilltop watchtower 1st C"
+    }
+  },
+  {
+    "type": "way",
+    "id": 164766139,
+    "center": {
+      "lat": 36.6137735,
+      "lon": 30.4418232
+    },
+    "tags": {
+      "access": "no",
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "name": "Gedelme Castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 164766179,
+    "center": {
+      "lat": 36.6138663,
+      "lon": 30.4421457
+    },
+    "tags": {
+      "access": "no",
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 164959099,
+    "center": {
+      "lat": 36.3946359,
+      "lon": 30.4782125
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "historic:civilization": "genevoise",
+      "name": "Genevoise Castle",
+      "name:tr": "Ceneviz Kalesi",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 170599165,
+    "center": {
+      "lat": 36.5549737,
+      "lon": 29.4182032
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 202065363,
+    "center": {
+      "lat": 36.1912774,
+      "lon": 29.8620514
+    },
+    "tags": {
+      "alt_name": "Crusader's castle",
+      "barrier": "city_wall",
+      "height": "10",
+      "historic": "castle",
+      "name": "Simena Castle",
+      "ruins": "yes"
+    }
+  },
+  {
+    "type": "way",
+    "id": 321309346,
+    "center": {
+      "lat": 36.9695138,
+      "lon": 30.8543966
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "fortification_type": "citadel",
+      "historic": "archaeological_site",
+      "name": "Acropolis",
+      "name:pl": "Akropol",
+      "name:ru": "Акрополь",
+      "name:tr": "Akropolis"
+    }
+  },
+  {
+    "type": "way",
+    "id": 724390899,
+    "center": {
+      "lat": 36.6654476,
+      "lon": 30.5601018
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Magic Castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 842142165,
+    "center": {
+      "lat": 37.5205932,
+      "lon": 30.8519255
+    },
+    "tags": {
+      "alt_name": "Sığırlı Kalesi",
+      "historic": "castle",
+      "name": "Sığırlık Kalesi",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1027094137,
+    "center": {
+      "lat": 36.39712,
+      "lon": 30.475448
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "defensive",
+      "historic": "castle",
+      "layer": "-1",
+      "name": "Castle",
+      "name:tr": "Kale",
+      "ruins": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1081351248,
+    "center": {
+      "lat": 38.7567267,
+      "lon": 30.531666
+    },
+    "tags": {
+      "area": "yes",
+      "ele": "1242",
+      "historic": "castle",
+      "historic:civilization": "hittite",
+      "name": "Afyonkarahisar Kalesi",
+      "name:ar": "قلعة أفيون قره حصار",
+      "name:en": "Afyonkarahisar Castle",
+      "name:fi": "Afyonkarahisarin linnoitus",
+      "name:fr": "Château d'Afyonkarahisar",
+      "name:ja": "アフィヨンカラヒサール要塞",
+      "name:ko": "아욘카라히사르 요새",
+      "name:ru": "Крепость Афьонкарахисар",
+      "name:uk": "Фортеця Афьонкарахісар",
+      "name:zh": "阿丰卡拉希萨尔要塞",
+      "wikidata": "Q1014726",
+      "wikimedia_commons": "Category:Afyonkarahisar Castle",
+      "wikipedia": "tr:Afyonkarahisar Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1090758386,
+    "center": {
+      "lat": 36.186513,
+      "lon": 29.7642351
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Apollonia Citadel"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1098509748,
+    "center": {
+      "lat": 37.4368483,
+      "lon": 30.9016517
+    },
+    "tags": {
+      "building": "yes",
+      "historic": "castle",
+      "name": "Şahinkaya Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1104822453,
+    "center": {
+      "lat": 36.2598978,
+      "lon": 29.3252549
+    },
+    "tags": {
+      "historic": "yes",
+      "ruins": "fort"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1132964211,
+    "center": {
+      "lat": 36.880979,
+      "lon": 30.7036217
+    },
+    "tags": {
+      "archaeological_site": "fortification",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1134795765,
+    "center": {
+      "lat": 36.3025695,
+      "lon": 29.9695661
+    },
+    "tags": {
+      "access": "yes",
+      "castle_type": "fortress",
+      "historic": "castle",
+      "name": "Asar Tepe Kalesi"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1254291040,
+    "center": {
+      "lat": 36.6179145,
+      "lon": 30.5505582
+    },
+    "tags": {
+      "building": "yes",
+      "castle_type": "fortress",
+      "historic": "castle"
+    }
+  }
+]

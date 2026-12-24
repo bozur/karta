@@ -1,0 +1,8145 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6689259,
+          44.9431436
+        ]
+      },
+      "properties": {
+        "opis": "Дрежник (тврђава)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D1%80%D0%B5%D0%B6%D0%BD%D0%B8%D0%BA_(%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5658945,
+          43.0094639
+        ]
+      },
+      "properties": {
+        "opis": "Брштаник (тврђава)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D1%88%D1%82%D0%B0%D0%BD%D0%B8%D0%BA_(%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2473699,
+          43.5152791
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Камерленго",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%9A%D0%B0%D0%BC%D0%B5%D1%80%D0%BB%D0%B5%D0%BD%D0%B3%D0%BE",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4090842,
+          42.5422715
+        ]
+      },
+      "properties": {
+        "opis": "Соко Град (конављански)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%BE%D0%BA%D0%BE_%D0%B3%D1%80%D0%B0%D0%B4_(%D0%9A%D0%BE%D0%BD%D0%B0%D0%B2%D0%BB%D0%B5)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3862003,
+          45.4704593
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Сисак",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%A1%D0%B8%D1%81%D0%B0%D0%BA",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6981474,
+          45.7989769
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Самобор",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Samobor",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9407275,
+          45.8695314
+        ]
+      },
+      "properties": {
+        "opis": "Медведград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%B2%D0%B5%D0%B4%D0%B3%D1%80%D0%B0%D0%B4",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6515184,
+          46.1546579
+        ]
+      },
+      "properties": {
+        "opis": "Двор Велики Табор",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D1%80_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8_%D0%A2%D0%B0%D0%B1%D0%BE%D1%80",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7223563,
+          46.0601616
+        ]
+      },
+      "properties": {
+        "opis": "Цесарград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A6%D0%B5%D1%81%D0%B0%D1%80%D0%B3%D1%80%D0%B0%D0%B4",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7566394,
+          45.6310647
+        ]
+      },
+      "properties": {
+        "opis": "Гарић град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Gari%C4%87_grad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9451536,
+          46.2579059
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Тракошћан",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D0%B2%D0%BE%D1%80%D0%B0%D1%86_%D0%A2%D1%80%D0%B0%D0%BA%D0%BE%D1%88%D1%9B%D0%B0%D0%BD",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.903401,
+          44.9865498
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Нехај",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%9D%D0%B5%D1%85%D0%B0%D1%98",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8307946,
+          45.8209845
+        ]
+      },
+      "properties": {
+        "opis": "Суседград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D1%83%D1%81%D0%B5%D0%B4%D0%B3%D1%80%D0%B0%D0%B4",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0686925,
+          46.0452918
+        ]
+      },
+      "properties": {
+        "opis": "Ђурђевац (замак)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%82%D1%83%D1%80%D1%92%D0%B5%D0%B2%D0%B0%D1%86_(%D0%B7%D0%B0%D0%BC%D0%B0%D0%BA)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2156748,
+          45.1332893
+        ]
+      },
+      "properties": {
+        "opis": "Гвозданско",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Gvozdansko_(utvrda)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.695959,
+          45.5608321
+        ]
+      },
+      "properties": {
+        "opis": "Тврђа",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6096917,
+          44.0339139
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Бенковић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D1%88%D1%82%D0%B5%D0%BB_%D0%91%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6686541,
+          44.0099671
+        ]
+      },
+      "properties": {
+        "opis": "Асерија",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D1%81%D0%B5%D1%80%D0%B8%D1%98%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1930512,
+          44.034665
+        ]
+      },
+      "properties": {
+        "opis": "Книнска тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%B0_%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4641741,
+          46.1331622
+        ]
+      },
+      "properties": {
+        "opis": "Велики Калник",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8_%D0%9A%D0%B0%D0%BB%D0%BD%D0%B8%D0%BA",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1042979,
+          42.6407567
+        ]
+      },
+      "properties": {
+        "opis": "Ловријенац",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B2%D1%80%D0%B8%D1%98%D0%B5%D0%BD%D0%B0%D1%86",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1124137,
+          42.6422305
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Ревелин у Дубровнику",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%A0%D0%B5%D0%B2%D0%B5%D0%BB%D0%B8%D0%BD_%D1%83_%D0%94%D1%83%D0%B1%D1%80%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%D1%83",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1931466,
+          43.0572582
+        ]
+      },
+      "properties": {
+        "opis": "Госпина батарија",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%93%D0%BE%D1%81%D0%BF%D0%B8%D0%BD%D0%B0_%D0%B1%D0%B0%D1%82%D0%B0%D1%80%D0%B8%D1%98%D0%B0",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3954767,
+          43.5474277
+        ]
+      },
+      "properties": {
+        "opis": "Каштилац",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tilac_u_Ka%C5%A1tel_Gomilici",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9791693,
+          43.8856722
+        ]
+      },
+      "properties": {
+        "opis": "Камичак",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Kami%C4%8Dak_(utvrda%2C_Krka)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8895869,
+          43.7376213
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава светог Миховила",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Tvr%C4%91ava_sv._Mihovila_u_%C5%A0ibeniku",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6362797,
+          43.7017951
+        ]
+      },
+      "properties": {
+        "opis": "Камичак",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Kami%C4%8Dak_(utvrda%2C_Sinj)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.693466,
+          43.4448981
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Пеовица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Peovica",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4474083,
+          43.5086575
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Грипе",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Tvr%C4%91ava_Gripe",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8964699,
+          43.7372728
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Бароне",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Tvr%C4%91ava_%C5%A0ubi%C4%87evac",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8938806,
+          43.7404406
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава светог Ивана",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Tvr%C4%91ava_sv._Ivana_u_%C5%A0ibeniku",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6068385,
+          43.0285482
+        ]
+      },
+      "properties": {
+        "opis": "Кула Норинска",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Kula_Norinska_(utvrda)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2339074,
+          44.8727594
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Фортица",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fortica_(Oto%C4%8Dac)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1316498,
+          44.998333
+        ]
+      },
+      "properties": {
+        "opis": "Соколац",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Sokolac_(utvrda)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.15927,
+          44.0719411
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава св. Миховила",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Tvr%C4%91ava_sv._Mihovila_u_Prekom",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.565771,
+          42.9504692
+        ]
+      },
+      "properties": {
+        "opis": "Смрдан град",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Smrdan_grad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7155229,
+          43.5937129
+        ]
+      },
+      "properties": {
+        "opis": "Нутјак",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Nutjak",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.110679,
+          42.649927
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Империал",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Imperijal_(tvr%C4%91ava)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5545263,
+          43.7791912
+        ]
+      },
+      "properties": {
+        "opis": "Потравник",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Potravnik",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1042003,
+          42.6598659
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Стринчјера",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sh.wikipedia.org/wiki/Utvrda_Strin%C4%8Djera",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5658684,
+          43.0849026
+        ]
+      },
+      "properties": {
+        "opis": "Вратар",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Vratar_(utvrda)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6839002,
+          45.2161142
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Клокоч",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Kloko%C4%8D_(utvrda)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4606508,
+          45.3713442
+        ]
+      },
+      "properties": {
+        "opis": "Град Гробник",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_Grobnik",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5763285,
+          45.0257468
+        ]
+      },
+      "properties": {
+        "opis": "Франкопански каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Frankopan_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7066671,
+          45.7488373
+        ]
+      },
+      "properties": {
+        "opis": "Окић град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Oki%C4%87-grad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.858242,
+          45.5111414
+        ]
+      },
+      "properties": {
+        "opis": "Ружица град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ru%C5%BEica_grad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0641721,
+          45.5265631
+        ]
+      },
+      "properties": {
+        "opis": "Ердутска утврда",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Erdut_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3678855,
+          45.1984176
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Зрин",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Utvrda_Zrin",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8172461,
+          45.7744832
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Керестинец",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Kerestinec",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1703791,
+          46.1633545
+        ]
+      },
+      "properties": {
+        "opis": "Миленград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Milengrad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7183505,
+          45.2045905
+        ]
+      },
+      "properties": {
+        "opis": "Градина Грижане",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Gri%C5%BEane_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2243661,
+          45.2676001
+        ]
+      },
+      "properties": {
+        "opis": "Франкопански каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Frankopanski_ka%C5%A1tel_u_Ogulinu",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6741908,
+          46.2114445
+        ]
+      },
+      "properties": {
+        "opis": "Мали Табор",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Mali_Tabor",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.9305955,
+          45.2402553
+        ]
+      },
+      "properties": {
+        "opis": "Пазински каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_Pazin",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.33422,
+          46.3101681
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Вараждин",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Vara%C5%BEdin",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.885044,
+          45.4289717
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Кутјево",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Kutjevo",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4332032,
+          44.5196782
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Билај",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Bilaj_(tvr%C4%91ava_u_Gospi%C4%87u)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7672818,
+          44.534418
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Удбина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Tvr%C4%91ava_Udbina",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.908739,
+          42.7108046
+        ]
+      },
+      "properties": {
+        "opis": "Љетниковац Вице Стјеповића-Скочибухе",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Ljetnikovac_Vice_Stjepovi%C4%87a-Sko%C4%8Dibuhe_na_%C5%A0ipanu",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8328119,
+          44.8351675
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Веруделла",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Verudella",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8569479,
+          44.8730713
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Монвидал",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Monvidal",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.85479,
+          43.7214988
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава светог Николе",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Utvrda_sv._Nikole",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7255389,
+          44.9988025
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Форно",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Forno",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.03072,
+          43.9770806
+        ]
+      },
+      "properties": {
+        "opis": "Нечвен",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ne%C4%8Dven",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.7989948,
+          43.6084451
+        ]
+      },
+      "properties": {
+        "opis": "утврда Чачвина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/%C4%8Ca%C4%8Dvina_(utvrda)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8536088,
+          44.8661657
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Сан Мицхеле",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_San_Michele",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3446418,
+          43.5501354
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Кориолана Ципика",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_Koriolana_Cipika",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6467015,
+          45.238084
+        ]
+      },
+      "properties": {
+        "opis": "Дривеник",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Drivenik_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.0073482,
+          45.1558364
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Брод",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Tvr%C4%91ava_Brod",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7317712,
+          45.138344
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Цетин",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Cetin",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4405351,
+          43.5104037
+        ]
+      },
+      "properties": {
+        "opis": "Бедем Цорнаро",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Bedem_Cornaro_u_Splitu",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6323529,
+          43.7025294
+        ]
+      },
+      "properties": {
+        "opis": "Сињска тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Sinj",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5956668,
+          43.1825905
+        ]
+      },
+      "properties": {
+        "opis": "Тврдаљ Петра Хекторовића",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Tvrdalj_Petra_Hektorovi%C4%87a_u_Starom_Gradu",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0886856,
+          43.0439734
+        ]
+      },
+      "properties": {
+        "opis": "Каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_(Komi%C5%BEa)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5241526,
+          43.5600391
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Клис",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Kli%C5%A1ka_tvr%C4%91ava",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4419605,
+          43.1747643
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Фортица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Fortica_(Hvar)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1167408,
+          42.6299691
+        ]
+      },
+      "properties": {
+        "opis": "Utvrda Royal",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Utvrda_Royal",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.0744694,
+          44.5252866
+        ]
+      },
+      "properties": {
+        "opis": "Фортица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hu.wikipedia.org/wiki/Fortica_(Karlobag)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8138909,
+          44.8556853
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Стоја",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Stoja",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6828343,
+          44.2000313
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Курјаковић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Tvr%C4%91ava_Kurjakovi%C4%87",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2855836,
+          43.3914216
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Славић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_Slavi%C4%87_u_Grohotama",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.4154195,
+          45.6591381
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Норманн-Прандау",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Prandau-Normann_u_Valpovu",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4319736,
+          46.3889254
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Зринских",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_%C4%8Cakovec",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5280155,
+          45.4950724
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Дубовац",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Dubovac",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4707411,
+          45.6143763
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Озаљ",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Ozalj",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3914426,
+          46.1052459
+        ]
+      },
+      "properties": {
+        "opis": "Dvorac Erdödy-Rubido",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Erd%C3%B6dy-Rubido_u_Gornjoj_Rijeci",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1885712,
+          46.2721373
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Марушевец",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Maru%C5%A1evec",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8995185,
+          45.4054917
+        ]
+      },
+      "properties": {
+        "opis": "Пиетрапелоса",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Pietrapelosa",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2840066,
+          45.4080775
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Босиљево",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Bosiljevo",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5474533,
+          45.2210795
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Костајница",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Kostajnica_Fortress",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.283309,
+          46.1753195
+        ]
+      },
+      "properties": {
+        "opis": "Гребенград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Greben_grad_(Zagorje)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6433757,
+          45.8437675
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Кнежево",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_u_Kne%C5%BEevu",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.699681,
+          45.1929273
+        ]
+      },
+      "properties": {
+        "opis": "Градина Бадањ",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Gradina_Badanj",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7075566,
+          45.4409555
+        ]
+      },
+      "properties": {
+        "opis": "Момјански каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sl.wikipedia.org/wiki/Grad_Momjan",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3354862,
+          43.5476127
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Штафилео",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_%C5%A0tafileo",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.855493,
+          44.881854
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Сан Гиоргио",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_San_Giorgio",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8459197,
+          44.8527568
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Цасони Веццхи",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Casoni_Vecchi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.9076449,
+          44.8552433
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Туртиан",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Turtian",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7619904,
+          44.9136874
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Тегеттхофф",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Tegetthoff",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5493925,
+          44.1823092
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Фортица",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://en.wikipedia.org/wiki/Novigrad_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7414679,
+          44.9387874
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Бриони Минор",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Brioni_Minor",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3391592,
+          43.5476081
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Павла Ципика",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_Pavla_Cipika",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8455855,
+          44.8702868
+        ]
+      },
+      "properties": {
+        "opis": "Млетачка утврда",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Mleta%C4%8Dka_utvrda_u_Puli",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3925793,
+          44.0320737
+        ]
+      },
+      "properties": {
+        "opis": "Кула Врчево",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Utvrda_na_Vr%C4%8Devu",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8637039,
+          44.9001559
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Валмарин",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Valmarin",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8871505,
+          44.8353862
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Цастиун",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Castiun",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.797947,
+          44.89183
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Пунта Цхристо",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Punta_Christo",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5658175,
+          45.2462685
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Алмис",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Bizantska_tvr%C4%91ava_na_Svetom_Marku",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2467009,
+          45.1486027
+        ]
+      },
+      "properties": {
+        "opis": "Модруш",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Tr%C5%BEan-grad_(Modru%C5%A1)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4379508,
+          45.2641347
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Превршац",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Prekovr%C5%A1ac",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.8264894,
+          45.0871006
+        ]
+      },
+      "properties": {
+        "opis": "Вирград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Virgrad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.8507713,
+          45.4942441
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Ораховица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad%2C_Orahovica",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4156635,
+          44.0141939
+        ]
+      },
+      "properties": {
+        "opis": "Главаш",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://en.wikipedia.org/wiki/Dinari%C4%87_Fortress",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.28,
+          45.233055555
+        ]
+      },
+      "properties": {
+        "opis": "Шаренград (тврђава)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A8%D0%B0%D1%80%D0%B5%D0%BD%D0%B3%D1%80%D0%B0%D0%B4_(%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.196666666,
+          45.349722222
+        ]
+      },
+      "properties": {
+        "opis": "Бијела Стијена",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%91%D0%B8%D1%98%D0%B5%D0%BB%D0%B0_%D0%A1%D1%82%D0%B8%D1%98%D0%B5%D0%BD%D0%B0_(%D1%82%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.307777777,
+          45.375
+        ]
+      },
+      "properties": {
+        "opis": "Клинац град",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B8%D0%BD%D0%B0%D1%86_%D0%B3%D1%80%D0%B0%D0%B4",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3951474,
+          43.9137701
+        ]
+      },
+      "properties": {
+        "opis": "Прозор",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Prozor_(tvr%C4%91ava_u_Vrlici)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6994514,
+          43.4447704
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава \"Стари град\"",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_(Omi%C5%A1)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0467705,
+          44.0965288
+        ]
+      },
+      "properties": {
+        "opis": "Кула Кеглевића",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Kegalj-grad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6144285,
+          44.877132
+        ]
+      },
+      "properties": {
+        "opis": "Крчинград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/616135311",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1966734,
+          43.0739698
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Георге",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1079875626",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4554199,
+          45.3324853
+        ]
+      },
+      "properties": {
+        "opis": "Трсатски каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Trsat_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.697,
+          42.838
+        ]
+      },
+      "properties": {
+        "opis": "Стонски бедем",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%BE%D0%BD%D1%81%D0%BA%D0%B8_%D0%B1%D0%B5%D0%B4%D0%B5%D0%BC",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.108,
+          42.64
+        ]
+      },
+      "properties": {
+        "opis": "Дубровачки бедем",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D1%83%D0%B1%D1%80%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%B8_%D0%B1%D0%B5%D0%B4%D0%B5%D0%BC",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.651,
+          45.24
+        ]
+      },
+      "properties": {
+        "opis": "Дривеник",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D1%80%D0%B8%D0%B2%D0%B5%D0%BD%D0%B8%D0%BA",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.211,
+          45.138
+        ]
+      },
+      "properties": {
+        "opis": "Гвозданско",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://sr.wikipedia.org/wiki/%D0%93%D0%B2%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D1%81%D0%BA%D0%BE",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.2140348,
+          43.449791
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Топана",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Topana",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5676119,
+          44.0335257
+        ]
+      },
+      "properties": {
+        "opis": "Кличевица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/394365508",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8335347,
+          44.8470712
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Боургуигнон",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Bourguignon",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1870535,
+          45.3141307
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Невна",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9970745301",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6788281,
+          44.7510901
+        ]
+      },
+      "properties": {
+        "opis": "Мрсињград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Mrsinj-grad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7890326,
+          43.7351893
+        ]
+      },
+      "properties": {
+        "opis": "Ex-ljetnikovac Fausta Vrančića",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/245264300",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3639766,
+          43.550663
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Виттури",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_Vitturi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6026652,
+          45.2742554
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Хрељин",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Hreljinska_gradina",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7888266,
+          45.1284643
+        ]
+      },
+      "properties": {
+        "opis": "Франкопански каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/167095517",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.103452,
+          45.2737781
+        ]
+      },
+      "properties": {
+        "opis": "Свети Мартин",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Posert_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3501829,
+          45.5772193
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Рибник",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/relation/2346203",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5326599,
+          45.3075786
+        ]
+      },
+      "properties": {
+        "opis": "Бакарски каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/relation/3430461",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1690972,
+          45.4216127
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Франкопан",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/relation/4684430",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5879946,
+          45.1174601
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Словин",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/161466579",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5536088,
+          45.2070626
+        ]
+      },
+      "properties": {
+        "opis": "Фортичина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/3017314415",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.575833333,
+          45.299444444
+        ]
+      },
+      "properties": {
+        "opis": "Éлескő Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105943003",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.278055555,
+          44.8425
+        ]
+      },
+      "properties": {
+        "opis": "Прозор Вáра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q97191300",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.629444444,
+          45.1
+        ]
+      },
+      "properties": {
+        "opis": "Градец Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105943166",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.889444444,
+          45.758333333
+        ]
+      },
+      "properties": {
+        "opis": "Греда Вáра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q97577360",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.011388888,
+          45.429722222
+        ]
+      },
+      "properties": {
+        "opis": "Борó Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105925724",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.154166666,
+          44.943333333
+        ]
+      },
+      "properties": {
+        "opis": "Берлог Вáра",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.wikidata.org/wiki/Q98118764",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.872222222,
+          45.593888888
+        ]
+      },
+      "properties": {
+        "opis": "Brestyanóc Vára",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q97457609",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.53916667,
+          45.61888889
+        ]
+      },
+      "properties": {
+        "opis": "Utvrda Voćin",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q97342679",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.161944444,
+          45.993333333
+        ]
+      },
+      "properties": {
+        "opis": "Горбон Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105943150",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.088888888,
+          46.022777777
+        ]
+      },
+      "properties": {
+        "opis": "Бистрица Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105925629",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.276666666,
+          45.518055555
+        ]
+      },
+      "properties": {
+        "opis": "Сзолноцк Вáра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q97457625",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.033333333,
+          46.246944444
+        ]
+      },
+      "properties": {
+        "opis": "Каменица Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105944721",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.941666666,
+          45.404166666
+        ]
+      },
+      "properties": {
+        "opis": "Gradistye Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105943345",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.210277777,
+          46.221111111
+        ]
+      },
+      "properties": {
+        "opis": "Градисцсе Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105943228",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.381388888,
+          45.638055555
+        ]
+      },
+      "properties": {
+        "opis": "Брлог Вáра",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.wikidata.org/wiki/Q98118766",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.262777777,
+          45.526111111
+        ]
+      },
+      "properties": {
+        "opis": "Сзирцс Вáра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q97577394",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.592777777,
+          45.284166666
+        ]
+      },
+      "properties": {
+        "opis": "Фелсőорбова Вáра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q98118778",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.672222222,
+          45.122222222
+        ]
+      },
+      "properties": {
+        "opis": "Церна Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105925903",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.294444444,
+          44.957777777
+        ]
+      },
+      "properties": {
+        "opis": "Дабар Вáра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q98118772",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3375,
+          45.625277777
+        ]
+      },
+      "properties": {
+        "opis": "Сзаплонца Вáра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q97192110",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.114722222,
+          46.161666666
+        ]
+      },
+      "properties": {
+        "opis": "Белец Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105925528",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.779444444,
+          45.887777777
+        ]
+      },
+      "properties": {
+        "opis": "Гудовац Вáра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q97496490",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.965833333,
+          46.07
+        ]
+      },
+      "properties": {
+        "opis": "Кебел Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105944762",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.711388888,
+          45.546111111
+        ]
+      },
+      "properties": {
+        "opis": "Дарнóц Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105926043",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.006944444,
+          45.585
+        ]
+      },
+      "properties": {
+        "opis": "Диáнвáра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q97577355",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.921666666,
+          43.818888888
+        ]
+      },
+      "properties": {
+        "opis": "Скрадин Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105952923",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.459444444,
+          45.311666666
+        ]
+      },
+      "properties": {
+        "opis": "Грацсаница Вáра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q97577359",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4535102,
+          44.2795872
+        ]
+      },
+      "properties": {
+        "opis": "Вечка кула",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Ve%C4%8Dka_kula",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.532902,
+          42.392798
+        ]
+      },
+      "properties": {
+        "opis": "Утврда на Превлаци",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Utvrda_na_Prevlaci",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.000277777,
+          45.701666666
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Лукавец",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Lukavec",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.11,
+          45.827777777
+        ]
+      },
+      "properties": {
+        "opis": "Каштел у Сесветама",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q106369586",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.375361,
+          45.224038
+        ]
+      },
+      "properties": {
+        "opis": "Илочка утврда",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ilo%C4%8Dka_utvrda",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.110295,
+          45.271193333
+        ]
+      },
+      "properties": {
+        "opis": "Белај Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105925515",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.896111111,
+          44.705555555
+        ]
+      },
+      "properties": {
+        "opis": "Град Аблана",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q98118759",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.537432,
+          42.944967
+        ]
+      },
+      "properties": {
+        "opis": "Аустријска утврда на брду Главица код Комарне",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Austrijska_utvrda_na_brdu_Glavica_kod_Komarne",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.29361111,
+          46.04472222
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Бисаг",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Bisag",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.137222222,
+          45.171111111
+        ]
+      },
+      "properties": {
+        "opis": "Кршански каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Kr%C5%A1anski_ka%C5%A1tel",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.9,
+          45.13333333
+        ]
+      },
+      "properties": {
+        "opis": "Белетинц Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105925542",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.172777777,
+          46.054722222
+        ]
+      },
+      "properties": {
+        "opis": "Консзка Вáра",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q97190787",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.416666666,
+          45.884166666
+        ]
+      },
+      "properties": {
+        "opis": "Остаци каштела, Трг Петра Зринског",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Ostaci_ka%C5%A1tela,_Trg_Petra_Zrinskog_(Vrbovec)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.77482174,
+          45.374184621
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Завршје",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105358476",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.45292,
+          45.4824
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Новиград (Новиград на Добри)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105946071",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.38,
+          45.283055555
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Церник",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Cernik",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.25,
+          45.85
+        ]
+      },
+      "properties": {
+        "opis": "Баква Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105923687",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7302,
+          46.0243
+        ]
+      },
+      "properties": {
+        "opis": "Нови Двори Цесарградски",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Novi_Dvori_Cesargradski",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.491666666,
+          43.536944444
+        ]
+      },
+      "properties": {
+        "opis": "Градина (Солин)",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Gradina_(Solin)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5625,
+          45.823611111
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Тушћак",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Tu%C5%A1%C4%87ak",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.282222222,
+          45.358611111
+        ]
+      },
+      "properties": {
+        "opis": "Чунтић град",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/%C4%8Cunti%C4%87_grad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.881111111,
+          46.211388888
+        ]
+      },
+      "properties": {
+        "opis": "Штајнград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q61359150",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.31983197,
+          45.606736138
+        ]
+      },
+      "properties": {
+        "opis": "Добра кућа (утврда)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dobra_ku%C4%87a_(utvrda)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.549444444,
+          43.955555555
+        ]
+      },
+      "properties": {
+        "opis": "Бенедиктински самостан у Врани",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Vrana",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.53277778,
+          45.21888889
+        ]
+      },
+      "properties": {
+        "opis": "Благај на Корани",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Blagaj_na_Korani",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.284722222,
+          45.453055555
+        ]
+      },
+      "properties": {
+        "opis": "Чакловац",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/%C4%8Caklovac",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.524722222,
+          43.536388888
+        ]
+      },
+      "properties": {
+        "opis": "Кук",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Kuk_(tvr%C4%91ava)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.105555555,
+          44.938611111
+        ]
+      },
+      "properties": {
+        "opis": "Гусић-град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Gusi%C4%87-grad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.79,
+          43.96
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Островица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Tvr%C4%91ava_Ostrovica",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.134444444,
+          46.338333333
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Виница",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Vinica",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8628716,
+          43.8646245
+        ]
+      },
+      "properties": {
+        "opis": "Сонковић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Sonkovi%C4%87%23Povijest",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0723588,
+          45.1722195
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Шумбер",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/%C5%A0umber",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4089842,
+          43.3329625
+        ]
+      },
+      "properties": {
+        "opis": "Батерија",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Baterija_(tvr%C4%91ava_na_Bra%C4%8Du)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8150621,
+          44.8821145
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Монте Муниде",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Munida",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.09908611,
+          45.29695
+        ]
+      },
+      "properties": {
+        "opis": "Цаструм Цорнацум",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.wikidata.org/wiki/Q1735344",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.80675833,
+          45.80187222
+        ]
+      },
+      "properties": {
+        "opis": "Цастра Ад Новас",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.wikidata.org/wiki/Q1735323",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.00424722,
+          45.50045833
+        ]
+      },
+      "properties": {
+        "opis": "Цаструм Теутибургиум",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.wikidata.org/wiki/Q1583825",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.71182222,
+          45.55823333
+        ]
+      },
+      "properties": {
+        "opis": "Мурса",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://hr.wikipedia.org/wiki/Mursa",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.987724,
+          45.4840705
+        ]
+      },
+      "properties": {
+        "opis": "Теутобургиум",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.wikidata.org/wiki/Q30740911",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.844425,
+          45.85276667
+        ]
+      },
+      "properties": {
+        "opis": "Цастра Ад Милитаре",
+        "vrijeme0": "0501-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "1",
+        "izvor": "https://www.wikidata.org/wiki/Q1735322",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.121666666,
+          45.093055555
+        ]
+      },
+      "properties": {
+        "opis": "Labin City Walls",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q126910135",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.443008333,
+          45.326536111
+        ]
+      },
+      "properties": {
+        "opis": "Rijeka City Walls",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q126910133",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.227778,
+          44.114167
+        ]
+      },
+      "properties": {
+        "opis": "City walls in Zadar",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q31843502",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.688055555,
+          45.0575
+        ]
+      },
+      "properties": {
+        "opis": "Рушевине утврде Фурјан",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105943067",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.641666666,
+          44.4675
+        ]
+      },
+      "properties": {
+        "opis": "Штулића Кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105946040",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.836666666,
+          45.129444444
+        ]
+      },
+      "properties": {
+        "opis": "Леденице Тврђава (рушевине)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105945729",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.748055555,
+          44.891861111
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Пенеда",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Peneda",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8103,
+          44.8865
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Гроссо",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Fort_Grosso",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1235019,
+          43.5211589
+        ]
+      },
+      "properties": {
+        "opis": "Дрид Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q124376256",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.407547,
+          43.563664
+        ]
+      },
+      "properties": {
+        "opis": "Луко",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://hr.wikipedia.org/wiki/Luko_(gradina)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.230278,
+          44.111667
+        ]
+      },
+      "properties": {
+        "opis": "Defensive System of Zadar",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q32979674",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6863117,
+          45.6220413
+        ]
+      },
+      "properties": {
+        "opis": "Dvorac Esterhazy u Dardi",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Esterhazy_u_Dardi",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.598055555,
+          45.366111111
+        ]
+      },
+      "properties": {
+        "opis": "Будачки Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Buda%C4%8Dki_castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.84388889,
+          45.57194444
+        ]
+      },
+      "properties": {
+        "opis": "Скрад",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Skrad_(castle)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.759805555,
+          45.162194444
+        ]
+      },
+      "properties": {
+        "opis": "Брибир Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q126392837",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1071294,
+          46.0151692
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Хелленбацх у Марији Бистрици",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Hellenbach_u_Mariji_Bistrici",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.09311681,
+          45.491873385
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Пејачевић у Нашицама",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Peja%C4%8Devi%C4%87_u_Na%C5%A1icama",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0450877,
+          46.0559182
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Познановец",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Poznanovec",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.438333,
+          43.508056
+        ]
+      },
+      "properties": {
+        "opis": "Млетачка Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Venetian_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.383,
+          43.55
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Цамбио",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_i_ljetnikovac_Cambi_u_Ka%C5%A1tel_Kambelovcu",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6149897,
+          46.1292932
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Миљана",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Miljana",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.786441664,
+          45.040635632
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Соардо-Бембо",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q116414382",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9745461,
+          46.0356727
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Доња Бедековчина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Donja_Bedekov%C4%8Dina",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.112469444,
+          43.512813888
+        ]
+      },
+      "properties": {
+        "opis": "Каштил у Марини",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1til_u_Marini",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.868888888,
+          46.166388888
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Крапина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Krapina",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.373611111,
+          45.446666666
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Клана",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q105955538",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.16666667,
+          45.76666667
+        ]
+      },
+      "properties": {
+        "opis": "Castillo de Kropow",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q5757390",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.882194444,
+          45.088194444
+        ]
+      },
+      "properties": {
+        "opis": "Моросини Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q126917323",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2066645,
+          43.3975196
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Мартинис Марцхи у Маслиници",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Dvorac_Martinis_Marchi_u_Maslinici",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1967456,
+          45.9815806
+        ]
+      },
+      "properties": {
+        "opis": "Зелинград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.wikidata.org/wiki/Q72261963",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.890833333,
+          43.428888888
+        ]
+      },
+      "properties": {
+        "opis": "Задварска тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Zadvarska_tvr%C4%91ava",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.299166666,
+          45.835833333
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Божјаковина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Tvr%C4%91ava_Bo%C5%BEjakovina",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18,
+          45.436111111
+        ]
+      },
+      "properties": {
+        "opis": "Бедемград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Bedemgrad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6968625,
+          43.1483819
+        ]
+      },
+      "properties": {
+        "opis": "Тор",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Tor_(Jelsa)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0741889,
+          43.2712556
+        ]
+      },
+      "properties": {
+        "opis": "Лалића кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Lali%C4%87a_kula",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.341944444,
+          46.126388888
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Пака",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Paka",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.548888888,
+          45.376944444
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Бариловић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Barilovi%C4%87",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.345555555,
+          46.102777777
+        ]
+      },
+      "properties": {
+        "opis": "Чањево",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/%C4%8Canjevo_(utvrda)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.030555555,
+          43.830833333
+        ]
+      },
+      "properties": {
+        "opis": "Кључица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Klju%C4%8Dica",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.439722222,
+          45.400555555
+        ]
+      },
+      "properties": {
+        "opis": "Звечај Тврђава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://en.wikipedia.org/wiki/Zve%C4%8Daj_Castle",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.07,
+          44.142222222
+        ]
+      },
+      "properties": {
+        "opis": "Звониград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Zvonigrad_(Knin)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.025555555,
+          43.979722222
+        ]
+      },
+      "properties": {
+        "opis": "Трошењ",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Tro%C5%A1enj",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.249722222,
+          45.384444444
+        ]
+      },
+      "properties": {
+        "opis": "Пецки град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Pecki_grad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.381111111,
+          45.053611111
+        ]
+      },
+      "properties": {
+        "opis": "Плашки",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Pla%C5%A1ki_(stari_grad)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.563888888,
+          45.503055555
+        ]
+      },
+      "properties": {
+        "opis": "Каменград (Пожега)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Kamengrad_(Po%C5%BEega)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.373888888,
+          44.645555555
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Перушић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Stari_grad_Peru%C5%A1i%C4%87",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.702956,
+          43.148485
+        ]
+      },
+      "properties": {
+        "opis": "Галешник (утврда)",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Gale%C5%A1nik_(utvrda)",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.359336,
+          43.551289
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Рушинац у Каштел Лукшићу",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_Ru%C5%A1inac_u_Ka%C5%A1tel_Luk%C5%A1i%C4%87u",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7770594,
+          44.5311879
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Крбава",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_Krbava",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.61111111,
+          43.35611111
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Церинео у Шкрипу",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_Cerineo_u_%C5%A0kripu",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.46333333,
+          43.34980556
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Глиго у Бобовишћима на Мору",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_Gligo_u_Bobovi%C5%A1%C4%87ima_na_Moru",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.67675,
+          43.18661111
+        ]
+      },
+      "properties": {
+        "opis": "Каштилац у Врбоској",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tilac_u_Vrboskoj",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8535,
+          45.4634
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Зринских",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Ka%C5%A1tel_Zrinskih",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.87829,
+          46.3326
+        ]
+      },
+      "properties": {
+        "opis": "Нови Зрин",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Novi_Zrin",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.298161,
+          45.133968
+        ]
+      },
+      "properties": {
+        "opis": "Педаљ град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Pedalj_grad",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.47944444,
+          43.38577778
+        ]
+      },
+      "properties": {
+        "opis": "Кула Маријановић у Сутивану",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Kula_Marijanovi%C4%87_u_Sutivanu",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.55469444,
+          43.38341667
+        ]
+      },
+      "properties": {
+        "opis": "Кула са сатом Лерој у Супетру",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Kula_sa_satom_Leroj_u_Supetru",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.57444444,
+          44.49333333
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Могорић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://hr.wikipedia.org/wiki/Utvrda_Mogori%C4%87",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0315469,
+          45.0026198
+        ]
+      },
+      "properties": {
+        "opis": "Градина Шиљар",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/13236768397",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9025149,
+          42.7096391
+        ]
+      },
+      "properties": {
+        "opis": "црква светог Духа",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/301632762",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7946605,
+          44.87362
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Марие Лоуисе",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/relation/13902305",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2836003,
+          44.2794754
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Љубач",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2338183172",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6261425,
+          44.111551
+        ]
+      },
+      "properties": {
+        "opis": "Миодраг градина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/6113853746",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8072275,
+          44.8836532
+        ]
+      },
+      "properties": {
+        "opis": "Küsten-Батерија Valmaggiore",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/6337999450",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8115527,
+          44.8795419
+        ]
+      },
+      "properties": {
+        "opis": "Батерија Зонцхи",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/6338001377",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6193373,
+          44.1152359
+        ]
+      },
+      "properties": {
+        "opis": "Шушина кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7096258883",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4563016,
+          44.169929
+        ]
+      },
+      "properties": {
+        "opis": "Кула Јанковића",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7784004338",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7272047,
+          44.2052309
+        ]
+      },
+      "properties": {
+        "opis": "Стари Обровац",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7800749715",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1732057,
+          44.1744753
+        ]
+      },
+      "properties": {
+        "opis": "Св. Бартул - Кулина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/7935388551",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3961413,
+          43.9171101
+        ]
+      },
+      "properties": {
+        "opis": "Угринића двори",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/8455661303",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6197863,
+          43.8809815
+        ]
+      },
+      "properties": {
+        "opis": "Осридак - Градина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/8517038105",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5975406,
+          44.2149851
+        ]
+      },
+      "properties": {
+        "opis": "Пржунац",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9835954599",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3023535,
+          44.2738206
+        ]
+      },
+      "properties": {
+        "opis": "Градина Венац",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10555087105",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0048314,
+          43.9552768
+        ]
+      },
+      "properties": {
+        "opis": "Bogočin",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10646808133",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9448776,
+          43.8590472
+        ]
+      },
+      "properties": {
+        "opis": "Уздах-кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10646922046",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.44347,
+          43.1645953
+        ]
+      },
+      "properties": {
+        "opis": "Батерија",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/118714915",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1306749,
+          42.9585546
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава св. Влаха",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/194940586",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.1351994,
+          43.9051019
+        ]
+      },
+      "properties": {
+        "opis": "Грпашћак",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/228889609",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.7034248,
+          42.8453643
+        ]
+      },
+      "properties": {
+        "opis": "Коруна",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/250734212",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2624078,
+          43.8293442
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Турета",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/433305635",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6800506,
+          43.9242874
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Будак",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/492743098",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2553614,
+          44.3229357
+        ]
+      },
+      "properties": {
+        "opis": "Фортица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/836138320",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1389712,
+          42.6427233
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Долић Мали",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/977528155",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1146164,
+          42.6629696
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Градац Мали",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/977528165",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.1352332,
+          42.645438
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Долић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/977596893",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.04605,
+          43.2913468
+        ]
+      },
+      "properties": {
+        "opis": "Велики каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1118685123",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8246421,
+          44.8706585
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Каисер Франз",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1228017095",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.445817,
+          43.8994104
+        ]
+      },
+      "properties": {
+        "opis": "Пустоград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/relation/11493209",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5042136,
+          45.3417002
+        ]
+      },
+      "properties": {
+        "opis": "Скрад",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/954300494",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.13959,
+          46.16977
+        ]
+      },
+      "properties": {
+        "opis": "Жидовина",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1509002329",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.08443,
+          46.16643
+        ]
+      },
+      "properties": {
+        "opis": "Оштрцград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1509133934",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0645173,
+          46.1787757
+        ]
+      },
+      "properties": {
+        "opis": "Пусти Лобор",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1509133952",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8090111,
+          45.1246965
+        ]
+      },
+      "properties": {
+        "opis": "Кастел Парентин",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/4344334313",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5808696,
+          45.2780729
+        ]
+      },
+      "properties": {
+        "opis": "Градина Градац",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/10799778592",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1106986,
+          45.3491307
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Бригидо",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/11974924550",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2328712,
+          45.9580308
+        ]
+      },
+      "properties": {
+        "opis": "Курија Лентулај",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/13682012745",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6515358,
+          45.2183266
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Отмић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/14206550802",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2299756,
+          45.807
+        ]
+      },
+      "properties": {
+        "opis": "Дворац обитељи Драшковић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/113701153",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.652971,
+          45.4506026
+        ]
+      },
+      "properties": {
+        "opis": "Каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/223692964",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5570555,
+          45.3265068
+        ]
+      },
+      "properties": {
+        "opis": "Палача Риго",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/235121007",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6272171,
+          45.7576278
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Липовец",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/239472947",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.783716,
+          46.1450371
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Бежанец",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/240540592",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7444535,
+          46.184966
+        ]
+      },
+      "properties": {
+        "opis": "Костелски град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/242926990",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2806739,
+          46.2521366
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Шауловец",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/243215211",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6536319,
+          45.4712258
+        ]
+      },
+      "properties": {
+        "opis": "Велички стари град",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/255841971",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1921872,
+          45.1945011
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Кожљак",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/262320290",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4189155,
+          45.7582101
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Жумберак",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/266953409",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0932898,
+          45.2902809
+        ]
+      },
+      "properties": {
+        "opis": "Каштел Паз",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/338582913",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5442459,
+          45.3788165
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Бариловић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/446827799",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6944286,
+          45.1717111
+        ]
+      },
+      "properties": {
+        "opis": "Каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/522505813",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2564501,
+          46.201281
+        ]
+      },
+      "properties": {
+        "opis": "Пуста Бела",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/708429339",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6832947,
+          45.6425691
+        ]
+      },
+      "properties": {
+        "opis": "Јеленград",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/880655003",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.258432,
+          45.5282702
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Зирцх",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1132138638",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.1217874,
+          45.3015902
+        ]
+      },
+      "properties": {
+        "opis": "Каштел",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1355241813",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7293873,
+          46.2144754
+        ]
+      },
+      "properties": {
+        "opis": "Племићки град Врбовец",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1466634998",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.3001208,
+          45.8579486
+        ]
+      },
+      "properties": {
+        "opis": "Дворац курија Шпишић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1478645584",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.0426495,
+          45.9925888
+        ]
+      },
+      "properties": {
+        "opis": "Курија Барнагор",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1558565497",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5682525,
+          45.2740509
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Зринских",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/1560149829",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.5645689,
+          45.2757777
+        ]
+      },
+      "properties": {
+        "opis": "Дворац Франкопан",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/relation/9981861",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6934791,
+          42.8385192
+        ]
+      },
+      "properties": {
+        "opis": "Арцимун",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/2571160781",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4771673,
+          44.0192754
+        ]
+      },
+      "properties": {
+        "opis": "Градина Тињ",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/6156295478",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1891811,
+          43.125746
+        ]
+      },
+      "properties": {
+        "opis": "Фортица",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/7012556885",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7612172,
+          44.1987597
+        ]
+      },
+      "properties": {
+        "opis": "Клисина",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/7800775863",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.9435979,
+          42.6903677
+        ]
+      },
+      "properties": {
+        "opis": "Кнежев двор",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/8544095343",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5926149,
+          44.2142684
+        ]
+      },
+      "properties": {
+        "opis": "Градина Шибеник",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/9896944224",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5963283,
+          44.2072744
+        ]
+      },
+      "properties": {
+        "opis": "Градина Бојник",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/9896944225",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5311813,
+          43.198055
+        ]
+      },
+      "properties": {
+        "opis": "градина Ломпић",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/13013338775",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0663994,
+          44.0142706
+        ]
+      },
+      "properties": {
+        "opis": "Цудато",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/13377959975",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4489887,
+          43.1775217
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Наполеон",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/119724239",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7341402,
+          44.9940721
+        ]
+      },
+      "properties": {
+        "opis": "Батерија Бенедетто",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/176952926",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6958266,
+          42.8427163
+        ]
+      },
+      "properties": {
+        "opis": "Позвизд",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/208087226",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8084223,
+          44.8608889
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Овина",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/230969970",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6955855,
+          42.8402882
+        ]
+      },
+      "properties": {
+        "opis": "Стовиш",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/250734827",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.2958784,
+          44.5147803
+        ]
+      },
+      "properties": {
+        "opis": "Вела Стража",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/512637002",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7314564,
+          44.9987684
+        ]
+      },
+      "properties": {
+        "opis": "Батерија Цалуззи",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/521161667",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.4598176,
+          44.2926407
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Пакларић",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/591397151",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8909996,
+          44.8834891
+        ]
+      },
+      "properties": {
+        "opis": "Сан Даниеле",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/636281481",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.948918,
+          42.6896944
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Сутврач",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/669518116",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.8571246,
+          42.7391748
+        ]
+      },
+      "properties": {
+        "opis": "Батерија",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/917102628",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.8004463,
+          44.8638231
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Музил",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1038079927",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.8014947,
+          44.7485992
+        ]
+      },
+      "properties": {
+        "opis": "Св. Кузме и Дамјана",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1098600135",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.0461729,
+          44.9853509
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Звјезданград",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1540763685",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9852351,
+          44.9786017
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Вратник",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/relation/15744342",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.7603439,
+          45.3111306
+        ]
+      },
+      "properties": {
+        "opis": "Вишковачки град",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/8411268483",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.6345417,
+          45.3052976
+        ]
+      },
+      "properties": {
+        "opis": "Врховачки град",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/8411331200",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.5950257,
+          45.2825239
+        ]
+      },
+      "properties": {
+        "opis": "Врбовачки град",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/node/8419391877",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.7240914,
+          45.4339005
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Каптол",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/240665119",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7360907,
+          45.0036014
+        ]
+      },
+      "properties": {
+        "opis": "Склониште Паравиа",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/258517635",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7419211,
+          45.0045126
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Паравиа исток",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/258517636",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.7348048,
+          45.0073385
+        ]
+      },
+      "properties": {
+        "opis": "Тврђава Паравиа запад",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/521161627",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5886924,
+          45.7237835
+        ]
+      },
+      "properties": {
+        "opis": "Турен",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/830720513",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.4960896,
+          45.3175876
+        ]
+      },
+      "properties": {
+        "opis": "Утврда Солин",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1016532402",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.9532162,
+          45.7992631
+        ]
+      },
+      "properties": {
+        "opis": "Стара Утврда Рача",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1108564873",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1937676,
+          45.4351353
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Пакрац",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1470133889",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.6123185,
+          45.4882973
+        ]
+      },
+      "properties": {
+        "opis": "Корођвар",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1564132328",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.7003263,
+          45.5641231
+        ]
+      },
+      "properties": {
+        "opis": "Крунска утврда",
+        "vrijeme0": "1601-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "3",
+        "izvor": "https://www.openstreetmap.org/way/1573386687",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.1766345,
+          43.3704279
+        ]
+      },
+      "properties": {
+        "opis": "Градиница (Илирска кружна утврда)",
+        "vrijeme0": "0001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "0",
+        "izvor": "https://www.openstreetmap.org/way/1413510418",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0517021,
+          44.1886493
+        ]
+      },
+      "properties": {
+        "opis": "Раковник Кула",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/12337081547",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3010452,
+          45.418113
+        ]
+      },
+      "properties": {
+        "opis": "Стари град Стелник",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/1376228786",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.0812809,
+          45.4436725
+        ]
+      },
+      "properties": {
+        "opis": "Градина Рашпор",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/2694130636",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2704078,
+          45.4016793
+        ]
+      },
+      "properties": {
+        "opis": "Стара Храстовица",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/node/9251615144",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0761172,
+          45.6986273
+        ]
+      },
+      "properties": {
+        "opis": "Двор Јосиповић",
+        "vrijeme0": "1001-01-01",
+        "vrsta": "0",
+        "podvrsta": "0",
+        "razred": "2",
+        "izvor": "https://www.openstreetmap.org/way/127651919",
+        "stanje": "0",
+        "dodao": 1,
+        "tp": "1",
+        "tv": "0"
+      }
+    }
+  ]
+}

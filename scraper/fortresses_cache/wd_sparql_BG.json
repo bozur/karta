@@ -1,0 +1,242 @@
+[
+  {
+    "qid": "Q544262",
+    "lat": 41.470277777,
+    "lon": 25.225833333,
+    "srLabel": null,
+    "localLabel": "Устра",
+    "enLabel": "Ustra Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Ustra",
+    "localWikiUrl": "https://bg.wikipedia.org/wiki/%D0%A3%D1%81%D1%82%D1%80%D0%B0",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q65160623",
+    "lat": 42.389167,
+    "lon": 27.671944,
+    "srLabel": null,
+    "localLabel": "Замък „Влюбен във вятъра”",
+    "enLabel": "Ravadinovo Castle",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bg.wikipedia.org/wiki/%D0%92%D0%BB%D1%8E%D0%B1%D0%B5%D0%BD_%D0%B2%D1%8A%D0%B2_%D0%B2%D1%8F%D1%82%D1%8A%D1%80%D0%B0",
+    "inceptionYear": 1997,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12273993",
+    "lat": 42.567,
+    "lon": 25.367,
+    "srLabel": null,
+    "localLabel": "Бузово кале",
+    "enLabel": "Buzovo kale",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bg.wikipedia.org/wiki/%D0%91%D1%83%D0%B7%D0%BE%D0%B2%D0%BE_%D0%BA%D0%B0%D0%BB%D0%B5",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q16825834",
+    "lat": 42.35,
+    "lon": 25.467972,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castellum of Băile Homorod",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castellum_of_B%C4%83ile_Homorod",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q21779516",
+    "lat": 42.1,
+    "lon": 27.08333,
+    "srLabel": null,
+    "localLabel": "Севото Калеси",
+    "enLabel": "Sevoto Kalesi",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q2255470",
+    "lat": 41.854,
+    "lon": 26.5469,
+    "srLabel": null,
+    "localLabel": "Маточинска крепост",
+    "enLabel": "Bukelon Fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Matochina_Fortress",
+    "localWikiUrl": "https://bg.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%BE%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%B0_%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q12292731",
+    "lat": 42.4875,
+    "lon": 27.158055555,
+    "srLabel": null,
+    "localLabel": "Русокастрон",
+    "enLabel": null,
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bg.wikipedia.org/wiki/%D0%A0%D1%83%D1%81%D0%BE%D0%BA%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%BD",
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q126372112",
+    "lat": 43.363888888,
+    "lon": 28.465805555,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Kaliakra fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castle"
+    ]
+  },
+  {
+    "qid": "Q131828684",
+    "lat": 42.0756743,
+    "lon": 25.405387827,
+    "srLabel": null,
+    "localLabel": "Хасара",
+    "enLabel": "Hasara",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q20499022",
+    "lat": 43.08333,
+    "lon": 25.6361,
+    "srLabel": null,
+    "localLabel": "Трапезица",
+    "enLabel": "Trapezitsa",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Trapezitsa_(fortress)",
+    "localWikiUrl": "https://bg.wikipedia.org/wiki/%D0%A2%D1%80%D0%B0%D0%BF%D0%B5%D0%B7%D0%B8%D1%86%D0%B0",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q17607291",
+    "lat": 42.0388,
+    "lon": 24.3043,
+    "srLabel": null,
+    "localLabel": "Перистера (крепост)",
+    "enLabel": "Peristera fortress",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B5%D1%80%D0%B8%D1%81%D1%82%D0%B5%D1%80%D0%B0_(%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82)",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q42250083",
+    "lat": 43.162222,
+    "lon": 27.642778,
+    "srLabel": "Тврђава Петрич Кале",
+    "localLabel": "Петрич кале",
+    "enLabel": "Petrich kale",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%A2%D0%B2%D1%80%D1%92%D0%B0%D0%B2%D0%B0_%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D1%87_%D0%9A%D0%B0%D0%BB%D0%B5",
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bg.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D1%80%D0%B8%D1%87_%D0%BA%D0%B0%D0%BB%D0%B5",
+    "inceptionYear": null,
+    "types": [
+      "fortification"
+    ]
+  },
+  {
+    "qid": "Q1049806",
+    "lat": 41.93222222,
+    "lon": 26.09222222,
+    "srLabel": null,
+    "localLabel": "Кастра Рубра",
+    "enLabel": "Castris Rubris",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bg.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%82%D1%80%D0%B0_%D0%A0%D1%83%D0%B1%D1%80%D0%B0",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q112136473",
+    "lat": 43.4015,
+    "lon": 23.2189,
+    "srLabel": null,
+    "localLabel": null,
+    "enLabel": "Castra ad Montanesium",
+    "srWikiUrl": null,
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_ad_Montanesium",
+    "localWikiUrl": null,
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1735378",
+    "lat": 43.63166667,
+    "lon": 25.56305556,
+    "srLabel": null,
+    "localLabel": "Ятрус",
+    "enLabel": "Castrum Iatrus",
+    "srWikiUrl": null,
+    "enWikiUrl": null,
+    "localWikiUrl": "https://bg.wikipedia.org/wiki/%D0%AF%D1%82%D1%80%D1%83%D1%81",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  },
+  {
+    "qid": "Q1049811",
+    "lat": 43.88888889,
+    "lon": 22.52222222,
+    "srLabel": "Кастра Мартис",
+    "localLabel": "Кастра Мартис",
+    "enLabel": "Castra Martis",
+    "srWikiUrl": "https://sr.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%82%D1%80%D0%B0_%D0%9C%D0%B0%D1%80%D1%82%D0%B8%D1%81",
+    "enWikiUrl": "https://en.wikipedia.org/wiki/Castra_Martis",
+    "localWikiUrl": "https://bg.wikipedia.org/wiki/%D0%9A%D0%B0%D1%81%D1%82%D1%80%D0%B0_%D0%9C%D0%B0%D1%80%D1%82%D0%B8%D1%81",
+    "inceptionYear": null,
+    "types": [
+      "castrum"
+    ]
+  }
+]

@@ -1,0 +1,3327 @@
+[
+  {
+    "type": "node",
+    "id": 270746189,
+    "lat": 41.0997036,
+    "lon": 16.5741339,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 1"
+    }
+  },
+  {
+    "type": "node",
+    "id": 280218810,
+    "lat": 41.0954692,
+    "lon": 16.5704119,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 2"
+    }
+  },
+  {
+    "type": "node",
+    "id": 850886760,
+    "lat": 40.7888436,
+    "lon": 17.4874686,
+    "tags": {
+      "addr:city": "Ostuni",
+      "addr:country": "IT",
+      "addr:street": "Strada Comunale Carriera I",
+      "archaeological_site": "megalith",
+      "audio": "http://www.docartis.com/Puglia/Guide/guida_ostuni/musica%20-%20film/ostuni/14022_Dolmen%20di%20Montalbano.mp3",
+      "description": "Due lastre verticali reggono la lastra superiore (alt. di 170 cm) - prima Età del Bronzo, intorno al 2000-1500 a.C..",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "historic:period": "bronze-age",
+      "megalith_type": "dolmen",
+      "name": "Dolmen di Montalbano",
+      "note": "Altri nomi: “Dolmen di Cisternino”. In www.viaggiareinpuglia.it a causa del toponimo “Montalbano” il sito viene attribuito al territorio del comune di Fasano. Detto anche \" Tavola dei Paladini\"",
+      "source": "Atlante BC Ostuni: Dolmen di Montalbano // PUTT/ P: Dolmen di Montalbano – Località Indelli // tradizione locale: Tavola dei Paladini // denominazione ufficiale: Dolmen di Cisternino",
+      "url": "http://www.docartis.com/OSTUNI%20beni%20culturali/archeologia/vac1.pdf",
+      "url:1": "https://www.viaggiareinpuglia.it/at/13/areaarcheologica/5561/it/Dolmen-di-Montalbano",
+      "wikidata": "Q98429346"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1429135930,
+    "lat": 40.5530688,
+    "lon": 17.1678075,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen di San Giovanni",
+      "ruins": "yes",
+      "source": "https://www.megalithic.co.uk/article.php?sid=6336348",
+      "survey:date": "2023-12-08",
+      "website": "https://catalogo.beniculturali.it/detail/ArchitecturalOrLandscapeHeritage/1600314499"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1872559107,
+    "lat": 40.2018757,
+    "lon": 18.2510006,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Sant'Anna"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1879461479,
+    "lat": 42.2633818,
+    "lon": 21.953118,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:period": "Bronze Age",
+      "name": "Кокино - Мегалитска опсерваторија",
+      "name:en": "Kokino - Megalithic observatory",
+      "name:mk": "Кокино - Мегалитска опсерваторија",
+      "tourism": "attraction",
+      "website": "https://www.observatorykokino.com",
+      "wikidata": "Q1326977",
+      "wikimedia_commons": "Category:Kokino",
+      "wikipedia": "mk:Кокино (наоѓалиште)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1899005967,
+    "lat": 42.7870859,
+    "lon": 22.8482145,
+    "tags": {
+      "archaeological_site": "megalith",
+      "attraction": "yes",
+      "historic": "archaeological_site",
+      "name": "Мегалитен Храм-кладенец",
+      "name:en": "Sacred pit of Garlo",
+      "wikidata": "Q3909776",
+      "wikipedia": "bg:Гърленски храм-кладенец"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2009460872,
+    "lat": 42.4369248,
+    "lon": 24.6585987,
+    "tags": {
+      "alt_name": "Чолакова могила",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "stone_circle",
+      "name": "Кромлех Старо Железаре",
+      "name:de": "Cholakova Mogila",
+      "wikidata": "Q20500717",
+      "wikipedia": "bg:Чолакова могила"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2030482341,
+    "lat": 45.468133,
+    "lon": 13.7079173,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Krkavški kamen",
+      "wikidata": "Q12794372"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2148995030,
+    "lat": 41.185663,
+    "lon": 16.484954,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Albarosa",
+      "wikidata": "Q3712687"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2657822975,
+    "lat": 47.1346783,
+    "lon": 13.6790618,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "ancient_roman",
+      "inscription": "Meilenstein des Kaisers L. Septimius Serverus 193-211 n. Chr.",
+      "name": "Römischer Meilenstein"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3065837982,
+    "lat": 41.9974079,
+    "lon": 14.2492567,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "Sanniti_Carecini",
+      "name": "Templi italici"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3086072047,
+    "lat": 42.4651021,
+    "lon": 25.0745088,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "ele": "721",
+      "historic": "archaeological_site",
+      "historic:civilization": "tracian",
+      "image": "https://visit-brezovo.bg/wp-content/uploads/2020/03/ODK_6206.jpg",
+      "name": "Люляковото светилище",
+      "wikidata": "Q25478680",
+      "wikipedia": "bg:Люляково светилище"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3212171814,
+    "lat": 41.9183203,
+    "lon": 25.3189464,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "thracian",
+      "name": "Шарапаните"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3359459761,
+    "lat": 40.0952337,
+    "lon": 18.4328755,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen “Li Scusi”",
+      "wikidata": "Q123377241"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3359459762,
+    "lat": 40.0853221,
+    "lon": 18.4447681,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir di San Giovanni Malcantone"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3359516454,
+    "lat": 40.1211484,
+    "lon": 18.4279088,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir e Cripta di San Paolo",
+      "note": "http://www.salogentis.it/2012/02/19/il-menhir-san-paolo-di-giurdignano/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3359527821,
+    "lat": 40.1144694,
+    "lon": 18.4230531,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Chiancuse",
+      "note": "http://www.salogentis.it/2013/05/04/i-dolmen-chiancuse-grassi-peschio-e-orfine-di-giurdignano/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3359528684,
+    "lat": 40.1129402,
+    "lon": 18.4187699,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Grassi",
+      "note": "http://www.salogentis.it/2013/05/04/i-dolmen-chiancuse-grassi-peschio-e-orfine-di-giurdignano/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3359530004,
+    "lat": 40.1107705,
+    "lon": 18.4301869,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Orfine",
+      "note": "http://www.salogentis.it/2013/05/04/i-dolmen-chiancuse-grassi-peschio-e-orfine-di-giurdignano/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3359530775,
+    "lat": 40.1121047,
+    "lon": 18.4330474,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Peschio",
+      "note": "http://www.salogentis.it/2013/05/04/i-dolmen-chiancuse-grassi-peschio-e-orfine-di-giurdignano/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3374677015,
+    "lat": 40.1491018,
+    "lon": 18.3020293,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Croce alle Tajate"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3374677016,
+    "lat": 40.1509355,
+    "lon": 18.3298495,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Croce di Bagnolo"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3380081955,
+    "lat": 40.1227607,
+    "lon": 18.4243446,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Vicinanze I"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3380083382,
+    "lat": 40.1230967,
+    "lon": 18.421875,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Vicinanze II"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3380090009,
+    "lat": 40.1021295,
+    "lon": 18.3680154,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Polisano"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3417789213,
+    "lat": 40.1578205,
+    "lon": 18.2887252,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Lama"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3417789214,
+    "lat": 40.1614896,
+    "lon": 18.2927987,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Minonna"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3418058369,
+    "lat": 40.1383353,
+    "lon": 18.2901874,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Calamauri",
+      "wikidata": "Q29896721"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3418058370,
+    "lat": 40.109565,
+    "lon": 18.3099664,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Crocemuzza o delle Franite"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3418058371,
+    "lat": 40.137223,
+    "lon": 18.3381513,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Sprino"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3486338181,
+    "lat": 40.1218722,
+    "lon": 18.4097022,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Stabile",
+      "wikidata": "Q21037351"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3486345795,
+    "lat": 40.1265554,
+    "lon": 18.4340614,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir della Fausa"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3512820404,
+    "lat": 40.2040316,
+    "lon": 18.3495137,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Staurotomea o Croce Grande"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3512824188,
+    "lat": 40.1881617,
+    "lon": 18.3783409,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir presso il Casale di Stigliano"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3512825067,
+    "lat": 40.2020215,
+    "lon": 18.3327097,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Grassi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3512830633,
+    "lat": 40.1414202,
+    "lon": 18.4155312,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir di Palanzano"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3606706846,
+    "lat": 42.0436618,
+    "lon": 26.259002,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Долмен \"Евджика\""
+    }
+  },
+  {
+    "type": "node",
+    "id": 3606706847,
+    "lat": 42.0514278,
+    "lon": 26.2289101,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Долмен \"Начеви чаири\"",
+      "wikidata": "Q25484475",
+      "wikipedia": "bg:Нъчеви чаири"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621573377,
+    "lat": 40.15098,
+    "lon": 18.2671345,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Plau Grande / Caroppo 1",
+      "source": "http://www.pugliamegalitica.it/struttura_megalitica.php?id=6"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621573378,
+    "lat": 40.1510245,
+    "lon": 18.2672453,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Plau Piccolo / Caroppo 2",
+      "source": "http://www.pugliamegalitica.it/struttura_megalitica.php?id=7"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621578134,
+    "lat": 40.1992946,
+    "lon": 18.235193,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir della Stazione"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621595239,
+    "lat": 40.2124854,
+    "lon": 18.2590588,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Cranzari"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621635248,
+    "lat": 40.1529681,
+    "lon": 18.3895206,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Santu Lasi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621639640,
+    "lat": 40.1417709,
+    "lon": 18.395533,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Montevergine"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621644403,
+    "lat": 40.1377785,
+    "lon": 18.3906118,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Montevergine n. 2"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621654875,
+    "lat": 40.1161085,
+    "lon": 18.4074906,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Crocecaduta o Quattromacine"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621663440,
+    "lat": 40.1144754,
+    "lon": 18.4046824,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Ore"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621675635,
+    "lat": 40.1211513,
+    "lon": 18.4310771,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir San Vincenzo"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621675636,
+    "lat": 40.119367,
+    "lon": 18.4339497,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir della Madonna di Costantinopoli"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621678250,
+    "lat": 40.1232853,
+    "lon": 18.4353924,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Madonna del Rosario"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3621921604,
+    "lat": 41.5738062,
+    "lon": 25.519719,
+    "tags": {
+      "access": "yes",
+      "addr:city": "Биволяне",
+      "addr:postcode": "6837",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "bronze-age",
+      "name": "Скално светилище „Харман кая“",
+      "name:en": "Sanctuary \"Harman Kaya\""
+    }
+  },
+  {
+    "type": "node",
+    "id": 3726791221,
+    "lat": 39.8379774,
+    "lon": 18.2473417,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Argentina Graziadei"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3750891025,
+    "lat": 41.1941386,
+    "lon": 16.4873048,
+    "tags": {
+      "access": "yes",
+      "alt_name": "Dolmen di Bisceglie",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:era": "neolithic",
+      "megalith_type": "Dolmen",
+      "name": "Dolmen della Chianca",
+      "tourism": "attraction",
+      "wikidata": "Q1235868"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3761458656,
+    "lat": 40.2585194,
+    "lon": 18.3093113,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Placa",
+      "wikidata": "Q29015308"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3790344857,
+    "lat": 40.1068852,
+    "lon": 18.3113782,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3790344858,
+    "lat": 40.1082042,
+    "lon": 18.3111783,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3790344859,
+    "lat": 40.1084525,
+    "lon": 18.3107193,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3954296778,
+    "lat": 41.1802682,
+    "lon": 16.5095783,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Frisari",
+      "ruins": "yes",
+      "wikidata": "Q3712683"
+    }
+  },
+  {
+    "type": "node",
+    "id": 3980596284,
+    "lat": 39.8480489,
+    "lon": 18.3610313,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir della Croce"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4317195334,
+    "lat": 42.4365251,
+    "lon": 25.0269773,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "thracian",
+      "megalith_type": "dolmen",
+      "name": "Плочата",
+      "wikidata": "Q25478516",
+      "wikipedia": "bg:Долмен Плочата"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4317213306,
+    "lat": 42.4652427,
+    "lon": 25.0748773,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "ele": "719",
+      "historic": "archaeological_site",
+      "historic:civilization": "tracian",
+      "name": "Кълбото"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4317213307,
+    "lat": 42.4648176,
+    "lon": 25.0745028,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "description": "Валерия Фол. По пътека между скалите, на около 50 метра югоизточно от светилището, на склон, обърнат на юг, в специално направено в скалите „легло”, е изправена и умело закрепена в основата със скални късове висока 2.5 метра каменна стела във формата на п",
+      "ele": "713",
+      "historic": "archaeological_site",
+      "historic:civilization": "tracian",
+      "image": "https://visit-brezovo.bg/wp-content/uploads/2020/03/ODK_6247.jpg",
+      "name": "Слънчева стела"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4644183396,
+    "lat": 40.0213575,
+    "lon": 18.2335253,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Coelimanna"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4712277197,
+    "lat": 42.0108561,
+    "lon": 25.997222,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Менхир Чучул камък",
+      "name:en": "Thracian menhir",
+      "name:pl": "Menhir tracki",
+      "tourism": "attraction",
+      "wikidata": "Q25478514",
+      "wikipedia": "bg:Чучул камък"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4791359423,
+    "lat": 42.0029049,
+    "lon": 27.6461659,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "int_name": "Thracian rock consecrated Indipascha",
+      "name": "Индипасха Тракийско Светилище",
+      "name:pl": "Sanktuarium trackie Indipascha",
+      "tourism": "attraction",
+      "wikidata": "Q20500310",
+      "wikipedia": "bg:Индипасха"
+    }
+  },
+  {
+    "type": "node",
+    "id": 4891960219,
+    "lat": 47.910927,
+    "lon": 18.508546,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "source": "wikidata,wikipedia",
+      "wikidata": "Q1787672",
+      "wikipedia": "de:Kreisgrabenanlage von Svodín"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5036395367,
+    "lat": 41.7830979,
+    "lon": 27.8814696,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "megalith_type": "menhir"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5154887616,
+    "lat": 39.8488962,
+    "lon": 18.3374183,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5330489421,
+    "lat": 40.268365,
+    "lon": 18.321571,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Gurgulante"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5343423114,
+    "lat": 36.0217732,
+    "lon": 14.2556655,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Ta' Ċenċ Dolmen"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5357181962,
+    "lat": 41.093328,
+    "lon": 16.7526491,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Cippo lo Monaco",
+      "wikidata": "Q3792804",
+      "wikipedia": "it:Il Monaco (menhir)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5435280529,
+    "lat": 39.9576372,
+    "lon": 18.3997929,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Piccolo Dolmen"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5715979387,
+    "lat": 36.9467107,
+    "lon": 14.8380339,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5733826009,
+    "lat": 41.9909531,
+    "lon": 24.614604,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Линът"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5891332929,
+    "lat": 40.1372394,
+    "lon": 18.2745138,
+    "tags": {
+      "archaeological_site": "megalith",
+      "height": "1",
+      "historic": "archaeological_site",
+      "length": "2.5",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Specchia",
+      "width": "1.6"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5891332930,
+    "lat": 40.1305945,
+    "lon": 18.2839339,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Pino"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5891332931,
+    "lat": 40.1344194,
+    "lon": 18.2786993,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Masseria Nuova",
+      "wikidata": "Q29896703"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5891332933,
+    "lat": 40.1308973,
+    "lon": 18.2836583,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Grotta"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5891332957,
+    "lat": 40.1110551,
+    "lon": 18.2886623,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Canali",
+      "wikidata": "Q29896699"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5891332968,
+    "lat": 40.10991,
+    "lon": 18.2943897,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen Chianca",
+      "wikidata": "Q29896697"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5993057417,
+    "lat": 39.9689895,
+    "lon": 18.352977,
+    "tags": {
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Croce di Principano"
+    }
+  },
+  {
+    "type": "node",
+    "id": 5997815086,
+    "lat": 36.9229588,
+    "lon": 15.1581203,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen di Avola"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6327545842,
+    "lat": 42.4822196,
+    "lon": 25.0880447,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic:civilization": "thracian",
+      "name": "Правите камъни",
+      "natural": "rock"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6944584113,
+    "lat": 40.0775806,
+    "lon": 18.0953782,
+    "tags": {
+      "addr:city": "Tuglie",
+      "addr:country": "IT",
+      "addr:hamlet": "Montegrappa",
+      "addr:housenumber": "5",
+      "addr:postcode": "73058",
+      "addr:province": "LE",
+      "addr:street": "Via Luigi Rizzo",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir di Monteprino"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7058398671,
+    "lat": 42.4805436,
+    "lon": 25.046046,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "thracian",
+      "name": "Мегалитното яйце"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7179231763,
+    "lat": 42.4365432,
+    "lon": 25.0267812,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Пияните братя"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7179231767,
+    "lat": 42.4369679,
+    "lon": 25.0281207,
+    "tags": {
+      "archaeological_site": "megalith",
+      "description": "наклонен долмен",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7208340950,
+    "lat": 41.9396314,
+    "lon": 26.1899498,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "thracian",
+      "megalith_type": "dolmen",
+      "name": "Долмен Ешмеджик",
+      "name:en": "Eshmedzhik Dolmen   ← optional, if you know the romanization",
+      "tourism": "attraction          ← optional, if it's visitable"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7208401992,
+    "lat": 42.0038741,
+    "lon": 26.2752895,
+    "tags": {
+      "addr:city": "Сакарци",
+      "addr:postcode": "6568",
+      "archaeological_site": "megalith",
+      "description": "ancient thracian dolmen",
+      "historic": "archaeological_site",
+      "name": "Долмен Мангъра"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7208409682,
+    "lat": 42.0028698,
+    "lon": 26.2731753,
+    "tags": {
+      "addr:city": "Сакарци",
+      "addr:postcode": "6568",
+      "archaeological_site": "megalith",
+      "description": "ancient thracian dolmen",
+      "historic": "archaeological_site",
+      "name": "Долмен Мангъра"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8174102515,
+    "lat": 40.5615584,
+    "lon": 17.5302568,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Specchia Giovannella"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8261869890,
+    "lat": 41.8745553,
+    "lon": 26.2896291,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "bronze-age",
+      "historic:period": "bronze-age",
+      "megalith_type": "dolmen",
+      "name": "долмен Левка",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8267554693,
+    "lat": 42.5643614,
+    "lon": 24.3462355,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Менхир",
+      "natural": "rock"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8329590591,
+    "lat": 47.4914447,
+    "lon": 16.1749717,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "stone_circle",
+      "name": "Steinkreis",
+      "religion": "pagan"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8358073285,
+    "lat": 42.4659857,
+    "lon": 25.0769732,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "ele": "695",
+      "historic": "archaeological_site",
+      "historic:civilization": "tracian",
+      "image": "https://visit-brezovo.bg/wp-content/uploads/2020/03/ODK_6293.jpg",
+      "name": "Тронът"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8358073302,
+    "lat": 42.4657083,
+    "lon": 25.072099,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "ele": "721",
+      "historic": "archaeological_site",
+      "historic:civilization": "tracian",
+      "name": "Малкия казан"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8366711258,
+    "lat": 41.9732825,
+    "lon": 26.434381,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "bronze-age",
+      "historic:period": "bronze-age",
+      "megalith_type": "dolmen",
+      "name": "долмен с. Студена",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8434576828,
+    "lat": 46.3088316,
+    "lon": 13.6752511,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "neolithic"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8615537317,
+    "lat": 40.1984719,
+    "lon": 18.3044533,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8660025276,
+    "lat": 41.9808118,
+    "lon": 14.2292971,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "Sanniti_Carecini",
+      "name": "Mura megalitiche di Monte di Maio"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8660025278,
+    "lat": 41.9798482,
+    "lon": 14.2508289,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "sanniti_carecini",
+      "name": "mura megalitiche"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8660025279,
+    "lat": 41.9790743,
+    "lon": 14.2512657,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "Sanniti_Carecini",
+      "name": "mura megalitiche"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8973662428,
+    "lat": 41.1078063,
+    "lon": 16.6803809,
+    "tags": {
+      "addr:city": "Bitonto",
+      "addr:street": "Via Traiana",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "roman",
+      "name": "Pietra miliare romana"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9064120622,
+    "lat": 37.609058,
+    "lon": 23.3681337,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "inscription": "https://www.methana.com/en/history/archaeolgical-sites-methana/varkesa-press.html",
+      "name": "Kiafaderi, Κιαφαντέρι"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9082510654,
+    "lat": 37.8552285,
+    "lon": 14.8352954,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Spirale Megalitica di Balze Soprane"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9171157867,
+    "lat": 40.0990252,
+    "lon": 18.3536578,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Sant'Antonio"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9271113939,
+    "lat": 41.290604,
+    "lon": 16.1520333,
+    "tags": {
+      "access": "permissive",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Titolone"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9394905772,
+    "lat": 40.6813351,
+    "lon": 17.7162714,
+    "tags": {
+      "access": "private",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "name": "Specchia Spicelli o Spacilla"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9413611873,
+    "lat": 40.6518678,
+    "lon": 17.5730548,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "name": "Specchia Gaetano Oliva"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9628816410,
+    "lat": 41.0612078,
+    "lon": 16.5917161,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 11"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9628816411,
+    "lat": 41.0658027,
+    "lon": 16.5757493,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 12"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9628816412,
+    "lat": 41.0437357,
+    "lon": 16.5145232,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 10"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9628816413,
+    "lat": 41.0506428,
+    "lon": 16.5375904,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 9"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9628816414,
+    "lat": 41.0504758,
+    "lon": 16.5408795,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 8"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9628816415,
+    "lat": 41.054532,
+    "lon": 16.5443469,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 7"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9628816416,
+    "lat": 41.0603381,
+    "lon": 16.547919,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 6"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9628824117,
+    "lat": 41.0677803,
+    "lon": 16.5557695,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 5"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9628824118,
+    "lat": 41.0815087,
+    "lon": 16.5673899,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 4"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9628824119,
+    "lat": 41.0900976,
+    "lon": 16.5679249,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir Pietrefitte 3"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9635327145,
+    "lat": 40.0978716,
+    "lon": 18.3396344,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Trice"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9673927674,
+    "lat": 42.4618773,
+    "lon": 25.4363112,
+    "tags": {
+      "historic:civilization": "prehistoric",
+      "megalith_type": "stone_circle",
+      "name": "скално светилище",
+      "natural": "saddle",
+      "note": "две скални седалки и соларна стела"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9674943801,
+    "lat": 41.8711114,
+    "lon": 23.5178806,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "imperial_thracian",
+      "name": "Скално светилище \"Каменот\"/\"Kамако\""
+    }
+  },
+  {
+    "type": "node",
+    "id": 9677323045,
+    "lat": 43.9267708,
+    "lon": 15.8411548,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "neolithic",
+      "name": "Varvarija"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9687416557,
+    "lat": 40.0895028,
+    "lon": 18.4378665,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Menhir Monticelli"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9718135956,
+    "lat": 40.3035829,
+    "lon": 18.2689792,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Menhir"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10202014321,
+    "lat": 40.1425527,
+    "lon": 18.3091341,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "medieval",
+      "inscription": "PseudoMenhir",
+      "name": "Colonna Osanna"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10203463584,
+    "lat": 40.1634232,
+    "lon": 18.2851905,
+    "tags": {
+      "access": "private",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "name": "Menhir Scineo"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10203521135,
+    "lat": 40.1585447,
+    "lon": 18.2958787,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Menhir Candelora"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10284462648,
+    "lat": 39.8720184,
+    "lon": 18.1678267,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "name": "Specchia del Corno"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10559981294,
+    "lat": 40.0741229,
+    "lon": 18.4011969,
+    "tags": {
+      "megalith_type": "menhir",
+      "name": "Menir Denticolare"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10583896036,
+    "lat": 40.1417678,
+    "lon": 18.3108424,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "name": "Pseudomenhir di Morigino"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10691288153,
+    "lat": 46.9859981,
+    "lon": 16.1127048,
+    "tags": {
+      "megalith_type": "dolmen",
+      "name": "Der Dolmen",
+      "natural": "stone",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10720680036,
+    "lat": 41.9622226,
+    "lon": 26.1372015,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "bronze-age",
+      "megalith_type": "dolmen",
+      "name": "долмен Блага черква"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10778341126,
+    "lat": 40.0897681,
+    "lon": 18.4965329,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "medieval",
+      "name": "Rota te Trappitu"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10790467900,
+    "lat": 40.3015823,
+    "lon": 17.8736947,
+    "tags": {
+      "access": "private",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "inscription": "E' il centro di una zona di interesse geologico",
+      "name": "Anelli dell'Arneo"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10879170567,
+    "lat": 42.7789851,
+    "lon": 18.4814542,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "neolithic",
+      "name": "Crvena stijena",
+      "name:cnr": "Crvena stijena",
+      "name:cnr-Cyrl": "Црвена стијена",
+      "name:cnr-Latn": "Crvena stijena",
+      "name:en": "Red wall",
+      "name:sr": "Црвена стијена",
+      "wikidata": "Q121418883",
+      "wikipedia": "bs:Crvena stijena (Crna Gora)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889059653,
+    "lat": 42.018813,
+    "lon": 26.2415321,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Долмен Славова кория"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889059654,
+    "lat": 42.030165,
+    "lon": 26.2385543,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Долмен „Герена“"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889059655,
+    "lat": 42.0455391,
+    "lon": 26.2299243,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Прото-долмен „Каракулска река“"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889059656,
+    "lat": 42.046481,
+    "lon": 26.2397139,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Долмен „Гайдаров долап“"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889059657,
+    "lat": 42.0423113,
+    "lon": 26.2470728,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Долмен „Стоева круша“"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889059658,
+    "lat": 42.0385656,
+    "lon": 26.2499869,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Долмен „Стоева круша“"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889059659,
+    "lat": 42.0440238,
+    "lon": 26.2591867,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Скална гробница"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889059660,
+    "lat": 42.0299306,
+    "lon": 26.3254179,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Долмен „Бакалов кладенец“"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889059661,
+    "lat": 42.0300393,
+    "lon": 26.3257472,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Долмен „Бакалов кладенец“"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889059662,
+    "lat": 42.0305134,
+    "lon": 26.3266416,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Долмен „Бакалов кладенец“"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889296399,
+    "lat": 42.5492485,
+    "lon": 24.302267,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Пастолов камък",
+      "wikidata": "Q24801124",
+      "wikipedia": "bg:Пастолов камък"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10889296401,
+    "lat": 42.1321555,
+    "lon": 27.2290807,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Долмен „Капаците“",
+      "wikidata": "Q25476837",
+      "wikipedia": "bg:Граничарски долмени"
+    }
+  },
+  {
+    "type": "node",
+    "id": 10968787846,
+    "lat": 45.8697754,
+    "lon": 13.6493023,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "modern",
+      "megalith_type": "alignment",
+      "name": "Srp in kladivo Renče"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11072672904,
+    "lat": 40.0412562,
+    "lon": 18.4076686,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Cisternale",
+      "opening_hours": "24/7",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11072765005,
+    "lat": 40.0390723,
+    "lon": 18.4079015,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Menhir di Vitigliano",
+      "opening_hours": "24/7",
+      "wheelchair": "yes"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11074557993,
+    "lat": 45.8704285,
+    "lon": 13.6450431,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "modern",
+      "image": "https://static.primorske.si/foto/highres/kronika/861866_084-flrj2-1-ojacan_tekst.jpg",
+      "inscription": "FLRJ",
+      "megalith_type": "alignment",
+      "name": "Napis FLRJ Renče",
+      "website": "https://primorske.svet24.si/2023/04/11/odkrili-kratico-prve-drzave"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11096507729,
+    "lat": 42.4262054,
+    "lon": 25.4393983,
+    "tags": {
+      "megalith_type": "dolmen",
+      "name": "долмен",
+      "natural": "cliff"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11199434275,
+    "lat": 40.0887444,
+    "lon": 18.2887029,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir La Cupa II"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11199434315,
+    "lat": 40.0854267,
+    "lon": 18.2936638,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir La Cupa"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11446031025,
+    "lat": 41.1591263,
+    "lon": 16.7626919,
+    "tags": {
+      "access": "yes",
+      "addr:street": "Via Titolo",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "neolithic",
+      "name": "Menhir \"Titolo\"",
+      "name:it": "Menhir del Titolo"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11787502608,
+    "lat": 39.0108863,
+    "lon": 16.3924557,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Pietre Quadarelle"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11916381182,
+    "lat": 40.2546134,
+    "lon": 18.2111971,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir delle Lete"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11916381185,
+    "lat": 40.2565872,
+    "lon": 18.2077844,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Menhir Curti Vecchi"
+    }
+  },
+  {
+    "type": "node",
+    "id": 11923581784,
+    "lat": 45.876417,
+    "lon": 13.6109039,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "modern",
+      "inscription": "FLRJ",
+      "megalith_type": "alignment",
+      "name": "Napis FLRJ Miren",
+      "wikidata": "Q1290149",
+      "wikipedia": "sl:Federativna ljudska republika Jugoslavija"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12336809724,
+    "lat": 39.8239243,
+    "lon": 16.2943856,
+    "tags": {
+      "archaeological_site": "megalith",
+      "description": "calendario protostorico",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Koha",
+      "tourism": "attraction",
+      "website": "https://www.facebook.com/profile.php?id=100089503083354&name=xhp_nt__fb__action__open_user"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12609086927,
+    "lat": 45.8657647,
+    "lon": 13.6497531,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "modern",
+      "inscription": "TITO",
+      "megalith_type": "alignment",
+      "name": "Napis Tito"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12771041474,
+    "lat": 41.1178994,
+    "lon": 16.5541995,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "menhir 'Il Guerriero'"
+    }
+  },
+  {
+    "type": "node",
+    "id": 12869201340,
+    "lat": 42.0064865,
+    "lon": 13.9675135,
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Centro fortificato di Colle Mitra"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13143959368,
+    "lat": 38.1528931,
+    "lon": 24.2636081,
+    "tags": {
+      "archaeological_site": "megalith",
+      "description": "https://www.youtube.com/watch?v=ilSyrSfA_5Q&ab_channel=Wanderers",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "int_name": "Drakospita (Dragon Houses)",
+      "name": "Δρακόσπιτα",
+      "name:el": "Δρακόσπιτα Πάλλη Λάκκα",
+      "name:en": "Drakospita (Dragon Houses)",
+      "name:ru": "Драгоспита (Драконовы дома)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13274305717,
+    "lat": 41.5788815,
+    "lon": 23.9510371,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Светилище Каракая",
+      "website": "https://bulgariansanctuaries.com/2018/09/03/%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BB%D0%B8%D1%89%D0%B5-%D0%BA%D0%B0%D1%80%D0%B0-%D0%BA%D0%B0%D1%8F-%D0%BA%D1%80%D0%B8%D0%B1%D1%83%D0%BB/",
+      "wikidata": "Q25487113",
+      "wikipedia": "bg:Кара кая (Крибул)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13274305718,
+    "lat": 41.5927823,
+    "lon": 23.9442464,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Светилище Скрибина",
+      "website": "https://bulgariansanctuaries.com/2018/09/03/%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BB%D0%B8%D1%89%D0%B5-%D1%81%D0%BA%D1%80%D0%B8%D0%B1%D0%B8%D0%BD%D0%B0-%D0%BA%D1%80%D0%B8%D0%B1%D1%83%D0%BB/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13274305719,
+    "lat": 41.6128155,
+    "lon": 23.9229043,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Светилище Голем камък",
+      "website": "https://bulgariansanctuaries.com/2018/09/03/%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BB%D0%B8%D1%89%D0%B5-%D0%B3%D0%BE%D0%BB%D0%B5%D0%BC-%D0%BA%D0%B0%D0%BC%D1%8A%D0%BA-%D0%BA%D1%80%D0%B0%D0%BB%D0%B8-%D0%BC%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B0-%D1%81/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13274637593,
+    "lat": 41.6089881,
+    "lon": 24.280531,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Светилище Виденица",
+      "ruins": "yes",
+      "website": "https://bulgariansanctuaries.com/2018/07/29/%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BB%D0%B8%D1%89%D0%B5-%D0%BA%D1%80%D0%B5%D0%BF%D0%BE%D1%81%D1%82-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BD%D0%B8%D1%86%D0%B0-%D1%87%D0%B0%D0%BB%D0%B0/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13274637594,
+    "lat": 41.5779036,
+    "lon": 24.1904479,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Светилище Казанкеве",
+      "website": "https://bulgariansanctuaries.com/2025/09/20/%d1%81%d0%b2%d0%b5%d1%82%d0%b8%d0%bb%d0%b8%d1%89%d0%b5-%d0%ba%d0%b0%d0%b7%d0%b0%d0%bd%d0%ba%d0%b5%d0%b2%d0%b5-%d0%b1%d0%b0%d1%80%d1%83%d1%82%d0%b8%d0%bd/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13585437527,
+    "lat": 42.0322632,
+    "lon": 24.5404614,
+    "tags": {
+      "megalith_type": "menhir",
+      "name": "Квазименхир",
+      "natural": "rock"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13719082319,
+    "lat": 41.7559896,
+    "lon": 23.9161672,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Скалното светилище \"Каялийските скали\"",
+      "website": "https://bulgariansanctuaries.com/2018/09/03/%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BB%D0%B8%D1%89%D0%B5-%D0%BA%D0%B0%D1%8F%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8-%D1%81%D0%BA%D0%B0%D0%BB%D0%B8-%D0%B3%D1%81-%D0%B1%D0%B5%D1%81%D0%BB%D0%B5%D1%82/",
+      "wikidata": "Q20500748",
+      "wikipedia": "bg:Каялийските скали"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13719082320,
+    "lat": 41.7315368,
+    "lon": 23.8941773,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Светилище Козия камък",
+      "website": "https://bulgariansanctuaries.com/2018/09/03/%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BB%D0%B8%D1%89%D0%B5-%D0%BA%D0%BE%D0%B7%D0%B8%D1%8F-%D0%BA%D0%B0%D0%BC%D1%8A%D0%BA-%D0%BA%D0%BE%D0%B2%D0%B0%D1%87%D0%B5%D0%B2%D0%B8%D1%86%D0%B0/",
+      "wikidata": "Q20499996",
+      "wikipedia": "bg:Кози камък (Ковачевица)"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13719082322,
+    "lat": 41.7614478,
+    "lon": 23.8530464,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Светилище Кара таш",
+      "website": "https://bulgariansanctuaries.com/2018/09/03/%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BB%D0%B8%D1%89%D0%B5-%D0%BA%D0%B0%D1%80%D0%B0-%D1%82%D0%B0%D1%88-%D0%BA%D0%BE%D0%B2%D0%B0%D1%87%D0%B5%D0%B2%D0%B8%D1%86%D0%B0/",
+      "wikidata": "Q25856484",
+      "wikipedia": "bg:Кара таш"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13719082325,
+    "lat": 41.7394396,
+    "lon": 23.8528083,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Мегалитно светилище \"Али алан\"",
+      "wikidata": "Q20498753",
+      "wikipedia": "bg:Али алан"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13719082326,
+    "lat": 41.7678835,
+    "lon": 23.8161123,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Светилище Скалите",
+      "website": "https://bulgariansanctuaries.com/2018/09/03/%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BB%D0%B8%D1%89%D0%B5-%D1%81%D0%BA%D0%B0%D0%BB%D0%B8%D1%82%D0%B5-%D1%80%D0%B8%D0%B1%D0%BD%D0%BE%D0%B2%D0%BE/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13719082339,
+    "lat": 41.8306917,
+    "lon": 23.7771537,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Светилище Кара кая",
+      "website": "https://bulgariansanctuaries.com/2019/08/27/%d1%81%d0%b2%d0%b5%d1%82%d0%b8%d0%bb%d0%b8%d1%89%d0%b5-%d0%ba%d0%b0%d1%80%d0%b0-%d0%ba%d0%b0%d1%8f-%d0%be%d1%81%d0%b5%d0%bd%d0%be%d0%b2%d0%be/",
+      "wikidata": "Q20500633",
+      "wikipedia": "bg:Кара кая"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13735517087,
+    "lat": 41.5755364,
+    "lon": 24.0981668,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Скално светилище Скалето",
+      "website": "https://bulgariansanctuaries.com/2018/10/02/%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BB%D0%B8%D1%89%D0%B5-%D1%81%D0%BA%D0%B0%D0%BB%D0%B5%D1%82%D0%BE-%D1%86%D1%80%D1%8A%D0%BD%D1%87%D0%B0/",
+      "wikidata": "Q25476428",
+      "wikipedia": "bg:Скалето"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13758762624,
+    "lat": 41.8088812,
+    "lon": 27.0343561,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Yoğuntaş Edirne Yolu Dolmeni",
+      "wikidata": "Q139431123"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13758849061,
+    "lat": 41.8893071,
+    "lon": 27.0547667,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Çayırlı Meşelidere Dolmeni",
+      "wikidata": "Q139431121"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13758849564,
+    "lat": 41.8599793,
+    "lon": 26.9504305,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Çeşmeköy Aktaş Dolmeni",
+      "wikidata": "Q139431114"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13763705361,
+    "lat": 41.8955921,
+    "lon": 26.9489365,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Çeşmeköy Kapaklıkaya Dolmeni",
+      "wikidata": "Q139431116"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13767132667,
+    "lat": 41.921701,
+    "lon": 27.1400236,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Yeni Mahalle Dolmeni",
+      "wikidata": "Q139431033"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13767144416,
+    "lat": 41.9024159,
+    "lon": 27.0899195,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Erikeler Çayırlı Yolu Dolmeni",
+      "wikidata": "Q139431125"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13777319063,
+    "lat": 41.9530151,
+    "lon": 27.1395254,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Tastepe Koru Dolmeni",
+      "wikidata": "Q139431044"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13777331336,
+    "lat": 41.9523569,
+    "lon": 27.1254218,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Tastepe Yılanlıpınar Dolmeni",
+      "wikidata": "Q139431041"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13777343101,
+    "lat": 41.9454483,
+    "lon": 27.0794982,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Kocatarla Mercimek Tepe Dolmeni",
+      "wikidata": "Q139431035"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13798132075,
+    "lat": 41.8242409,
+    "lon": 27.2236122,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Ahmetçe Kapaklı Ayazma Dolmeni",
+      "wikidata": "Q139431127"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13798195190,
+    "lat": 41.8180872,
+    "lon": 27.2394991,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Ahmetçe Kumluk Dolmeni",
+      "wikidata": "Q139431118"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13807187975,
+    "lat": 41.7594216,
+    "lon": 24.213553,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Светилище Дженевра",
+      "website": "https://bulgariansanctuaries.com/2019/08/27/%d1%81%d0%b2%d0%b5%d1%82%d0%b8%d0%bb%d0%b8%d1%89%d0%b5-%d0%bc%d0%b0%d0%bd%d0%b0%d1%81%d1%82%d0%b8%d1%80%d0%b0-%d0%b4%d0%b6%d0%b5%d0%bd%d0%b5%d0%b2%d1%80%d0%b0-%d0%b1%d0%b0%d1%82%d0%b0%d0%ba/",
+      "wikidata": "Q20498254",
+      "wikipedia": "bg:Дженевра"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13807229626,
+    "lat": 41.6403562,
+    "lon": 24.1394022,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "iron-age",
+      "name": "Светилище Каука",
+      "website": "http://bulgariansanctuaries.com/2018/07/29/%D1%81%D0%B2%D0%B5%D1%82%D0%B8%D0%BB%D0%B8%D1%89%D0%B5-%D0%BA%D0%B0%D0%BB%D0%BF%D0%B0%D0%BA%D0%B0-%D0%BA%D0%B0%D1%83%D0%BA%D1%8A%D0%BB-%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D1%82/"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13821285852,
+    "lat": 41.8785911,
+    "lon": 27.3778002,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Düzorman Dolmeni",
+      "wikidata": "Q139431128",
+      "wikimedia_commons": "Category:Düzorman Dolmen"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13839715998,
+    "lat": 41.9567641,
+    "lon": 27.1274899,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Tastepe Deliklitaş Dolmeni",
+      "wikidata": "Q139431040"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13839746220,
+    "lat": 41.9584,
+    "lon": 27.1310095,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Tastepe Mezarlık Dolmeni",
+      "wikidata": "Q139431038"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13839751084,
+    "lat": 42.0574335,
+    "lon": 27.0382941,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Malkoçlar Deliklitaş 1 Dolmeni",
+      "ruins": "yes",
+      "wikidata": "Q139431070"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13839751085,
+    "lat": 42.0616899,
+    "lon": 27.0421043,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Malkoçlar Deliklitaş 2 Dolmeni",
+      "wikidata": "Q139431072"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13839754623,
+    "lat": 41.9602089,
+    "lon": 27.1288473,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Tastepe Kavakdere Dolmeni",
+      "wikidata": "Q139431036"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13839773485,
+    "lat": 42.0404329,
+    "lon": 27.018725,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Höyük Baba Menhirleri",
+      "wikidata": "Q134734769"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13839774699,
+    "lat": 42.0255694,
+    "lon": 27.1137452,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Mercan Baba Dolmeni",
+      "wikidata": "Q139435403"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13853225706,
+    "lat": 41.9896167,
+    "lon": 27.2810277,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Kirazlar Tepe Dolmeni",
+      "wikidata": "Q139430709"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13853326140,
+    "lat": 41.9725951,
+    "lon": 27.2804579,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Kula Karayokuş 2 Dolmeni",
+      "wikidata": "Q139431047"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13853339444,
+    "lat": 42.0220073,
+    "lon": 27.2578343,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Ahmetler Harmanbayırı Dolmeni",
+      "wikidata": "Q139431054"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13853344038,
+    "lat": 41.9706863,
+    "lon": 27.2918557,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Kartal Tepe Dolmeni",
+      "wikidata": "Q139430711"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13853344039,
+    "lat": 41.9710022,
+    "lon": 27.2920274,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Kula Karayokuş 1 Dolmeni",
+      "wikidata": "Q139431136"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13853354978,
+    "lat": 42.0296445,
+    "lon": 27.2471137,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Ahmetler Kapakkaya 1 Dolmeni",
+      "wikidata": "Q139431051"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13853354979,
+    "lat": 42.0290229,
+    "lon": 27.2468283,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Ahmetler Kapakkaya 2 Dolmeni",
+      "wikidata": "Q139431053"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13853373280,
+    "lat": 41.920175,
+    "lon": 27.2755695,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Geçitağzı Kapakkaya Dolmeni",
+      "wikidata": "Q139431132"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13871447427,
+    "lat": 41.9004508,
+    "lon": 27.3503262,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Kapaklı Kapakbaba Dolmeni",
+      "wikidata": "Q139431130"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13871515397,
+    "lat": 41.8298878,
+    "lon": 27.7450506,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Tahir Ağanın Çiftliği Dolmeni",
+      "wikidata": "Q139431093"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13877530792,
+    "lat": 42.0931024,
+    "lon": 27.2334837,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Ahlatlı Kozaalçağı Dolmeni",
+      "wikidata": "Q139431059"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13877625095,
+    "lat": 42.0793853,
+    "lon": 27.2902933,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Karaabalar Şarlak Dolmeni",
+      "wikidata": "Q139431062"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13877636103,
+    "lat": 42.1018115,
+    "lon": 27.2437357,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Ahlatlı Balıkçı Dolmeni",
+      "wikidata": "Q139431058"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13881398635,
+    "lat": 42.0709307,
+    "lon": 27.27923,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Karaabalar Yeşil Kapak Dolmeni",
+      "wikidata": "Q139431077"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13881401618,
+    "lat": 42.0570787,
+    "lon": 27.2836125,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Karaabalar İkizce Dolmeni",
+      "wikidata": "Q139431066"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13888473252,
+    "lat": 42.020971,
+    "lon": 27.2365061,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Ahmetler Höyükler Bayırı Dolmeni",
+      "wikidata": "Q139431049"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13888490375,
+    "lat": 42.0449783,
+    "lon": 27.2649173,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Karaabalar Şerif Hocanın Pınarı Sırtı Dolmeni",
+      "wikidata": "Q139431075"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13893567152,
+    "lat": 42.0421749,
+    "lon": 27.2765166,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Karaabalar Kayacık Sırtı Dolmeni",
+      "wikidata": "Q139431073"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13893592520,
+    "lat": 42.0201106,
+    "lon": 27.259702,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Şabanın Höyükleri Dolmeni",
+      "wikidata": "Q139431056"
+    }
+  },
+  {
+    "type": "node",
+    "id": 13895466927,
+    "lat": 41.9408719,
+    "lon": 27.3352206,
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Geçitağzı Alayçeşme Dolmeni",
+      "wikidata": "Q139431134"
+    }
+  },
+  {
+    "type": "way",
+    "id": 54958048,
+    "center": {
+      "lat": 41.1688927,
+      "lon": 16.4601425
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "geological": "palaeontological_site",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "name": "Dolmen di Corato"
+    }
+  },
+  {
+    "type": "way",
+    "id": 227957655,
+    "center": {
+      "lat": 42.0322348,
+      "lon": 14.395342
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "name": "Mura Megalitiche di Pallanum",
+      "wikidata": "Q3892331",
+      "wikipedia": "it:Pallanum"
+    }
+  },
+  {
+    "type": "way",
+    "id": 324090040,
+    "center": {
+      "lat": 40.4218537,
+      "lon": 17.6425392
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "inscription": "specchia d'Oria",
+      "name": "Specchia d'Oria"
+    }
+  },
+  {
+    "type": "way",
+    "id": 337017640,
+    "center": {
+      "lat": 40.4305171,
+      "lon": 17.6212392
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "inscription": "Lo specchione",
+      "name": "lo specchione"
+    }
+  },
+  {
+    "type": "way",
+    "id": 339290729,
+    "center": {
+      "lat": 42.5134652,
+      "lon": 24.5676578
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Слънчеви врата \"Момини камъне\""
+    }
+  },
+  {
+    "type": "way",
+    "id": 339298316,
+    "center": {
+      "lat": 42.5650532,
+      "lon": 24.3468303
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Кулата",
+      "wikidata": "Q20497544",
+      "wikipedia": "bg:Кулата (светилище)"
+    }
+  },
+  {
+    "type": "way",
+    "id": 339311868,
+    "center": {
+      "lat": 41.7112588,
+      "lon": 26.0516889
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "thracian",
+      "megalith_type": "bigstone",
+      "name": "Пробитата скала",
+      "natural": "bare_rock",
+      "tourism": "attraction"
+    }
+  },
+  {
+    "type": "way",
+    "id": 339710221,
+    "center": {
+      "lat": 41.681794,
+      "lon": 25.8128176
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "stone_circle",
+      "name": "Кромлех Долни Главанак",
+      "name:en": "Thracian Cromlech",
+      "name:pl": "Kromlech tracki",
+      "tourism": "attraction",
+      "wikidata": "Q1140860",
+      "wikipedia": "bg:Кромлех при Долни Главанак"
+    }
+  },
+  {
+    "type": "way",
+    "id": 351691460,
+    "center": {
+      "lat": 37.726883,
+      "lon": 22.7537358
+    },
+    "tags": {
+      "alt_name": "Τάφος του Αγαμέμνωνα;Treasury of Atreus;Tomb of Agamemnon;Archaeological Site Tomb Agamemnon",
+      "alt_name:en": "Tomb of Agamemnon",
+      "fee": "yes",
+      "heritage": "yes",
+      "historic": "tomb",
+      "historic:civilization": "mycenaean",
+      "historic:period": "bronze-age",
+      "megalith_type": "tholos",
+      "name": "Θησαυρός του Ατρέος",
+      "name:ca": "Tresor d'Atreu",
+      "name:de": "Schatzhaus des Atreus",
+      "name:el": "Θησαυρός του Ατρέος",
+      "name:en": "Treasury of Atreus",
+      "name:it": "Tesoro di Atreo",
+      "name:pt": "Tesouro de Atreu",
+      "opening_hours": "08:00-19:00",
+      "ruins": "tomb",
+      "start_date": "~1250 BCE",
+      "tomb": "tumulus",
+      "wikidata": "Q1262524",
+      "wikipedia": "en:Treasury of Atreus"
+    }
+  },
+  {
+    "type": "way",
+    "id": 379545608,
+    "center": {
+      "lat": 39.9365397,
+      "lon": 18.3511595
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "menhir",
+      "name": "Colonna di San Leonardo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 395547191,
+    "center": {
+      "lat": 38.4931311,
+      "lon": 22.9746978
+    },
+    "tags": {
+      "historic": "tomb",
+      "historic:period": "bronze-age",
+      "int_name": "Tholos tomb of Minyas",
+      "megalith_type": "tholos",
+      "name": "Θολωτός τάφος του Μινύου",
+      "ruins": "tomb",
+      "tomb": "tumulus",
+      "wikidata": "Q56062725"
+    }
+  },
+  {
+    "type": "way",
+    "id": 396569077,
+    "center": {
+      "lat": 40.1218469,
+      "lon": 18.4097918
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "leisure": "park",
+      "name": "Parco dei Megaliti"
+    }
+  },
+  {
+    "type": "way",
+    "id": 526182865,
+    "center": {
+      "lat": 43.9255546,
+      "lon": 15.8427277
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "neolithic",
+      "name": "Arheološki lokalitet Bribirska glavica"
+    }
+  },
+  {
+    "type": "way",
+    "id": 605942479,
+    "center": {
+      "lat": 48.330579,
+      "lon": 15.4740068
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "stone_circle",
+      "start_date": "1999"
+    }
+  },
+  {
+    "type": "way",
+    "id": 605942480,
+    "center": {
+      "lat": 48.3305828,
+      "lon": 15.474438
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "area": "no",
+      "historic": "archaeological_site",
+      "megalith_type": "alignment",
+      "start_date": "1999"
+    }
+  },
+  {
+    "type": "way",
+    "id": 605942481,
+    "center": {
+      "lat": 48.3305582,
+      "lon": 15.4744421
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "area": "no",
+      "historic": "archaeological_site",
+      "megalith_type": "alignment",
+      "start_date": "1999"
+    }
+  },
+  {
+    "type": "way",
+    "id": 605942483,
+    "center": {
+      "lat": 48.3305856,
+      "lon": 15.4734325
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "megalith_type": "dolmen",
+      "start_date": "1999"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1017806301,
+    "center": {
+      "lat": 40.4007705,
+      "lon": 17.6839684
+    },
+    "tags": {
+      "access": "private",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "name": "Specchia Ripizzata"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1017807000,
+    "center": {
+      "lat": 40.4166965,
+      "lon": 17.6675562
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "inscription": "Specchia messapica",
+      "name": "Specchia Montebello o San Giovanni"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1017808813,
+    "center": {
+      "lat": 40.4214802,
+      "lon": 17.603832
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "prehistoric",
+      "inscription": "specchia messapica",
+      "name": "Specchia del diavolo"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1079800226,
+    "center": {
+      "lat": 41.7316804,
+      "lon": 23.8938719
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "boundary": "protected_area",
+      "historic:civilization": "iron-age",
+      "name": "Козия камък",
+      "natural": "bare_rock",
+      "protect_class": "3",
+      "protection_title": "Природна забележителност",
+      "ref": "245",
+      "source": "http://eea.government.bg/zpo/bg/",
+      "website": "https://eea.government.bg/zpo/bg/area.jsp?NEM_Partition=1&categoryID=3&areaID=245"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1195535230,
+    "center": {
+      "lat": 42.4260062,
+      "lon": 25.4390414
+    },
+    "tags": {
+      "area": "yes",
+      "historic:civilization": "prehistoric",
+      "megalith_type": "alignment",
+      "name": "Палеоастрономическа обсерватория",
+      "natural": "cliff"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1195535236,
+    "center": {
+      "lat": 42.4267809,
+      "lon": 25.4415413
+    },
+    "tags": {
+      "area": "yes",
+      "megalith_type": "long_barrow",
+      "name": "мегалит",
+      "natural": "cliff"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1254247321,
+    "center": {
+      "lat": 46.1105806,
+      "lon": 15.348245
+    },
+    "tags": {
+      "access": "yes",
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "historic:civilization": "neolithic",
+      "name": "Orionov pas - območje teh gričev",
+      "name:de": "Oriongürtel dreier Sterne – dreier Hügel",
+      "name:en": "Belt of Orion - the three hills",
+      "website": "http://sl.odon.si/knjige/v-znamenju-oriona/"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1292410350,
+    "center": {
+      "lat": 43.6350514,
+      "lon": 16.6069945
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "area": "yes",
+      "historic": "archaeological_site",
+      "name": "Gradina"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1362011214,
+    "center": {
+      "lat": 41.2316608,
+      "lon": 14.5139492
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site"
+    }
+  },
+  {
+    "type": "way",
+    "id": 1533719233,
+    "center": {
+      "lat": 41.5856389,
+      "lon": 14.0945387
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "historic": "archaeological_site",
+      "name": "Mura sannite"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 4423859,
+    "center": {
+      "lat": 42.125371,
+      "lon": 27.1599747
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "boundary": "protected_area",
+      "historic": "archaeological_site",
+      "name": "Долмен Лозенски дол",
+      "name:en": "Dolmen Lozenski dol",
+      "protect_class": "3",
+      "protection_title": "Natural Monument",
+      "tourism": "attraction",
+      "type": "boundary"
+    }
+  },
+  {
+    "type": "relation",
+    "id": 4423861,
+    "center": {
+      "lat": 42.1182505,
+      "lon": 27.1301243
+    },
+    "tags": {
+      "archaeological_site": "megalith",
+      "boundary": "protected_area",
+      "historic": "archaeological_site",
+      "name": "Долмените - Влахов дол",
+      "name:en": "Dolmenite - Vlahov dol",
+      "name:pl": "Dolmen tracki",
+      "protect_class": "3",
+      "protection_title": "Natural Monument",
+      "tourism": "attraction",
+      "type": "boundary"
+    }
+  }
+]

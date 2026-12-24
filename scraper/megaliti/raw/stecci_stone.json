@@ -1,0 +1,637 @@
+[
+  {
+    "id": 272,
+    "date": "2024-12-14T14:42:12",
+    "date_gmt": "2024-12-14T14:42:12",
+    "guid": {
+      "rendered": "https://www.stecci-stone.eu/?p=272"
+    },
+    "modified": "2025-01-26T19:09:54",
+    "modified_gmt": "2025-01-26T19:09:54",
+    "slug": "busovaca-tarasovaca-opstina-nevesinje-rs-bih",
+    "status": "publish",
+    "type": "post",
+    "link": "https://www.stecci-stone.eu/busovaca-tarasovaca-opstina-nevesinje-rs-bih/",
+    "title": {
+      "rendered": "Busovača &amp; Tarasovača, opština Nevesinje, RS, BiH"
+    },
+    "content": {
+      "rendered": "\n<p class=\"wp-block-paragraph\">Busovača and Tarasovača are two vitally concomitant <em>katuns</em> in a high-altitude valley at approximately 1400 meters in the southwestern part of the Morine plateau in the Nevesinje municipality, RS, BiH. The area was selected as the focal point for our study on historical pastoral communities due to its geographic isolation, naturally protected pastureland with low vegetation, and two water sources, all of which make it ideal for settlement. The valley has been abandoned during the past century and can only be reached on foot or by an off-road vehicle today.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Our research started in 2023 and archaeological field survey results suggest these two katuns contain a well-preserved record of prehistoric, medieval and post-medieval transhumant practices. Two large anthropogenic stone barrows were discovered at two of the most accessible entrances to the valley, with prehistoric pottery suggesting their prehistoric burial character. Our initial aerial survey revealed drystone enclosures and small one-to-two-room building remains. Next to a path traversing the site, a late medieval or early modern cemetery containing at least 12 graves was also discovered. In addition, local ethnographic reports attest to the continued use of the Morine plateau throughout modern times.</p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>Busovača and Tarasovača are two vitally concomitant katuns in a high-altitude valley at approximately 1400 meters in the southwestern part of the Morine plateau in the Nevesinje municipality, RS, BiH. The area was selected as the focal point for our study on historical pastoral communities due to its geographic isolation, naturally protected pastureland with low [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 375,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "sticky": false,
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "_breakdance_hide_in_design_set": false,
+      "_breakdance_tags": "",
+      "footnotes": ""
+    },
+    "categories": [
+      14
+    ],
+    "tags": [],
+    "class_list": [
+      "post-272",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "has-post-thumbnail",
+      "hentry",
+      "category-sites"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/272",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/comments?post=272"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/272/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 274,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/272/revisions/274"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/media/375"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/media?parent=272"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/categories?post=272"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/tags?post=272"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 269,
+    "date": "2024-12-14T14:41:53",
+    "date_gmt": "2024-12-14T14:41:53",
+    "guid": {
+      "rendered": "https://www.stecci-stone.eu/?p=269"
+    },
+    "modified": "2025-01-26T19:11:11",
+    "modified_gmt": "2025-01-26T19:11:11",
+    "slug": "prijevor-zupa-rudine-opstina-bileca-rs-bih",
+    "status": "publish",
+    "type": "post",
+    "link": "https://www.stecci-stone.eu/prijevor-zupa-rudine-opstina-bileca-rs-bih/",
+    "title": {
+      "rendered": "Prijevor, župa Rudine, opština Bileća, RS, BiH"
+    },
+    "content": {
+      "rendered": "",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 379,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "sticky": false,
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "_breakdance_hide_in_design_set": false,
+      "_breakdance_tags": "",
+      "footnotes": ""
+    },
+    "categories": [
+      14
+    ],
+    "tags": [],
+    "class_list": [
+      "post-269",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "has-post-thumbnail",
+      "hentry",
+      "category-sites"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/269",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/comments?post=269"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/269/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 271,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/269/revisions/271"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/media/379"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/media?parent=269"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/categories?post=269"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/tags?post=269"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 266,
+    "date": "2024-12-14T14:41:39",
+    "date_gmt": "2024-12-14T14:41:39",
+    "guid": {
+      "rendered": "https://www.stecci-stone.eu/?p=266"
+    },
+    "modified": "2025-01-26T19:09:01",
+    "modified_gmt": "2025-01-26T19:09:01",
+    "slug": "baljci-zupa-rudine-opstina-bileca-rs-bih",
+    "status": "publish",
+    "type": "post",
+    "link": "https://www.stecci-stone.eu/baljci-zupa-rudine-opstina-bileca-rs-bih/",
+    "title": {
+      "rendered": "Baljci, župa Rudine, opština Bileća, RS, BiH"
+    },
+    "content": {
+      "rendered": "\n<p class=\"wp-block-paragraph\">The Baljci site is located near the Grebnica-Bunčići necropolis, which is included in the UNESCO cultural heritage list. In this necropolis, 291 diverse and richly decorated stećci have been recorded, including at least one earthen mound containing stećci. To the northwest of the Grebnica-Bunčići necropolis and outside the UNESCO buffer zone, there are two partially preserved stone mounds that do not contain stećci. Both mounds have suffered from extensive stone sourcing, resulting in a significant loss of height; they are now very flat. Modern stone constructions have been built using the dry-wall technique in their central areas.</p>\n\n\n\n<p class=\"wp-block-paragraph\">For our field research, we selected the southern, smaller mound, which we named Baljci, Mound I. This mound, with a diameter of 20 meters, is only 1.20 meters high, excluding the top modern structure. Its edge is overgrown with low shrubby vegetation and individual smaller oak trees. Damage to the mound’s structure is visible on the surface, particularly in the eastern part, where residents have indicated that stones were removed for various purposes. We observed the outlines of grave structures on the surface during our initial visit to the prehistoric stone mounds. Given the proximity of the large stećci necropolis, we hypothesized that these outlines represent medieval burials that reused a prehistoric burial site. The need to verify this theory through field research was crucial to our study. We also had two other research objectives: to establish a chronological definition for the mound formation and examine its structural elements and construction methods.</p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>The Baljci site is located near the Grebnica-Bunčići necropolis, which is included in the UNESCO cultural heritage list. In this necropolis, 291 diverse and richly decorated stećci have been recorded, including at least one earthen mound containing stećci. To the northwest of the Grebnica-Bunčići necropolis and outside the UNESCO buffer zone, there are two partially [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 371,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "sticky": false,
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "_breakdance_hide_in_design_set": false,
+      "_breakdance_tags": "",
+      "footnotes": ""
+    },
+    "categories": [
+      14
+    ],
+    "tags": [],
+    "class_list": [
+      "post-266",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "has-post-thumbnail",
+      "hentry",
+      "category-sites"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/266",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/comments?post=266"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/266/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 268,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/266/revisions/268"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/media/371"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/media?parent=266"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/categories?post=266"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/tags?post=266"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 263,
+    "date": "2024-12-14T14:41:19",
+    "date_gmt": "2024-12-14T14:41:19",
+    "guid": {
+      "rendered": "https://www.stecci-stone.eu/?p=263"
+    },
+    "modified": "2025-01-26T19:14:10",
+    "modified_gmt": "2025-01-26T19:14:10",
+    "slug": "hatelji-zupa-dabar-opstina-berkovici-rs-bih",
+    "status": "publish",
+    "type": "post",
+    "link": "https://www.stecci-stone.eu/hatelji-zupa-dabar-opstina-berkovici-rs-bih/",
+    "title": {
+      "rendered": "Hatelji, župa Dabar, opština Berkovići, RS, BiH"
+    },
+    "content": {
+      "rendered": "\n<p class=\"wp-block-paragraph\">Hatelji is a village in the municipality of Berkovići, Republika Srpska, Bosnia and Herzegovina. It is primarily known among archaeological circles for its cave site, Hateljska pećina, situated on a cliff high above the village. Archaeological excavations conducted in the 1980s uncovered evidence of habitation dating back to the Neolithic and Eneolithic periods, the early Bronze Age, and the Middle Ages. The findings from the Neolithic and Eneolithic periods provide a glimpse into the early human settlements in this region.&nbsp;</p>\n\n\n\n<p class=\"wp-block-paragraph\">The lowland area on the northern side of the central part of Dabarsko polje has a prehistoric burial ground consisting of five barrows from the Middle Bronze Age. Two of these barrows (Barrow I and Barrow II) have medieval stećci tombstones placed atop them. We began our investigation of Barrow I, located south next to the Hatelji-Berkovići regional road, adjacent to the village. The mound is situated in the plain of Dabarsko polje, an area typically used for grazing cattle and sheep. This location is popular among local shepherds, who often gather and socialize during their daily pastoral breaks. Barrow I has a diameter of 20.5 meters and features 13 stećci monuments. The placement of these monuments has not significantly damaged the prehistoric mound, which has been preserved at a height of up to 3 meters.</p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>Hatelji is a village in the municipality of Berkovići, Republika Srpska, Bosnia and Herzegovina. It is primarily known among archaeological circles for its cave site, Hateljska pećina, situated on a cliff high above the village. Archaeological excavations conducted in the 1980s uncovered evidence of habitation dating back to the Neolithic and Eneolithic periods, the early [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 376,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "sticky": false,
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "_breakdance_hide_in_design_set": false,
+      "_breakdance_tags": "",
+      "footnotes": ""
+    },
+    "categories": [
+      14
+    ],
+    "tags": [],
+    "class_list": [
+      "post-263",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "has-post-thumbnail",
+      "hentry",
+      "category-sites"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/263",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/comments?post=263"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/263/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 265,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/263/revisions/265"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/media/376"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/media?parent=263"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/categories?post=263"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/tags?post=263"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 260,
+    "date": "2024-12-14T14:41:01",
+    "date_gmt": "2024-12-14T14:41:01",
+    "guid": {
+      "rendered": "https://www.stecci-stone.eu/?p=260"
+    },
+    "modified": "2025-01-26T19:10:30",
+    "modified_gmt": "2025-01-26T19:10:30",
+    "slug": "milavici-zupa-dabar-opstina-bileca-rs-bih",
+    "status": "publish",
+    "type": "post",
+    "link": "https://www.stecci-stone.eu/milavici-zupa-dabar-opstina-bileca-rs-bih/",
+    "title": {
+      "rendered": "Milavići, župa Dabar, opština Bileća, RS, BiH"
+    },
+    "content": {
+      "rendered": "\n<p class=\"wp-block-paragraph\">The Milavići Cemetery is a communal burial site located in the municipality of Bileća, Republika Srpska, Bosnia and Herzegovina. It serves the nearby villages of Strupići and Kljenci. This modern cemetery has roots that stretch back to ancient times. The central area of the cemetery is situated on slightly elevated ground, indicating that it may have developed from a prehistoric barrow. During the medieval period, the cemetery became a final resting place for a larger community, as evidenced by the 352 stećci tombstones still preserved today, along with several burials that lack markers but maintain a designated space between the tombstones. After conducting initial surveys of the cemetery, which measures approximately 113 meters by 120 meters, we identified two excavation areas:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Area 1000: the burial section containing the stećci tombstones in the southwestern corner, and</li>\n\n\n\n<li>Area 2000: an elevated, central area where geophysical surveys indicated a potential built structure.</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">Given that this cemetery is also referred to by the toponym Crkvine, we reasonably anticipated discovering the remains of a medieval church.</p>\n\n\n\n<p class=\"wp-block-paragraph\"></p>\n",
+      "protected": false
+    },
+    "excerpt": {
+      "rendered": "<p>The Milavići Cemetery is a communal burial site located in the municipality of Bileća, Republika Srpska, Bosnia and Herzegovina. It serves the nearby villages of Strupići and Kljenci. This modern cemetery has roots that stretch back to ancient times. The central area of the cemetery is situated on slightly elevated ground, indicating that it may [&hellip;]</p>\n",
+      "protected": false
+    },
+    "author": 1,
+    "featured_media": 378,
+    "comment_status": "closed",
+    "ping_status": "closed",
+    "sticky": false,
+    "template": "",
+    "format": "standard",
+    "meta": {
+      "_breakdance_hide_in_design_set": false,
+      "_breakdance_tags": "",
+      "footnotes": ""
+    },
+    "categories": [
+      14
+    ],
+    "tags": [],
+    "class_list": [
+      "post-260",
+      "post",
+      "type-post",
+      "status-publish",
+      "format-standard",
+      "has-post-thumbnail",
+      "hentry",
+      "category-sites"
+    ],
+    "_links": {
+      "self": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/260",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/types/post"
+        }
+      ],
+      "author": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/users/1"
+        }
+      ],
+      "replies": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/comments?post=260"
+        }
+      ],
+      "version-history": [
+        {
+          "count": 1,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/260/revisions"
+        }
+      ],
+      "predecessor-version": [
+        {
+          "id": 262,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/posts/260/revisions/262"
+        }
+      ],
+      "wp:featuredmedia": [
+        {
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/media/378"
+        }
+      ],
+      "wp:attachment": [
+        {
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/media?parent=260"
+        }
+      ],
+      "wp:term": [
+        {
+          "taxonomy": "category",
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/categories?post=260"
+        },
+        {
+          "taxonomy": "post_tag",
+          "embeddable": true,
+          "href": "https://www.stecci-stone.eu/wp-json/wp/v2/tags?post=260"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]
