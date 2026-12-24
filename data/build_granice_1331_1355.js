@@ -110,10 +110,9 @@ const SRB_VOJVODINA = [
 ];
 const SRB_CENTRAL_ALL = admin1Except('SRB', SRB_VOJVODINA);
 
-// Circle 2 (Droysen 1886): Eastern frontier of Dušan's Empire in Rhodopes/Thrace (Drama, Kavala, Xanthi, Tschernomen)
+// Circle 2 (Droysen 1886): Eastern frontier of Dušan's Empire in Greek Thrace (Drama, Kavala, Xanthi) — stays south of BGR/GRC border so Kardzhali/Smolyan meet Haskovo/Plovdiv cleanly along 10m Admin-1 with 100% dashed border & 0 holes!
 const POLY_DRAMA_KAVALA_MESTA = stitch([
-    [23.50, 41.80], [24.75, 42.02], [25.60, 41.95], [26.18, 41.72],
-    [25.65, 41.35], [25.18, 40.92], [24.20, 40.70], [23.50, 40.70], [23.50, 41.80]
+    [23.50, 41.55], [25.45, 41.55], [25.25, 40.90], [24.20, 40.70], [23.50, 40.70], [23.50, 41.55]
 ]);
 
 // Circle 3 (Droysen 1886): Tiny Roman (Byzantine) coastal pocket at Thessaloniki ONLY (Chalkidiki peninsulas stay Serbian!)
@@ -141,12 +140,12 @@ const POLY_MAKARSKA_IMOTSKI = stitch([
     [16.70, 43.45], [17.20, 43.55], [17.65, 43.15], [17.55, 42.90], [16.70, 43.25], [16.70, 43.45]
 ]);
 
-// Circle 1 (Droysen 1886): Western Bosnia frontier — smooth medieval arc from coast east of Split north to the Sava (NOT the 1945 BiH border!)
-// Eastern & southern edges extend generously past Serbia/Travunija and the Adriatic coast so ST_Difference clips them cleanly with 0 slivers!
-const POLY_BOSNA_DROYSEN_WEST = stitch([
-    [16.55, 43.25], [16.45, 43.85], [16.28, 44.35], [16.32, 44.78],
-    [16.68, 45.12], [17.25, 45.22], [18.50, 45.10], [19.85, 44.95],
-    [19.85, 43.40], [18.80, 42.35], [17.20, 42.75], [16.55, 43.25]
+// Circle 1 (Droysen 1886): Western Bosnia clipping mask — northern edge sits ABOVE the Sava (45.45°N) so ST_Intersection
+// preserves 100% of the exact 10m Sava river on the north while cutting the west along Droysen's smooth medieval arc!
+const POLY_BOSNA_CLIP_DROYSEN = stitch([
+    [16.55, 43.10], [16.45, 43.85], [16.28, 44.35], [16.32, 44.78],
+    [16.68, 45.45], [19.85, 45.45], [19.85, 43.40], [18.80, 42.35],
+    [17.20, 42.75], [16.55, 43.10]
 ]);
 
 // P1 (1331–1342): Kingdom of Serbia (Stefan Dušan) — including Srem, Travunija, Upper Podrinje & Velbužd (Kyustendil, since 1330)
@@ -182,8 +181,13 @@ const POLY_ZETA_SUB = multi(
     admin1ByNames('ALB', ['Shkodër', 'Lezhë'])
 );
 
-// Circle 1 (Droysen 1886): Banate of Bosnia (Stjepan II Kotromanić / Tvrtko I, 1331–1355) — smooth medieval western border per Droysen (not 1945 BiH!)
-const POLY_BOSNA = POLY_BOSNA_DROYSEN_WEST;
+// Banate of Bosnia (Stjepan II Kotromanić / Tvrtko I, 1331–1355):
+// Exact 10m Sava river along the entire north (from BIH admin1), clipped on the west by POLY_BOSNA_CLIP_DROYSEN
+// so it follows Droysen's smooth medieval western arc instead of the 1945 BiH border!
+const POLY_BOSNA = multi(
+    admin1All('BIH'),
+    admin1ByNames('HRV', ['Splitsko-Dalmatinska', 'Šibensko-Kninska', 'Dubrovacko-Neretvanska'])
+);
 
 // Second Bulgarian Empire (vassal of Serbia, Ivan Alexander, 1331–1355)
 const POLY_BULGARIA = multi(
@@ -348,7 +352,7 @@ const DEFINITIONS = [
     { periods: ['p2'], opis: 'Краљевина Србија — освајање Македоније, Албаније, Сера, Драме и Свете Горе до Месте (Стефан Душан, 1343–1346)', razred: 'краљевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1343–1346); границе Natural Earth 10m', geom: POLY_SRB_1343 },
     { periods: ['p3'], opis: 'Српско царство — са Сремом, Епиром, Тесалијом и Тракијом до Месте (Цар Стефан Душан, 1346–1355)', razred: 'царевина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Balkans in 1350 according to Gustav Droysen from 19th century.jpg (Allgemeiner Historischer Handatlas, 1886); границе Natural Earth 10m', geom: POLY_SRB_1346 },
     { periods: ['p3'], opis: 'Зетска област (у саставу Српског царства, 1346–1355)', razred: 'област', vrsta: 'Србска', podvrsta: 'у саставу', izvor: 'Историјски атлас Балкана (1346–1355); границе Natural Earth 10m', geom: POLY_ZETA_SUB },
-    { periods: ALL_P, opis: 'Бановина Босна (Стефан II Котроманић / Твртко I, 1331–1355)', razred: 'бановина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Историјски атлас Балкана (1331–1355); границе Natural Earth 10m', geom: POLY_BOSNA },
+    { periods: ALL_P, opis: 'Бановина Босна (Стефан II Котроманић / Твртко I, 1331–1355)', razred: 'бановина', vrsta: 'Србска', podvrsta: 'самостална', izvor: 'Balkans in 1350 according to Gustav Droysen from 19th century.jpg (Allgemeiner Historischer Handatlas, 1886); границе Natural Earth 10m', geom: POLY_BOSNA, clipMask: POLY_BOSNA_CLIP_DROYSEN },
     { periods: ALL_P, opis: 'Друго бугарско царство (Јован Александар — вазал Србије, 1331–1355)', razred: 'царевина', vrsta: 'Србска', podvrsta: 'вазална', izvor: 'Историјски атлас Балкана (1331–1355); границе Natural Earth 10m', geom: POLY_BULGARIA },
 
     // --- ROMAN EMPIRE, SOUTHERN GREECE, VENICE ---
@@ -442,23 +446,26 @@ async function main() {
                     SELECT ST_Buffer(ST_MakeValid(geom), 0.0005) AS g
                     FROM ST_Dump(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326))
                     WHERE NOT ST_IsEmpty(geom)
+                ),
+                unioned AS (
+                    SELECT ST_Intersection(ST_UnaryUnion(ST_Collect(g)), ST_GeomFromEWKT($2)) AS g FROM dumped
+                ),
+                clipped AS (
+                    SELECT CASE WHEN $3::text IS NOT NULL
+                        THEN ST_Intersection(g, ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON($3), 4326)))
+                        ELSE g END AS g
+                    FROM unioned
                 )
                 SELECT ST_AsGeoJSON(
                     ST_CollectionExtract(
                         ST_MakeValid(
-                            ST_SimplifyPreserveTopology(
-                                ST_Intersection(
-                                    ST_UnaryUnion(ST_Collect(g)),
-                                    ST_GeomFromEWKT($2)
-                                ),
-                                0.012
-                            )
+                            ST_SimplifyPreserveTopology(g, 0.012)
                         ),
                         3
                     ),
                     5
-                ) AS gj FROM dumped`,
-                [JSON.stringify(def.geom), landWkt]
+                ) AS gj FROM clipped`,
+                [JSON.stringify(def.geom), landWkt, def.clipMask ? JSON.stringify(def.clipMask) : null]
             );
             const baseGeomJson = interRes.rows[0].gj;
             if (!baseGeomJson) continue;
