@@ -156,6 +156,27 @@ function isTooClose(lng, lat) {
     return false;
 }
 
+// Coastal cities along the Adriatic where the sea lies to the S/SW/W:
+// keep any spread markers strictly inland (N / NE / E).
+const ADRIATIC_COASTAL_CENTERS = [
+    [15.231, 44.119], // Задар
+    [15.895, 43.735], // Шибеник
+    [16.440, 43.508], // Сплит
+    [18.109, 42.641], // Дубровник
+    [18.218, 42.581], // Цавтат
+    [18.537, 42.453], // Херцег Нови
+    [18.698, 42.487], // Пераст
+    [18.771, 42.425], // Котор
+    [18.840, 42.286], // Будва
+    [19.099, 42.093]  // Бар
+];
+
+function isAdriaticCoastal(lng, lat) {
+    return ADRIATIC_COASTAL_CENTERS.some(([cx, cy]) =>
+        Math.abs(lng - cx) < 0.03 && Math.abs(lat - cy) < 0.03
+    );
+}
+
 for (const f of features) {
     const [origLng, origLat] = f.geometry.coordinates;
     let finalLng = origLng;
@@ -163,11 +184,16 @@ for (const f of features) {
 
     if (isTooClose(finalLng, finalLat)) {
         const cosLat = Math.cos(origLat * Math.PI / 180) || 1;
-        for (let step = 1; step <= 200; step++) {
+        const inlandOnly = isAdriaticCoastal(origLng, origLat);
+        for (let step = 1; step <= 400; step++) {
             const r = MIN_DIST_DEG * 1.12 * Math.sqrt(step);
             const theta = step * GOLDEN_ANGLE;
-            const candLng = Number((origLng + (r * Math.cos(theta)) / cosLat).toFixed(5));
-            const candLat = Number((origLat + r * Math.sin(theta)).toFixed(5));
+            const c = Math.cos(theta);
+            const s = Math.sin(theta);
+            // For Adriatic coast, only allow inland directions (NE quadrant: dLng >= 0, dLat >= 0.15)
+            if (inlandOnly && (c < 0.05 || s < 0.15)) continue;
+            const candLng = Number((origLng + (r * c) / cosLat).toFixed(5));
+            const candLat = Number((origLat + r * s).toFixed(5));
             if (!isTooClose(candLng, candLat)) {
                 finalLng = candLng;
                 finalLat = candLat;
