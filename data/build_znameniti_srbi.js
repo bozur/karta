@@ -21,7 +21,8 @@ const modules = [
     require('./znameniti_deo9_srbske_zemlje'),
     require('./znameniti_deo10_krajina_jug_vlaska'),
     require('./znameniti_deo11_bosna'),
-    require('./znameniti_deo12_dodatak')
+    require('./znameniti_deo12_dodatak'),
+    require('./znameniti_deo13_junaci')
 ];
 
 const VALID_RAZRED = new Set([
