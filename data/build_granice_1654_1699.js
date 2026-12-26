@@ -16,6 +16,7 @@ require('dotenv').config();
 const fs = require('fs');
 const path = require('path');
 const { pool } = require('../db');
+const { POLY_OTTOMAN_BALKANS_50M, unionOttomanEastAfrica } = require('./ottoman_east_africa_50m');
 
 const LAND_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_50m_land.geojson';
 const COUNTRIES_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_50m_admin_0_countries.geojson';
@@ -216,28 +217,9 @@ const POLY_MOLDAVIA = multi(
 );
 
 // ============================================================
-// OTTOMAN EMPIRE (1654–1699) — FULL HISTORICAL BORDERS
-// (Higher-priority neighbors Venice, Habsburg Monarchy, Montenegro, Transylvania, Wallachia, Moldavia, Crimea clip its exact northern border!)
+// OTTOMAN EMPIRE (1654–1699) — Balkans + Natural Earth 50m East & North Africa
 // ============================================================
-const POLY_OTTOMAN_BASE = stitch([
-    [14.20, 44.00], [15.50, 46.20], [17.00, 48.20], [22.00, 48.80],
-    [26.50, 47.00], [29.50, 46.85], [30.35, 46.50], [30.35, 46.15],
-    [29.85, 44.30], [29.10, 43.30], [29.40, 41.55], [32.30, 42.10],
-    [35.30, 42.20], [38.50, 41.30], [41.60, 41.60], [43.80, 40.20],
-    [44.60, 38.20], [45.50, 36.20], [46.30, 33.50], [48.50, 30.20],
-    [47.50, 29.40], [44.00, 30.00], [40.00, 31.80], [36.80, 29.80],
-    [38.80, 26.50], [40.20, 21.50], [38.50, 21.50], [35.50, 24.00],
-    [32.80, 24.00], [28.50, 24.50], [25.20, 28.00], [21.00, 29.50],
-    [16.50, 29.20], [11.60, 30.50], [9.50, 32.50], [8.20, 34.40],
-    [4.50, 34.40], [0.50, 34.50], [-1.60, 35.20], [-1.20, 36.20],
-    [3.00, 37.20], [8.50, 37.40], [11.20, 37.20], [11.40, 33.60],
-    [15.50, 32.60], [20.00, 33.00], [25.20, 32.20], [29.50, 31.50],
-    [32.80, 31.50], [34.50, 32.50], [34.80, 35.85], [32.10, 35.60],
-    [32.15, 36.55], [30.40, 36.15], [28.40, 36.45], [26.50, 37.00],
-    [24.60, 37.55], [23.60, 36.25], [21.40, 36.45], [20.50, 37.90],
-    [19.00, 40.10], [18.85, 41.80], [18.45, 42.42], [17.35, 42.90],
-    [15.30, 43.35], [14.20, 44.00]
-]);
+const POLY_OTTOMAN_BASE = POLY_OTTOMAN_BALKANS_50M;
 const POLY_CRETE_FULL = stitch([
     [23.40, 35.75], [26.45, 35.45], [26.40, 34.85], [23.45, 35.10], [23.40, 35.75]
 ]);
@@ -466,7 +448,7 @@ const DEFINITIONS = [
     },
     {
         periods: ['p4', 'p5'],
-        opis: 'Војна крајина — Хрватска, Славонска и Подунавско-потиска крајина (у саставу Хабзбуршке монархије, 1683–1699)',
+        opis: 'Војна крајина — Карловачки, Вараждински, Славонски и Подунавско-потиски генералат (у саставу Хабзбуршке монархије, 1683–1699)',
         razred: 'област', vrsta: 'Угарска', podvrsta: 'у саставу',
         izvor: 'Историјски атлас Балкана (1683–1699); границе Natural Earth 10m',
         geom: POLY_VOJNA_KRAJINA_P45
@@ -508,28 +490,32 @@ const DEFINITIONS = [
         opis: 'Османско царство — Мехмед IV и велики везири Ћуприлићи (Кандијски рат, освајање Варада 1660., 1654–1669)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1654–1669); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P12
+        geom: POLY_OTTOMAN_P12,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
     },
     {
         periods: ['p3'],
         opis: 'Османско царство — Мехмед IV, највеће проширење у Европи (пад Крита 1669., Подолија 1672., до опсаде Беча 1683.)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Османског царства (1669–1683); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P34
+        izvor: 'Историјски атлас Османског царства (1669–1683); границе Natural Earth 10m/50m',
+        geom: POLY_OTTOMAN_P34,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
     },
     {
         periods: ['p4'],
         opis: 'Османско царство — Велики бечки рат (Сулејман II / Ахмед II / Мустафа II — повлачење јужно од Саве и Дунава, 1683–1698)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Османског царства (1683–1698); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P34
+        izvor: 'Историјски атлас Османског царства (1683–1698); границе Natural Earth 10m/50m',
+        geom: POLY_OTTOMAN_P34,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
     },
     {
         periods: ['p5'],
         opis: 'Османско царство — Мустафа II након Карловачког мира 1699. (Темишварски Банат, Београдски пашалук, Босна, Бугарска, Крит)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Османског царства (Карловачки мир 1699.); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P5
+        izvor: 'Историјски атлас Османског царства (Карловачки мир 1699.); границе Natural Earth 10m/50m',
+        geom: POLY_OTTOMAN_P5,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
     },
 
     // --- WESTERN EUROPE ---
@@ -769,6 +755,9 @@ async function main() {
             );
             let baseGeomJson = interRes.rows[0].gj;
             if (!baseGeomJson) continue;
+            if (def.ottomanEastAfrica) {
+                baseGeomJson = await unionOttomanEastAfrica(client, baseGeomJson, def.ottomanEastAfrica);
+            }
 
             if (def.siberiaOblasts && def.siberiaOblasts.length > 0) {
                 // Include Ural-adjacent European oblasts (Nenets, Komi, Perm', Bashkortostan) so 0.012° Europe & 0.15° Siberia

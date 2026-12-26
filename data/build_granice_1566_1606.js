@@ -16,6 +16,7 @@ require('dotenv').config();
 const fs = require('fs');
 const path = require('path');
 const { pool } = require('../db');
+const { POLY_OTTOMAN_BALKANS_50M, unionOttomanEastAfrica } = require('./ottoman_east_africa_50m');
 
 const LAND_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_50m_land.geojson';
 const COUNTRIES_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_50m_admin_0_countries.geojson';
@@ -211,54 +212,10 @@ const POLY_CRIMEAN_KHANATE = multi(
 );
 
 // ============================================================
-// OTTOMAN EMPIRE (1566–1606) — FULL HISTORICAL BORDERS
+// OTTOMAN EMPIRE (1566–1606) — Balkans + Natural Earth 50m East & North Africa
 // ============================================================
-// P1–P2 (1566–1574): before Tunis (1574) & Caucasus peak (1590); Cyprus carved out by Venice in P1, Ottoman in P2!
-const POLY_OTTOMAN_P12 = multi(
-    stitch([
-        [14.20, 44.00], [15.50, 46.20], [17.00, 48.20], [22.00, 48.80],
-        [26.50, 47.00], [29.50, 46.85], [30.35, 46.50], [30.35, 46.15],
-        [29.85, 44.30], [29.10, 43.30], [29.40, 41.55], [32.30, 42.10],
-        [35.30, 42.20], [38.50, 41.30], [41.60, 41.60], [43.80, 40.20],
-        [44.60, 38.20], [45.50, 36.20], [46.30, 33.50], [48.50, 30.20],
-        [47.50, 29.40], [44.00, 30.00], [40.00, 31.80], [36.80, 29.80],
-        [38.80, 26.50], [40.20, 21.50], [38.50, 21.50], [35.50, 24.00],
-        [32.80, 24.00], [28.50, 24.50], [25.20, 28.00], [21.00, 29.50],
-        [16.50, 29.20], [11.60, 30.50], [11.30, 33.40], [15.50, 32.60],
-        [20.00, 33.00], [25.20, 32.20], [29.50, 31.50], [32.80, 31.50],
-        [34.50, 32.50], [34.80, 35.85], [32.10, 35.60], [32.15, 36.55],
-        [30.40, 36.15], [28.40, 36.45], [26.50, 37.00], [24.60, 37.55],
-        [23.60, 36.25], [21.40, 36.45], [20.50, 37.90], [19.00, 40.10],
-        [18.85, 41.80], [18.45, 42.42], [17.35, 42.90], [15.30, 43.35],
-        [14.20, 44.00]
-    ]),
-    // Ottoman Algiers (separate from Tripoli until Tunis 1574)
-    stitch([
-        [-1.60, 35.20], [-1.20, 36.20], [3.00, 37.20], [8.50, 37.40],
-        [8.50, 34.40], [4.50, 34.40], [0.50, 34.50], [-1.60, 35.20]
-    ])
-);
-
-// P3–P4 (1574–1606): + Tunis (1574) + Caucasus peak (1590, to Baku/Derbent!)
-const POLY_OTTOMAN_P34 = stitch([
-    [14.20, 44.00], [15.50, 46.20], [17.00, 48.20], [22.00, 48.80],
-    [26.50, 47.00], [29.50, 46.85], [30.35, 46.50], [30.35, 46.15],
-    [29.85, 44.30], [29.10, 43.30], [29.40, 41.55], [32.30, 42.10],
-    [35.30, 42.20], [38.50, 41.30], [41.60, 42.60], [45.00, 42.40],
-    [48.50, 41.60], [49.80, 40.30], [48.80, 38.60], [46.50, 37.50],
-    [46.30, 33.50], [48.50, 30.20], [47.50, 29.40], [44.00, 30.00],
-    [40.00, 31.80], [36.80, 29.80], [38.80, 26.50], [40.20, 21.50],
-    [38.50, 21.50], [35.50, 24.00], [32.80, 24.00], [28.50, 24.50],
-    [25.20, 28.00], [21.00, 29.50], [16.50, 29.20], [11.60, 30.50],
-    [9.50, 32.50], [8.20, 34.40], [4.50, 34.40], [0.50, 34.50],
-    [-1.60, 35.20], [-1.20, 36.20], [3.00, 37.20], [8.50, 37.40],
-    [11.20, 37.20], [11.40, 33.60], [15.50, 32.60], [20.00, 33.00],
-    [25.20, 32.20], [29.50, 31.50], [32.80, 31.50], [34.50, 32.50],
-    [34.80, 35.85], [32.10, 35.60], [32.15, 36.55], [30.40, 36.15],
-    [28.40, 36.45], [26.50, 37.00], [24.60, 37.55], [23.60, 36.25],
-    [21.40, 36.45], [20.50, 37.90], [19.00, 40.10], [18.85, 41.80],
-    [18.45, 42.42], [17.35, 42.90], [15.30, 43.35], [14.20, 44.00]
-]);
+const POLY_OTTOMAN_P12 = POLY_OTTOMAN_BALKANS_50M;
+const POLY_OTTOMAN_P34 = POLY_OTTOMAN_BALKANS_50M;
 
 // ============================================================
 // WESTERN & CENTRAL EUROPE (1566–1606, NE 10m!)
@@ -462,28 +419,32 @@ const DEFINITIONS = [
         opis: 'Османско царство — Селим II (након Сигета 1566., Балкан, Анадолија, Блиски исток, Египат, Триполи и Алжир)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1566–1569); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P12
+        geom: POLY_OTTOMAN_P12,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'DZA']
     },
     {
         periods: ['p2'],
         opis: 'Османско царство — Селим II (освајање Кипра 1571., битка код Лепанта 1571.)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Османског царства (1569–1574); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P12
+        izvor: 'Историјски атлас Османског царства (1569–1574); границе Natural Earth 10m/50m',
+        geom: POLY_OTTOMAN_P12,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'DZA']
     },
     {
         periods: ['p3'],
         opis: 'Османско царство — Мурат III (освајање Туниса 1574., Закавказја 1590. и Бихаћа 1592. — врхунац територијалног ширења)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Османског царства (1574–1593); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P34
+        izvor: 'Историјски атлас Османског царства (1574–1593); границе Natural Earth 10m/50m',
+        geom: POLY_OTTOMAN_P34,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'GEO', 'ARM', 'AZE']
     },
     {
         periods: ['p4'],
         opis: 'Османско царство — Мехмед III / Ахмед I (Дуги рат 1593–1606., Банатски устанак Срба 1594., Јегра 1596., Канижа 1600.)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Османског царства (1593–1606); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P34
+        izvor: 'Историјски атлас Османског царства (1593–1606); границе Natural Earth 10m/50m',
+        geom: POLY_OTTOMAN_P34,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'GEO', 'ARM', 'AZE']
     },
 
     // --- WESTERN EUROPE ---
@@ -742,6 +703,9 @@ async function main() {
             );
             let baseGeomJson = interRes.rows[0].gj;
             if (!baseGeomJson) continue;
+            if (def.ottomanEastAfrica) {
+                baseGeomJson = await unionOttomanEastAfrica(client, baseGeomJson, def.ottomanEastAfrica);
+            }
 
             if (def.siberiaOblasts && def.siberiaOblasts.length > 0) {
                 // Include Ural-adjacent European oblasts (Komi, Perm', Bashkortostan, Nenets) in the Siberian union so the

@@ -21,6 +21,7 @@ require('dotenv').config();
 const fs = require('fs');
 const path = require('path');
 const { pool } = require('../db');
+const { POLY_OTTOMAN_BALKANS_50M, unionOttomanEastAfrica } = require('./ottoman_east_africa_50m');
 
 const LAND_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_50m_land.geojson';
 const COUNTRIES_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_50m_admin_0_countries.geojson';
@@ -213,29 +214,9 @@ const POLY_MOLDAVIA = multi(
 );
 
 // ============================================================
-// OTTOMAN EMPIRE (1606–1654) — FULL HISTORICAL BORDERS
-// Encompasses Balkans, Ottoman Hungary (Buda/Banat), Dobruja, Budjak, Anatolia, Middle East, North Africa
-// (Higher-priority neighbors Venice, Habsburg Monarchy, Transylvania, Wallachia, Moldavia, Crimea clip its exact northern border!)
+// OTTOMAN EMPIRE (1606–1654) — Balkans + Natural Earth 50m East & North Africa
 // ============================================================
-const POLY_OTTOMAN_P13 = stitch([
-    [14.20, 44.00], [15.50, 46.20], [17.00, 48.20], [22.00, 48.80],
-    [26.50, 47.00], [29.50, 46.85], [30.35, 46.50], [30.35, 46.15],
-    [29.85, 44.30], [29.10, 43.30], [29.40, 41.55], [32.30, 42.10],
-    [35.30, 42.20], [38.50, 41.30], [41.60, 41.60], [43.80, 40.20],
-    [44.60, 38.20], [45.50, 36.20], [46.30, 33.50], [48.50, 30.20],
-    [47.50, 29.40], [44.00, 30.00], [40.00, 31.80], [36.80, 29.80],
-    [38.80, 26.50], [40.20, 21.50], [38.50, 21.50], [35.50, 24.00],
-    [32.80, 24.00], [28.50, 24.50], [25.20, 28.00], [21.00, 29.50],
-    [16.50, 29.20], [11.60, 30.50], [9.50, 32.50], [8.20, 34.40],
-    [4.50, 34.40], [0.50, 34.50], [-1.60, 35.20], [-1.20, 36.20],
-    [3.00, 37.20], [8.50, 37.40], [11.20, 37.20], [11.40, 33.60],
-    [15.50, 32.60], [20.00, 33.00], [25.20, 32.20], [29.50, 31.50],
-    [32.80, 31.50], [34.50, 32.50], [34.80, 35.85], [32.10, 35.60],
-    [32.15, 36.55], [30.40, 36.15], [28.40, 36.45], [26.50, 37.00],
-    [24.60, 37.55], [23.60, 36.25], [21.40, 36.45], [20.50, 37.90],
-    [19.00, 40.10], [18.85, 41.80], [18.45, 42.42], [17.35, 42.90],
-    [15.30, 43.35], [14.20, 44.00]
-]);
+const POLY_OTTOMAN_P13 = POLY_OTTOMAN_BALKANS_50M;
 
 const POLY_OTTOMAN_P4 = multi(
     POLY_OTTOMAN_P13,
@@ -540,28 +521,32 @@ const DEFINITIONS = [
         opis: 'Османско царство — Ахмед I (губитак Закавказја од Персије 1612., 1606–1618)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1606–1618); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P13
+        geom: POLY_OTTOMAN_P13,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
     },
     {
         periods: ['p2'],
         opis: 'Османско царство — Мурат IV (повратак Багдада 1638. и Зухабски мир са Персијом 1639., 1618–1639)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Османског царства (1618–1639); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P13
+        izvor: 'Историјски атлас Османског царства (1618–1639); границе Natural Earth 10m/50m',
+        geom: POLY_OTTOMAN_P13,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
     },
     {
         periods: ['p3'],
         opis: 'Османско царство — Ибрахим I (почетак Кандијског рата 1645., 1639–1648)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Османског царства (1639–1648); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P13
+        izvor: 'Историјски атлас Османског царства (1639–1648); границе Natural Earth 10m/50m',
+        geom: POLY_OTTOMAN_P13,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
     },
     {
         periods: ['p4'],
         opis: 'Османско царство — Мехмед IV (западни Крит — Ханија и Ретимно, Кандијски рат, 1648–1654)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Османског царства (1648–1654); обална линија Natural Earth 50m',
-        geom: POLY_OTTOMAN_P4
+        izvor: 'Историјски атлас Османског царства (1648–1654); границе Natural Earth 10m/50m',
+        geom: POLY_OTTOMAN_P4,
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
     },
 
     // --- WESTERN EUROPE: NETHERLANDS, LORRAINE, FRANCHE-COMTÉ, FRANCE ---
@@ -939,6 +924,9 @@ async function main() {
             );
             let baseGeomJson = interRes.rows[0].gj;
             if (!baseGeomJson) continue;
+            if (def.ottomanEastAfrica) {
+                baseGeomJson = await unionOttomanEastAfrica(client, baseGeomJson, def.ottomanEastAfrica);
+            }
 
             if (def.siberiaOblasts && def.siberiaOblasts.length > 0) {
                 // Include Ural-adjacent European oblasts (Nenets, Komi, Perm', Bashkortostan) so 0.012° Europe & 0.15° Siberia
