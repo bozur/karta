@@ -110,10 +110,12 @@ function getAlaskaGeom() {
     const raw = JSON.parse(fs.readFileSync(COUNTRIES_PATH, 'utf8'));
     const usa = raw.features.find(f => f.properties && (f.properties.ADM0_A3 === 'USA' || f.properties.ISO_A3 === 'USA'));
     if (!usa || usa.geometry.type !== 'MultiPolygon') return null;
-    const akPolys = usa.geometry.coordinates.filter(p =>
+    const akWest = usa.geometry.coordinates.filter(p =>
         p[0].some(pt => pt[1] > 51 && pt[0] < -129 && pt[0] > -179.5)
     );
-    return { type: 'MultiPolygon', coordinates: akPolys };
+    // Include +360° wrapped copy so Alaska renders right next to Chukotka when panning east from Russia!
+    const akEast = akWest.map(poly => poly.map(ring => ring.map(([lon, lat]) => [lon + 360, lat])));
+    return { type: 'MultiPolygon', coordinates: [...akWest, ...akEast] };
 }
 
 async function simplifyDirectGeom(client, geom, tol = 0.12, minArea = 0.25) {

@@ -1630,7 +1630,8 @@ app.post('/api/search', async (req, res) => {
                 }
                 : null;
 
-            const viewportMode = totalCount > SEARCH_DIRECT_LIMIT;
+            const effectiveDirectLimit = isBorderTheme ? SEARCH_SHOW_ALL_LIMIT : SEARCH_DIRECT_LIMIT;
+            const viewportMode = totalCount > effectiveDirectLimit;
 
             if (bboxCount === 0) {
                 payload = {
@@ -1646,12 +1647,12 @@ app.post('/api/search', async (req, res) => {
                     truncated: false,
                     features: []
                 };
-            } else if (bboxCount <= SEARCH_DIRECT_LIMIT) {
+            } else if (bboxCount <= effectiveDirectLimit) {
                 const featReq = bbox
                     ? bindBboxParams(bindBaseParams(pool.request()), bbox)
                     : bindBaseParams(pool.request());
                 const featRes = await featReq.query(
-                    `SELECT ${selectCols} FROM ${tableName}${bboxWhere} LIMIT ${SEARCH_DIRECT_LIMIT}`
+                    `SELECT ${selectCols} FROM ${tableName}${bboxWhere} LIMIT ${effectiveDirectLimit}`
                 );
                 const actualBboxWeight = koristiBroj
                     ? featRes.recordset.reduce((acc, r) => acc + parsePositiveBroj(r.broj), 0)
