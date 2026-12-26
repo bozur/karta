@@ -33,7 +33,6 @@ function loadCountryGeoms(isoList) {
     return out;
 }
 
-const NE = loadCountryGeoms(['CHE', 'NLD', 'BEL', 'LUX', 'AUT', 'CZE', 'SVN']);
 const ADMIN1 = JSON.parse(fs.readFileSync(ADMIN1_PATH, 'utf8')).features;
 
 function multi(...geoms) {
@@ -46,6 +45,7 @@ function multi(...geoms) {
     return { type: 'GeometryCollection', geometries: out };
 }
 function admin1All(adm0) { return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0).map(f => f.geometry)); }
+const NE = { CHE: admin1All('CHE'), NLD: admin1All('NLD'), BEL: admin1All('BEL'), LUX: admin1All('LUX'), AUT: admin1All('AUT'), CZE: admin1All('CZE'), SVN: admin1All('SVN') };
 function admin1ByNames(adm0, names) {
     const set = new Set(names);
     return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0 && set.has(f.properties.name)).map(f => f.geometry));
@@ -118,13 +118,13 @@ const POLY_ZETA_P1 = admin1ByNames('MNE', ['Cetinje', 'Podgorica', 'Danilovgrad'
 // ============================================================
 const POLY_VENICE_DALMATIA_COAST = stitch([
     [13.45, 45.65], [13.90, 45.40], [14.15, 45.05], [14.60, 44.85],
-    [15.05, 44.45], [15.55, 44.10], [16.15, 43.75], [16.65, 43.55],
+    [15.05, 44.45], [15.65, 44.08], [16.05, 43.78], [16.60, 43.54],
     [17.15, 43.20], [17.55, 42.90], [18.18, 42.68], [18.65, 42.35],
     [17.70, 42.15], [15.50, 43.15], [13.40, 44.45], [13.45, 45.65]
 ]);
 const POLY_VENICE = multi(
     admin1ByRegions('ITA', ['Veneto', 'Friuli-Venezia Giulia']),
-    admin1ByNames('HRV', ['Istarska', 'Zadarska']),
+    admin1ByNames('HRV', ['Istarska']),
     POLY_VENICE_DALMATIA_COAST
 );
 const POLY_CRETE_VENICE = stitch([
@@ -205,18 +205,18 @@ const POLY_MAMLUK_P12 = stitch([
     [35.20, 36.20], [35.20, 37.30]
 ]);
 const POLY_OTTOMAN_P12 = stitch([
-    [14.20, 44.00], [15.50, 46.20], [17.00, 46.00], [22.00, 45.20],
+    [15.30, 43.35], [15.40, 44.50], [16.20, 45.40], [17.00, 46.00], [22.00, 45.20],
     [26.50, 47.00], [29.50, 46.85], [30.35, 46.50], [30.35, 46.15],
     [29.85, 44.30], [29.10, 43.30], [29.40, 41.55], [32.30, 42.10],
     [35.30, 42.20], [38.50, 41.30], [40.80, 41.20], [39.50, 38.50],
     [37.20, 37.00], [35.20, 36.20], [32.15, 36.55], [30.40, 36.15],
     [28.40, 36.45], [26.50, 37.00], [24.60, 37.55], [23.60, 36.25],
     [21.40, 36.45], [20.50, 37.90], [19.00, 40.10], [18.85, 41.80],
-    [18.45, 42.42], [17.35, 42.90], [15.30, 43.35], [14.20, 44.00]
+    [18.45, 42.42], [17.35, 42.90], [15.30, 43.35]
 ]);
 const POLY_OTTOMAN_P34 = multi(
     stitch([
-        [14.20, 44.00], [15.50, 46.20], [17.00, 46.00], [22.00, 45.20],
+        [15.30, 43.35], [15.40, 44.50], [16.20, 45.40], [17.00, 46.00], [22.00, 45.20],
         [26.50, 47.00], [29.50, 46.85], [30.35, 46.50], [30.35, 46.15],
         [29.85, 44.30], [29.10, 43.30], [29.40, 41.55], [32.30, 42.10],
         [35.30, 42.20], [38.50, 41.30], [41.60, 41.60], [43.20, 39.80],
@@ -227,7 +227,7 @@ const POLY_OTTOMAN_P34 = multi(
         [32.10, 35.60], [32.15, 36.55], [30.40, 36.15], [28.40, 36.45],
         [26.50, 37.00], [24.60, 37.55], [23.60, 36.25], [21.40, 36.45],
         [20.50, 37.90], [19.00, 40.10], [18.85, 41.80], [18.45, 42.42],
-        [17.35, 42.90], [15.30, 43.35], [14.20, 44.00]
+        [17.35, 42.90], [15.30, 43.35]
     ]),
     stitch([
         [-1.60, 35.20], [-1.20, 36.20], [3.00, 37.20], [8.50, 37.40],

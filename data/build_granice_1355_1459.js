@@ -40,7 +40,6 @@ function loadCountryGeoms(isoList) {
     return out;
 }
 
-const NE = loadCountryGeoms(['CHE', 'NLD', 'BEL', 'LUX', 'AUT', 'CZE', 'SVN']);
 const ADMIN1 = JSON.parse(fs.readFileSync(ADMIN1_PATH, 'utf8')).features;
 
 function multi(...geoms) {
@@ -53,6 +52,7 @@ function multi(...geoms) {
     return { type: 'GeometryCollection', geometries: out };
 }
 function admin1All(adm0) { return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0).map(f => f.geometry)); }
+const NE = { CHE: admin1All('CHE'), NLD: admin1All('NLD'), BEL: admin1All('BEL'), LUX: admin1All('LUX'), AUT: admin1All('AUT'), CZE: admin1All('CZE'), SVN: admin1All('SVN') };
 function admin1ByNames(adm0, names) {
     const set = new Set(names);
     return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0 && set.has(f.properties.name)).map(f => f.geometry));
@@ -269,7 +269,7 @@ const POLY_ATHENS_P17 = admin1ByNames('GRC', ['Attiki', 'Stereá Elláda']);
 
 const POLY_VENICE_DALMATIA_COAST = stitch([
     [13.45, 45.65], [13.90, 45.40], [14.15, 45.05], [14.60, 44.85],
-    [15.05, 44.45], [15.55, 44.10], [16.15, 43.75], [16.65, 43.55],
+    [15.05, 44.45], [15.65, 44.08], [16.05, 43.78], [16.60, 43.54],
     [17.15, 43.20], [17.55, 42.90], [18.18, 42.68], [18.65, 42.35],
     [17.70, 42.15], [15.50, 43.15], [13.40, 44.45], [13.45, 45.65]
 ]);
@@ -277,10 +277,9 @@ const POLY_VENICE_ISTRIA_P13 = multi(
     admin1ByRegions('ITA', ['Veneto', 'Friuli-Venezia Giulia']),
     admin1ByNames('HRV', ['Istarska'])
 );
-// From 1409–1420 onward: Venice holds Zadar + Ravni Kotari (Zadarska) and the Dalmatian coast (Šibenik, Trogir, Split, Omiš)
+// From 1409–1420 onward: Venice holds Zadar + Ravni Kotari coast and the Dalmatian coast (Šibenik, Trogir, Split, Omiš)
 const POLY_VENICE_DALMATIA_P48 = multi(
     POLY_VENICE_ISTRIA_P13,
-    admin1ByNames('HRV', ['Zadarska']),
     POLY_VENICE_DALMATIA_COAST
 );
 const POLY_CRETE_VENICE = admin1ByNames('GRC', ['Kriti']);

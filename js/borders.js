@@ -28,13 +28,13 @@
         'турска': '#1B5E20',
         'османска': '#1B5E20',
         'бугарска': '#558B2F',
-        'угарска': '#E65100',
-        'мађарска': '#E65100',
+        'угарска': '#7CB342',
+        'мађарска': '#7CB342',
         'аустријска': '#F9A825',
-        'млетачка': '#00838F',
-        'немачка': '#455A64',
-        'њемачка': '#455A64',
-        'руска': '#1565C0',
+        'млетачка': '#1565C0',
+        'немачка': '#5A626A',
+        'њемачка': '#5A626A',
+        'руска': '#931A7A',
         'француска': '#283593',
         'грчка': '#0288D1',
         'румунија': '#AD1457',
@@ -138,14 +138,14 @@
         const isSmallDivision = isSubdivisionRazred(feature, tabela);
 
         if (statusRank === 2) {
-            // "у саставу" (principality/duchy/province inside a larger polity)
+            // "у саставу" (principality/duchy/province inside a larger polity, e.g. Војна крајина, Зетска област)
             return {
                 color: color,
-                weight: isSmallDivision ? 1.5 : 1.8,
-                opacity: 0.9,
-                dashArray: isSmallDivision ? '2, 4' : '4, 4',
+                weight: 2.5,
+                opacity: 0.98,
+                dashArray: '3, 5',
                 fillColor: color,
-                fillOpacity: isSmallDivision ? 0.06 : 0.09
+                fillOpacity: 0.16
             };
         }
 

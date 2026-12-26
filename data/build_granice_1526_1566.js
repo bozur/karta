@@ -34,7 +34,6 @@ function loadCountryGeoms(isoList) {
     return out;
 }
 
-const NE = loadCountryGeoms(['CHE', 'NLD', 'BEL', 'LUX', 'AUT', 'CZE', 'SVN']);
 const ADMIN1 = JSON.parse(fs.readFileSync(ADMIN1_PATH, 'utf8')).features;
 
 function multi(...geoms) {
@@ -47,6 +46,7 @@ function multi(...geoms) {
     return { type: 'GeometryCollection', geometries: out };
 }
 function admin1All(adm0) { return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0).map(f => f.geometry)); }
+const NE = { CHE: admin1All('CHE'), NLD: admin1All('NLD'), BEL: admin1All('BEL'), LUX: admin1All('LUX'), AUT: admin1All('AUT'), CZE: admin1All('CZE'), SVN: admin1All('SVN') };
 function admin1ByNames(adm0, names) {
     const set = new Set(names);
     return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0 && set.has(f.properties.name)).map(f => f.geometry));

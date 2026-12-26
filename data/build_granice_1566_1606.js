@@ -33,7 +33,6 @@ function loadCountryGeoms(isoList) {
     return out;
 }
 
-const NE = loadCountryGeoms(['CHE', 'NLD', 'BEL', 'LUX', 'AUT', 'CZE', 'SVN']);
 const ADMIN1 = JSON.parse(fs.readFileSync(ADMIN1_PATH, 'utf8')).features;
 
 function multi(...geoms) {
@@ -49,6 +48,7 @@ function multi(...geoms) {
 function admin1All(adm0) {
     return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0).map(f => f.geometry));
 }
+const NE = { CHE: admin1All('CHE'), NLD: admin1All('NLD'), BEL: admin1All('BEL'), LUX: admin1All('LUX'), AUT: admin1All('AUT'), CZE: admin1All('CZE'), SVN: admin1All('SVN') };
 function admin1ByNames(adm0, names) {
     const set = new Set(names);
     return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0 && set.has(f.properties.name)).map(f => f.geometry));
@@ -613,11 +613,19 @@ const DEFINITIONS = [
         geom: POLY_COMMONWEALTH_P24
     },
     {
-        periods: ALL_P,
-        opis: 'Руско царство (Иван IV Грозни / Фјодор I / Борис Годунов — ширење преко Урала у Сибир од 1581., 1566–1606)',
+        periods: ['p1', 'p2'],
+        opis: 'Руско царство (Иван IV Грозни, 1566–1574)',
         razred: 'царевина', vrsta: 'Руска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Источне Европе (1566–1606); границе Natural Earth 10m',
+        izvor: 'Историјски атлас Источне Европе (1566–1574); границе Natural Earth 10m',
         geom: POLY_RUSSIA
+    },
+    {
+        periods: ['p3', 'p4'],
+        opis: 'Руско царство — поход Јермака у Западни Сибир 1581–1582., Тоболск 1587., Томск 1604. (Иван IV / Фјодор I / Борис Годунов, 1574–1606)',
+        razred: 'царевина', vrsta: 'Руска', podvrsta: 'самостална',
+        izvor: 'Историјски атлас Источне Европе и Сибира (1574–1606); границе Natural Earth 10m',
+        geom: POLY_RUSSIA,
+        siberiaOblasts: ['Sverdlovsk', 'Khanty-Mansiy', 'Yamal-Nenets', "Tyumen'", 'Tomsk']
     },
 
     // --- SCANDINAVIA, BRITISH ISLES, IBERIA ---
@@ -732,8 +740,57 @@ async function main() {
                 ) AS gj FROM dumped`,
                 [JSON.stringify(def.geom), landWkt]
             );
-            const baseGeomJson = interRes.rows[0].gj;
+            let baseGeomJson = interRes.rows[0].gj;
             if (!baseGeomJson) continue;
+
+            if (def.siberiaOblasts && def.siberiaOblasts.length > 0) {
+                // Include Ural-adjacent European oblasts (Komi, Perm', Bashkortostan, Nenets) in the Siberian union so the
+                // 0.012° European mesh and 0.15° Siberian mesh overlap broadly and ST_Union leaves ZERO seam holes along the Urals!
+                const sibGeom = admin1ByNames('RUS', ['Nenets', 'Komi', "Perm'", 'Bashkortostan', ...def.siberiaOblasts]);
+                const sibRes = await client.query(
+                    `WITH dumped AS (
+                        SELECT (ST_Dump(
+                            ST_CollectionExtract(
+                                ST_MakeValid(
+                                    ST_Intersection(
+                                        ST_Buffer(ST_MakeValid(geom), 0.002),
+                                        ST_MakeEnvelope(52.0, 48.0, 179.9, 78.0, 4326)
+                                    )
+                                ),
+                                3
+                            )
+                        )).geom AS g
+                        FROM ST_Dump(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326))
+                        WHERE NOT ST_IsEmpty(geom)
+                    ),
+                    sib_big AS (
+                        SELECT ST_SimplifyPreserveTopology(ST_UnaryUnion(ST_Collect(g)), 0.15) AS g
+                        FROM dumped
+                        WHERE ST_Area(g) > 1.0
+                    ),
+                    merged_parts AS (
+                        SELECT (ST_Dump(
+                            ST_CollectionExtract(
+                                ST_MakeValid(
+                                    ST_Union(
+                                        ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON($2), 4326)),
+                                        COALESCE((SELECT g FROM sib_big), ST_GeomFromText('POLYGON EMPTY', 4326))
+                                    )
+                                ),
+                                3
+                            )
+                        )).geom AS g
+                    )
+                    SELECT ST_AsGeoJSON(
+                        ST_Collect(ST_MakePolygon(ST_ExteriorRing(g))),
+                        4
+                    ) AS gj FROM merged_parts`,
+                    [JSON.stringify(sibGeom), baseGeomJson]
+                );
+                if (sibRes.rows[0] && sibRes.rows[0].gj) {
+                    baseGeomJson = sibRes.rows[0].gj;
+                }
+            }
 
             const runs = [];
             for (const pKey of def.periods) {

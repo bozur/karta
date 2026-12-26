@@ -38,7 +38,6 @@ function loadCountryGeoms(isoList) {
     return out;
 }
 
-const NE = loadCountryGeoms(['CHE', 'NLD', 'BEL', 'LUX', 'AUT', 'CZE', 'SVN']);
 const ADMIN1 = JSON.parse(fs.readFileSync(ADMIN1_PATH, 'utf8')).features;
 
 // Combine multiple geometries into a GeometryCollection (ST_Dump + ST_UnaryUnion in PostGIS merges them cleanly with zero interior holes)
@@ -55,6 +54,7 @@ function multi(...geoms) {
 function admin1All(adm0) {
     return multi(...ADMIN1.filter(f => f.properties.adm0_a3 === adm0).map(f => f.geometry));
 }
+const NE = { CHE: admin1All('CHE'), NLD: admin1All('NLD'), BEL: admin1All('BEL'), LUX: admin1All('LUX'), AUT: admin1All('AUT'), CZE: admin1All('CZE'), SVN: admin1All('SVN') };
 
 function admin1ByNames(adm0, names) {
     const set = new Set(names);
@@ -776,17 +776,27 @@ const DEFINITIONS = [
     },
     {
         periods: ['p1'],
-        opis: 'Руско царство — Смутно време и долазак династије Романов 1613. (Михаил Романов, 1606–1618)',
+        opis: 'Руско царство — Смутно време, династија Романов 1613. и Западни Сибир (Михаил Романов, 1606–1618)',
         razred: 'царевина', vrsta: 'Руска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Источне Европе (1606–1618); границе Natural Earth 10m',
-        geom: POLY_RUSSIA_P1
+        izvor: 'Историјски атлас Источне Европе и Сибира (1606–1618); границе Natural Earth 10m',
+        geom: POLY_RUSSIA_P1,
+        siberiaOblasts: ['Sverdlovsk', 'Khanty-Mansiy', 'Yamal-Nenets', "Tyumen'", 'Tomsk']
     },
     {
-        periods: ['p2', 'p3', 'p4'],
-        opis: 'Руско царство — након Столбовског мира 1617. и Деулинског примирја 1618. (Михаил / Алексеј Романов, 1618–1654)',
+        periods: ['p2'],
+        opis: 'Руско царство — ширење у Средњи Сибир и Јакутију: Јенисејск 1619., Јакутск 1632. (Михаил Романов, 1618–1639)',
         razred: 'царевина', vrsta: 'Руска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Источне Европе (1618–1654); границе Natural Earth 10m',
-        geom: POLY_RUSSIA_P24
+        izvor: 'Историјски атлас Источне Европе и Сибира (1618–1639); границе Natural Earth 10m',
+        geom: POLY_RUSSIA_P24,
+        siberiaOblasts: ['Sverdlovsk', 'Khanty-Mansiy', 'Yamal-Nenets', "Tyumen'", 'Tomsk', 'Krasnoyarsk', 'Sakha (Yakutia)']
+    },
+    {
+        periods: ['p3', 'p4'],
+        opis: 'Руско царство — излазак на Тихи океан: Охотск 1639/1647., Бајкал 1643. (Михаил / Алексеј Романов, 1639–1654)',
+        razred: 'царевина', vrsta: 'Руска', podvrsta: 'самостална',
+        izvor: 'Историјски атлас Источне Европе и Сибира (1639–1654); границе Natural Earth 10m',
+        geom: POLY_RUSSIA_P24,
+        siberiaOblasts: ['Sverdlovsk', 'Khanty-Mansiy', 'Yamal-Nenets', "Tyumen'", 'Tomsk', 'Krasnoyarsk', 'Irkutsk', 'Buryat', 'Sakha (Yakutia)', 'Maga Buryatdan', 'Chukchi Autonomous Okrug']
     },
 
     // --- SCANDINAVIA (1606–1654) ---
@@ -927,8 +937,57 @@ async function main() {
                 ) AS gj FROM dumped`,
                 [JSON.stringify(def.geom), landWkt]
             );
-            const baseGeomJson = interRes.rows[0].gj;
+            let baseGeomJson = interRes.rows[0].gj;
             if (!baseGeomJson) continue;
+
+            if (def.siberiaOblasts && def.siberiaOblasts.length > 0) {
+                // Include Ural-adjacent European oblasts (Nenets, Komi, Perm', Bashkortostan) so 0.012° Europe & 0.15° Siberia
+                // overlap broadly and ST_Union leaves ZERO seam holes along the Urals!
+                const sibGeom = admin1ByNames('RUS', ['Nenets', 'Komi', "Perm'", 'Bashkortostan', ...def.siberiaOblasts]);
+                const sibRes = await client.query(
+                    `WITH dumped AS (
+                        SELECT (ST_Dump(
+                            ST_CollectionExtract(
+                                ST_MakeValid(
+                                    ST_Intersection(
+                                        ST_Buffer(ST_MakeValid(geom), 0.002),
+                                        ST_MakeEnvelope(52.0, 48.0, 179.9, 78.0, 4326)
+                                    )
+                                ),
+                                3
+                            )
+                        )).geom AS g
+                        FROM ST_Dump(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326))
+                        WHERE NOT ST_IsEmpty(geom)
+                    ),
+                    sib_big AS (
+                        SELECT ST_SimplifyPreserveTopology(ST_UnaryUnion(ST_Collect(g)), 0.15) AS g
+                        FROM dumped
+                        WHERE ST_Area(g) > 1.0
+                    ),
+                    merged_parts AS (
+                        SELECT (ST_Dump(
+                            ST_CollectionExtract(
+                                ST_MakeValid(
+                                    ST_Union(
+                                        ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON($2), 4326)),
+                                        COALESCE((SELECT g FROM sib_big), ST_GeomFromText('POLYGON EMPTY', 4326))
+                                    )
+                                ),
+                                3
+                            )
+                        )).geom AS g
+                    )
+                    SELECT ST_AsGeoJSON(
+                        ST_Collect(ST_MakePolygon(ST_ExteriorRing(g))),
+                        4
+                    ) AS gj FROM merged_parts`,
+                    [JSON.stringify(sibGeom), baseGeomJson]
+                );
+                if (sibRes.rows[0] && sibRes.rows[0].gj) {
+                    baseGeomJson = sibRes.rows[0].gj;
+                }
+            }
 
             const runs = [];
             for (const pKey of def.periods) {

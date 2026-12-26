@@ -519,11 +519,11 @@ const poolPromise = (async () => {
                     ['Римска', '#B71C1C'],
                     ['Турска', '#1B5E20'],
                     ['Бугарска', '#558B2F'],
-                    ['Угарска', '#E65100'],
+                    ['Угарска', '#7CB342'],
                     ['Аустријска', '#F9A825'],
-                    ['Млетачка', '#00838F'],
-                    ['Немачка', '#455A64'],
-                    ['Руска', '#1565C0'],
+                    ['Млетачка', '#1565C0'],
+                    ['Немачка', '#5A626A'],
+                    ['Руска', '#931A7A'],
                     ['Француска', '#283593'],
                     ['Грчка', '#0288D1'],
                     ['Румунија', '#AD1457'],
@@ -566,6 +566,20 @@ const poolPromise = (async () => {
                     WHERE tema_id = 6 AND tip = 'vrsta' AND vrednost = 'Влашка / Молдавија'
                 )
             `);
+
+            // Sync updated cohesive Theme 6 polity palette (Угарска olive-green, Млетачка sea-blue, Немачка grey, Руска plum-magenta)
+            const paletteUpdates = [
+                ['Угарска', '#7CB342'],
+                ['Млетачка', '#1565C0'],
+                ['Немачка', '#5A626A'],
+                ['Руска', '#931A7A']
+            ];
+            for (const [vrednost, boja] of paletteUpdates) {
+                await client.query(
+                    `UPDATE teme_opcije SET boja = $1 WHERE tema_id = 6 AND tip = 'vrsta' AND vrednost = $2 AND (boja IS NULL OR boja <> $1)`,
+                    [boja, vrednost]
+                );
+            }
         }
 
         await client.query(`
