@@ -522,7 +522,7 @@ const DEFINITIONS = [
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1606–1618); обална линија Natural Earth 50m',
         geom: POLY_OTTOMAN_P13,
-        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'CYP']
     },
     {
         periods: ['p2'],
@@ -530,7 +530,7 @@ const DEFINITIONS = [
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1618–1639); границе Natural Earth 10m/50m',
         geom: POLY_OTTOMAN_P13,
-        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'CYP']
     },
     {
         periods: ['p3'],
@@ -538,7 +538,7 @@ const DEFINITIONS = [
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1639–1648); границе Natural Earth 10m/50m',
         geom: POLY_OTTOMAN_P13,
-        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'CYP']
     },
     {
         periods: ['p4'],
@@ -546,7 +546,7 @@ const DEFINITIONS = [
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1648–1654); границе Natural Earth 10m/50m',
         geom: POLY_OTTOMAN_P4,
-        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'CYP']
     },
 
     // --- WESTERN EUROPE: NETHERLANDS, LORRAINE, FRANCHE-COMTÉ, FRANCE ---

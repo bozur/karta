@@ -428,7 +428,7 @@ const DEFINITIONS = [
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1569–1574); границе Natural Earth 10m/50m',
         geom: POLY_OTTOMAN_P12,
-        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'DZA']
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'DZA', 'CYP']
     },
     {
         periods: ['p3'],
@@ -436,7 +436,7 @@ const DEFINITIONS = [
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1574–1593); границе Natural Earth 10m/50m',
         geom: POLY_OTTOMAN_P34,
-        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'GEO', 'ARM', 'AZE']
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'GEO', 'ARM', 'AZE', 'CYP']
     },
     {
         periods: ['p4'],
@@ -444,7 +444,7 @@ const DEFINITIONS = [
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1593–1606); границе Natural Earth 10m/50m',
         geom: POLY_OTTOMAN_P34,
-        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'GEO', 'ARM', 'AZE']
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'GEO', 'ARM', 'AZE', 'CYP']
     },
 
     // --- WESTERN EUROPE ---

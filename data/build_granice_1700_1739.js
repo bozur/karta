@@ -33,7 +33,7 @@ function loadCountryGeoms(isoList) {
     }
     return out;
 }
-const NE50 = loadCountryGeoms(['TUR', 'SYR', 'IRQ', 'LBN', 'ISR', 'PSX', 'JOR', 'KWT', 'EGY', 'TUN', 'LBY', 'DZA', 'SAU']);
+const NE50 = loadCountryGeoms(['TUR', 'SYR', 'IRQ', 'LBN', 'ISR', 'PSX', 'JOR', 'KWT', 'EGY', 'TUN', 'LBY', 'DZA', 'SAU', 'CYP', 'CYN']);
 
 const ADMIN1 = JSON.parse(fs.readFileSync(ADMIN1_PATH, 'utf8')).features;
 
@@ -245,7 +245,7 @@ const MASK_ALGERIA_LIBYA_HEJAZ = stitch([
 ]);
 const POLY_OTTOMAN_EAST_AFRICA = multi(
     NE50.TUR, NE50.SYR, NE50.IRQ, NE50.LBN, NE50.ISR, NE50.PSX, NE50.JOR, NE50.KWT,
-    NE50.EGY, NE50.TUN, NE50.LBY, NE50.DZA, NE50.SAU
+    NE50.EGY, NE50.TUN, NE50.LBY, NE50.DZA, NE50.SAU, NE50.CYP, NE50.CYN
 );
 const POLY_OTTOMAN_FULL = multi(POLY_OTTOMAN_BALKANS, POLY_CRETE_FULL);
 

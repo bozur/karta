@@ -11,7 +11,7 @@ let _ne50Cache = null;
 function getNE50() {
     if (_ne50Cache) return _ne50Cache;
     const raw = JSON.parse(fs.readFileSync(COUNTRIES_PATH, 'utf8'));
-    const wanted = new Set(['TUR', 'SYR', 'IRQ', 'LBN', 'ISR', 'PSX', 'JOR', 'KWT', 'EGY', 'TUN', 'LBY', 'DZA', 'SAU', 'GEO', 'ARM', 'AZE']);
+    const wanted = new Set(['TUR', 'SYR', 'IRQ', 'LBN', 'ISR', 'PSX', 'JOR', 'KWT', 'EGY', 'TUN', 'LBY', 'DZA', 'SAU', 'GEO', 'ARM', 'AZE', 'CYP', 'CYN']);
     const out = {};
     for (const f of raw.features) {
         const iso = f.properties && (f.properties.ADM0_A3 || f.properties.ISO_A3);
@@ -54,7 +54,8 @@ const POLY_OTTOMAN_BALKANS_50M = stitchPoly([
 
 async function unionOttomanEastAfrica(client, baseGeomJson, isoCodes) {
     const ne50 = getNE50();
-    const geoms = isoCodes.map(c => ne50[c]).filter(Boolean);
+    const expanded = isoCodes.includes('CYP') ? [...isoCodes, 'CYN'] : isoCodes;
+    const geoms = expanded.map(c => ne50[c]).filter(Boolean);
     if (geoms.length === 0) return baseGeomJson;
     const fc = { type: 'GeometryCollection', geometries: geoms };
 
@@ -100,4 +101,35 @@ async function unionOttomanEastAfrica(client, baseGeomJson, isoCodes) {
     return (ottRes.rows[0] && ottRes.rows[0].gj) ? ottRes.rows[0].gj : baseGeomJson;
 }
 
-module.exports = { POLY_OTTOMAN_BALKANS_50M, unionOttomanEastAfrica };
+function getCyprusGeom() {
+    const ne50 = getNE50();
+    return { type: 'GeometryCollection', geometries: [ne50.CYP, ne50.CYN].filter(Boolean) };
+}
+
+function getAlaskaGeom() {
+    const raw = JSON.parse(fs.readFileSync(COUNTRIES_PATH, 'utf8'));
+    const usa = raw.features.find(f => f.properties && (f.properties.ADM0_A3 === 'USA' || f.properties.ISO_A3 === 'USA'));
+    if (!usa || usa.geometry.type !== 'MultiPolygon') return null;
+    const akPolys = usa.geometry.coordinates.filter(p =>
+        p[0].some(pt => pt[1] > 51 && pt[0] < -129 && pt[0] > -179.5)
+    );
+    return { type: 'MultiPolygon', coordinates: akPolys };
+}
+
+async function simplifyDirectGeom(client, geom, tol = 0.12, minArea = 0.25) {
+    const res = await client.query(
+        `WITH dumped AS (
+            SELECT (ST_Dump(ST_CollectionExtract(ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326)), 3))).geom AS g
+        )
+        SELECT ST_AsGeoJSON(
+            ST_Collect(ST_MakePolygon(ST_ExteriorRing(ST_SimplifyPreserveTopology(g, $2)))),
+            4
+        ) AS gj
+        FROM dumped
+        WHERE ST_Area(g) > $3`,
+        [JSON.stringify(geom), tol, minArea]
+    );
+    return (res.rows[0] && res.rows[0].gj) ? res.rows[0].gj : null;
+}
+
+module.exports = { POLY_OTTOMAN_BALKANS_50M, unionOttomanEastAfrica, getCyprusGeom, getAlaskaGeom, simplifyDirectGeom };

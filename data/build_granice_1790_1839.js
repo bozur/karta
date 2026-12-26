@@ -20,7 +20,7 @@ require('dotenv').config();
 const fs = require('fs');
 const path = require('path');
 const { pool } = require('../db');
-const { POLY_OTTOMAN_BALKANS_50M, unionOttomanEastAfrica } = require('./ottoman_east_africa_50m');
+const { POLY_OTTOMAN_BALKANS_50M, unionOttomanEastAfrica, getAlaskaGeom, simplifyDirectGeom } = require('./ottoman_east_africa_50m');
 
 const LAND_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_50m_land.geojson';
 const ADMIN1_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_europe_admin1.geojson';
@@ -115,15 +115,25 @@ const POLY_SERBIA_KARADJORDJE = admin1ByNames('SRB', [
     'Grad Beograd', 'Macvanski', 'Kolubarski', 'Podunavski',
     'Branicevski', 'Šumadijski', 'Pomoravski', 'Moravicki', 'Borski', 'Zajecarski'
 ]);
-// Principality of Serbia (Miloš Obrenović, 1815–1833 — Belgrade Pashalik)
+// Principality of Serbia (Miloš Obrenović, 1815–1833 — Belgrade Pashalik: includes Užice & Kraljevo; excludes Kruševac, Paraćin, Stari Vlah, Krajina & Crna Reka until 1833!)
+const POLY_PRE1833_CUTOUT = stitch([
+    [18.90, 43.75], [19.70, 43.72], [20.15, 43.65], [20.65, 43.64],
+    [20.95, 43.72], [21.35, 43.82], [21.75, 43.88], [22.20, 43.88],
+    [22.20, 42.70], [18.90, 42.70], [18.90, 43.75]
+]);
 const POLY_SERBIA_MILOS_P5 = admin1ByNames('SRB', [
     'Grad Beograd', 'Macvanski', 'Kolubarski', 'Podunavski',
-    'Branicevski', 'Šumadijski', 'Pomoravski', 'Moravicki'
+    'Branicevski', 'Šumadijski', 'Pomoravski', 'Moravicki',
+    'Zlatiborski', 'Raški'
 ]);
-// Principality of Serbia after Hatti-sherif of 1833 (+ 6 nahijas: Krajina, Crna Reka, Paraćin, Kruševac, Stari Vlah, Jadar/Rađevina!)
+// Principality of Serbia after Hatti-sherif of 1833 (+ 6 nahijas: includes Kraljevo/Raška/Užice/Kruševac/Krajina/Crna Reka; excludes Ottoman Sanjak of Novi Pazar & Sastavci!)
+const POLY_SANJAK_MASK = stitch([
+    [18.90, 43.65], [19.65, 43.60], [19.95, 43.50], [20.20, 43.42],
+    [20.45, 43.26], [20.78, 43.20], [20.78, 42.70], [18.90, 42.70], [18.90, 43.65]
+]);
 const POLY_SERBIA_MILOS_P6 = multi(
     POLY_SERBIA_MILOS_P5,
-    admin1ByNames('SRB', ['Borski', 'Zajecarski', 'Zlatiborski'])
+    admin1ByNames('SRB', ['Borski', 'Zajecarski'])
 );
 
 // Kingdom of Greece (independent from 1830/1832, Treaty of Constantinople)
@@ -247,10 +257,18 @@ const POLY_MOLDAVIA_P36 = admin1ByNames('ROU', ['Botosani', 'Neamt', 'Iasi', 'Ba
 const POLY_CRETE_FULL = stitch([
     [23.40, 35.75], [26.45, 35.45], [26.40, 34.85], [23.45, 35.10], [23.40, 35.75]
 ]);
-const POLY_OTTOMAN_BASE_NE = multi(POLY_OTTOMAN_BALKANS_50M, POLY_CRETE_FULL);
-const OTT_EA_WITH_ALGERIA = ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA'];
+const POLY_OTTOMAN_BALKANS_POST1812 = stitch([
+    [15.30, 43.35], [15.40, 44.50], [15.65, 45.30], [16.20, 45.45], [17.00, 46.20], [22.00, 46.20],
+    [26.50, 45.25], [29.85, 45.25], [29.85, 44.30], [29.10, 43.30], [29.40, 41.55], [30.50, 41.50],
+    [30.50, 36.00], [28.40, 36.45], [26.50, 37.00], [24.60, 37.55],
+    [23.60, 36.25], [21.40, 36.45], [20.50, 37.90], [19.00, 40.10],
+    [18.85, 41.80], [18.45, 42.42], [17.35, 42.90], [15.30, 43.35]
+]);
+const POLY_OTTOMAN_PRE1812 = multi(POLY_OTTOMAN_BALKANS_50M, POLY_CRETE_FULL);
+const POLY_OTTOMAN_POST1812 = multi(POLY_OTTOMAN_BALKANS_POST1812, POLY_CRETE_FULL);
+const OTT_EA_WITH_ALGERIA = ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'CYP'];
 // From 1830 onward: France conquers Algeria!
-const OTT_EA_NO_ALGERIA = ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN'];
+const OTT_EA_NO_ALGERIA = ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'CYP'];
 
 // ============================================================
 // WESTERN & CENTRAL EUROPE (1790–1839) — Revolutionary, Napoleonic & Post-Vienna!
@@ -432,14 +450,16 @@ const DEFINITIONS = [
         opis: 'Кнежевина Србија — Милошева буна и аутономија у границама Београдског пашалука (Кнез Милош Обреновић, Хатишериф 1830., 1815–1833)',
         razred: 'кнежевина', vrsta: 'Србска', podvrsta: 'вазална',
         izvor: 'Историјски атлас Балкана (1815–1833); границе Natural Earth 10m',
-        geom: POLY_SERBIA_MILOS_P5
+        geom: POLY_SERBIA_MILOS_P5,
+        subtractMask: POLY_PRE1833_CUTOUT
     },
     {
         periods: ['p6'],
         opis: 'Кнежевина Србија — проширење за 6 нахија по Хатишерифу 1833. (Кнез Милош Обреновић, Сретењски устав 1835., 1833–1839)',
         razred: 'кнежевина', vrsta: 'Србска', podvrsta: 'вазална',
         izvor: 'Историјски атлас Балкана (Хатишериф 1833.); границе Natural Earth 10m',
-        geom: POLY_SERBIA_MILOS_P6
+        geom: POLY_SERBIA_MILOS_P6,
+        subtractMask: POLY_SANJAK_MASK
     },
 
     // --- GREECE (from 1832) & VENICE (until 1797) ---
@@ -558,11 +578,19 @@ const DEFINITIONS = [
         geom: POLY_MOLDAVIA_P36
     },
     {
-        periods: ['p1', 'p2', 'p3', 'p4', 'p5'],
-        opis: 'Османско царство — Селим III / Махмуд II (губитак Једисана 1792., Бесарабије 1812., српски устанци, 1790–1833)',
+        periods: ['p1', 'p2'],
+        opis: 'Османско царство — Селим III / Махмуд II (губитак Једисана 1792., српски устанци, 1790–1804)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
-        izvor: 'Историјски атлас Османског царства (1790–1833); границе Natural Earth 10m/50m',
-        geom: POLY_OTTOMAN_BASE_NE,
+        izvor: 'Историјски атлас Османског царства (1790–1804); границе Natural Earth 10m/50m',
+        geom: POLY_OTTOMAN_PRE1812,
+        ottomanEastAfrica: OTT_EA_WITH_ALGERIA
+    },
+    {
+        periods: ['p3', 'p4', 'p5'],
+        opis: 'Османско царство — Махмуд II (губитак Бесарабије 1812., српски устанци, 1804–1833)',
+        razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
+        izvor: 'Историјски атлас Османског царства (1804–1833); границе Natural Earth 10m/50m',
+        geom: POLY_OTTOMAN_POST1812,
         ottomanEastAfrica: OTT_EA_WITH_ALGERIA
     },
     {
@@ -570,7 +598,7 @@ const DEFINITIONS = [
         opis: 'Османско царство — Махмуд II (након независности Грчке 1832., Хатишерифа за Србију 1833. и француског освајања Алжира 1830., 1833–1839)',
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1833–1839); границе Natural Earth 10m/50m',
-        geom: POLY_OTTOMAN_BASE_NE,
+        geom: POLY_OTTOMAN_POST1812,
         ottomanEastAfrica: OTT_EA_NO_ALGERIA
     },
 
@@ -671,6 +699,15 @@ const DEFINITIONS = [
         siberiaOblasts: SIBERIA_OBLASTS_FULL
     },
 
+    {
+        periods: ALL_P,
+        opis: 'Руска Америка — Аљаска (Руско-америчка компанија од 1799., у саставу Руске империје, 1790–1839)',
+        razred: 'област', vrsta: 'Руска', podvrsta: 'самостална',
+        izvor: 'Историјски атлас Руске империје и Аљаске (1741–1867); границе Natural Earth 50m',
+        geom: getAlaskaGeom(),
+        directSimplify: true
+    },
+
     // --- SCANDINAVIA, BRITISH ISLES, IBERIA ---
     { periods: ['p1', 'p2', 'p3'], opis: 'Краљевина Данска-Норвешка — до Килског мира 1814. (1790–1813)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Северне Европе (1790–1813); границе Natural Earth 10m', geom: POLY_DENMARK_NORWAY_P13 },
     { periods: ['p4', 'p5', 'p6'], opis: 'Краљевина Данска — након уступања Норвешке 1814. (Фредерик VI, 1814–1839)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Северне Европе (1814–1839); границе Natural Earth 10m', geom: POLY_DENMARK_P46 },
@@ -713,31 +750,55 @@ async function main() {
         const features = [];
 
         for (const def of DEFINITIONS) {
-            const interRes = await client.query(
-                `WITH dumped AS (
-                    SELECT ST_Buffer(ST_MakeValid(geom), 0.0005) AS g
-                    FROM ST_Dump(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326))
-                    WHERE NOT ST_IsEmpty(geom)
-                )
-                SELECT ST_AsGeoJSON(
-                    ST_CollectionExtract(
-                        ST_MakeValid(
-                            ST_SimplifyPreserveTopology(
-                                ST_Intersection(
-                                    ST_UnaryUnion(ST_Collect(g)),
-                                    ST_GeomFromEWKT($2)
-                                ),
-                                0.012
-                            )
+            let baseGeomJson;
+            if (def.directSimplify) {
+                baseGeomJson = await simplifyDirectGeom(client, def.geom, 0.12, 0.25);
+            } else {
+                const interRes = await client.query(
+                    `WITH dumped AS (
+                        SELECT ST_Buffer(ST_MakeValid(geom), 0.0005) AS g
+                        FROM ST_Dump(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326))
+                        WHERE NOT ST_IsEmpty(geom)
+                    )
+                    SELECT ST_AsGeoJSON(
+                        ST_CollectionExtract(
+                            ST_MakeValid(
+                                ST_SimplifyPreserveTopology(
+                                    ST_Intersection(
+                                        ST_UnaryUnion(ST_Collect(g)),
+                                        ST_GeomFromEWKT($2)
+                                    ),
+                                    0.012
+                                )
+                            ),
+                            3
                         ),
-                        3
-                    ),
-                    5
-                ) AS gj FROM dumped`,
-                [JSON.stringify(def.geom), landWkt]
-            );
-            let baseGeomJson = interRes.rows[0].gj;
+                        5
+                    ) AS gj FROM dumped`,
+                    [JSON.stringify(def.geom), landWkt]
+                );
+                baseGeomJson = interRes.rows[0].gj;
+            }
             if (!baseGeomJson) continue;
+
+            if (def.subtractMask) {
+                const subRes = await client.query(
+                    `SELECT ST_AsGeoJSON(
+                        ST_CollectionExtract(
+                            ST_MakeValid(
+                                ST_Difference(
+                                    ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326)),
+                                    ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON($2), 4326))
+                                )
+                            ),
+                            3
+                        ),
+                        5
+                    ) AS gj`,
+                    [baseGeomJson, JSON.stringify(def.subtractMask)]
+                );
+                if (subRes.rows[0] && subRes.rows[0].gj) baseGeomJson = subRes.rows[0].gj;
+            }
 
             if (def.ottomanEastAfrica) {
                 baseGeomJson = await unionOttomanEastAfrica(client, baseGeomJson, def.ottomanEastAfrica);

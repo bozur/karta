@@ -19,7 +19,7 @@ require('dotenv').config();
 const fs = require('fs');
 const path = require('path');
 const { pool } = require('../db');
-const { POLY_OTTOMAN_BALKANS_50M, unionOttomanEastAfrica } = require('./ottoman_east_africa_50m');
+const { POLY_OTTOMAN_BALKANS_50M, unionOttomanEastAfrica, getAlaskaGeom, simplifyDirectGeom } = require('./ottoman_east_africa_50m');
 
 const LAND_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_50m_land.geojson';
 const ADMIN1_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_europe_admin1.geojson';
@@ -214,7 +214,7 @@ const POLY_CRETE_FULL = stitch([
 ]);
 const POLY_OTTOMAN_P13 = multi(POLY_OTTOMAN_BALKANS_50M, POLY_CRETE_FULL);
 const POLY_OTTOMAN_P45 = multi(POLY_OTTOMAN_BALKANS_50M, POLY_CRETE_FULL, POLY_YEDISAN_OTTOMAN);
-const OTT_EA_FULL = ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA'];
+const OTT_EA_FULL = ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'CYP'];
 
 // ============================================================
 // WESTERN & CENTRAL EUROPE (1740–1789) — 100% Real Natural Earth 10m Admin-1!
@@ -557,6 +557,15 @@ const DEFINITIONS = [
         siberiaOblasts: SIBERIA_OBLASTS_FULL
     },
 
+    {
+        periods: ['p2', 'p3', 'p4', 'p5'],
+        opis: 'Руска Америка — Аљаска (у саставу Руске империје од Берингове експедиције 1741. до продаје САД-у 1867., 1742–1789)',
+        razred: 'област', vrsta: 'Руска', podvrsta: 'самостална',
+        izvor: 'Историјски атлас Руске империје и Аљаске (1741–1867); границе Natural Earth 50m',
+        geom: getAlaskaGeom(),
+        directSimplify: true
+    },
+
     // --- SCANDINAVIA, BRITISH ISLES, IBERIA ---
     { periods: ALL_P, opis: 'Краљевина Данска-Норвешка (Кристијан VI / Фредерик V / Кристијан VII, 1740–1789)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Северне Европе (1740–1789); границе Natural Earth 10m', geom: POLY_DENMARK_NORWAY },
     { periods: ALL_P, opis: 'Краљевина Шведска — са Финском (Фредерик I / Адолф Фредерик / Густав III, 1740–1789)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Историјски атлас Северне Европе (1740–1789); границе Natural Earth 10m', geom: POLY_SWEDEN },
@@ -595,30 +604,35 @@ async function main() {
         const features = [];
 
         for (const def of DEFINITIONS) {
-            const interRes = await client.query(
-                `WITH dumped AS (
-                    SELECT ST_Buffer(ST_MakeValid(geom), 0.0005) AS g
-                    FROM ST_Dump(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326))
-                    WHERE NOT ST_IsEmpty(geom)
-                )
-                SELECT ST_AsGeoJSON(
-                    ST_CollectionExtract(
-                        ST_MakeValid(
-                            ST_SimplifyPreserveTopology(
-                                ST_Intersection(
-                                    ST_UnaryUnion(ST_Collect(g)),
-                                    ST_GeomFromEWKT($2)
-                                ),
-                                0.012
-                            )
+            let baseGeomJson;
+            if (def.directSimplify) {
+                baseGeomJson = await simplifyDirectGeom(client, def.geom, 0.12, 0.25);
+            } else {
+                const interRes = await client.query(
+                    `WITH dumped AS (
+                        SELECT ST_Buffer(ST_MakeValid(geom), 0.0005) AS g
+                        FROM ST_Dump(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326))
+                        WHERE NOT ST_IsEmpty(geom)
+                    )
+                    SELECT ST_AsGeoJSON(
+                        ST_CollectionExtract(
+                            ST_MakeValid(
+                                ST_SimplifyPreserveTopology(
+                                    ST_Intersection(
+                                        ST_UnaryUnion(ST_Collect(g)),
+                                        ST_GeomFromEWKT($2)
+                                    ),
+                                    0.012
+                                )
+                            ),
+                            3
                         ),
-                        3
-                    ),
-                    5
-                ) AS gj FROM dumped`,
-                [JSON.stringify(def.geom), landWkt]
-            );
-            let baseGeomJson = interRes.rows[0].gj;
+                        5
+                    ) AS gj FROM dumped`,
+                    [JSON.stringify(def.geom), landWkt]
+                );
+                baseGeomJson = interRes.rows[0].gj;
+            }
             if (!baseGeomJson) continue;
 
             if (def.ottomanEastAfrica) {

@@ -491,7 +491,7 @@ const DEFINITIONS = [
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1654–1669); обална линија Natural Earth 50m',
         geom: POLY_OTTOMAN_P12,
-        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'CYP']
     },
     {
         periods: ['p3'],
@@ -499,7 +499,7 @@ const DEFINITIONS = [
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1669–1683); границе Natural Earth 10m/50m',
         geom: POLY_OTTOMAN_P34,
-        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'CYP']
     },
     {
         periods: ['p4'],
@@ -507,7 +507,7 @@ const DEFINITIONS = [
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (1683–1698); границе Natural Earth 10m/50m',
         geom: POLY_OTTOMAN_P34,
-        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'CYP']
     },
     {
         periods: ['p5'],
@@ -515,7 +515,7 @@ const DEFINITIONS = [
         razred: 'царевина', vrsta: 'Турска', podvrsta: 'самостална',
         izvor: 'Историјски атлас Османског царства (Карловачки мир 1699.); границе Natural Earth 10m/50m',
         geom: POLY_OTTOMAN_P5,
-        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA']
+        ottomanEastAfrica: ['TUR', 'SYR', 'IRQ', 'KWT', 'LBN', 'ISR', 'PSX', 'JOR', 'EGY', 'SAU', 'LBY', 'TUN', 'DZA', 'CYP']
     },
 
     // --- WESTERN EUROPE ---
