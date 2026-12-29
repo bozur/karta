@@ -246,7 +246,7 @@ if (typeof window.presetAvatarsData === 'undefined') {
     window.presetAvatarsData = null;
 }
 
-var AVATAR_ASSET_VERSION = '20261220';
+var AVATAR_ASSET_VERSION = '20261229';
 function avatarDisplayUrl(url) {
     if (!url || !url.startsWith('/slike/avatari/kolekcija/')) return url;
     return url.includes('?') ? url : `${url}?v=${AVATAR_ASSET_VERSION}`;
