@@ -1501,13 +1501,19 @@ function pripremiDrustveneMreze() {
                     var row = document.createElement('div');
                     row.style.cssText = 'display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 6px;background:#fff;border:1px solid #e5e7eb;border-radius:4px;margin-bottom:4px;';
                     var info = document.createElement('div');
-                    info.style.cssText = 'min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;';
+                    info.style.cssText = 'min-width:0;flex:1;';
+                    var safeTitle = (it.naslov || it.slug).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
                     var inNalazi = Number(it.u_nalazima_count) > 0;
                     var nalazTag = inNalazi
-                        ? ' <span style="display:inline-block;padding:0 5px;border-radius:4px;font-size:0.65rem;font-weight:700;background:#d4edda;color:#155724;border:1px solid #b8dfca;vertical-align:middle;" title="Користи се у Посебним налазима — заштићено од брисања">у налазима</span>'
+                        ? '<span style="display:inline-block;padding:0 5px;border-radius:4px;font-size:0.65rem;font-weight:700;background:#d4edda;color:#155724;border:1px solid #b8dfca;vertical-align:middle;white-space:nowrap;" title="Користи се у Посебним налазима — заштићено од брисања">у налазима</span>'
                         : '';
-                    info.innerHTML = '<strong>' + (it.naslov || it.slug).replace(/</g, '&lt;') + '</strong> <span style="color:#666;">(' + (it.broj_stavki || 0) + ' · <i class="bi bi-eye"></i> ' + (it.pregleda || 0) + ')</span>' + nalazTag + '<br>' +
-                        '<a href="/s/' + encodeURIComponent(it.slug) + '?preview=1" target="_blank" style="color:#c87800;" title="Отвори као гост (без пријаве)">/s/' + it.slug.replace(/</g, '&lt;') + '</a>';
+                    info.innerHTML =
+                        '<div style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;" title="' + safeTitle + '"><strong>' + safeTitle + '</strong></div>' +
+                        '<div style="display:flex;align-items:center;flex-wrap:wrap;gap:5px;line-height:1.35;">' +
+                            '<a href="/s/' + encodeURIComponent(it.slug) + '?preview=1" target="_blank" style="color:#c87800;white-space:nowrap;" title="Отвори као гост (без пријаве)">/s/' + it.slug.replace(/</g, '&lt;') + '</a>' +
+                            '<span style="color:#666;white-space:nowrap;">(' + (it.broj_stavki || 0) + ' · <i class="bi bi-eye"></i> ' + (it.pregleda || 0) + ')</span>' +
+                            nalazTag +
+                        '</div>';
                     var actions = document.createElement('div');
                     actions.style.cssText = 'display:flex;gap:4px;flex-shrink:0;';
 
