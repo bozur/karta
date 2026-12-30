@@ -4788,6 +4788,36 @@ function formatSrShortDate(iso) {
     return `${dd}.${mm}.${d.getFullYear()}.`;
 }
 
+function renderNalaziMasterSwitch(enabled) {
+    window._nalaziAutoSendEnabled = Boolean(enabled);
+    const box = document.getElementById('nalazi_master_switch_box');
+    const pill = document.getElementById('nalazi_master_pill');
+    const btn = document.getElementById('btn_toggle_nalazi_master');
+    const note = document.getElementById('nalazi_master_note');
+    if (!box || !pill || !btn || !note || !window.currentUserIsOwner) return;
+    box.style.display = 'block';
+
+    if (window._nalaziAutoSendEnabled) {
+        box.style.background = '#f3faf5';
+        box.style.borderColor = '#c5e3cd';
+        pill.style.cssText = 'display:inline-block;padding:1px 7px;border-radius:999px;font-size:0.7rem;font-weight:700;white-space:nowrap;background:#d4edda;color:#155724;border:1px solid #b8dfca;';
+        pill.textContent = 'укључено';
+        btn.className = 'btn btn-sm btn-outline-danger py-0 px-2 font-weight-bold';
+        btn.style.fontSize = '0.74rem';
+        btn.textContent = 'Паузирај све';
+        note.textContent = 'Одобрени и активни налази се шаљу корисницима редом, једном у 7 дана (10–20h, само у продукцији).';
+    } else {
+        box.style.background = '#fff9ec';
+        box.style.borderColor = '#ffe08a';
+        pill.style.cssText = 'display:inline-block;padding:1px 7px;border-radius:999px;font-size:0.7rem;font-weight:700;white-space:nowrap;background:#fff3cd;color:#856404;border:1px solid #ffe08a;';
+        pill.textContent = 'паузирано';
+        btn.className = 'btn btn-sm btn-success py-0 px-2 font-weight-bold';
+        btn.style.fontSize = '0.74rem';
+        btn.textContent = 'Укључи слање';
+        note.textContent = 'Слање је глобално паузирано за све кориснике. Појединачни статуси налаза су сачувани, а „Проба“ и даље ради.';
+    }
+}
+
 function renderNalaziRunway(rw) {
     const box = document.getElementById('nalazi_runway_box');
     if (!box || !rw || !window.currentUserIsOwner) return;
@@ -5036,6 +5066,9 @@ async function loadPosebniNalazi() {
         const data = await res.json();
         if (!res.ok || !data.success) throw new Error(data.error || 'Грешка');
 
+        if (data.isOwner) {
+            renderNalaziMasterSwitch(Boolean(data.autoSlanjeUkljuceno));
+        }
         if (data.isOwner && data.quota) {
             renderResendQuota(data.quota);
         }
@@ -5076,6 +5109,31 @@ function initPosebniNalazi() {
             const d = await r.json();
             if (r.ok && d.quota) renderResendQuota(d.quota);
         } catch (e) {}
+    });
+
+    $('#btn_toggle_nalazi_master').off('click').on('click', async function () {
+        const nextVal = !Boolean(window._nalaziAutoSendEnabled);
+        const msg = nextVal
+            ? 'Укључити аутоматско седмично слање одобрених и активних налаза свим пријављеним корисницима?'
+            : 'Паузирати аутоматско слање налаза за све кориснике? Појединачни статуси налаза остају сачувани.';
+        if (!confirm(msg)) return;
+        const $btn = $(this);
+        $btn.prop('disabled', true);
+        try {
+            const r = await fetch('/api/urednik/posebni-nalazi/podesavanja', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ auto_slanje_ukljuceno: nextVal })
+            });
+            const d = await r.json();
+            if (!r.ok || !d.success) throw new Error(d.error || 'Грешка при чувању подешавања.');
+            renderNalaziMasterSwitch(Boolean(d.autoSlanjeUkljuceno));
+            $('#nalaz_alerts').css('color', nextVal ? '#1f7a33' : '#856404').text(d.message || 'Сачувано.');
+        } catch (err) {
+            $('#nalaz_alerts').css('color', '#dc3545').text(err.message || 'Грешка.');
+        } finally {
+            $btn.prop('disabled', false);
+        }
     });
 
     $('#btn_otkazi_izmenu_nalaza').off('click').on('click', resetNalazForm);

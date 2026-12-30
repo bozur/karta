@@ -207,6 +207,18 @@
     </div>
     <div id="urednik_posebni_nalazi_podaci" class="collapse" data-parent="#urednik_content">
         <div style="margin-top: 8px; font-size: 0.83rem;">
+            <!-- Global Master Switch (owner only) -->
+            <div id="nalazi_master_switch_box" class="urednik-owner-only nt-section-box" style="display: none;">
+                <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
+                    <div style="display:flex; align-items:center; gap:6px; min-width:0;">
+                        <strong style="color:#222;"><i class="bi bi-power mr-1"></i>Аутоматско слање</strong>
+                        <div id="nalazi_master_pill" style="display:inline-block;padding:1px 7px;border-radius:999px;font-size:0.7rem;font-weight:700;white-space:nowrap;">—</div>
+                    </div>
+                    <button type="button" id="btn_toggle_nalazi_master" class="btn btn-sm py-0 px-2 font-weight-bold" style="font-size:0.74rem;">—</button>
+                </div>
+                <div id="nalazi_master_note" style="font-size:0.72rem; color:#555; margin-top:4px; line-height:1.35;">—</div>
+            </div>
+
             <!-- Resend Quota Widget (owner only) -->
             <div id="resend_quota_box" class="urednik-owner-only nt-section-box" style="display: none; background: #f8f9fa; border-color: #dee2e6;">
                 <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">

@@ -9126,10 +9126,39 @@ async function ensurePosebniNalaziSchema() {
                 azurirano TIMESTAMP WITH TIME ZONE DEFAULT NOW()
             )
         `);
+        await pool.query(`
+            CREATE TABLE IF NOT EXISTS posebni_nalazi_podesavanja (
+                id INTEGER PRIMARY KEY,
+                auto_slanje_ukljuceno BOOLEAN NOT NULL DEFAULT FALSE,
+                azurirano TIMESTAMP WITH TIME ZONE DEFAULT NOW()
+            )
+        `);
+        await pool.query(`
+            INSERT INTO posebni_nalazi_podesavanja (id, auto_slanje_ukljuceno)
+            VALUES (1, FALSE)
+            ON CONFLICT (id) DO NOTHING
+        `);
         posebniNalaziSchemaReady = true;
     } catch (err) {
         console.error('Error ensuring posebni_nalazi schema:', err.message);
     }
+}
+
+async function getNalaziAutoSendEnabled(pool) {
+    const r = await pool.query('SELECT auto_slanje_ukljuceno FROM posebni_nalazi_podesavanja WHERE id = 1 LIMIT 1');
+    const row = r.recordset && r.recordset[0];
+    return Boolean(row && row.auto_slanje_ukljuceno);
+}
+
+async function setNalaziAutoSendEnabled(pool, enabled) {
+    await pool.request()
+        .input('val', sql.Bit, Boolean(enabled))
+        .query(`
+            INSERT INTO posebni_nalazi_podesavanja (id, auto_slanje_ukljuceno, azurirano)
+            VALUES (1, @val, NOW())
+            ON CONFLICT (id) DO UPDATE
+            SET auto_slanje_ukljuceno = @val, azurirano = NOW()
+        `);
 }
 
 function signUnsubscribeNalazi(userId) {
@@ -9529,10 +9558,12 @@ app.get('/api/urednik/posebni-nalazi', async (req, res) => {
         }
 
         const quota = perms.isOwner ? await getResendQuotaStats(pool) : null;
+        const autoSlanjeUkljuceno = await getNalaziAutoSendEnabled(pool);
         res.set('Cache-Control', 'no-store');
         res.json({
             success: true,
             isOwner: perms.isOwner,
+            autoSlanjeUkljuceno,
             nextRedosled,
             nalazi,
             quota,
@@ -9541,6 +9572,31 @@ app.get('/api/urednik/posebni-nalazi', async (req, res) => {
     } catch (err) {
         console.error('Error listing posebni_nalazi:', err);
         res.status(500).json({ error: 'Грешка при учитавању посебних налаза.' });
+    }
+});
+
+// POST /api/urednik/posebni-nalazi/podesavanja (owner only: global master switch for weekly drip)
+app.post('/api/urednik/posebni-nalazi/podesavanja', async (req, res) => {
+    const perms = await requireUrednikAccess(req, res);
+    if (!perms) return;
+    if (!perms.isOwner) {
+        return res.status(403).json({ error: 'Само власник може мијењати главно подешавање слања.' });
+    }
+    try {
+        await ensurePosebniNalaziSchema();
+        const pool = await poolPromise;
+        const enabled = Boolean(req.body && req.body.auto_slanje_ukljuceno);
+        await setNalaziAutoSendEnabled(pool, enabled);
+        res.json({
+            success: true,
+            autoSlanjeUkljuceno: enabled,
+            message: enabled
+                ? 'Аутоматско слање је укључено.'
+                : 'Аутоматско слање је паузирано за све кориснике.'
+        });
+    } catch (err) {
+        console.error('Error updating posebni_nalazi settings:', err);
+        res.status(500).json({ error: 'Грешка при чувању подешавања слања.' });
     }
 });
 
@@ -9839,6 +9895,10 @@ async function runWeeklyNalaziDrip() {
 
         await ensurePosebniNalaziSchema();
         const pool = await poolPromise;
+
+        // Global master switch check
+        const autoSendEnabled = await getNalaziAutoSendEnabled(pool);
+        if (!autoSendEnabled) return;
 
         // Check if there are any approved & active findings
         const activeNalaziRes = await pool.query(`
@@ -10198,8 +10258,12 @@ app.listen(port, () => {
     ensurePostaSchema();
     setTimeout(cleanupExpiredJavniPrikazi, 2 * 60 * 1000);
     setInterval(cleanupExpiredJavniPrikazi, 24 * 60 * 60 * 1000);
-    setTimeout(runWeeklyNalaziDrip, 3 * 60 * 1000);
-    setInterval(runWeeklyNalaziDrip, 2 * 60 * 60 * 1000);
+    if (process.env.NODE_ENV === 'production' || process.env.ENABLE_LOCAL_DRIP === '1') {
+        setTimeout(runWeeklyNalaziDrip, 3 * 60 * 1000);
+        setInterval(runWeeklyNalaziDrip, 2 * 60 * 60 * 1000);
+    } else {
+        console.log('ℹ Weekly nalazi drip scheduler disabled outside production (set ENABLE_LOCAL_DRIP=1 to override).');
+    }
 });
 
 // --- Monthly Digest Logic ---
@@ -10293,7 +10357,11 @@ async function runMonthlyDigest() {
     }
 }
 
-// Check every hour
-setInterval(runMonthlyDigest, 3600000);
-// Also run on startup after 1 minute to allow server to stabilize
-setTimeout(runMonthlyDigest, 60000);
+if (process.env.NODE_ENV === 'production' || process.env.ENABLE_LOCAL_DIGEST === '1') {
+    // Check every hour
+    setInterval(runMonthlyDigest, 3600000);
+    // Also run on startup after 1 minute to allow server to stabilize
+    setTimeout(runMonthlyDigest, 60000);
+} else {
+    console.log('ℹ Monthly digest scheduler disabled outside production (set ENABLE_LOCAL_DIGEST=1 to override).');
+}
