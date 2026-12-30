@@ -257,6 +257,18 @@ const POLY_UKRAINE_2014 = admin1All('UKR');
 const POLY_UKRAINE_1991 = multi(POLY_UKRAINE_2014, POLY_CRIMEA);
 const POLY_BELARUS = admin1All('BLR');
 const POLY_MOLDOVA = admin1All('MDA');
+// Transnistria (PMR): all 6 exact 10m left-bank Dniester districts (Camenca + Rîbniţa [eastern Rezina] + Dubossary/Stîngă Nistrului + Grigoriopol + Bender/Tiraspol/Slobodzeya)
+const POLY_TRANSNISTRIA = collectPolys(ADMIN1.filter(f => {
+    if (f.properties.adm0_a3 !== 'MDA') return false;
+    const n = f.properties.name;
+    if (['Camenca', 'Stîngă Nistrului', 'Grigoriopol', 'Bender', 'Transnistria'].includes(n)) return true;
+    if (n === 'Rezina') {
+        const pts = JSON.stringify(f.geometry.coordinates).match(/\[[0-9.]+,[0-9.]+\]/g).map(s => JSON.parse(s));
+        const mx = pts.reduce((a, p) => a + p[0], 0) / pts.length;
+        return mx > 29.0; // Rîbniţa on left bank of Dniester
+    }
+    return false;
+}));
 const POLY_ESTONIA = admin1All('EST');
 const POLY_LATVIA = admin1All('LVA');
 const POLY_LITHUANIA = admin1All('LTU');
@@ -448,6 +460,13 @@ const DEFINITIONS = [
     { periods: ['p17'], opis: 'Украјина (2022–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Савремени атлас Европе (2022–2026); границе Natural Earth 10m', geom: POLY_UKRAINE_2022 },
     { periods: FROM_P7, opis: 'Република Белорусија (1991–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Савремени атлас Европе (1991–2026); границе Natural Earth 10m', geom: POLY_BELARUS },
     { periods: FROM_P7, opis: 'Република Молдавија (1991–2026)', razred: 'република', vrsta: 'Влашка / Молдавија', podvrsta: 'самостална', izvor: 'Савремени атлас Европе (1991–2026); границе Natural Earth 10m', geom: POLY_MOLDOVA },
+    {
+        periods: FROM_P7,
+        opis: 'Придњестровска Молдавска Република — де факто независна од распада СССР-а (1991–2026)',
+        razred: 'република', vrsta: 'Руска', podvrsta: 'у саставу',
+        izvor: 'Савремени атлас Источне Европе (1991–2026); границе Natural Earth 10m',
+        geom: POLY_TRANSNISTRIA
+    },
     { periods: FROM_P7, opis: 'Република Естонија (1991–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Савремени атлас Европе (1991–2026); границе Natural Earth 10m', geom: POLY_ESTONIA },
     { periods: FROM_P7, opis: 'Република Летонија (1991–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Савремени атлас Европе (1991–2026); границе Natural Earth 10m', geom: POLY_LATVIA },
     { periods: FROM_P7, opis: 'Република Литванија (1991–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', izvor: 'Савремени атлас Европе (1991–2026); границе Natural Earth 10m', geom: POLY_LITHUANIA },
@@ -670,8 +689,8 @@ async function main() {
             }
 
             for (const run of runs) {
-                const startDate = PERIODS[run.periods[0]][0];
-                const endDate = PERIODS[run.periods[run.periods.length - 1]][1];
+                const startDate = def.customDateRange ? def.customDateRange[0] : PERIODS[run.periods[0]][0];
+                const endDate = def.customDateRange ? def.customDateRange[1] : PERIODS[run.periods[run.periods.length - 1]][1];
                 const ptsCount = JSON.stringify(run.parsedGeom.coordinates).split('[').length;
                 console.log(`  ✓ [${run.periods[0]}..${run.periods[run.periods.length - 1]}] ${def.opis}: ${run.parsedGeom.type} (~${ptsCount} pts)`);
                 features.push({
