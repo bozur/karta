@@ -15,10 +15,11 @@ const path = require('path');
 const { pool, computeBboxFromCoords } = require('../db');
 
 function parseArgs(argv) {
-    const args = { file: null, dryRun: false, replaceAll: false, replaceRange: null, userId: 1, stanje: '1' };
+    const args = { file: null, dryRun: false, replaceAll: false, replaceRange: null, replaceSource: null, userId: 1, stanje: '1' };
     for (const a of argv.slice(2)) {
         if (a === '--dry-run') args.dryRun = true;
         else if (a === '--replace-all') args.replaceAll = true;
+        else if (a.startsWith('--replace-source=')) args.replaceSource = a.slice('--replace-source='.length).trim();
         else if (a.startsWith('--replace-range=')) {
             const parts = a.slice('--replace-range='.length).split(',').map(s => s.trim());
             if (parts.length === 2 && parts[0] && parts[1]) {
@@ -107,11 +108,17 @@ async function main() {
             if (args.replaceAll) {
                 const delRes = await client.query('DELETE FROM table_6');
                 console.log(`  ↺ Обрисано претходних редова из table_6 (--replace-all): ${delRes.rowCount}`);
+            } else if (args.replaceSource) {
+                const delRes = await client.query(
+                    'DELETE FROM table_6 WHERE izvor LIKE $1',
+                    [`%${args.replaceSource}%`]
+                );
+                console.log(`  ↺ Обрисано претходних редова за извор "${args.replaceSource}": ${delRes.rowCount}`);
             } else if (args.replaceRange) {
                 const fromTs = normalizeTimestamp(args.replaceRange[0], false);
                 const toTs = normalizeTimestamp(args.replaceRange[1], true);
                 const delRes = await client.query(
-                    'DELETE FROM table_6 WHERE vrijeme0 >= $1 AND vrijeme1 <= $2',
+                    `DELETE FROM table_6 WHERE vrijeme0 >= $1 AND vrijeme1 <= $2 AND (izvor IS NULL OR izvor NOT LIKE '%Светски историјски атлас%')`,
                     [fromTs, toTs]
                 );
                 console.log(`  ↺ Обрисано претходних редова у опсегу ${args.replaceRange[0]} .. ${args.replaceRange[1]}: ${delRes.rowCount}`);

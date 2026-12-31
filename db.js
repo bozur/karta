@@ -557,15 +557,21 @@ const poolPromise = (async () => {
                 console.log('✓ Theme 6 ("границе") options, colors, and lock status initialized');
             }
 
-            // Ensure "Влашка / Молдавија" option exists in Theme 6 vrsta (with Serbian-adjacent plum/burgundy color)
-            await client.query(`
-                INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost, boja)
-                SELECT 6, 'vrsta', COALESCE((SELECT MAX(redosled) + 1 FROM teme_opcije WHERE tema_id = 6 AND tip = 'vrsta'), 13), 'Влашка / Молдавија', '#AD1457'
-                WHERE NOT EXISTS (
-                    SELECT 1 FROM teme_opcije
-                    WHERE tema_id = 6 AND tip = 'vrsta' AND vrednost = 'Влашка / Молдавија'
-                )
-            `);
+            // Ensure "Влашка / Молдавија", "Кинеска" (yellow), and "Арапска" (charcoal/black) options exist in Theme 6 vrsta
+            for (const [vName, vColor] of [
+                ['Влашка / Молдавија', '#AD1457'],
+                ['Кинеска', '#D4A017'],
+                ['Арапска', '#212121']
+            ]) {
+                await client.query(`
+                    INSERT INTO teme_opcije (tema_id, tip, redosled, vrednost, boja)
+                    SELECT 6, 'vrsta', COALESCE((SELECT MAX(redosled) + 1 FROM teme_opcije WHERE tema_id = 6 AND tip = 'vrsta'), 13), $1::varchar, $2::varchar
+                    WHERE NOT EXISTS (
+                        SELECT 1 FROM teme_opcije
+                        WHERE tema_id = 6 AND tip = 'vrsta' AND vrednost = $1::varchar
+                    )
+                `, [vName, vColor]);
+            }
 
             // Sync updated cohesive Theme 6 polity palette (Угарска olive-green, Млетачка sea-blue, Немачка grey, Руска plum-magenta)
             const paletteUpdates = [
