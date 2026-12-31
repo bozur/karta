@@ -23,18 +23,90 @@ const NE10_ADM1_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-
 const OUT_PATH = path.join(__dirname, 'granice_svet_1331_2026.geojson');
 
 const NE50 = JSON.parse(fs.readFileSync(NE50_PATH, 'utf8')).features;
-const NE10_CHN = JSON.parse(fs.readFileSync(NE10_ADM1_PATH, 'utf8')).features.filter(f => f.properties && f.properties.adm0_a3 === 'CHN');
+const NE10_ADM1_SET = new Set(['CHN', 'USA', 'CAN', 'ARG', 'CHL', 'PRY', 'PER']);
+const NE10_ADM1 = JSON.parse(fs.readFileSync(NE10_ADM1_PATH, 'utf8')).features.filter(
+    f => f.properties && NE10_ADM1_SET.has(f.properties.adm0_a3)
+);
 
 function getAdmin1Geom(adm0, names) {
     const set = new Set(names);
     const polys = [];
-    for (const f of NE10_CHN) {
+    for (const f of NE10_ADM1) {
         if (f.properties.adm0_a3 !== adm0 || !set.has(f.properties.name) || !f.geometry) continue;
         if (f.geometry.type === 'Polygon') polys.push(f.geometry.coordinates);
         else if (f.geometry.type === 'MultiPolygon') polys.push(...f.geometry.coordinates);
     }
     return { type: 'MultiPolygon', coordinates: polys };
 }
+
+// South America 10m Admin-1 groupings (per historical atlas & YouTube frames 1331–2026)
+const PER_CHIMOR = ['Tumbes', 'Piura', 'Lambayeque', 'La Libertad', 'Áncash', 'Lima', 'Lima Province', 'Callao'];
+const PER_INCA_EARLY = [
+    'Apurímac', 'Arequipa', 'Ayacucho', 'Cajamarca', 'Cusco', 'Huancavelica',
+    'Huánuco', 'Ica', 'Junín', 'Moquegua', 'Pasco', 'Puno', 'Tacna', 'Amazonas', 'San Martín'
+];
+const ARG_NORTH_PRE1884 = [
+    'Buenos Aires', 'Catamarca', 'Chaco', 'Ciudad de Buenos Aires', 'Corrientes', 'Córdoba',
+    'Entre Ríos', 'Formosa', 'Jujuy', 'La Rioja', 'Mendoza', 'Misiones', 'Salta',
+    'San Juan', 'San Luis', 'Santa Fe', 'Santiago del Estero', 'Tucumán'
+];
+const CHL_PERU_PRE1884 = ['Arica y Parinacota', 'Tarapacá'];
+const CHL_BOLIVIA_PRE1884 = ['Antofagasta'];
+const CHL_CENTRAL_PRE1884 = [
+    'Atacama', 'Coquimbo', 'Valparaíso', 'Región Metropolitana de Santiago',
+    "Libertador General Bernardo O'Higgins", 'Maule', 'Ñuble', 'Bío-Bío'
+];
+const CHL_COLONIAL_NORTH = [...CHL_PERU_PRE1884, ...CHL_BOLIVIA_PRE1884, ...CHL_CENTRAL_PRE1884];
+const PRY_CHACO = ['Alto Paraguay', 'Boquerón'];
+const PRY_EAST_PRE1935 = [
+    'Alto Paraná', 'Amambay', 'Asunción', 'Caaguazú', 'Caazapá', 'Canindeyú', 'Central',
+    'Concepción', 'Cordillera', 'Guairá', 'Itapúa', 'Misiones', 'Paraguarí',
+    'Presidente Hayes', 'San Pedro', 'Ñeembucú'
+];
+// Colonial Spanish South America (1533–1717): Andean, Caribbean & La Plata corridor (excludes uncolonized central Amazon & Mapuche Patagonia!)
+const POLY_PERU_1533_1717_CLIP = stitch([
+    [-82.0, 12.5], [-60.5, 12.5], [-60.5, 7.5], [-66.0, 6.5], [-71.0, 4.0],
+    [-74.5, 0.5], [-76.0, -4.5], [-73.5, -9.5], [-67.5, -13.0], [-63.0, -17.5],
+    [-61.5, -22.5], [-56.0, -25.0], [-53.5, -34.0], [-56.5, -38.5], [-64.0, -38.5],
+    [-70.5, -38.0], [-74.5, -38.0], [-74.5, -18.0], [-82.0, -5.0], [-82.0, 12.5]
+]);
+const POLY_BOLIVIA_ACRE_CLIP = stitch([
+    [-75.0, -24.0], [-57.0, -24.0], [-57.0, -9.8], [-65.2, -9.8], [-66.8, -8.6],
+    [-69.0, -7.8], [-71.5, -7.6], [-74.0, -7.5], [-75.0, -24.0]
+]);
+
+const USA_13_COLONIES = [
+    'Maine', 'New Hampshire', 'Vermont', 'Massachusetts', 'Rhode Island', 'Connecticut',
+    'New York', 'New Jersey', 'Pennsylvania', 'Delaware', 'Maryland', 'District of Columbia',
+    'Virginia', 'West Virginia', 'North Carolina', 'South Carolina', 'Georgia'
+];
+const USA_1776_EAST_MISS = [
+    ...USA_13_COLONIES,
+    'Ohio', 'Indiana', 'Illinois', 'Michigan', 'Wisconsin', 'Kentucky', 'Tennessee', 'Alabama', 'Mississippi'
+];
+const USA_1803_LOUISIANA = [
+    ...USA_1776_EAST_MISS,
+    'Louisiana', 'Arkansas', 'Missouri', 'Iowa', 'Minnesota', 'North Dakota', 'South Dakota',
+    'Nebraska', 'Kansas', 'Oklahoma', 'Montana', 'Wyoming', 'Colorado'
+];
+const USA_1819_FLORIDA = [
+    ...USA_1803_LOUISIANA,
+    'Florida'
+];
+const USA_1845_TEXAS = [
+    ...USA_1819_FLORIDA,
+    'Texas'
+];
+const USA_1846_OREGON = [
+    ...USA_1845_TEXAS,
+    'Idaho', 'Oregon', 'Washington'
+];
+const USA_MEXICAN_CESSION_NO_TX = ['New Mexico', 'Arizona', 'California', 'Nevada', 'Utah'];
+const USA_MEXICAN_CESSION = ['Texas', ...USA_MEXICAN_CESSION_NO_TX];
+const USA_1848_LOWER48 = [...USA_1846_OREGON, ...USA_MEXICAN_CESSION_NO_TX];
+const USA_1867_WITH_ALASKA = [...USA_1848_LOWER48, 'Alaska'];
+const CAN_EAST_COLONIAL = ['New Brunswick', 'Nova Scotia', 'Prince Edward Island', 'Québec', 'Ontario'];
+const CAN_BNA_1763 = [...CAN_EAST_COLONIAL, 'Newfoundland and Labrador'];
 
 const CHN_MING_CORE = [
     'Anhui', 'Beijing', 'Chongqing', 'Fujian', 'Gansu', 'Guangdong', 'Guangxi', 'Guizhou',
@@ -360,38 +432,72 @@ const WORLD_DEFS = [
     // ==================== AMERICAS (ORGANIZED STATES ONLY) ====================
     { opis: 'Мајанске државе — Јукатан и Гватемала (1331–1546)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1331-01-01 00:00', v1: '1546-12-31 23:59', isos: ['MEX', 'GTM', 'BLZ'], clip: POLY_MAYA_CLIP },
     { opis: 'Астечко царство — Теночтитлан (Тројни савез, 1428–1521)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1428-01-01 00:00', v1: '1521-08-12 23:59', isos: ['MEX'], clip: POLY_AZTEC_CLIP },
-    { opis: 'Царство Инка — Тавантинсују (Куско, 1438–1533)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1438-01-01 00:00', v1: '1533-11-14 23:59', isos: ['PER', 'ECU', 'BOL', 'CHL'], clip: POLY_INCA_CLIP },
+    { opis: 'Краљевина Чиму — северна обала Перуа (1331–1470)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1331-01-01 00:00', v1: '1470-12-31 23:59', isos: [], admin1: { adm0: 'PER', names: PER_CHIMOR } },
+    { opis: 'Царство Инка — Тавантинсују, језгро у Перуу (Куско, 1438–1470)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1438-01-01 00:00', v1: '1470-12-31 23:59', isos: [], admin1: { adm0: 'PER', names: PER_INCA_EARLY } },
+    { opis: 'Царство Инка — Тавантинсују на врхунцу (Куско, 1471–1533)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1471-01-01 00:00', v1: '1533-11-14 23:59', isos: ['PER', 'ECU', 'BOL', 'CHL'], clip: POLY_INCA_CLIP },
 
     { opis: 'Вицекраљевство Нова Шпанија — шпанска колонија (1521–1546)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1521-08-13 00:00', v1: '1546-12-31 23:59', isos: ['MEX', 'GTM', 'HND', 'SLV', 'NIC', 'CRI', 'CUB'], subtractBox: POLY_MAYA_CLIP },
     { opis: 'Вицекраљевство Нова Шпанија — шпанска колонија (1547–1821)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1547-01-01 00:00', v1: '1821-09-26 23:59', isos: ['MEX', 'GTM', 'HND', 'SLV', 'NIC', 'CRI', 'CUB'] },
-    { opis: 'Вицекраљевство Перу / Шпанска Јужна Америка (1533–1821)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1533-11-15 00:00', v1: '1821-07-27 23:59', isos: ['PER', 'ECU', 'BOL', 'COL', 'VEN', 'CHL', 'ARG', 'URY', 'PRY'] },
+    // Spanish South America: Viceroyalty of Peru (1533–1717) -> splits into New Granada (1717) & Rio de la Plata (1776), excluding uncolonized Amazon & Mapuche Patagonia!
+    { opis: 'Вицекраљевство Перу — шпанска Јужна Америка (1533–1717)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1533-11-15 00:00', v1: '1717-05-26 23:59', isos: ['PER', 'ECU', 'BOL', 'COL', 'VEN', 'CHL', 'ARG', 'URY', 'PRY', 'PAN'], clip: POLY_PERU_1533_1717_CLIP },
+    { opis: 'Вицекраљевство Нова Гранада — шпанска колонија (1717–1819)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1717-05-27 00:00', v1: '1819-12-16 23:59', isos: ['COL', 'VEN', 'ECU', 'PAN'] },
+    { opis: 'Вицекраљевство Перу — без Нове Гранаде и Патагоније (1717–1776)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1717-05-27 00:00', v1: '1776-07-31 23:59', isos: ['PER', 'BOL', 'PRY', 'URY'], admin1List: [{ adm0: 'ARG', names: ARG_NORTH_PRE1884 }, { adm0: 'CHL', names: CHL_COLONIAL_NORTH }] },
+    { opis: 'Вицекраљевство Перу — Перу и Чиле (1776–1818)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1776-08-01 00:00', v1: '1818-02-11 23:59', isos: ['PER'], admin1List: [{ adm0: 'CHL', names: CHL_COLONIAL_NORTH }] },
+    { opis: 'Вицекраљевство Перу (1818–1821)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1818-02-12 00:00', v1: '1821-07-27 23:59', isos: ['PER'], admin1List: [{ adm0: 'CHL', names: CHL_PERU_PRE1884 }] },
+    { opis: 'Вицекраљевство Рио де ла Плата — шпанска колонија (1776–1810)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1776-08-01 00:00', v1: '1810-05-24 23:59', isos: ['BOL', 'PRY', 'URY'], admin1List: [{ adm0: 'ARG', names: ARG_NORTH_PRE1884 }] },
+    { opis: 'Шпански Горњи Перу — Боливија до независности (1810–1825)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1810-05-25 00:00', v1: '1825-08-05 23:59', isos: ['BOL'], admin1List: [{ adm0: 'CHL', names: CHL_BOLIVIA_PRE1884 }, { adm0: 'PRY', names: PRY_CHACO }] },
+    // Colonial Guianas (Dutch/British Guyana & Suriname):
+    { opis: 'Холандска Гвајана — Есекибо, Демерара и Бербис (1616–1814)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1616-01-01 00:00', v1: '1814-08-12 23:59', isos: ['GUY'] },
+    { opis: 'Британска Гвајана (1814–1966)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1814-08-13 00:00', v1: '1966-05-25 23:59', isos: ['GUY'] },
+    { opis: 'Холандски Суринам (1667–1975)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1667-07-31 00:00', v1: '1975-11-24 23:59', isos: ['SUR'] },
     { opis: 'Португалски Бразил — атлантско приморје (1532–1600)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1532-01-01 00:00', v1: '1599-12-31 23:59', isos: ['BRA'], clip: POLY_BRAZIL_16C_CLIP },
     { opis: 'Португалски Бразил — ширење у унутрашњост и дуж Амазона (1600–1750)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1600-01-01 00:00', v1: '1750-01-12 23:59', isos: ['BRA'], clip: POLY_BRAZIL_17C_CLIP },
     { opis: 'Португалски Бразил — након Мадридског уговора 1750. (1750–1822)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1750-01-13 00:00', v1: '1822-09-06 23:59', isos: ['BRA'], subtractBox: POLY_BRAZIL_PRE1903_SUBTRACT },
-    { opis: 'Нова Француска — француске колоније у Северној Америци (1608–1763)', razred: 'област', vrsta: 'Француска', podvrsta: 'самостална', v0: '1608-07-03 00:00', v1: '1763-02-09 23:59', isos: ['CAN'], clip: POLY_NEW_FRANCE_CLIP },
-    { opis: 'Британска Северна Америка — Тринаест колонија (1607–1776)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1607-05-14 00:00', v1: '1776-07-03 23:59', isos: ['USA'], clip: POLY_13_COLONIES_CLIP },
-    { opis: 'Британска Северна Америка — Канада (1763–1867)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1763-02-10 00:00', v1: '1867-06-30 23:59', isos: ['CAN'], clip: POLY_BNA_1763_CLIP },
+    { opis: 'Нова Француска — француске колоније у Северној Америци (1608–1763)', razred: 'област', vrsta: 'Француска', podvrsta: 'самостална', v0: '1608-07-03 00:00', v1: '1763-02-09 23:59', isos: [], admin1: { adm0: 'CAN', names: CAN_EAST_COLONIAL } },
+    { opis: 'Британска Северна Америка — Тринаест колонија (1607–1776)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1607-05-14 00:00', v1: '1776-07-03 23:59', isos: [], admin1: { adm0: 'USA', names: USA_13_COLONIES } },
+    { opis: 'Шпанска Флорида — колонија Шпаније (1565–1763)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1565-09-08 00:00', v1: '1763-02-09 23:59', isos: [], admin1: { adm0: 'USA', names: ['Florida'] } },
+    { opis: 'Британска Флорида (1763–1783)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1763-02-10 00:00', v1: '1783-09-02 23:59', isos: [], admin1: { adm0: 'USA', names: ['Florida'] } },
+    { opis: 'Шпанска Флорида (1783–1819)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1783-09-03 00:00', v1: '1819-02-21 23:59', isos: [], admin1: { adm0: 'USA', names: ['Florida'] } },
+    { opis: 'Британска Северна Америка — Канада (1763–1867)', razred: 'област', vrsta: 'Остало', podvrsta: 'самостална', v0: '1763-02-10 00:00', v1: '1867-06-30 23:59', isos: [], admin1: { adm0: 'CAN', names: CAN_BNA_1763 } },
 
-    { opis: 'Сједињене Америчке Државе — САД (првобитне границе до Мисисипија, 1776–1803)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1776-07-04 00:00', v1: '1803-04-29 23:59', isos: ['USA'], clip: POLY_USA_1776_CLIP },
-    { opis: 'Сједињене Америчке Државе — САД (након куповине Луизијане 1803., 1803–1848)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1803-04-30 00:00', v1: '1848-02-01 23:59', isos: ['USA'], clip: POLY_USA_1803_CLIP },
-    { opis: 'Сједињене Америчке Државе — САД (од Атлантика до Пацифика, без Аљаске, 1848–1867)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1848-02-02 00:00', v1: '1867-03-29 23:59', isos: ['USA'], clip: POLY_USA_1848_CLIP },
-    { opis: 'Сједињене Америчке Државе — САД (са Аљаском купљеном од Русије 1867., 1867–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1867-03-30 00:00', v1: '2026-12-31 23:59', isos: ['USA'] },
+    { opis: 'Сједињене Америчке Државе — САД (Тринаест држава, Рат за независност, 1776–1783)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1776-07-04 00:00', v1: '1783-09-02 23:59', isos: [], admin1: { adm0: 'USA', names: USA_13_COLONIES } },
+    { opis: 'Сједињене Америчке Државе — САД (Париски мир 1783., границе до реке Мисисипи, 1783–1803)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1783-09-03 00:00', v1: '1803-04-29 23:59', isos: [], admin1: { adm0: 'USA', names: USA_1776_EAST_MISS } },
+    { opis: 'Сједињене Америчке Државе — САД (након куповине Луизијане 1803., 1803–1819)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1803-04-30 00:00', v1: '1819-02-21 23:59', isos: [], admin1: { adm0: 'USA', names: USA_1803_LOUISIANA } },
+    { opis: 'Сједињене Америчке Државе — САД (Адамс–Онисов уговор: припајање Флориде 1819., 1819–1845)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1819-02-22 00:00', v1: '1845-12-28 23:59', isos: [], admin1: { adm0: 'USA', names: USA_1819_FLORIDA } },
+    { opis: 'Република Тексас — независна од Мексика до припајања САД-у (1836–1845)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1836-03-02 00:00', v1: '1845-12-28 23:59', isos: [], admin1: { adm0: 'USA', names: ['Texas'] } },
+    { opis: 'Сједињене Америчке Државе — САД (припајање Тексаса 1845., 1845–1846)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1845-12-29 00:00', v1: '1846-06-14 23:59', isos: [], admin1: { adm0: 'USA', names: USA_1845_TEXAS } },
+    { opis: 'Сједињене Америчке Државе — САД (Орегонски уговор 1846., 1846–1848)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1846-06-15 00:00', v1: '1848-02-01 23:59', isos: [], admin1: { adm0: 'USA', names: USA_1846_OREGON } },
+    { opis: 'Сједињене Америчке Државе — САД (Мир у Гвадалупе Идалгу 1848.: Калифорнија и Југозапад, без Аљаске, 1848–1867)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1848-02-02 00:00', v1: '1867-03-29 23:59', isos: [], admin1: { adm0: 'USA', names: USA_1848_LOWER48 } },
+    { opis: 'Сједињене Америчке Државе — САД (са Аљаском купљеном од Русије 1867., 1867–1898)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1867-03-30 00:00', v1: '1898-07-06 23:59', isos: [], admin1: { adm0: 'USA', names: USA_1867_WITH_ALASKA } },
+    { opis: 'Краљевина / Република Хаваји (1795–1898)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1795-01-01 00:00', v1: '1898-07-06 23:59', isos: [], admin1: { adm0: 'USA', names: ['Hawaii'] } },
+    { opis: 'Сједињене Америчке Државе — САД (са Хавајима од 1898., 1898–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1898-07-07 00:00', v1: '2026-12-31 23:59', isos: ['USA'] },
 
     { opis: 'Канада — Доминион / Канада (од 1. јула 1867.)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1867-07-01 00:00', v1: '2026-12-31 23:59', isos: ['CAN'] },
-    { opis: 'Мексико — са Калифорнијом и Тексасом до 1848. (1821–1848)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1821-09-27 00:00', v1: '1848-02-01 23:59', isos: ['MEX', 'USA'], clip: POLY_MEXICO_1821_CLIP, subtractBox: POLY_USA_1803_CLIP },
+    { opis: 'Мексико — са Тексасом, Калифорнијом и Југозападом (1821–1836)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1821-09-27 00:00', v1: '1836-03-01 23:59', isos: ['MEX'], admin1: { adm0: 'USA', names: USA_MEXICAN_CESSION } },
+    { opis: 'Мексико — са Калифорнијом и Југозападом, без Тексаса (1836–1848)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1836-03-02 00:00', v1: '1848-02-01 23:59', isos: ['MEX'], admin1: { adm0: 'USA', names: USA_MEXICAN_CESSION_NO_TX } },
     { opis: 'Мексико (1848–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1848-02-02 00:00', v1: '2026-12-31 23:59', isos: ['MEX'] },
-    { opis: 'Бразил — Царство / Република Бразил пре припајања Акре 1903. (1822–1903)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1822-09-07 00:00', v1: '1903-11-16 23:59', isos: ['BRA'], subtractBox: POLY_BRAZIL_PRE1903_SUBTRACT },
+    { opis: 'Бразил — Царство Бразил са Сисплатином / Уругвајем (1822–1828)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1822-09-07 00:00', v1: '1828-08-26 23:59', isos: ['BRA', 'URY'], subtractBox: POLY_BRAZIL_PRE1903_SUBTRACT },
+    { opis: 'Бразил — Царство / Република Бразил пре припајања Акре 1903. (1828–1903)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1828-08-27 00:00', v1: '1903-11-16 23:59', isos: ['BRA'], subtractBox: POLY_BRAZIL_PRE1903_SUBTRACT },
     { opis: 'Бразил — након Уговора из Петрополиса 1903. (са Акре, 1903–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1903-11-17 00:00', v1: '2026-12-31 23:59', isos: ['BRA'] },
-    { opis: 'Аргентина (независна од 1816.)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1821-07-28 00:00', v1: '2026-12-31 23:59', isos: ['ARG'] },
+    { opis: 'Уједињене провинције Рио де ла Плате — Аргентина и Уругвај, без Патагоније (1810–1822)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1810-05-25 00:00', v1: '1822-09-06 23:59', isos: ['URY'], admin1List: [{ adm0: 'ARG', names: ARG_NORTH_PRE1884 }] },
+    { opis: 'Аргентинска конфедерација / Република Аргентина — пре освајања Патагоније (1822–1884)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1822-09-07 00:00', v1: '1884-04-03 23:59', isos: [], admin1List: [{ adm0: 'ARG', names: ARG_NORTH_PRE1884 }] },
+    { opis: 'Аргентина — са Патагонијом и Огњеном земљом (1884–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1884-04-04 00:00', v1: '2026-12-31 23:59', isos: ['ARG'] },
     { opis: 'Уругвај (независан од 1828.)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1828-08-27 00:00', v1: '2026-12-31 23:59', isos: ['URY'] },
-    { opis: 'Парагвај (1821–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1821-07-28 00:00', v1: '2026-12-31 23:59', isos: ['PRY'] },
-    { opis: 'Чиле (независан од 1818.)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1821-07-28 00:00', v1: '2026-12-31 23:59', isos: ['CHL'] },
-    { opis: 'Перу (независан од 1821.)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1821-07-28 00:00', v1: '2026-12-31 23:59', isos: ['PER'] },
+    { opis: 'Парагвај — пре Рата за Чако (1811–1935)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1811-05-14 00:00', v1: '1935-06-11 23:59', isos: [], admin1List: [{ adm0: 'PRY', names: PRY_EAST_PRE1935 }] },
+    { opis: 'Парагвај — након Рата за Чако (1935–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1935-06-12 00:00', v1: '2026-12-31 23:59', isos: ['PRY'] },
+    { opis: 'Чиле — пре Пацифичког рата и освајања Патагоније (1818–1884)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1818-02-12 00:00', v1: '1884-04-03 23:59', isos: [], admin1List: [{ adm0: 'CHL', names: CHL_CENTRAL_PRE1884 }] },
+    { opis: 'Чиле — након Пацифичког рата 1884. (Антофагаста, Тарапака и Патагонија, 1884–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1884-04-04 00:00', v1: '2026-12-31 23:59', isos: ['CHL'] },
+    { opis: 'Перу — са Тарапаком и Ариком пре Пацифичког рата (1821–1884)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1821-07-28 00:00', v1: '1884-04-03 23:59', isos: ['PER'], admin1List: [{ adm0: 'CHL', names: CHL_PERU_PRE1884 }] },
+    { opis: 'Перу (1884–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1884-04-04 00:00', v1: '2026-12-31 23:59', isos: ['PER'] },
+    { opis: 'Велика Колумбија — Колумбија, Венецуела, Еквадор и Панама (Симон Боливар, 1819–1830)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1819-12-17 00:00', v1: '1830-05-12 23:59', isos: ['COL', 'VEN', 'ECU', 'PAN'] },
+    { opis: 'Колумбија — са Панамом до 1903. (Нова Гранада / Република Колумбија, 1830–1903)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1830-05-13 00:00', v1: '1903-11-02 23:59', isos: ['COL', 'PAN'] },
+    { opis: 'Колумбија (1903–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1903-11-03 00:00', v1: '2026-12-31 23:59', isos: ['COL'] },
     { opis: 'Еквадор (1830–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1830-05-13 00:00', v1: '2026-12-31 23:59', isos: ['ECU'] },
-    { opis: 'Колумбија (1821–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1821-07-28 00:00', v1: '2026-12-31 23:59', isos: ['COL'] },
-    { opis: 'Венецуела (1821–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1821-07-28 00:00', v1: '2026-12-31 23:59', isos: ['VEN'] },
-    { opis: 'Боливија — са Акре до Уговора из Петрополиса 1903. (1825–1903)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1825-08-06 00:00', v1: '1903-11-16 23:59', isos: ['BOL', 'BRA'], clip: stitch([[-75.0, -23.0], [-57.0, -23.0], [-57.0, -9.8], [-65.2, -9.8], [-66.8, -8.6], [-69.0, -7.8], [-71.5, -7.6], [-74.0, -7.5], [-75.0, -23.0]]) },
-    { opis: 'Боливија (1903–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1903-11-17 00:00', v1: '2026-12-31 23:59', isos: ['BOL'] },
+    { opis: 'Венецуела (1830–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1830-05-13 00:00', v1: '2026-12-31 23:59', isos: ['VEN'] },
+    { opis: 'Боливија — са излазом на Тихи океан (Антофагаста), Акре и северним Чаком (1825–1884)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1825-08-06 00:00', v1: '1884-04-03 23:59', isos: ['BOL', 'BRA'], admin1List: [{ adm0: 'CHL', names: CHL_BOLIVIA_PRE1884 }, { adm0: 'PRY', names: PRY_CHACO }], clip: stitch([[-75.0, -26.5], [-57.0, -26.5], [-57.0, -9.8], [-65.2, -9.8], [-66.8, -8.6], [-69.0, -7.8], [-71.5, -7.6], [-74.0, -7.5], [-75.0, -26.5]]) },
+    { opis: 'Боливија — без излаза на море, са Акре и северним Чаком (1884–1903)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1884-04-04 00:00', v1: '1903-11-16 23:59', isos: ['BOL', 'BRA'], admin1List: [{ adm0: 'PRY', names: PRY_CHACO }], clip: POLY_BOLIVIA_ACRE_CLIP },
+    { opis: 'Боливија — са северним Чаком до Рата за Чако (1903–1935)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1903-11-17 00:00', v1: '1935-06-11 23:59', isos: ['BOL'], admin1List: [{ adm0: 'PRY', names: PRY_CHACO }] },
+    { opis: 'Боливија (1935–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1935-06-12 00:00', v1: '2026-12-31 23:59', isos: ['BOL'] },
     // Guianas, Central America & Caribbean (100% modern coverage!):
     { opis: 'Гвајана (независна од 1966.)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1966-05-26 00:00', v1: '2026-12-31 23:59', isos: ['GUY'] },
     { opis: 'Суринам (независан од 1975.)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1975-11-25 00:00', v1: '2026-12-31 23:59', isos: ['SUR'] },
@@ -437,7 +543,13 @@ async function main() {
 
         const features = [];
         for (const def of WORLD_DEFS) {
-            const rawGeom = def.admin1 ? getAdmin1Geom(def.admin1.adm0, def.admin1.names) : getIsoGeom(def.isos);
+            const polys = [];
+            if (def.isos && def.isos.length) polys.push(...getIsoGeom(def.isos).coordinates);
+            if (def.admin1) polys.push(...getAdmin1Geom(def.admin1.adm0, def.admin1.names).coordinates);
+            if (def.admin1List) {
+                for (const item of def.admin1List) polys.push(...getAdmin1Geom(item.adm0, item.names).coordinates);
+            }
+            const rawGeom = { type: 'MultiPolygon', coordinates: polys };
             if (!rawGeom.coordinates.length) {
                 console.warn(`⚠ Empty geometry for ${def.opis}`);
                 continue;
