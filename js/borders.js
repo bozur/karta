@@ -282,63 +282,49 @@
             });
         }
 
-        function countSovereignsForVrsta(vrstaKey) {
-            let count = 0;
-            if (global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
+        function layersBboxIntersect(layerA, layerB) {
+            try {
+                if (typeof layerA.getBounds !== 'function' || typeof layerB.getBounds !== 'function') return false;
+                const bA = layerA.getBounds();
+                const bB = layerB.getBounds();
+                if (!bA || !bB || !bA.isValid() || !bB.isValid()) return false;
+                return bA.pad(0.02).intersects(bB);
+            } catch (e) {
+                return false;
+            }
+        }
+
+        function applyRealmHoverStyle(isHover) {
+            const rank = getBorderStatusRank(feature, t);
+            const hoveredVrsta = String((feature.properties && feature.properties.v !== undefined && feature.properties.v !== null) ? feature.properties.v : '');
+            const isOtherGroup = isOstaloVrsta(feature, t);
+            const styleFn = isHover ? getBorderHoverStyle : getBorderFeatureStyle;
+
+            if (typeof layer.setStyle === 'function') {
+                layer.setStyle(styleFn(feature, t));
+            }
+
+            if (rank === 0 && !isOtherGroup && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
+                // Highlight all vassals (rank === 1) of this sovereign realm that share its vrsta and border it
                 global.addedGeoJSON.eachLayer(function (l) {
+                    if (l === layer) return;
                     const lf = l && l.feature;
                     if (!lf || !lf.properties) return;
                     const lVrsta = String(lf.properties.v !== undefined && lf.properties.v !== null ? lf.properties.v : '');
-                    if (lVrsta === vrstaKey && getBorderStatusRank(lf, t) === 0) {
-                        count++;
+                    const lRank = getBorderStatusRank(lf, t);
+                    if (lVrsta === hoveredVrsta && lRank === 1 && layersBboxIntersect(layer, l) && typeof l.setStyle === 'function') {
+                        l.setStyle(styleFn(lf, t));
                     }
                 });
             }
-            return count;
         }
 
         layer.on('mouseover', function () {
-            const rank = getBorderStatusRank(feature, t);
-            const hoveredVrsta = String((feature.properties && feature.properties.v !== undefined && feature.properties.v !== null) ? feature.properties.v : '');
-            const isOtherGroup = isOstaloVrsta(feature, t);
-            const multiSovereign = !isOtherGroup && countSovereignsForVrsta(hoveredVrsta) > 1;
-
-            if (rank === 0 && !isOtherGroup && !multiSovereign && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
-                // Single sovereign realm + its vassals: hovering sovereign highlights the whole realm
-                global.addedGeoJSON.eachLayer(function (l) {
-                    const lf = l && l.feature;
-                    if (!lf || !lf.properties) return;
-                    const lVrsta = String(lf.properties.v !== undefined && lf.properties.v !== null ? lf.properties.v : '');
-                    const lRank = getBorderStatusRank(lf, t);
-                    if (lVrsta === hoveredVrsta && lRank <= 1 && typeof l.setStyle === 'function') {
-                        l.setStyle(getBorderHoverStyle(lf, t));
-                    }
-                });
-            } else if (typeof layer.setStyle === 'function') {
-                // Hovering an independent peer state (when multiple sovereign states share vrsta), vassal, subdivision, or "Остало" state highlights only that entity
-                layer.setStyle(getBorderHoverStyle(feature, t));
-            }
+            applyRealmHoverStyle(true);
         });
 
         layer.on('mouseout', function () {
-            const rank = getBorderStatusRank(feature, t);
-            const hoveredVrsta = String((feature.properties && feature.properties.v !== undefined && feature.properties.v !== null) ? feature.properties.v : '');
-            const isOtherGroup = isOstaloVrsta(feature, t);
-            const multiSovereign = !isOtherGroup && countSovereignsForVrsta(hoveredVrsta) > 1;
-
-            if (rank === 0 && !isOtherGroup && !multiSovereign && global.addedGeoJSON && typeof global.addedGeoJSON.eachLayer === 'function') {
-                global.addedGeoJSON.eachLayer(function (l) {
-                    const lf = l && l.feature;
-                    if (!lf || !lf.properties) return;
-                    const lVrsta = String(lf.properties.v !== undefined && lf.properties.v !== null ? lf.properties.v : '');
-                    const lRank = getBorderStatusRank(lf, t);
-                    if (lVrsta === hoveredVrsta && lRank <= 1 && typeof l.setStyle === 'function') {
-                        l.setStyle(getBorderFeatureStyle(lf, t));
-                    }
-                });
-            } else if (typeof layer.setStyle === 'function') {
-                layer.setStyle(getBorderFeatureStyle(feature, t));
-            }
+            applyRealmHoverStyle(false);
         });
 
         return true;
