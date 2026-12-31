@@ -1904,7 +1904,7 @@ async function sendPushToUser(pool, userId, payload) {
                 }
             };
             try {
-                await webpush.sendNotification(pushSub, jsonPayload, { TTL: 86400 });
+                await webpush.sendNotification(pushSub, jsonPayload, { TTL: 86400, urgency: 'high' });
                 delivered++;
                 deliveredDevices.push(devInfo.label);
                 pool.request()
