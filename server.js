@@ -1830,18 +1830,55 @@ async function getUserPushSubscriptionCount(pool, userId) {
     }
 }
 
+function describePushDevice(userAgent, endpoint) {
+    const ua = String(userAgent || '');
+    let os = 'Уређај';
+    if (/iPad/i.test(ua)) os = 'iPad';
+    else if (/iPhone/i.test(ua)) os = 'iPhone';
+    else if (/Android/i.test(ua)) os = 'Android';
+    else if (/Windows/i.test(ua)) os = 'Windows';
+    else if (/Mac OS X|Macintosh/i.test(ua)) os = 'macOS';
+    else if (/Linux/i.test(ua)) os = 'Linux';
+
+    let browser = 'Прегледач';
+    if (/EdgA?\/|Edge\//i.test(ua)) browser = 'Edge';
+    else if (/OPR\/|Opera/i.test(ua)) browser = 'Opera';
+    else if (/SamsungBrowser/i.test(ua)) browser = 'Samsung';
+    else if (/Firefox\/|FxiOS/i.test(ua)) browser = 'Firefox';
+    else if (/Chrome\/|CriOS/i.test(ua)) browser = 'Chrome';
+    else if (/Safari\//i.test(ua)) browser = 'Safari';
+
+    let service = '—';
+    try {
+        const host = new URL(String(endpoint || '')).hostname.toLowerCase();
+        if (host.includes('googleapis.com') || host.includes('fcm')) service = 'Google FCM';
+        else if (host.includes('apple.com')) service = 'Apple Push';
+        else if (host.includes('mozilla.com')) service = 'Mozilla Push';
+        else if (host.includes('windows.com')) service = 'Windows WNS';
+        else service = host || '—';
+    } catch (e) {}
+
+    return {
+        os,
+        browser,
+        service,
+        isMobile: os === 'Android' || os === 'iPhone' || os === 'iPad',
+        label: `${os} · ${browser}`
+    };
+}
+
 async function sendPushToUser(pool, userId, payload) {
     if (!isWebPushConfigured || !userId) {
-        return { attempted: 0, delivered: 0 };
+        return { attempted: 0, delivered: 0, deliveredDevices: [], failedDevices: [] };
     }
     try {
         const subsRes = await pool.request()
             .input('userId', sql.Int, userId)
-            .query('SELECT id, endpoint, p256dh, auth FROM push_subscriptions WHERE user_id = @userId');
+            .query('SELECT id, endpoint, p256dh, auth, user_agent FROM push_subscriptions WHERE user_id = @userId');
 
         const subs = subsRes.recordset || [];
         if (subs.length === 0) {
-            return { attempted: 0, delivered: 0 };
+            return { attempted: 0, delivered: 0, deliveredDevices: [], failedDevices: [] };
         }
 
         const jsonPayload = JSON.stringify({
@@ -1855,7 +1892,10 @@ async function sendPushToUser(pool, userId, payload) {
         });
 
         let delivered = 0;
+        const deliveredDevices = [];
+        const failedDevices = [];
         for (const sub of subs) {
+            const devInfo = describePushDevice(sub.user_agent, sub.endpoint);
             const pushSub = {
                 endpoint: sub.endpoint,
                 keys: {
@@ -1866,12 +1906,14 @@ async function sendPushToUser(pool, userId, payload) {
             try {
                 await webpush.sendNotification(pushSub, jsonPayload, { TTL: 86400 });
                 delivered++;
+                deliveredDevices.push(devInfo.label);
                 pool.request()
                     .input('subId', sql.Int, sub.id)
                     .query('UPDATE push_subscriptions SET last_used_at = NOW() WHERE id = @subId')
                     .catch(() => {});
             } catch (pushErr) {
                 const statusCode = pushErr.statusCode;
+                failedDevices.push({ label: devInfo.label, statusCode: statusCode || null });
                 if (statusCode === 404 || statusCode === 410) {
                     // Subscription expired or revoked -> clean up
                     await pool.request()
@@ -1883,10 +1925,10 @@ async function sendPushToUser(pool, userId, payload) {
                 }
             }
         }
-        return { attempted: subs.length, delivered };
+        return { attempted: subs.length, delivered, deliveredDevices, failedDevices };
     } catch (err) {
         console.error('Error in sendPushToUser:', err);
-        return { attempted: 0, delivered: 0 };
+        return { attempted: 0, delivered: 0, deliveredDevices: [], failedDevices: [] };
     }
 }
 
@@ -1902,18 +1944,54 @@ app.get('/api/push/status', async (req, res) => {
     try {
         const pool = await poolPromise;
         const userId = req.session.user.id;
-        const count = await getUserPushSubscriptionCount(pool, userId);
+        const subsRes = await pool.request()
+            .input('id', sql.Int, userId)
+            .query(`
+                SELECT id, endpoint, user_agent, created_at, last_used_at
+                FROM push_subscriptions
+                WHERE user_id = @id
+                ORDER BY COALESCE(last_used_at, created_at) DESC
+            `);
+        const devices = (subsRes.recordset || []).map(row => ({
+            id: row.id,
+            ...describePushDevice(row.user_agent, row.endpoint),
+            created_at: row.created_at,
+            last_used_at: row.last_used_at,
+            endpoint_tail: String(row.endpoint || '').slice(-16)
+        }));
         const channelRes = await pool.request()
             .input('id', sql.Int, userId)
             .query("SELECT COALESCE(kanal_obavjestenja, 'email') AS kanal_obavjestenja FROM korisnik WHERE id = @id");
+        res.set('Cache-Control', 'no-store');
         res.json({
             enabled: isWebPushConfigured,
-            subscriptionCount: count,
+            subscriptionCount: devices.length,
+            devices,
             kanal_obavjestenja: normalizeNotificationChannel(channelRes.recordset[0]?.kanal_obavjestenja)
         });
     } catch (err) {
         console.error('Error fetching push status:', err);
         res.status(500).json({ error: 'Грешка при провјери статуса „пуш“ обавјештења' });
+    }
+});
+
+app.delete('/api/push/subscriptions/:subId', async (req, res) => {
+    const subId = parseInt(req.params.subId, 10);
+    if (!Number.isInteger(subId) || subId <= 0) {
+        return res.status(400).json({ error: 'Неисправан ID уређаја' });
+    }
+    try {
+        const pool = await poolPromise;
+        const userId = req.session.user.id;
+        await pool.request()
+            .input('subId', sql.Int, subId)
+            .input('userId', sql.Int, userId)
+            .query('DELETE FROM push_subscriptions WHERE id = @subId AND user_id = @userId');
+        const count = await getUserPushSubscriptionCount(pool, userId);
+        res.json({ success: true, subscriptionCount: count });
+    } catch (err) {
+        console.error('Error deleting push subscription by id:', err);
+        res.status(500).json({ error: 'Грешка при уклањању уређаја' });
     }
 });
 
@@ -2011,7 +2089,11 @@ app.post('/api/push/test', async (req, res) => {
         if (result.delivered === 0) {
             return res.status(400).json({ error: 'Нема активног уређаја за пријем „пуш“ обавјештења.' });
         }
-        res.json({ success: true, delivered: result.delivered });
+        res.json({
+            success: true,
+            delivered: result.delivered,
+            deliveredDevices: result.deliveredDevices || []
+        });
     } catch (err) {
         console.error('Error sending test push:', err);
         res.status(500).json({ error: 'Грешка при слању пробног „пуш“ обавјештења' });
@@ -9815,10 +9897,18 @@ app.post('/api/urednik/posebni-nalazi/:id/test', async (req, res) => {
                 });
                 pushAttempted = pRes && pRes.attempted ? pRes.attempted : 0;
                 pushSent = pRes && pRes.delivered ? pRes.delivered : 0;
+                const devList = (pRes && Array.isArray(pRes.deliveredDevices) && pRes.deliveredDevices.length > 0)
+                    ? ` (${pRes.deliveredDevices.join(', ')})`
+                    : '';
                 if (pushAttempted === 0) {
                     pushNote = ' (овај уређај није пријављен у Корисник → „пуш“)';
                 } else if (pushSent === 0) {
-                    pushNote = ` (покушано: ${pushAttempted}, није испоручено — провјерите дозволу у прегледачу)`;
+                    const failInfo = (pRes && Array.isArray(pRes.failedDevices) && pRes.failedDevices.length > 0)
+                        ? ` [${pRes.failedDevices.map(f => `${f.label}${f.statusCode ? ' HTTP ' + f.statusCode : ''}`).join(', ')}]`
+                        : '';
+                    pushNote = ` (покушано: ${pushAttempted}, није испоручено${failInfo} — провјерите дозволу у прегледачу)`;
+                } else {
+                    pushNote = devList;
                 }
             } catch (e) {
                 pushNote = ` (грешка: ${e.message})`;

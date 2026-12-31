@@ -901,6 +901,76 @@ function loadUserContributedThemes() {
 }
 
 // --- Web Push & Notification Channel Controls ---
+function escapePushHtml(value) {
+    return String(value || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+}
+
+function formatPushDate(isoStr) {
+    if (!isoStr) return '—';
+    const d = new Date(isoStr);
+    if (isNaN(d.getTime())) return '—';
+    const dd = String(d.getDate()).padStart(2, '0');
+    const mm = String(d.getMonth() + 1).padStart(2, '0');
+    const hh = String(d.getHours()).padStart(2, '0');
+    const min = String(d.getMinutes()).padStart(2, '0');
+    return `${dd}.${mm}.${d.getFullYear()}. ${hh}:${min}`;
+}
+
+function renderPushDevicesList(devices, currentEndpointTail) {
+    const $list = $('#push_devices_list');
+    if (!$list.length) return;
+    if (!Array.isArray(devices) || devices.length === 0) {
+        $list.hide().empty();
+        return;
+    }
+
+    let html = '<div style="font-size:0.74rem;font-weight:600;color:#555;margin-bottom:4px;">Пријављени уређаји на налогу:</div>';
+    devices.forEach(function (dev) {
+        const isCurrent = Boolean(currentEndpointTail && dev.endpoint_tail && dev.endpoint_tail === currentEndpointTail);
+        const iconClass = dev.isMobile ? 'bi-phone' : 'bi-laptop';
+        const currentPill = isCurrent
+            ? ' <div style="display:inline-block;padding:0 5px;border-radius:999px;font-size:0.64rem;font-weight:700;background:#d4edda;color:#155724;border:1px solid #b8dfca;white-space:nowrap;">овај уређај</div>'
+            : '';
+        html += `<div style="display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 6px;background:#fff;border:1px solid ${isCurrent ? '#b8dfca' : '#dee2e6'};border-radius:4px;margin-bottom:3px;font-size:0.74rem;color:#222;">` +
+            `<div style="min-width:0;flex:1;">` +
+                `<div style="display:flex;align-items:center;flex-wrap:wrap;gap:4px;">` +
+                    `<i class="bi ${iconClass}" style="color:#555;"></i>` +
+                    `<strong>${escapePushHtml(dev.label || 'Уређај')}</strong>` +
+                    currentPill +
+                `</div>` +
+                `<div style="font-size:0.68rem;color:#666;">${escapePushHtml(dev.service || '—')} · ${formatPushDate(dev.last_used_at || dev.created_at)}</div>` +
+            `</div>` +
+            `<button type="button" class="btn btn-sm btn-outline-danger py-0 px-1 btn-remove-push-device" data-sub-id="${Number(dev.id)}" data-is-current="${isCurrent ? '1' : '0'}" title="Уклони уређај" style="font-size:0.72rem;line-height:1.2;">&times;</button>` +
+        `</div>`;
+    });
+
+    $list.html(html).show();
+    $list.find('.btn-remove-push-device').off('click').on('click', async function () {
+        const subId = Number($(this).data('sub-id'));
+        const isCurrent = String($(this).data('is-current')) === '1';
+        if (!confirm('Уклонити овај уређај са листе за „пуш“ обавјештења?')) return;
+        const $btn = $(this);
+        $btn.prop('disabled', true);
+        try {
+            if (isCurrent && window.kartaPwa && typeof window.kartaPwa.unsubscribePush === 'function') {
+                await window.kartaPwa.unsubscribePush();
+            } else {
+                const r = await fetch(`/api/push/subscriptions/${subId}`, { method: 'DELETE', credentials: 'same-origin' });
+                if (!r.ok) throw new Error('Грешка при уклањању уређаја.');
+            }
+            showPushFeedback('Уређај је уклоњен.', false);
+            await refreshPushUiState();
+        } catch (err) {
+            showPushFeedback(err.message || 'Грешка при уклањању уређаја.', true);
+            $btn.prop('disabled', false);
+        }
+    });
+}
+
 function showPushFeedback(message, isError) {
     const $fb = $('#push_action_feedback');
     $fb.css('color', isError ? '#c0392b' : '#2e7d32').text(message).show();
@@ -943,17 +1013,39 @@ async function refreshPushUiState(knownDeviceCount) {
     }
 
     try {
-        const config = await window.kartaPwa.fetchPushConfig();
+        const [config, statusResp] = await Promise.all([
+            window.kartaPwa.fetchPushConfig(),
+            fetch('/api/push/status', { cache: 'no-store', credentials: 'same-origin' })
+                .then(r => r.ok ? r.json() : null)
+                .catch(() => null)
+        ]);
+        const serverDevices = (statusResp && Array.isArray(statusResp.devices)) ? statusResp.devices : null;
+        if (serverDevices) {
+            $badge.text(serverDevices.length > 0 ? `Активних уређаја: ${serverDevices.length}` : '');
+        }
+
         if (!config.enabled) {
             $status.text('„Пуш“ обавјештења тренутно нису активна на серверу.');
             $toggleBtn.hide();
             $testBtn.hide();
+            if (serverDevices) renderPushDevicesList(serverDevices, '');
             return;
         }
 
         const sub = await window.kartaPwa.getCurrentPushSubscription();
+        const currentTail = sub && sub.endpoint ? String(sub.endpoint).slice(-16) : '';
+        const matchedOnServer = Boolean(currentTail && serverDevices && serverDevices.some(d => d.endpoint_tail === currentTail));
+
+        if (serverDevices) {
+            renderPushDevicesList(serverDevices, currentTail);
+        }
+
         if (sub) {
-            $status.html('<span style="color: #2e7d32;"><i class="bi bi-check-circle-fill mr-1"></i>„Пуш“ обавјештења су укључена на овом уређају.</span>');
+            if (serverDevices && !matchedOnServer) {
+                $status.html('<span style="color: #856404;"><i class="bi bi-exclamation-triangle-fill mr-1"></i>Овај прегледач има локалну дозволу, али није уписан на серверу — кликните „Искључи“ па поново „Укључи“.</span>');
+            } else {
+                $status.html('<span style="color: #2e7d32;"><i class="bi bi-check-circle-fill mr-1"></i>„Пуш“ обавјештења су укључена на овом уређају.</span>');
+            }
             $toggleBtn
                 .data('subscribed', true)
                 .removeClass('btn-outline-warning')
@@ -1054,8 +1146,12 @@ function initPushNotificationControls() {
         const $btn = $(this);
         $btn.prop('disabled', true);
         try {
-            await window.kartaPwa.sendTestPush();
-            showPushFeedback('Пробно „пуш“ обавјештење је послато!', false);
+            const res = await window.kartaPwa.sendTestPush();
+            const devs = (res && Array.isArray(res.deliveredDevices) && res.deliveredDevices.length > 0)
+                ? ` (${res.deliveredDevices.join(', ')})`
+                : '';
+            showPushFeedback(`Пробно „пуш“ обавјештење је послато${devs}!`, false);
+            await refreshPushUiState();
         } catch (err) {
             showPushFeedback(err.message || 'Слање пробног обавјештења није успјело.', true);
         } finally {
