@@ -19,9 +19,28 @@ const path = require('path');
 const { pool } = require('../db');
 
 const NE50_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_50m_admin_0_countries.geojson';
+const NE10_ADM1_PATH = 'C:\\Users\\bozur\\.gemini\\antigravity\\brain\\560ab52e-1a27-412a-800d-96713509c601\\scratch\\ne_10m_admin_1.geojson';
 const OUT_PATH = path.join(__dirname, 'granice_svet_1331_2026.geojson');
 
 const NE50 = JSON.parse(fs.readFileSync(NE50_PATH, 'utf8')).features;
+const NE10_CHN = JSON.parse(fs.readFileSync(NE10_ADM1_PATH, 'utf8')).features.filter(f => f.properties && f.properties.adm0_a3 === 'CHN');
+
+function getAdmin1Geom(adm0, names) {
+    const set = new Set(names);
+    const polys = [];
+    for (const f of NE10_CHN) {
+        if (f.properties.adm0_a3 !== adm0 || !set.has(f.properties.name) || !f.geometry) continue;
+        if (f.geometry.type === 'Polygon') polys.push(f.geometry.coordinates);
+        else if (f.geometry.type === 'MultiPolygon') polys.push(...f.geometry.coordinates);
+    }
+    return { type: 'MultiPolygon', coordinates: polys };
+}
+
+const CHN_MING_CORE = [
+    'Anhui', 'Beijing', 'Chongqing', 'Fujian', 'Gansu', 'Guangdong', 'Guangxi', 'Guizhou',
+    'Hainan', 'Hebei', 'Henan', 'Hubei', 'Hunan', 'Jiangsu', 'Jiangxi', 'Ningxia',
+    'Shaanxi', 'Shandong', 'Shanghai', 'Shanxi', 'Sichuan', 'Tianjin', 'Yunnan', 'Zhejiang'
+];
 
 function getIsoGeom(isoCodes) {
     const set = new Set(isoCodes);
@@ -53,14 +72,6 @@ const SRC = 'Светски историјски атлас (1331–2026); гр�
 // ============================================================
 // NATURAL GEOGRAPHIC FRONTIER POLYGONS (ZERO RECTANGULAR BOXES!)
 // ============================================================
-// Ming China (1368–1644): Great Wall (Shanhaiguan -> Beijing -> Ordos -> Jiayuguan) + Tibetan Plateau rim + Liaodong
-const POLY_MING_CLIP = stitch([
-    [98.0, 22.0], [98.2, 24.5], [99.2, 27.0], [100.8, 29.5], [102.2, 32.0],
-    [101.8, 34.5], [100.8, 36.8], [98.5, 39.2], [99.2, 40.2], [102.5, 39.2],
-    [105.5, 38.6], [108.5, 39.4], [111.5, 40.3], [114.5, 40.8], [117.5, 41.0],
-    [120.0, 40.4], [122.5, 41.8], [125.2, 41.6], [125.5, 39.5], [124.0, 35.0],
-    [124.0, 17.0], [98.0, 17.0], [98.0, 22.0]
-]);
 // Delhi Sultanate (1331–1526): Narmada / Vindhya / Deccan southern frontier & Indus western frontier
 const POLY_DELHI_CLIP = stitch([
     [66.5, 24.5], [68.5, 23.0], [70.5, 21.8], [73.2, 21.5], [76.2, 21.9],
@@ -177,15 +188,25 @@ const WORLD_DEFS = [
     // ==================== EAST ASIA ====================
     // China (Кинеска — golden yellow):
     { opis: 'Кина — династија Јуан (монголска династија, 1331–1368)', razred: 'царевина', vrsta: 'Кинеска', podvrsta: 'самостална', v0: '1331-01-01 00:00', v1: '1368-01-22 23:59', isos: ['CHN', 'MNG'] },
-    { opis: 'Царство Минг — Кина (династија Минг, 1368–1644)', razred: 'царевина', vrsta: 'Кинеска', podvrsta: 'самостална', v0: '1368-01-23 00:00', v1: '1644-04-24 23:59', isos: ['CHN'], clip: POLY_MING_CLIP },
+    { opis: 'Царство Минг — Кина (династија Минг, 1368–1615)', razred: 'царевина', vrsta: 'Кинеска', podvrsta: 'самостална', v0: '1368-01-23 00:00', v1: '1615-12-31 23:59', isos: [], admin1: { adm0: 'CHN', names: [...CHN_MING_CORE, 'Liaoning'] } },
+    { opis: 'Царство Минг — Кина (династија Минг, 1616–1644)', razred: 'царевина', vrsta: 'Кинеска', podvrsta: 'самостална', v0: '1616-01-01 00:00', v1: '1644-04-24 23:59', isos: [], admin1: { adm0: 'CHN', names: CHN_MING_CORE } },
     { opis: 'Царство Ћинг — Кина (манџурска династија Ћинг, 1644–1912)', razred: 'царевина', vrsta: 'Кинеска', podvrsta: 'самостална', v0: '1644-04-25 00:00', v1: '1912-02-11 23:59', isos: ['CHN', 'MNG', 'TWN'] },
     { opis: 'Република Кина (Сун Јатсен / Чанг Кај Шек, 1912–1949)', razred: 'република', vrsta: 'Кинеска', podvrsta: 'самостална', v0: '1912-02-12 00:00', v1: '1949-09-30 23:59', isos: ['CHN', 'TWN'] },
     { opis: 'Народна Република Кина (проглашена 1. октобра 1949.)', razred: 'република', vrsta: 'Кинеска', podvrsta: 'самостална', v0: '1949-10-01 00:00', v1: '2026-12-31 23:59', isos: ['CHN'] },
     { opis: 'Тајван — Република Кина (1949–2026)', razred: 'република', vrsta: 'Кинеска', podvrsta: 'самостална', v0: '1949-10-01 00:00', v1: '2026-12-31 23:59', isos: ['TWN'] },
     { opis: 'Северни Јуан — Монголски канат (наследници династије Јуан, 1368–1644)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1368-01-23 00:00', v1: '1644-04-24 23:59', isos: ['MNG'] },
+    { opis: 'Тибет — династије Пагмодрупа / Цангпа / Ганден Подранг (1368–1644)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1368-01-23 00:00', v1: '1644-04-24 23:59', isos: [], admin1: { adm0: 'CHN', names: ['Xizang', 'Qinghai'] } },
+    { opis: 'Могулистан и Јаркандски канат — Синђанг (наследници Чагатаја, 1368–1633)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1368-01-23 00:00', v1: '1633-12-31 23:59', isos: [], admin1: { adm0: 'CHN', names: ['Xinjiang'] } },
+    { opis: 'Џунгарски и Јаркандски канат — Синђанг (Ојрати / Западни Монголи, 1634–1644)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1634-01-01 00:00', v1: '1644-04-24 23:59', isos: [], admin1: { adm0: 'CHN', names: ['Xinjiang'] } },
+    { opis: 'Манџурска држава — Касна Ђин / Ћинг (Нурхачи / Хонг Таиђи, 1616–1644)', razred: 'царевина', vrsta: 'Кинеска', podvrsta: 'самостална', v0: '1616-01-01 00:00', v1: '1644-04-24 23:59', isos: [], admin1: { adm0: 'CHN', names: ['Heilongjiang', 'Jilin', 'Liaoning', 'Inner Mongol'] } },
     { opis: 'Монголија (независна од 1911/1921., 1912–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1912-02-12 00:00', v1: '2026-12-31 23:59', isos: ['MNG'] },
-    // Fourth Mongol successor khanate (Chagatai Khanate in Central Asia, 1331–1370 before Timur!):
+    // Central Asia (Chagatai -> White Horde / Kazakh Khanate & Uzbek Khanates -> Russian Empire 1848/1861):
     { opis: 'Чагатајски канат — Средња Азија (део некадашњег Монголског царства, 1331–1370)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1331-01-01 00:00', v1: '1369-12-31 23:59', isos: ['KAZ', 'UZB', 'KGZ', 'TJK', 'TKM'] },
+    { opis: 'Бела хорда и Узбечки канат — Казахстан (1370–1464)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1370-01-01 00:00', v1: '1464-12-31 23:59', isos: ['KAZ'] },
+    { opis: 'Могулистан — Тјен Шан и Семиречје (1370–1501)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1370-01-01 00:00', v1: '1501-06-30 23:59', isos: ['KGZ', 'TJK'] },
+    { opis: 'Казашки канат (Млађи, Средњи и Старији жуз, 1465–1847)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1465-01-01 00:00', v1: '1847-12-31 23:59', isos: ['KAZ'] },
+    { opis: 'Руска империја — Казашка степа (1848–1861)', razred: 'област', vrsta: 'Руска', podvrsta: 'самостална', v0: '1848-01-01 00:00', v1: '1861-03-16 23:59', isos: ['KAZ'] },
+    { opis: 'Средњоазијски канати — Бухара, Хива и Коканд (1501–1861)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1501-07-01 00:00', v1: '1861-03-16 23:59', isos: ['UZB', 'TKM', 'KGZ', 'TJK'] },
 
     // Japan:
     { opis: 'Јапан — шогунат Ашикага и период Сенгоку (1331–1603)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1331-01-01 00:00', v1: '1603-03-23 23:59', isos: ['JPN'], clip: POLY_JAPAN_MEDIEVAL_CLIP },
@@ -201,11 +222,19 @@ const WORLD_DEFS = [
     { opis: 'Јужна Кореја — Република Кореја (1945–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1945-09-02 00:00', v1: '2026-12-31 23:59', isos: ['KOR'] },
 
     // ==================== SOUTH & WEST ASIA ====================
-    // Persia / Iran:
+    // Persia / Iran & South Caucasus (Georgia, Armenia, Azerbaijan):
+    { opis: 'Краљевина Грузија (1331–1490)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1331-01-01 00:00', v1: '1490-12-31 23:59', isos: ['GEO'] },
+    { opis: 'Грузијске краљевине — Картли-Кахетија и Имеретија (1491–1783)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1491-01-01 00:00', v1: '1783-07-23 23:59', isos: ['GEO'] },
+    { opis: 'Краљевина Картли-Кахетија — Грузија (руски протекторат по Георгијевском уговору 1783., 1783–1801)', razred: 'краљевина', vrsta: 'Руска', podvrsta: 'вазална', v0: '1783-07-24 00:00', v1: '1801-09-11 23:59', isos: ['GEO'] },
+    { opis: 'Руска империја — Грузија (припојена 1801., 1801–1861)', razred: 'област', vrsta: 'Руска', podvrsta: 'самостална', v0: '1801-09-12 00:00', v1: '1861-03-16 23:59', isos: ['GEO'] },
+    { opis: 'Руска империја — Азербејџан (Ђулистански мир 1813., 1813–1861)', razred: 'област', vrsta: 'Руска', podvrsta: 'самостална', v0: '1813-10-24 00:00', v1: '1861-03-16 23:59', isos: ['AZE'] },
+    { opis: 'Руска империја — Источна Јерменија (Туркменчајски мир 1828., 1828–1861)', razred: 'област', vrsta: 'Руска', podvrsta: 'самостална', v0: '1828-02-21 00:00', v1: '1861-03-16 23:59', isos: ['ARM'] },
     { opis: 'Илканат и персијске државе (1331–1370)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1331-01-01 00:00', v1: '1369-12-31 23:59', isos: ['IRN', 'AZE', 'ARM'] },
-    { opis: 'Тимуридско царство — Тамерлан и наследници (1370–1501)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1370-01-01 00:00', v1: '1501-06-30 23:59', isos: ['IRN', 'AFG', 'UZB', 'TKM'] },
+    { opis: 'Тимуридско царство — Тамерлан и наследници (1370–1501)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1370-01-01 00:00', v1: '1501-06-30 23:59', isos: ['IRN', 'AFG', 'UZB', 'TKM', 'AZE', 'ARM'] },
     { opis: 'Сафавидска Персија (династија Сафавида, 1501–1736)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1501-07-01 00:00', v1: '1736-03-07 23:59', isos: ['IRN', 'AZE', 'ARM'] },
-    { opis: 'Персија — династије Афшарида и Каџара (1736–1925)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1736-03-08 00:00', v1: '1925-12-14 23:59', isos: ['IRN'] },
+    { opis: 'Персија — династије Афшарида и Каџара (1736–1813)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1736-03-08 00:00', v1: '1813-10-23 23:59', isos: ['IRN', 'AZE', 'ARM'] },
+    { opis: 'Персија — династија Каџара (након Ђулистанског мира, 1813–1828)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1813-10-24 00:00', v1: '1828-02-20 23:59', isos: ['IRN', 'ARM'] },
+    { opis: 'Персија — династија Каџара (након Туркменчајског мира, 1828–1925)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1828-02-21 00:00', v1: '1925-12-14 23:59', isos: ['IRN'] },
     { opis: 'Иран — Пахлави / Исламска Република Иран од 1979. (1925–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1925-12-15 00:00', v1: '2026-12-31 23:59', isos: ['IRN'] },
     { opis: 'Авганистан (1747–2026)', razred: 'краљевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1747-10-01 00:00', v1: '2026-12-31 23:59', isos: ['AFG'] },
 
@@ -224,7 +253,8 @@ const WORLD_DEFS = [
     { opis: 'Царство Виџајанагара — Јужна Индија (1336–1565)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1336-01-01 00:00', v1: '1565-01-23 23:59', isos: ['IND'], clip: POLY_VIJAYANAGARA_CLIP },
     { opis: 'Могулско царство — Северна и Средња Индија (1526–1565)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1526-04-21 00:00', v1: '1565-01-23 23:59', isos: ['IND', 'PAK', 'BGD', 'AFG'], subtractBox: POLY_VIJAYANAGARA_CLIP },
     { opis: 'Могулско царство — Индија (1565–1757)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1565-01-24 00:00', v1: '1757-06-22 23:59', isos: ['IND', 'PAK', 'BGD', 'AFG'] },
-    { opis: 'Британска Индија — под управом Велике Британије (1757–1947)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1757-06-23 00:00', v1: '1947-08-14 23:59', isos: ['IND', 'PAK', 'BGD', 'MMR'] },
+    { opis: 'Британска Индија — под управом Велике Британије (1757–1824)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1757-06-23 00:00', v1: '1824-03-04 23:59', isos: ['IND', 'PAK', 'BGD'] },
+    { opis: 'Британска Индија — са Бурмом, под управом Велике Британије (1824–1947)', razred: 'царевина', vrsta: 'Остало', podvrsta: 'самостална', v0: '1824-03-05 00:00', v1: '1947-08-14 23:59', isos: ['IND', 'PAK', 'BGD', 'MMR'] },
     { opis: 'Република Индија (независна од 15. августа 1947.)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1947-08-15 00:00', v1: '2026-12-31 23:59', isos: ['IND'] },
     { opis: 'Пакистан — са Источним Пакистаном (1947–1971)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1947-08-15 00:00', v1: '1971-12-15 23:59', isos: ['PAK', 'BGD'] },
     { opis: 'Исламска Република Пакистан (1971–2026)', razred: 'република', vrsta: 'Остало', podvrsta: 'самостална', v0: '1971-12-16 00:00', v1: '2026-12-31 23:59', isos: ['PAK'] },
@@ -407,15 +437,15 @@ async function main() {
 
         const features = [];
         for (const def of WORLD_DEFS) {
-            const rawGeom = getIsoGeom(def.isos);
+            const rawGeom = def.admin1 ? getAdmin1Geom(def.admin1.adm0, def.admin1.names) : getIsoGeom(def.isos);
             if (!rawGeom.coordinates.length) {
                 console.warn(`⚠ Empty geometry for ${def.opis}`);
                 continue;
             }
-            const clipAgainstTurkey = turkeyWkt && def.v0 >= '1920-01-01' && def.isos.some(c => TURKEY_NEIGHBORS.has(c));
+            const clipAgainstTurkey = turkeyWkt && def.isos && def.isos.some(c => TURKEY_NEIGHBORS.has(c)) && (def.v0 >= '1920-01-01' || def.isos.some(c => c === 'GEO' || c === 'ARM' || c === 'AZE'));
             const res = await client.query(
                 `WITH base AS (
-                    SELECT ST_UnaryUnion(ST_Collect(ST_MakeValid(geom))) AS g
+                    SELECT ST_UnaryUnion(ST_Collect(ST_Buffer(ST_MakeValid(geom), 0.002))) AS g
                     FROM ST_Dump(ST_SetSRID(ST_GeomFromGeoJSON($1), 4326))
                     WHERE NOT ST_IsEmpty(geom)
                 ),

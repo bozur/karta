@@ -398,6 +398,8 @@ const POLY_RUSSIA_P46 = multi(
 
 const SIBERIA_OBLASTS_FULL = [
     'Sverdlovsk', 'Khanty-Mansiy', 'Yamal-Nenets', "Tyumen'", 'Kurgan',
+    'Orenburg', 'Chelyabinsk', 'Altay', 'Gorno-Altay', 'Khakass',
+    'Stavropol', 'Kabardin-Balkar',
     'Omsk', 'Novosibirsk', 'Tomsk', 'Kemerovo', 'Krasnoyarsk',
     'Irkutsk', 'Buryat', 'Chita', 'Sakha (Yakutia)', 'Maga Buryatdan',
     'Chukchi Autonomous Okrug', 'Kamchatka'
