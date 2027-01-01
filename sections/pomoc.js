@@ -121,11 +121,23 @@ function initPomocSection() {
         $('#uputstvo_video_subtitle').text('Брзи преглед основних могућности на Карта.СРБ');
     }
 
+    // Show video expanded only if user hasn't seen intro video yet; otherwise keep it collapsed so Kontakt is immediately visible
+    if (!window.currentUserIntroSeen) {
+        $('#uputstvo_video_sadrzaj').addClass('show');
+        $('#pomoc_kontakt_sadrzaj').removeClass('show');
+    } else {
+        $('#uputstvo_video_sadrzaj').removeClass('show');
+        $('#pomoc_kontakt_sadrzaj').addClass('show');
+    }
+
     $('#uputstvo_video_card')
         .off('click.pomocVideo keydown.pomocVideo')
         .on('click.pomocVideo keydown.pomocVideo', function (e) {
             if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
             e.preventDefault();
+            if (typeof window.markIntroVideoSeen === 'function') {
+                window.markIntroVideoSeen();
+            }
             if (typeof window.openIntroVideoLightbox === 'function') {
                 window.openIntroVideoLightbox();
             }
@@ -203,7 +215,8 @@ function initPomocSection() {
         });
     });
 
-    // Load sent messages lazily when Kontakt collapse opens (and once immediately if already open)
+    // Load sent messages immediately since Kontakt is open by default at the bottom
+    ucitajPoslatePorukePomoc();
     $('#pomoc_kontakt_sadrzaj')
         .off('show.bs.collapse.pomocKontakt')
         .on('show.bs.collapse.pomocKontakt', function () {
