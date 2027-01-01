@@ -3,7 +3,7 @@
 This document describes all features and behaviors of the "korisnik" (user profile) tab for viewing and editing user information.
 
 **Last Updated:** 2027-01-01  
-**Files:** `sections/korisnik.html`, `sections/korisnik.js`, `css/custom.css`, `js/jquery-comments.js`, `server.js`, `slike/avatari/kolekcija/catalog.json`
+**Files:** `sections/korisnik.html`, `sections/korisnik.js`, `js/moja-karta.js`, `karta.html`, `karta.js`, `css/custom.css`, `js/jquery-comments.js`, `server.js`, `slike/avatari/kolekcija/catalog.json`
 
 ---
 
@@ -79,7 +79,7 @@ The korisnik tab allows logged-in users to view their profile statistics and edi
 ### Collapsible Section
 
 **Toggle Element:** `#korisnik_izmjeni`  
-**Label:** "измјени" with expand icon  
+**Label:** "промјена корисничких података" with expand icon (collapsed by default; positioned above **моје карте**)  
 **Content:** `#korisnik_izmjeni_podaci` (Bootstrap collapse)
 
 ### Form Fields
@@ -520,6 +520,45 @@ Unlocked via **either** contributor points **or** support tier (`korisnik.nivo_p
 
 ---
 
+### Моје карте — Personal Maps, Custom Home View, Basemaps & Film (`js/moja-karta.js`)
+
+The bottom-most accordion section in `sections/korisnik.html` (`#korisnik_mojakarta` / `#korisnik_mojakarta_podaci`, **initially open** `collapse show`) provides a private workspace for each user, independent of editor-curated public themes.
+
+#### Database Schema (`korisnik_moja_karta`, auto-created in `server.js`)
+| Column | Type | Description |
+|--------|------|-------------|
+| `korisnik_id` | `INTEGER PRIMARY KEY` | FK to `korisnik(id) ON DELETE CASCADE` |
+| `home_view` | `JSONB` | `{ enabled, lat, lng, zoom, basemap, layersVisible, autoOpenMapId }` |
+| `maps` | `JSONB` | Array of named personal maps `[{ id, name, template, color, view, features: [...] }]` |
+| `updated_at` | `TIMESTAMPTZ` | Last modification timestamp |
+
+Each GeoJSON feature in `maps[].features` stores `properties: { id, title, description, datum0, datum1, color, icon }` and supports `Point`, `LineString`, `MultiLineString`, `Polygon`, and `MultiPolygon`.
+
+#### API Endpoints (`server.js`)
+- `GET /api/user/my-maps` — Returns `{ home_view, maps, quota }` for the authenticated user (`Cache-Control: no-store`).
+- `PUT /api/user/my-maps` — Partial or full save of `home_view` and/or `maps` (dedicated `6mb` JSON body limit on this route only; full coordinate, geometry, hex color, and quota validation).
+- `DELETE /api/user/my-maps/home-view` — Resets `home_view` to default (Skadar) without deleting saved personal maps.
+
+#### Scaled Quotas (`getUserMyMapsQuota()` in `server.js`)
+| User Status | Max Items (total) | Max Maps | Max Payload |
+|-------------|-------------------|----------|-------------|
+| Основни налог (Tier 0) | 200 | 15 | 500 KB |
+| Пријатељ карте / 150+ бодова (Tier 1) | 400 | 25 | 1 MB |
+| Добротвор / 500+ бодова (Tier 2) | 1.000 | 40 | 2.5 MB |
+| Задужбинар / Уредник / 1.000+ бодова (Tier 3) | 2.000 | 60 | 5 MB |
+
+#### Key UI & Map Capabilities
+- **5 Basemaps (`window.setMapBasemap` in `karta.js`):** Терен (`teren`), Чист терен (`teren_clean`, synced with `#switch_slojevi`), Сателит (`satelit`), Рељеф (`outdoors`), Светла (`light`) — all using the existing Mapbox token.
+- **Custom Home View:** One-click „Сачувај тренутни поглед“ saves center, zoom, basemap, and `layersVisible`; optional „као почетни приказ“ auto-loads the selected personal map on login (deep links `?open=...` always take precedence).
+- **Starter Templates („Идеје и предлози“):** Always accessible via link/button — 🌍 *Моја путовања*, ❤️ *Омиљена места*, 🌳 *Родбина и породични корени*, 🏠 *Некретнине и планови*, ⛰️ *Излети и стазе*, 📍 *Празна карта*.
+- **Familiar Drawing & Editing:** Uses `Leaflet.draw` via the `алат` checkbox on a dedicated `window.userPersonalLayer` (persists across public theme searches). Each item has a white teardrop pin with colored border & icon, hover tooltip, and popup form with `почетак` (`datum0`) / `крај` (`datum1`) via `initHistoricalFlatpickr`. Clicking an item in the right panel centers it smoothly at the current zoom level (accounting for open panel width).
+- **Personal Film Playback („Пусти као филм“):** Chronological playback for maps with `>= 2` dated items (`datum0`–`datum1` intervals), scrubber, speed selector, pause/stop, and optional dashed journey path.
+- **GeoJSON Export & Import:** Download active personal map as `.geojson` or import `.geojson`/`.json` files with automatic property mapping and server quota enforcement.
+- **Mobile Support (`<= 768px`):** Enabling `алат` auto-collapses the side panel and displays a floating bottom bar („Заврши и врати се“) for unobstructed drawing.
+- **Privacy & Sharing Note:** Top notice clarifies maps are private to the user, with a direct link to **Подршка → друштвене мреже** for optional image/public-link sharing.
+
+---
+
 ## Version History
 
 | Date | Changes | Modified By |
@@ -527,4 +566,5 @@ Unlocked via **either** contributor points **or** support tier (`korisnik.nivo_p
 | 2025-12-04 | Initial documentation created | AI Assistant |
 | 2025-12-31 | Added unique username enforcement, password visibility toggle, new counter fields (brojac_stavki, brojac_zapisa, brojac_dogadjaja, brojac_primjedbi), email preferences (obavjestenja), admin fields (blokiran, napomena), updated database schema to PostgreSQL | AI Assistant |
 | 2026-12-15 | Documented `nivo_podrske`, full avatar system (Ризница 100 transparent WebP avatars across 11 categories + 100 basic SVG avatars), 3-tier unlock & silver/gold rings, `403` lock enforcement, `.png`→`.webp` fallback, trimmed case-insensitive username uniqueness, and live comment avatar/ring sync | AI Assistant |
+| 2027-01-01 | Added **Моје карте** (`korisnik_moja_karta`, `js/moja-karta.js`, `/api/user/my-maps`, custom home view, 5 basemaps, scaled quotas 200–2000, `datum0`/`datum1` film playback, GeoJSON export/import, starter templates, mobile draw bar) and renamed „измјени“ to „промјена корисничких података“ | AI Assistant |
 

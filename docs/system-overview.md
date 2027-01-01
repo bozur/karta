@@ -3,7 +3,7 @@
 This document describes the overall application architecture, authentication system, and main pages (index.html and karta.html).
 
 **Last Updated:** 2027-01-01  
-**Files:** `index.html`, `index.js`, `karta.html`, `karta.js`, `pregled.html`, `js/pregled.js`, `server.js`, `db.js`, `data/skola_seed.js`, `data/skola_seed_faza2.js`, `.env`, `render.yaml`
+**Files:** `index.html`, `index.js`, `karta.html`, `karta.js`, `js/moja-karta.js`, `pregled.html`, `js/pregled.js`, `server.js`, `db.js`, `data/skola_seed.js`, `data/skola_seed_faza2.js`, `.env`, `render.yaml`
 
 ---
 
@@ -71,6 +71,7 @@ karta/
 ├── index.js                # Landing page logic
 ├── karta.html              # Main application page
 ├── karta.js                # Main application logic
+├── js/moja-karta.js        # Personal maps, custom home view, GeoJSON & personal film engine
 ├── pregled.html            # Public read-only preview page (/p/... and /s/...)
 ├── js/pregled.js           # Public preview map, comments, and film playback logic
 ├── server.js               # Express server & API routes
