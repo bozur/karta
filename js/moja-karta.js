@@ -5,7 +5,7 @@
     var TEMPLATES = [
         { id: 'putovanja', name: 'Моја путовања', icon: 'compass-fill', emoji: '🌍', color: '#f39c12', hint: 'Градови и државе са датумима — пусти као филм' },
         { id: 'restorani', name: 'Омиљена места', icon: 'heart-fill', emoji: '❤️', color: '#e74c3c', hint: 'Ресторани, кафићи, видиковци, плаже које вреди памтити' },
-        { id: 'koreni', name: 'Породични корени и преци', icon: 'tree-fill', emoji: '🌳', color: '#27ae60', hint: 'Села порекла, имања и сеобе кроз време' },
+        { id: 'koreni', name: 'Родбина и породични корени', icon: 'tree-fill', emoji: '🌳', color: '#27ae60', hint: 'Где живе рођаци и кумови, у ком сте сродству, села порекла и сеобе' },
         { id: 'nekretnine', name: 'Некретнине и планови', icon: 'house-fill', emoji: '🏠', color: '#2980b9', hint: 'Куће, плацеви, њиве и међе полигоном' },
         { id: 'izleti', name: 'Излети и стазе', icon: 'signpost-2-fill', emoji: '⛰️', color: '#16a085', hint: 'Руте линијама, врхови, извори и кампови' },
         { id: 'custom', name: 'Празна карта', icon: 'geo-alt-fill', emoji: '📍', color: '#9b59b6', hint: 'Пустите машти на вољу — представите шта год вама треба или значи' }
