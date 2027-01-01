@@ -10686,10 +10686,11 @@ app.get('/api/skola/oblasti', async (req, res) => {
     try {
         const razred = req.query.razred ? parseInt(req.query.razred, 10) : null;
         const predmet = req.query.predmet ? String(req.query.predmet).trim() : null;
+        const program = req.query.program ? String(req.query.program).trim().toUpperCase() : 'SVI';
 
         const params = [];
         const where = ['o.aktivan = TRUE'];
-        if (Number.isInteger(razred) && razred >= 1 && razred <= 8) {
+        if (Number.isInteger(razred) && razred >= 1 && razred <= 12) {
             params.push(razred);
             where.push(`o.razred = $${params.length}`);
         }
@@ -10697,10 +10698,15 @@ app.get('/api/skola/oblasti', async (req, res) => {
             params.push(predmet);
             where.push(`o.predmet = $${params.length}`);
         }
+        if (program && program !== 'SVI' && ['RS', 'SRP', 'CG', 'MK'].includes(program)) {
+            params.push(program);
+            where.push(`('SVI' = ANY(COALESCE(o.programi, ARRAY['SVI']::text[])) OR $${params.length} = ANY(COALESCE(o.programi, ARRAY['SVI']::text[])))`);
+        }
 
         const result = await pool.query(`
             SELECT
-                o.id, o.razred, o.predmet, o.slug, o.naziv, o.kratak_opis, o.teze,
+                o.id, o.razred, o.predmet, COALESCE(o.programi, ARRAY['SVI']::text[]) AS programi,
+                o.slug, o.naziv, o.kratak_opis, o.teze,
                 o.centar_lat, o.centar_lng, o.zum, o.redosled, o.planirani_broj,
                 COUNT(s.id)::int AS broj_stavki,
                 COUNT(s.godina)::int AS broj_sa_godinom
@@ -10721,6 +10727,27 @@ app.get('/api/skola/oblasti', async (req, res) => {
     } catch (err) {
         console.error('Error fetching skola oblasti:', err.message);
         res.status(500).json({ error: 'Грешка при учитавању школских области.' });
+    }
+});
+
+// GET /api/skola/napredak — Logged-in user's best percentage per (oblast_id, tip_testa)
+app.get('/api/skola/napredak', async (req, res) => {
+    if (!req.session || !req.session.user) {
+        return res.status(401).json({ error: 'Потребна је пријава.' });
+    }
+    try {
+        const result = await pool.query(`
+            SELECT oblast_id, tip_testa,
+                   MAX(ROUND((tacnih::numeric / GREATEST(ukupno, 1)) * 100))::int AS najbolji_procenat,
+                   COUNT(*)::int AS pokusaja
+            FROM skola_rezultati
+            WHERE korisnik_id = $1 AND oblast_id IS NOT NULL
+            GROUP BY oblast_id, tip_testa
+        `, [req.session.user.id]);
+        res.json({ napredak: result.rows });
+    } catch (err) {
+        console.error('Error fetching skola napredak:', err.message);
+        res.status(500).json({ error: 'Грешка при учитавању напретка.' });
     }
 });
 
