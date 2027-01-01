@@ -622,6 +622,7 @@ app.use('/api', (req, res, next) => {
         fullPath === '/api/config/mapbox' ||
         fullPath === '/api/skola/oblasti' ||
         fullPath.startsWith('/api/skola/oblasti/') ||
+        fullPath === '/api/skola/top' ||
         fullPath === '/api/skola/rezultati'
     ) {
         return next();
@@ -10727,6 +10728,89 @@ app.get('/api/skola/oblasti', async (req, res) => {
     } catch (err) {
         console.error('Error fetching skola oblasti:', err.message);
         res.status(500).json({ error: 'Грешка при учитавању школских области.' });
+    }
+});
+
+// GET /api/skola/top — Top 10 registered solvers (overall or per oblast_id + tip_testa)
+app.get('/api/skola/top', async (req, res) => {
+    try {
+        const oblastId = req.query.oblast_id ? parseInt(req.query.oblast_id, 10) : null;
+        const tipTesta = req.query.tip_testa ? String(req.query.tip_testa).trim() : null;
+
+        if (Number.isInteger(oblastId) && oblastId > 0) {
+            const validTip = ['slepa_karta', 'pogodi_sa_karte', 'godina_dogadjaj', 'hronologija'].includes(tipTesta)
+                ? tipTesta
+                : 'slepa_karta';
+
+            const orderClause = validTip === 'slepa_karta'
+                ? 'procenat DESC, prosek_odstupanje_m ASC NULLS LAST, vreme_sek ASC'
+                : 'procenat DESC, ukupno DESC, vreme_sek ASC';
+
+            const result = await pool.query(`
+                WITH ranked AS (
+                    SELECT
+                        r.korisnik_id,
+                        COALESCE(NULLIF(TRIM(k.korisnik), ''), SPLIT_PART(k.eposta, '@', 1)) AS korisnik_ime,
+                        r.tacnih,
+                        r.ukupno,
+                        ROUND((r.tacnih::numeric / GREATEST(r.ukupno, 1)) * 100)::int AS procenat,
+                        r.ukupno_odstupanje_m,
+                        CASE WHEN r.ukupno_odstupanje_m IS NOT NULL
+                             THEN ROUND(r.ukupno_odstupanje_m::numeric / GREATEST(r.ukupno, 1))::int
+                             ELSE NULL END AS prosek_odstupanje_m,
+                        COALESCE(r.vreme_sek, 0) AS vreme_sek,
+                        ROW_NUMBER() OVER (
+                            PARTITION BY r.korisnik_id
+                            ORDER BY
+                                ROUND((r.tacnih::numeric / GREATEST(r.ukupno, 1)) * 100) DESC,
+                                ${validTip === 'slepa_karta' ? 'COALESCE(r.ukupno_odstupanje_m, 999999999) ASC,' : 'r.ukupno DESC,'}
+                                COALESCE(r.vreme_sek, 999999) ASC
+                        ) AS rn
+                    FROM skola_rezultati r
+                    INNER JOIN korisnik k ON k.id = r.korisnik_id
+                    WHERE r.korisnik_id IS NOT NULL
+                      AND r.oblast_id = $1
+                      AND r.tip_testa = $2
+                )
+                SELECT korisnik_ime, tacnih, ukupno, procenat, ukupno_odstupanje_m, prosek_odstupanje_m, vreme_sek
+                FROM ranked
+                WHERE rn = 1
+                ORDER BY ${orderClause}
+                LIMIT 10
+            `, [oblastId, validTip]);
+
+            return res.json({ mode: 'oblast', tip_testa: validTip, top: result.rows });
+        }
+
+        // Overall Top 10 registered solvers by number of passed distinct tests (>= 80%) and average accuracy
+        const overallRes = await pool.query(`
+            WITH best_per_test AS (
+                SELECT
+                    r.korisnik_id,
+                    r.oblast_id,
+                    r.tip_testa,
+                    MAX(ROUND((r.tacnih::numeric / GREATEST(r.ukupno, 1)) * 100))::int AS best_pct
+                FROM skola_rezultati r
+                WHERE r.korisnik_id IS NOT NULL AND r.oblast_id IS NOT NULL
+                GROUP BY r.korisnik_id, r.oblast_id, r.tip_testa
+            )
+            SELECT
+                COALESCE(NULLIF(TRIM(k.korisnik), ''), SPLIT_PART(k.eposta, '@', 1)) AS korisnik_ime,
+                COUNT(*) FILTER (WHERE b.best_pct >= 80)::int AS polozeno_testova,
+                COUNT(*)::int AS ukupno_testova,
+                ROUND(AVG(b.best_pct))::int AS prosek_procenat
+            FROM best_per_test b
+            INNER JOIN korisnik k ON k.id = b.korisnik_id
+            GROUP BY b.korisnik_id, k.korisnik, k.eposta
+            HAVING COUNT(*) FILTER (WHERE b.best_pct >= 80) > 0
+            ORDER BY polozeno_testova DESC, prosek_procenat DESC, ukupno_testova DESC
+            LIMIT 10
+        `);
+
+        res.json({ mode: 'overall', top: overallRes.rows });
+    } catch (err) {
+        console.error('Error fetching skola top leaderboard:', err.message);
+        res.status(500).json({ error: 'Грешка при учитавању листе најбољих решавача.' });
     }
 });
 

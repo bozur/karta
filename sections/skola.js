@@ -488,6 +488,71 @@
             });
     }
 
+    function loadOblastLeaderboard(oblastId, tipTesta) {
+        var $wrap = $('#skola_detalj_top_body');
+        if (!$wrap.length) return;
+        $wrap.html('<div class="text-muted small p-2">Учитавање листе...</div>');
+
+        $.get('/api/skola/top', { oblast_id: oblastId, tip_testa: tipTesta })
+            .done(function (data) {
+                var rows = data.top || [];
+                if (!rows.length) {
+                    $wrap.html('<div class="text-muted small p-2">Још нема забележених резултата регистрованих корисника за овај тест. Будите први!</div>');
+                    return;
+                }
+                var isSlepa = (tipTesta === 'slepa_karta');
+                var html = '<table class="skola-top-table"><thead><tr><th>#</th><th>Корисник</th><th>Тачно</th>' +
+                    (isSlepa ? '<th>Прос. одст.</th>' : '') +
+                    '<th>Вријеме</th></tr></thead><tbody>';
+                rows.forEach(function (r, idx) {
+                    var m = Math.floor((r.vreme_sek || 0) / 60);
+                    var s = String((r.vreme_sek || 0) % 60).padStart(2, '0');
+                    html += '<tr>' +
+                        '<td><strong>' + (idx + 1) + '.</strong></td>' +
+                        '<td>' + escapeHtml(r.korisnik_ime) + '</td>' +
+                        '<td><strong>' + r.procenat + '%</strong> <small class="text-muted">(' + r.tacnih + '/' + r.ukupno + ')</small></td>' +
+                        (isSlepa ? '<td>' + (r.prosek_odstupanje_m !== null ? formatDistanceMeters(r.prosek_odstupanje_m) : '—') + '</td>' : '') +
+                        '<td>' + m + ':' + s + '</td>' +
+                        '</tr>';
+                });
+                html += '</tbody></table>';
+                if (window.guestSkolaMode) {
+                    html += '<div class="small text-muted p-1">Пријавите се бесплатно да би ваши резултати ушли на листу.</div>';
+                }
+                $wrap.html(html);
+            })
+            .fail(function () {
+                $wrap.html('<div class="text-danger small p-2">Грешка при учитавању листе.</div>');
+            });
+    }
+
+    function loadOverallLeaderboard() {
+        var $wrap = $('#skola_overall_top_lista');
+        if (!$wrap.length) return;
+        $.get('/api/skola/top')
+            .done(function (data) {
+                var rows = data.top || [];
+                if (!rows.length) {
+                    $wrap.html('<div class="text-muted small p-1">Још нема положених тестова регистрованих корисника.</div>');
+                    return;
+                }
+                var html = '<table class="skola-top-table"><thead><tr><th>#</th><th>Корисник</th><th>Положено</th><th>Просек</th></tr></thead><tbody>';
+                rows.forEach(function (r, idx) {
+                    html += '<tr>' +
+                        '<td><strong>' + (idx + 1) + '.</strong></td>' +
+                        '<td>' + escapeHtml(r.korisnik_ime) + '</td>' +
+                        '<td><strong>' + r.polozeno_testova + '</strong></td>' +
+                        '<td>' + r.prosek_procenat + '%</td>' +
+                        '</tr>';
+                });
+                html += '</tbody></table>';
+                $wrap.html(html);
+            })
+            .fail(function () {
+                $wrap.html('<div class="text-muted small p-1">Није могуће учитати листу.</div>');
+            });
+    }
+
     function renderOblastDetails() {
         var obl = state.activeOblast;
         var stavke = state.activeStavke;
@@ -506,23 +571,41 @@
             });
         $view.append($backBtn);
 
-        $view.append($('<div style="font-weight:700;font-size:0.92rem;color:#1c222d;text-align:left;margin-bottom:4px;">').text(obl.naziv));
+        $view.append($('<div style="font-weight:700;font-size:0.92rem;color:#1c222d;text-align:left;margin-bottom:3px;">').text(obl.naziv));
         if (obl.kratak_opis) {
             $view.append($('<div style="font-size:0.79rem;color:#555;text-align:left;margin-bottom:8px;">').text(obl.kratak_opis));
         }
 
-        // Шта треба да знаш (тезе)
+        // Хармоника унутар наставне јединице (да сваки део има пун простор!)
+        var $acc = $('<div id="skola_detalj_accordion">');
+
+        // 1. Шта треба да знаш (иницијално отворено)
         var teze = Array.isArray(obl.teze) ? obl.teze : [];
         if (teze.length) {
-            var $tezeBox = $('<div class="skola-teze-box">');
-            $tezeBox.append('<strong><i class="bi bi-lightbulb mr-1" style="color:#d98a00;"></i>Шта треба да знаш:</strong>');
+            $acc.append(
+                '<div class="skola-acc-header" data-toggle="collapse" data-target="#skola_acc_teze">' +
+                '<i class="bi bi-lightbulb mr-1" style="color:#d98a00;"></i><strong>Шта треба да знаш</strong> ' +
+                '<span class="bi bi-arrows-expand ml-1"></span></div>'
+            );
+            var $tezeCol = $('<div id="skola_acc_teze" class="collapse show" data-parent="#skola_detalj_accordion">');
+            var $tezeBox = $('<div class="skola-teze-box mt-2">');
             var $ul = $('<ul>');
             teze.forEach(function (t) { $ul.append($('<li>').text(t)); });
             $tezeBox.append($ul);
-            $view.append($tezeBox);
+            $tezeCol.append($tezeBox);
+            $acc.append($tezeCol);
         }
 
-        // Динамички базен питања: Брзи vs. Пун тест
+        // 2. Провера знања
+        var saGodinom = stavke.filter(function (s) { return s.godina !== null && s.godina !== undefined; });
+        $acc.append(
+            '<div class="skola-acc-header" data-toggle="collapse" data-target="#skola_acc_testovi">' +
+            '<i class="bi bi-bullseye mr-1" style="color:#d98a00;"></i><strong>Провера знања</strong> ' +
+            '<small class="text-muted">(праг ' + PASS_THRESHOLD + '%)</small> <span class="bi bi-arrows-expand ml-1"></span></div>'
+        );
+        var $testCol = $('<div id="skola_acc_testovi" class="collapse' + (teze.length ? '' : ' show') + '" data-parent="#skola_detalj_accordion">');
+        var $testBody = $('<div class="mt-2">');
+
         if (stavke.length > 6) {
             var $modeBar = $('<div class="skola-tab-bar mb-2">');
             [
@@ -537,22 +620,23 @@
                             state.quizMode = m.key;
                             localStorage.setItem('skola_quiz_mode', m.key);
                             renderOblastDetails();
+                            $('#skola_acc_teze').removeClass('show');
+                            $('#skola_acc_testovi').addClass('show');
                         })
                 );
             });
-            $view.append($modeBar);
+            $testBody.append($modeBar);
         }
 
-        // Тестови
-        var saGodinom = stavke.filter(function (s) { return s.godina !== null && s.godina !== undefined; });
-        $view.append('<div style="font-size:0.78rem;font-weight:700;text-align:left;color:#333;">Провери знање (праг за ✓: ' + PASS_THRESHOLD + '%):</div>');
         var $testGrid = $('<div class="skola-test-grid">');
-
+        var availableTips = [];
         if (stavke.length >= 2) {
+            availableTips.push({ key: 'slepa_karta', label: 'Слијепа карта' });
+            availableTips.push({ key: 'pogodi_sa_karte', label: 'Погоди' });
             var p1 = isTestPassed(obl.id, 'slepa_karta');
             $testGrid.append(
                 $('<button type="button" class="skola-test-btn">').toggleClass('passed', p1)
-                    .html('<i class="bi bi-crosshair"></i><span>Слијепа карта' + (p1 ? ' ✓' : '') + '</span><small>Одступање у m/km</small>')
+                    .html('<i class="bi bi-bullseye"></i><span>Слијепа карта' + (p1 ? ' ✓' : '') + '</span><small>Одступање у m/km</small>')
                     .on('click', function () { startSlepaKartaQuiz(); })
             );
             var p2 = isTestPassed(obl.id, 'pogodi_sa_karte');
@@ -563,6 +647,7 @@
             );
         }
         if (saGodinom.length >= 2) {
+            availableTips.push({ key: 'godina_dogadjaj', label: 'Године' });
             var p3 = isTestPassed(obl.id, 'godina_dogadjaj');
             $testGrid.append(
                 $('<button type="button" class="skola-test-btn">').toggleClass('passed', p3)
@@ -571,6 +656,7 @@
             );
         }
         if (saGodinom.length >= 4) {
+            availableTips.push({ key: 'hronologija', label: 'Хронологија' });
             var p4 = isTestPassed(obl.id, 'hronologija');
             $testGrid.append(
                 $('<button type="button" class="skola-test-btn">').toggleClass('passed', p4)
@@ -578,11 +664,18 @@
                     .on('click', function () { startHronologijaQuiz(); })
             );
         }
-        $view.append($testGrid);
+        $testBody.append($testGrid);
+        $testCol.append($testBody);
+        $acc.append($testCol);
 
-        // Листа појмова на карти
-        $view.append('<div style="font-size:0.78rem;font-weight:700;text-align:left;color:#333;margin:6px 0 4px 0;">Појмови на карти (' + stavke.length + '):</div>');
-        var $list = $('<div class="border rounded bg-white">');
+        // 3. Прикажи на карти / Појмови на карти
+        $acc.append(
+            '<div class="skola-acc-header" data-toggle="collapse" data-target="#skola_acc_pojmovi">' +
+            '<i class="bi bi-geo-alt mr-1" style="color:#d98a00;"></i><strong>Прикажи на карти — појмови (' + stavke.length + ')</strong> ' +
+            '<span class="bi bi-arrows-expand ml-1"></span></div>'
+        );
+        var $pojmoviCol = $('<div id="skola_acc_pojmovi" class="collapse" data-parent="#skola_detalj_accordion">');
+        var $list = $('<div class="border rounded bg-white mt-2 mb-2">');
         stavke.forEach(function (st) {
             var $row = $('<div class="skola-stavka-red">');
             var left = '<span>' + escapeHtml(st.naziv) + '</span>';
@@ -599,7 +692,42 @@
             });
             $list.append($row);
         });
-        $view.append($list);
+        $pojmoviCol.append($list);
+        $acc.append($pojmoviCol);
+
+        // 4. 10 најбољих решавача (за ову наставну јединицу)
+        if (availableTips.length) {
+            $acc.append(
+                '<div class="skola-acc-header" data-toggle="collapse" data-target="#skola_acc_top">' +
+                '<i class="bi bi-award mr-1" style="color:#d98a00;"></i><strong>10 најбољих решавача</strong> ' +
+                '<span class="bi bi-arrows-expand ml-1"></span></div>'
+            );
+            var $topCol = $('<div id="skola_acc_top" class="collapse" data-parent="#skola_detalj_accordion">');
+            var $topInner = $('<div class="mt-2 mb-2">');
+            var selectedTopTip = availableTips[0].key;
+            var $tipBar = $('<div class="skola-tab-bar mb-2">');
+            availableTips.forEach(function (tp) {
+                $tipBar.append(
+                    $('<button type="button" class="skola-tab-btn">')
+                        .text(tp.label)
+                        .toggleClass('active', tp.key === selectedTopTip)
+                        .on('click', function () {
+                            selectedTopTip = tp.key;
+                            $tipBar.find('.skola-tab-btn').removeClass('active');
+                            $(this).addClass('active');
+                            loadOblastLeaderboard(obl.id, selectedTopTip);
+                        })
+                );
+            });
+            $topInner.append($tipBar, '<div id="skola_detalj_top_body" class="border rounded bg-white"></div>');
+            $topCol.append($topInner);
+            $topCol.on('show.bs.collapse', function () {
+                loadOblastLeaderboard(obl.id, selectedTopTip);
+            });
+            $acc.append($topCol);
+        }
+
+        $view.append($acc);
     }
 
     // ==================== SMART QUESTION SELECTION (ROTATION) ====================
@@ -985,6 +1113,28 @@
         renderGradeProgressBar();
         renderProgressOverviewByGrades();
 
+        // Automatically persist result for logged-in users so Top 10 leaderboard & history update right away
+        if (!window.guestSkolaMode) {
+            $.ajax({
+                url: '/api/skola/rezultati',
+                method: 'POST',
+                contentType: 'application/json',
+                data: JSON.stringify({
+                    oblast_id: state.activeOblast.id,
+                    tip_testa: q.tip,
+                    tacnih: q.tacnih,
+                    ukupno: q.ukupno,
+                    ukupno_odstupanje_m: q.ukupnoOdstupanjeM,
+                    vreme_sek: elapsedSek,
+                    detalji: q.detalji
+                }),
+                success: function () {
+                    loadMojiRezultati();
+                    loadOverallLeaderboard();
+                }
+            });
+        }
+
         if (q.prevLayersVisible !== undefined) {
             window.layersVisible = q.prevLayersVisible;
             if (typeof window.toggleMapLayers === 'function') window.toggleMapLayers();
@@ -1146,6 +1296,7 @@
 
         loadAllOblastiAndProgress();
         loadMojiRezultati();
+        loadOverallLeaderboard();
     }
 
     window.initSkolaSection = initSkolaSection;

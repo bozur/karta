@@ -1160,5 +1160,17 @@ const SKOLA_SEED_OBLASTI = [
 ];
 
 const { SKOLA_SEED_FAZA2 } = require('./skola_seed_faza2');
+const { SKOLA_SEED_FAZA3_OBLASTI, EXTRA_STAVKE_BY_SLUG } = require('./skola_seed_faza3');
+const { SKOLA_SEED_GEO_5_8 } = require('./skola_seed_geo_5_8');
+const { SKOLA_SEED_IST_5_8 } = require('./skola_seed_ist_5_8');
 
-module.exports = { SKOLA_SEED_OBLASTI: [...SKOLA_SEED_OBLASTI, ...SKOLA_SEED_FAZA2] };
+module.exports = {
+    SKOLA_SEED_OBLASTI: [
+        ...SKOLA_SEED_OBLASTI,
+        ...SKOLA_SEED_FAZA2,
+        ...SKOLA_SEED_FAZA3_OBLASTI,
+        ...SKOLA_SEED_GEO_5_8,
+        ...SKOLA_SEED_IST_5_8
+    ],
+    EXTRA_STAVKE_BY_SLUG
+};

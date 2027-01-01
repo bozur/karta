@@ -398,6 +398,40 @@
     .skola-overview-row:hover {
         background: #fff8eb;
     }
+
+    .skola-acc-header {
+        cursor: pointer;
+        user-select: none;
+        text-align: left;
+        padding: 5px 2px;
+        border-bottom: 1px solid #e9ecef;
+        font-size: 0.82rem;
+        color: #1c222d;
+    }
+
+    .skola-acc-header:hover {
+        color: #d98a00;
+    }
+
+    .skola-top-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.76rem;
+        background: #fff;
+    }
+
+    .skola-top-table th,
+    .skola-top-table td {
+        padding: 4px 5px;
+        border-bottom: 1px solid #eef0f3;
+        text-align: left;
+    }
+
+    .skola-top-table th {
+        background: #f8f9fa;
+        color: #555;
+        font-weight: 600;
+    }
 </style>
 
 <div class="sekcija-fiksni-vrh">
@@ -450,19 +484,31 @@
 
         <!-- Преглед напретка по свим разредима -->
         <div id="skola_napredak_po_razredima_wrap" class="mt-3 pt-2 border-top text-left">
-            <div style="cursor: pointer; font-size: 0.81rem; font-weight: 600;" data-toggle="collapse"
+            <div class="skola-acc-header" data-toggle="collapse"
                 data-target="#skola_napredak_po_razredima_lista">
-                <i class="bi bi-check2-circle mr-1" style="color: #28a745;"></i>Напредак и преостали тестови по разредима
+                <i class="bi bi-check2-circle mr-1" style="color: #28a745;"></i><strong>Напредак и преостали тестови по разредима</strong>
                 <span class="bi bi-arrows-expand ml-1"></span>
             </div>
             <div id="skola_napredak_po_razredima_lista" class="collapse mt-2 bg-white border rounded"></div>
         </div>
 
+        <!-- 10 најбољих решавача (укупно) -->
+        <div id="skola_overall_top_wrap" class="mt-2 pt-1 text-left">
+            <div class="skola-acc-header" data-toggle="collapse"
+                data-target="#skola_overall_top_lista">
+                <i class="bi bi-award mr-1" style="color: #d98a00;"></i><strong>10 најбољих решавача (укупно)</strong>
+                <span class="bi bi-arrows-expand ml-1"></span>
+            </div>
+            <div id="skola_overall_top_lista" class="collapse mt-2 bg-white border rounded p-1">
+                <div class="text-muted small p-1">Учитавање листе...</div>
+            </div>
+        </div>
+
         <!-- Историја резултата (само за пријављене) -->
-        <div id="skola_moji_rezultati_wrap" class="mt-2 pt-2 border-top text-left" style="display: none;">
-            <div style="cursor: pointer; font-size: 0.81rem; font-weight: 600;" data-toggle="collapse"
+        <div id="skola_moji_rezultati_wrap" class="mt-2 pt-1 text-left" style="display: none;">
+            <div class="skola-acc-header" data-toggle="collapse"
                 data-target="#skola_moji_rezultati_lista">
-                <i class="bi bi-trophy mr-1" style="color: #d98a00;"></i>Моји сачувани резултати
+                <i class="bi bi-trophy mr-1" style="color: #d98a00;"></i><strong>Моји сачувани резултати</strong>
                 <span class="bi bi-arrows-expand ml-1"></span>
             </div>
             <div id="skola_moji_rezultati_lista" class="collapse mt-2"></div>

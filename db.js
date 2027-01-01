@@ -314,7 +314,7 @@ async function ensureSkolaSchema(client) {
             CREATE INDEX IF NOT EXISTS idx_skola_rezultati_korisnik ON skola_rezultati(korisnik_id, kreirano DESC);
         `);
 
-        const { SKOLA_SEED_OBLASTI } = require('./data/skola_seed');
+        const { SKOLA_SEED_OBLASTI, EXTRA_STAVKE_BY_SLUG } = require('./data/skola_seed');
         for (const obl of SKOLA_SEED_OBLASTI) {
             const programiArr = Array.isArray(obl.programi) && obl.programi.length > 0 ? obl.programi : ['SVI'];
             const ins = await client.query(`
@@ -387,6 +387,42 @@ async function ensureSkolaSchema(client) {
                         ]);
                     }
                 }
+            }
+        }
+        // Append extra pool items to existing topics idempotently
+        if (EXTRA_STAVKE_BY_SLUG && typeof EXTRA_STAVKE_BY_SLUG === 'object') {
+            for (const [slug, extraList] of Object.entries(EXTRA_STAVKE_BY_SLUG)) {
+                const oblRow = await client.query(`SELECT id FROM skola_oblasti WHERE slug = $1`, [slug]);
+                if (oblRow.rows.length === 0 || !Array.isArray(extraList)) continue;
+                const oblastId = oblRow.rows[0].id;
+                for (const st of extraList) {
+                    const exists = await client.query(
+                        `SELECT 1 FROM skola_stavke WHERE oblast_id = $1 AND naziv = $2 LIMIT 1`,
+                        [oblastId, st.naziv]
+                    );
+                    if (exists.rows.length === 0) {
+                        await client.query(`
+                            INSERT INTO skola_stavke
+                                (oblast_id, naziv, alternativni_nazivi, tip_geometrije, geometrija, godina, godina_tekst, opis, kategorija, redosled)
+                            VALUES ($1, $2, $3, $4, $5::jsonb, $6, $7, $8, $9, $10)
+                        `, [
+                            oblastId,
+                            st.naziv,
+                            st.alternativni_nazivi || null,
+                            st.tip_geometrije || 'Point',
+                            JSON.stringify(st.geometrija),
+                            typeof st.godina === 'number' ? st.godina : null,
+                            st.godina_tekst || null,
+                            st.opis || '',
+                            st.kategorija || null,
+                            st.redosled || 10
+                        ]);
+                    }
+                }
+                await client.query(
+                    `UPDATE skola_oblasti SET planirani_broj = GREATEST(planirani_broj, (SELECT COUNT(*)::int FROM skola_stavke WHERE oblast_id = $1)) WHERE id = $1`,
+                    [oblastId]
+                );
             }
         }
         console.log('✓ skola schema and seed data verified');
