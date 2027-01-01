@@ -54,9 +54,9 @@ async function ucitajNovosti() {
             const dateStr = `${day}.${month}.${year}.`;
 
             const iconHtml = vaznost === 2
-                ? '<i class="bi bi-star-fill mr-1" style="color: #e09100; font-size: 0.78rem;" title="јако важна новост"></i>'
+                ? '<i class="bi bi-star-fill mr-1" style="color: #d9534f; font-size: 0.78rem;" title="јако важна новост"></i>'
                 : (vaznost === 1
-                    ? '<i class="bi bi-bookmark-fill mr-1" style="color: #2b7a78; font-size: 0.75rem;" title="важна новост"></i>'
+                    ? '<i class="bi bi-bookmark-fill mr-1" style="color: #e09100; font-size: 0.75rem;" title="важна новост"></i>'
                     : '');
             const opisStyle = vaznost === 2 ? 'font-weight: 500;' : '';
 

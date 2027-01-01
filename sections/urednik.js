@@ -96,10 +96,10 @@ function initUrednikSection() {
 
 function getNovostVaznostStyle(vaznost) {
     if (vaznost === 2) {
-        return { border: '#f5a615', bg: '#fff8eb' };
+        return { border: '#d9534f', bg: '#fdf2f2' };
     }
     if (vaznost === 1) {
-        return { border: '#2b7a78', bg: '#f0f7f7' };
+        return { border: '#f5a615', bg: '#fff8eb' };
     }
     return { border: 'transparent', bg: 'transparent' };
 }
