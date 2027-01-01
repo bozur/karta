@@ -6772,7 +6772,7 @@ app.get('/api/urednik/backup/database', async (req, res) => {
             await writeChunk(`${prefix}${JSON.stringify(tbl)}:[`);
 
             const rowsRes = await pool.query(`SELECT * FROM "${tbl}"`);
-            const rows = rowsRes.recordset || [];
+            const rows = rowsRes.rows || rowsRes.recordset || [];
             for (let j = 0; j < rows.length; j++) {
                 const rowPrefix = j > 0 ? ',' : '';
                 await writeChunk(`${rowPrefix}${JSON.stringify(rows[j])}`);
