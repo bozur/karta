@@ -4997,14 +4997,25 @@ function renderPosebniNalaziList() {
         e.stopPropagation();
         const id = $(this).data('id');
         const action = $(this).data('action');
-        const r = await fetch(`/api/urednik/posebni-nalazi/${id}/status`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ action })
-        });
-        if (r.ok) {
+        const $b = $(this);
+        $b.prop('disabled', true);
+        try {
+            const r = await fetch(`/api/urednik/posebni-nalazi/${id}/status`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ action })
+            });
+            const d = await r.json().catch(() => ({}));
+            if (!r.ok) {
+                throw new Error(d.error || `Грешка при промјени статуса (HTTP ${r.status}). Покушајте поново за пар секунди.`);
+            }
+            $('#nalaz_alerts').css('color', '#1f7a33').text('Статус налаза је сачуван.');
             loadPosebniNalazi();
             loadUrednikSummaryCounts();
+        } catch (err) {
+            $('#nalaz_alerts').css('color', '#dc3545').text(err.message || 'Грешка при промјени статуса. Провјерите везу и покушајте поново.');
+        } finally {
+            $b.prop('disabled', false);
         }
     });
 
@@ -5015,8 +5026,8 @@ function renderPosebniNalaziList() {
         $b.prop('disabled', true);
         try {
             const r = await fetch(`/api/urednik/posebni-nalazi/${id}/test`, { method: 'POST' });
-            const d = await r.json();
-            if (!r.ok) throw new Error(d.error || 'Грешка');
+            const d = await r.json().catch(() => ({}));
+            if (!r.ok) throw new Error(d.error || `Грешка при пробном слању (HTTP ${r.status}).`);
             $('#nalaz_alerts').css('color', '#1f7a33').text(d.message || 'Пробно послато.');
             if (d.quota) renderResendQuota(d.quota);
         } catch (err) {
@@ -5048,10 +5059,21 @@ function renderPosebniNalaziList() {
         e.stopPropagation();
         const id = $(this).data('id');
         if (!confirm('Обрисати овај посебан налаз?')) return;
-        const r = await fetch(`/api/urednik/posebni-nalazi/${id}`, { method: 'DELETE' });
-        if (r.ok) {
+        const $b = $(this);
+        $b.prop('disabled', true);
+        try {
+            const r = await fetch(`/api/urednik/posebni-nalazi/${id}`, { method: 'DELETE' });
+            const d = await r.json().catch(() => ({}));
+            if (!r.ok) {
+                throw new Error(d.error || `Грешка при брисању налаза (HTTP ${r.status}). Покушајте поново за пар секунди.`);
+            }
+            $('#nalaz_alerts').css('color', '#1f7a33').text('Налаз је обрисан.');
             loadPosebniNalazi();
             loadUrednikSummaryCounts();
+        } catch (err) {
+            $('#nalaz_alerts').css('color', '#dc3545').text(err.message || 'Грешка при брисању налаза. Провјерите везу и покушајте поново.');
+        } finally {
+            $b.prop('disabled', false);
         }
     });
 }
