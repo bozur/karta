@@ -180,6 +180,83 @@
         color: #111;
         font-weight: 600;
     }
+
+    .korisnik-pregled-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-top: 8px;
+        margin-bottom: 4px;
+    }
+
+    @media (max-width: 480px) {
+        .korisnik-pregled-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .korisnik-pregled-kartica {
+        background: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-left: 3px solid #f5a615;
+        border-radius: 5px;
+        padding: 8px 10px;
+        text-align: left;
+    }
+
+    .korisnik-pregled-naslov {
+        font-size: 0.84rem;
+        font-weight: 700;
+        color: #1c222d;
+        border-bottom: 1px solid #e2e5ea;
+        padding-bottom: 4px;
+        margin-bottom: 6px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .korisnik-pregled-naslov i {
+        color: #d98a00;
+    }
+
+    .korisnik-pregled-red {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 8px;
+        padding: 3px 0;
+        border-bottom: 1px solid #eceef2;
+        font-size: 0.8rem;
+        line-height: 1.35;
+    }
+
+    .korisnik-pregled-red:last-child {
+        border-bottom: none;
+    }
+
+    .korisnik-pregled-oznaka {
+        color: #444;
+    }
+
+    .korisnik-pregled-vrednost {
+        font-weight: 600;
+        color: #1c222d;
+        text-align: right;
+    }
+
+    .korisnik-pregled-datum {
+        padding: 3px 0;
+        border-bottom: 1px solid #eceef2;
+        font-size: 0.78rem;
+        line-height: 1.35;
+    }
+
+    .korisnik-pregled-datum .korisnik-pregled-vrednost {
+        display: block;
+        text-align: left;
+        font-size: 0.77rem;
+    }
 </style>
 <div class="sekcija-fiksni-vrh">
     <div class="sekcija-fiksni-deo d-flex align-items-center flex-wrap">
@@ -195,51 +272,72 @@
                     data-toggle="collapse" data-target="#korisnik_pregled_podaci"></span>
             </div>
             <div id="korisnik_pregled_podaci" class="collapse" data-parent="#korisnik_accordion">
-                <div style="margin-top: 5px; margin-bottom: 5px;">
-                    <span style="color: #000;">Прва посјета:</span> <span id="first-visit">-</span>
-                </div>
-                <div style="margin-bottom: 5px;">
-                    <span style="color: #000;">Посљедња посјета:</span> <span id="last-visit">-</span>
-                </div>
-                <div style="margin-bottom: 5px;">
-                    <span style="color: #000;">Број пријава:</span> <span id="login-count">-</span>
-                </div>
-                <div style="margin-bottom: 5px;">
-                    <span style="color: #000;">Ставки:</span> <span id="items-count">-</span>
-                </div>
-                <div style="margin-bottom: 5px;">
-                    <span style="color: #000;">Догађаја:</span> <span id="events-count">-</span>
-                </div>
-                <div style="margin-bottom: 5px;">
-                    <span style="color: #000;">Записа:</span> <span id="records-count">-</span>
-                </div>
-                <div style="margin-bottom: 5px;">
-                    <span style="color: #000;">Бодови сарадника:</span> <strong id="user-points-count">0</strong>
-                </div>
-                <div id="user-support-row" style="margin-bottom: 5px; display: none;">
-                    <span style="color: #000;">Подршка пројекту:</span> <strong id="user-support-label" style="color: #b87000;">-</strong>
-                </div>
-            </div>
+                <div class="korisnik-pregled-grid">
+                    <!-- Колона 1: Мој налог -->
+                    <div class="korisnik-pregled-kartica">
+                        <div class="korisnik-pregled-naslov">
+                            <i class="bi bi-person-badge"></i> Мој налог
+                        </div>
+                        <div class="korisnik-pregled-datum">
+                            <span class="korisnik-pregled-oznaka">Прва посјета:</span>
+                            <span id="first-visit" class="korisnik-pregled-vrednost">-</span>
+                        </div>
+                        <div class="korisnik-pregled-datum">
+                            <span class="korisnik-pregled-oznaka">Посљедња посјета:</span>
+                            <span id="last-visit" class="korisnik-pregled-vrednost">-</span>
+                        </div>
+                        <div class="korisnik-pregled-red">
+                            <span class="korisnik-pregled-oznaka">Број пријава:</span>
+                            <span id="login-count" class="korisnik-pregled-vrednost">-</span>
+                        </div>
+                        <div class="korisnik-pregled-red">
+                            <span class="korisnik-pregled-oznaka">Ставки:</span>
+                            <span id="items-count" class="korisnik-pregled-vrednost">-</span>
+                        </div>
+                        <div class="korisnik-pregled-red">
+                            <span class="korisnik-pregled-oznaka">Догађаја:</span>
+                            <span id="events-count" class="korisnik-pregled-vrednost">-</span>
+                        </div>
+                        <div class="korisnik-pregled-red">
+                            <span class="korisnik-pregled-oznaka">Записа:</span>
+                            <span id="records-count" class="korisnik-pregled-vrednost">-</span>
+                        </div>
+                        <div class="korisnik-pregled-red">
+                            <span class="korisnik-pregled-oznaka">Бодови сарадника:</span>
+                            <strong id="user-points-count" class="korisnik-pregled-vrednost" style="color: #b87000;">0</strong>
+                        </div>
+                        <div id="user-support-row" class="korisnik-pregled-red" style="display: none;">
+                            <span class="korisnik-pregled-oznaka">Подршка пројекту:</span>
+                            <strong id="user-support-label" class="korisnik-pregled-vrednost" style="color: #b87000;">-</strong>
+                        </div>
+                    </div>
 
-            <div id="korisnik_posljednje" class="mt-2"><strong>од посљедње посјете</strong> <span
-                    class="bi bi-arrows-expand ml-2" data-toggle="collapse"
-                    data-target="#korisnik_posljednje_podaci"></span>
-            </div>
-            <div id="korisnik_posljednje_podaci" class="collapse" data-parent="#korisnik_accordion">
-                <div style="margin-top: 5px; margin-bottom: 5px;">
-                    <span style="color: #000;">Новости:</span> <span id="news-since-last">-</span>
-                </div>
-                <div style="margin-bottom: 5px;">
-                    <span style="color: #000;">Тема:</span> <span id="topics-since-last">-</span>
-                </div>
-                <div style="margin-bottom: 5px;">
-                    <span style="color: #000;">Ставки:</span> <span id="items-since-last">-</span>
-                </div>
-                <div style="margin-bottom: 5px;">
-                    <span style="color: #000;">Догађаја:</span> <span id="events-since-last">-</span>
-                </div>
-                <div style="margin-bottom: 5px;">
-                    <span style="color: #000;">Записа:</span> <span id="records-since-last">-</span>
+                    <!-- Колона 2: Од посљедње посјете -->
+                    <div class="korisnik-pregled-kartica">
+                        <div class="korisnik-pregled-naslov">
+                            <i class="bi bi-clock-history"></i> Од посљедње посјете
+                        </div>
+                        <div class="korisnik-pregled-red">
+                            <span class="korisnik-pregled-oznaka">Новости:</span>
+                            <span id="news-since-last" class="korisnik-pregled-vrednost">-</span>
+                        </div>
+                        <div class="korisnik-pregled-red">
+                            <span class="korisnik-pregled-oznaka">Тема:</span>
+                            <span id="topics-since-last" class="korisnik-pregled-vrednost">-</span>
+                        </div>
+                        <div class="korisnik-pregled-red">
+                            <span class="korisnik-pregled-oznaka">Ставки:</span>
+                            <span id="items-since-last" class="korisnik-pregled-vrednost">-</span>
+                        </div>
+                        <div class="korisnik-pregled-red">
+                            <span class="korisnik-pregled-oznaka">Догађаја:</span>
+                            <span id="events-since-last" class="korisnik-pregled-vrednost">-</span>
+                        </div>
+                        <div class="korisnik-pregled-red">
+                            <span class="korisnik-pregled-oznaka">Записа:</span>
+                            <span id="records-since-last" class="korisnik-pregled-vrednost">-</span>
+                        </div>
+                    </div>
                 </div>
             </div>
 

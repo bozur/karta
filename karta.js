@@ -109,9 +109,42 @@ window.closeWelcomeIntroModal = function (shouldMarkSeen) {
 
 //da se karta i sloj prilagode promenama
 $(document).ready(function () {
-    // Check authentication immediately
-    $.get('api/check-auth')
+    var isSkolaEntry = false;
+    try {
+        var entryParams = new URLSearchParams(window.location.search || '');
+        isSkolaEntry = entryParams.get('skola') === '1';
+    } catch (e) {}
+
+    function enterGuestSkolaMode() {
+        window.guestSkolaMode = true;
+        window.currentUserId = 0;
+        // Hide all tabs except Škola and Exit/Login
+        $('#navodi .nav-item').not('#skola_tab_icon, #logout-link').hide();
+        $('#logout-link').attr('title', 'пријава / излаз');
+        $('#logout-link .nav-label').text('Пријава / Излаз');
+        // Remove intro overlays quickly so map is clean for learning
+        setTimeout(function () {
+            if (window.skadarMarker && karta && karta.hasLayer(window.skadarMarker)) {
+                karta.removeLayer(window.skadarMarker);
+            }
+            if (window.vardilPolygon && karta && karta.hasLayer(window.vardilPolygon)) {
+                karta.removeLayer(window.vardilPolygon);
+            }
+            $('#skola_tab_icon').trigger('click');
+        }, 250);
+    }
+
+    // Check authentication immediately (use optional=1 in ?skola=1 mode to avoid console 401)
+    $.get(isSkolaEntry ? 'api/check-auth?optional=1' : 'api/check-auth')
         .done(function (data) {
+            if (!data || !data.user) {
+                if (isSkolaEntry) {
+                    enterGuestSkolaMode();
+                } else {
+                    window.location.href = 'index.html';
+                }
+                return;
+            }
             window.currentUserIsOwner = Boolean(data.is_owner);
             window.currentUserEditorTemaIds = Array.isArray(data.editor_tema_ids)
                 ? data.editor_tema_ids.map(Number)
@@ -158,6 +191,18 @@ $(document).ready(function () {
                     window.MyMaps.loadAndApplyStartup(Boolean(initialOpenParam));
                 }
 
+                // If user opened karta.html?skola=1 while logged in, open Škola tab automatically
+                var initialSkolaParam = false;
+                try {
+                    var skolaUrlParams = new URLSearchParams(window.location.search || '');
+                    initialSkolaParam = skolaUrlParams.get('skola') === '1';
+                } catch (e) {}
+                if (initialSkolaParam && !initialOpenParam) {
+                    setTimeout(function () {
+                        $('#skola_tab_icon').trigger('click');
+                    }, 350);
+                }
+
                 // Gradually fade out Skadar marker and Vardil polygon after 5 seconds (only if no deep link opened)
                 if (!initialOpenParam) setTimeout(function () {
                     var fadeDurationMs = 3500;
@@ -197,11 +242,19 @@ $(document).ready(function () {
             }
         })
         .fail(function () {
-            window.location.href = 'index.html';
+            if (isSkolaEntry) {
+                enterGuestSkolaMode();
+            } else {
+                window.location.href = 'index.html';
+            }
         });
 
     // Logout handler
     $('#logout-link').click(function () {
+        if (window.guestSkolaMode) {
+            window.location.href = 'index.html';
+            return;
+        }
         $.post('api/logout', function () {
             window.location.href = 'index.html';
         });

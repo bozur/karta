@@ -256,6 +256,126 @@ async function ensureTableXBboxSchema(client) {
     console.log(`✓ table_X bbox columns and indexes verified (${tables.length} tables, ${totalBackfilled} rows backfilled)`);
 }
 
+async function ensureSkolaSchema(client) {
+    try {
+        await client.query(`
+            CREATE TABLE IF NOT EXISTS skola_oblasti (
+                id SERIAL PRIMARY KEY,
+                razred INTEGER NOT NULL,
+                predmet VARCHAR(40) NOT NULL,
+                slug VARCHAR(120) UNIQUE NOT NULL,
+                naziv VARCHAR(220) NOT NULL,
+                kratak_opis TEXT,
+                teze JSONB DEFAULT '[]'::jsonb,
+                centar_lat DOUBLE PRECISION,
+                centar_lng DOUBLE PRECISION,
+                zum INTEGER DEFAULT 7,
+                redosled INTEGER DEFAULT 1,
+                planirani_broj INTEGER DEFAULT 6,
+                aktivan BOOLEAN DEFAULT TRUE,
+                kreirano TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            );
+
+            CREATE TABLE IF NOT EXISTS skola_stavke (
+                id SERIAL PRIMARY KEY,
+                oblast_id INTEGER NOT NULL REFERENCES skola_oblasti(id) ON DELETE CASCADE,
+                naziv VARCHAR(220) NOT NULL,
+                alternativni_nazivi TEXT,
+                tip_geometrije VARCHAR(20) NOT NULL DEFAULT 'Point',
+                geometrija JSONB NOT NULL,
+                godina INTEGER,
+                godina_tekst VARCHAR(60),
+                opis TEXT,
+                kategorija VARCHAR(60),
+                redosled INTEGER DEFAULT 1
+            );
+
+            CREATE INDEX IF NOT EXISTS idx_skola_stavke_oblast ON skola_stavke(oblast_id, redosled);
+
+            CREATE TABLE IF NOT EXISTS skola_rezultati (
+                id SERIAL PRIMARY KEY,
+                kod VARCHAR(24) UNIQUE NOT NULL,
+                korisnik_id INTEGER,
+                oblast_id INTEGER REFERENCES skola_oblasti(id) ON DELETE SET NULL,
+                tip_testa VARCHAR(40) NOT NULL,
+                ime_ucenika VARCHAR(120),
+                odeljenje VARCHAR(40),
+                tacnih INTEGER NOT NULL DEFAULT 0,
+                ukupno INTEGER NOT NULL DEFAULT 0,
+                ukupno_odstupanje_m INTEGER,
+                vreme_sek INTEGER,
+                detalji JSONB,
+                kreirano TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+            );
+
+            CREATE INDEX IF NOT EXISTS idx_skola_rezultati_korisnik ON skola_rezultati(korisnik_id, kreirano DESC);
+        `);
+
+        const { SKOLA_SEED_OBLASTI } = require('./data/skola_seed');
+        for (const obl of SKOLA_SEED_OBLASTI) {
+            const ins = await client.query(`
+                INSERT INTO skola_oblasti
+                    (razred, predmet, slug, naziv, kratak_opis, teze, centar_lat, centar_lng, zum, redosled, planirani_broj)
+                VALUES ($1, $2, $3, $4, $5, $6::jsonb, $7, $8, $9, $10, $11)
+                ON CONFLICT (slug) DO NOTHING
+                RETURNING id
+            `, [
+                obl.razred,
+                obl.predmet,
+                obl.slug,
+                obl.naziv,
+                obl.kratak_opis || '',
+                JSON.stringify(obl.teze || []),
+                obl.centar_lat || 44.0,
+                obl.centar_lng || 20.9,
+                obl.zum || 7,
+                obl.redosled || 1,
+                obl.planirani_broj || (obl.stavke ? obl.stavke.length : 6)
+            ]);
+
+            if (ins.rows.length > 0 && Array.isArray(obl.stavke)) {
+                const oblastId = ins.rows[0].id;
+                for (const st of obl.stavke) {
+                    await client.query(`
+                        INSERT INTO skola_stavke
+                            (oblast_id, naziv, alternativni_nazivi, tip_geometrije, geometrija, godina, godina_tekst, opis, kategorija, redosled)
+                        VALUES ($1, $2, $3, $4, $5::jsonb, $6, $7, $8, $9, $10)
+                    `, [
+                        oblastId,
+                        st.naziv,
+                        st.alternativni_nazivi || null,
+                        st.tip_geometrije || 'Point',
+                        JSON.stringify(st.geometrija),
+                        typeof st.godina === 'number' ? st.godina : null,
+                        st.godina_tekst || null,
+                        st.opis || '',
+                        st.kategorija || null,
+                        st.redosled || 1
+                    ]);
+                }
+            } else if (Array.isArray(obl.stavke)) {
+                // Sync upgraded LineString/Polygon geometries for existing seed items
+                const existingObl = await client.query(`SELECT id FROM skola_oblasti WHERE slug = $1`, [obl.slug]);
+                if (existingObl.rows.length > 0) {
+                    const oblastId = existingObl.rows[0].id;
+                    for (const st of obl.stavke) {
+                        if (st.tip_geometrije && st.tip_geometrije !== 'Point') {
+                            await client.query(`
+                                UPDATE skola_stavke
+                                SET tip_geometrije = $1, geometrija = $2::jsonb
+                                WHERE oblast_id = $3 AND naziv = $4 AND tip_geometrije = 'Point'
+                            `, [st.tip_geometrije, JSON.stringify(st.geometrija), oblastId, st.naziv]);
+                        }
+                    }
+                }
+            }
+        }
+        console.log('✓ skola schema and seed data verified');
+    } catch (err) {
+        console.error('Error ensuring skola schema:', err.message);
+    }
+}
+
 const poolPromise = (async () => {
     let client;
     let attempts = 5;
@@ -595,6 +715,7 @@ const poolPromise = (async () => {
         console.log('✓ teme columns and sequences verified');
 
         await ensureTableXBboxSchema(client);
+        await ensureSkolaSchema(client);
 
         client.release();
 

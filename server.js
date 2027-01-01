@@ -616,7 +616,14 @@ const PUBLIC_API_PATHS = new Set([
 
 app.use('/api', (req, res, next) => {
     const fullPath = '/api' + req.path;
-    if (PUBLIC_API_PATHS.has(fullPath) || fullPath.startsWith('/api/public/')) {
+    if (
+        PUBLIC_API_PATHS.has(fullPath) ||
+        fullPath.startsWith('/api/public/') ||
+        fullPath === '/api/config/mapbox' ||
+        fullPath === '/api/skola/oblasti' ||
+        fullPath.startsWith('/api/skola/oblasti/') ||
+        fullPath === '/api/skola/rezultati'
+    ) {
         return next();
     }
     if (!req.session || !req.session.user) {
@@ -3564,6 +3571,9 @@ app.get('/api/check-auth', async (req, res) => {
             editor_tema_ids: editorTemaIds
         });
     } else {
+        if (req.query.optional === '1') {
+            return res.json({ authenticated: false, user: null });
+        }
         console.log('⚠ Auth check: No user session found');
         res.status(401).json({ error: 'Not authenticated' });
     }
@@ -10640,6 +10650,261 @@ app.delete('/api/urednik/posta/:id', async (req, res) => {
         res.json({ success: true });
     } catch (err) {
         res.status(500).json({ error: 'Грешка при брисању поруке.' });
+    }
+});
+
+// ============================================================================
+// ŠKOLA (SCHOOL CORNER) API — Curated curriculum, map items, tests & results
+// ============================================================================
+const skolaSubmitLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000,
+    max: 30,
+    standardHeaders: true,
+    legacyHeaders: false,
+    message: { error: 'Превише послатих тестова у кратком року. Покушајте поново за пар минута.' }
+});
+
+const skolaEmailLimiter = rateLimit({
+    windowMs: 60 * 60 * 1000,
+    max: 8,
+    standardHeaders: true,
+    legacyHeaders: false,
+    message: { error: 'Превише послатих извјештаја е-поштом у последњем сату. Покушајте касније.' }
+});
+
+function escapeHtmlSkola(str) {
+    return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+}
+
+// GET /api/skola/oblasti — Public read-only list of school topics with coverage stats
+app.get('/api/skola/oblasti', async (req, res) => {
+    try {
+        const razred = req.query.razred ? parseInt(req.query.razred, 10) : null;
+        const predmet = req.query.predmet ? String(req.query.predmet).trim() : null;
+
+        const params = [];
+        const where = ['o.aktivan = TRUE'];
+        if (Number.isInteger(razred) && razred >= 1 && razred <= 8) {
+            params.push(razred);
+            where.push(`o.razred = $${params.length}`);
+        }
+        if (predmet && ['svet_oko_nas', 'istorija', 'geografija'].includes(predmet)) {
+            params.push(predmet);
+            where.push(`o.predmet = $${params.length}`);
+        }
+
+        const result = await pool.query(`
+            SELECT
+                o.id, o.razred, o.predmet, o.slug, o.naziv, o.kratak_opis, o.teze,
+                o.centar_lat, o.centar_lng, o.zum, o.redosled, o.planirani_broj,
+                COUNT(s.id)::int AS broj_stavki,
+                COUNT(s.godina)::int AS broj_sa_godinom
+            FROM skola_oblasti o
+            LEFT JOIN skola_stavke s ON s.oblast_id = o.id
+            WHERE ${where.join(' AND ')}
+            GROUP BY o.id
+            ORDER BY o.razred ASC, o.predmet ASC, o.redosled ASC, o.id ASC
+        `, params);
+
+        const oblasti = result.rows.map(row => {
+            const plan = Math.max(1, parseInt(row.planirani_broj, 10) || 6);
+            const pokrivenost = Math.min(100, Math.round((row.broj_stavki / plan) * 100));
+            return { ...row, pokrivenost };
+        });
+
+        res.json({ oblasti });
+    } catch (err) {
+        console.error('Error fetching skola oblasti:', err.message);
+        res.status(500).json({ error: 'Грешка при учитавању школских области.' });
+    }
+});
+
+// GET /api/skola/oblasti/:id — Public read-only details and map items for a single school topic
+app.get('/api/skola/oblasti/:id', async (req, res) => {
+    const id = parseInt(req.params.id, 10);
+    if (!Number.isInteger(id) || id <= 0) {
+        return res.status(400).json({ error: 'Неисправан ID области.' });
+    }
+    try {
+        const oblRes = await pool.query(
+            `SELECT id, razred, predmet, slug, naziv, kratak_opis, teze, centar_lat, centar_lng, zum, planirani_broj
+             FROM skola_oblasti WHERE id = $1 AND aktivan = TRUE`,
+            [id]
+        );
+        if (oblRes.rows.length === 0) {
+            return res.status(404).json({ error: 'Област није пронађена.' });
+        }
+        const stavkeRes = await pool.query(
+            `SELECT id, oblast_id, naziv, alternativni_nazivi, tip_geometrije, geometrija, godina, godina_tekst, opis, kategorija, redosled
+             FROM skola_stavke WHERE oblast_id = $1 ORDER BY redosled ASC, id ASC`,
+            [id]
+        );
+        res.json({
+            oblast: oblRes.rows[0],
+            stavke: stavkeRes.rows
+        });
+    } catch (err) {
+        console.error('Error fetching skola oblast details:', err.message);
+        res.status(500).json({ error: 'Грешка при учитавању детаља области.' });
+    }
+});
+
+// GET /api/skola/moji-rezultati — Logged-in user's saved test history
+app.get('/api/skola/moji-rezultati', async (req, res) => {
+    if (!req.session || !req.session.user) {
+        return res.status(401).json({ error: 'Потребна је пријава за преглед сачуваних резултата.' });
+    }
+    try {
+        const result = await pool.query(`
+            SELECT r.id, r.kod, r.tip_testa, r.ime_ucenika, r.odeljenje, r.tacnih, r.ukupno,
+                   r.ukupno_odstupanje_m, r.vreme_sek, r.kreirano,
+                   o.naziv AS oblast_naziv, o.razred, o.predmet
+            FROM skola_rezultati r
+            LEFT JOIN skola_oblasti o ON o.id = r.oblast_id
+            WHERE r.korisnik_id = $1
+            ORDER BY r.kreirano DESC
+            LIMIT 25
+        `, [req.session.user.id]);
+        res.json({ rezultati: result.rows });
+    } catch (err) {
+        console.error('Error fetching moji skola rezultati:', err.message);
+        res.status(500).json({ error: 'Грешка при учитавању резултата.' });
+    }
+});
+
+// POST /api/skola/rezultati — Save test result (for logged-in users) and/or email report to teacher
+app.post('/api/skola/rezultati', skolaSubmitLimiter, (req, res, next) => {
+    if (req.body && req.body.nastavnik_eposta && String(req.body.nastavnik_eposta).trim()) {
+        return skolaEmailLimiter(req, res, next);
+    }
+    return next();
+}, async (req, res) => {
+    try {
+        const isLoggedIn = Boolean(req.session && req.session.user);
+        const oblastId = parseInt(req.body.oblast_id, 10);
+        const tipTesta = String(req.body.tip_testa || '').trim();
+        const imeUcenika = String(req.body.ime_ucenika || '').trim().slice(0, 100);
+        const odeljenje = String(req.body.odeljenje || '').trim().slice(0, 30);
+        const nastavnikEposta = String(req.body.nastavnik_eposta || '').trim().slice(0, 120);
+        const tacnih = Math.max(0, parseInt(req.body.tacnih, 10) || 0);
+        const ukupno = Math.max(1, Math.min(50, parseInt(req.body.ukupno, 10) || 1));
+        const ukupnoOdstupanjeM = req.body.ukupno_odstupanje_m !== undefined && req.body.ukupno_odstupanje_m !== null
+            ? Math.max(0, parseInt(req.body.ukupno_odstupanje_m, 10) || 0)
+            : null;
+        const vremeSek = Math.max(0, Math.min(7200, parseInt(req.body.vreme_sek, 10) || 0));
+        const detalji = Array.isArray(req.body.detalji) ? req.body.detalji.slice(0, 30) : [];
+
+        if (!Number.isInteger(oblastId) || oblastId <= 0) {
+            return res.status(400).json({ error: 'Неисправна област.' });
+        }
+        if (!['slepa_karta', 'pogodi_sa_karte', 'godina_dogadjaj', 'hronologija'].includes(tipTesta)) {
+            return res.status(400).json({ error: 'Неисправан тип теста.' });
+        }
+
+        const oblRes = await pool.query(
+            'SELECT id, razred, predmet, naziv FROM skola_oblasti WHERE id = $1',
+            [oblastId]
+        );
+        if (oblRes.rows.length === 0) {
+            return res.status(404).json({ error: 'Област није пронађена.' });
+        }
+        const oblast = oblRes.rows[0];
+        const kod = 'SK-' + crypto.randomBytes(3).toString('hex').toUpperCase();
+
+        // Save in DB for logged-in users (or when teacher email is requested as verification record)
+        let savedId = null;
+        if (isLoggedIn || nastavnikEposta) {
+            const ins = await pool.query(`
+                INSERT INTO skola_rezultati
+                    (kod, korisnik_id, oblast_id, tip_testa, ime_ucenika, odeljenje, tacnih, ukupno, ukupno_odstupanje_m, vreme_sek, detalji)
+                VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11::jsonb)
+                RETURNING id
+            `, [
+                kod,
+                isLoggedIn ? req.session.user.id : null,
+                oblastId,
+                tipTesta,
+                imeUcenika || (isLoggedIn ? (req.session.user.username || 'Ученик') : 'Ученик'),
+                odeljenje || null,
+                Math.min(tacnih, ukupno),
+                ukupno,
+                ukupnoOdstupanjeM,
+                vremeSek,
+                JSON.stringify(detalji)
+            ]);
+            savedId = ins.rows[0].id;
+        }
+
+        let emailSent = false;
+        if (nastavnikEposta) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(nastavnikEposta)) {
+                return res.status(400).json({ error: 'Неисправна адреса е-поште.' });
+            }
+
+            const tipNazivMap = {
+                slepa_karta: 'Слијепа карта (прецизност)',
+                pogodi_sa_karte: 'Погоди са карте',
+                godina_dogadjaj: 'Година ↔ Догађај / Битка',
+                hronologija: 'Хронолошка путања на карти'
+            };
+            const procenat = Math.round((Math.min(tacnih, ukupno) / ukupno) * 100);
+            const odstupanjeStr = ukupnoOdstupanjeM !== null
+                ? (ukupnoOdstupanjeM >= 1000
+                    ? `${(ukupnoOdstupanjeM / 1000).toFixed(1)} km`
+                    : `${ukupnoOdstupanjeM} m`)
+                : '—';
+            const min = Math.floor(vremeSek / 60);
+            const sek = String(vremeSek % 60).padStart(2, '0');
+            const detaljiRows = detalji.map((d, i) => `
+                <tr>
+                    <td style="padding:4px 8px;border-bottom:1px solid #eee;">${i + 1}.</td>
+                    <td style="padding:4px 8px;border-bottom:1px solid #eee;">${escapeHtmlSkola(d.pitanje || d.naziv || '')}</td>
+                    <td style="padding:4px 8px;border-bottom:1px solid #eee;color:${d.tacno ? '#198754' : '#dc3545'};font-weight:600;">${d.tacno ? 'Тачно' : 'Нетачно'}${d.odstupanje_tekst ? ' (' + escapeHtmlSkola(d.odstupanje_tekst) + ')' : ''}</td>
+                </tr>
+            `).join('');
+
+            const html = `
+                <div style="font-family:Arial,sans-serif;max-width:600px;margin:0 auto;color:#222;">
+                    <div style="background:#14181f;color:#f5a615;padding:12px 16px;border-radius:6px 6px 0 0;">
+                        <strong>КАРТА.СРБ — Школски кутак (Извјештај теста)</strong>
+                    </div>
+                    <div style="border:1px solid #dee2e6;border-top:none;padding:16px;border-radius:0 0 6px 6px;">
+                        <p style="margin:0 0 8px 0;"><strong>Ученик:</strong> ${escapeHtmlSkola(imeUcenika || 'Није унето')}${odeljenje ? ' (' + escapeHtmlSkola(odeljenje) + ')' : ''}</p>
+                        <p style="margin:0 0 8px 0;"><strong>Разред и област:</strong> ${oblast.razred}. разред — ${escapeHtmlSkola(oblast.naziv)}</p>
+                        <p style="margin:0 0 8px 0;"><strong>Тип теста:</strong> ${tipNazivMap[tipTesta] || tipTesta}</p>
+                        <p style="margin:0 0 8px 0;"><strong>Резултат:</strong> <strong>${Math.min(tacnih, ukupno)} / ${ukupno} (${procenat}%)</strong> | Вријеме: ${min}:${sek}${ukupnoOdstupanjeM !== null ? ' | Укупно одступање: ' + odstupanjeStr : ''}</p>
+                        <p style="margin:0 0 12px 0;font-size:12px;color:#666;">Верификациони код: <strong>${kod}</strong></p>
+                        ${detaljiRows ? `<table style="width:100%;border-collapse:collapse;font-size:13px;"><thead><tr style="background:#f8f9fa;"><th style="text-align:left;padding:5px 8px;">#</th><th style="text-align:left;padding:5px 8px;">Задатак</th><th style="text-align:left;padding:5px 8px;">Исход</th></tr></thead><tbody>${detaljiRows}</tbody></table>` : ''}
+                        <p style="margin:14px 0 0 0;font-size:11px;color:#777;">Ова порука је послата из школског кутка на платформи КАРТА.СРБ на захтјев ученика/родитеља.</p>
+                    </div>
+                </div>
+            `;
+
+            await sendEmail({
+                to: nastavnikEposta,
+                subject: `КАРТА.СРБ Школа: ${imeUcenika || 'Ученик'} (${oblast.razred}. разред) — ${Math.min(tacnih, ukupno)}/${ukupno}`,
+                html,
+                category: 'skola_rezultat'
+            });
+            emailSent = true;
+        }
+
+        res.json({
+            success: true,
+            id: savedId,
+            kod,
+            saved: Boolean(savedId),
+            email_sent: emailSent
+        });
+    } catch (err) {
+        console.error('Error saving/sending skola result:', err.message);
+        res.status(500).json({ error: 'Грешка при чувању или слању резултата теста.' });
     }
 });
 

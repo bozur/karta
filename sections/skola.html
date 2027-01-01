@@ -1,0 +1,353 @@
+<style>
+    .skola-guest-banner {
+        background: #fff8eb;
+        border: 1px solid #f2dca6;
+        border-left: 3px solid #f5a615;
+        border-radius: 5px;
+        padding: 8px 10px;
+        margin-top: 6px;
+        margin-bottom: 8px;
+        font-size: 0.78rem;
+        line-height: 1.4;
+        color: #333;
+        text-align: left;
+    }
+
+    .skola-razred-bar {
+        display: grid;
+        grid-template-columns: repeat(8, 1fr);
+        gap: 4px;
+        margin-top: 6px;
+        margin-bottom: 6px;
+    }
+
+    .skola-razred-btn {
+        border: 1px solid #ced4da;
+        background: #ffffff;
+        color: #333;
+        border-radius: 4px;
+        padding: 4px 0;
+        font-size: 0.8rem;
+        font-weight: 500;
+        cursor: pointer;
+        text-align: center;
+        transition: border-color 0.15s, background-color 0.15s;
+    }
+
+    .skola-razred-btn:hover {
+        border-color: #f5a615;
+        background: #fff8eb;
+    }
+
+    .skola-razred-btn.active {
+        background: #fff4dd;
+        border-color: #d98a00;
+        color: #111;
+        font-weight: 700;
+    }
+
+    .skola-predmet-bar {
+        display: flex;
+        border: 1px solid #ced4da;
+        border-radius: 4px;
+        overflow: hidden;
+        background: #eef0f2;
+        margin-bottom: 8px;
+    }
+
+    .skola-predmet-btn {
+        flex: 1;
+        border: none;
+        border-right: 1px solid #ced4da;
+        border-bottom: 2px solid transparent;
+        background: transparent;
+        color: #555;
+        padding: 6px 8px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+        text-align: center;
+        transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+    }
+
+    .skola-predmet-btn:last-child {
+        border-right: none;
+    }
+
+    .skola-predmet-btn:hover {
+        color: #111;
+        background: rgba(255, 255, 255, 0.6);
+    }
+
+    .skola-predmet-btn.active {
+        background: #ffffff;
+        color: #111;
+        border-bottom-color: #f5a615;
+    }
+
+    .skola-oblast-kartica {
+        background: #f8f9fa;
+        border: 1px solid #dee2e6;
+        border-left: 3px solid #f5a615;
+        border-radius: 6px;
+        padding: 9px 10px;
+        margin-bottom: 8px;
+        text-align: left;
+        cursor: pointer;
+        transition: border-color 0.15s, background-color 0.15s;
+    }
+
+    .skola-oblast-kartica:hover {
+        background: #fffaf0;
+        border-color: #f5a615;
+    }
+
+    .skola-oblast-naslov {
+        font-weight: 700;
+        font-size: 0.86rem;
+        color: #1c222d;
+        margin-bottom: 3px;
+        line-height: 1.3;
+    }
+
+    .skola-oblast-opis {
+        font-size: 0.78rem;
+        color: #555;
+        margin-bottom: 6px;
+        line-height: 1.35;
+    }
+
+    .skola-progress-wrap {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.73rem;
+        color: #666;
+    }
+
+    .skola-progress-bg {
+        flex: 1;
+        height: 5px;
+        background: #e2e5ea;
+        border-radius: 3px;
+        overflow: hidden;
+    }
+
+    .skola-progress-fill {
+        height: 100%;
+        background: #f5a615;
+        border-radius: 3px;
+    }
+
+    .skola-teze-box {
+        background: #fffaf0;
+        border: 1px solid #f0dfb8;
+        border-left: 3px solid #d98a00;
+        border-radius: 5px;
+        padding: 8px 10px;
+        margin-bottom: 8px;
+        text-align: left;
+        font-size: 0.8rem;
+        line-height: 1.45;
+    }
+
+    .skola-teze-box ul {
+        padding-left: 16px;
+        margin: 4px 0 0 0;
+    }
+
+    .skola-teze-box li {
+        margin-bottom: 3px;
+    }
+
+    .skola-stavka-red {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+        padding: 5px 7px;
+        border-bottom: 1px solid #eceef2;
+        font-size: 0.81rem;
+        cursor: pointer;
+        text-align: left;
+    }
+
+    .skola-stavka-red:hover {
+        background: #fff4dd;
+    }
+
+    .skola-test-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+        margin: 8px 0;
+    }
+
+    .skola-test-btn {
+        border: 1px solid #ced4da;
+        background: #fff;
+        border-radius: 6px;
+        padding: 7px 6px;
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: #222;
+        cursor: pointer;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 2px;
+        transition: all 0.15s;
+    }
+
+    .skola-test-btn:hover {
+        border-color: #f5a615;
+        background: #fff8eb;
+    }
+
+    .skola-test-btn i {
+        font-size: 1.05rem;
+        color: #d98a00;
+    }
+
+    .skola-test-btn small {
+        font-size: 0.69rem;
+        font-weight: 400;
+        color: #666;
+    }
+
+    .skola-quiz-box {
+        background: #fff;
+        border: 1px solid #f0c975;
+        border-radius: 6px;
+        padding: 10px;
+        text-align: left;
+        font-size: 0.83rem;
+    }
+
+    .skola-quiz-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 6px;
+        margin-bottom: 8px;
+        font-size: 0.78rem;
+        color: #555;
+    }
+
+    .skola-quiz-prompt {
+        font-size: 0.92rem;
+        font-weight: 700;
+        color: #1c222d;
+        margin-bottom: 8px;
+        line-height: 1.35;
+    }
+
+    .skola-quiz-feedback {
+        padding: 7px 9px;
+        border-radius: 5px;
+        font-size: 0.8rem;
+        margin-top: 8px;
+        line-height: 1.35;
+    }
+
+    .skola-quiz-feedback.ok {
+        background: #e9f7ef;
+        border: 1px solid #a9dfbf;
+        color: #145a32;
+    }
+
+    .skola-quiz-feedback.warn {
+        background: #fef9e7;
+        border: 1px solid #f9e79f;
+        color: #7d6608;
+    }
+
+    .skola-quiz-feedback.err {
+        background: #fdedec;
+        border: 1px solid #f5b7b1;
+        color: #78281f;
+    }
+
+    .skola-option-btn {
+        display: block;
+        width: 100%;
+        text-align: left;
+        margin-bottom: 5px;
+        padding: 6px 9px;
+        border: 1px solid #ced4da;
+        border-radius: 5px;
+        background: #f8f9fa;
+        font-size: 0.82rem;
+        cursor: pointer;
+    }
+
+    .skola-option-btn:hover {
+        border-color: #f5a615;
+        background: #fff8eb;
+    }
+
+    .skola-result-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 6px;
+        font-size: 0.77rem;
+        padding: 4px 0;
+        border-bottom: 1px solid #eef0f3;
+    }
+</style>
+
+<div class="sekcija-fiksni-vrh">
+    <div class="sekcija-fiksni-deo d-flex align-items-center justify-content-between">
+        <span class="naslov">Школа</span>
+        <button type="button" id="skola_clear_map_btn" class="btn btn-sm btn-outline-secondary"
+            style="display: none; padding: 1px 7px; font-size: 0.76rem;">
+            <i class="bi bi-eye-slash"></i> сакриј са карте
+        </button>
+    </div>
+
+    <div id="skola_guest_banner" class="skola-guest-banner sekcija-fiksni-deo" style="display: none;">
+        <i class="bi bi-info-circle-fill mr-1" style="color: #d98a00;"></i>
+        <strong>Ученички режим (без пријаве):</strong> можете учити на карти, радити све тестове и послати резултат наставнику.
+        За чување историје резултата и прављење својих радова потребна је бесплатна пријава.
+        <a href="index.html" style="font-weight: 600; color: #8a5600; text-decoration: underline; margin-left: 4px;">Пријави се</a>
+    </div>
+
+    <!-- Селектори разреда и предмета -->
+    <div id="skola_filter_wrap" class="sekcija-fiksni-deo">
+        <div style="font-size: 0.74rem; color: #555; text-align: left; font-weight: 600;">Изабери разред:</div>
+        <div id="skola_razred_bar" class="skola-razred-bar">
+            <button type="button" class="skola-razred-btn" data-razred="1">1.</button>
+            <button type="button" class="skola-razred-btn" data-razred="2">2.</button>
+            <button type="button" class="skola-razred-btn" data-razred="3">3.</button>
+            <button type="button" class="skola-razred-btn" data-razred="4">4.</button>
+            <button type="button" class="skola-razred-btn" data-razred="5">5.</button>
+            <button type="button" class="skola-razred-btn" data-razred="6">6.</button>
+            <button type="button" class="skola-razred-btn" data-razred="7">7.</button>
+            <button type="button" class="skola-razred-btn" data-razred="8">8.</button>
+        </div>
+        <div id="skola_predmet_bar" class="skola-predmet-bar"></div>
+    </div>
+
+    <!-- Главни скрол садржај (листа области / детаљ области / активан тест) -->
+    <div id="skola_main_body" class="sekcija-lista-scroll" style="padding-top: 4px;">
+        <div id="skola_oblasti_view">
+            <div class="text-muted small py-3 text-center">Учитавање школских области...</div>
+        </div>
+
+        <div id="skola_detalj_view" style="display: none;"></div>
+
+        <div id="skola_test_view" style="display: none;"></div>
+
+        <!-- Историја резултата (само за пријављене) -->
+        <div id="skola_moji_rezultati_wrap" class="mt-3 pt-2 border-top text-left" style="display: none;">
+            <div style="cursor: pointer; font-size: 0.82rem; font-weight: 600;" data-toggle="collapse"
+                data-target="#skola_moji_rezultati_lista">
+                <i class="bi bi-trophy mr-1" style="color: #d98a00;"></i>Моји сачувани резултати
+                <span class="bi bi-arrows-expand ml-1"></span>
+            </div>
+            <div id="skola_moji_rezultati_lista" class="collapse mt-2"></div>
+        </div>
+    </div>
+</div>

@@ -34,6 +34,7 @@
   <link rel="manifest" href="/manifest.webmanifest">
   <meta name="theme-color" content="#14181f">
   <link rel="apple-touch-icon" href="/slike/pwa/apple-touch-icon.png">
+  <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Карта.СРБ">
@@ -50,7 +51,7 @@
     integrity="sha384-ZMP7rVo3mIykV+2+9J3UJ46jBk0WLaUAdn689aCwoqbBJiSnjAK/l8WvCWPIPm49"
     crossorigin="anonymous"></script>
 
-  <link rel="stylesheet" href="css/custom.css?v=15">
+  <link rel="stylesheet" href="css/custom.css?v=16">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.0/font/bootstrap-icons.css">
 
 
@@ -155,6 +156,14 @@
                   <label id="newuserenter0" class="col-form-label col-12 errorTxt" title=""></label>
                 </div>
               </form>
+            </div>
+
+            <!-- Улаз за школу без пријаве (исти стил као Google дугме) -->
+            <div class="text-center mt-3 mb-1">
+              <a href="karta.html?skola=1" id="guest-skola-btn" class="btn">
+                <i class="bi bi-book"></i>
+                <span>УЂИ КАО УЧЕНИК — БЕЗ ПРИЈАВЕ</span>
+              </a>
             </div>
           </div>
 
