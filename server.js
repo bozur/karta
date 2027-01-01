@@ -10952,7 +10952,13 @@ app.post('/api/skola/rezultati', skolaSubmitLimiter, (req, res, next) => {
         }
 
         let emailSent = false;
-        if (nastavnikEposta) {
+        // Never spend server Resend email quota for unauthenticated guests
+        if (nastavnikEposta && !isLoggedIn) {
+            return res.status(403).json({
+                error: 'Слање извјештаја са сервера није доступно без пријаве. Користите дугме „Копирај извјештај“ или „Отвори у мојој е-пошти“.'
+            });
+        }
+        if (nastavnikEposta && isLoggedIn) {
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
             if (!emailRegex.test(nastavnikEposta)) {
                 return res.status(400).json({ error: 'Неисправна адреса е-поште.' });

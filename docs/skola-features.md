@@ -53,7 +53,7 @@ Publicly allowed in the `/api` auth middleware (alongside `/api/config/mapbox` s
 - `GET /api/skola/oblasti?razred=&predmet=&program=` — Lists active topics with item count, year count, and coverage %.
 - `GET /api/skola/oblasti/:id` — Returns full topic details and ordered `skola_stavke`.
 - `GET /api/skola/top?oblast_id=&tip_testa=` — Public leaderboard of Top 10 registered solvers (displaying only usernames, no personal data): per-topic/per-test (ranked by accuracy %, avg deviation for blind map, and time) or overall (ranked by passed distinct tests ≥80% and average accuracy).
-- `POST /api/skola/rezultati` — Protected by `skolaSubmitLimiter` (30 req / 15 min) and `skolaEmailLimiter` (8 emails / hour when `nastavnik_eposta` is provided). Auto-saved on quiz completion for logged-in users; optionally sends an HTML report email via `sendEmail`.
+- `POST /api/skola/rezultati` — Protected by `skolaSubmitLimiter` (30 req / 15 min) and `skolaEmailLimiter` (8 emails / hour). Auto-saved on quiz completion for logged-in users. Server-side email sending (`sendEmail`) is **blocked (`403`) for unauthenticated guests** so guest activity never consumes Resend quota; instead, the UI provides **„Копирај извјештај“** (for Viber/WhatsApp/email) and **„Пошаљи са своје е-поште“** (`mailto:`), which send from the student's/parent's own device at zero server cost.
 
 Authenticated only:
 - `GET /api/skola/napredak` — Returns best percentage per `(oblast_id, tip_testa)` for the logged-in user.

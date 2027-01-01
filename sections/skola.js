@@ -1171,57 +1171,76 @@
         });
 
         var $form = $('<div class="mt-3 pt-2 border-top">');
-        $form.append('<div style="font-size:0.8rem;font-weight:700;margin-bottom:6px;">Пошаљи резултат наставнику или сачувај:</div>');
+        $form.append('<div style="font-size:0.8rem;font-weight:700;margin-bottom:6px;">Подели резултат са наставником или родитељем:</div>');
         $form.append('<input type="text" id="skola_res_ime" class="form-control form-control-sm mb-1" placeholder="Име и презиме ученика" maxlength="100">');
         $form.append('<input type="text" id="skola_res_odeljenje" class="form-control form-control-sm mb-1" placeholder="Одељење (нпр. 7/2 — опционо)" maxlength="30">');
         $form.append('<input type="email" id="skola_res_eposta" class="form-control form-control-sm mb-2" placeholder="Е-пошта наставника или родитеља (опционо)" maxlength="120">');
 
-        var $sendBtn = $('<button type="button" class="btn btn-sm btn-warning font-weight-bold btn-block" style="color:#14181f;">')
-            .html('<i class="bi bi-send mr-1"></i>Пошаљи / сачувај резултат');
+        function buildPlainReportText() {
+            var ime = $('#skola_res_ime').val().trim() || 'Ученик';
+            var odeljenje = $('#skola_res_odeljenje').val().trim();
+            var rLabel = state.activeOblast.razred >= 9
+                ? ('Средња школа, ' + RAZRED_LABELS[state.activeOblast.razred] + ' разред')
+                : (state.activeOblast.razred + '. разред ОШ');
+            var lines = [
+                'КАРТА.СРБ — Школски кутак (Извјештај теста)',
+                'Ученик: ' + ime + (odeljenje ? ' (' + odeljenje + ')' : ''),
+                'Разред: ' + rLabel,
+                'Област: ' + state.activeOblast.naziv,
+                'Тест: ' + q.title,
+                'Резултат: ' + q.tacnih + ' / ' + q.ukupno + ' (' + procenat + '%)',
+                'Вријеме: ' + min + ':' + sek
+            ];
+            if (q.ukupnoOdstupanjeM !== null) {
+                lines.push('Укупно одступање: ' + formatDistanceMeters(q.ukupnoOdstupanjeM));
+            }
+            lines.push('');
+            lines.push('Задаци:');
+            q.detalji.forEach(function (d, i) {
+                lines.push((i + 1) + '. ' + d.pitanje + ' — ' + (d.tacno ? 'Тачно' : 'Нетачно') + (d.odstupanje_tekst ? ' (' + d.odstupanje_tekst + ')' : ''));
+            });
+            return lines.join('\n');
+        }
+
+        var $btnRow = $('<div class="d-flex flex-wrap" style="gap:6px;">');
+        var $copyBtn = $('<button type="button" class="btn btn-sm btn-warning font-weight-bold flex-fill" style="color:#14181f;">')
+            .html('<i class="bi bi-clipboard mr-1"></i>Копирај извјештај');
+        var $mailtoBtn = $('<button type="button" class="btn btn-sm btn-outline-secondary flex-fill">')
+            .html('<i class="bi bi-envelope mr-1"></i>Пошаљи са своје е-поште');
+        $btnRow.append($copyBtn, $mailtoBtn);
+
         var $status = $('<div id="skola_res_status" class="small mt-2" style="display:none;"></div>');
 
-        $sendBtn.on('click', function () {
-            var ime = $('#skola_res_ime').val().trim();
-            var odeljenje = $('#skola_res_odeljenje').val().trim();
-            var eposta = $('#skola_res_eposta').val().trim();
-
-            if (!window.guestSkolaMode || eposta) {
-                $sendBtn.prop('disabled', true).text('Слање...');
-                $.ajax({
-                    url: '/api/skola/rezultati',
-                    method: 'POST',
-                    contentType: 'application/json',
-                    data: JSON.stringify({
-                        oblast_id: state.activeOblast.id,
-                        tip_testa: q.tip,
-                        ime_ucenika: ime,
-                        odeljenje: odeljenje,
-                        nastavnik_eposta: eposta,
-                        tacnih: q.tacnih,
-                        ukupno: q.ukupno,
-                        ukupno_odstupanje_m: q.ukupnoOdstupanjeM,
-                        vreme_sek: elapsedSek,
-                        detalji: q.detalji
-                    }),
-                    success: function (res) {
-                        var msg = 'Резултат је забележен (код: <strong>' + escapeHtml(res.kod) + '</strong>).';
-                        if (res.email_sent) msg += ' Извјештај је послат на е-пошту!';
-                        $status.html(msg).css('color', '#198754').show();
-                        $sendBtn.text('Послато ✓');
-                        if (!window.guestSkolaMode) loadMojiRezultati();
-                    },
-                    error: function (xhr) {
-                        var errMsg = (xhr.responseJSON && xhr.responseJSON.error) || 'Грешка при слању резултата.';
-                        $status.text(errMsg).css('color', '#dc3545').show();
-                        $sendBtn.prop('disabled', false).html('<i class="bi bi-send mr-1"></i>Пошаљи / сачувај резултат');
-                    }
+        $copyBtn.on('click', function () {
+            var txt = buildPlainReportText();
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(txt).then(function () {
+                    $status.text('Извјештај је копиран! Налепите га у Viber, WhatsApp или е-пошту.').css('color', '#198754').show();
+                }).catch(function () {
+                    $status.text('Копирање није успело.').css('color', '#dc3545').show();
                 });
             } else {
-                $status.text('Унесите е-пошту наставника/родитеља за слање потврде, или се пријавите да сачувате резултат на налогу.').css('color', '#b87000').show();
+                var ta = document.createElement('textarea');
+                ta.value = txt;
+                document.body.appendChild(ta);
+                ta.select();
+                try { document.execCommand('copy'); } catch (e) {}
+                document.body.removeChild(ta);
+                $status.text('Извјештај је копиран! Налепите га у Viber, WhatsApp или е-пошту.').css('color', '#198754').show();
             }
         });
 
-        $form.append($sendBtn, $status);
+        $mailtoBtn.on('click', function () {
+            var to = $('#skola_res_eposta').val().trim();
+            var ime = $('#skola_res_ime').val().trim() || 'Ученик';
+            var subject = 'КАРТА.СРБ Школа: ' + ime + ' — ' + q.tacnih + '/' + q.ukupno + ' (' + procenat + '%)';
+            var body = buildPlainReportText();
+            window.location.href = 'mailto:' + encodeURIComponent(to) +
+                '?subject=' + encodeURIComponent(subject) +
+                '&body=' + encodeURIComponent(body);
+        });
+
+        $form.append($btnRow, $status);
         $box.append($form);
 
         var $actions = $('<div class="d-flex mt-3" style="gap:6px;">');
