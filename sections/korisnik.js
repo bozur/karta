@@ -507,6 +507,10 @@ function loadPresetAvatars(forceRefresh) {
 function initKorisnikSection() {
     console.log('Korisnik section initialized');
 
+    if (window.MyMaps && typeof window.MyMaps.bindPanelUI === 'function') {
+        window.MyMaps.bindPanelUI();
+    }
+
     // Load preset avatars into picker (always refresh eligibility)
     loadPresetAvatars(true);
 
@@ -514,6 +518,7 @@ function initKorisnikSection() {
     if (window.scrollToAvatarsOnOpen) {
         window.scrollToAvatarsOnOpen = false;
         window.korisnikAvatarTab = 'kolekcija';
+        $('#korisnik_mojakarta_podaci').removeClass('show');
         $('#korisnik_izmjeni_podaci').addClass('show');
         $('#avatar_picker_collapse').addClass('show');
         setTimeout(function () {

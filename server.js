@@ -575,7 +575,14 @@ app.use((req, res, next) => {
     next();
 });
 
-app.use(express.json({ limit: '1mb' }));
+const jsonParserDefault = express.json({ limit: '1mb' });
+const jsonParserMyMaps = express.json({ limit: '6mb' });
+app.use((req, res, next) => {
+    if (req.path === '/api/user/my-maps') {
+        return jsonParserMyMaps(req, res, next);
+    }
+    return jsonParserDefault(req, res, next);
+});
 app.use(express.urlencoded({ extended: true }));
 
 // Session configuration
@@ -3577,6 +3584,303 @@ app.post('/api/user/intro-seen', async (req, res) => {
     } catch (err) {
         console.error('Error marking intro video as seen:', err);
         res.status(500).json({ error: 'Database error' });
+    }
+});
+
+// ============================================================================
+// Moja karta (Personal Maps & Custom Home View)
+// ============================================================================
+let korisnikMojaKartaInitialized = false;
+async function ensureKorisnikMojaKartaTable(pool) {
+    if (korisnikMojaKartaInitialized) return;
+    await pool.request().query(`
+        CREATE TABLE IF NOT EXISTS korisnik_moja_karta (
+            korisnik_id INTEGER PRIMARY KEY REFERENCES korisnik(id) ON DELETE CASCADE,
+            home_view JSONB NOT NULL DEFAULT '{}'::jsonb,
+            maps JSONB NOT NULL DEFAULT '[]'::jsonb,
+            updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+        )
+    `);
+    korisnikMojaKartaInitialized = true;
+}
+
+const VALID_MY_MAPS_BASEMAPS = new Set(['teren', 'teren_clean', 'satelit', 'outdoors', 'dark', 'light']);
+const VALID_MY_MAPS_GEOM_TYPES = new Set(['Point', 'LineString', 'MultiLineString', 'Polygon', 'MultiPolygon']);
+const VALID_HEX_COLOR_RE = /^#[0-9a-fA-F]{6}$/;
+
+async function getUserMyMapsQuota(pool, userId) {
+    const [eligibility, perms] = await Promise.all([
+        getUserAvatarEligibility(pool, userId),
+        getUserPermissions(userId, pool)
+    ]);
+    const isEditorOrOwner = Boolean(perms && (perms.isOwner || (Array.isArray(perms.editorTemaIds) && perms.editorTemaIds.length > 0)));
+    const tier = isEditorOrOwner ? 3 : (eligibility.unlockedTier || 0);
+
+    if (tier >= 3) {
+        return { tier: 3, label: 'Задужбинар / Уредник', maxItems: 2000, maxMaps: 60, maxBytes: 5 * 1024 * 1024 };
+    }
+    if (tier === 2) {
+        return { tier: 2, label: 'Добротвор', maxItems: 1000, maxMaps: 40, maxBytes: Math.round(2.5 * 1024 * 1024) };
+    }
+    if (tier === 1) {
+        return { tier: 1, label: 'Пријатељ карте', maxItems: 400, maxMaps: 25, maxBytes: 1 * 1024 * 1024 };
+    }
+    return { tier: 0, label: 'Основни налог', maxItems: 200, maxMaps: 15, maxBytes: 500 * 1024 };
+}
+
+function isValidCoordPair(pair) {
+    return Array.isArray(pair) && pair.length >= 2 &&
+        Number.isFinite(Number(pair[0])) && Number.isFinite(Number(pair[1])) &&
+        Number(pair[0]) >= -180 && Number(pair[0]) <= 180 &&
+        Number(pair[1]) >= -90 && Number(pair[1]) <= 90;
+}
+
+function sanitizeGeometryCoords(type, coords) {
+    if (!Array.isArray(coords)) return null;
+    const roundCoord = (p) => [Math.round(Number(p[0]) * 1e6) / 1e6, Math.round(Number(p[1]) * 1e6) / 1e6];
+    if (type === 'Point') {
+        return isValidCoordPair(coords) ? roundCoord(coords) : null;
+    }
+    if (type === 'LineString') {
+        if (coords.length < 2) return null;
+        const out = [];
+        for (const p of coords) {
+            if (!isValidCoordPair(p)) return null;
+            out.push(roundCoord(p));
+        }
+        return out;
+    }
+    if (type === 'MultiLineString' || type === 'Polygon') {
+        if (coords.length < 1) return null;
+        const out = [];
+        for (const ring of coords) {
+            if (!Array.isArray(ring) || ring.length < (type === 'Polygon' ? 3 : 2)) return null;
+            const cleanRing = [];
+            for (const p of ring) {
+                if (!isValidCoordPair(p)) return null;
+                cleanRing.push(roundCoord(p));
+            }
+            out.push(cleanRing);
+        }
+        return out;
+    }
+    if (type === 'MultiPolygon') {
+        if (coords.length < 1) return null;
+        const out = [];
+        for (const poly of coords) {
+            const cleanPoly = sanitizeGeometryCoords('Polygon', poly);
+            if (!cleanPoly) return null;
+            out.push(cleanPoly);
+        }
+        return out;
+    }
+    return null;
+}
+
+function sanitizeHomeView(raw) {
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return {};
+    const out = {};
+    if (typeof raw.enabled === 'boolean') out.enabled = raw.enabled;
+    const lat = Number(raw.lat);
+    const lng = Number(raw.lng);
+    const zoom = Number(raw.zoom);
+    if (Number.isFinite(lat) && lat >= -85 && lat <= 85) out.lat = Math.round(lat * 1e6) / 1e6;
+    if (Number.isFinite(lng) && lng >= -180 && lng <= 180) out.lng = Math.round(lng * 1e6) / 1e6;
+    if (Number.isFinite(zoom) && zoom >= 1 && zoom <= 18) out.zoom = Math.round(zoom * 10) / 10;
+    if (typeof raw.basemap === 'string' && VALID_MY_MAPS_BASEMAPS.has(raw.basemap)) {
+        out.basemap = raw.basemap;
+    }
+    if (typeof raw.layersVisible === 'boolean') out.layersVisible = raw.layersVisible;
+    if (raw.autoOpenMapId === null || raw.autoOpenMapId === '') {
+        out.autoOpenMapId = null;
+    } else if (typeof raw.autoOpenMapId === 'string') {
+        out.autoOpenMapId = raw.autoOpenMapId.trim().slice(0, 64) || null;
+    }
+    return out;
+}
+
+function sanitizeMyMaps(rawMaps, quota) {
+    if (!Array.isArray(rawMaps)) {
+        return { error: 'Неисправан формат личних карата.' };
+    }
+    if (rawMaps.length > quota.maxMaps) {
+        return { error: `Достигнут је максималан број личних карата (${quota.maxMaps}) за ваш статус.` };
+    }
+    let totalItems = 0;
+    const sanitizedMaps = [];
+    const seenMapIds = new Set();
+
+    for (let i = 0; i < rawMaps.length; i++) {
+        const m = rawMaps[i];
+        if (!m || typeof m !== 'object') continue;
+        let mapId = typeof m.id === 'string' ? m.id.trim().slice(0, 64) : '';
+        if (!mapId || seenMapIds.has(mapId)) {
+            mapId = 'map_' + Date.now() + '_' + i;
+        }
+        seenMapIds.add(mapId);
+
+        const name = typeof m.name === 'string' ? m.name.trim().slice(0, 80) : '';
+        if (!name) {
+            return { error: 'Свака лична карта мора имати назив.' };
+        }
+        const template = typeof m.template === 'string' ? m.template.trim().slice(0, 32) : 'custom';
+        const color = (typeof m.color === 'string' && VALID_HEX_COLOR_RE.test(m.color)) ? m.color : '#e67e22';
+        const view = (m.view && typeof m.view === 'object') ? sanitizeHomeView(m.view) : null;
+
+        const rawFeatures = Array.isArray(m.features) ? m.features : [];
+        const cleanFeatures = [];
+        for (let j = 0; j < rawFeatures.length; j++) {
+            const f = rawFeatures[j];
+            if (!f || typeof f !== 'object' || !f.geometry || typeof f.geometry !== 'object') continue;
+            const gType = f.geometry.type;
+            if (!VALID_MY_MAPS_GEOM_TYPES.has(gType)) continue;
+            const cleanCoords = sanitizeGeometryCoords(gType, f.geometry.coordinates);
+            if (!cleanCoords) continue;
+
+            totalItems++;
+            if (totalItems > quota.maxItems) {
+                return { error: `Прекорачен је лимит од ${quota.maxItems} ставки за ваш статус (${quota.label}).` };
+            }
+
+            const p = (f.properties && typeof f.properties === 'object') ? f.properties : {};
+            const featId = (typeof p.id === 'string' && p.id.trim()) ? p.id.trim().slice(0, 64) : ('f_' + Date.now() + '_' + i + '_' + j);
+            const title = typeof p.title === 'string' ? p.title.trim().slice(0, 120) : '';
+            const description = typeof p.description === 'string' ? p.description.trim().slice(0, 2000) : '';
+            const datum0 = typeof p.datum0 === 'string' ? p.datum0.trim().slice(0, 40) : '';
+            const datum1 = typeof p.datum1 === 'string' ? p.datum1.trim().slice(0, 40) : '';
+            const fColor = (typeof p.color === 'string' && VALID_HEX_COLOR_RE.test(p.color)) ? p.color : color;
+            const icon = (typeof p.icon === 'string' && /^[a-z0-9-]{1,40}$/i.test(p.icon.trim())) ? p.icon.trim() : 'geo-alt-fill';
+
+            cleanFeatures.push({
+                type: 'Feature',
+                geometry: { type: gType, coordinates: cleanCoords },
+                properties: { id: featId, title, description, datum0, datum1, color: fColor, icon }
+            });
+        }
+
+        sanitizedMaps.push({
+            id: mapId,
+            name,
+            template,
+            color,
+            view: view && Object.keys(view).length > 0 ? view : null,
+            features: cleanFeatures
+        });
+    }
+
+    const byteSize = Buffer.byteLength(JSON.stringify(sanitizedMaps), 'utf8');
+    if (byteSize > quota.maxBytes) {
+        const kbLimit = Math.round(quota.maxBytes / 1024);
+        return { error: `Укупна величина података прелази лимит од ${kbLimit} KB за ваш статус (${quota.label}).` };
+    }
+
+    return { maps: sanitizedMaps, totalItems, byteSize };
+}
+
+// GET /api/user/my-maps
+app.get('/api/user/my-maps', async (req, res) => {
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Not authenticated' });
+    }
+    try {
+        const pool = await poolPromise;
+        await ensureKorisnikMojaKartaTable(pool);
+        const userId = req.session.user.id;
+
+        const [rowRes, quota] = await Promise.all([
+            pool.request()
+                .input('uid', sql.Int, userId)
+                .query('SELECT home_view, maps, updated_at FROM korisnik_moja_karta WHERE korisnik_id = @uid'),
+            getUserMyMapsQuota(pool, userId)
+        ]);
+
+        const row = rowRes.recordset && rowRes.recordset[0];
+        const homeView = (row && row.home_view && typeof row.home_view === 'object') ? row.home_view : {};
+        const maps = (row && Array.isArray(row.maps)) ? row.maps : [];
+
+        res.set('Cache-Control', 'no-store');
+        res.json({ home_view: homeView, maps, quota });
+    } catch (err) {
+        console.error('Error fetching user my-maps:', err);
+        res.status(500).json({ error: 'Грешка при учитавању личних карата.' });
+    }
+});
+
+// PUT /api/user/my-maps
+app.put('/api/user/my-maps', async (req, res) => {
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Not authenticated' });
+    }
+    try {
+        const pool = await poolPromise;
+        await ensureKorisnikMojaKartaTable(pool);
+        const userId = req.session.user.id;
+        const quota = await getUserMyMapsQuota(pool, userId);
+
+        const existingRes = await pool.request()
+            .input('uid', sql.Int, userId)
+            .query('SELECT home_view, maps FROM korisnik_moja_karta WHERE korisnik_id = @uid');
+        const existing = (existingRes.recordset && existingRes.recordset[0]) || { home_view: {}, maps: [] };
+
+        let nextHomeView = (existing.home_view && typeof existing.home_view === 'object') ? existing.home_view : {};
+        let nextMaps = Array.isArray(existing.maps) ? existing.maps : [];
+
+        if (req.body && Object.prototype.hasOwnProperty.call(req.body, 'home_view')) {
+            nextHomeView = sanitizeHomeView(req.body.home_view);
+        }
+        if (req.body && Object.prototype.hasOwnProperty.call(req.body, 'maps')) {
+            const check = sanitizeMyMaps(req.body.maps, quota);
+            if (check.error) {
+                return res.status(400).json({ error: check.error, quota });
+            }
+            nextMaps = check.maps;
+        }
+
+        // If autoOpenMapId points to a deleted map, clear it
+        if (nextHomeView.autoOpenMapId && !nextMaps.some(m => m.id === nextHomeView.autoOpenMapId)) {
+            nextHomeView.autoOpenMapId = null;
+        }
+
+        await pool.request()
+            .input('uid', sql.Int, userId)
+            .input('homeView', sql.NVarChar, JSON.stringify(nextHomeView))
+            .input('maps', sql.NVarChar, JSON.stringify(nextMaps))
+            .query(`
+                INSERT INTO korisnik_moja_karta (korisnik_id, home_view, maps, updated_at)
+                VALUES (@uid, CAST(@homeView AS JSONB), CAST(@maps AS JSONB), NOW())
+                ON CONFLICT (korisnik_id)
+                DO UPDATE SET
+                    home_view = EXCLUDED.home_view,
+                    maps = EXCLUDED.maps,
+                    updated_at = NOW()
+            `);
+
+        res.json({ success: true, home_view: nextHomeView, maps: nextMaps, quota });
+    } catch (err) {
+        console.error('Error saving user my-maps:', err);
+        res.status(500).json({ error: 'Грешка при чувању личних карата.' });
+    }
+});
+
+// DELETE /api/user/my-maps/home-view
+app.delete('/api/user/my-maps/home-view', async (req, res) => {
+    if (!req.session.user) {
+        return res.status(401).json({ error: 'Not authenticated' });
+    }
+    try {
+        const pool = await poolPromise;
+        await ensureKorisnikMojaKartaTable(pool);
+        await pool.request()
+            .input('uid', sql.Int, req.session.user.id)
+            .query(`
+                UPDATE korisnik_moja_karta
+                SET home_view = '{}'::jsonb, updated_at = NOW()
+                WHERE korisnik_id = @uid
+            `);
+        res.json({ success: true, home_view: {} });
+    } catch (err) {
+        console.error('Error resetting user home view:', err);
+        res.status(500).json({ error: 'Грешка при враћању почетног приказа.' });
     }
 });
 

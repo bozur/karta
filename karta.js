@@ -3,8 +3,13 @@ var drawnItems;
 var drawnControl;
 var tilelayer1_clean;
 var tilelayer2_clean;
+var tilelayer_outdoors;
+var tilelayer_dark;
+var tilelayer_light;
 
 window.layersVisible = true;
+window.currentBasemap = 'teren';
+window.pendingStartupBasemap = null;
 
 // Конфигурација уводног видеа (9:16 за телефон, 16:9 за десктоп/таблет)
 window.INTRO_VIDEO_CONFIG = {
@@ -146,6 +151,11 @@ $(document).ready(function () {
                     if (window.history && window.history.replaceState) {
                         window.history.replaceState({}, '', window.location.pathname);
                     }
+                }
+
+                // Load user's personal maps & custom home view (deep links always take precedence)
+                if (window.MyMaps && typeof window.MyMaps.loadAndApplyStartup === 'function') {
+                    window.MyMaps.loadAndApplyStartup(Boolean(initialOpenParam));
                 }
 
                 // Gradually fade out Skadar marker and Vardil polygon after 5 seconds (only if no deep link opened)
@@ -329,21 +339,87 @@ $(document).ready(function () {
         crossOrigin: 'anonymous'
     });
 
-        (window.layersVisible ? tilelayer1 : tilelayer1_clean).addTo(karta);
+    // Extra basemaps using existing Mapbox token
+        tilelayer_outdoors = L.tileLayer('https://api.mapbox.com/styles/v1/mapbox/outdoors-v12/tiles/{z}/{x}/{y}?access_token=' + encodeURIComponent(tokenDefault), {
+        maxZoom: 18,
+        attribution: '<a target="_blank" href="https://mapicons.mapsmarker.com/">Map Icons Collection</a> | Map data &copy; <a target="_blank" href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ' +
+            'Imagery © <a href="https://www.mapbox.com/">Mapbox</a>',
+        tileSize: 512,
+        zoomOffset: -1,
+        crossOrigin: 'anonymous'
+    });
+
+        tilelayer_dark = L.tileLayer('https://api.mapbox.com/styles/v1/mapbox/dark-v11/tiles/{z}/{x}/{y}?access_token=' + encodeURIComponent(tokenDefault), {
+        maxZoom: 18,
+        attribution: '<a target="_blank" href="https://mapicons.mapsmarker.com/">Map Icons Collection</a> | Map data &copy; <a target="_blank" href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ' +
+            'Imagery © <a href="https://www.mapbox.com/">Mapbox</a>',
+        tileSize: 512,
+        zoomOffset: -1,
+        crossOrigin: 'anonymous'
+    });
+
+        tilelayer_light = L.tileLayer('https://api.mapbox.com/styles/v1/mapbox/light-v11/tiles/{z}/{x}/{y}?access_token=' + encodeURIComponent(tokenDefault), {
+        maxZoom: 18,
+        attribution: '<a target="_blank" href="https://mapicons.mapsmarker.com/">Map Icons Collection</a> | Map data &copy; <a target="_blank" href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, ' +
+            'Imagery © <a href="https://www.mapbox.com/">Mapbox</a>',
+        tileSize: 512,
+        zoomOffset: -1,
+        crossOrigin: 'anonymous'
+    });
+
+        var initialKey = window.pendingStartupBasemap || window.currentBasemap || 'teren';
+        window.pendingStartupBasemap = null;
+        window.setMapBasemap(initialKey);
     }
+
+    window.setMapBasemap = function (basemapKey) {
+        var validKeys = ['teren', 'teren_clean', 'satelit', 'outdoors', 'dark', 'light'];
+        var key = validKeys.indexOf(basemapKey) !== -1 ? basemapKey : 'teren';
+        window.currentBasemap = key;
+
+        if (!karta || !tilelayer1 || !tilelayer2 || !tilelayer1_clean || !tilelayer2_clean) {
+            window.pendingStartupBasemap = key;
+            return;
+        }
+
+        [tilelayer1, tilelayer1_clean, tilelayer2, tilelayer2_clean, tilelayer_outdoors, tilelayer_dark, tilelayer_light].forEach(function (tl) {
+            if (tl && karta.hasLayer(tl)) karta.removeLayer(tl);
+        });
+
+        if (key === 'teren_clean') {
+            window.layersVisible = false;
+            karta.addLayer(tilelayer1_clean);
+            $('#promjena_karte').text('сателит');
+            $('#switch_slojevi').prop('checked', false);
+        } else if (key === 'satelit') {
+            karta.addLayer(window.layersVisible ? tilelayer2 : tilelayer2_clean);
+            $('#promjena_karte').text('терен');
+        } else if (key === 'outdoors' && tilelayer_outdoors) {
+            karta.addLayer(tilelayer_outdoors);
+            $('#promjena_karte').text('сателит');
+        } else if (key === 'dark' && tilelayer_dark) {
+            karta.addLayer(tilelayer_dark);
+            $('#promjena_karte').text('сателит');
+        } else if (key === 'light' && tilelayer_light) {
+            karta.addLayer(tilelayer_light);
+            $('#promjena_karte').text('сателит');
+        } else {
+            window.layersVisible = true;
+            karta.addLayer(tilelayer1);
+            $('#promjena_karte').text('сателит');
+            $('#switch_slojevi').prop('checked', true);
+        }
+
+        $(document).trigger('karta:basemapChanged', [key]);
+    };
 
     // Toggle function
     window.toggleMapLayers = function () {
         if (!karta || !tilelayer1 || !tilelayer2 || !tilelayer1_clean || !tilelayer2_clean) return;
-        var isSatellite = karta.hasLayer(tilelayer2) || karta.hasLayer(tilelayer2_clean);
-        if (karta.hasLayer(tilelayer1)) karta.removeLayer(tilelayer1);
-        if (karta.hasLayer(tilelayer1_clean)) karta.removeLayer(tilelayer1_clean);
-        if (karta.hasLayer(tilelayer2)) karta.removeLayer(tilelayer2);
-        if (karta.hasLayer(tilelayer2_clean)) karta.removeLayer(tilelayer2_clean);
-        if (isSatellite) {
-            karta.addLayer(window.layersVisible ? tilelayer2 : tilelayer2_clean);
-        } else {
-            karta.addLayer(window.layersVisible ? tilelayer1 : tilelayer1_clean);
+        if (window.currentBasemap === 'teren' || window.currentBasemap === 'teren_clean') {
+            window.setMapBasemap(window.layersVisible ? 'teren' : 'teren_clean');
+        } else if (window.currentBasemap === 'satelit') {
+            window.setMapBasemap('satelit');
         }
     };
 
@@ -1020,12 +1096,18 @@ $(document).ready(function () {
         // Check if teme drawing tool is active
         var temeDrawingActive = $('#teme_alat_checkbox').is(':checked');
 
+        // Check if Moja karta drawing tool is active
+        var mojaKartaDrawingActive = Boolean(window.MyMaps && typeof window.MyMaps.isDrawingActive === 'function' && window.MyMaps.isDrawingActive());
+
         if (dogadjajiMarkerActive && type === 'marker') {
             // Let događaji.js handle this marker
             console.log('Marker created - događaji tool active, skipping default handling');
             // Fire custom event for događaji section
             karta.fire('draw:created.dogadjaji', e);
             return; // Don't add to drawnItems or show popup
+        } else if (mojaKartaDrawingActive) {
+            karta.fire('draw:created.mojakarta', e);
+            return;
         } else if (temeDrawingActive) {
             // Let teme.js handle this drawing
             console.log('Drawing created - teme tool active, firing teme event');
@@ -1038,8 +1120,8 @@ $(document).ready(function () {
             layer.bindPopup('LatLng: ' + lat + ',' + lng).openPopup();
         }
 
-        // Add to drawnItems (except for događaji markers and teme drawings)
-        if (!dogadjajiMarkerActive && !temeDrawingActive) {
+        // Add to drawnItems (except for događaji markers, moja karta, and teme drawings)
+        if (!dogadjajiMarkerActive && !temeDrawingActive && !mojaKartaDrawingActive) {
             e.layer.addTo(drawnItems);
         }
     });
@@ -1143,16 +1225,10 @@ $(document).ready(function () {
     });
 
     $(document).on('click', '#promjena_karte', function () {
-        if (karta.hasLayer(tilelayer1) || karta.hasLayer(tilelayer1_clean)) {
-            karta.removeLayer(tilelayer1);
-            karta.removeLayer(tilelayer1_clean);
-            karta.addLayer(window.layersVisible ? tilelayer2 : tilelayer2_clean);
-            $(this).text('терен');
+        if (window.currentBasemap === 'satelit') {
+            window.setMapBasemap('teren');
         } else {
-            karta.removeLayer(tilelayer2);
-            karta.removeLayer(tilelayer2_clean);
-            karta.addLayer(window.layersVisible ? tilelayer1 : tilelayer1_clean);
-            $(this).text('сателит');
+            window.setMapBasemap('satelit');
         }
     });
 
