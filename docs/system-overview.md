@@ -2,8 +2,8 @@
 
 This document describes the overall application architecture, authentication system, and main pages (index.html and karta.html).
 
-**Last Updated:** 2026-12-15  
-**Files:** `index.html`, `index.js`, `karta.html`, `karta.js`, `pregled.html`, `js/pregled.js`, `server.js`, `.env`, `render.yaml`
+**Last Updated:** 2027-01-01  
+**Files:** `index.html`, `index.js`, `karta.html`, `karta.js`, `pregled.html`, `js/pregled.js`, `server.js`, `db.js`, `data/skola_seed.js`, `data/skola_seed_faza2.js`, `.env`, `render.yaml`
 
 ---
 
@@ -82,14 +82,15 @@ karta/
 │
 ├── sections/               # Tab content (HTML + JS)
 │   ├── teme.html/js
+│   ├── misljenja.html/js
 │   ├── dogadjaji.html/js
 │   ├── zapisi.html/js
 │   ├── opste.html/js
 │   ├── korisnik.html/js
 │   ├── urednik.html/js     # Admin/editor tab
 │   ├── podrska.html/js
-│   ├── kontakt.html/js
-│   └── uputstvo.html/js
+│   ├── pomoc.html/js       # Unified "Водич" tab (Instructions + Video + Contact)
+│   └── skola.html/js       # "Школа" tab (School Corner: grades 1-8 & I-IV, tests)
 │
 ├── database/               # SQL schema files
 │   ├── postgresql_schema.sql
@@ -118,7 +119,8 @@ karta/
 │   ├── opste-features.md
 │   ├── kontakt-features.md
 │   ├── podrska-features.md
-│   └── uputstvo-features.md
+│   ├── uputstvo-features.md
+│   └── skola-features.md
 │
 ├── render.yaml             # Render.com deployment config
 │
@@ -259,7 +261,7 @@ req.session.user = {
 
 ### Authentication Check
 
-**Endpoint:** `GET /api/check-auth`
+**Endpoint:** `GET /api/check-auth` (supports `?optional=1` for guest School mode)
 
 **Purpose:** Verify user is logged in  
 **Used By:** `karta.html` on page load
@@ -267,7 +269,9 @@ req.session.user = {
 **Process:**
 1. Check if `req.session.user` exists
 2. If yes: Return user data
-3. If no: Return 401, redirect to login
+3. If no:
+   - When `?optional=1` (guest entry via `karta.html?skola=1`): Return `200 OK` with `{ authenticated: false, user: null }` so the client cleanly enters guest School mode without a `401` console error.
+   - Otherwise: Return `401`, redirect to login.
 
 ---
 
@@ -319,6 +323,10 @@ req.session.user = {
 - "пријава" - Show login form
 - "заборављена лозинка" - Show forgot password
 - "нови корисник" - Show registration
+
+**Guest School Entry:**
+- Button `#guest-skola-btn` at the bottom of `#logform` (matching `#custom-google-btn` white-bordered style): **"УЂИ КАО УЧЕНИК — БЕЗ ПРИЈАВЕ"** linking to `karta.html?skola=1`.
+- Opens `karta.html` in guest School mode (`window.guestSkolaMode = true`): only the **Школа** tab and **Пријава / Излаз** are shown; no write access to main themes.
 
 ### Footer
 
@@ -373,18 +381,19 @@ req.session.user = {
 
 #### 3. Navigation Bar (`#navodi`)
 - **Position:** Top-right corner
-- **Icons:** Bootstrap Icons
+- **Icons:** Bootstrap Icons (`1.7.2`)
 - **Items:**
-  - `bi-layers` - Теме (teme)
-  - `bi-calendar3` - Догађаји (dogadjaji)
-  - `bi-folder` - Записи (zapisi)
-  - `bi-lightbulb` - Опште (opste)
-  - `bi-person` - Корисник (korisnik)
-  - `bi-pencil-square` - Уредник (urednik) - **Admin only**
-  - `bi-cash-coin` - Подршка (podrska)
-  - `bi-envelope` - Контакт (kontakt)
-  - `bi-question-circle` - Упутство (uputstvo)
-  - `bi-box-arrow-right` - Излаз (logout)
+  - `bi-menu-app-fill` - Уредник (`urednik`) - **Admin/Editor only**
+  - `bi-layers` - Теме (`teme`)
+  - `bi-chat-dots` - Мишљења (`misljenja`)
+  - `bi-calendar3` - Догађаји (`dogadjaji`)
+  - `bi-folder` - Записи (`zapisi`)
+  - `bi-lightbulb` - Опште (`opste`)
+  - `bi-person` - Корисник (`korisnik`)
+  - `bi-cash-coin` - Подршка (`podrska`)
+  - `bi-compass` - Водич (`pomoc` — unified Instructions, conditional Video Guide, and Contact form)
+  - `bi-book` - Школа (`skola` — School Corner, placed right next to Exit)
+  - `bi-box-arrow-right` - Излаз (`logout`)
 
 **Behavior:**
 - Click icon → Load corresponding section

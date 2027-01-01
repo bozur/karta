@@ -2,7 +2,7 @@
 
 This document describes all features and behaviors of the "korisnik" (user profile) tab for viewing and editing user information.
 
-**Last Updated:** 2026-12-21  
+**Last Updated:** 2027-01-01  
 **Files:** `sections/korisnik.html`, `sections/korisnik.js`, `css/custom.css`, `js/jquery-comments.js`, `server.js`, `slike/avatari/kolekcija/catalog.json`
 
 ---
@@ -47,16 +47,16 @@ The korisnik tab allows logged-in users to view their profile statistics and edi
 
 ### Statistics Panel ("Преглед")
 
-**Container:** Gray background box with rounded corners
+**Container:** Two-column responsive card grid (`.korisnik-pregled-grid`, collapses to 1 column below `480px`) combining **"Мој налог"** and **"Од посљедње посјете"** into a single accordion section (`#korisnik_pregled_podaci`) styled consistently with other tabs (`#f8f9fa` card, `#dee2e6` border, `3px solid #f5a615` left accent).
 
-| Field | Element ID | Format | Source |
-|-------|-----------|--------|--------|
-| Прва посјета | `#first-visit` | DD.MM.YYYY HH:MM | `pristup0` |
-| Посљедња посјета | `#last-visit` | DD.MM.YYYY HH:MM | `pristup1` |
-| Број пријава | `#login-count` | Integer | `brojac_pristupa` |
-| Ставки | `#items-count` | Integer | (Placeholder - not implemented) |
-| Записа | `#records-count` | Integer | (Placeholder - not implemented) |
-| Примједби | `#comments-count` | Integer | (Placeholder - not implemented) |
+| Column | Field | Element ID | Source |
+|--------|-------|-----------|--------|
+| Мој налог | Прва посјета | `#first-visit` | `pristup0` |
+| Мој налог | Посљедња посјета | `#last-visit` | `pristup1` |
+| Мој налог | Број пријава | `#login-count` | `brojac_pristupa` |
+| Мој налог | Ставки / Догађаја / Записа | `#items-count`, `#events-count`, `#records-count` | User contributions |
+| Мој налог | Бодови сарадника / Подршка | `#user-points-count`, `#user-support-label` | Points & support tier |
+| Од посљедње посјете | Новости / Тема / Ставки / Догађаја / Записа | `#news-since-last`, `#topics-since-last`, `#items-since-last`, `#events-since-last`, `#records-since-last` | Site delta since `pristup1` |
 
 ### Activity Panel ("Од посљедње посјете")
 

@@ -1,9 +1,12 @@
-# Kontakt (Contact) Tab - Feature Documentation
+# Kontakt (Contact) — Merged into "Водич" (`sections/pomoc.html/js`)
 
-This document describes all features and behaviors of the "kontakt" (contact) tab for user communication with administrators.
+> [!NOTE]
+> **Updated 2027-01-01:** The Contact form and recent sent messages list (`/api/kontakt`, `/api/kontakt/poruke`) are now integrated at the bottom of the unified **"Водич"** tab (`sections/pomoc.html`, `sections/pomoc.js`, icon `bi-compass`), where **контакт (пишите нам)** is open by default for returning users.
 
-**Last Updated:** 2025-12-31  
-**Files:** `sections/kontakt.html`, `sections/kontakt.js`
+This document describes the contact form behavior and API endpoints.
+
+**Last Updated:** 2027-01-01  
+**Files:** `sections/pomoc.html`, `sections/pomoc.js`, `server.js` (legacy: `sections/kontakt.html`, `sections/kontakt.js`)
 
 ---
 

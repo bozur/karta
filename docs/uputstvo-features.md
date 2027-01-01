@@ -1,9 +1,19 @@
-# Uputstvo (Instructions) Tab - Feature Documentation
+# Водич (Unified Instructions & Contact) — Feature Documentation
 
-This document describes all features and behaviors of the "uputstvo" (instructions) tab for displaying user guide and help content.
+> [!NOTE]
+> **Updated 2027-01-01:** The legacy `uputstvo` and `kontakt` tabs have been merged into a single **"Водич"** tab (`title2="pomoc"`, icon `bi-compass`, files `sections/pomoc.html` and `sections/pomoc.js`).
+>
+> **Layout:**
+> - **Top (always visible):** Intro text, Terms/Privacy links, and PWA install card (when applicable).
+> - **Single flat accordion (`#pomoc_accordion`):**
+>   1. **Кратки видео водич** (`bi-film`) — auto-expanded only if `!window.currentUserIntroSeen`; collapsed for returning users to save space.
+>   2. **теме**, **мишљења**, **догађаји**, **записи**, **опште**, **корисник**, **подршка**, **школа** — concise guides per tab.
+>   3. **контакт (пишите нам)** — placed at the bottom and **open by default** (`collapse show`) for returning users, with the contact form and last 10 sent messages.
 
-**Last Updated:** 2026-12-15  
-**Files:** `sections/uputstvo.html`, `sections/uputstvo.js`
+This document also preserves the legacy reference for `sections/uputstvo.html`.
+
+**Last Updated:** 2027-01-01  
+**Files:** `sections/pomoc.html`, `sections/pomoc.js` (replacing `sections/uputstvo.html`, `sections/uputstvo.js`)
 
 ---
 
