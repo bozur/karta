@@ -529,10 +529,8 @@ function formatDogadjajCardDate(pocetakStr, krajStr) {
     const clean = (s) => {
         if (!s) return '';
         let out = String(s).trim();
-        // Strip midnight dummy time "00:00:00" or "00:00"
-        out = out.replace(/\s+00:00(:00)?$/, '');
-        // Strip seconds on non-zero times
-        out = out.replace(/\s+(\d{1,2}:\d{2}):00$/, ' $1');
+        // Strip time part (including historical LMT offsets like "00:05:40") on compact cards
+        out = out.replace(/\s+\d{1,2}:\d{2}(:\d{2})?$/, '');
         // Make spacing crisp: "28. 6. 1389." -> "28.06.1389."
         const m = out.match(/^(\d{1,2})\.\s*(\d{1,2})\.\s*(-?\d{1,4})\.(\s*(?:п\.?\s*н\.?\s*е\.?|BC))?(.*)$/i);
         if (m) {
