@@ -36,6 +36,12 @@ function initializeZapisi() {
         handleSearch();
     });
 
+    $('#zapisi_trazi_reset').off('click').on('click', function () {
+        $('#zapisi_trazi_form')[0].reset();
+        $(this).hide();
+        loadLatestZapisi();
+    });
+
     // Initialize character counters and paste-truncation warnings
     bindZapisCharCounter('#unos_naziv', '#unos_naziv_counter', 255);
     bindZapisCharCounter('#unos_opis', '#unos_opis_counter', 500);
@@ -273,6 +279,7 @@ function handleSearch() {
     const filtered = hasZapisiFilters();
     const errorDiv = $('#trazi_error');
     const spinner = $('#trazi_cekanje');
+    $('#zapisi_trazi_reset').toggle(filtered);
 
     errorDiv.hide().text('');
     spinner.css('visibility', 'visible');
@@ -303,6 +310,44 @@ function handleSearch() {
         });
 }
 
+function formatZapisFileSize(bytes) {
+    const n = Number(bytes);
+    if (!Number.isFinite(n) || n <= 0) return '';
+    if (n < 1024) return `${n} B`;
+    if (n < 1024 * 1024) return `${Math.round(n / 1024)} KB`;
+    return `${(n / (1024 * 1024)).toFixed(1)} MB`;
+}
+
+function getZapisTypeInfo(fileType) {
+    const ft = String(fileType || '').toLowerCase();
+    if (ft.includes('pdf')) {
+        return { label: 'PDF', cls: 'zapis-type-pdf', icon: 'bi-file-earmark-pdf' };
+    }
+    if (ft.includes('image') || ft.includes('jpeg') || ft.includes('jpg') || ft.includes('png')) {
+        const label = ft.includes('png') ? 'PNG' : 'JPG';
+        return { label, cls: 'zapis-type-img', icon: 'bi-file-earmark-image' };
+    }
+    return { label: 'ДОК', cls: 'zapis-type-other', icon: 'bi-file-earmark-text' };
+}
+
+function formatZapisDate(iso) {
+    if (!iso) return '';
+    const d = new Date(iso);
+    if (isNaN(d.getTime())) return '';
+    const dd = String(d.getDate()).padStart(2, '0');
+    const mm = String(d.getMonth() + 1).padStart(2, '0');
+    return `${dd}.${mm}.${d.getFullYear()}.`;
+}
+
+function filterZapisiByTag(tagText) {
+    const clean = String(tagText || '').trim();
+    if (!clean) return;
+    $('#zapisi_trazi_form')[0].reset();
+    $('#trazi_tagovi').val(clean);
+    $('#zapisi_trazi_sadrzaj').collapse('show');
+    handleSearch();
+}
+
 function displaySearchResults(results, titleText) {
     const resultsBody = $('#zapisi_results_body');
     const resultsContainer = $('#zapisi_results');
@@ -326,9 +371,11 @@ function displaySearchResults(results, titleText) {
         results.forEach(result => {
             const item = $('<div class="zapis-item"></div>');
             const header = $('<div class="zapis-item-header"></div>');
-            const idBadge = $('<span class="zapis-id-badge"></span>')
-                .text(`#${result.id}`)
-                .attr('title', `ИД записа: ${result.id}`);
+            const titleWrap = $('<div class="zapis-item-title-wrap"></div>');
+
+            const typeInfo = getZapisTypeInfo(result.file_type);
+            const typeBadge = $(`<span class="zapis-type-badge ${typeInfo.cls}"><i class="bi ${typeInfo.icon}"></i> ${typeInfo.label}</span>`);
+
             const link = $('<a href="#" class="zapis-link"></a>')
                 .text(result.naziv || '')
                 .on('click', function (e) {
@@ -336,12 +383,60 @@ function displaySearchResults(results, titleText) {
                     viewZapis(result.id);
                 });
 
-            header.append(idBadge, link);
+            const idBadge = $('<span class="zapis-id-badge"></span>')
+                .text(`#${result.id}`)
+                .attr('title', `ИД записа: ${result.id}`);
+
+            const meta = $('<div class="zapis-item-meta"></div>');
+            meta.append(idBadge, typeBadge);
+            if (result.tema) {
+                meta.append($('<span class="zapis-meta-chip"></span>').append('<i class="bi bi-folder2"></i> ', document.createTextNode(result.tema)));
+            }
+            const sizeStr = formatZapisFileSize(result.file_size);
+            if (sizeStr) {
+                meta.append($('<span class="zapis-meta-chip"></span>').append('<i class="bi bi-hdd"></i> ', document.createTextNode(sizeStr)));
+            }
+            const dateStr = formatZapisDate(result.created_at);
+            if (dateStr) {
+                meta.append($('<span class="zapis-meta-chip"></span>').append('<i class="bi bi-calendar3"></i> ', document.createTextNode(dateStr)));
+            }
+            const evCount = parseInt(result.event_count, 10) || 0;
+            if (evCount > 0) {
+                meta.append(
+                    $('<span class="zapis-meta-chip" style="color:#8a5200;font-weight:600;" title="Број повезаних одобрених догађаја"></span>')
+                        .append('<i class="bi bi-link-45deg"></i> ', document.createTextNode(`${evCount} дог.`))
+                );
+            }
+            item.append(meta);
+
+            titleWrap.append(link);
+            header.append(titleWrap);
             item.append(header);
 
             if (result.opis) {
                 const opis = $('<div class="zapis-item-opis"></div>').text(result.opis);
                 item.append(opis);
+            }
+
+            if (result.tagovi) {
+                const tags = String(result.tagovi)
+                    .split(',')
+                    .map(t => t.trim())
+                    .filter(Boolean)
+                    .slice(0, 8);
+                if (tags.length > 0) {
+                    const tagsRow = $('<div class="zapis-item-tags"></div>');
+                    tags.forEach(t => {
+                        const chip = $('<button type="button" class="zapis-tag-btn"></button>')
+                            .text(`#${t}`)
+                            .attr('title', `Филтрирај по тагу: ${t}`)
+                            .on('click', function () {
+                                filterZapisiByTag(t);
+                            });
+                        tagsRow.append(chip);
+                    });
+                    item.append(tagsRow);
+                }
             }
 
             resultsBody.append(item);

@@ -2,8 +2,8 @@
 
 This document describes all features and behaviors of the "dogadjaji" (events) tab.
 
-**Last Updated:** 2025-12-31  
-**Files:** `sections/dogadjaji.html`, `sections/dogadjaji.js`
+**Last Updated:** 2027-01-02  
+**Files:** `sections/dogadjaji.html`, `sections/dogadjaji.js`, `karta.html`, `sections/urednik.html`, `sections/urednik.js`, `server.js`
 
 ---
 
@@ -20,9 +20,10 @@ The dogadjaji tab allows users to insert, search, and view historical events on 
 | Column | Type | Constraints | Description |
 |--------|------|-------------|-------------|
 | `id` | INT | PRIMARY KEY, IDENTITY(1,1) | Unique event identifier |
+| `naslov` | VARCHAR(160) | NULL (auto-added & backfilled) | Short display title shown in list cards & map popups (auto-derived from `opis` if blank via `ensureDogadjajiNaslovSchema()` / `deriveDogadjajNaslov()`) |
 | `pocetak` | DATETIME2 | NOT NULL | Event start date/time (required) |
 | `kraj` | DATETIME2 | NULL | Event end date/time (defaults to pocetak via trigger) |
-| `opis` | NVARCHAR(255) | NOT NULL | Event description (10-255 characters) |
+| `opis` | NVARCHAR(500) | NOT NULL | Full event description shown in `детаљи` (10–500 characters) |
 | `izvor` | NVARCHAR(50) | NULL | Source description |
 | `korisnik_id` | INT | NOT NULL, FK → `korisnik.id` | User who created the event |
 | `zapis` | INT | NULL | Reference to zapisi table (no FK constraint) |
@@ -54,7 +55,8 @@ The dogadjaji tab allows users to insert, search, and view historical events on 
 | Field | ID | Type | Required | Validation | Notes |
 |-------|-----|------|----------|------------|-------|
 | Корисник | `dogadjaji_unos_korisnik` | Hidden | Yes | Auto-populated | Current username from session |
-| Опис | `dogadjaji_unos_opis` | Textarea | Yes | Min 10 chars, Max 255 chars | Event description |
+| Наслов | `dogadjaji_unos_naslov` | Text | No | Max 160 chars | Optional short title (auto-generated from `opis` if empty) |
+| Опис | `dogadjaji_unos_opis` | Textarea | Yes | Min 10 chars, Max 500 chars | Full event description |
 | Почетак | `dogadjaji_unos_pocetak` | Flatpickr | Yes | Valid datetime | Event start time |
 | Крај | `dogadjaji_unos_kraj` | Flatpickr | No | Valid datetime, >= pocetak | Event end time |
 | Координате | `dogadjaji_unos_koordinate` | Text | No | WKT POINT format | Auto-populated by marker tool |
@@ -195,9 +197,16 @@ User checks "алат"
 
 | Field | ID | Type | Options |
 |-------|-----|------|---------|
-| Опис | `dogadjaji_trazi_opis` | Text | Free text search |
+| Наслов/Опис | `dogadjaji_trazi_opis` | Text | Free text search across `naslov` and `opis` (`ILIKE '%term%'`) |
 | Почетак | `dogadjaji_trazi_pocetak` | datetime-local | Date/time filter |
 | Крај | `dogadjaji_trazi_kraj` | datetime-local | Date/time filter |
+
+**Additional Controls & Unified Card Layout (`2027-01-02`):**
+- **Quick Filter:** **„Овог мјесеца (<текући мјесец>)“** filters events by `EXTRACT(MONTH FROM d.pocetak)` across all historical years (styled identically to **„сакриј са карте“** with `btn-outline-secondary` and `color: inherit` on the inner label).
+- **Sort Selector (`#dogadjaji_sort`):** `Најновије унесено` (`latest`), `Хронолошки (најстарије прво)` (`chrono_asc`), `Хронолошки (најновије прво)` (`chrono_desc`), plus **`очисти`** reset button.
+- **Source Filter Fix:** Selecting `одређено`/`неодређено` in `#dogadjaji_trazi_izvor` now properly checks `d.izvor IS NOT NULL AND TRIM(d.izvor) != ''` vs empty.
+- **Card Format:** White card matching `Записи`, `Мишљења`, and plain `новости` (`border: 1px solid #e3e6ea`, warm `#fffdf8`/`#f0c36d` hover). Top admin row starts with boxed `#ID`, followed by date pill (clean AD/BC format without midnight `00:00:00`), compact icon indicators for map location (`bi-geo-alt-fill`), source (`bi-bookmark-check`), direct clickable linked `запис` (`bi-file-earmark-text`), and right-aligned `детаљи` button (`bi-card-text`). Second row shows regular-weight `naslov` (bold in map popups and `#dogadjaj_layer` details).
+- **Automatic Schema Migration:** `ensureDogadjajiNaslovSchema()` runs automatically on server startup and lazily on API routes (`ALTER TABLE dogadjaji ADD COLUMN IF NOT EXISTS naslov VARCHAR(160)` + automatic backfill from first sentence/word-boundary of `opis`). No manual shell/SQL action required in production.
 | Извор | `dogadjaji_trazi_izvor` | Dropdown | "", "одређено" (1), "неодређено" (0) |
 | Просторно | `dogadjaji_trazi_prostorno` | Dropdown | "", "одређено" (1), "неодређено" (0) |
 | Временски | `dogadjaji_trazi_vremenski` | Dropdown | "", "одређено" (1), "неодређено" (0) |

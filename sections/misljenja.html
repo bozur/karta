@@ -4,52 +4,130 @@
     }
 
     .misljenje-item {
-        padding: 8px 6px;
-        border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+        padding: 8px 10px;
+        margin-bottom: 7px;
+        background: #fff;
+        border: 1px solid #e3e6ea;
+        border-radius: 6px;
         cursor: pointer;
-        transition: background-color 0.15s ease;
+        text-align: left;
+        transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
     }
 
     .misljenje-item:hover {
-        background-color: rgba(0, 0, 0, 0.05);
+        border-color: #f0c36d;
+        background-color: #fffdf8;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    .misljenje-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin-bottom: 4px;
+    }
+
+    .misljenje-top-left {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 5px;
+        min-width: 0;
+    }
+
+    .misljenje-id-badge {
+        display: inline-block;
+        flex-shrink: 0;
+        font-size: 0.72rem;
+        font-weight: 600;
+        color: #666;
+        background-color: #f1f3f5;
+        border: 1px solid #dee2e6;
+        border-radius: 3px;
+        padding: 0 5px;
+        line-height: 1.4;
+    }
+
+    .misljenje-tema {
+        display: inline-block;
+        font-size: 0.73rem;
+        font-weight: 700;
+        color: #7a4c00;
+        background: #fff4db;
+        border: 1px solid #f0c36d;
+        border-radius: 999px;
+        padding: 0 7px;
+        line-height: 1.45;
+    }
+
+    .misljenje-reply-pill {
+        display: inline-block;
+        font-size: 0.68rem;
+        font-weight: 600;
+        color: #555;
+        background: #f1f3f5;
+        border: 1px solid #dee2e6;
+        border-radius: 999px;
+        padding: 0 6px;
+        line-height: 1.4;
+    }
+
+    .misljenje-content {
+        font-size: 0.89rem;
+        line-height: 1.45;
+        color: #222;
+        word-break: break-word;
     }
 
     .misljenje-meta {
         display: flex;
         flex-wrap: wrap;
         align-items: center;
-        justify-content: space-between;
-        gap: 4px 8px;
-        font-size: 0.8rem;
+        gap: 6px 10px;
+        font-size: 0.73rem;
         color: #666;
-        margin-bottom: 4px;
+        margin-top: 5px;
     }
 
-    .misljenje-tema {
-        color: darkorange;
-        font-weight: 600;
-    }
-
-    .misljenje-content {
-        font-size: 0.9rem;
-        line-height: 1.35;
-        color: #222;
-        word-break: break-word;
+    .misljenje-meta-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
     }
 
     .misljenje-stats {
         display: inline-flex;
         align-items: center;
-        gap: 8px;
+        gap: 6px;
         white-space: nowrap;
+        font-size: 0.73rem;
     }
 
     .misljenje-up {
-        color: #2e7d32;
+        color: #1f6b24;
+        background: #eaf6eb;
+        border: 1px solid #c5e3c7;
+        border-radius: 999px;
+        padding: 0 6px;
+        line-height: 1.4;
     }
 
     .misljenje-down {
-        color: #c62828;
+        color: #a61c1c;
+        background: #fdecea;
+        border: 1px solid #f5c6cb;
+        border-radius: 999px;
+        padding: 0 6px;
+        line-height: 1.4;
+    }
+
+    .misljenje-replies-stat {
+        color: #555;
+        display: inline-flex;
+        align-items: center;
+        gap: 2px;
     }
 </style>
 

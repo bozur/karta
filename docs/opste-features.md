@@ -2,7 +2,7 @@
 
 This document describes all features and behaviors of the "opste" (general) tab for displaying news, statistics, and user rankings.
 
-**Last Updated:** 2026-12-15  
+**Last Updated:** 2027-01-02  
 **Files:** `sections/opste.html`, `sections/opste.js`, `server.js`
 
 ---
@@ -40,13 +40,15 @@ Display recent activity and updates on the platform.
 **Content Container:** `#opste_novosti_sadrzaj`  
 **Default State:** Expanded (`collapse show`)
 
-### Content Format
+### Content Format (`2027-01-02`)
 
-**Display:** Table with two columns
-- **Column 1:** Date (width: 120px)
-- **Column 2:** News description (auto width)
-
-**Hover Effect:** Light gray background (`rgba(0, 0, 0, 0.05)`)
+**Display:** Unified card list (`.novost-card` inside `#opste_novosti_tabela`), matching `Записи`, `Догађаји`, and `Мишљења`:
+- **Top admin row:** boxed `#ID` badge first on the left + date (`dd.mm.yyyy.`).
+- **Body:** full-width news text (`opis`).
+- **Importance styling:** conveyed purely by background tint and 3px left border (no extra text pills):
+  - Normal (`vaznost = 0`): white card, warm `#fffdf8`/`#f0c36d` hover.
+  - Important (`vaznost = 1`): soft amber background (`#fff8eb`) + `#f5a615` left border.
+  - Very important (`vaznost = 2`): soft red background (`#fdf2f2`) + `#d9534f` left border.
 
 ### Sample Data
 

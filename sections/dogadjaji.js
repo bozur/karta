@@ -33,6 +33,54 @@ function initializeDogadjaji() {
         handleDogadjajiSearch();
     });
 
+    const srMonths = ['јануар', 'фебруар', 'март', 'април', 'мај', 'јун', 'јул', 'август', 'септембар', 'октобар', 'новембар', 'децембар'];
+    const curMonthIdx = new Date().getMonth();
+    const curMonthNum = curMonthIdx + 1;
+    $('#dogadjaji_this_month_label').text(`Овог мјесеца (${srMonths[curMonthIdx]})`);
+    window.dogadjajiActiveMonth = null;
+
+    $('#dogadjaji_btn_this_month').off('click').on('click', function () {
+        if (window.dogadjajiActiveMonth === curMonthNum) {
+            window.dogadjajiActiveMonth = null;
+            $(this).removeClass('active');
+            this.blur();
+            $('#dogadjaji_sort').val('latest');
+            if (hasDogadjajiFilters()) {
+                handleDogadjajiSearch();
+            } else {
+                $('#dogadjaji_trazi_reset').hide();
+                loadLatestDogadjaji();
+            }
+        } else {
+            window.dogadjajiActiveMonth = curMonthNum;
+            $(this).addClass('active');
+            this.blur();
+            if ($('#dogadjaji_sort').val() === 'latest') {
+                $('#dogadjaji_sort').val('chrono_asc');
+            }
+            handleDogadjajiSearch();
+        }
+    });
+
+    $('#dogadjaji_sort').off('change').on('change', function () {
+        const chosen = $(this).val();
+        if (!hasDogadjajiFilters() && chosen === 'latest') {
+            $('#dogadjaji_trazi_reset').hide();
+            loadLatestDogadjaji();
+        } else {
+            handleDogadjajiSearch();
+        }
+    });
+
+    $('#dogadjaji_trazi_reset').off('click').on('click', function () {
+        $('#dogadjaji_trazi_form')[0].reset();
+        window.dogadjajiActiveMonth = null;
+        $('#dogadjaji_btn_this_month').removeClass('active');
+        $('#dogadjaji_sort').val('latest');
+        $(this).hide();
+        loadLatestDogadjaji();
+    });
+
     // Initialize marker tool functionality
     initializeMarkerTool();
 
@@ -40,6 +88,7 @@ function initializeDogadjaji() {
     initializeZapisAutocomplete();
 
     // Initialize character counters and paste-truncation warnings
+    bindDogadjajCharCounter('#dogadjaji_unos_naslov', '#dogadjaji_unos_naslov_counter', 160);
     bindDogadjajCharCounter('#dogadjaji_unos_opis', '#dogadjaji_unos_opis_counter', 500);
     bindDogadjajCharCounter('#dogadjaji_unos_izvor', '#dogadjaji_unos_izvor_counter', 500);
 
@@ -351,6 +400,7 @@ function handleDogadjajiInsert() {
 
     const formData = {
         korisnik: $('#dogadjaji_unos_korisnik').val(),
+        naslov: $('#dogadjaji_unos_naslov').val(),
         opis: $('#dogadjaji_unos_opis').val(),
         pocetak: $('#dogadjaji_unos_pocetak').val(),
         kraj: $('#dogadjaji_unos_kraj').val(),
@@ -439,6 +489,7 @@ function handleDogadjajiInsert() {
                 $('#dogadjaji_unos_zapis_search').val('');
                 $('#dogadjaji_unos_zapis_clear').hide();
                 $('#dogadjaji_unos_zapis_dropdown').hide();
+                $('#dogadjaji_unos_naslov_counter').css('color', '').text('0 / 160');
                 $('#dogadjaji_unos_opis_counter').css('color', '').text('0 / 500');
                 $('#dogadjaji_unos_izvor_counter').css('color', '').text('0 / 500');
                 $('#dogadjaji_unos_korisnik').val(sessionStorage.getItem('username') || 'TestUser');
@@ -469,8 +520,36 @@ function hasDogadjajiFilters() {
         ($('#dogadjaji_trazi_kraj').val() || '').trim() ||
         $('#dogadjaji_trazi_izvor').val() ||
         $('#dogadjaji_trazi_prostorno').val() ||
-        $('#dogadjaji_trazi_vremenski').val()
+        $('#dogadjaji_trazi_vremenski').val() ||
+        window.dogadjajiActiveMonth
     );
+}
+
+function formatDogadjajCardDate(pocetakStr, krajStr) {
+    const clean = (s) => {
+        if (!s) return '';
+        let out = String(s).trim();
+        // Strip midnight dummy time "00:00:00" or "00:00"
+        out = out.replace(/\s+00:00(:00)?$/, '');
+        // Strip seconds on non-zero times
+        out = out.replace(/\s+(\d{1,2}:\d{2}):00$/, ' $1');
+        // Make spacing crisp: "28. 6. 1389." -> "28.06.1389."
+        const m = out.match(/^(\d{1,2})\.\s*(\d{1,2})\.\s*(-?\d{1,4})\.(\s*(?:п\.?\s*н\.?\s*е\.?|BC))?(.*)$/i);
+        if (m) {
+            const dd = String(m[1]).padStart(2, '0');
+            const mm = String(m[2]).padStart(2, '0');
+            const yy = m[3];
+            const era = m[4] ? ' ' + m[4].trim() : '';
+            const rest = m[5] || '';
+            return `${dd}.${mm}.${yy}.${era}${rest}`;
+        }
+        return out;
+    };
+    const p = clean(pocetakStr);
+    const k = clean(krajStr);
+    if (!p && !k) return '';
+    if (!k || p === k) return p;
+    return `${p} — ${k}`;
 }
 
 function loadLatestDogadjaji() {
@@ -510,12 +589,15 @@ function handleDogadjajiSearch() {
         kraj: $('#dogadjaji_trazi_kraj').val(),
         izvor: $('#dogadjaji_trazi_izvor').val(),
         prostorno: $('#dogadjaji_trazi_prostorno').val(),
-        vremenski: $('#dogadjaji_trazi_vremenski').val()
+        vremenski: $('#dogadjaji_trazi_vremenski').val(),
+        mjesec: window.dogadjajiActiveMonth || '',
+        sort: $('#dogadjaji_sort').val() || 'latest'
     };
 
     const filtered = hasDogadjajiFilters();
     const errorDiv = $('#dogadjaji_trazi_error');
     const spinner = $('#dogadjaji_trazi_cekanje');
+    $('#dogadjaji_trazi_reset').toggle(filtered || searchData.sort !== 'latest');
 
     $('#dogadjaji_trazi_kraj').css('border-color', '');
 
@@ -544,9 +626,12 @@ function handleDogadjajiSearch() {
         .then(data => {
             spinner.css('visibility', 'hidden');
             if (data.success) {
-                const title = filtered
-                    ? `Резултати претраге (${data.results.length})`
-                    : `Сви догађаји (${data.results.length})`;
+                const srMonthsGen = ['јануару', 'фебруару', 'марту', 'априлу', 'мају', 'јуну', 'јулу', 'августу', 'септембру', 'октобру', 'новембру', 'децембру'];
+                const title = window.dogadjajiActiveMonth
+                    ? `Догађаји у ${srMonthsGen[window.dogadjajiActiveMonth - 1]} (${data.results.length})`
+                    : (filtered
+                        ? `Резултати претраге (${data.results.length})`
+                        : `Сви догађаји (${data.results.length})`);
                 displayDogadjajiResults(data.results, title);
             } else {
                 errorDiv.text(data.error || 'Грешка при претрази').show();
@@ -576,27 +661,53 @@ function displayDogadjajiResults(results, titleText, options) {
 
     if (results.length === 0) {
         resultsBody.append(`
-            <tr>
-                <td colspan="3" style="padding: 10px; text-align: center; color: #666;">
-                    Нема резултата.
-                </td>
-            </tr>
+            <div style="padding: 12px; text-align: center; color: #666;">
+                Нема резултата.
+            </div>
         `);
     } else {
         results.forEach(result => {
             window.dogadjajiResultsById[String(result.id)] = result;
-            const hasCoordinates = result.koordinate && result.koordinate.trim() !== '';
-            const locationIcon = hasCoordinates
-                ? '<i class="bi bi-geo-alt-fill" title="Прикажи на карти"></i>'
+            const hasCoordinates = result.koordinate && String(result.koordinate).trim() !== '';
+            const hasIzvor = result.izvor && String(result.izvor).trim() !== '';
+            const dateLabel = formatDogadjajCardDate(result.pocetak, result.kraj);
+
+            const dateHtml = dateLabel
+                ? `<span class="dogadjaj-date-pill"><i class="bi bi-calendar3"></i>${escapeDogadjajHtml(dateLabel)}</span>`
+                : `<span style="font-size:0.72rem;color:#888;">Без датума</span>`;
+
+            const pinHtml = hasCoordinates
+                ? `<span style="color:#c96a00;" title="Постоји локација на карти — кликните на картицу за приказ"><i class="bi bi-geo-alt-fill"></i></span>`
                 : '';
-            const detailsIcon = `<i class="bi bi-card-text dogadjaj-details-btn ml-1" title="Детаљи" onclick="event.stopPropagation(); openDogadjajDetails(${result.id})"></i>`;
+
+            const zapisHtml = result.zapis
+                ? `<a href="/api/zapisi/${encodeURIComponent(result.zapis)}" target="_blank" rel="noopener noreferrer" class="dogadjaj-zapis-link" onclick="event.stopPropagation();" title="${escapeDogadjajHtml('Запис: ' + (result.zapis_naziv || ('#' + result.zapis)))}"><i class="bi bi-file-earmark-text"></i></a>`
+                : '';
+
+            const izvorHtml = hasIzvor
+                ? `<span style="color:#555;" title="Постоји наведен извор"><i class="bi bi-bookmark-check"></i></span>`
+                : '';
+
+            const titleText = (result.naslov && String(result.naslov).trim())
+                ? String(result.naslov).trim()
+                : (result.opis || '');
 
             resultsBody.append(`
-                <tr data-dogadjaj-id="${result.id}" style="cursor: pointer;" onclick="focusDogadjajOnMap(${result.id})">
-                    <td style="padding: 5px 8px 5px 5px; width: 1%; white-space: nowrap; vertical-align: top;">${result.id}</td>
-                    <td style="padding: 5px; vertical-align: top;">${escapeDogadjajHtml(result.opis || '')}</td>
-                    <td style="padding: 5px; width: 1%; white-space: nowrap; text-align: center; vertical-align: top;">${locationIcon}${detailsIcon}</td>
-                </tr>
+                <div class="dogadjaj-card" data-dogadjaj-id="${result.id}" onclick="focusDogadjajOnMap(${result.id})" title="Кликните за приказ на карти">
+                    <div class="dogadjaj-card-top">
+                        <span class="dogadjaj-id-badge" title="ИД догађаја: ${result.id}">#${result.id}</span>
+                        ${dateHtml}
+                        <span class="dogadjaj-card-icons">
+                            ${pinHtml}
+                            ${izvorHtml}
+                            ${zapisHtml}
+                        </span>
+                        <button type="button" class="dogadjaj-details-btn ml-auto" title="Детаљи и мишљења" onclick="event.stopPropagation(); openDogadjajDetails(${result.id})">
+                            <i class="bi bi-card-text"></i>
+                        </button>
+                    </div>
+                    <div class="dogadjaj-card-naslov">${escapeDogadjajHtml(titleText)}</div>
+                </div>
             `);
         });
     }
@@ -650,24 +761,29 @@ function hideAllDogadjajiOnMap() {
         karta.removeLayer(window.currentDogadjajiMarker);
         window.currentDogadjajiMarker = null;
     }
-    $('#dogadjaji_results table tr.dogadjaj-row-active').removeClass('dogadjaj-row-active');
+    $('#dogadjaji_results_body .dogadjaj-card.dogadjaj-row-active').removeClass('dogadjaj-row-active');
     updateDogadjajiClearButtons();
 }
 
 window.hideAllDogadjajiOnMap = hideAllDogadjajiOnMap;
 
 function buildDogadjajPopupHtml(dogadjaj) {
-    const opisHtml = escapeDogadjajHtml(dogadjaj.opis || 'Није наведено');
+    const titleRaw = (dogadjaj.naslov && String(dogadjaj.naslov).trim())
+        ? String(dogadjaj.naslov).trim()
+        : (dogadjaj.opis || 'Није наведено');
+    const titleHtml = escapeDogadjajHtml(titleRaw);
     const pocetakText = dogadjaj.pocetak ? formatDateTime(dogadjaj.pocetak) : '';
     const krajText = dogadjaj.kraj ? formatDateTime(dogadjaj.kraj) : '';
     let datumHtml = '';
     if (pocetakText) {
-        datumHtml = krajText ? `${escapeDogadjajHtml(pocetakText)} – ${escapeDogadjajHtml(krajText)}` : escapeDogadjajHtml(pocetakText);
+        datumHtml = krajText && krajText !== pocetakText
+            ? `${escapeDogadjajHtml(pocetakText)} – ${escapeDogadjajHtml(krajText)}`
+            : escapeDogadjajHtml(pocetakText);
     }
 
     return `
         <div style="max-width: 240px;">
-            <div style="margin-bottom: 4px;">${opisHtml}</div>
+            <div style="font-weight: 600; margin-bottom: 4px;">${titleHtml}</div>
             ${datumHtml ? `<div style="font-size: 0.8rem; color: #666; margin-bottom: 6px;">${datumHtml}</div>` : ''}
             <button type="button" class="btn btn-sm btn-outline-dark" style="padding: 1px 8px; font-size: 0.8rem;" onclick="openDogadjajDetails(${dogadjaj.id})">Детаљи</button>
         </div>
@@ -733,8 +849,8 @@ function renderDogadjajiMarkersOnMap(results, fitToBounds) {
 }
 
 function highlightDogadjajRow(id) {
-    $('#dogadjaji_results_body tr').removeClass('dogadjaj-row-active');
-    $(`#dogadjaji_results_body tr[data-dogadjaj-id="${id}"]`).addClass('dogadjaj-row-active');
+    $('#dogadjaji_results_body .dogadjaj-card').removeClass('dogadjaj-row-active');
+    $(`#dogadjaji_results_body .dogadjaj-card[data-dogadjaj-id="${id}"]`).addClass('dogadjaj-row-active');
 }
 
 function focusDogadjajOnMap(id) {
@@ -870,7 +986,7 @@ function viewDogadjaj(id, options) {
 
                         currentDogadjajiMarker = L.marker([lat, lng], { icon: calendarIcon })
                             .addTo(karta)
-                            .bindPopup(dogadjaj.opis);
+                            .bindPopup(buildDogadjajPopupHtml(dogadjaj));
 
                         // Sync with window variable for playback access
                         window.currentDogadjajiMarker = currentDogadjajiMarker;
@@ -952,7 +1068,13 @@ function formatDateTime(dateTimeStr) {
 
 // Show dogadjaj layer with data
 function showDogadjajLayer(dogadjaj) {
-    // First row: only opis
+    const naslovText = dogadjaj.naslov ? String(dogadjaj.naslov).trim() : '';
+    if (naslovText) {
+        $('#dogadjaj_naslov').text(naslovText).show();
+    } else {
+        $('#dogadjaj_naslov').hide().text('');
+    }
+    // Full description below title
     $('#dogadjaj_opis').text(dogadjaj.opis || 'Није наведено');
 
     // Second row: Почетак: date - Крај: date (with bold labels)

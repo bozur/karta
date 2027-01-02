@@ -2,8 +2,8 @@
 
 This document describes all features and behaviors of the "zapisi" (records/documents) tab for file uploads and management.
 
-**Last Updated:** 2026-11-28  
-**Files:** `sections/zapisi.html`, `sections/zapisi.js`, `uslovi.html`, `database/postgresql_schema.sql`
+**Last Updated:** 2027-01-02  
+**Files:** `sections/zapisi.html`, `sections/zapisi.js`, `uslovi.html`, `database/postgresql_schema.sql`, `server.js`
 
 ---
 
@@ -177,24 +177,14 @@ The zapisi tab allows approved users to upload PDF and image files (JPG, PNG) wi
 ### Results Display
 
 **Container:** `#zapisi_results`  
-**Table Body:** `#zapisi_results_body`
+**List Body:** `#zapisi_results_body`
 
-#### Result Row Format:
-
-| Column | Width | Content |
-|--------|-------|---------|
-| ID | 60px | Record ID |
-| Назив | 200px | **Clickable link** (darkorange color) |
-| Опис | Auto | Description |
-
-#### Link Functionality:
-
-**Naziv as Download Link:**
-- Class: `zapis-link`
-- Color: `darkorange`
-- Hover: Underline, darkorange
-- Click: Triggers `viewZapis(id)` → downloads file
-- **Only naziv triggers download**, not the entire row
+#### Unified Card Format (`2027-01-02`):
+- Matches `Догађаји`, `Мишљења`, and plain `новости` (`background: #fff`, `border: 1px solid #e3e6ea`, warm `#fffdf8`/`#f0c36d` hover).
+- **Top admin/meta row:** boxed `#ID` badge first on the left, file-type pill (`PDF` / `JPG` / `PNG`), theme (`tema`), formatted file size (`KB`/`MB`), upload date (`dd.mm.yyyy.`), and linked approved events count (`event_count` → `N дог.`).
+- **Title row:** full-width clickable link (`zapis-link`) triggering `viewZapis(id)`.
+- **Description & tags:** full `opis` text, plus clickable tag chips (`#таг`) that immediately filter by tag (`очисти` button resets filters back to latest 10).
+- **Search Fix:** Removed stray spaces from `LIKE` patterns (`% ${val} % ` → `%${val}%`) in `POST /api/zapisi/search`.
 
 **CSS:**
 ```css

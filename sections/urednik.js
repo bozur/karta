@@ -1786,6 +1786,7 @@ function displayPendingDogadjaji(results) {
         const opisRow = $(`
             <tr style="border-bottom: 1px solid #ccc; cursor: ${hasCoordinates ? 'pointer' : 'default'};" data-id="${record.id}" data-has-coords="${hasCoordinates}">
                 <td colspan="7" style="padding: 3px 5px 6px 5px; font-size: 0.85rem; color: #333; word-break: break-word;">
+                    ${record.naslov ? `<div style="font-weight: 600; color: #222; margin-bottom: 2px;">${escapeUrednikHtml(record.naslov)}</div>` : ''}
                     <span class="text-muted" style="font-size: 0.8rem;">Опис:</span> ${escapeUrednikHtml(record.opis || '')}
                 </td>
             </tr>
@@ -3973,7 +3974,8 @@ function renderUrednikDogadjajiResults(results) {
     }
 
     results.forEach(item => {
-        const shortOpis = item.opis && item.opis.length > 60 ? item.opis.slice(0, 60) + '…' : (item.opis || '');
+        const displayTitle = (item.naslov && String(item.naslov).trim()) ? String(item.naslov).trim() : (item.opis || '');
+        const shortOpis = displayTitle.length > 60 ? displayTitle.slice(0, 60) + '…' : displayTitle;
         const pendingBadge = item.stanje === '0' ? ' <span class="badge badge-warning">чека</span>' : '';
         const dateShort = item.pocetak_fmt ? item.pocetak_fmt.split(',')[0] : '';
 
@@ -4019,6 +4021,7 @@ async function openUrednikDogadjajDetail(id) {
         const d = res.dogadjaj;
         $('#ud_edit_dogadjaj_id_label').text(d.id);
         $('#ud_edit_dogadjaj_korisnik').text(d.korisnik || '-');
+        $('#ud_edit_dogadjaj_naslov').val(d.naslov || '');
         $('#ud_edit_dogadjaj_opis').val(d.opis || '');
         $('#ud_edit_dogadjaj_pocetak').val(formatDateTimeForInput(d.pocetak));
         $('#ud_edit_dogadjaj_kraj').val(formatDateTimeForInput(d.kraj));
@@ -4083,6 +4086,7 @@ async function updateUrednikDogadjaj() {
 
     const msgDiv = $('#ud_edit_dogadjaj_msg');
     const payload = {
+        naslov: $('#ud_edit_dogadjaj_naslov').val(),
         opis: $('#ud_edit_dogadjaj_opis').val(),
         pocetak: $('#ud_edit_dogadjaj_pocetak').val(),
         kraj: $('#ud_edit_dogadjaj_kraj').val(),

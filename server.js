@@ -3225,7 +3225,8 @@ app.post('/api/zapisi/search', async (req, res) => {
         const pool = await poolPromise;
         const request = pool.request();
         let query = `
-            SELECT z.id, z.naziv, z.opis, t.naziv AS tema, k.korisnik, z.tagovi, z.file_type, z.file_size, z.created_at
+            SELECT z.id, z.naziv, z.opis, t.naziv AS tema, k.korisnik, z.tagovi, z.file_type, z.file_size, z.created_at,
+                   (SELECT COUNT(*)::int FROM dogadjaji d WHERE d.zapis = z.id AND d.stanje = '1') AS event_count
             FROM zapisi z
             INNER JOIN teme t ON z.tema_id = t.id
             INNER JOIN korisnik k ON z.korisnik_id = k.id
@@ -3233,25 +3234,25 @@ app.post('/api/zapisi/search', async (req, res) => {
         let conditions = [];
         conditions.push("z.stanje = '1'");
 
-        if (naziv) {
+        if (naziv && String(naziv).trim()) {
             conditions.push("z.naziv LIKE @naziv");
-            request.input('naziv', sql.NVarChar, `% ${naziv} % `);
+            request.input('naziv', sql.NVarChar, `%${String(naziv).trim()}%`);
         }
         if (tema_id) {
             conditions.push("z.tema_id = @tema_id");
             request.input('tema_id', sql.Int, tema_id);
         }
-        if (korisnik) {
+        if (korisnik && String(korisnik).trim()) {
             conditions.push("k.korisnik LIKE @korisnik");
-            request.input('korisnik', sql.NVarChar, `% ${korisnik} % `);
+            request.input('korisnik', sql.NVarChar, `%${String(korisnik).trim()}%`);
         }
-        if (opis) {
+        if (opis && String(opis).trim()) {
             conditions.push("z.opis LIKE @opis");
-            request.input('opis', sql.NVarChar, `% ${opis} % `);
+            request.input('opis', sql.NVarChar, `%${String(opis).trim()}%`);
         }
-        if (tagovi) {
+        if (tagovi && String(tagovi).trim()) {
             conditions.push("z.tagovi LIKE @tagovi");
-            request.input('tagovi', sql.NVarChar, `% ${tagovi} % `);
+            request.input('tagovi', sql.NVarChar, `%${String(tagovi).trim()}%`);
         }
         if (conditions.length > 0) {
             query += " WHERE " + conditions.join(" AND ");
@@ -3274,7 +3275,8 @@ app.post('/api/zapisi/search', async (req, res) => {
                 tagovi: row.tagovi,
                 file_type: row.file_type,
                 file_size: row.file_size,
-                created_at: row.created_at
+                created_at: row.created_at,
+                event_count: parseInt(row.event_count, 10) || 0
             }))
         });
     } catch (err) {
@@ -3317,6 +3319,60 @@ app.get('/api/zapisi/:id', async (req, res) => {
 // ============================================
 
 // POST /api/dogadjaji/insert
+function deriveDogadjajNaslov(opis) {
+    const clean = String(opis || '').replace(/\s+/g, ' ').trim();
+    if (!clean) return '';
+    if (clean.length <= 75) {
+        return clean.replace(/\.+$/, '');
+    }
+    // Try to stop at first real sentence boundary between 15 and 115 chars
+    const sentenceRegex = /([.!?])(?:\s+|$)/g;
+    let m;
+    while ((m = sentenceRegex.exec(clean)) !== null) {
+        const endIdx = m.index + 1;
+        if (endIdx < 15) continue;
+        if (endIdx > 115) break;
+        const before = clean.slice(0, m.index).trim();
+        // Skip numbers ("1389.") and common abbreviations
+        if (/\d$/.test(before)) continue;
+        if (/(?:нпр|бр|год|г|в|ст|др|тј|итд|о\.?г|п\.?\s*н\.?\s*е|св|проф|акад)$/i.test(before)) continue;
+        return clean.slice(0, endIdx).replace(/\.+$/, '').slice(0, 160);
+    }
+    // Fall back to clean word boundary around 75 chars
+    let cut = clean.slice(0, 75);
+    const lastSpace = cut.lastIndexOf(' ');
+    if (lastSpace > 25) {
+        cut = cut.slice(0, lastSpace);
+    }
+    return cut.replace(/[,;:.\-–—\s]+$/, '') + '…';
+}
+
+let dogadjajiNaslovSchemaReady = false;
+async function ensureDogadjajiNaslovSchema() {
+    if (dogadjajiNaslovSchemaReady) return;
+    try {
+        const pool = await poolPromise;
+        await pool.query('ALTER TABLE dogadjaji ADD COLUMN IF NOT EXISTS naslov VARCHAR(160)');
+        // Backfill existing events that don't have a naslov yet
+        const emptyRes = await pool.query("SELECT id, opis FROM dogadjaji WHERE naslov IS NULL OR TRIM(naslov) = ''");
+        const rows = emptyRes.recordset || [];
+        for (const r of rows) {
+            const generated = deriveDogadjajNaslov(r.opis);
+            if (!generated) continue;
+            await pool.request()
+                .input('id', sql.Int, r.id)
+                .input('naslov', sql.NVarChar, generated)
+                .query('UPDATE dogadjaji SET naslov = @naslov WHERE id = @id');
+        }
+        if (rows.length > 0) {
+            console.log(`✓ Backfilled dogadjaji.naslov for ${rows.length} existing row(s).`);
+        }
+        dogadjajiNaslovSchemaReady = true;
+    } catch (err) {
+        console.error('Error ensuring dogadjaji.naslov schema:', err.message);
+    }
+}
+
 app.post('/api/dogadjaji/insert', async (req, res) => {
     try {
         // 1. Authentication check
@@ -3324,7 +3380,7 @@ app.post('/api/dogadjaji/insert', async (req, res) => {
             return res.status(401).json({ error: 'Морате бити пријављени' });
         }
 
-        const { opis, pocetak, kraj, izvor, zapis, koordinate, vremenski } = req.body;
+        const { naslov, opis, pocetak, kraj, izvor, zapis, koordinate, vremenski } = req.body;
         const korisnik_id = req.session.user.id;
 
         console.log('=== DOGADJAJI INSERT REQUEST ===');
@@ -3332,6 +3388,7 @@ app.post('/api/dogadjaji/insert', async (req, res) => {
         console.log('Request body:', JSON.stringify(req.body, null, 2));
 
         // 1.5 Check cached user permissions (owner, global auto-approve, or any per-theme auto-approve/editor)
+        await ensureDogadjajiNaslovSchema();
         const pool = await poolPromise;
         const perms = await getUserPermissions(korisnik_id, pool);
         if (!perms || perms.isBlocked) {
@@ -3392,6 +3449,10 @@ app.post('/api/dogadjaji/insert', async (req, res) => {
         }
 
         // 6. Insert into database
+        const finalNaslov = (naslov && String(naslov).trim())
+            ? String(naslov).trim().slice(0, 160)
+            : deriveDogadjajNaslov(opis);
+        request.input('naslov', sql.NVarChar, finalNaslov);
         request.input('opis', sql.NVarChar, opis);
         request.input('pocetak', sql.DateTime2, pocetakFormatted);
         request.input('kraj', sql.DateTime2, krajFormatted);
@@ -3404,8 +3465,8 @@ app.post('/api/dogadjaji/insert', async (req, res) => {
 
         console.log('Executing SQL insert...');
         await request.query(`
-            INSERT INTO dogadjaji(opis, pocetak, kraj, izvor, korisnik_id, zapis, koordinate, stanje, odobrio, odobrio_vrijeme, unos)
-            VALUES(@opis, @pocetak, @kraj, @izvor, @korisnik_id, @zapis, @koordinate, @stanje, @odobrio, ${mozeUcitati ? 'GETUTCDATE()' : 'NULL'}, GETUTCDATE())
+            INSERT INTO dogadjaji(naslov, opis, pocetak, kraj, izvor, korisnik_id, zapis, koordinate, stanje, odobrio, odobrio_vrijeme, unos)
+            VALUES(@naslov, @opis, @pocetak, @kraj, @izvor, @korisnik_id, @zapis, @koordinate, @stanje, @odobrio, ${mozeUcitati ? 'GETUTCDATE()' : 'NULL'}, GETUTCDATE())
                     `);
         // Update user counter for dogadjaji
         await pool.request()
@@ -3431,12 +3492,13 @@ app.post('/api/dogadjaji/insert', async (req, res) => {
 // POST /api/dogadjaji/search
 app.post('/api/dogadjaji/search', async (req, res) => {
     try {
-        const { id, opis, pocetak, kraj, izvor, prostorno, vremenski, limit } = req.body;
+        const { id, opis, pocetak, kraj, izvor, prostorno, vremenski, limit, mjesec, sort } = req.body;
+        await ensureDogadjajiNaslovSchema();
         const pool = await poolPromise;
         const request = pool.request();
 
         let query = `
-            SELECT d.id, d.opis, d.pocetak, d.kraj, d.izvor, d.zapis, z.naziv AS zapis_naziv, d.koordinate, d.unos, k.korisnik
+            SELECT d.id, d.naslov, d.opis, d.pocetak, d.kraj, d.izvor, d.zapis, z.naziv AS zapis_naziv, d.koordinate, d.unos, k.korisnik
             FROM dogadjaji d
             INNER JOIN korisnik k ON d.korisnik_id = k.id
             LEFT JOIN zapisi z ON d.zapis = z.id
@@ -3452,9 +3514,9 @@ app.post('/api/dogadjaji/search', async (req, res) => {
             request.input('id', sql.Int, id);
         }
 
-        if (opis) {
-            conditions.push("d.opis LIKE @opis");
-            request.input('opis', sql.NVarChar, `% ${opis} % `);
+        if (opis && String(opis).trim()) {
+            conditions.push("(COALESCE(d.naslov, '') LIKE @opis OR d.opis LIKE @opis)");
+            request.input('opis', sql.NVarChar, `%${String(opis).trim()}%`);
         }
 
         if (pocetak) {
@@ -3467,9 +3529,19 @@ app.post('/api/dogadjaji/search', async (req, res) => {
             request.input('kraj', sql.DateTime2, normalizeHistoricalTimestamp(kraj, true));
         }
 
-        if (izvor) {
+        if (izvor === '1') {
+            conditions.push("d.izvor IS NOT NULL AND TRIM(d.izvor) != ''");
+        } else if (izvor === '0') {
+            conditions.push("(d.izvor IS NULL OR TRIM(d.izvor) = '')");
+        } else if (izvor && String(izvor).trim()) {
             conditions.push("d.izvor LIKE @izvor");
-            request.input('izvor', sql.NVarChar, `% ${izvor} % `);
+            request.input('izvor', sql.NVarChar, `%${String(izvor).trim()}%`);
+        }
+
+        const parsedMonth = parseInt(mjesec, 10);
+        if (Number.isInteger(parsedMonth) && parsedMonth >= 1 && parsedMonth <= 12) {
+            conditions.push("EXTRACT(MONTH FROM d.pocetak) = @mjesec");
+            request.input('mjesec', sql.Int, parsedMonth);
         }
 
         // Prostorno filter: check if koordinate field is populated
@@ -3490,7 +3562,13 @@ app.post('/api/dogadjaji/search', async (req, res) => {
             query += " WHERE " + conditions.join(" AND ");
         }
 
-        query += " ORDER BY d.id DESC";
+        if (sort === 'chrono_asc') {
+            query += " ORDER BY d.pocetak ASC NULLS LAST, d.id ASC";
+        } else if (sort === 'chrono_desc') {
+            query += " ORDER BY d.pocetak DESC NULLS LAST, d.id DESC";
+        } else {
+            query += " ORDER BY d.id DESC";
+        }
 
         const parsedLimit = parseInt(limit, 10);
         if (!isNaN(parsedLimit) && parsedLimit > 0 && parsedLimit <= 100) {
@@ -3503,6 +3581,7 @@ app.post('/api/dogadjaji/search', async (req, res) => {
         // Format dates for display
         const formattedResults = result.recordset.map(row => ({
             id: row.id,
+            naslov: row.naslov || deriveDogadjajNaslov(row.opis),
             opis: row.opis,
             pocetak: formatHistoricalDateSr(row.pocetak),
             kraj: formatHistoricalDateSr(row.kraj),
@@ -4850,9 +4929,10 @@ app.get('/api/urednik/dogadjaji/pending', async (req, res) => {
         const _ownerPerms = await requireOwner(req, res);
         if (!_ownerPerms) return;
 
+        await ensureDogadjajiNaslovSchema();
         const pool = await poolPromise;
         const result = await pool.request().query(`
-            SELECT d.id, d.opis, d.pocetak, d.kraj, d.koordinate, d.izvor, d.unos, k.korisnik
+            SELECT d.id, d.naslov, d.opis, d.pocetak, d.kraj, d.koordinate, d.izvor, d.unos, k.korisnik
             FROM dogadjaji d
             LEFT JOIN korisnik k ON d.korisnik_id = k.id
             WHERE d.stanje = '0'
@@ -4863,6 +4943,7 @@ app.get('/api/urednik/dogadjaji/pending', async (req, res) => {
             success: true,
             results: result.recordset.map(row => ({
                 id: row.id,
+                naslov: row.naslov || deriveDogadjajNaslov(row.opis),
                 opis: row.opis,
                 pocetak: formatHistoricalDateSr(row.pocetak),
                 kraj: formatHistoricalDateSr(row.kraj),
@@ -5166,11 +5247,12 @@ app.post('/api/urednik/dogadjaji/search', async (req, res) => {
         if (!_ownerPerms) return;
 
         const { id, opis, pocetak, kraj, izvor, korisnik, prostorno, vremenski, stanje } = req.body;
+        await ensureDogadjajiNaslovSchema();
         const pool = await poolPromise;
         const request = pool.request();
 
         let query = `
-            SELECT d.id, d.opis, d.pocetak, d.kraj, d.izvor, d.zapis, z.naziv AS zapis_naziv,
+            SELECT d.id, d.naslov, d.opis, d.pocetak, d.kraj, d.izvor, d.zapis, z.naziv AS zapis_naziv,
                    d.koordinate, d.stanje, d.unos, d.korisnik_id, k.korisnik
             FROM dogadjaji d
             LEFT JOIN korisnik k ON d.korisnik_id = k.id
@@ -5183,7 +5265,7 @@ app.post('/api/urednik/dogadjaji/search', async (req, res) => {
             request.input('id', sql.Int, parseInt(String(id).trim(), 10));
         }
         if (opis && opis.trim()) {
-            conditions.push('d.opis LIKE @opis');
+            conditions.push("(COALESCE(d.naslov, '') LIKE @opis OR d.opis LIKE @opis)");
             request.input('opis', sql.NVarChar, `%${opis.trim()}%`);
         }
         if (pocetak && pocetak.trim()) {
@@ -5234,6 +5316,7 @@ app.post('/api/urednik/dogadjaji/search', async (req, res) => {
         const result = await request.query(query);
         const results = result.recordset.map(row => ({
             id: row.id,
+            naslov: row.naslov || deriveDogadjajNaslov(row.opis),
             opis: row.opis,
             pocetak: row.pocetak,
             kraj: row.kraj,
@@ -5267,11 +5350,12 @@ app.get('/api/urednik/dogadjaji/:id', async (req, res) => {
             return res.status(400).json({ error: 'Неисправан ID догађаја' });
         }
 
+        await ensureDogadjajiNaslovSchema();
         const pool = await poolPromise;
         const result = await pool.request()
             .input('id', sql.Int, parseInt(id, 10))
             .query(`
-                SELECT d.id, d.opis, d.pocetak, d.kraj, d.izvor, d.zapis, z.naziv AS zapis_naziv,
+                SELECT d.id, d.naslov, d.opis, d.pocetak, d.kraj, d.izvor, d.zapis, z.naziv AS zapis_naziv,
                        d.koordinate, d.stanje, d.unos, d.korisnik_id, k.korisnik
                 FROM dogadjaji d
                 LEFT JOIN korisnik k ON d.korisnik_id = k.id
@@ -5302,7 +5386,7 @@ app.put('/api/urednik/dogadjaji/:id', async (req, res) => {
             return res.status(400).json({ error: 'Неисправан ID догађаја' });
         }
 
-        const { opis, pocetak, kraj, izvor, zapis, koordinate, stanje } = req.body;
+        const { naslov, opis, pocetak, kraj, izvor, zapis, koordinate, stanje } = req.body;
         if (!opis || opis.trim().length < 10) {
             return res.status(400).json({ error: 'Опис мора имати најмање 10 карактера' });
         }
@@ -5334,9 +5418,14 @@ app.put('/api/urednik/dogadjaji/:id', async (req, res) => {
             return res.status(400).json({ error: 'Вријеме краја мора бити послије почетка!' });
         }
 
+        await ensureDogadjajiNaslovSchema();
+        const finalNaslov = (naslov && String(naslov).trim())
+            ? String(naslov).trim().slice(0, 160)
+            : deriveDogadjajNaslov(opis.trim());
         const pool = await poolPromise;
         const reqUpdate = pool.request()
             .input('id', sql.Int, parseInt(id, 10))
+            .input('naslov', sql.NVarChar, finalNaslov)
             .input('opis', sql.NVarChar, opis.trim())
             .input('pocetak', sql.DateTime2, pVal)
             .input('kraj', sql.DateTime2, kVal)
@@ -5346,7 +5435,7 @@ app.put('/api/urednik/dogadjaji/:id', async (req, res) => {
 
         let updateSql = `
             UPDATE dogadjaji
-            SET opis = @opis, pocetak = @pocetak, kraj = @kraj,
+            SET naslov = @naslov, opis = @opis, pocetak = @pocetak, kraj = @kraj,
                 izvor = @izvor, zapis = @zapis, koordinate = @koordinate
         `;
         if (stanje === '0' || stanje === '1') {
@@ -11032,6 +11121,7 @@ app.listen(port, () => {
     ensureJavniPrikaziSchema();
     ensurePosebniNalaziSchema();
     ensurePostaSchema();
+    ensureDogadjajiNaslovSchema();
     setTimeout(cleanupExpiredJavniPrikazi, 2 * 60 * 1000);
     setInterval(cleanupExpiredJavniPrikazi, 24 * 60 * 60 * 1000);
     if (process.env.NODE_ENV === 'production' || process.env.ENABLE_LOCAL_DRIP === '1') {

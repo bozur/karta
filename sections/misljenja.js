@@ -167,19 +167,19 @@ function displayMisljenjaResults(results, titleText) {
             const safeTema = escapeMisljenjaHtml(item.tema_naziv);
             const safeContent = escapeMisljenjaHtml(item.content);
             const dateText = formatMisljenjeDate(item.created);
-            const replyBadge = item.parent ? ' <span class="text-muted">(одговор)</span>' : '';
+            const replyBadge = item.parent ? '<span class="misljenje-reply-pill">одговор</span>' : '';
             const repliesCountHtml = item.reply_count > 0
-                ? `<span title="одговори"><i class="bi bi-chat-left-text"></i> ${item.reply_count}</span>`
+                ? `<span class="misljenje-replies-stat" title="одговори"><i class="bi bi-chat-left-text"></i> ${item.reply_count}</span>`
                 : '';
 
             const el = $(`
                 <div class="misljenje-item" title="Прикажи ставку на карти и отвори мишљења">
-                    <div class="misljenje-meta">
-                        <span>
-                            <span class="misljenje-tema">${safeTema} #${item.target_id}</span>${replyBadge}
-                            &middot; <strong>${safeAuthor}</strong>
-                            ${dateText ? '&middot; ' + dateText : ''}
-                        </span>
+                    <div class="misljenje-top">
+                        <div class="misljenje-top-left">
+                            <span class="misljenje-id-badge" title="ИД ставке: ${item.target_id}">#${item.target_id}</span>
+                            <span class="misljenje-tema">${safeTema}</span>
+                            ${replyBadge}
+                        </div>
                         <span class="misljenje-stats">
                             <span class="misljenje-up" title="одобравања"><i class="bi bi-hand-thumbs-up"></i> ${item.upvote_count}</span>
                             <span class="misljenje-down" title="неслагања"><i class="bi bi-hand-thumbs-down"></i> ${item.downvote_count}</span>
@@ -187,6 +187,10 @@ function displayMisljenjaResults(results, titleText) {
                         </span>
                     </div>
                     <div class="misljenje-content">${safeContent}</div>
+                    <div class="misljenje-meta">
+                        <span class="misljenje-meta-chip"><i class="bi bi-person"></i> <strong>${safeAuthor}</strong></span>
+                        ${dateText ? `<span class="misljenje-meta-chip"><i class="bi bi-calendar3"></i> ${dateText}</span>` : ''}
+                    </div>
                 </div>
             `);
 

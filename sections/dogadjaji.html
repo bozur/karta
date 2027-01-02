@@ -1,20 +1,133 @@
 <style>
-    #dogadjaji_results table tr:hover {
-        background-color: rgba(0, 0, 0, 0.05);
+    .dogadjaj-card {
+        padding: 8px 10px;
+        margin-bottom: 7px;
+        background: #fff;
+        border: 1px solid #e3e6ea;
+        border-radius: 6px;
+        cursor: pointer;
+        text-align: left;
+        transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
     }
 
-    #dogadjaji_results table tr.dogadjaj-row-active {
-        background-color: rgba(255, 140, 0, 0.14);
+    .dogadjaj-card:hover {
+        border-color: #f0c36d;
+        background-color: #fffdf8;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    .dogadjaj-card.dogadjaj-row-active {
+        background-color: rgba(255, 140, 0, 0.12);
+        border-color: #f0a500;
+    }
+
+    .dogadjaj-card-top {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 5px 7px;
+        margin-bottom: 4px;
+        font-size: 0.75rem;
+        color: #666;
+    }
+
+    .dogadjaj-card-icons {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 0.82rem;
+    }
+
+    .dogadjaj-date-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 0.74rem;
+        font-weight: 700;
+        color: #7a4c00;
+        background: #fff4db;
+        border: 1px solid #f0c36d;
+        border-radius: 999px;
+        padding: 1px 8px;
+        line-height: 1.35;
+        white-space: nowrap;
+    }
+
+    .dogadjaj-id-badge {
+        display: inline-block;
+        flex-shrink: 0;
+        font-size: 0.72rem;
+        font-weight: 600;
+        color: #666;
+        background-color: #f1f3f5;
+        border: 1px solid #dee2e6;
+        border-radius: 3px;
+        padding: 0 5px;
+        line-height: 1.4;
+    }
+
+    .dogadjaj-card-naslov {
+        font-size: 0.91rem;
+        font-weight: 400;
+        color: #222;
+        line-height: 1.42;
+        word-break: break-word;
+    }
+
+    .dogadjaj-card-opis {
+        font-size: 0.89rem;
+        color: #222;
+        line-height: 1.45;
+        word-break: break-word;
+    }
+
+    .dogadjaj-card-meta {
+        margin-top: 5px;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 6px 10px;
+        font-size: 0.73rem;
+        color: #666;
+    }
+
+    .dogadjaj-zapis-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
+        color: #c96a00;
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+    .dogadjaj-zapis-link:hover {
+        text-decoration: underline;
+        color: #a85500;
     }
 
     .dogadjaj-details-btn {
         color: #555;
         cursor: pointer;
         padding: 0 2px;
+        border: none;
+        background: transparent;
+        font-size: 0.78rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
     }
 
     .dogadjaj-details-btn:hover {
         color: darkorange;
+    }
+
+    .dogadjaji-quick-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 6px;
+        margin-top: 8px;
+        flex-wrap: wrap;
     }
 
     #dogadjaji_results {
@@ -108,6 +221,16 @@
 
                 <div class="form-row">
                     <div class="col">
+                        <input type="text" class="form-control" id="dogadjaji_unos_naslov" name="naslov"
+                            placeholder="наслов (кратак, макс. 160 — ако је празно, узима се из описа)"
+                            maxlength="160">
+                        <small id="dogadjaji_unos_naslov_counter" class="form-text text-muted text-right"
+                            style="margin-top: 2px; font-size: 0.78rem;">0 / 160</small>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="col">
                         <textarea class="form-control" id="dogadjaji_unos_opis" name="opis"
                             placeholder="опис * (мин. 10, макс. 500 карактера)" rows="3" style="resize: both;"
                             maxlength="500"></textarea>
@@ -189,7 +312,7 @@
                 <div class="form-row">
                     <div class="col">
                         <input type="text" class="form-control" id="dogadjaji_trazi_opis" name="opis"
-                            placeholder="опис">
+                            placeholder="наслов или опис">
                     </div>
                 </div>
 
@@ -228,10 +351,11 @@
                     </div>
                 </div>
 
-                <div class="form-row mt-2">
+                <div class="form-row mt-2 align-items-center">
                     <div class="col">
                         <div id="dogadjaji_trazi_error" style="color: orange; display: none;"></div>
                     </div>
+                    <button type="button" id="dogadjaji_trazi_reset" class="btn btn-sm btn-outline-secondary mr-1" style="display: none;">очисти</button>
                     <button type="submit" class="btn btn-white border border-dark">тражи</button>
                     <div class="spinner-border text-secondary spinner-border-sm m-2" id="dogadjaji_trazi_cekanje"
                         role="status" style="visibility: hidden;">
@@ -239,16 +363,28 @@
                     </div>
                 </div>
             </form>
+
+            <div class="dogadjaji-quick-bar">
+                <button type="button" id="dogadjaji_btn_this_month" class="btn btn-sm btn-outline-secondary"
+                    style="padding: 1px 7px; font-size: 0.78rem; line-height: 1.3;">
+                    <i class="bi bi-calendar-event mr-1"></i><span id="dogadjaji_this_month_label" style="color: inherit;">Овог мјесеца</span>
+                </button>
+                <select id="dogadjaji_sort" class="form-control form-control-sm"
+                    style="width: auto; font-size: 0.78rem; height: auto; padding: 2px 22px 2px 7px;"
+                    title="Редослијед приказа догађаја">
+                    <option value="latest">Најновије унесено</option>
+                    <option value="chrono_asc">Хронолошки (најстарије прво)</option>
+                    <option value="chrono_desc">Хронолошки (најновије прво)</option>
+                </select>
+            </div>
         </div>
 
-        <!-- Results Table -->
+        <!-- Results List -->
         <div id="dogadjaji_results" class="sekcija-lista-scroll" style="display: none;">
             <div id="dogadjaji_results_title" class="text-muted small mb-1 sekcija-lista-naslov-sticky"></div>
-            <table style="width: 100%; border-collapse: collapse;">
-                <tbody id="dogadjaji_results_body">
-                    <!-- Results will be populated dynamically -->
-                </tbody>
-            </table>
+            <div id="dogadjaji_results_body">
+                <!-- Results will be populated dynamically -->
+            </div>
         </div>
     </div>
 </div>

@@ -31,20 +31,20 @@ async function ucitajNovosti() {
         tabela.innerHTML = ''; // Clear loading/placeholder
 
         if (data.length === 0) {
-            tabela.innerHTML = '<tr><td colspan="2" style="padding: 5px;">Нема новости.</td></tr>';
+            tabela.innerHTML = '<div style="padding: 8px; color: #666; text-align: center;">Нема новости.</div>';
             return;
         }
 
         data.forEach(item => {
-            const row = document.createElement('tr');
+            const card = document.createElement('div');
             const vaznost = Number(item.vaznost) || 0;
 
             if (vaznost === 2) {
-                row.className = 'novost-jako-vazna';
+                card.className = 'novost-card novost-jako-vazna';
             } else if (vaznost === 1) {
-                row.className = 'novost-vazna';
+                card.className = 'novost-card novost-vazna';
             } else {
-                row.className = 'novost-obicna';
+                card.className = 'novost-card novost-obicna';
             }
 
             const date = new Date(item.vrijeme);
@@ -53,24 +53,25 @@ async function ucitajNovosti() {
             const year = date.getFullYear();
             const dateStr = `${day}.${month}.${year}.`;
 
-            const iconHtml = vaznost === 2
-                ? '<i class="bi bi-star-fill mr-1" style="color: #d9534f; font-size: 0.78rem;" title="јако важна новост"></i>'
-                : (vaznost === 1
-                    ? '<i class="bi bi-bookmark-fill mr-1" style="color: #e09100; font-size: 0.75rem;" title="важна новост"></i>'
-                    : '');
+            const idHtml = item.id !== undefined && item.id !== null
+                ? `<span class="novost-id-badge" title="ИД новости: ${item.id}">#${item.id}</span>`
+                : '';
             const opisStyle = vaznost === 2 ? 'font-weight: 500;' : '';
 
-            row.innerHTML = `
-                <td style="padding: 6px 10px 6px 6px; width: 1%; white-space: nowrap; vertical-align: top; color: #555; font-size: 0.85rem; border-bottom: 1px solid #eee;">${dateStr}</td>
-                <td style="padding: 6px 6px 6px 4px; vertical-align: top; border-bottom: 1px solid #eee; ${opisStyle}">${iconHtml}${item.opis}</td>
+            card.innerHTML = `
+                <div class="novost-meta">
+                    ${idHtml}
+                    <span class="novost-date-chip"><i class="bi bi-calendar3"></i> ${dateStr}</span>
+                </div>
+                <div class="novost-opis" style="${opisStyle}">${item.opis}</div>
             `;
 
-            tabela.appendChild(row);
+            tabela.appendChild(card);
         });
 
     } catch (err) {
         console.error('Error loading novosti:', err);
-        tabela.innerHTML = '<tr><td colspan="2" style="padding: 5px; color: red;">Грешка при учитавању новости.</td></tr>';
+        tabela.innerHTML = '<div style="padding: 8px; color: red;">Грешка при учитавању новости.</div>';
     }
 }
 

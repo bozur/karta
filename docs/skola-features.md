@@ -2,8 +2,10 @@
 
 This document describes the curated **Школа** section designed for primary (1st–8th grade) and high school (I–IV grade) students, parents, and teachers across Serbian lands and the diaspora.
 
-**Last Updated:** 2027-01-01  
+**Last Updated:** 2027-01-02  
 **Files:** `sections/skola.html`, `sections/skola.js`, `data/skola_seed.js`, `data/skola_seed_faza2.js`, `data/skola_seed_faza3.js`, `data/skola_seed_geo_5_8.js`, `data/skola_seed_ist_5_8.js`, `db.js`, `server.js`, `index.html`, `karta.html`, `karta.js`
+
+*(UI note `2027-01-02`: `.skola-oblast-kartica` unit cards use the unified neutral card style without a decorative orange left border, keeping colored left borders strictly for highlighted callout boxes like `.skola-teze-box`.)*
 
 ---
 

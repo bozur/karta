@@ -4,34 +4,76 @@
     }
 
     .zapis-item {
-        padding: 8px 6px;
-        border-bottom: 1px solid #e9ecef;
-        transition: background-color 0.15s ease;
+        padding: 8px 10px;
+        margin-bottom: 7px;
+        background: #fff;
+        border: 1px solid #e3e6ea;
+        border-radius: 6px;
+        transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
     }
 
     .zapis-item,
     .zapis-item-header,
-    .zapis-item-opis {
+    .zapis-item-opis,
+    .zapis-item-meta,
+    .zapis-item-tags {
         text-align: left;
     }
 
     .zapis-item:hover {
-        background-color: rgba(0, 0, 0, 0.04);
+        border-color: #f0c36d;
+        background-color: #fffdf8;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
     }
 
     .zapis-item-header {
-        display: flex;
-        align-items: baseline;
-        gap: 6px;
-        line-height: 1.5;
+        display: block;
+        line-height: 1.38;
+    }
+
+    .zapis-item-title-wrap {
+        display: block;
+        min-width: 0;
+    }
+
+    .zapis-type-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
+        flex-shrink: 0;
+        font-size: 0.68rem;
+        font-weight: 700;
+        border-radius: 4px;
+        padding: 1px 5px;
+        line-height: 1.35;
+        text-transform: uppercase;
+        letter-spacing: 0.02em;
+    }
+
+    .zapis-type-pdf {
+        background: #fdecea;
+        color: #a61c1c;
+        border: 1px solid #f5c6cb;
+    }
+
+    .zapis-type-img {
+        background: #e8f1fb;
+        color: #1d5fa7;
+        border: 1px solid #c5ddf5;
+    }
+
+    .zapis-type-other {
+        background: #f1f3f5;
+        color: #495057;
+        border: 1px solid #dee2e6;
     }
 
     .zapis-id-badge {
         display: inline-block;
         flex-shrink: 0;
-        font-size: 0.78rem;
+        font-size: 0.72rem;
         font-weight: 600;
-        color: #555;
+        color: #666;
         background-color: #f1f3f5;
         border: 1px solid #dee2e6;
         border-radius: 3px;
@@ -40,10 +82,58 @@
     }
 
     .zapis-item-opis {
-        margin-top: 3px;
-        font-size: 0.95rem;
-        color: #000;
-        line-height: 1.5;
+        margin-top: 4px;
+        font-size: 0.88rem;
+        color: #222;
+        line-height: 1.45;
+        word-break: break-word;
+    }
+
+    .zapis-item-meta {
+        margin-bottom: 4px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 5px 8px;
+        font-size: 0.73rem;
+        color: #666;
+    }
+
+    .zapis-meta-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
+    }
+
+    .zapis-item-tags {
+        margin-top: 5px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+
+    .zapis-tag-btn {
+        border: 1px solid #e7d4b3;
+        background: #fff9ec;
+        color: #8a5200;
+        border-radius: 999px;
+        font-size: 0.72rem;
+        line-height: 1.3;
+        padding: 1px 7px;
+        cursor: pointer;
+        transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .zapis-tag-btn:hover {
+        background: #ffebc2;
+        border-color: #e0ad52;
+    }
+
+    .zapis-link {
+        color: #c96a00;
+        font-weight: 600;
+        font-size: 0.94rem;
+        text-decoration: none;
         word-break: break-word;
     }
 
@@ -61,14 +151,6 @@
 
     #zapisi_unos_form .custom-file-input:lang(sr)~.custom-file-label::after {
         content: "изабери запис" !important;
-    }
-
-    .zapis-link {
-        color: #c96a00;
-        font-weight: 400;
-        font-size: 1rem;
-        text-decoration: none;
-        word-break: break-word;
     }
 
     .zapis-link:hover {
@@ -186,10 +268,11 @@
                     </div>
                 </div>
 
-                <div class="form-row mt-2">
+                <div class="form-row mt-2 align-items-center">
                     <div class="col">
                         <div id="trazi_error" style="color: orange; display: none;"></div>
                     </div>
+                    <button type="button" id="zapisi_trazi_reset" class="btn btn-sm btn-outline-secondary mr-1" style="display: none;">очисти</button>
                     <button type="submit" class="btn btn-white border border-dark">тражи</button>
                     <div class="spinner-border text-secondary spinner-border-sm m-2" id="trazi_cekanje" role="status"
                         style="visibility: hidden;">

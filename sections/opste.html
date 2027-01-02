@@ -1,34 +1,107 @@
 <style>
-    #opste_novosti_sadrzaj table tr.novost-obicna:hover {
-        background-color: rgba(0, 0, 0, 0.04);
-    }
-
-    #opste_novosti_sadrzaj table tr.novost-obicna td:first-child {
+    .novost-card {
+        padding: 8px 10px;
+        margin-bottom: 7px;
+        background: #fff;
+        border: 1px solid #e3e6ea;
         border-left: 3px solid transparent;
+        border-radius: 6px;
+        text-align: left;
+        transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
     }
 
-    #opste_novosti_sadrzaj table tr.novost-vazna {
+    .novost-card.novost-obicna:hover {
+        border-color: #f0c36d;
+        border-left-color: #f0c36d;
+        background-color: #fffdf8;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    }
+
+    .novost-card.novost-vazna {
         background-color: #fff8eb;
+        border-color: #f0dfb8;
+        border-left-color: #f5a615;
     }
 
-    #opste_novosti_sadrzaj table tr.novost-vazna:hover {
+    .novost-card.novost-vazna:hover {
         background-color: #ffefd2;
+        border-color: #e6b85c;
+        border-left-color: #e08e00;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
     }
 
-    #opste_novosti_sadrzaj table tr.novost-vazna td:first-child {
-        border-left: 3px solid #f5a615;
-    }
-
-    #opste_novosti_sadrzaj table tr.novost-jako-vazna {
+    .novost-card.novost-jako-vazna {
         background-color: #fdf2f2;
+        border-color: #ecc9c3;
+        border-left-color: #d9534f;
     }
 
-    #opste_novosti_sadrzaj table tr.novost-jako-vazna:hover {
+    .novost-card.novost-jako-vazna:hover {
         background-color: #fae4e4;
+        border-color: #df9e9a;
+        border-left-color: #c9302c;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
     }
 
-    #opste_novosti_sadrzaj table tr.novost-jako-vazna td:first-child {
-        border-left: 3px solid #d9534f;
+    .novost-meta {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-bottom: 4px;
+        font-size: 0.74rem;
+        color: #666;
+    }
+
+    .novost-id-badge {
+        display: inline-block;
+        flex-shrink: 0;
+        font-size: 0.72rem;
+        font-weight: 600;
+        color: #666;
+        background-color: #f1f3f5;
+        border: 1px solid #dee2e6;
+        border-radius: 3px;
+        padding: 0 5px;
+        line-height: 1.4;
+    }
+
+    .novost-date-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
+        color: #555;
+        font-weight: 500;
+    }
+
+    .novost-vaznost-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 3px;
+        border-radius: 999px;
+        font-size: 0.68rem;
+        font-weight: 700;
+        padding: 0 6px;
+        line-height: 1.4;
+    }
+
+    .novost-vaznost-1 {
+        background: #fff3cd;
+        color: #856404;
+        border: 1px solid #ffe08a;
+    }
+
+    .novost-vaznost-2 {
+        background: #f8d7da;
+        color: #721c24;
+        border: 1px solid #f5c6cb;
+    }
+
+    .novost-opis {
+        font-size: 0.89rem;
+        color: #222;
+        line-height: 1.45;
+        word-break: break-word;
     }
 
     .opste-podrska-uvod {
@@ -240,12 +313,8 @@
                 data-toggle="collapse" data-target="#opste_novosti_sadrzaj"></span>
         </div>
         <div id="opste_novosti_sadrzaj" class="collapse show sekcija-lista-scroll" data-parent="#opste_accordion">
-            <div style="margin-top: 10px;">
-                <table style="width: 100%; border-collapse: collapse;">
-                    <tbody id="opste_novosti_tabela">
-                        <!-- Dynamic content will be loaded here -->
-                    </tbody>
-                </table>
+            <div id="opste_novosti_tabela" style="margin-top: 10px;">
+                <!-- Dynamic content will be loaded here -->
             </div>
         </div>
     </div>
